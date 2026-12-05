@@ -18,8 +18,8 @@ class FrameworksBundleFixtureTests(TestCase):
 
         call_command('loadframeworks', verbosity=0)
 
-        self.assertEqual(Framework.objects.count(), 39)
-        self.assertEqual(Requirement.objects.count(), 8507)
+        self.assertEqual(Framework.objects.count(), 38)
+        self.assertEqual(Requirement.objects.count(), 8461)
         self.assertEqual(Organization.objects.count(), 0)
         self.assertEqual(Conformity.objects.count(), 0)
         self.assertFalse(Framework.objects.filter(name='Oxomium Demonstration Security Framework').exists())
@@ -116,6 +116,6 @@ class FrameworksBundleFixtureTests(TestCase):
         self.assertEqual(iso_root.get_descendants().count(), 128)
         self.assertEqual(Framework.objects.filter(name='ISO 27001').count(), 1)
         self.assertEqual(Requirement.objects.filter(framework=iso_framework).count(), 129)
-        self.assertEqual(Framework.objects.count(), 40)
-        self.assertEqual(Requirement.objects.count(), 8508)
+        self.assertEqual(Framework.objects.count(), 39)
+        self.assertEqual(Requirement.objects.count(), 8462)
         self.assertEqual(Organization.objects.count(), 1)

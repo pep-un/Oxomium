@@ -12,10 +12,9 @@ frameworks:
   - fixture-EU-cer-directive.yaml
   - fixture-EU-cyber-resilience-act-annexes.yaml
   - fixture-EU-gdpr.yaml
+  - fixture-EU-gdpr-checklist.yaml
   - fixture-EU-nis2-directive.yaml
   - fixture-EU-nis2-implementing-regulation-2024-2690-annex.yaml
-  - fixture-GDPR.EU-gdpr-checklist.yaml
-  - fixture-ISO-14001-2015.yaml
   - fixture-ISO-22301-2019.yaml
   - fixture-ISO-27001-2022-annex-a.yaml
   - fixture-ISO-27001-2022-clauses.yaml
