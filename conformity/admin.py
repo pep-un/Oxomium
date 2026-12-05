@@ -26,7 +26,6 @@ class OrganizationAdminForm(forms.ModelForm):
 class OrganizationAdmin(ImportExportModelAdmin):
     form = OrganizationAdminForm
     ressource_class = Organization
-    list_select_related = ['applicable_frameworks']
 
     def save_related(self, request, form, formsets, change):
         """Save regular relations normally and reconcile frameworks explicitly."""
@@ -48,7 +47,6 @@ class FrameworkResources(resources.ModelResource):
 
 class FrameworkAdmin(ImportExportModelAdmin):
     ressource_class = Framework
-    list_select_related = ['attachment']
 
 
 class RequirementResources(resources.ModelResource):
