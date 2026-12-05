@@ -1,0 +1,1661 @@
+# Generated from CISO Assistant library file: nist-ai-rmf-1.0.yaml
+# Library URN: urn:intuitem:risk:library:nist-ai-rmf-1.0
+# Source copyright: With the exception of material marked as copyrighted, information presented on NIST sites are considered public information and may be distributed or copied.
+- model: conformity.framework
+  fields:
+    name: NIST AI RMF 1.0
+    version: 1
+    publish_by: NIST
+    type: OTHER
+    language: en
+- model: conformity.requirement
+  fields:
+    code: CISO-nist-ai-rmf-1-0-987389ac
+    name: CISO-nist-ai-rmf-1-0-987389ac
+    order: 1
+    framework:
+    - NIST AI RMF 1.0
+    parent: null
+    title: NIST AI RMF 1.0
+    description: 'National Institute of Standards and Technology - Artificial Intelligence
+      Risk Management Framework '
+    level: 0
+    lft: 1
+    rght: 200
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GOVERN
+    name: CISO-nist-ai-rmf-1-0-987389ac-GOVERN
+    order: 1
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac
+    title: GOVERN
+    description: A culture of risk management is cultivated and present.
+    level: 1
+    lft: 2
+    rght: 55
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node3
+    name: CISO-nist-ai-rmf-1-0-987389ac-GOVERN-node3
+    order: 1
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-GOVERN
+    title: Preamble
+    description: ''
+    level: 2
+    lft: 3
+    rght: 4
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GOVERN 1
+    name: CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 1
+    order: 2
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-GOVERN
+    title: GOVERN 1
+    description: Policies, processes, procedures, and practices across the organization
+      related to the mapping, measuring, and managing of AI risks are in place, transparent,
+      and implemented effectively.
+    level: 2
+    lft: 5
+    rght: 20
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GOVERN 1.1
+    name: CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 1-GOVERN 1.1
+    order: 1
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 1
+    title: GOVERN 1.1
+    description: Legal and regulatory requirements involving AI are understood, managed,
+      and documented.
+    level: 3
+    lft: 6
+    rght: 7
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GOVERN 1.2
+    name: CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 1-GOVERN 1.2
+    order: 2
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 1
+    title: GOVERN 1.2
+    description: The characteristics of trustworthy AI are integrated into organizational
+      policies, processes, procedures, and practices.
+    level: 3
+    lft: 8
+    rght: 9
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GOVERN 1.3
+    name: CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 1-GOVERN 1.3
+    order: 3
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 1
+    title: GOVERN 1.3
+    description: Processes, procedures, and practices are in place to determine the
+      needed level of risk management activities based on the organization’s risk
+      tolerance.
+    level: 3
+    lft: 10
+    rght: 11
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GOVERN 1.4
+    name: CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 1-GOVERN 1.4
+    order: 4
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 1
+    title: GOVERN 1.4
+    description: The risk management process and its outcomes are established through
+      transparent policies, procedures, and other controls based on organizational
+      risk priorities.
+    level: 3
+    lft: 12
+    rght: 13
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GOVERN 1.5
+    name: CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 1-GOVERN 1.5
+    order: 5
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 1
+    title: GOVERN 1.5
+    description: Ongoing monitoring and periodic review of the risk management process
+      and its outcomes are planned and organizational roles and responsibilities clearly
+      defined, including determining the frequency of periodic review.
+    level: 3
+    lft: 14
+    rght: 15
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GOVERN 1.6
+    name: CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 1-GOVERN 1.6
+    order: 6
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 1
+    title: GOVERN 1.6
+    description: Mechanisms are in place to inventory AI systems and are resourced
+      according to organizational risk priorities.
+    level: 3
+    lft: 16
+    rght: 17
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GOVERN 1.7
+    name: CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 1-GOVERN 1.7
+    order: 7
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 1
+    title: GOVERN 1.7
+    description: Processes and procedures are in place for decommissioning and phasing
+      out AI systems safely and in a manner that does not increase risks or decrease
+      the organization’s trustworthiness.
+    level: 3
+    lft: 18
+    rght: 19
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GOVERN 2
+    name: CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 2
+    order: 3
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-GOVERN
+    title: GOVERN 2
+    description: Accountability structures are in place so that the appropriate teams
+      and individuals are empowered, responsible, and trained for mapping, measuring,
+      and managing AI risks.
+    level: 2
+    lft: 21
+    rght: 28
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GOVERN 2.1
+    name: CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 2-GOVERN 2.1
+    order: 1
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 2
+    title: GOVERN 2.1
+    description: Roles and responsibilities and lines of communication related to
+      mapping, measuring, and managing AI risks are documented and are clear to individuals
+      and teams throughout the organization.
+    level: 3
+    lft: 22
+    rght: 23
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GOVERN 2.2
+    name: CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 2-GOVERN 2.2
+    order: 2
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 2
+    title: GOVERN 2.2
+    description: The organization’s personnel and partners receive AI risk management
+      training to enable them to perform their duties and responsibilities consistent
+      with related policies, procedures, and agreements.
+    level: 3
+    lft: 24
+    rght: 25
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GOVERN 2.3
+    name: CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 2-GOVERN 2.3
+    order: 3
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 2
+    title: GOVERN 2.3
+    description: Executive leadership of the organization takes responsibility for
+      decisions about risks associated with AI system development and deployment.
+    level: 3
+    lft: 26
+    rght: 27
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GOVERN 3
+    name: CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 3
+    order: 4
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-GOVERN
+    title: GOVERN 3
+    description: Workforce diversity, equity, inclusion, and accessibility processes
+      are prioritized in the mapping, measuring, and managing of AI risks throughout
+      the lifecycle.
+    level: 2
+    lft: 29
+    rght: 34
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GOVERN 3.1
+    name: CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 3-GOVERN 3.1
+    order: 1
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 3
+    title: GOVERN 3.1
+    description: Decision-making related to mapping, measuring, and managing AI risks
+      throughout the lifecycle is informed by a diverse team (e.g., diversity of demographics,
+      disciplines, experience, expertise, and backgrounds).
+    level: 3
+    lft: 30
+    rght: 31
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GOVERN 3.2
+    name: CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 3-GOVERN 3.2
+    order: 2
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 3
+    title: GOVERN 3.2
+    description: Policies and procedures are in place to define and differentiate
+      roles and responsibilities for human-AI configurations and oversight of AI systems.
+    level: 3
+    lft: 32
+    rght: 33
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GOVERN 4
+    name: CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 4
+    order: 5
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-GOVERN
+    title: GOVERN 4
+    description: Organizational teams are committed to a culture that considers and
+      communicates AI risk.
+    level: 2
+    lft: 35
+    rght: 42
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GOVERN 4.1
+    name: CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 4-GOVERN 4.1
+    order: 1
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 4
+    title: GOVERN 4.1
+    description: Organizational policies and practices are in place to foster a critical
+      thinking and safety-first mindset in the design, development, deployment, and
+      uses of AI systems to minimize potential negative impacts.
+    level: 3
+    lft: 36
+    rght: 37
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GOVERN 4.2
+    name: CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 4-GOVERN 4.2
+    order: 2
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 4
+    title: GOVERN 4.2
+    description: Organizational teams document the risks and potential impacts of
+      the AI technology they design, develop, deploy, evaluate, and use, and they
+      communicate about the impacts more broadly.
+    level: 3
+    lft: 38
+    rght: 39
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GOVERN 4.3
+    name: CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 4-GOVERN 4.3
+    order: 3
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 4
+    title: GOVERN 4.3
+    description: Organizational practices are in place to enable AI testing, identification
+      of incidents, and information sharing.
+    level: 3
+    lft: 40
+    rght: 41
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GOVERN 5
+    name: CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 5
+    order: 6
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-GOVERN
+    title: GOVERN 5
+    description: Processes are in place for robust engagement with relevant AI actors.
+    level: 2
+    lft: 43
+    rght: 48
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GOVERN 5.1
+    name: CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 5-GOVERN 5.1
+    order: 1
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 5
+    title: GOVERN 5.1
+    description: Organizational policies and practices are in place to collect, consider,
+      prioritize, and integrate feedback from those external to the team that developed
+      or deployed the AI system regarding the potential individual and societal impacts
+      related to AI risks.
+    level: 3
+    lft: 44
+    rght: 45
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GOVERN 5.2
+    name: CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 5-GOVERN 5.2
+    order: 2
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 5
+    title: GOVERN 5.2
+    description: Mechanisms are established to enable the team that developed or deployed
+      AI systems to regularly incorporate adjudicated feedback from relevant AI actors
+      into system design and implementation.
+    level: 3
+    lft: 46
+    rght: 47
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GOVERN 6
+    name: CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 6
+    order: 7
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-GOVERN
+    title: GOVERN 6
+    description: Policies and procedures are in place to address AI risks and benefits
+      arising from third-party software and data and other supply chain issues.
+    level: 2
+    lft: 49
+    rght: 54
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GOVERN 6.1
+    name: CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 6-GOVERN 6.1
+    order: 1
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 6
+    title: GOVERN 6.1
+    description: Policies and procedures are in place that address AI risks associated
+      with third-party entities, including risks of infringement of a third-party’s
+      intellectual property or other rights.
+    level: 3
+    lft: 50
+    rght: 51
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GOVERN 6.2
+    name: CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 6-GOVERN 6.2
+    order: 2
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-GOVERN-GOVERN 6
+    title: GOVERN 6.2
+    description: Contingency processes are in place to handle failures or incidents
+      in third-party data or AI systems deemed to be high-risk.
+    level: 3
+    lft: 52
+    rght: 53
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MAP
+    name: CISO-nist-ai-rmf-1-0-987389ac-MAP
+    order: 2
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac
+    title: MAP
+    description: Context is recognized and risks related to context are identified.
+    level: 1
+    lft: 56
+    rght: 105
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node34
+    name: CISO-nist-ai-rmf-1-0-987389ac-MAP-node34
+    order: 1
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MAP
+    title: Preamble
+    description: ''
+    level: 2
+    lft: 57
+    rght: 58
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MAP 1
+    name: CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 1
+    order: 2
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MAP
+    title: MAP 1
+    description: Context is established and understood.
+    level: 2
+    lft: 59
+    rght: 72
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MAP 1.1
+    name: CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 1-MAP 1.1
+    order: 1
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 1
+    title: MAP 1.1
+    description: 'Intended purposes, potentially beneficial uses, contextspecific
+      laws, norms and expectations, and prospective settings in which the AI system
+      will be deployed are understood and documented. Considerations include: the
+      specific set or types of users along with their expectations; potential positive
+      and negative impacts of system uses to individuals, communities, organizations,
+      society, and the planet; assumptions and related limitations about AI system
+      purposes, uses, and risks across the development or product AI lifecycle; and
+      related TEVV and system metrics.'
+    level: 3
+    lft: 60
+    rght: 61
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MAP 1.2
+    name: CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 1-MAP 1.2
+    order: 2
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 1
+    title: MAP 1.2
+    description: Interdisciplinary AI actors, competencies, skills, and capacities
+      for establishing context reflect demographic diversity and broad domain and
+      user experience expertise, and their participation is documented. Opportunities
+      for interdisciplinary collaboration are prioritized.
+    level: 3
+    lft: 62
+    rght: 63
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MAP 1.3
+    name: CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 1-MAP 1.3
+    order: 3
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 1
+    title: MAP 1.3
+    description: The organization’s mission and relevant goals for AI technology are
+      understood and documented.
+    level: 3
+    lft: 64
+    rght: 65
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MAP 1.4
+    name: CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 1-MAP 1.4
+    order: 4
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 1
+    title: MAP 1.4
+    description: The business value or context of business use has been clearly defined
+      or – in the case of assessing existing AI systems – re-evaluated.
+    level: 3
+    lft: 66
+    rght: 67
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MAP 1.5
+    name: CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 1-MAP 1.5
+    order: 5
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 1
+    title: MAP 1.5
+    description: Organizational risk tolerances are determined and documented.
+    level: 3
+    lft: 68
+    rght: 69
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MAP 1.6
+    name: CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 1-MAP 1.6
+    order: 6
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 1
+    title: MAP 1.6
+    description: System requirements (e.g., “the system shall respect the privacy
+      of its users”) are elicited from and understood by relevant AI actors. Design
+      decisions take socio-technical implications into account to address AI risks.
+    level: 3
+    lft: 70
+    rght: 71
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MAP 2
+    name: CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 2
+    order: 3
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MAP
+    title: MAP 2
+    description: Categorization of the AI system is performed.
+    level: 2
+    lft: 73
+    rght: 80
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MAP 2.1
+    name: CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 2-MAP 2.1
+    order: 1
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 2
+    title: MAP 2.1
+    description: The specific tasks and methods used to implement the tasks that the
+      AI system will support are defined (e.g., classifiers, generative models, recommenders).
+    level: 3
+    lft: 74
+    rght: 75
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MAP 2.2
+    name: CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 2-MAP 2.2
+    order: 2
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 2
+    title: MAP 2.2
+    description: Information about the AI system’s knowledge limits and how system
+      output may be utilized and overseen by humans is documented. Documentation provides
+      sufficient information to assist relevant AI actors when making decisions and
+      taking subsequent actions.
+    level: 3
+    lft: 76
+    rght: 77
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MAP 2.3
+    name: CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 2-MAP 2.3
+    order: 3
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 2
+    title: MAP 2.3
+    description: Scientific integrity and TEVV considerations are identified and documented,
+      including those related to experimental design, data collection and selection
+      (e.g., availability, representativeness, suitability), system trustworthiness,
+      and construct validation.
+    level: 3
+    lft: 78
+    rght: 79
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MAP 3
+    name: CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 3
+    order: 4
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MAP
+    title: MAP 3
+    description: AI capabilities, targeted usage, goals, and expected benefits and
+      costs compared with appropriate benchmarks are understood.
+    level: 2
+    lft: 81
+    rght: 92
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MAP 3.1
+    name: CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 3-MAP 3.1
+    order: 1
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 3
+    title: MAP 3.1
+    description: Potential benefits of intended AI system functionality and performance
+      are examined and documented.
+    level: 3
+    lft: 82
+    rght: 83
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MAP 3.2
+    name: CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 3-MAP 3.2
+    order: 2
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 3
+    title: MAP 3.2
+    description: Potential costs, including non-monetary costs, which result from
+      expected or realized AI errors or system functionality and trustworthiness –
+      as connected to organizational risk tolerance – are examined and documented.
+    level: 3
+    lft: 84
+    rght: 85
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MAP 3.3
+    name: CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 3-MAP 3.3
+    order: 3
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 3
+    title: MAP 3.3
+    description: Targeted application scope is specified and documented based on the
+      system’s capability, established context, and AI system categorization.
+    level: 3
+    lft: 86
+    rght: 87
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MAP 3.4
+    name: CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 3-MAP 3.4
+    order: 4
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 3
+    title: MAP 3.4
+    description: Processes for operator and practitioner proficiency with AI system
+      performance and trustworthiness – and relevant technical standards and certifications
+      – are defined, assessed, and documented.
+    level: 3
+    lft: 88
+    rght: 89
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MAP 3.5
+    name: CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 3-MAP 3.5
+    order: 5
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 3
+    title: MAP 3.5
+    description: Processes for human oversight are defined, assessed, and documented
+      in accordance with organizational policies from the GOVERN function.
+    level: 3
+    lft: 90
+    rght: 91
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MAP 4
+    name: CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 4
+    order: 5
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MAP
+    title: MAP 4
+    description: Risks and benefits are mapped for all components of the AI system
+      including third-party software and data.
+    level: 2
+    lft: 93
+    rght: 98
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MAP 4.1
+    name: CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 4-MAP 4.1
+    order: 1
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 4
+    title: MAP 4.1
+    description: Approaches for mapping AI technology and legal risks of its components
+      – including the use of third-party data or software – are in place, followed,
+      and documented, as are risks of infringement of a third party’s intellectual
+      property or other rights.
+    level: 3
+    lft: 94
+    rght: 95
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MAP 4.2
+    name: CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 4-MAP 4.2
+    order: 2
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 4
+    title: MAP 4.2
+    description: Internal risk controls for components of the AI system, including
+      third-party AI technologies, are identified and documented.
+    level: 3
+    lft: 96
+    rght: 97
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MAP 5
+    name: CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 5
+    order: 6
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MAP
+    title: MAP 5
+    description: Impacts to individuals, groups, communities, organizations, and society
+      are characterized.
+    level: 2
+    lft: 99
+    rght: 104
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MAP 5.1
+    name: CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 5-MAP 5.1
+    order: 1
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 5
+    title: MAP 5.1
+    description: Likelihood and magnitude of each identified impact (both potentially
+      beneficial and harmful) based on expected use, past uses of AI systems in similar
+      contexts, public incident reports, feedback from those external to the team
+      that developed or deployed the AI system, or other data are identified and documented.
+    level: 3
+    lft: 100
+    rght: 101
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MAP 5.2
+    name: CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 5-MAP 5.2
+    order: 2
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MAP-MAP 5
+    title: MAP 5.2
+    description: Practices and personnel for supporting regular engagement with relevant
+      AI actors and integrating feedback about positive, negative, and unanticipated
+      impacts are in place and documented.
+    level: 3
+    lft: 102
+    rght: 103
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MEASURE
+    name: CISO-nist-ai-rmf-1-0-987389ac-MEASURE
+    order: 3
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac
+    title: MEASURE
+    description: Identified risks are assessed, analyzed, or tracked.
+    level: 1
+    lft: 106
+    rght: 161
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node63
+    name: CISO-nist-ai-rmf-1-0-987389ac-MEASURE-node63
+    order: 1
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MEASURE
+    title: Preamble
+    description: ''
+    level: 2
+    lft: 107
+    rght: 108
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MEASURE 1
+    name: CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 1
+    order: 2
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MEASURE
+    title: MEASURE 1
+    description: Appropriate methods and metrics are identified and applied.
+    level: 2
+    lft: 109
+    rght: 116
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MEASURE 1.1
+    name: CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 1-MEASURE 1.1
+    order: 1
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 1
+    title: MEASURE 1.1
+    description: Approaches and metrics for measurement of AI risks enumerated during
+      the MAP function are selected for implementation starting with the most significant
+      AI risks. The risks or trustworthiness characteristics that will not – or cannot
+      – be measured are properly documented.
+    level: 3
+    lft: 110
+    rght: 111
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MEASURE 1.2
+    name: CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 1-MEASURE 1.2
+    order: 2
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 1
+    title: MEASURE 1.2
+    description: Appropriateness of AI metrics and effectiveness of existing controls
+      are regularly assessed and updated, including reports of errors and potential
+      impacts on affected communities.
+    level: 3
+    lft: 112
+    rght: 113
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MEASURE 1.3
+    name: CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 1-MEASURE 1.3
+    order: 3
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 1
+    title: MEASURE 1.3
+    description: Internal experts who did not serve as front-line developers for the
+      system and/or independent assessors are involved in regular assessments and
+      updates. Domain experts, users, AI actors external to the team that developed
+      or deployed the AI system, and affected communities are consulted in support
+      of assessments as necessary per organizational risk tolerance.
+    level: 3
+    lft: 114
+    rght: 115
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MEASURE 2
+    name: CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 2
+    order: 3
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MEASURE
+    title: MEASURE 2
+    description: AI systems are evaluated for trustworthy characteristics.
+    level: 2
+    lft: 117
+    rght: 144
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MEASURE 2.1
+    name: CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 2-MEASURE 2.1
+    order: 1
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 2
+    title: MEASURE 2.1
+    description: Test sets, metrics, and details about the tools used during TEVV
+      are documented.
+    level: 3
+    lft: 118
+    rght: 119
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MEASURE 2.2
+    name: CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 2-MEASURE 2.2
+    order: 2
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 2
+    title: MEASURE 2.2
+    description: Evaluations involving human subjects meet applicable requirements
+      (including human subject protection) and are representative of the relevant
+      population.
+    level: 3
+    lft: 120
+    rght: 121
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MEASURE 2.3
+    name: CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 2-MEASURE 2.3
+    order: 3
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 2
+    title: MEASURE 2.3
+    description: AI system performance or assurance criteria are measured qualitatively
+      or quantitatively and demonstrated for conditions similar to deployment setting(s).
+      Measures are documented.
+    level: 3
+    lft: 122
+    rght: 123
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MEASURE 2.4
+    name: CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 2-MEASURE 2.4
+    order: 4
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 2
+    title: MEASURE 2.4
+    description: The functionality and behavior of the AI system and its components
+      – as identified in the MAP function – are monitored when in production.
+    level: 3
+    lft: 124
+    rght: 125
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MEASURE 2.5
+    name: CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 2-MEASURE 2.5
+    order: 5
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 2
+    title: MEASURE 2.5
+    description: The AI system to be deployed is demonstrated to be valid and reliable.
+      Limitations of the generalizability beyond the conditions under which the technology
+      was developed are documented.
+    level: 3
+    lft: 126
+    rght: 127
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MEASURE 2.6
+    name: CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 2-MEASURE 2.6
+    order: 6
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 2
+    title: MEASURE 2.6
+    description: The AI system is evaluated regularly for safety risks – as identified
+      in the MAP function. The AI system to be deployed is demonstrated to be safe,
+      its residual negative risk does not exceed the risk tolerance, and it can fail
+      safely, particularly if made to operate beyond its knowledge limits. Safety
+      metrics reflect system reliability and robustness, real-time monitoring, and
+      response times for AI system failures.
+    level: 3
+    lft: 128
+    rght: 129
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MEASURE 2.7
+    name: CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 2-MEASURE 2.7
+    order: 7
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 2
+    title: MEASURE 2.7
+    description: AI system security and resilience – as identified in the MAP function
+      – are evaluated and documented.
+    level: 3
+    lft: 130
+    rght: 131
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MEASURE 2.8
+    name: CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 2-MEASURE 2.8
+    order: 8
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 2
+    title: MEASURE 2.8
+    description: Risks associated with transparency and accountability – as identified
+      in the MAP function – are examined and documented.
+    level: 3
+    lft: 132
+    rght: 133
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MEASURE 2.9
+    name: CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 2-MEASURE 2.9
+    order: 9
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 2
+    title: MEASURE 2.9
+    description: The AI model is explained, validated, and documented, and AI system
+      output is interpreted within its context – as identified in the MAP function
+      – to inform responsible use and governance.
+    level: 3
+    lft: 134
+    rght: 135
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MEASURE 2.10
+    name: CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 2-MEASURE 2.10
+    order: 10
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 2
+    title: MEASURE 2.10
+    description: Privacy risk of the AI system – as identified in the MAP function
+      – is examined and documented.
+    level: 3
+    lft: 136
+    rght: 137
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MEASURE 2.11
+    name: CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 2-MEASURE 2.11
+    order: 11
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 2
+    title: MEASURE 2.11
+    description: Fairness and bias – as identified in the MAP function – are evaluated
+      and results are documented.
+    level: 3
+    lft: 138
+    rght: 139
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MEASURE 2.12
+    name: CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 2-MEASURE 2.12
+    order: 12
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 2
+    title: MEASURE 2.12
+    description: Environmental impact and sustainability of AI model training and
+      management activities – as identified in the MAP function – are assessed and
+      documented.
+    level: 3
+    lft: 140
+    rght: 141
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MEASURE 2.13
+    name: CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 2-MEASURE 2.13
+    order: 13
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 2
+    title: MEASURE 2.13
+    description: Effectiveness of the employed TEVV metrics and processes in the MEASURE
+      function are evaluated and documented.
+    level: 3
+    lft: 142
+    rght: 143
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MEASURE 3
+    name: CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 3
+    order: 4
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MEASURE
+    title: MEASURE 3
+    description: Mechanisms for tracking identified AI risks over time are in place.
+    level: 2
+    lft: 145
+    rght: 152
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MEASURE 3.1
+    name: CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 3-MEASURE 3.1
+    order: 1
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 3
+    title: MEASURE 3.1
+    description: Approaches, personnel, and documentation are in place to regularly
+      identify and track existing, unanticipated, and emergent AI risks based on factors
+      such as intended and actual performance in deployed contexts.
+    level: 3
+    lft: 146
+    rght: 147
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MEASURE 3.2
+    name: CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 3-MEASURE 3.2
+    order: 2
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 3
+    title: MEASURE 3.2
+    description: Risk tracking approaches are considered for settings where AI risks
+      are difficult to assess using currently available measurement techniques or
+      where metrics are not yet available.
+    level: 3
+    lft: 148
+    rght: 149
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MEASURE 3.3
+    name: CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 3-MEASURE 3.3
+    order: 3
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 3
+    title: MEASURE 3.3
+    description: Feedback processes for end users and impacted communities to report
+      problems and appeal system outcomes are established and integrated into AI system
+      evaluation metrics.
+    level: 3
+    lft: 150
+    rght: 151
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MEASURE 4
+    name: CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 4
+    order: 5
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MEASURE
+    title: MEASURE 4
+    description: Feedback about efficacy of measurement is gathered and assessed.
+    level: 2
+    lft: 153
+    rght: 160
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MEASURE 4.1
+    name: CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 4-MEASURE 4.1
+    order: 1
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 4
+    title: MEASURE 4.1
+    description: Measurement approaches for identifying AI risks are connected to
+      deployment context(s) and informed through consultation with domain experts
+      and other end users. Approaches are documented.
+    level: 3
+    lft: 154
+    rght: 155
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MEASURE 4.2
+    name: CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 4-MEASURE 4.2
+    order: 2
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 4
+    title: MEASURE 4.2
+    description: Measurement results regarding AI system trustworthiness in deployment
+      context(s) and across the AI lifecycle are informed by input from domain experts
+      and relevant AI actors to validate whether the system is performing consistently
+      as intended. Results are documented.
+    level: 3
+    lft: 156
+    rght: 157
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MEASURE 4.3
+    name: CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 4-MEASURE 4.3
+    order: 3
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MEASURE-MEASURE 4
+    title: MEASURE 4.3
+    description: Measurable performance improvements or declines based on consultations
+      with relevant AI actors, including affected communities, and field data about
+      contextrelevant risks and trustworthiness characteristics are identified and
+      documented.
+    level: 3
+    lft: 158
+    rght: 159
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MANAGE
+    name: CISO-nist-ai-rmf-1-0-987389ac-MANAGE
+    order: 4
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac
+    title: MANAGE
+    description: Risks are prioritized and acted upon based on a projected impact.
+    level: 1
+    lft: 162
+    rght: 199
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node95
+    name: CISO-nist-ai-rmf-1-0-987389ac-MANAGE-node95
+    order: 1
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MANAGE
+    title: Preamble
+    description: ''
+    level: 2
+    lft: 163
+    rght: 164
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MANAGE 1
+    name: CISO-nist-ai-rmf-1-0-987389ac-MANAGE-MANAGE 1
+    order: 2
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MANAGE
+    title: MANAGE 1
+    description: AI risks based on assessments and other analytical output from the
+      MAP and MEASURE functions are prioritized, responded to, and managed.
+    level: 2
+    lft: 165
+    rght: 174
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MANAGE 1.1
+    name: CISO-nist-ai-rmf-1-0-987389ac-MANAGE-MANAGE 1-MANAGE 1.1
+    order: 1
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MANAGE-MANAGE 1
+    title: MANAGE 1.1
+    description: A determination is made as to whether the AI system achieves its
+      intended purposes and stated objectives and whether its development or deployment
+      should proceed.
+    level: 3
+    lft: 166
+    rght: 167
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MANAGE 1.2
+    name: CISO-nist-ai-rmf-1-0-987389ac-MANAGE-MANAGE 1-MANAGE 1.2
+    order: 2
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MANAGE-MANAGE 1
+    title: MANAGE 1.2
+    description: Treatment of documented AI risks is prioritized based on impact,
+      likelihood, and available resources or methods.
+    level: 3
+    lft: 168
+    rght: 169
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MANAGE 1.3
+    name: CISO-nist-ai-rmf-1-0-987389ac-MANAGE-MANAGE 1-MANAGE 1.3
+    order: 3
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MANAGE-MANAGE 1
+    title: MANAGE 1.3
+    description: Responses to the AI risks deemed high priority, as identified by
+      the MAP function, are developed, planned, and documented. Risk response options
+      can include mitigating, transferring, avoiding, or accepting.
+    level: 3
+    lft: 170
+    rght: 171
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MANAGE 1.4
+    name: CISO-nist-ai-rmf-1-0-987389ac-MANAGE-MANAGE 1-MANAGE 1.4
+    order: 4
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MANAGE-MANAGE 1
+    title: MANAGE 1.4
+    description: Negative residual risks (defined as the sum of all unmitigated risks)
+      to both downstream acquirers of AI systems and end users are documented.
+    level: 3
+    lft: 172
+    rght: 173
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MANAGE 2
+    name: CISO-nist-ai-rmf-1-0-987389ac-MANAGE-MANAGE 2
+    order: 3
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MANAGE
+    title: MANAGE 2
+    description: Strategies to maximize AI benefits and minimize negative impacts
+      are planned, prepared, implemented, documented, and informed by input from relevant
+      AI actors.
+    level: 2
+    lft: 175
+    rght: 184
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MANAGE 2.1
+    name: CISO-nist-ai-rmf-1-0-987389ac-MANAGE-MANAGE 2-MANAGE 2.1
+    order: 1
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MANAGE-MANAGE 2
+    title: MANAGE 2.1
+    description: Resources required to manage AI risks are taken into account – along
+      with viable non-AI alternative systems, approaches, or methods – to reduce the
+      magnitude or likelihood of potential impacts.
+    level: 3
+    lft: 176
+    rght: 177
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MANAGE 2.2
+    name: CISO-nist-ai-rmf-1-0-987389ac-MANAGE-MANAGE 2-MANAGE 2.2
+    order: 2
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MANAGE-MANAGE 2
+    title: MANAGE 2.2
+    description: Mechanisms are in place and applied to sustain the value of deployed
+      AI systems.
+    level: 3
+    lft: 178
+    rght: 179
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MANAGE 2.3
+    name: CISO-nist-ai-rmf-1-0-987389ac-MANAGE-MANAGE 2-MANAGE 2.3
+    order: 3
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MANAGE-MANAGE 2
+    title: MANAGE 2.3
+    description: Procedures are followed to respond to and recover from a previously
+      unknown risk when it is identified.
+    level: 3
+    lft: 180
+    rght: 181
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MANAGE 2.4
+    name: CISO-nist-ai-rmf-1-0-987389ac-MANAGE-MANAGE 2-MANAGE 2.4
+    order: 4
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MANAGE-MANAGE 2
+    title: MANAGE 2.4
+    description: Mechanisms are in place and applied, and responsibilities are assigned
+      and understood, to supersede, disengage, or deactivate AI systems that demonstrate
+      performance or outcomes inconsistent with intended use.
+    level: 3
+    lft: 182
+    rght: 183
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MANAGE 3
+    name: CISO-nist-ai-rmf-1-0-987389ac-MANAGE-MANAGE 3
+    order: 4
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MANAGE
+    title: MANAGE 3
+    description: AI risks and benefits from third-party entities are managed.
+    level: 2
+    lft: 185
+    rght: 190
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MANAGE 3.1
+    name: CISO-nist-ai-rmf-1-0-987389ac-MANAGE-MANAGE 3-MANAGE 3.1
+    order: 1
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MANAGE-MANAGE 3
+    title: MANAGE 3.1
+    description: AI risks and benefits from third-party resources are regularly monitored,
+      and risk controls are applied and documented.
+    level: 3
+    lft: 186
+    rght: 187
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MANAGE 3.2
+    name: CISO-nist-ai-rmf-1-0-987389ac-MANAGE-MANAGE 3-MANAGE 3.2
+    order: 2
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MANAGE-MANAGE 3
+    title: MANAGE 3.2
+    description: Pre-trained models which are used for development are monitored as
+      part of AI system regular monitoring and maintenance.
+    level: 3
+    lft: 188
+    rght: 189
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MANAGE 4
+    name: CISO-nist-ai-rmf-1-0-987389ac-MANAGE-MANAGE 4
+    order: 5
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MANAGE
+    title: MANAGE 4
+    description: Risk treatments, including response and recovery, and communication
+      plans for the identified and measured AI risks are documented and monitored
+      regularly.
+    level: 2
+    lft: 191
+    rght: 198
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MANAGE 4.1
+    name: CISO-nist-ai-rmf-1-0-987389ac-MANAGE-MANAGE 4-MANAGE 4.1
+    order: 1
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MANAGE-MANAGE 4
+    title: MANAGE 4.1
+    description: Post-deployment AI system monitoring plans are implemented, including
+      mechanisms for capturing and evaluating input from users and other relevant
+      AI actors, appeal and override, decommissioning, incident response, recovery,
+      and change management.
+    level: 3
+    lft: 192
+    rght: 193
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MANAGE 4.2
+    name: CISO-nist-ai-rmf-1-0-987389ac-MANAGE-MANAGE 4-MANAGE 4.2
+    order: 2
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MANAGE-MANAGE 4
+    title: MANAGE 4.2
+    description: Measurable activities for continual improvements are integrated into
+      AI system updates and include regular engagement with interested parties, including
+      relevant AI actors.
+    level: 3
+    lft: 194
+    rght: 195
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MANAGE 4.3
+    name: CISO-nist-ai-rmf-1-0-987389ac-MANAGE-MANAGE 4-MANAGE 4.3
+    order: 3
+    framework:
+    - NIST AI RMF 1.0
+    parent:
+    - CISO-nist-ai-rmf-1-0-987389ac-MANAGE-MANAGE 4
+    title: MANAGE 4.3
+    description: Incidents and errors are communicated to relevant AI actors, including
+      affected communities. Processes for tracking, responding to, and recovering
+      from incidents and errors are followed and documented.
+    level: 3
+    lft: 196
+    rght: 197
+    tree_id: 1

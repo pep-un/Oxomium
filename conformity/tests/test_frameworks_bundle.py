@@ -1,0 +1,83 @@
+from django.core.management import call_command
+from django.test import TestCase
+
+from conformity.models import Conformity, Framework, Organization, Requirement
+
+
+class FrameworksBundleFixtureTests(TestCase):
+    def test_bundle_loads_reference_frameworks_on_an_empty_database(self):
+        call_command('loaddata', 'misc/frameworks.yaml', verbosity=0)
+
+        self.assertEqual(Framework.objects.count(), 39)
+        self.assertEqual(Requirement.objects.count(), 8507)
+        self.assertEqual(Organization.objects.count(), 0)
+        self.assertEqual(Conformity.objects.count(), 0)
+        self.assertFalse(Framework.objects.filter(name='Oxomium Demonstration Security Framework').exists())
+
+        for root in Requirement.objects.filter(parent__isnull=True):
+            self.assertEqual(root.lft, 1)
+            self.assertEqual(root.get_descendant_count(), root.get_descendants().count())
+
+        iso_framework = Framework.objects.get_by_natural_key('ISO 27001')
+        iso_root = Requirement.objects.get_by_natural_key('27K1')
+        self.assertEqual(iso_root.framework, iso_framework)
+        self.assertEqual(iso_root.get_descendants().count(), 128)
+        self.assertTrue(Requirement.objects.get_by_natural_key('27K1-4-4.1'))
+        self.assertTrue(Requirement.objects.get_by_natural_key('27K1-ANXA-A.5-A.5.1'))
+
+    def test_bundle_preserves_existing_database_rows_and_merges_iso_trees(self):
+        call_command('loaddata', 'conformity/fixtures/iso-27001.yaml', verbosity=0)
+        existing_clause = Requirement.objects.get_by_natural_key('27K1-4-4.1')
+        original_clause_tree = (
+            existing_clause.pk,
+            existing_clause.level,
+            existing_clause.lft,
+            existing_clause.rght,
+            existing_clause.tree_id,
+        )
+        existing_framework = Framework.objects.create(
+            pk=7000,
+            name='Existing customer framework',
+            publish_by='Existing customer',
+        )
+        existing_requirement = Requirement.objects.create(
+            pk=7001,
+            framework=existing_framework,
+            code='OLD',
+            title='Existing requirement',
+        )
+        existing_organization = Organization.objects.create(
+            pk=7002,
+            name='Existing customer organization',
+        )
+        original_existing_tree_id = existing_requirement.tree_id
+
+        call_command('loaddata', 'misc/frameworks.yaml', verbosity=0)
+
+        existing_framework.refresh_from_db()
+        existing_requirement.refresh_from_db()
+        existing_organization.refresh_from_db()
+        existing_clause.refresh_from_db()
+        iso_framework = Framework.objects.get_by_natural_key('ISO 27001')
+        iso_root = Requirement.objects.get_by_natural_key('27K1')
+
+        self.assertEqual(existing_framework.name, 'Existing customer framework')
+        self.assertEqual(existing_requirement.name, 'OLD')
+        self.assertEqual(existing_requirement.tree_id, original_existing_tree_id)
+        self.assertEqual(existing_organization.name, 'Existing customer organization')
+        self.assertEqual(
+            (
+                existing_clause.pk,
+                existing_clause.level,
+                existing_clause.lft,
+                existing_clause.rght,
+                existing_clause.tree_id,
+            ),
+            original_clause_tree,
+        )
+        self.assertEqual(iso_root.get_descendants().count(), 128)
+        self.assertEqual(Framework.objects.filter(name='ISO 27001').count(), 1)
+        self.assertEqual(Requirement.objects.filter(framework=iso_framework).count(), 129)
+        self.assertEqual(Framework.objects.count(), 40)
+        self.assertEqual(Requirement.objects.count(), 8508)
+        self.assertEqual(Organization.objects.count(), 1)

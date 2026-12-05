@@ -1,0 +1,3802 @@
+# Generated from CISO Assistant library file: nist-sp-800-66-rev2.yaml
+# Library URN: urn:intuitem:risk:library:nist-sp-800-66-rev2
+# Source copyright: With the exception of material marked as copyrighted, information presented on NIST sites are considered public information and may be distributed or copied.
+- model: conformity.framework
+  fields:
+    name: NIST SP-800-66 rev2 (HIPAA)
+    version: 2
+    publish_by: NIST
+    type: OTHER
+    language: en
+- model: conformity.requirement
+  fields:
+    code: CISO-nist-sp-800-66-rev2-ca86572a
+    name: CISO-nist-sp-800-66-rev2-ca86572a
+    order: 1
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent: null
+    title: NIST SP-800-66 rev2 (HIPAA)
+    description: 'Implementing the Health Insurance Portability and Accountability
+      Act (HIPAA) Security Rule: A Cybersecurity Resource Guide, 2.0.0
+
+      Source: https://csrc.nist.gov/Projects/cprt/catalog#/cprt/framework/version/SP800_66_2_0_0/home'
+    level: 0
+    lft: 1
+    rght: 362
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: nist-sp-800-66-rev2
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2
+    order: 1
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a
+    title: NIST SP-800-66 rev2 (HIPAA)
+    description: 'Implementing the Health Insurance Portability and Accountability
+      Act (HIPAA) Security Rule: A Cybersecurity Resource Guide, 2.0.0
+
+      Source: https://csrc.nist.gov/Projects/cprt/catalog#/cprt/framework/version/SP800_66_2_0_0/home'
+    level: 1
+    lft: 2
+    rght: 361
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '164.308'
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308
+    order: 1
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2
+    title: '164.308'
+    description: 'Administrative Safeguards:
+
+      Defined in the Security Rule as the “administrative actions and policies, and
+      procedures to manage the selection, development, implementation, and maintenance
+      of security measures to protect electronic protected health information and
+      to manage the conduct of the covered entity''s workforce in relation to the
+      protection of that information.”'
+    level: 2
+    lft: 3
+    rght: 156
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 164.308(a)(1)
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(1)
+    order: 1
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308
+    title: 164.308(a)(1)
+    description: 'Security Management Process:
+
+      HIPAA Standard: Implement policies and procedures to prevent, detect, contain,
+      and correct security violations.'
+    level: 3
+    lft: 4
+    rght: 31
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node4
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(1)-node4
+    order: 1
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(1)
+    title: 1. Identify all ePHI and Relevant Information Systems
+    description: 'Identify where ePHI is generated within the organization, where
+      it enters the organization, where it moves within the organization, where it
+      is stored, and where it leaves the organization.
+
+
+      Identify all systems  that house ePHI. Be sure to identify mobile devices, medical
+      equipment, and medical IoT devices that store, process, or transmit ePHI.
+
+
+      Include all hardware and software that are used to collect, store, process,
+      or transmit ePHI.
+
+
+      Analyze business functions and verify the ownership and control of information
+      system elements as necessary.
+
+
+      Consider the impact of a merger or acquisition on risks to ePHI. During a merger
+      or acquisition, new data pathways may be introduced that lead to ePHI being
+      stored, processed, or transmitted in previously unanticipated places.'
+    level: 4
+    lft: 5
+    rght: 6
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node6
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(1)-node6
+    order: 2
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(1)
+    title: 2. Conduct Risk Assessment
+    description: Conduct an accurate and thorough assessment of the potential risks
+      and vulnerabilities to the confidentiality, integrity, and availability of ePHI
+      held by the covered entity or business associate.
+    level: 4
+    lft: 7
+    rght: 8
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node8
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(1)-node8
+    order: 3
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(1)
+    title: Implementation Specification (Required)
+    description: Conduct an accurate and thorough assessment of the potential risks
+      and vulnerabilities to the confidentiality, integrity, and availability of ePHI
+      held by the covered entity or business associate.
+    level: 4
+    lft: 9
+    rght: 10
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node10
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(1)-node10
+    order: 4
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(1)
+    title: 3. Implement a Risk Management Program
+    description: 'Implement security measures sufficient to reduce risks and vulnerabilities
+      to a reasonable and appropriate level to comply with §164.306(a).
+
+
+      Risk management should be performed with regular frequency to examine past decisions,
+      reevaluate risk likelihood and impact levels, and assess the effectiveness of
+      past remediation efforts
+
+
+      Create a Risk Management policy and program that outlines organizational risk
+      appetite and risk tolerance, personnel duties, responsible parties, the frequency
+      of risk management, and required documentation.
+
+
+      A risk management methodology is included in Section 4.
+
+
+      Risk management resources are also included in Appendix F.'
+    level: 4
+    lft: 11
+    rght: 12
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node12
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(1)-node12
+    order: 5
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(1)
+    title: Implementation Specification (Required)
+    description: Implement security measures sufficient to reduce risks and vulnerabilities
+      to a reasonable and appropriate level to comply with §164.306(a)
+    level: 4
+    lft: 13
+    rght: 14
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node14
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(1)-node14
+    order: 6
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(1)
+    title: 4. Acquire IT Systems and Services
+    description: 'Regulated entities should consider how cloud services and other
+      third-party IT system and service offerings can both assist regulated entities
+      in protecting ePHI while also potentially introducing new risks to ePHI.
+
+
+      Although the HIPAA Security Rule does not require purchasing any particular
+      technology, adequately protecting information may require additional hardware,
+      software, or services. Considerations for their selection should include the
+      following:'
+    level: 4
+    lft: 15
+    rght: 16
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node16
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(1)-node16
+    order: 7
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(1)
+    title: 5. Create and Deploy Policies and Procedures
+    description: 'Implement the decisions concerning the management, operational,
+      and technical controls selected to mitigate identified risks.
+
+
+      Create policies that clearly establish roles and responsibilities, and assign
+      ultimate responsibility for the implementation of each control to particular
+      individuals or offices.
+
+
+      Create procedures to be followed to accomplish particular security-related tasks.
+
+
+      Establish a frequency for reviewing policy and procedures'
+    level: 4
+    lft: 17
+    rght: 18
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node18
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(1)-node18
+    order: 8
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(1)
+    title: 6. Develop and Implement a Sanction Policy
+    description: 'Apply appropriate sanctions against workforce members who fail to
+      comply with the security policies and procedures of the covered entity or business
+      associate
+
+
+      Develop policies and procedures for imposing appropriate sanctions (e.g., reprimand,
+      termination) for noncompliance with the organization’s security policies.
+
+
+      Implement sanction policy as cases arise.'
+    level: 4
+    lft: 19
+    rght: 20
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node20
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(1)-node20
+    order: 9
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(1)
+    title: Implementation Specification (Required)
+    description: Apply appropriate sanctions against workforce members who fail to
+      comply with the security policies and procedures of the covered entity or business
+      associate
+    level: 4
+    lft: 21
+    rght: 22
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node22
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(1)-node22
+    order: 10
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(1)
+    title: 7. Develop and Deploy the Information System Activity Review Process
+    description: 'Implement procedures to regularly review records of information
+      system activity, such as audit logs, access reports, and security incident tracking
+      reports.
+
+
+      Implement regular reviews of information system activity, and consider ways
+      to automate the review for the protection of ePHI.'
+    level: 4
+    lft: 23
+    rght: 24
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node24
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(1)-node24
+    order: 11
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(1)
+    title: Implementation Specification (Required)
+    description: Implement procedures to regularly review records of information system
+      activity, such as audit logs, access reports, and security incident tracking
+      reports.
+    level: 4
+    lft: 25
+    rght: 26
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node26
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(1)-node26
+    order: 12
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(1)
+    title: 8. Develop Appropriate Standard Operating Procedures
+    description: Determine the types of audit trail data and monitoring procedures
+      that will be needed to derive exception reports.
+    level: 4
+    lft: 27
+    rght: 28
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node28
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(1)-node28
+    order: 13
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(1)
+    title: 9. Implement the Information System Activity Review and Audit Process
+    description: 'Activate the necessary review process.
+
+
+      Begin auditing and logging activity.'
+    level: 4
+    lft: 29
+    rght: 30
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 164.308(a)(2)
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(2)
+    order: 2
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308
+    title: 164.308(a)(2)
+    description: 'Assigned Security Responsibility:
+
+      HIPAA Standard: Identify the security official who is responsible for the development
+      and implementation of the policies and procedures required by this subpart for
+      the covered entity or business associate.'
+    level: 3
+    lft: 32
+    rght: 37
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node31
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(2)-node31
+    order: 1
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(2)
+    title: 1. Select a Security Official to be Assigned Responsibility for HIPAA Security
+    description: 'Identify the individual who has final responsibility for security.
+
+
+      Select an individual who is able to assess effective security to serve as the
+      point of contact for security policy, implementation, and monitoring.'
+    level: 4
+    lft: 33
+    rght: 34
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node33
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(2)-node33
+    order: 2
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(2)
+    title: 2. Assign and Document the Individual’s Responsibility
+    description: 'Document the assignment to one individual’s responsibilities in
+      a job description.
+
+
+      Communicate this assigned role to the entire organization.'
+    level: 4
+    lft: 35
+    rght: 36
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 164.308(a)(3)
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(3)
+    order: 3
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308
+    title: 164.308(a)(3)
+    description: 'Workforce Security:
+
+      HIPAA Standard: Implement policies and procedures to ensure that all members
+      of its workforce have appropriate access to electronic protected health information,
+      as provided under paragraph (a)(4) of this section, and to prevent those workforce
+      members who do not have access under paragraph (a)(4) of this section from obtaining
+      access to electronic protected health information.'
+    level: 3
+    lft: 38
+    rght: 55
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node36
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(3)-node36
+    order: 1
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(3)
+    title: 1. Implement Policies and Procedures for Authorization and/or Supervision
+    description: Implement procedures for the authorization and/or supervision of
+      workforce members who work with ePHI or in locations where it might be accessed.
+    level: 4
+    lft: 39
+    rght: 40
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node38
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(3)-node38
+    order: 2
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(3)
+    title: Implementation Specification (Addressable)
+    description: Implement procedures for the authorization and/or supervision of
+      workforce members who work with ePHI or in locations where it might be accessed.
+    level: 4
+    lft: 41
+    rght: 42
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node40
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(3)-node40
+    order: 3
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(3)
+    title: 2. Establish Clear Job Descriptions and Responsibilities
+    description: 'Define roles and responsibilities for all job functions.
+
+
+      Assign appropriate levels of security oversight, training, and access.
+
+
+      Identify in writing who has the business need and who has been granted permission
+      to view, alter, retrieve, and store ePHI and at what times, under what circumstances,
+      and for what purposes.'
+    level: 4
+    lft: 43
+    rght: 44
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node42
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(3)-node42
+    order: 4
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(3)
+    title: 3. Establish Criteria and Procedures for Hiring and Assigning Tasks
+    description: 'Ensure that staff members have the necessary knowledge, skills,
+      and abilities to fulfill particular roles (e.g., positions involving access
+      to and use of sensitive information).
+
+
+      Ensure that these requirements are included as part of the personnel hiring
+      process.'
+    level: 4
+    lft: 45
+    rght: 46
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node44
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(3)-node44
+    order: 5
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(3)
+    title: 4. Establish a Workforce Clearance Procedure
+    description: 'Implement procedures to determine that the access of a workforce
+      member to ePHI is appropriate.
+
+
+      Implement appropriate screening of persons who will have access to ePHI.
+
+
+      Implement a procedure for obtaining clearance from appropriate offices or individuals
+      where access is provided or terminated.'
+    level: 4
+    lft: 47
+    rght: 48
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node46
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(3)-node46
+    order: 6
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(3)
+    title: Implementation Specification (Addressable)
+    description: Implement procedures to determine that the access of a workforce
+      member to ePHI is appropriate.
+    level: 4
+    lft: 49
+    rght: 50
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node48
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(3)-node48
+    order: 7
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(3)
+    title: 5. Establish Termination Procedures
+    description: 'Implement procedures for terminating access to ePHI when the employment
+      of or other arrangement with a workforce member ends or as required by determinations
+      made as specified in §164.308(a)(3)(ii)(B).
+
+
+      Develop a standard set of procedures that should be followed to recover access
+      control devices (e.g., identification badges, keys, access cards) when employment
+      ends.
+
+
+      Deactivate computer access accounts (e.g., disable user IDs and passwords) and
+      facility access (e.g., change facility security codes/PINs).'
+    level: 4
+    lft: 51
+    rght: 52
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node50
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(3)-node50
+    order: 8
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(3)
+    title: Implementation Specification (Addressable)
+    description: Implement procedures for terminating access to ePHI when the employment
+      of or other arrangement with a workforce member ends or as required by determinations
+      made as specified in §164.308(a)(3)(ii)(B).
+    level: 4
+    lft: 53
+    rght: 54
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 164.308(a)(4)
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(4)
+    order: 4
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308
+    title: 164.308(a)(4)
+    description: 'Information Access Management:
+
+      HIPAA Standard: Implement policies and procedures for authorizing access to
+      electronic protected health information that are consistent with the applicable
+      requirements of subpart E of this part.'
+    level: 3
+    lft: 56
+    rght: 71
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node53
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(4)-node53
+    order: 1
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(4)
+    title: 1. Isolate Healthcare Clearinghouse Functions
+    description: 'If a healthcare clearinghouse is part of a larger organization,
+      the clearinghouse must implement policies and procedures that protect the ePHI
+      of the clearinghouse from unauthorized access by the larger organization.
+
+
+      Determine whether a component of the regulated entity constitutes a healthcare
+      clearinghouse under the HIPAA Security Rule.
+
+
+      If no clearinghouse functions exist, document this finding. If a clearinghouse
+      exists within the organization, implement procedures for access that are consistent
+      with the HIPAA Privacy Rule.'
+    level: 4
+    lft: 57
+    rght: 58
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node55
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(4)-node55
+    order: 2
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(4)
+    title: Implementation Specification (Required)
+    description: If a healthcare clearinghouse is part of a larger organization, the
+      clearinghouse must implement policies and procedures that protect the ePHI of
+      the clearinghouse from unauthorized access by the larger organization.
+    level: 4
+    lft: 59
+    rght: 60
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node57
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(4)-node57
+    order: 3
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(4)
+    title: 2. Implement Policies and Procedures for Authorizing Access
+    description: 'Implement policies and procedures for granting access to ePHI, such
+      as through access to a workstation, transaction, program, process, or other
+      mechanism.
+
+
+      Decide and document procedures for how access to ePHI will be granted to workforce
+      members within the organization.
+
+
+      Select the basis for restricting access to ePHI.
+
+
+      Select an access control method (e.g., identity-based, role-based, or other
+      reasonable and appropriate means of access.)
+
+
+      Decide and document how access to ePHI will be granted for privileged functions.
+
+
+      Ensure that there is a list of personnel with authority to approve user requests
+      to access ePHI and systems with ePHI.
+
+
+      Identify authorized users with access to ePHI, including data owners and data
+      custodians.
+
+
+      Consider whether multiple access control methods are needed to protect ePHI
+      according to the results of the risk assessment.
+
+
+      Determine whether direct access to ePHI will ever be appropriate for individuals
+      external to the organization (e.g., business partners or patients seeking access
+      to their own ePHI).'
+    level: 4
+    lft: 61
+    rght: 62
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node59
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(4)-node59
+    order: 4
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(4)
+    title: Implementation Specification (Addressable)
+    description: Implement policies and procedures for granting access to ePHI, such
+      as through access to a workstation, transaction, program, process, or other
+      mechanism.
+    level: 4
+    lft: 63
+    rght: 64
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node61
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(4)-node61
+    order: 5
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(4)
+    title: 3. Implement Policies and Procedures for Access Establishment and Modification
+    description: 'Implement policies and procedures that – based on the covered entity
+      or business associate’s access authorization policies – establish, document,
+      review, and modify a user''s right of access to a workstation, transaction,
+      program, or process.
+
+
+      Establish standards for granting access to ePHI.
+
+
+      Provide formal authorization from the appropriate authority before granting
+      access to ePHI.
+
+
+      Regularly review personnel access to ePHI to ensure that access is still authorized
+      and needed.
+
+
+      Modify personnel access to ePHI, as needed, based on review activities.'
+    level: 4
+    lft: 65
+    rght: 66
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node63
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(4)-node63
+    order: 6
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(4)
+    title: Implementation Specification (Addressable)
+    description: Implement policies and procedures that – based on the covered entity
+      or business associate’s access authorization policies – establish, document,
+      review, and modify a user's right of access to a workstation, transaction, program,
+      or process.
+    level: 4
+    lft: 67
+    rght: 68
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node65
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(4)-node65
+    order: 7
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(4)
+    title: 4. Evaluate Existing Security Measures Related to Access Controls
+    description: 'Evaluate the security features of access controls that are already
+      in place or those of any planned for implementation, as appropriate.
+
+
+      Determine whether these security features involve alignment with other existing
+      management, operational, and technical controls, such as policy standards, personnel
+      procedures, the maintenance and review of audit trails, the identification and
+      authentication of users, and physical access controls.'
+    level: 4
+    lft: 69
+    rght: 70
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 164.308(a)(5)
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(5)
+    order: 5
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308
+    title: 164.308(a)(5)
+    description: 'Security Awareness and Training:
+
+      HIPAA Standard: Implement a security awareness and training program for all
+      members of its workforce (including management).'
+    level: 3
+    lft: 72
+    rght: 95
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node68
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(5)-node68
+    order: 1
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(5)
+    title: 1. Conduct a Training Needs Assessment
+    description: 'Determine the training needs of the organization.
+
+
+      Interview and involve key personnel in assessing security training needs.
+
+
+      Use feedback and analysis of past events to help determine training needs
+
+
+      Review organizational behavior issues, past incidents, and/or breaches to determine
+      what training is missing or needs reinforcement, improvement, or periodic reminders.'
+    level: 4
+    lft: 73
+    rght: 74
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node70
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(5)-node70
+    order: 2
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(5)
+    title: 2. Develop and Approve a Training Strategy and a Plan
+    description: 'Address the specific HIPAA policies that require security awareness
+      and training in the security awareness and training program.
+
+
+      Set organizational expectations for protecting ePHI.
+
+
+      In the security awareness and training program, outline the program’s scope,
+      goals, target audiences, learning objectives, deployment methods, and evaluation
+      and measurement techniques, as well as the frequency of training'
+    level: 4
+    lft: 75
+    rght: 76
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node72
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(5)-node72
+    order: 3
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(5)
+    title: 3. Protection from Malicious Software, Login Monitoring, and Password Management
+    description: 'As reasonable and appropriate, train workforce members regarding
+      procedures for:
+
+
+      Incorporate information concerning workforce members’ roles and responsibilities
+      in implementing these implementation specifications into training and awareness
+      efforts.'
+    level: 4
+    lft: 77
+    rght: 78
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node74
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(5)-node74
+    order: 4
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(5)
+    title: Implementation Specification (Protection from Malicious Software)
+    description: 'As reasonable and appropriate, train workforce members regarding
+      procedures for:'
+    level: 4
+    lft: 79
+    rght: 80
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node76
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(5)-node76
+    order: 5
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(5)
+    title: Implementation Specification (Log-in Monitoring)
+    description: 'As reasonable and appropriate, train workforce members regarding
+      procedures for:'
+    level: 4
+    lft: 81
+    rght: 82
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node78
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(5)-node78
+    order: 6
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(5)
+    title: Implementation Specification (Password Management)
+    description: 'As reasonable and appropriate, train workforce members regarding
+      procedures for:'
+    level: 4
+    lft: 83
+    rght: 84
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node80
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(5)-node80
+    order: 7
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(5)
+    title: 4. Develop Appropriate Awareness and Training Content, Materials, and Methods
+    description: 'Select topics to be included in the training materials, and consider
+      current and relevant topics (e.g., phishing, email security) for the protection
+      of ePHI.
+
+
+      Incorporate new information from email advisories, online IT security daily
+      news websites, and periodicals, as reasonable and appropriate.
+
+
+      Consider using a variety of media and avenues according to what is appropriate
+      for the organization based on workforce size, location, level of education,
+      and other factors.
+
+
+      Training should be an ongoing, evolving process in response to environmental
+      and operational changes that affect the security of ePHI.'
+    level: 4
+    lft: 85
+    rght: 86
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node82
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(5)-node82
+    order: 8
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(5)
+    title: 5. Implement the Training
+    description: 'Schedule and conduct the training outlined in the strategy and plan.
+
+
+      Implement any reasonable technique to disseminate the security messages in an
+      organization, including newsletters, screensavers, video recordings, email messages,
+      teleconferencing sessions, staff meetings, and computer-based training.'
+    level: 4
+    lft: 87
+    rght: 88
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node84
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(5)-node84
+    order: 9
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(5)
+    title: 6. Implement Security Reminders
+    description: 'Implement periodic security updates.
+
+
+      Provide periodic security updates to staff, business associates, and contractors.
+
+
+      Consider the benefits of ongoing communication with staff (e.g., emails, newsletters)
+      on training topics to achieve HIPAA compliance and protect ePHI.'
+    level: 4
+    lft: 89
+    rght: 90
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node86
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(5)-node86
+    order: 10
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(5)
+    title: Implementation Specification (Addressable)
+    description: Implement periodic security updates.
+    level: 4
+    lft: 91
+    rght: 92
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node88
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(5)-node88
+    order: 11
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(5)
+    title: 7. Monitor and Evaluate the Training Plan
+    description: 'Keep the security awareness and training program current.
+
+
+      Solicit trainee feedback to determine whether the training and awareness are
+      successfully reaching the intended audience.
+
+
+      Conduct training whenever changes occur in the technology and practices as appropriate.
+
+
+      Monitor the training program implementation to ensure that all workforce members
+      participate.
+
+
+      Implement corrective actions when problems arise.'
+    level: 4
+    lft: 93
+    rght: 94
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 164.308(a)(6)
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(6)
+    order: 6
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308
+    title: 164.308(a)(6)
+    description: 'Security Incident Procedures:
+
+      HIPAA Standard: Implement policies and procedures to address security incidents.'
+    level: 3
+    lft: 96
+    rght: 107
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node91
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(6)-node91
+    order: 1
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(6)
+    title: 1. Determine the Goals of Incident Response
+    description: 'Gain an understanding as to what constitutes a true security incident.
+      Under the HIPAA Security Rule, a security incident is the attempted or successful
+      unauthorized access, use, disclosure, modification, or destruction of information
+      or interference with system operations in an information system (45 CFR § 164.304).
+
+
+      Ensure that the incident response program covers all parts of the organization
+      in which ePHI is created, stored, processed, or transmitted.
+
+
+      Determine how the organization will respond to a security incident.
+
+
+      Establish a reporting mechanism and a process to coordinate responses to the
+      security incident.
+
+
+      Provide direct technical assistance, advise vendors to address product-related
+      problems, and provide liaisons to legal and criminal investigative groups as
+      needed.'
+    level: 4
+    lft: 97
+    rght: 98
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node93
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(6)-node93
+    order: 2
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(6)
+    title: 2. Develop and Deploy an Incident Response Team or Other Reasonable and
+      Appropriate Response Mechanism
+    description: 'Determine whether the size, scope, mission, and other aspects of
+      the organization justify the reasonableness and appropriateness of maintaining
+      a standing incident response team.
+
+
+      Identify appropriate individuals to be part of a formal incident response team
+      if the organization has determined that implementing an incident response team
+      is reasonable and appropriate.
+
+
+      Consider assigning secondary personnel to be part of the incident response team
+      in the event that primary personnel are unavailable.'
+    level: 4
+    lft: 99
+    rght: 100
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node95
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(6)-node95
+    order: 3
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(6)
+    title: 3. Develop and Implement Policy and Procedures to Respond to and Report
+      Security Incidents
+    description: 'Identify and respond to suspected or known security incidents; mitigate,
+      to the extent practicable, harmful effects of security incidents that are known
+      to the covered entity or business associate; and document security incidents
+      and their outcomes.
+
+
+      Ensure that an organizational incident response policy is in place that addresses
+      all parts of the organization in which ePHI is created, stored, processed, or
+      transmitted.
+
+
+      Document incident response procedures that can provide a single point of reference
+      to guide the day-to-day operations of the incident response team.
+
+
+      Review incident response procedures with staff who have roles and responsibilities
+      related to incident response; solicit suggestions for improvements; and make
+      changes to reflect input if reasonable and appropriate.
+
+
+      Consider conducting tests of the incident response plan.
+
+
+      Update the procedures as required based on changing organizational needs.'
+    level: 4
+    lft: 101
+    rght: 102
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node97
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(6)-node97
+    order: 4
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(6)
+    title: Implementation Specification (Required)
+    description: Identify and respond to suspected or known security incidents; mitigate,
+      to the extent practicable, harmful effects of security incidents that are known
+      to the covered entity or business associate; and document security incidents
+      and their outcomes.
+    level: 4
+    lft: 103
+    rght: 104
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node99
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(6)-node99
+    order: 5
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(6)
+    title: 4. Incorporate Post-Incident Analysis into Updates and Revisions
+    description: 'Measure effectiveness and update security incident response procedures
+      to reflect lessons learned, and identify actions to take that will improve security
+      controls after a security incident.
+
+
+      Incidents caused by or influenced by known risks should feed back into the risk
+      assessment process for a reevaluation of impact and/or likelihood.
+
+
+      Remediation and corrective action plans that arise from incidents should serve
+      as input to the risk assessment/management process.'
+    level: 4
+    lft: 105
+    rght: 106
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 164.308(a)(7)
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(7)
+    order: 7
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308
+    title: 164.308(a)(7)
+    description: 'Contingency Plan:
+
+      HIPAA Standard: Establish (and implement as needed) policies and procedures
+      for responding to an emergency or other occurrence (for example, fire, vandalism,
+      system failure, and natural disaster) that damages systems that contain electronic
+      protected health information'
+    level: 3
+    lft: 108
+    rght: 133
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node102
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(7)-node102
+    order: 1
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(7)
+    title: 1. Develop a Contingency Planning Policy
+    description: 'Define the organization’s overall contingency objectives.
+
+
+      Establish the organizational framework, roles, and responsibilities for this
+      area.
+
+
+      Address scope, resource requirements, training, testing, plan maintenance, and
+      backup requirements.'
+    level: 4
+    lft: 109
+    rght: 110
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node104
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(7)-node104
+    order: 2
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(7)
+    title: 2. Conduct an Applications and Data Criticality Analysis
+    description: 'Assess the relative criticality of specific applications and data
+      in support of other Contingency Plan components.
+
+
+      Identify the activities and material involving ePHI that are critical to business
+      operations.
+
+
+      Identify the critical services or operations and the manual and automated processes
+      that support them involving ePHI.
+
+
+      Determine the amount of time that the organization can tolerate disruptions
+      to these operations, materials, or services (e.g., due to power outages).
+
+
+      Evaluate the current and available levels of redundancy and geographic distribution
+      of any storage service providers to identify risks to service availability and
+      determine restoration times.
+
+
+      Consider whether any vendor/service provider arrangements are critical to operations
+      and address them as appropriate to ensure availability and reliability.
+
+
+      Establish cost-effective strategies for recovering these critical services or
+      processes.'
+    level: 4
+    lft: 111
+    rght: 112
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node106
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(7)-node106
+    order: 3
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(7)
+    title: Implementation Specification (Addressable)
+    description: Assess the relative criticality of specific applications and data
+      in support of other Contingency Plan components.
+    level: 4
+    lft: 113
+    rght: 114
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node108
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(7)-node108
+    order: 4
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(7)
+    title: 3. Identify Preventive Measures
+    description: 'Identify preventive measures for each defined scenario that could
+      result in the loss of a critical service operation involving the use of ePHI.
+
+
+      Ensure that identified preventive measures are practical and feasible in terms
+      of their applicability in a given environment.'
+    level: 4
+    lft: 115
+    rght: 116
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node110
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(7)-node110
+    order: 5
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(7)
+    title: 4. Develop Recovery Strategy
+    description: 'Finalize the set of contingency procedures that should be invoked
+      for all identified impacts, including emergency mode operation. The strategy
+      must be adaptable to the existing operating environment and address allowable
+      outage times and the associated priorities identified in Key Activity 2.
+
+
+      If part of the strategy depends on external organizations for support, ensure
+      that formal agreements are in place with specific requirements stated.'
+    level: 4
+    lft: 117
+    rght: 118
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node112
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(7)-node112
+    order: 6
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(7)
+    title: 5. Data Backup Plan and Disaster Recovery Plan
+    description: 'Establish and implement procedures to create and maintain retrievable
+      exact copies of ePHI.
+
+
+      Establish (and implement as needed) procedures to restore any loss of data.'
+    level: 4
+    lft: 119
+    rght: 120
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node114
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(7)-node114
+    order: 7
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(7)
+    title: Implementation Specification (Required)
+    description: Establish and implement procedures to create and maintain retrievable
+      exact copies of ePHI.
+    level: 4
+    lft: 121
+    rght: 122
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node116
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(7)-node116
+    order: 8
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(7)
+    title: Implementation Specification (Required)
+    description: Establish (and implement as needed) procedures to restore any loss
+      of data.
+    level: 4
+    lft: 123
+    rght: 124
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node118
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(7)-node118
+    order: 9
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(7)
+    title: 6. Develop and Implement an Emergency Mode Operation Plan
+    description: 'Establish (and implement as needed) procedures to enable the continuation
+      of critical business processes to protect the security of ePHI while operating
+      in emergency mode.
+
+
+      “Emergency mode” operation involves only those critical business processes that
+      must occur to protect the security of ePHI during and immediately after a crisis
+      situation.'
+    level: 4
+    lft: 125
+    rght: 126
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node120
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(7)-node120
+    order: 10
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(7)
+    title: Implementation Specification (Required)
+    description: Establish (and implement as needed) procedures to enable the continuation
+      of critical business processes to protect the security of ePHI while operating
+      in emergency mode.
+    level: 4
+    lft: 127
+    rght: 128
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node122
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(7)-node122
+    order: 11
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(7)
+    title: 7. Testing and Revision Procedure
+    description: 'Implement procedures for the periodic testing and revision of contingency
+      plans.
+
+
+      Test the contingency plan on a predefined cycle (stated in the policy developed
+      under Key Activity 1), if reasonable and appropriate.
+
+
+      Train those with defined plan responsibilities in their roles.
+
+
+      If possible, involve external entities (e.g., vendors, alternative site or service
+      providers) in testing exercises.
+
+
+      Make key decisions regarding how the testing is to occur (e.g., tabletop exercise
+      versus staging a real operational scenario, including actual loss of capability).
+
+
+      Decide how to segment the type of testing based on the assessment of business
+      impact and the acceptability of a sustained loss of service.'
+    level: 4
+    lft: 129
+    rght: 130
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node124
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(7)-node124
+    order: 12
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(7)
+    title: Implementation Specification (Addressable)
+    description: Implement procedures for the periodic testing and revision of contingency
+      plans.
+    level: 4
+    lft: 131
+    rght: 132
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 164.308(a)(8)
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(8)
+    order: 8
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308
+    title: 164.308(a)(8)
+    description: 'Evaluation:
+
+      HIPAA Standard: Perform a periodic technical and nontechnical evaluation, based
+      initially upon the standards implemented under this rule and subsequently, in
+      response to environmental or operational changes affecting the security of electronic
+      protected health information, that establishes the extent to which a covered
+      entity’s or business associate’s security policies and procedures meet the requirements
+      of this subpart.'
+    level: 3
+    lft: 134
+    rght: 145
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node127
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(8)-node127
+    order: 1
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(8)
+    title: 1. Determine Whether Internal or External Evaluation is Most Appropriate
+    description: 'Decide whether the evaluation will be conducted with internal staff
+      resources or external consultants.
+
+
+      Engage external expertise to assist the internal evaluation team where additional
+      skills and expertise are determined to be reasonable and appropriate.
+
+
+      Use internal resources to supplement an external source of help because these
+      internal resources can provide the best institutional knowledge and history
+      of internal policies and practices.'
+    level: 4
+    lft: 135
+    rght: 136
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node129
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(8)-node129
+    order: 2
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(8)
+    title: 2. Develop Standards and Measurements for Reviewing All Standards and Implementation
+      Specifications of the Security Rule
+    description: 'Develop and document organizational policies and procedures for
+      conducting evaluation.
+
+
+      Once security controls have been implemented in response to the organization’s
+      risk assessment and management processes, periodically review these implemented
+      security measures to ensure their continued effectiveness in protecting ePHI.
+
+
+      Consider determining any specific evaluation metrics and/or measurements to
+      be captured during evaluation. Metrics and/or measurements can assist in tracking
+      progress over time.
+
+
+      Use an evaluation strategy and tool that considers all elements of the HIPAA
+      Security Rule and can be tracked, such as a questionnaire or checklist.
+
+
+      Implement tools that can provide reports on the level of compliance, integration,
+      or maturity of a particular security safeguard deployed to protect ePHI.
+
+
+      If available, consider engaging corporate, legal, or regulatory compliance staff
+      when conducting the analysis.
+
+
+      Leverage any existing reports or documentation that may already be prepared
+      by the organization addressing the compliance, integration, or maturity of a
+      particular security safeguard deployed to protect ePHI.'
+    level: 4
+    lft: 137
+    rght: 138
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node131
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(8)-node131
+    order: 3
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(8)
+    title: 3. Conduct Evaluation
+    description: 'Determine in advance what departments and/or staff will participate
+      in the evaluation.
+
+
+      Determine what constitutes an environmental or operational change that affects
+      the security of ePHI.
+
+
+      Determine when evaluations are conducted in response to an environmental or
+      operational change that affects the security of ePHI (e.g., prior to the change,
+      contemporaneous with the change, after the change).
+
+
+      Secure management support for the evaluation process to ensure participation.
+
+
+      Collect and document all needed information. Collection methods may include
+      the use of interviews, surveys, and the outputs of automated tools, such as
+      access control auditing tools, system logs, and the results of penetration testing.
+
+
+      Conduct penetration testing (where testers attempt to compromise system security
+      for the sole purpose of testing the effectiveness of security controls), if
+      reasonable and appropriate.
+
+
+      Evaluation may include reviewing organizational policies and procedures, assessing
+      the implementation of security controls, collecting evidence of security control
+      implementation, and performing physical walk- throughs.'
+    level: 4
+    lft: 139
+    rght: 140
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node133
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(8)-node133
+    order: 4
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(8)
+    title: 4. Document Results
+    description: 'Document each evaluation finding, as well as remediation options,
+      recommendations, and decisions.
+
+
+      Document known gaps between identified risks, mitigating security controls,
+      and any acceptance of risk, including justification.
+
+
+      Develop security program priorities, and establish targets for continuous improvement.
+
+
+      Utilize the results of evaluations to inform impactful security changes to protect
+      ePHI.
+
+
+      Communicate evaluation results, metrics, and/or measurements to relevant organizational
+      personnel.'
+    level: 4
+    lft: 141
+    rght: 142
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node135
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(8)-node135
+    order: 5
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(a)(8)
+    title: 5. Repeat Evaluations Periodically
+    description: 'Establish the frequency of evaluations, and consider the sensitivity
+      of the ePHI controlled by the organization as well as the organization''s size,
+      complexity, and environmental and/or operational changes (e.g., other relevant
+      laws or accreditation requirements).
+
+
+      In addition to periodic reevaluations, consider repeating evaluations when environmental
+      and operational changes that affect the security of ePHI are made to the organization
+      (e.g., if new technology is adopted or if there are newly recognized risks to
+      the security of ePHI).'
+    level: 4
+    lft: 143
+    rght: 144
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 164.308(b)(1)
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(b)(1)
+    order: 9
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308
+    title: 164.308(b)(1)
+    description: 'Business Associate Contracts and Other Arrangements:
+
+      HIPAA Standard: A covered entity may permit a business associate to create,
+      receive, maintain, or transmit electronic protected health information on the
+      covered entity’s behalf only if the covered entity obtains satisfactory assurances,
+      in accordance with § 164.314(a), that the business associate will appropriately
+      safeguard the information. A covered entity is not required to obtain such satisfactory
+      assurances from a business associate that is a subcontractor.'
+    level: 3
+    lft: 146
+    rght: 155
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node138
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(b)(1)-node138
+    order: 1
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(b)(1)
+    title: 1. Identify Entities that are Business Associates Under the HIPAA Security
+      Rule
+    description: 'Identify the individual or department who will be responsible for
+      coordinating the execution of business associate agreements or other arrangements.
+
+
+      Reevaluate the list of business associates to determine who has access to ePHI
+      in order to assess whether the list is complete and current.
+
+
+      Identify systems covered by the contract/agreement.
+
+
+      Business associates must have a BAA in place with each of their subcontractor
+      business associates. Subcontractor business associates are also directly liable
+      for their own Security Rule violations.'
+    level: 4
+    lft: 147
+    rght: 148
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node140
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(b)(1)-node140
+    order: 2
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(b)(1)
+    title: 2. Establish a Process for Measuring Contract Performance and Terminating
+      the Contract if Security Requirements Are Not Being Met
+    description: 'Maintain clear lines of communication between covered entities and
+      business associates regarding the protection of ePHI as per the BAA or contract.
+
+
+      Establish criteria for measuring contract performance.'
+    level: 4
+    lft: 149
+    rght: 150
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node142
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(b)(1)-node142
+    order: 3
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(b)(1)
+    title: 3. Written Contract or Other Arrangement
+    description: 'Document the satisfactory assurances required by this standard through
+      a written contract or other arrangement with the business associate that meets
+      the applicable requirements of §164.314(a). Readers may find useful resources
+      in Appendix F, including OCR BAA guidance and/or templates that include applicable
+      language.
+
+
+      Execute new or update existing agreements or arrangements as appropriate.
+
+
+      Identify roles and responsibilities.
+
+
+      Include security requirements in business associate contracts and agreements
+      to address the confidentiality, integrity, and availability of ePHI.
+
+
+      Specify any training requirements associated with the contract/agreement or
+      arrangement, if reasonable and appropriate.'
+    level: 4
+    lft: 151
+    rght: 152
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node144
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(b)(1)-node144
+    order: 4
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.308-164.308(b)(1)
+    title: Implementation Specification (Required)
+    description: Document the satisfactory assurances required by this standard through
+      a written contract or other arrangement with the business associate that meets
+      the applicable requirements of §164.314(a). Readers may find useful resources
+      in Appendix F, including OCR BAA guidance and/or templates that include applicable
+      language.
+    level: 4
+    lft: 153
+    rght: 154
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '164.310'
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310
+    order: 2
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2
+    title: '164.310'
+    description: 'Physical Safeguards:
+
+      Defined as the “physical measures, policies, and procedures to protect a covered
+      entity’s electronic information systems and related buildings and equipment,
+      from natural and environmental hazards, and unauthorized intrusion.”'
+    level: 2
+    lft: 157
+    rght: 214
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 164.310(a)
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(a)
+    order: 1
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310
+    title: 164.310(a)
+    description: 'Facility Access Controls:
+
+      HIPAA Standard: Implement policies and procedures to limit physical access to
+      its electronic information systems and the facility or facilities in which they
+      are housed, while ensuring that properly authorized access is allowed.'
+    level: 3
+    lft: 158
+    rght: 179
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node148
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(a)-node148
+    order: 1
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(a)
+    title: 1. Conduct an Analysis of Existing Physical Security Vulnerabilities
+    description: 'Inventory facilities and identify shortfalls and/or vulnerabilities
+      in current physical security capabilities.
+
+
+      Assign degrees of significance to each vulnerability identified and ensure that
+      proper access is allowed.
+
+
+      Determine which types of facilities require access controls to safeguard ePHI,
+      such as:'
+    level: 4
+    lft: 159
+    rght: 160
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node150
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(a)-node150
+    order: 2
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(a)
+    title: 2. Identify Corrective Measures
+    description: 'Identify and assign responsibility for the measures and activities
+      necessary to correct deficiencies, and ensure that proper physical access is
+      allowed.
+
+
+      Develop and deploy policies and procedures to ensure that repairs, upgrades,
+      and/or modifications are made to the appropriate physical areas of the facility
+      while ensuring that proper access is allowed.'
+    level: 4
+    lft: 161
+    rght: 162
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node152
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(a)-node152
+    order: 3
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(a)
+    title: 3. Develop a Facility Security Plan
+    description: 'Implement policies and procedures to safeguard the facility and
+      the equipment therein from unauthorized physical access, tampering, and theft.
+
+
+      Implement appropriate measures to provide physical security protection for ePHI
+      in a regulated entity’s possession.
+
+
+      Include documentation of the facility inventory, physical maintenance records,
+      and a history of changes, upgrades, and other modifications.
+
+
+      Identify points of access to the facility and existing security controls.'
+    level: 4
+    lft: 163
+    rght: 164
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node154
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(a)-node154
+    order: 4
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(a)
+    title: Implementation Specification (Addressable)
+    description: Implement policies and procedures to safeguard the facility and the
+      equipment therein from unauthorized physical access, tampering, and theft.
+    level: 4
+    lft: 165
+    rght: 166
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node156
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(a)-node156
+    order: 5
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(a)
+    title: 4. Develop Access Control and Validation Procedures
+    description: 'Implement procedures to control and validate a person''s access
+      to facilities based on their role or function, including visitor control and
+      control of access to software programs for testing and revision.
+
+
+      Implement procedures to provide facility access to authorized personnel and
+      visitors and exclude unauthorized persons.'
+    level: 4
+    lft: 167
+    rght: 168
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node158
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(a)-node158
+    order: 6
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(a)
+    title: Implementation Specification (Addressable)
+    description: Implement procedures to control and validate a person's access to
+      facilities based on their role or function, including visitor control and control
+      of access to software programs for testing and revision.
+    level: 4
+    lft: 169
+    rght: 170
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node160
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(a)-node160
+    order: 7
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(a)
+    title: 5. Establish Contingency Operations Procedures
+    description: Establish (and implement as needed) procedures that allow facility
+      access in support of the restoration of lost data under the Disaster Recovery
+      Plan and Emergency Mode Operations Plan in the event of an emergency.
+    level: 4
+    lft: 171
+    rght: 172
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node162
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(a)-node162
+    order: 8
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(a)
+    title: Implementation Specification (Addressable)
+    description: Establish (and implement as needed) procedures that allow facility
+      access in support of the restoration of lost data under the Disaster Recovery
+      Plan and Emergency Mode Operations Plan in the event of an emergency.
+    level: 4
+    lft: 173
+    rght: 174
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node164
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(a)-node164
+    order: 9
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(a)
+    title: 6. Maintain Maintenance Records
+    description: Implement policies and procedures to document repairs and modifications
+      to the physical components of a facility that are related to security (e.g.,
+      hardware, walls, doors, and locks).
+    level: 4
+    lft: 175
+    rght: 176
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node166
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(a)-node166
+    order: 10
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(a)
+    title: Implementation Specification (Addressable)
+    description: Implement policies and procedures to document repairs and modifications
+      to the physical components of a facility that are related to security (e.g.,
+      hardware, walls, doors, and locks).
+    level: 4
+    lft: 177
+    rght: 178
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 164.310(b)
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(b)
+    order: 2
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310
+    title: 164.310(b)
+    description: 'Workstation Use:
+
+      HIPAA Standard: Implement policies and procedures that specify the proper functions
+      to be performed, the manner in which those functions are to be performed, and
+      the physical attributes of the surroundings of a specific workstation or class
+      of workstation that can access electronic protected health information.'
+    level: 3
+    lft: 180
+    rght: 187
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node169
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(b)-node169
+    order: 1
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(b)
+    title: 1. Identify Workstation and Device Types and Functions or Uses
+    description: 'Inventory workstations and devices that create, store, process or
+      transmit ePHI. Be sure to consider the multitude of computing devices (e.g.,
+      medical equipment, medical IoT devices, tablets, smart phones, etc.).
+
+
+      Develop policies and procedures for each type of device and identify and accommodate
+      their unique issues.
+
+
+      Classify devices based on the capabilities, connections, and allowable activities
+      for each device used.
+
+
+      Determine the proper function and manner by which specific workstations or classes
+      of workstations are permitted to access ePHI (e.g., applications permitting
+      access to ePHI that are allowed on workstations used by a hospital’s customer
+      service call center or its radiology department).'
+    level: 4
+    lft: 181
+    rght: 182
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node171
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(b)-node171
+    order: 2
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(b)
+    title: 2. Identify the Expected Performance of Each Type of Workstation and Device
+    description: Develop and document policies and procedures related to the proper
+      use and performance of devices that create, store, process, or transmit ePHI.
+    level: 4
+    lft: 183
+    rght: 184
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node173
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(b)-node173
+    order: 3
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(b)
+    title: 3. Analyze Physical Surroundings for Physical Attributes
+    description: 'Ensure that any risks associated with a device’s surroundings are
+      known and analyzed for possible negative impacts.
+
+
+      Develop policies and procedures that will prevent or preclude the unauthorized
+      access of unattended devices, limit the ability of unauthorized persons to view
+      sensitive information, and dispose of sensitive information as needed.'
+    level: 4
+    lft: 185
+    rght: 186
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 164.310(c)
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(c)
+    order: 3
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310
+    title: 164.310(c)
+    description: 'Workstation Security:
+
+      HIPAA Standard: Implement physical safeguards for all workstations that access
+      electronic protected health information, to restrict access to authorized users.'
+    level: 3
+    lft: 188
+    rght: 195
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node176
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(c)-node176
+    order: 1
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(c)
+    title: 1. Identify All Methods of Physical Access to Workstations and Devices
+    description: 'Document the different ways that users access workstations and other
+      devices that create, store, process, or transmit ePHI. Be sure to consider the
+      multitude of computing devices (e.g., medical equipment, medical IoT devices,
+      tablets, smart phones, etc.).
+
+
+      Consider any mobile devices that leave the physical facility as well as remote
+      workers who access devices that create, store, process, or transmit ePHI.'
+    level: 4
+    lft: 189
+    rght: 190
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node178
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(c)-node178
+    order: 2
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(c)
+    title: 2. Analyze the Risks Associated with Each Type of Access
+    description: Determine which type of access identified in Key Activity 1 poses
+      the greatest threat to the security of ePHI.
+    level: 4
+    lft: 191
+    rght: 192
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node180
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(c)-node180
+    order: 3
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(c)
+    title: 3. Identify and Implement Physical Safeguards for Workstations and Devices
+    description: 'Implement physical safeguards and other security measures to minimize
+      the possibility of inappropriate access to ePHI through computing devices.
+
+
+      If there are impediments to physically securing devices and/or the facilities
+      where devices are located, additional safeguards should be considered, such
+      as:'
+    level: 4
+    lft: 193
+    rght: 194
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 164.310(d)
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(d)
+    order: 4
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310
+    title: 164.310(d)
+    description: 'Device and Media Controls:
+
+      HIPAA Standard: Implement policies and procedures that govern the receipt and
+      removal of hardware and electronic media that contain electronic protected health
+      information into and out of a facility, and the movement of these items within
+      the facility.'
+    level: 3
+    lft: 196
+    rght: 213
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node183
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(d)-node183
+    order: 1
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(d)
+    title: 1. Implement Methods for the Final Disposal of ePHI
+    description: 'Implement policies and procedures to address the final disposition
+      of ePHI and/or the hardware or electronic media on which it is stored.
+
+
+      Determine and document the appropriate methods to dispose of hardware, software,
+      and the data itself.
+
+
+      Ensure that ePHI is properly destroyed and cannot be recreated.'
+    level: 4
+    lft: 197
+    rght: 198
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node185
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(d)-node185
+    order: 2
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(d)
+    title: Implementation Specification (Required)
+    description: Implement policies and procedures to address the final disposition
+      of ePHI and/or the hardware or electronic media on which it is stored.
+    level: 4
+    lft: 199
+    rght: 200
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node187
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(d)-node187
+    order: 3
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(d)
+    title: 2. Develop and Implement Procedures for the Reuse of Electronic Media
+    description: 'Implement procedures for the removal of ePHI from electronic media
+      before the media become available for reuse.
+
+
+      Ensure that ePHI previously stored on any electronic media cannot be accessed
+      and reused.
+
+
+      Identify removable media and their uses.
+
+
+      Ensure that ePHI is removed from reusable media before they are used to record
+      new information.'
+    level: 4
+    lft: 201
+    rght: 202
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node189
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(d)-node189
+    order: 4
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(d)
+    title: Implementation Specification (Required)
+    description: Implement procedures for the removal of ePHI from electronic media
+      before the media become available for reuse.
+    level: 4
+    lft: 203
+    rght: 204
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node191
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(d)-node191
+    order: 5
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(d)
+    title: 3. Maintain Accountability for Hardware and Electronic Media
+    description: 'Maintain a record of the movements of hardware and electronic media
+      and any person responsible for them.
+
+
+      Ensure that ePHI is not inadvertently released or shared with any unauthorized
+      party.
+
+
+      Ensure that an individual is responsible for and records the receipt and removal
+      of hardware and software with ePHI.'
+    level: 4
+    lft: 205
+    rght: 206
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node193
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(d)-node193
+    order: 6
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(d)
+    title: Implementation Specification (Addressable)
+    description: Maintain a record of the movements of hardware and electronic media
+      and any person responsible for them.
+    level: 4
+    lft: 207
+    rght: 208
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node195
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(d)-node195
+    order: 7
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(d)
+    title: 4. Develop Data Backup and Storage Procedures
+    description: 'Create a retrievable exact copy of ePHI, when needed, before movement
+      of equipment.
+
+
+      Ensure that an exact retrievable copy of the data is retained and protected
+      to maintain the integrity of ePHI during equipment relocation.'
+    level: 4
+    lft: 209
+    rght: 210
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node197
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(d)-node197
+    order: 8
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.310-164.310(d)
+    title: Implementation Specification (Addressable)
+    description: Create a retrievable exact copy of ePHI, when needed, before movement
+      of equipment.
+    level: 4
+    lft: 211
+    rght: 212
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '164.312'
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312
+    order: 3
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2
+    title: '164.312'
+    description: 'Technical Safeguards:
+
+      Defined as the “the technology and the policy and procedures for its use that
+      protect electronic protected health information and control access to it.”'
+    level: 2
+    lft: 215
+    rght: 294
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 164.312(a)
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(a)
+    order: 1
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312
+    title: 164.312(a)
+    description: 'Access Control:
+
+      HIPAA Standard: Implement technical policies and procedures for electronic information
+      systems that maintain electronic protected health information to allow access
+      only to those persons or software programs that have been granted access rights
+      as specified in § 164.308(a)(4).'
+    level: 3
+    lft: 216
+    rght: 243
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node201
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(a)-node201
+    order: 1
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(a)
+    title: 1. Analyze Workloads and Operations to Identify the Access Needs of All
+      Users
+    description: 'Identify an approach for access control.
+
+
+      Consider all applications and systems containing ePHI that should only be available
+      to authorized users, processes, and services.
+
+
+      Integrate these activities into the access granting and management process.'
+    level: 4
+    lft: 217
+    rght: 218
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node203
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(a)-node203
+    order: 2
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(a)
+    title: 2. Identify Technical Access Control Capabilities
+    description: 'Determine the access control capabilities of all systems with ePHI.
+
+
+      Determine whether network infrastructure can limit access to systems with ePHI
+      (e.g., network segmentation).
+
+
+      Implement technical access controls to limit access to ePHI to only that which
+      has been granted in accordance with the regulated entity’s information access
+      management policies and procedures (see 45 CFR 164.308(a)(4)).'
+    level: 4
+    lft: 219
+    rght: 220
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node205
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(a)-node205
+    order: 3
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(a)
+    title: 3. Ensure that All System Users Have Been Assigned a Unique Identifier
+    description: 'Assign a unique name and/or number for identifying and tracking
+      user identity.
+
+
+      Ensure that system activity can be traced to a specific user.
+
+
+      Ensure that the necessary data is available in the system logs to support audit
+      and other related business functions.'
+    level: 4
+    lft: 221
+    rght: 222
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node207
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(a)-node207
+    order: 4
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(a)
+    title: Implementation Specification (Required)
+    description: Assign a unique name and/or number for identifying and tracking user
+      identity.
+    level: 4
+    lft: 223
+    rght: 224
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node209
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(a)-node209
+    order: 5
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(a)
+    title: 4. Develop Access Control Policy  and Procedures
+    description: 'Establish a formal policy for access control that will guide the
+      development of procedures.
+
+
+      Specify requirements for access control that are both feasible and cost-effective.'
+    level: 4
+    lft: 225
+    rght: 226
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node211
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(a)-node211
+    order: 6
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(a)
+    title: 5. Implement Access Control Procedures Using Selected Hardware and Software
+    description: Implement the policy and procedures using existing or additional
+      hardware or software solutions.
+    level: 4
+    lft: 227
+    rght: 228
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node213
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(a)-node213
+    order: 7
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(a)
+    title: 6. Review and Update Access for Users and Processes
+    description: 'Enforce the policy and procedures as a matter of ongoing operations.
+
+
+      Determine whether any changes are needed for access control mechanisms.
+
+
+      Ensure that the modification of technical controls that affect a user’s access
+      to ePHI continue to limit access to ePHI to that which has been granted in accordance
+      with the regulated entity’s information access management policies and procedures
+      (see 45 CFR 164.308(a)(4)).
+
+
+      Establish procedures for updating access when users require the following:'
+    level: 4
+    lft: 229
+    rght: 230
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node215
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(a)-node215
+    order: 8
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(a)
+    title: 7. Establish an Emergency Access Procedure
+    description: 'Establish (and implement as needed) procedures for obtaining necessary
+      electronic protected health information during an emergency.
+
+
+      Identify a method for supporting continuity of operations should the normal
+      access procedures be disabled or unavailable due to system problems.'
+    level: 4
+    lft: 231
+    rght: 232
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node217
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(a)-node217
+    order: 9
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(a)
+    title: Implementation Specification (Required)
+    description: Establish (and implement as needed) procedures for obtaining necessary
+      electronic protected health information during an emergency.
+    level: 4
+    lft: 233
+    rght: 234
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node219
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(a)-node219
+    order: 10
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(a)
+    title: 8. Automatic Logoff and Encryption and Decryption
+    description: 'Consider whether the addressable implementation specifications of
+      this standard are reasonable and appropriate:'
+    level: 4
+    lft: 235
+    rght: 236
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node221
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(a)-node221
+    order: 11
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(a)
+    title: Implementation Specification (Automatic Logoff)
+    description: 'Consider whether the addressable implementation specifications of
+      this standard are reasonable and appropriate:'
+    level: 4
+    lft: 237
+    rght: 238
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node223
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(a)-node223
+    order: 12
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(a)
+    title: Implementation Specification (Encryption and Decryption)
+    description: 'Consider whether the addressable implementation specifications of
+      this standard are reasonable and appropriate:'
+    level: 4
+    lft: 239
+    rght: 240
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node225
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(a)-node225
+    order: 13
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(a)
+    title: 9. Terminate Access if it is No Longer Required
+    description: 'Ensure that access to ePHI is terminated if the access is no longer
+      authorized.
+
+
+      Consider implementing a user recertification process to ensure that least privilege
+      is enforced.'
+    level: 4
+    lft: 241
+    rght: 242
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 164.312(b)
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(b)
+    order: 2
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312
+    title: 164.312(b)
+    description: 'Audit Controls:
+
+      HIPAA Standard: Implement hardware, software, and/or procedural mechanisms that
+      record and examine activity in information systems that contain or use electronic
+      protected health information.'
+    level: 3
+    lft: 244
+    rght: 255
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node228
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(b)-node228
+    order: 1
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(b)
+    title: 1. Determine the Activities that Will Be Tracked or Audited
+    description: 'Determine the appropriate scope of audit controls that will be necessary
+      in information systems that contain or use ePHI based on the regulated entity’s
+      risk assessment and other organizational factors.
+
+
+      Determine what activities need to be captured using the results of the risk
+      assessment and risk management processes.'
+    level: 4
+    lft: 245
+    rght: 246
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node230
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(b)-node230
+    order: 2
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(b)
+    title: 2. Select the Tools that Will Be Deployed for Auditing and System Activity
+      Reviews
+    description: Evaluate existing system capabilities and determine whether any changes
+      or upgrades are necessary.
+    level: 4
+    lft: 247
+    rght: 248
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node232
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(b)-node232
+    order: 3
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(b)
+    title: 3. Develop and Deploy the Information System Activity Review/Audit Policy
+    description: Document and communicate to the workforce the organization’s decisions
+      on audits and reviews.
+    level: 4
+    lft: 249
+    rght: 250
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node234
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(b)-node234
+    order: 4
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(b)
+    title: 4. Develop Appropriate Standard Operating Procedures
+    description: 'Determine the types of audit trail data and monitoring procedures
+      that will be needed to derive exception reports.
+
+
+      Determine the frequency of audit log reviews based on the risk assessment and
+      risk management processes.'
+    level: 4
+    lft: 251
+    rght: 252
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node236
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(b)-node236
+    order: 5
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(b)
+    title: 5. Implement the Audit/System Activity Review Process
+    description: 'Activate the necessary audit system.
+
+      Begin logging and auditing procedures.'
+    level: 4
+    lft: 253
+    rght: 254
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 164.312(c)
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(c)
+    order: 3
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312
+    title: 164.312(c)
+    description: 'Integrity:
+
+      HIPAA Standard: Implement policies and procedures to protect electronic protected
+      health information from improper alteration or destruction.'
+    level: 3
+    lft: 256
+    rght: 271
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node239
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(c)-node239
+    order: 1
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(c)
+    title: 1. Identify All Users Who Have Been Authorized to Access ePHI
+    description: 'Identify all approved users with the ability to alter or destroy
+      ePHI, if reasonable and appropriate.
+
+
+      Address this Key Activity in conjunction with the identification of unauthorized
+      sources in Key Activity 2.'
+    level: 4
+    lft: 257
+    rght: 258
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node241
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(c)-node241
+    order: 2
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(c)
+    title: 2. Identify Any Possible Unauthorized Sources that May Be Able to Intercept
+      the Information and Modify It
+    description: 'Identify scenarios that may result in modification to the ePHI by
+      unauthorized sources (e.g., hackers, ransomware, insider threats, business competitors,
+      user errors).
+
+
+      Conduct this activity as part of a risk analysis.
+
+
+      Consider how the organization will detect unauthorized modification to ePHI'
+    level: 4
+    lft: 259
+    rght: 260
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node243
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(c)-node243
+    order: 3
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(c)
+    title: 3. Develop the Integrity Policy and Requirements
+    description: Establish a formal written set of integrity requirements based on
+      the results of the analysis completed in Key Activities 1 and 2.
+    level: 4
+    lft: 261
+    rght: 262
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node245
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(c)-node245
+    order: 4
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(c)
+    title: 4. Implement Procedures to Address These Requirements
+    description: 'Identify and implement methods that will be used to protect ePHI
+      from unauthorized modification.
+
+
+      Identify and implement tools and techniques to be developed or procured that
+      support the assurance of integrity.'
+    level: 4
+    lft: 263
+    rght: 264
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node247
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(c)-node247
+    order: 5
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(c)
+    title: 5. Implement a Mechanism to Authenticate ePHI
+    description: 'Implement electronic mechanisms to corroborate that ePHI has not
+      been altered or destroyed in an unauthorized manner.
+
+
+      Consider possible mechanisms for integrity verification, such as:'
+    level: 4
+    lft: 265
+    rght: 266
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node249
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(c)-node249
+    order: 6
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(c)
+    title: Implementation Specification (Addressable)
+    description: Implement electronic mechanisms to corroborate that ePHI has not
+      been altered or destroyed in an unauthorized manner.
+    level: 4
+    lft: 267
+    rght: 268
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node251
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(c)-node251
+    order: 7
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(c)
+    title: 6. Establish a Monitoring Process to Assess How the Implemented Process
+      is Working
+    description: 'Review existing processes to determine whether objectives are being
+      addressed.
+
+
+      Continually reassess integrity processes as technology and operational environments
+      change to determine whether they need to be revised.'
+    level: 4
+    lft: 269
+    rght: 270
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 164.312(d)
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(d)
+    order: 4
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312
+    title: 164.312(d)
+    description: 'Person or Entity Authentication:
+
+      HIPAA Standard: Implement procedures to verify that a person or entity seeking
+      access to electronic protected health information is the one claimed.'
+    level: 3
+    lft: 272
+    rght: 279
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node254
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(d)-node254
+    order: 1
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(d)
+    title: 1. Determine Authentication Applicability to Current Systems/Applications
+    description: 'Identify the methods available for authentication. Under the HIPAA
+      Security Rule, authentication is the corroboration that a person is the one
+      claimed (45 CFR § 164.304).
+
+
+      Identify points of electronic access that require or should require authentication.
+      Ensure that the regulated entity’s risk analysis properly assesses risks for
+      such access points (e.g., risks of unauthorized access from within the enterprise
+      could be different than those of remote unauthorized access).
+
+
+      Authentication requires establishing the validity of a transmission source and/or
+      verifying an individual’s claim that they have been authorized for specific
+      access privileges to information and information systems.'
+    level: 4
+    lft: 273
+    rght: 274
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node256
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(d)-node256
+    order: 2
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(d)
+    title: 2. Evaluate Available Authentication Options
+    description: 'Weigh the relative advantages and disadvantages of commonly used
+      authentication approaches.
+
+
+      There are three commonly used authentication approaches available:
+
+
+      MFA utilizes two or more authentication approaches to enforce stronger authentication.
+
+
+      Consider implementing MFA solutions when the risk to ePHI is sufficiently high.'
+    level: 4
+    lft: 275
+    rght: 276
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node258
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(d)-node258
+    order: 3
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(d)
+    title: 3. Select and Implement   Authentication Options
+    description: 'Consider the results of the analysis conducted under Key Activity
+      2, and select appropriate authentication methods based on the results of the
+      risk assessment and risk management processes.
+
+
+      Implement the methods selected in organizational operations and activities.'
+    level: 4
+    lft: 277
+    rght: 278
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 164.312(e)(1)
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(e)(1)
+    order: 5
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312
+    title: 164.312(e)(1)
+    description: 'Transmission Security:
+
+      HIPAA Standard: Implement technical security measures to guard against unauthorized
+      access to electronic protected health information that is being transmitted
+      over an electronic communications network.'
+    level: 3
+    lft: 280
+    rght: 293
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node261
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(e)(1)-node261
+    order: 1
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(e)(1)
+    title: 1. Identify Any Possible Unauthorized Sources that May Be Able to Intercept
+      and/or Modify the Information
+    description: 'Identify all pathways by which ePHI will be transmitted into, within,
+      and outside of the organization.
+
+
+      Identify scenarios (e.g., telehealth, claims processing) that may result in
+      access to or modification of the ePHI by unauthorized sources during transmission
+      (e.g., hackers, disgruntled workforce members, business competitors).
+
+
+      Identify scenarios and pathways that may put ePHI at a high level of risk.'
+    level: 4
+    lft: 281
+    rght: 282
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node263
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(e)(1)-node263
+    order: 2
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(e)(1)
+    title: 2. Develop and Implement Transmission Security Policy and Procedures
+    description: 'Establish a formal written set of requirements for transmitting
+      ePHI.
+
+
+      Identify methods of transmission that will be used to safeguard ePHI.
+
+
+      Identify tools and techniques that will be used to support the transmission
+      security policy.
+
+
+      Implement procedures for transmitting ePHI using hardware and/or software, if
+      needed.'
+    level: 4
+    lft: 283
+    rght: 284
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node265
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(e)(1)-node265
+    order: 3
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(e)(1)
+    title: 3. Implement Integrity Controls
+    description: Implement security measures to ensure that electronically transmitted
+      ePHI is not improperly modified without detection until disposed of.
+    level: 4
+    lft: 285
+    rght: 286
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node267
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(e)(1)-node267
+    order: 4
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(e)(1)
+    title: Implementation Specification (Addressable)
+    description: Implement security measures to ensure that electronically transmitted
+      ePHI is not improperly modified without detection until disposed of.
+    level: 4
+    lft: 287
+    rght: 288
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node269
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(e)(1)-node269
+    order: 5
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(e)(1)
+    title: 4. Implement Encryption
+    description: Implement a mechanism to encrypt ePHI whenever appropriate.
+    level: 4
+    lft: 289
+    rght: 290
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node271
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(e)(1)-node271
+    order: 6
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.312-164.312(e)(1)
+    title: Implementation Specification (Addressable)
+    description: Implement a mechanism to encrypt ePHI whenever appropriate.
+    level: 4
+    lft: 291
+    rght: 292
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '164.314'
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314
+    order: 4
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2
+    title: '164.314'
+    description: 'Organizational Requirements:
+
+      Includes standards for business associate contracts and other arrangements between
+      a covered entity and a business associate and between a business associate and
+      a subcontractor, as well as requirements for group health plans.'
+    level: 2
+    lft: 295
+    rght: 336
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 164.314(a)
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314-164.314(a)
+    order: 1
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314
+    title: 164.314(a)
+    description: 'Business Associate Contracts or Other Arrangements:
+
+      HIPAA Standard: (i) The contract or other arrangement between the covered entity
+      and its business associate required by § 164.308(b)(3) must meet the requirements
+      of paragraph (a)(2)(i), (a)(2)(ii), or (a)(2)(iii) of this section, as applicable.
+      (ii) A covered entity is in compliance with paragraph (a)(1) of this section
+      if it has another arrangement in place that meets the requirements of § 164.504(e)(3).
+      (iii) The requirements of paragraphs (a)(2)(i) and (a)(2)(ii) of this section
+      apply to the contract or other arrangement between a business associate and
+      a subcontractor required by § 164.308(b)(4) in the same manner as such requirements
+      apply to contracts or other arrangements between a covered entity and business
+      associate.'
+    level: 3
+    lft: 296
+    rght: 317
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node275
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314-164.314(a)-node275
+    order: 1
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314-164.314(a)
+    title: 1. Contract Must Provide that Business Associates Will Comply with the
+      Applicable Requirements of the Security Rule
+    description: 'Contracts between covered entities and business associates must
+      provide that business associates will implement administrative, physical, and
+      technical safeguards that reasonably and appropriately protect the confidentiality,
+      integrity, and availability of the ePHI that the business associate creates,
+      receives, maintains, or transmits on behalf of the covered entity.
+
+
+      Readers may find useful resources in Appendix F, including OCR BAA guidance
+      and templates that include applicable language.'
+    level: 4
+    lft: 297
+    rght: 298
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node277
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314-164.314(a)-node277
+    order: 2
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314-164.314(a)
+    title: Implementation Specification (Required)
+    description: Contracts between covered entities and business associates must provide
+      that business associates will implement administrative, physical, and technical
+      safeguards that reasonably and appropriately protect the confidentiality, integrity,
+      and availability of the ePHI that the business associate creates, receives,
+      maintains, or transmits on behalf of the covered entity.
+    level: 4
+    lft: 299
+    rght: 300
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node279
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314-164.314(a)-node279
+    order: 3
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314-164.314(a)
+    title: 2. Contract Must Provide that the Business Associates Enter into Contracts
+      with Subcontractors to Ensure the Protection of ePHI
+    description: In accordance with § 164.308(b)(2), ensure that any subcontractors
+      that create, receive, maintain, or transmit ePHI on behalf of the business associate
+      agree to comply with the applicable requirements of this subpart by entering
+      into a contract or other arrangement that complies with this section.
+    level: 4
+    lft: 301
+    rght: 302
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node281
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314-164.314(a)-node281
+    order: 4
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314-164.314(a)
+    title: Implementation Specification (Required)
+    description: In accordance with § 164.308(b)(2), ensure that any subcontractors
+      that create, receive, maintain, or transmit ePHI on behalf of the business associate
+      agree to comply with the applicable requirements of this subpart by entering
+      into a contract or other arrangement that complies with this section.
+    level: 4
+    lft: 303
+    rght: 304
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node283
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314-164.314(a)-node283
+    order: 5
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314-164.314(a)
+    title: 3. Contract Must Provide that Business Associates will Report Security
+      Incidents
+    description: 'Report to the covered entity any security incident of which it becomes
+      aware, including breaches of unsecured PHI as required by § 164.410.
+
+
+      Maintain clear lines of communication between covered entities and business
+      associates regarding the protection of ePHI as per the BAA or contract.
+
+
+      Establish a reporting mechanism and a process for the business associate to
+      use in the event of a security incident or breach.'
+    level: 4
+    lft: 305
+    rght: 306
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node285
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314-164.314(a)-node285
+    order: 6
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314-164.314(a)
+    title: Implementation Specification (Required)
+    description: Report to the covered entity any security incident of which it becomes
+      aware, including breaches of unsecured PHI as required by § 164.410.
+    level: 4
+    lft: 307
+    rght: 308
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node287
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314-164.314(a)-node287
+    order: 7
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314-164.314(a)
+    title: 4. Other Arrangements
+    description: The covered entity complies with paragraph (a)(1) of this section
+      if it has another arrangement in place that meets the requirements of § 164.504(e)(3).
+    level: 4
+    lft: 309
+    rght: 310
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node289
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314-164.314(a)-node289
+    order: 8
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314-164.314(a)
+    title: Implementation Specification (Required)
+    description: The covered entity complies with paragraph (a)(1) of this section
+      if it has another arrangement in place that meets the requirements of § 164.504(e)(3).
+    level: 4
+    lft: 311
+    rght: 312
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node291
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314-164.314(a)-node291
+    order: 9
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314-164.314(a)
+    title: 5. Business Associate Contracts with Subcontractors
+    description: The requirements of paragraphs (a)(2)(i) and (a)(2)(ii) of this section
+      apply to the contract or other arrangement between a business associate and
+      a subcontractor in the same manner as such requirements apply to contracts or
+      other arrangements between a covered entity and business associate.
+    level: 4
+    lft: 313
+    rght: 314
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node293
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314-164.314(a)-node293
+    order: 10
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314-164.314(a)
+    title: Implementation Specification (Required)
+    description: The requirements of paragraphs (a)(2)(i) and (a)(2)(ii) of this section
+      apply to the contract or other arrangement between a business associate and
+      a subcontractor in the same manner as such requirements apply to contracts or
+      other arrangements between a covered entity and business associate.
+    level: 4
+    lft: 315
+    rght: 316
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 164.314(b)
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314-164.314(b)
+    order: 2
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314
+    title: 164.314(b)
+    description: 'Requirements for Group Health Plans:
+
+      HIPAA Standard: Except when the only electronic protected health information
+      disclosed to a plan sponsor is disclosed pursuant to § 164.504(f)(1)(ii) or
+      (iii), or as authorized under § 164.508, a group health plan must ensure that
+      its plan documents provide that the plan sponsor will reasonably and appropriately
+      safeguard electronic protected health information created, received, maintained,
+      or transmitted to or by the plan sponsor on behalf of the group health plan.'
+    level: 3
+    lft: 318
+    rght: 335
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node296
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314-164.314(b)-node296
+    order: 1
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314-164.314(b)
+    title: 1. Amend Plan Documents of the Group Health Plan to Address the Plan Sponsor’s
+      Security of ePHI
+    description: Amend the plan documents to incorporate provisions to require the
+      plan sponsor to implement administrative, technical, and physical safeguards
+      that will reasonably and appropriately protect the confidentiality, integrity,
+      and availability of ePHI that it creates, receives, maintains, or transmits
+      on behalf of the group health plan.
+    level: 4
+    lft: 319
+    rght: 320
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node298
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314-164.314(b)-node298
+    order: 2
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314-164.314(b)
+    title: Implementation Specification (Required)
+    description: Amend the plan documents to incorporate provisions to require the
+      plan sponsor to implement administrative, technical, and physical safeguards
+      that will reasonably and appropriately protect the confidentiality, integrity,
+      and availability of ePHI that it creates, receives, maintains, or transmits
+      on behalf of the group health plan.
+    level: 4
+    lft: 321
+    rght: 322
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node300
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314-164.314(b)-node300
+    order: 3
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314-164.314(b)
+    title: 2. Amend Plan Documents of the Group Health Plan to Address Adequate Separation
+    description: Amend the plan documents to incorporate provisions to require the
+      plan sponsor to ensure that the adequate separation between the group health
+      plan and plan sponsor required by §164.504(f)(2)(iii) is supported by reasonable
+      and appropriate security measures.
+    level: 4
+    lft: 323
+    rght: 324
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node302
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314-164.314(b)-node302
+    order: 4
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314-164.314(b)
+    title: Implementation Specification (Required)
+    description: Amend the plan documents to incorporate provisions to require the
+      plan sponsor to ensure that the adequate separation between the group health
+      plan and plan sponsor required by §164.504(f)(2)(iii) is supported by reasonable
+      and appropriate security measures.
+    level: 4
+    lft: 325
+    rght: 326
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node304
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314-164.314(b)-node304
+    order: 5
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314-164.314(b)
+    title: 3. Amend Plan Documents of the Group Health Plan to Address the Security
+      of ePHI Supplied to the Plan Sponsors’ Agents and Subcontractors
+    description: Amend plan documents to incorporate provisions to require the plan
+      sponsor to report any security incident of which it becomes aware to the group
+      health plan.
+    level: 4
+    lft: 327
+    rght: 328
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node306
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314-164.314(b)-node306
+    order: 6
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314-164.314(b)
+    title: Implementation Specification (Required)
+    description: Amend plan documents to incorporate provisions to require the plan
+      sponsor to ensure that any agent to whom it provides ePHI agrees to implement
+      reasonable and appropriate security measures to protect the ePHI.
+    level: 4
+    lft: 329
+    rght: 330
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node308
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314-164.314(b)-node308
+    order: 7
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314-164.314(b)
+    title: 4. Amend Plan Documents of Group Health Plans to Address the Reporting
+      of Security Incidents
+    description: 'Amend plan documents to incorporate provisions to require the plan
+      sponsor to report any security incident of which it becomes aware to the group
+      health plan.
+
+
+      Establish a specific policy for security incident reporting.
+
+
+      Establish a reporting mechanism and a process for the plan sponsor to use in
+      the event of a security incident.'
+    level: 4
+    lft: 331
+    rght: 332
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node310
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314-164.314(b)-node310
+    order: 8
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.314-164.314(b)
+    title: Implementation Specification (Required)
+    description: Amend plan documents to incorporate provisions to require the plan
+      sponsor to report any security incident of which it becomes aware to the group
+      health plan.
+    level: 4
+    lft: 333
+    rght: 334
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '164.316'
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.316
+    order: 5
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2
+    title: '164.316'
+    description: 'Policies and Procedures and Documentation Requirements:
+
+      Requires the implementation of reasonable and appropriate policies and procedures
+      to comply with the standards, implementation specifications, and other requirements
+      of the Security Rule; the maintenance of written (may be electronic) documentation
+      and/or records that include the policies, procedures, actions, activities, or
+      assessments required by the Security Rule; and retention, availability, and
+      update requirements related to the documentation.'
+    level: 2
+    lft: 337
+    rght: 360
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 164.316(a)
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.316-164.316(a)
+    order: 1
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.316
+    title: 164.316(a)
+    description: 'Policies and Procedures:
+
+      HIPAA Standard: Implement reasonable and appropriate policies and procedures
+      to comply with the standards, implementation specifications, or other requirements
+      of this subpart, taking into account those factors specified in § 164.306(b)(2)(i),
+      (ii), (iii), and (iv). This standard is not to be construed to permit or excuse
+      an action that violates any other standard, implementation specification, or
+      other requirements of this subpart. A covered entity or business associate may
+      change its policies and procedures at any time, provided that the changes are
+      documented and are implemented in accordance with this subpart.'
+    level: 3
+    lft: 338
+    rght: 343
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node314
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.316-164.316(a)-node314
+    order: 1
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.316-164.316(a)
+    title: 1. Create and Deploy Policies and Procedures
+    description: 'Implement reasonable and appropriate policies and procedures to
+      comply with the standards, implementation specifications, and other requirements
+      of the HIPAA Security Rule.
+
+
+      Consider the importance of documenting processes and procedures for demonstrating
+      the adequate implementation of recognized security practices.
+
+
+      Periodically evaluate written policies and procedures to verify that:'
+    level: 4
+    lft: 339
+    rght: 340
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node316
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.316-164.316(a)-node316
+    order: 2
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.316-164.316(a)
+    title: 2. Update the Documentation of the Policy and Procedures
+    description: Change policies and procedures as is reasonable and appropriate at
+      any time, provided that the changes are documented and implemented in accordance
+      with the requirements of the HIPAA Security Rule.
+    level: 4
+    lft: 341
+    rght: 342
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 164.316(b)
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.316-164.316(b)
+    order: 2
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.316
+    title: 164.316(b)
+    description: 'Documentation:
+
+      HIPAA Standard: (i) Maintain the policies and procedures implemented to comply
+      with this subpart in written (which may be electronic) form; and (ii) if an
+      action, activity or assessment is required by this subpart to be documented,
+      maintain a written (which may be electronic) record of the action, activity,
+      or assessment.'
+    level: 3
+    lft: 344
+    rght: 359
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node319
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.316-164.316(b)-node319
+    order: 1
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.316-164.316(b)
+    title: 1. Draft, Maintain, and Update Required Documentation
+    description: 'Document decisions concerning the management, operational, and technical
+      controls selected to mitigate identified risks.
+
+
+      Written documentation may be incorporated into existing manuals, policies, and
+      other documents or be created specifically for the purpose of demonstrating
+      compliance with the HIPAA Security Rule.
+
+
+      Consider the importance of documenting the processes and procedures for demonstrating
+      the adequate implementation of recognized security practices.
+
+
+      Use feedback from risk assessments and contingency plan tests to help determine
+      when to update documentation.'
+    level: 4
+    lft: 345
+    rght: 346
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node321
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.316-164.316(b)-node321
+    order: 2
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.316-164.316(b)
+    title: 2. Retain Documentation for at Least Six Years
+    description: Retain documentation required by paragraph (b)(1) of this section
+      for six years from the date of its creation or the date when it last was in
+      effect, whichever is later.
+    level: 4
+    lft: 347
+    rght: 348
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node323
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.316-164.316(b)-node323
+    order: 3
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.316-164.316(b)
+    title: Implementation Specification (Required)
+    description: Retain documentation required by paragraph (b)(1) of this section
+      for six years from the date of its creation or the date when it last was in
+      effect, whichever is later.
+    level: 4
+    lft: 349
+    rght: 350
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node325
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.316-164.316(b)-node325
+    order: 4
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.316-164.316(b)
+    title: 3. Ensure that Documentation is Available to Those Responsible for Implementation
+    description: Make documentation available to those persons responsible for implementing
+      the procedures to which the documentation pertains.
+    level: 4
+    lft: 351
+    rght: 352
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node327
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.316-164.316(b)-node327
+    order: 5
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.316-164.316(b)
+    title: Implementation Specification (Required)
+    description: Make documentation available to those persons responsible for implementing
+      the procedures to which the documentation pertains.
+    level: 4
+    lft: 353
+    rght: 354
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node329
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.316-164.316(b)-node329
+    order: 6
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.316-164.316(b)
+    title: 4. Update Documentation as Required
+    description: Review documentation periodically and update as needed in response
+      to environmental or operational changes that affect the security of the ePHI.
+    level: 4
+    lft: 355
+    rght: 356
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node331
+    name: CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.316-164.316(b)-node331
+    order: 7
+    framework:
+    - NIST SP-800-66 rev2 (HIPAA)
+    parent:
+    - CISO-nist-sp-800-66-rev2-ca86572a-nist-sp-800-66-rev2-164.316-164.316(b)
+    title: Implementation Specification (Required)
+    description: Review documentation periodically and update as needed in response
+      to environmental or operational changes that affect the security of the ePHI.
+    level: 4
+    lft: 357
+    rght: 358
+    tree_id: 1

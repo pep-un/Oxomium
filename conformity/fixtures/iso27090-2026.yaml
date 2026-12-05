@@ -1,0 +1,851 @@
+# Generated from CISO Assistant library file: iso27090-2026.yaml
+# Library URN: urn:intuitem:risk:library:iso27090-2026
+# Source copyright: ISO - You can purchase the standard for full details.
+- model: conformity.framework
+  fields:
+    name: ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    version: 1
+    publish_by: ISO
+    type: OTHER
+    language: en
+- model: conformity.requirement
+  fields:
+    code: CISO-iso27090-2026-7ed66818
+    name: CISO-iso27090-2026-7ed66818
+    order: 1
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent: null
+    title: ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    description: 'Outline of ISO/IEC 27090:2026 — guidance on security threats and
+      compromises specific to AI systems: application of information security to AI
+      (clause 5), types of potential compromise (clause 6), mitigations and their
+      interactions (clause 7), and AI-specific versions of conventional attacks (Annex
+      B).
+
+      Clause numbers and titles follow the official table of contents; descriptions
+      marked [unofficial] are intuitem summaries based on public sources, not ISO
+      text.
+
+      You can purchase the standard for full details.'
+    level: 0
+    lft: 1
+    rght: 96
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '5'
+    name: CISO-iso27090-2026-7ed66818-5
+    order: 1
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818
+    title: Application of information security
+    description: '[unofficial] Established information security practices (ISO/IEC
+      27001/27002) applied to AI systems; AI-specific threats add to, but do not replace,
+      conventional cybersecurity concerns.'
+    level: 1
+    lft: 2
+    rght: 17
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '5.1'
+    name: CISO-iso27090-2026-7ed66818-5-5.1
+    order: 1
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-5
+    title: General
+    description: ''
+    level: 2
+    lft: 3
+    rght: 4
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '5.2'
+    name: CISO-iso27090-2026-7ed66818-5-5.2
+    order: 2
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-5
+    title: AI governance programme
+    description: '[unofficial] Govern AI security through an AI governance programme,
+      starting from an inventory of AI systems and their uses, aligned with management
+      system standards such as ISO/IEC 42001 and ISO/IEC 38507.'
+    level: 2
+    lft: 5
+    rght: 6
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '5.3'
+    name: CISO-iso27090-2026-7ed66818-5-5.3
+    order: 3
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-5
+    title: Zero trust principles
+    description: '[unofficial] Apply zero trust to AI systems: assume breach, verify
+      and authorize every request, apply least privilege to models, agents and their
+      tools, and protect data in transit.'
+    level: 2
+    lft: 7
+    rght: 8
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '5.4'
+    name: CISO-iso27090-2026-7ed66818-5-5.4
+    order: 4
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-5
+    title: Applying software engineering best practices to AI
+    description: '[unofficial] Apply secure software engineering practices (e.g. secure
+      development life cycle, code review, testing) to AI models, data pipelines and
+      the applications that embed them.'
+    level: 2
+    lft: 9
+    rght: 10
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '5.5'
+    name: CISO-iso27090-2026-7ed66818-5-5.5
+    order: 5
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-5
+    title: Supply chain management
+    description: '[unofficial] Manage security risks from suppliers, pre-trained models,
+      datasets, libraries and hosted AI services: verify provenance, set security
+      requirements, and understand how providers use submitted inputs and announce
+      model updates.'
+    level: 2
+    lft: 11
+    rght: 12
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '5.6'
+    name: CISO-iso27090-2026-7ed66818-5-5.6
+    order: 6
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-5
+    title: Threat modelling
+    description: '[unofficial] Perform threat modelling for each AI system, including
+      AI-specific attacks, to identify the applicable threats and record them in the
+      risk assessment; revisit as the system changes.'
+    level: 2
+    lft: 13
+    rght: 14
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '5.7'
+    name: CISO-iso27090-2026-7ed66818-5-5.7
+    order: 7
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-5
+    title: Red teaming
+    description: '[unofficial] Test AI systems adversarially (e.g. evasion, prompt
+      injection, extraction) before go-live and after significant changes to the model,
+      prompts or data sources, beyond conventional infrastructure testing.'
+    level: 2
+    lft: 15
+    rght: 16
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '6'
+    name: CISO-iso27090-2026-7ed66818-6
+    order: 2
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818
+    title: Types of potential compromise to AI systems
+    description: '[unofficial] AI-specific threats; for each, the standard characterizes
+      the threat, its potential consequences, and how it can be detected and mitigated.'
+    level: 1
+    lft: 18
+    rght: 41
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '6.1'
+    name: CISO-iso27090-2026-7ed66818-6-6.1
+    order: 1
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-6
+    title: General
+    description: ''
+    level: 2
+    lft: 19
+    rght: 20
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '6.2'
+    name: CISO-iso27090-2026-7ed66818-6-6.2
+    order: 2
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-6
+    title: Data poisoning attack
+    description: '[unofficial] Address attackers manipulating training data (including
+      operational data later reused for retraining) to alter the AI system''s behaviour,
+      e.g. through data provenance, validation and sanitization.'
+    level: 2
+    lft: 21
+    rght: 22
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '6.3'
+    name: CISO-iso27090-2026-7ed66818-6-6.3
+    order: 3
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-6
+    title: Evasion attack
+    description: '[unofficial] Address inputs altered (possibly imperceptibly) to
+      make the AI system behave incorrectly, e.g. through robustness testing, adversarial
+      training and input anomaly detection.'
+    level: 2
+    lft: 23
+    rght: 24
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '6.4'
+    name: CISO-iso27090-2026-7ed66818-6-6.4
+    order: 4
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-6
+    title: Membership inference
+    description: '[unofficial] Address attackers determining whether a given data
+      record was used to train the model, a confidentiality and privacy risk, e.g.
+      by limiting overfitting and output detail or using differential privacy.'
+    level: 2
+    lft: 25
+    rght: 26
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '6.5'
+    name: CISO-iso27090-2026-7ed66818-6-6.5
+    order: 5
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-6
+    title: Model exfiltration
+    description: '[unofficial] Address attackers recreating a functionally similar
+      model by querying it and observing outputs, which can succeed through legitimate
+      access, e.g. by limiting output detail, monitoring query patterns and throttling.'
+    level: 2
+    lft: 27
+    rght: 28
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '6.6'
+    name: CISO-iso27090-2026-7ed66818-6-6.6
+    order: 6
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-6
+    title: Model inversion
+    description: '[unofficial] Address attackers reconstructing training data, or
+      significant parts of it, from the model''s inputs and outputs, e.g. by limiting
+      output detail and applying privacy-preserving training.'
+    level: 2
+    lft: 29
+    rght: 30
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '6.7'
+    name: CISO-iso27090-2026-7ed66818-6-6.7
+    order: 7
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-6
+    title: Direct model poisoning
+    description: '[unofficial] Address tampering with the model itself (e.g. weights
+      or pre-trained components) during development or operation, e.g. through integrity
+      checks, signing and protected model repositories.'
+    level: 2
+    lft: 31
+    rght: 32
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '6.8'
+    name: CISO-iso27090-2026-7ed66818-6-6.8
+    order: 8
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-6
+    title: Sensitive model output
+    description: '[unofficial] Address model outputs revealing confidential parts
+      of previous inputs, such as training data or other users'' prompts, e.g. through
+      data minimization, output filtering and session isolation.'
+    level: 2
+    lft: 33
+    rght: 34
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '6.9'
+    name: CISO-iso27090-2026-7ed66818-6-6.9
+    order: 9
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-6
+    title: Prompt injection
+    description: '[unofficial] Address crafted content, provided directly or embedded
+      in documents, web pages or tool results, that becomes an instruction to the
+      AI system and triggers unintended behaviour.'
+    level: 2
+    lft: 35
+    rght: 36
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '6.10'
+    name: CISO-iso27090-2026-7ed66818-6-6.10
+    order: 10
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-6
+    title: Output contains injection attacks
+    description: '[unofficial] Address model outputs carrying injection payloads (e.g.
+      scripts, commands, queries) into downstream components; treat model output as
+      untrusted input and validate or encode it.'
+    level: 2
+    lft: 37
+    rght: 38
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '6.11'
+    name: CISO-iso27090-2026-7ed66818-6-6.11
+    order: 11
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-6
+    title: Considerations for AI systems
+    description: '[unofficial] Address further security considerations specific to
+      AI systems, such as the permissions granted to AI agents and the provenance
+      and lineage of data and models.'
+    level: 2
+    lft: 39
+    rght: 40
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7'
+    name: CISO-iso27090-2026-7ed66818-7
+    order: 3
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818
+    title: Mitigations and their interactions with threats and other applied mitigations
+    description: '[unofficial] Mitigations and how they interact with threats and
+      with each other across the AI system life cycle.'
+    level: 1
+    lft: 42
+    rght: 61
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7.1'
+    name: CISO-iso27090-2026-7ed66818-7-7.1
+    order: 1
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-7
+    title: General
+    description: ''
+    level: 2
+    lft: 43
+    rght: 44
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7.2'
+    name: CISO-iso27090-2026-7ed66818-7-7.2
+    order: 2
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-7
+    title: Conflicting interactions of mitigations
+    description: '[unofficial] Identify mitigations that weaken one another (e.g.
+      a defence against one attack increasing exposure to another) and balance them.'
+    level: 2
+    lft: 45
+    rght: 46
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7.3'
+    name: CISO-iso27090-2026-7ed66818-7-7.3
+    order: 3
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-7
+    title: Continuity of mitigations across the AI life cycle
+    description: '[unofficial] Keep mitigations effective and consistent from design
+      and development through deployment, operation, retraining and retirement.'
+    level: 2
+    lft: 47
+    rght: 48
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7.4'
+    name: CISO-iso27090-2026-7ed66818-7-7.4
+    order: 4
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-7
+    title: Model and mitigation deterioration over time
+    description: '[unofficial] Monitor and periodically retest models and their mitigations,
+      whose effectiveness can degrade over time as data, models and attack techniques
+      evolve.'
+    level: 2
+    lft: 49
+    rght: 50
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7.5'
+    name: CISO-iso27090-2026-7ed66818-7-7.5
+    order: 5
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-7
+    title: Logging and monitoring
+    description: '[unofficial] Log and monitor model use (inputs, outputs, tool calls,
+      query patterns) to detect attacks such as model exfiltration and to support
+      incident response.'
+    level: 2
+    lft: 51
+    rght: 52
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7.6'
+    name: CISO-iso27090-2026-7ed66818-7-7.6
+    order: 6
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-7
+    title: Development environment protection
+    description: '[unofficial] Protect AI development environments, training pipelines,
+      datasets and model artefacts against unauthorized access and tampering.'
+    level: 2
+    lft: 53
+    rght: 54
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7.7'
+    name: CISO-iso27090-2026-7ed66818-7-7.7
+    order: 7
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-7
+    title: Malicious input detection and filtering
+    description: '[unofficial] Detect and filter malicious, adversarial or out-of-distribution
+      inputs, recognizing that filtering alone is not an authorization model.'
+    level: 2
+    lft: 55
+    rght: 56
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7.8'
+    name: CISO-iso27090-2026-7ed66818-7-7.8
+    order: 8
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-7
+    title: Throttling model use
+    description: '[unofficial] Limit the rate and volume of model queries to slow
+      down query-based attacks (e.g. extraction, inversion, membership inference)
+      and resource exhaustion.'
+    level: 2
+    lft: 57
+    rght: 58
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7.9'
+    name: CISO-iso27090-2026-7ed66818-7-7.9
+    order: 9
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-7
+    title: Optimising the size of the model
+    description: '[unofficial] Choose a model size appropriate to the task to reduce
+      attack surface, memorization of training data and resource exposure.'
+    level: 2
+    lft: 59
+    rght: 60
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: Annex A
+    name: CISO-iso27090-2026-7ed66818-Annex A
+    order: 4
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818
+    title: Mapping attacks to AI system life cycle and to assets
+    description: '[unofficial] Informative mapping of attacks to the stages of the
+      AI system life cycle and to the AI and ML assets they target, to support asset
+      identification and protection.'
+    level: 1
+    lft: 62
+    rght: 71
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.1
+    name: CISO-iso27090-2026-7ed66818-Annex A-A.1
+    order: 1
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-Annex A
+    title: General
+    description: ''
+    level: 2
+    lft: 63
+    rght: 64
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.2
+    name: CISO-iso27090-2026-7ed66818-Annex A-A.2
+    order: 2
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-Annex A
+    title: Mapping attacks to the AI system life cycle
+    description: ''
+    level: 2
+    lft: 65
+    rght: 66
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.3
+    name: CISO-iso27090-2026-7ed66818-Annex A-A.3
+    order: 3
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-Annex A
+    title: Asset identification and protection
+    description: ''
+    level: 2
+    lft: 67
+    rght: 68
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.4
+    name: CISO-iso27090-2026-7ed66818-Annex A-A.4
+    order: 4
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-Annex A
+    title: Examples of mapping threats to AI and ML assets
+    description: ''
+    level: 2
+    lft: 69
+    rght: 70
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: Annex B
+    name: CISO-iso27090-2026-7ed66818-Annex B
+    order: 5
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818
+    title: AI-specific versions of conventional attacks
+    description: '[unofficial] Informative description of conventional attacks in
+      their AI-specific form.'
+    level: 1
+    lft: 72
+    rght: 87
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: B.1
+    name: CISO-iso27090-2026-7ed66818-Annex B-B.1
+    order: 1
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-Annex B
+    title: General
+    description: ''
+    level: 2
+    lft: 73
+    rght: 74
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: B.2
+    name: CISO-iso27090-2026-7ed66818-Annex B-B.2
+    order: 2
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-Annex B
+    title: Denial-of-service attacks
+    description: '[unofficial] Address attacks that exhaust AI system resources or
+      degrade service, e.g. computationally expensive (sponge) inputs, through throttling,
+      quotas and resource monitoring.'
+    level: 2
+    lft: 75
+    rght: 76
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: B.3
+    name: CISO-iso27090-2026-7ed66818-Annex B-B.3
+    order: 3
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-Annex B
+    title: Supply chain attacks
+    description: '[unofficial] Address attacks delivered through compromised AI supply
+      chain elements such as pre-trained models, datasets, libraries or model hubs.'
+    level: 2
+    lft: 77
+    rght: 78
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: B.4
+    name: CISO-iso27090-2026-7ed66818-Annex B-B.4
+    order: 4
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-Annex B
+    title: Backdoor attacks
+    description: '[unofficial] Address hidden triggers or access paths planted in
+      models or their architecture that bypass security measures, e.g. through provenance
+      checks, model scanning and backdoor detection.'
+    level: 2
+    lft: 79
+    rght: 80
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: B.5
+    name: CISO-iso27090-2026-7ed66818-Annex B-B.5
+    order: 5
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-Annex B
+    title: Direct model theft
+    description: '[unofficial] Address theft of confidential model parameters (e.g.
+      weights) through direct access to storage or infrastructure, using access control,
+      encryption and secure enclaves.'
+    level: 2
+    lft: 81
+    rght: 82
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: B.6
+    name: CISO-iso27090-2026-7ed66818-Annex B-B.6
+    order: 6
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-Annex B
+    title: Direct training data leak
+    description: '[unofficial] Address compromise of the confidentiality of training
+      datasets, using access control, encryption, minimization and de-identification.'
+    level: 2
+    lft: 83
+    rght: 84
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: B.7
+    name: CISO-iso27090-2026-7ed66818-Annex B-B.7
+    order: 7
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-Annex B
+    title: Model input leak
+    description: '[unofficial] Address compromise of the confidentiality of data submitted
+      to the model during operation, such as prompts and inference inputs.'
+    level: 2
+    lft: 85
+    rght: 86
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: Annex C
+    name: CISO-iso27090-2026-7ed66818-Annex C
+    order: 6
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818
+    title: Federated machine learning
+    description: '[unofficial] Informative guidance on federated machine learning:
+      its benefits, use cases and security challenges (e.g. poisoned client updates,
+      leakage through shared gradients).'
+    level: 1
+    lft: 88
+    rght: 95
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: C.1
+    name: CISO-iso27090-2026-7ed66818-Annex C-C.1
+    order: 1
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-Annex C
+    title: General
+    description: ''
+    level: 2
+    lft: 89
+    rght: 90
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: C.2
+    name: CISO-iso27090-2026-7ed66818-Annex C-C.2
+    order: 2
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-Annex C
+    title: Federated machine learning benefits and use cases
+    description: ''
+    level: 2
+    lft: 91
+    rght: 92
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: C.3
+    name: CISO-iso27090-2026-7ed66818-Annex C-C.3
+    order: 3
+    framework:
+    - ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
+      threats and compromises to AI systems outline
+    parent:
+    - CISO-iso27090-2026-7ed66818-Annex C
+    title: Challenges in federated machine learning
+    description: ''
+    level: 2
+    lft: 93
+    rght: 94
+    tree_id: 1

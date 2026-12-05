@@ -30,6 +30,12 @@ There are two common ways to start with a framework.
 
 The framework fixtures use natural keys, so they can be loaded without relying on database-specific primary keys.
 
+To load all bundled reference frameworks at once, without the sample/demo data:
+
+```shell
+python manage.py loaddata misc/frameworks.yaml
+```
+
 Load the ISO/IEC 27001:2022 clauses:
 
 ```shell
@@ -54,42 +60,10 @@ To load the ANSSI Guide for a Healthy Information System:
 python manage.py loaddata conformity/fixtures/anssi-ghis.yaml
 ```
 
-### Generate local fixtures from CISO Assistant libraries
-
-The repository does not bundle CISO Assistant library content. If you have a local CISO Assistant library checkout and are entitled to use its contents, generate one Oxomium fixture per matching source file:
+`misc/frameworks.yaml` combines the bundled framework fixtures and excludes `demo-data.yaml` and `test-policy.yaml`. To load it in Docker:
 
 ```shell
-python manage.py ciso_library_fixtures \
-  --source-dir /path/to/ciso-assistant-community/backend/library/libraries \
-  --output-dir /tmp/oxomium-ciso-fixtures \
-  --family iso \
-  --family nis2 \
-  --family gdpr \
-  --family cra \
-  --family ai-act \
-  --family cer \
-  --family nist \
-  --family soc2 \
-  --family pci-dss \
-  --family itil \
-  --family recyf
-```
-
-The `nis2` selection includes the 2024/2690 annex library. Mapping files, presets, and non-framework libraries are excluded. If a source file refers to a parent node that it does not contain, the converter attaches that requirement to the framework root and records the unresolved URN in the generated file. Each generated YAML can be loaded independently, or all generated fixtures can be loaded together:
-
-```shell
-python manage.py loaddata /tmp/oxomium-ciso-fixtures/*.yaml
-```
-
-Generated files retain the source copyright notice. Review each source library's terms before redistributing generated fixtures; keep generated content outside this repository unless its terms permit bundling it. The framework version field uses the CISO Assistant library version, while the source framework name retains its edition.
-
-Use `--force` to replace generated files when rerunning the conversion.
-
-For Docker deployments, run both ISO fixture commands inside the application container:
-
-```shell
-docker compose exec web python manage.py loaddata conformity/fixtures/iso-27001.yaml
-docker compose exec web python manage.py loaddata conformity/fixtures/iso-27001-annex-a.yaml
+docker compose exec web python manage.py loaddata misc/frameworks.yaml
 ```
 
 ### Load fictional demonstration data independently

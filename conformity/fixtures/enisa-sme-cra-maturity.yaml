@@ -1,0 +1,482 @@
+# Generated from CISO Assistant library file: enisa-sme-cra-maturity.yaml
+# Library URN: urn:intuitem:risk:library:enisa-sme-cra-maturity
+# Source copyright: ENISA
+- model: conformity.framework
+  fields:
+    name: ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    version: 3
+    publish_by: ENISA
+    type: OTHER
+    language: en
+- model: conformity.requirement
+  fields:
+    code: CISO-enisa-sme-cra-maturity-bd966a49
+    name: CISO-enisa-sme-cra-maturity-bd966a49
+    order: 1
+    framework:
+    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    parent: null
+    title: ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    description: 'Based on the ENISA SME Cyber Resilience Maturity Assessment Model
+      (tool v1.1). This self-assessment helps organisations check their current maturity
+      against the Cyber Resilience Act (CRA) across 5 domains: Governance and Documentation;
+      Risk Management and Security by Design and by Default; Vulnerability and Patch
+      Management; Product Lifecycle Management; and Awareness, Competence and Skills.
+      Each question is answered by selecting the description matching current practice,
+      which sets the maturity score (1 Initial to 5 Optimised) automatically. Maturity
+      bands: Basic (1.0-2.5), Intermediate (2.6-3.9), Advanced (4.0-5.0). It is intended
+      as a self-check aid, not a substitute for formal legal or conformity advice.'
+    level: 0
+    lft: 1
+    rght: 62
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '1'
+    name: CISO-enisa-sme-cra-maturity-bd966a49-1
+    order: 1
+    framework:
+    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    parent:
+    - CISO-enisa-sme-cra-maturity-bd966a49
+    title: Governance and Documentation
+    description: ''
+    level: 1
+    lft: 2
+    rght: 13
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '1.1'
+    name: CISO-enisa-sme-cra-maturity-bd966a49-1-1.1
+    order: 1
+    framework:
+    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    parent:
+    - CISO-enisa-sme-cra-maturity-bd966a49-1
+    title: Product security policies
+    description: ''
+    level: 2
+    lft: 3
+    rght: 4
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '1.2'
+    name: CISO-enisa-sme-cra-maturity-bd966a49-1-1.2
+    order: 2
+    framework:
+    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    parent:
+    - CISO-enisa-sme-cra-maturity-bd966a49-1
+    title: Roles and responsibilities
+    description: ''
+    level: 2
+    lft: 5
+    rght: 6
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '1.3'
+    name: CISO-enisa-sme-cra-maturity-bd966a49-1-1.3
+    order: 3
+    framework:
+    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    parent:
+    - CISO-enisa-sme-cra-maturity-bd966a49-1
+    title: Product technical documentation
+    description: ''
+    level: 2
+    lft: 7
+    rght: 8
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '1.4'
+    name: CISO-enisa-sme-cra-maturity-bd966a49-1-1.4
+    order: 4
+    framework:
+    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    parent:
+    - CISO-enisa-sme-cra-maturity-bd966a49-1
+    title: Product security review process
+    description: ''
+    level: 2
+    lft: 9
+    rght: 10
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '1.5'
+    name: CISO-enisa-sme-cra-maturity-bd966a49-1-1.5
+    order: 5
+    framework:
+    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    parent:
+    - CISO-enisa-sme-cra-maturity-bd966a49-1
+    title: Authorities and conformity awareness
+    description: ''
+    level: 2
+    lft: 11
+    rght: 12
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '2'
+    name: CISO-enisa-sme-cra-maturity-bd966a49-2
+    order: 2
+    framework:
+    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    parent:
+    - CISO-enisa-sme-cra-maturity-bd966a49
+    title: Risk Management and Security by Design and by Default
+    description: ''
+    level: 1
+    lft: 14
+    rght: 25
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '2.1'
+    name: CISO-enisa-sme-cra-maturity-bd966a49-2-2.1
+    order: 1
+    framework:
+    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    parent:
+    - CISO-enisa-sme-cra-maturity-bd966a49-2
+    title: Cybersecurity risk assessments
+    description: ''
+    level: 2
+    lft: 15
+    rght: 16
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '2.2'
+    name: CISO-enisa-sme-cra-maturity-bd966a49-2-2.2
+    order: 2
+    framework:
+    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    parent:
+    - CISO-enisa-sme-cra-maturity-bd966a49-2
+    title: Security by design
+    description: ''
+    level: 2
+    lft: 17
+    rght: 18
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '2.3'
+    name: CISO-enisa-sme-cra-maturity-bd966a49-2-2.3
+    order: 3
+    framework:
+    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    parent:
+    - CISO-enisa-sme-cra-maturity-bd966a49-2
+    title: Secure by default
+    description: ''
+    level: 2
+    lft: 19
+    rght: 20
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '2.4'
+    name: CISO-enisa-sme-cra-maturity-bd966a49-2-2.4
+    order: 4
+    framework:
+    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    parent:
+    - CISO-enisa-sme-cra-maturity-bd966a49-2
+    title: Pre-release security testing
+    description: ''
+    level: 2
+    lft: 21
+    rght: 22
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '2.5'
+    name: CISO-enisa-sme-cra-maturity-bd966a49-2-2.5
+    order: 5
+    framework:
+    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    parent:
+    - CISO-enisa-sme-cra-maturity-bd966a49-2
+    title: Risk and threat review
+    description: ''
+    level: 2
+    lft: 23
+    rght: 24
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '3'
+    name: CISO-enisa-sme-cra-maturity-bd966a49-3
+    order: 3
+    framework:
+    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    parent:
+    - CISO-enisa-sme-cra-maturity-bd966a49
+    title: Vulnerability and Patch Management
+    description: ''
+    level: 1
+    lft: 26
+    rght: 37
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '3.1'
+    name: CISO-enisa-sme-cra-maturity-bd966a49-3-3.1
+    order: 1
+    framework:
+    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    parent:
+    - CISO-enisa-sme-cra-maturity-bd966a49-3
+    title: Vulnerability intake and tracking
+    description: ''
+    level: 2
+    lft: 27
+    rght: 28
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '3.2'
+    name: CISO-enisa-sme-cra-maturity-bd966a49-3-3.2
+    order: 2
+    framework:
+    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    parent:
+    - CISO-enisa-sme-cra-maturity-bd966a49-3
+    title: Security update process
+    description: ''
+    level: 2
+    lft: 29
+    rght: 30
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '3.3'
+    name: CISO-enisa-sme-cra-maturity-bd966a49-3-3.3
+    order: 3
+    framework:
+    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    parent:
+    - CISO-enisa-sme-cra-maturity-bd966a49-3
+    title: Software Bill of Materials (SBOM)
+    description: ''
+    level: 2
+    lft: 31
+    rght: 32
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '3.4'
+    name: CISO-enisa-sme-cra-maturity-bd966a49-3-3.4
+    order: 4
+    framework:
+    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    parent:
+    - CISO-enisa-sme-cra-maturity-bd966a49-3
+    title: Risk-based prioritisation
+    description: ''
+    level: 2
+    lft: 33
+    rght: 34
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '3.5'
+    name: CISO-enisa-sme-cra-maturity-bd966a49-3-3.5
+    order: 5
+    framework:
+    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    parent:
+    - CISO-enisa-sme-cra-maturity-bd966a49-3
+    title: Fix verification
+    description: ''
+    level: 2
+    lft: 35
+    rght: 36
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '4'
+    name: CISO-enisa-sme-cra-maturity-bd966a49-4
+    order: 4
+    framework:
+    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    parent:
+    - CISO-enisa-sme-cra-maturity-bd966a49
+    title: Product Lifecycle Management
+    description: ''
+    level: 1
+    lft: 38
+    rght: 49
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '4.1'
+    name: CISO-enisa-sme-cra-maturity-bd966a49-4-4.1
+    order: 1
+    framework:
+    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    parent:
+    - CISO-enisa-sme-cra-maturity-bd966a49-4
+    title: Operational-phase security
+    description: ''
+    level: 2
+    lft: 39
+    rght: 40
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '4.2'
+    name: CISO-enisa-sme-cra-maturity-bd966a49-4-4.2
+    order: 2
+    framework:
+    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    parent:
+    - CISO-enisa-sme-cra-maturity-bd966a49-4
+    title: Support periods and end-of-life
+    description: ''
+    level: 2
+    lft: 41
+    rght: 42
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '4.3'
+    name: CISO-enisa-sme-cra-maturity-bd966a49-4-4.3
+    order: 3
+    framework:
+    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    parent:
+    - CISO-enisa-sme-cra-maturity-bd966a49-4
+    title: Continuous product improvement
+    description: ''
+    level: 2
+    lft: 43
+    rght: 44
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '4.4'
+    name: CISO-enisa-sme-cra-maturity-bd966a49-4-4.4
+    order: 4
+    framework:
+    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    parent:
+    - CISO-enisa-sme-cra-maturity-bd966a49-4
+    title: Structured issue handling
+    description: ''
+    level: 2
+    lft: 45
+    rght: 46
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '4.5'
+    name: CISO-enisa-sme-cra-maturity-bd966a49-4-4.5
+    order: 5
+    framework:
+    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    parent:
+    - CISO-enisa-sme-cra-maturity-bd966a49-4
+    title: Operational monitoring
+    description: ''
+    level: 2
+    lft: 47
+    rght: 48
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '5'
+    name: CISO-enisa-sme-cra-maturity-bd966a49-5
+    order: 5
+    framework:
+    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    parent:
+    - CISO-enisa-sme-cra-maturity-bd966a49
+    title: Awareness, Competence and Skills
+    description: ''
+    level: 1
+    lft: 50
+    rght: 61
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '5.1'
+    name: CISO-enisa-sme-cra-maturity-bd966a49-5-5.1
+    order: 1
+    framework:
+    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    parent:
+    - CISO-enisa-sme-cra-maturity-bd966a49-5
+    title: Skills availability
+    description: ''
+    level: 2
+    lft: 51
+    rght: 52
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '5.2'
+    name: CISO-enisa-sme-cra-maturity-bd966a49-5-5.2
+    order: 2
+    framework:
+    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    parent:
+    - CISO-enisa-sme-cra-maturity-bd966a49-5
+    title: Role-based training
+    description: ''
+    level: 2
+    lft: 53
+    rght: 54
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '5.3'
+    name: CISO-enisa-sme-cra-maturity-bd966a49-5-5.3
+    order: 3
+    framework:
+    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    parent:
+    - CISO-enisa-sme-cra-maturity-bd966a49-5
+    title: Security culture
+    description: ''
+    level: 2
+    lft: 55
+    rght: 56
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '5.4'
+    name: CISO-enisa-sme-cra-maturity-bd966a49-5-5.4
+    order: 4
+    framework:
+    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    parent:
+    - CISO-enisa-sme-cra-maturity-bd966a49-5
+    title: External security information
+    description: ''
+    level: 2
+    lft: 57
+    rght: 58
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '5.5'
+    name: CISO-enisa-sme-cra-maturity-bd966a49-5-5.5
+    order: 5
+    framework:
+    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    parent:
+    - CISO-enisa-sme-cra-maturity-bd966a49-5
+    title: Competence assessment
+    description: ''
+    level: 2
+    lft: 59
+    rght: 60
+    tree_id: 1

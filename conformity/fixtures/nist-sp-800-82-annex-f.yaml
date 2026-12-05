@@ -1,0 +1,3718 @@
+# Generated from CISO Assistant library file: nist-sp-800-82-annex-f.yaml
+# Library URN: urn:groupe-schmidt:risk:library:nist-sp-800-82-annex-f
+# Source copyright: NIST
+- model: conformity.framework
+  fields:
+    name: NIST SP 800-82 Annex F
+    version: 1
+    publish_by: NIST
+    type: OTHER
+    language: en
+- model: conformity.requirement
+  fields:
+    code: CISO-nist-sp-800-82-annex-f-0ec87e8c
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c
+    order: 1
+    framework:
+    - NIST SP 800-82 Annex F
+    parent: null
+    title: NIST SP 800-82 Annex F
+    description: 'OT overlay is a partial adaptation of controls and control baselines
+      NIST SP 800-53, Rev. 5, and adds additional EO-specific guidance.
+
+      The concept of overlay is discussed in Annex C of NIST SP-800-53B. OT overlay
+      is intended to apply to all OT systems in all industrial sectors. Further adaptation
+      can add specificity to a particular sector (e.g., pipeline, energy, etc.). Ultimately,
+      an overlay can be for a specific system (e.g., Company XYZ).
+
+      This superimposition of OT constitutes an additional orientation and an adaptation
+      for NIST SP 800-53, Rev. 5. Duplication of Annex F of NIST SP 800-53 would significantly
+      increase the size of this publication, which is why it is not included here.
+
+      The editorial team also considered that this OT overlay could serve as a template
+      for other overlays.'
+    level: 0
+    lft: 1
+    rght: 418
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AC
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AC
+    order: 1
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c
+    title: Access control
+    description: ''
+    level: 1
+    lft: 2
+    rght: 39
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AC-1
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AC-AC-1
+    order: 1
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-AC
+    title: Policy and Procedures
+    description: "Establishment of an access control policy and procedures aligned\
+      \ with operational technology (OT) requirements. \n Define an access management\
+      \ policy specific to OTs. \n Integrate OT requirements with non-OT systems.\
+      \ \n  Manage access from external service providers."
+    level: 2
+    lft: 3
+    rght: 4
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AC-2
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AC-AC-2
+    order: 2
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-AC
+    title: Account Management
+    description: "Management of user accounts and their permissions on OT systems.\
+      \ \n Restrict the creation of new accounts.  \n Deactivate inactive accounts.\
+      \  \n Monitor account usage."
+    level: 2
+    lft: 5
+    rght: 6
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AC-3
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AC-AC-3
+    order: 3
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-AC
+    title: Access Enforcement
+    description: "Implement mechanisms to limit and enforce access restrictions on\
+      \ OT resources. \n Use hardware and software mechanisms to control access. \n\
+      \  Restrict access to critical information."
+    level: 2
+    lft: 7
+    rght: 8
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AC-4
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AC-AC-4
+    order: 4
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-AC
+    title: Information Flow Enforcement
+    description: "Implementation of controls to regulate the flow of information between\
+      \ OT systems and other IT systems. \n Define data filtering rules between IT\
+      \ and OT.  \n Use industrial firewalls."
+    level: 2
+    lft: 9
+    rght: 10
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AC-5
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AC-AC-5
+    order: 5
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-AC
+    title: Separation of Duties
+    description: "Prevent a user from having complete control over a critical process.\
+      \ \n Assign roles and responsibilities in a manner that avoids conflict of interest.\
+      \  \n Separate critical tasks."
+    level: 2
+    lft: 11
+    rght: 12
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AC-6
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AC-AC-6
+    order: 6
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-AC
+    title: Least Privilege
+    description: "Strict privilege limitation of OT users and systems to minimize\
+      \ risk. \n Restrict access to only necessary resources. \n  Disable accounts\
+      \ with excessive privileges."
+    level: 2
+    lft: 13
+    rght: 14
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AC-7
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AC-AC-7
+    order: 7
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-AC
+    title: Unsuccessful Logon Attempts
+    description: "Implemented restrictions on repeated login attempts. \n Record and\
+      \ report failed login attempts. \n  Apply a temporary lock."
+    level: 2
+    lft: 15
+    rght: 16
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AC-8
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AC-AC-8
+    order: 8
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-AC
+    title: System Use Notification
+    description: "Inform users of the terms of use of the OT system before logging\
+      \ in. \n Display a notification message before each connection.  \n Require\
+      \ acceptance of terms."
+    level: 2
+    lft: 17
+    rght: 18
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AC-10
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AC-AC-10
+    order: 9
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-AC
+    title: Concurrent Session Control
+    description: "Limiting the number of active sessions for a user. \n Set a limit\
+      \ on the number of concurrent connections. \n  Audit and monitor active sessions."
+    level: 2
+    lft: 19
+    rght: 20
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AC-11
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AC-AC-11
+    order: 10
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-AC
+    title: Device Lock
+    description: "Securing OT terminals in case of inactivity. \n Set up an automatic\
+      \ screen lock.  \n Restrict physical access to endpoints."
+    level: 2
+    lft: 21
+    rght: 22
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AC-12
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AC-AC-12
+    order: 11
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-AC
+    title: Session Termination
+    description: "Automatic closure of non-active sessions. \n Set a maximum amount\
+      \ of idle time before closing. \n  Restrict persistent sessions."
+    level: 2
+    lft: 23
+    rght: 24
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AC-14
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AC-AC-14
+    order: 12
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-AC
+    title: Permitted Actions Without Identification or Authentication
+    description: "Identifying actions that can be performed without authentication.\
+      \ \n Limit anonymous access to low-risk transactions only.  \n Require authentication\
+      \ for certain actions."
+    level: 2
+    lft: 25
+    rght: 26
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AC-17
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AC-AC-17
+    order: 13
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-AC
+    title: Remote Access
+    description: "Remote access control to OT systems.  \n Restrict remote access\
+      \ to only authorized individuals.  \n Implement two-factor authentication."
+    level: 2
+    lft: 27
+    rght: 28
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AC-18
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AC-AC-18
+    order: 14
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-AC
+    title: Wireless Access
+    description: "Regulation of wireless connections on OT networks. \n Restrict the\
+      \ use of Wi-Fi connections.  \n Enforce WPA3 encryption and strong authentication."
+    level: 2
+    lft: 29
+    rght: 30
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AC-19
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AC-AC-19
+    order: 15
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-AC
+    title: Access Control for Mobile Devices
+    description: "Management of access to OT systems via mobile devices.  \n Prohibit\
+      \ unauthorized access to OT systems from mobile devices. \n  Apply full encryption."
+    level: 2
+    lft: 31
+    rght: 32
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AC-20
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AC-AC-20
+    order: 16
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-AC
+    title: Use of External Systems
+    description: "Control of interactions between OT and external systems. \n Limit\
+      \ connections to trusted external systems.  \n Enforce strict device filtering."
+    level: 2
+    lft: 33
+    rght: 34
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AC-21
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AC-AC-21
+    order: 17
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-AC
+    title: Information Sharing
+    description: "Management of information exchanges between OT and IT systems. \n\
+      \ Define control procedures before any OT data is shared. \n  Apply encryption\
+      \ mechanisms."
+    level: 2
+    lft: 35
+    rght: 36
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AC-22
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AC-AC-22
+    order: 18
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-AC
+    title: Publicly Accessible Content
+    description: "Protect sensitive OT information from public exposure. \n Verify\
+      \ that the information published does not contain sensitive data. Apply audit\
+      \ controls."
+    level: 2
+    lft: 37
+    rght: 38
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AT
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AT
+    order: 2
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c
+    title: Awareness and Training
+    description: ''
+    level: 1
+    lft: 40
+    rght: 55
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AT-1
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AT-AT-1
+    order: 1
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-AT
+    title: Policy and Procedures
+    description: "Definition of cybersecurity awareness and training policies and\
+      \ procedures adapted to OT (Operational Technology) environments.  \n Must include\
+      \ the relationship between OT and non-OT systems.  Develop and document a cybersecurity\
+      \ training policy for EO. Ensure compliance with EO-specific requirements. Integrate\
+      \ the policy into the procedures for managing the safety of industrial systems."
+    level: 2
+    lft: 41
+    rght: 42
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AT-2
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AT-AT-2
+    order: 2
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-AT
+    title: Security Awareness Training
+    description: "Cybersecurity awareness training including EO-specific policies,\
+      \ security trends, and vulnerabilities.  \n Must be done during onboarding and\
+      \ periodically.  Conduct initial and ongoing training sessions on OT security.\
+      \  \n Integrate specific modules on potential attacks such as social engineering\
+      \ and data exfiltration.  \n Tailor training to employees' level of responsibility.\
+      \ Specific sub-measures"
+    level: 2
+    lft: 43
+    rght: 44
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AT-2(2)
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AT-AT-2(2)
+    order: 3
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-AT
+    title: Insider Threat
+    description: Specific training on insider threat and detection of suspicious behavior.
+    level: 2
+    lft: 45
+    rght: 46
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AT-2(3)
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AT-AT-2(3)
+    order: 4
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-AT
+    title: Social Engineering and Mining
+    description: Awareness of social engineering attacks and attempts to gather information.,
+    level: 2
+    lft: 47
+    rght: 48
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AT-2(4)
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AT-AT-2(4)
+    order: 5
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-AT
+    title: AT-2(4)
+    description: "Training on the recognition of abnormal behaviour in the EO.  \n\
+      \  Example: A PLC remains in programming mode when it should be in execution\
+      \ mode. An unexpected mouse movement on an HMI. \n  A parameter change without\
+      \ operator action.,"
+    level: 2
+    lft: 49
+    rght: 50
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AT-3
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AT-AT-3
+    order: 6
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-AT
+    title: Role-Based Training
+    description: "Specialized training for the different roles involved in managing\
+      \ OT systems. \n  Suitable for operators, engineers, supervisors, administrators,\
+      \ etc.   \n Define training paths adapted to the responsibilities of each role.\
+      \ \n  Train employees on the application of OT cybersecurity policies.  \n Provide\
+      \ case studies specific to OT incidents.\","
+    level: 2
+    lft: 51
+    rght: 52
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AT-4
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AT-AT-4
+    order: 7
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-AT
+    title: Training Records
+    description: "Maintaining training records to ensure compliance with regulatory\
+      \ requirements and internal policies.   \n Implement a training management system.\
+      \  \n Track OT cybersecurity training participation and completion.  \n Conduct\
+      \ regular audits to verify that employees' skills are up to date."
+    level: 2
+    lft: 53
+    rght: 54
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AU
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AU
+    order: 3
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c
+    title: Auditing and Accountability
+    description: ''
+    level: 1
+    lft: 56
+    rght: 81
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AU-1
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AU-AU-1
+    order: 1
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-AU
+    title: Policy and Procedures
+    description: "This requires organizations to define, document, and maintain policies\
+      \ and procedures for auditing and accountability of OT systems. \n Develop EO-specific\
+      \ logging policies.  \n Ensure that audit review procedures are updated. Train\
+      \ staff on audit requirements."
+    level: 2
+    lft: 57
+    rght: 58
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AU-2
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AU-AU-2
+    order: 2
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-AU
+    title: Audit Events
+    description: "Helps record critical events to ensure traceability and analysis\
+      \ of suspicious activity. \n Include specific OT events like configuration changes,\
+      \ alarms, and operator actions.  \n Deploy centralized logging solutions. Perform\
+      \ regular log reviews for anomalies."
+    level: 2
+    lft: 59
+    rght: 60
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AU-3
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AU-AU-3
+    order: 3
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-AU
+    title: Content of Audit Records
+    description: "Defines the information that should be included in audit logs. \n\
+      \ Ensure that the logs contain the date, time, user identity, event, and system\
+      \ origin.  \n Verify the integrity of audit logs by implementing safeguards."
+    level: 2
+    lft: 61
+    rght: 62
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AU-4
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AU-AU-4
+    order: 4
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-AU
+    title: Audit Log Storage Capacity
+    description: "Ensures that audit logs are stored adequately to prevent the loss\
+      \ of critical information. \n Deploy redundant and secure storage solutions.\
+      \  \n Transfer logs to alternate storage when they are full."
+    level: 2
+    lft: 63
+    rght: 64
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AU-5
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AU-AU-5
+    order: 5
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-AU
+    title: Response to Audit Logging Process Failures
+    description: "Implements measures to detect and respond to logging system failures.\
+      \ \n Set up alerts when logging fails.  \n Establish a recovery plan for log\
+      \ storage failures."
+    level: 2
+    lft: 65
+    rght: 66
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AU-6
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AU-AU-6
+    order: 6
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-AU
+    title: Audit Record Review, Analysis, and Reporting
+    description: "Requires regular review and analysis of audit logs for anomalous\
+      \ behavior. \n Automate log analysis via SIEM tools.  \n Correlate OT and IT\
+      \ logs for better anomaly detection. \n  Integrate OT systems auditing with\
+      \ physical monitoring."
+    level: 2
+    lft: 67
+    rght: 68
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AU-7
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AU-AU-7
+    order: 7
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-AU
+    title: Audit Record Reduction and Report Generation
+    description: "Allows you to filter audit logs for easy analysis. \n Implement\
+      \ analysis tools that enable the correlation and visualization of critical events.\
+      \  \n Develop summary reports for management and security teams."
+    level: 2
+    lft: 69
+    rght: 70
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AU-8
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AU-AU-8
+    order: 8
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-AU
+    title: Time Stamps
+    description: "Ensures that all recorded events are properly time-stamped to enable\
+      \ reliable correlation. \n Synchronize system clocks with a trusted time source.\
+      \  \n Use NTP synchronization solutions adapted to OT constraints."
+    level: 2
+    lft: 71
+    rght: 72
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AU-9
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AU-AU-9
+    order: 9
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-AU
+    title: Protection of Audit Information
+    description: "Ensures that audit information is protected from tampering and unauthorized\
+      \ access. \n Store logs on separate, protected systems.  \n Use encryption to\
+      \ protect logs.  \n Restrict access to logs to authorized users only."
+    level: 2
+    lft: 73
+    rght: 74
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AU-10
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AU-AU-10
+    order: 10
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-AU
+    title: Non-repudiation
+    description: "Prevents a user from denying an action performed on the system.\
+      \ \n Implement digital signatures for critical events.  \n Ensure logging of\
+      \ access and changes on OT equipment."
+    level: 2
+    lft: 75
+    rght: 76
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AU-11
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AU-AU-11
+    order: 11
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-AU
+    title: Audit Record Retention
+    description: "Sets the retention period for audit logs to meet legal and organizational\
+      \ requirements.c \n Determine the retention period based on internal policies\
+      \ and regulations.  \n Implement mechanisms for archiving and securely deleting\
+      \ old logs."
+    level: 2
+    lft: 77
+    rght: 78
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AU-12
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-AU-AU-12
+    order: 12
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-AU
+    title: Audit Generation
+    description: "Requires all systems to generate audit logs to ensure traceability\
+      \ of actions. \n Integrate OT systems into the organization's logging scope.\
+      \  \n Set strict rules about which events to log to avoid information overload."
+    level: 2
+    lft: 79
+    rght: 80
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CA
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-CA
+    order: 4
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c
+    title: Assessment, Authorization and Monitoring
+    description: ''
+    level: 1
+    lft: 82
+    rght: 99
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CA-1
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-CA-CA-1
+    order: 1
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-CA
+    title: Policy and Procedures
+    description: "This requires the establishment and implementation of specific policies\
+      \ and procedures for the assessment, authorization and monitoring of EO systems.\
+      \ \n Develop and document EO-friendly policies. \n Ensure that procedures cover\
+      \ the particularities of OT systems.  \n Update policies regularly to reflect\
+      \ new threats."
+    level: 2
+    lft: 83
+    rght: 84
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CA-2
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-CA-CA-2
+    order: 2
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-CA
+    title: Control Assessments
+    description: "Control assessments are performed to determine whether security\
+      \ and privacy controls are well implemented and functioning properly. \n Conduct\
+      \ assessments by qualified EO assessors.  \n Minimize the impact of evaluations\
+      \ on EO operations.  \n Schedule assessments during maintenance periods to avoid\
+      \ interruptions.  \n Use offline copies or test environments to avoid impacts\
+      \ to production systems."
+    level: 2
+    lft: 85
+    rght: 86
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CA-3
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-CA-CA-3
+    order: 3
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-CA
+    title: Information Exchange
+    description: "The exchange of information between OTs and other systems must be\
+      \ controlled to minimize the risks associated with external connections. \n\
+      \ Perform a risk analysis before connecting to an external system.  \n Obtain\
+      \ approval from an authorized official before establishing connections.  \n\
+      \ Document the accepted risks and the mitigation measures put in place.  \n\
+      \ Establish secure protocols for exchanges between different security zones."
+    level: 2
+    lft: 87
+    rght: 88
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CA-5
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-CA-CA-5
+    order: 4
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-CA
+    title: Plan of Action and Milestones
+    description: "Allows organizations to establish a plan to address identified security\
+      \ gaps. \n Identify and document security vulnerabilities that need to be patched.\
+      \  \n Identify temporary mitigation measures if immediate correction is not\
+      \ possible.  \n Plan the implementation of solutions taking into account the\
+      \ operational constraints of the OTs."
+    level: 2
+    lft: 89
+    rght: 90
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CA-6
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-CA-CA-6
+    order: 5
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-CA
+    title: Authorization
+    description: "The authorization of a system is based on a risk analysis and validation\
+      \ that security measures are in place before operating it. \n Define a formal\
+      \ authorization process. \n Conduct a security and risk assessment before approving\
+      \ an EO system.  \n Consider EO-specific risks (e.g., physical security, process\
+      \ safety). Document and archive licensing decisions."
+    level: 2
+    lft: 91
+    rght: 92
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CA-7
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-CA-CA-7
+    order: 6
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-CA
+    title: Continuous Monitoring
+    description: "Provide continuous monitoring of OT systems for anomalies or deviations\
+      \ in security controls. \n Implement an ongoing monitoring program that includes\
+      \ EO staff.  \n Ensure that monitoring does not disrupt OT operations. \n Automate\
+      \ the collection and analysis of event logs when possible. Adjust the frequency\
+      \ of monitoring based on risks and operational requirements."
+    level: 2
+    lft: 93
+    rght: 94
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CA-8
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-CA-CA-8
+    order: 7
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-CA
+    title: Penetration Testing
+    description: "Penetration tests are performed to identify potential vulnerabilities\
+      \ in OT systems. \n Carefully plan testing to avoid impacts to operations. \n\
+      \  Perform testing on a simulated system rather than on production.  \n Organize\
+      \ testing during maintenance periods. Verify that testing does not compromise\
+      \ industrial safety."
+    level: 2
+    lft: 95
+    rght: 96
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CA-9
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-CA-CA-9
+    order: 8
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-CA
+    title: Internal System Connections
+    description: "Internal connections to the OTs must be checked and documented.\
+      \ \n Define a procedure for the secure destruction of critical components. \
+      \ \n Follow e-waste disposal regulations.  \n Ensure traceability of disposed\
+      \ components to avoid potential leaks."
+    level: 2
+    lft: 97
+    rght: 98
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CM
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-CM
+    order: 5
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c
+    title: Configuration management
+    description: ''
+    level: 1
+    lft: 100
+    rght: 119
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CM-1
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-CM-CM-1
+    order: 1
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-CM
+    title: Policy and Procedures
+    description: "Policy and Procedures Description: Establish and document a policy\
+      \ and procedures for managing OT configurations. \n   Develop a configuration\
+      \ management policy specific to OT systems. Define procedures for managing hardware\
+      \ and software configurations. \n  Ensure that employees and contractors understand\
+      \ and comply with these procedures."
+    level: 2
+    lft: 101
+    rght: 102
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CM-2
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-CM-CM-2
+    order: 2
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-CM
+    title: Baseline Configuration
+    description: "Baseline Configuration Description: Maintain a baseline for OT systems.\
+      \  \n Document the initial system configurations and compare them to the current\
+      \ configurations. Automate configuration management if possible. \n  Keep a\
+      \ history of previous configurations for reference and recovery when needed."
+    level: 2
+    lft: 103
+    rght: 104
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CM-3
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-CM-CM-3
+    order: 3
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-CM
+    title: Configuration Change Control
+    description: "Manage changes to OT configurations through a formal process.  \
+      \ \n Establish a process for requesting and approving configuration changes.\
+      \  \n Test and validate changes before they are released to production. Document\
+      \ all changes made to systems."
+    level: 2
+    lft: 105
+    rght: 106
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CM-4
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-CM-CM-4
+    order: 4
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-CM
+    title: Impact Analysis
+    description: "Analyze the impacts of configuration changes on the security and\
+      \ availability of OT systems.  \n Perform tests in a separate environment before\
+      \ applying a change.  \n Verify that new configurations meet security requirements.\
+      \  \n Include safety and security teams in the impact assessment process."
+    level: 2
+    lft: 107
+    rght: 108
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CM-5
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-CM-CM-5
+    order: 5
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-CM
+    title: Access Restrictions for Change
+    description: "Limit access to critical configurations to prevent unauthorized\
+      \ changes.  \n  Use mode switches on programmable logic controllers (PLCs) to\
+      \ prevent unauthorized changes. \n  Enforce strict authentication for administrative\
+      \ access to configurations. Set up an audit trail to track changes made."
+    level: 2
+    lft: 109
+    rght: 110
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CM-6
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-CM-CM-6
+    order: 6
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-CM
+    title: Configuration Settings
+    description: "Define, apply, and verify configuration settings for OT systems.\
+      \  \n  Centralize the management of configuration settings.  \n Set up alerts\
+      \ for unauthorized changes to settings.  \n Automate the application of security\
+      \ configurations on OT devices."
+    level: 2
+    lft: 111
+    rght: 112
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CM-7
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-CM-CM-7
+    order: 7
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-CM
+    title: Least Functionality
+    description: "Reducing the functionality of OT systems to what is strictly necessary.\
+      \   \n Disable non-essential ports and services on devices.  \n Enforce an explicit\
+      \ authorization policy for the software and protocols used.  \n Perform periodic\
+      \ reviews of enabled features."
+    level: 2
+    lft: 113
+    rght: 114
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CM-8
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-CM-CM-8
+    order: 8
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-CM
+    title: System Component Inventory
+    description: "Maintain an accurate inventory of OT system hardware and software\
+      \ components.   \n Update inventory when adding or removing components.  \n\
+      \ Use automated tools to detect unauthorized components. Ensure the traceability\
+      \ of critical equipment."
+    level: 2
+    lft: 115
+    rght: 116
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CM-9
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-CM-CM-9
+    order: 9
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-CM
+    title: Configuration Management Plan
+    description: "Define a configuration management plan that includes responsibilities\
+      \ and methodologies applied.   \n Write a document detailing configuration management\
+      \ practices.  \n Integrate subcontractors and suppliers into the implementation\
+      \ of the plan.  \n Establish a process for updating and validating the plan."
+    level: 2
+    lft: 117
+    rght: 118
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CP
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-CP
+    order: 6
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c
+    title: Contingency Planning
+    description: ''
+    level: 1
+    lft: 120
+    rght: 141
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CP-1
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-CP-CP-1
+    order: 1
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-CP
+    title: Policy and Procedures
+    description: "Establish contingency planning policies and procedures specific\
+      \ to OT systems. \n  Develop a written policy that details continuity plans\
+      \ specific to OT operations. \n  Define roles and responsibilities in the event\
+      \ of an incident. \n  Ensure periodic policy review based on new threats and\
+      \ updates to OT infrastructures"
+    level: 2
+    lft: 121
+    rght: 122
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CP-2
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-CP-CP-2
+    order: 2
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-CP
+    title: Contingency Plan
+    description: "Implement a detailed contingency plan for the resumption of operations\
+      \ in the event of an incident affecting OT systems. \n  \n  Write an OT contingency\
+      \ plan integrating the scenarios of outages, cyberattacks and natural disasters.\
+      \ \n  Regularly test this plan with exercises and simulations. \n  Coordinate\
+      \ with other organizational plans (CP-2(1)). \n  Identify critical assets to\
+      \ prioritize in the event of a crisis (CP-2(8"
+    level: 2
+    lft: 123
+    rght: 124
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CP-3
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-CP-CP-3
+    order: 3
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-CP
+    title: Contingency Training
+    description: "Train OT staff on contingency procedures. \n  \n  Organize training\
+      \ sessions for OT operators on incident management. \n  Conduct regular testing\
+      \ and assessments of employees' knowledge of business continuity. \n  Develop\
+      \ guides and manuals for quick reference during crises"
+    level: 2
+    lft: 125
+    rght: 126
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CP-4
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-CP-CP-4
+    order: 4
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-CP
+    title: Contingency Plan Testing
+    description: "Conduct tests and exercises of the contingency plan to ensure its\
+      \ effectiveness. \n  \n  Conduct annual contingency plan tests (CP-4(1)). \n\
+      \  Conduct real-world exercises to identify flaws in the plan. \n  Document\
+      \ lessons learned after each test and incorporate them into the updated plan."
+    level: 2
+    lft: 127
+    rght: 128
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CP-6
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-CP-CP-6
+    order: 5
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-CP
+    title: Alternate Storage Site
+    description: "Provide a secondary storage site for critical data and equipment.\
+      \ \n  \n  Identify a secure remote site to store backups and critical equipment.\
+      \ \n  Ensure connectivity and quick access to stored data and systems in the\
+      \ event of a crisis. \n  Regularly test access to backups to avoid errors during\
+      \ recovery"
+    level: 2
+    lft: 129
+    rght: 130
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CP-7
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-CP-CP-7
+    order: 6
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-CP
+    title: Alternate Processing Site
+    description: "Provide a secondary site to ensure business continuity in the event\
+      \ of a primary site outage. \n  \n  Establish a secondary infrastructure that\
+      \ can take over in the event of a major incident. \n  Define protocols for automatic\
+      \ or semi-automatic failover to the alternative site. \n  Regularly test the\
+      \ passage to the emergency site to ensure that it is working properly."
+    level: 2
+    lft: 131
+    rght: 132
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CP-8
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-CP-CP-8
+    order: 7
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-CP
+    title: Telecommunications Services
+    description: "Ensure critical communication services remain functional in the\
+      \ event of a disaster. \n  \n  Have alternative telecommunications providers\
+      \ in the event of a main network outage. \n  Establish redundant communication\
+      \ networks, such as satellite links or dedicated mobile networks. \n  Test the\
+      \ resilience of communication infrastructures in the face of outages or attacks."
+    level: 2
+    lft: 133
+    rght: 134
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CP-9
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-CP-CP-9
+    order: 8
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-CP
+    title: System Backup
+    description: "Perform regular and secure backups of OT systems and configurations.\
+      \ \n  \n  Define an automated backup policy with a frequency adapted to OT needs.\
+      \ \n  Store local and offsite copies to prevent loss in the event of an attack\
+      \ or failure. \n  Regularly test backup restoration to ensure integrity"
+    level: 2
+    lft: 135
+    rght: 136
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CP-10
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-CP-CP-10
+    order: 9
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-CP
+    title: System Recovery and Reconstitution
+    description: "Prepare procedures for the rapid recovery of systems after an incident.\
+      \ \n  \n  Define a clear recovery strategy for each type of outage or incident.\
+      \ \n  Maintain detailed documentation of the recovery steps of OT systems. \n\
+      \  Ensure that suppliers and partners are included in the recovery plan"
+    level: 2
+    lft: 137
+    rght: 138
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CP-12
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-CP-CP-12
+    order: 10
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-CP
+    title: Safe Mode
+    description: "Establish a secure mode of operation that allows OT systems to continue\
+      \ operating with limited capabilities in the event of a major incident. \n \
+      \ \n  Configure OT systems to switch to safe mode if a serious anomaly is detected.\
+      \ \n  Set alert and action thresholds to automatically trigger secure mode.\
+      \ \n  Test this mode regularly to ensure that it works properly in the event\
+      \ of an incident."
+    level: 2
+    lft: 139
+    rght: 140
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: IA
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-IA
+    order: 7
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c
+    title: Identification and Authentication
+    description: ''
+    level: 1
+    lft: 142
+    rght: 191
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: IA-1
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-IA-IA-1
+    order: 1
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-IA
+    title: Policy and Procedures
+    description: "Establishes policies and procedures for managing identification\
+      \ and authentication in an OT environment. \n   \n Define clear roles and responsibilities\
+      \ for identity and authentication management. \n Document processes for accessing\
+      \ OT systems. \n Train staff on best practices in identity management."
+    level: 2
+    lft: 143
+    rght: 144
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: IA-2
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-IA-IA-2
+    order: 2
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-IA
+    title: Identification and Authentication (Organizational Users)
+    description: "Ensures that only authorized users can access OT systems. \n  \n\
+      \ Implement multi-factor authentication (MFA) for sensitive accounts. \n Restrict\
+      \ the use of shared accounts and enforce strict access policies. \n Use strong\
+      \ authentication methods such as smart cards or tokens."
+    level: 2
+    lft: 145
+    rght: 146
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: IA-2(1)
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-IA-IA-2(1)
+    order: 3
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-IA
+    title: IA-2(1)
+    description: Require MFA for manager accounts.
+    level: 2
+    lft: 147
+    rght: 148
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: IA-2(2)
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-IA-IA-2(2)
+    order: 4
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-IA
+    title: IA-2(2)
+    description: Extend MFA to standard users.
+    level: 2
+    lft: 149
+    rght: 150
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: IA-2(5)
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-IA-IA-2(5)
+    order: 5
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-IA
+    title: IA-2(5)
+    description: Allow individual authentication while allowing group authentication
+      under certain conditions.
+    level: 2
+    lft: 151
+    rght: 152
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: IA-2(8)
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-IA-IA-2(8)
+    order: 6
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-IA
+    title: IA-2(8)
+    description: Prevent replay attacks via cryptographic mechanisms.
+    level: 2
+    lft: 153
+    rght: 154
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: IA-2(12)
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-IA-IA-2(12)
+    order: 7
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-IA
+    title: IA-2(12)
+    description: Accept secure identification cards (e.g. PIV cards) when applicable.
+    level: 2
+    lft: 155
+    rght: 156
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: IA-3
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-IA-IA-3
+    order: 8
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-IA
+    title: Device Identification and Authentication
+    description: "Ensures that devices connecting to OT systems are authenticated.\
+      \ \n  \n Implement authentication of OT devices before they can communicate.\
+      \ \n Use digital certificates for device authentication. \n Enforce strict asset\
+      \ identity management."
+    level: 2
+    lft: 157
+    rght: 158
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: IA-3(1)
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-IA-IA-3(1)
+    order: 9
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-IA
+    title: IA-3(1)
+    description: Two-way authentication via cryptography.
+    level: 2
+    lft: 159
+    rght: 160
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: IA-3(4)
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-IA-IA-3(4)
+    order: 10
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-IA
+    title: IA-3(4)
+    description: Verify the integrity of devices before they are connected.
+    level: 2
+    lft: 161
+    rght: 162
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: IA-4
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-IA-IA-4
+    order: 11
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-IA
+    title: Identifier Management
+    description: "Manage user and system credentials. \n  \n Assign unique identifiers\
+      \ to each user and device. \n Implement restrictions on the reuse of credentials.\
+      \ \n Differentiate identifiers according to access levels."
+    level: 2
+    lft: 163
+    rght: 164
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: IA-4(4)
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-IA-IA-4(4)
+    order: 12
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-IA
+    title: IA-4(4)
+    description: Indicate the status of users (e.g. employees, contractors, visitors).
+    level: 2
+    lft: 165
+    rght: 166
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: IA-5
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-IA-IA-5
+    order: 13
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-IA
+    title: Authenticator Management
+    description: "Management of authentication mechanisms used to protect access to\
+      \ systems. \n   \n Enforce robust password management policies (length, complexity,\
+      \ rotation). \n Prefer certificate-based authentication rather than passwords\
+      \ alone. \n Restrict the transmission of plaintext passwords over the network."
+    level: 2
+    lft: 167
+    rght: 168
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: IA-5(1)
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-IA-IA-5(1)
+    order: 14
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-IA
+    title: IA-5(1)
+    description: Enforce strict password policies.
+    level: 2
+    lft: 169
+    rght: 170
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: IA-5(2)
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-IA-IA-5(2)
+    order: 15
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-IA
+    title: IA-5(2)
+    description: Use of public key authentication.
+    level: 2
+    lft: 171
+    rght: 172
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: IA-5(6)
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-IA-IA-5(6)
+    order: 16
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-IA
+    title: IA-5(6)
+    description: Protects authentication means from compromise.
+    level: 2
+    lft: 173
+    rght: 174
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: IA-6
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-IA-IA-6
+    order: 17
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-IA
+    title: Authentication Feedback
+    description: "Restricts the display of authentication information to prevent accidental\
+      \ leaks. \n  \n Hide on-screen password entries. \n Prevent reuse of authentication\
+      \ responses"
+    level: 2
+    lft: 175
+    rght: 176
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: IA-7
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-IA-IA-7
+    order: 18
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-IA
+    title: Cryptographic Module Authentication
+    description: "Verifies the authenticity of the cryptographic modules used. \n\
+      \  \n Ensure that cryptographic modules are certified and compliant with standards\
+      \ (e.g. FIPS 140-3). \n Restrict access to cryptographic modules to authorized\
+      \ users."
+    level: 2
+    lft: 177
+    rght: 178
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: IA-8
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-IA-IA-8
+    order: 19
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-IA
+    title: Identification and Authentication (Non-Organizational Users)
+    description: "Manage authentication of external users accessing OT systems. \n\
+      \  \n Implement specific controls for third-party access. \n Require MFA for\
+      \ external connections."
+    level: 2
+    lft: 179
+    rght: 180
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: IA-8(1)
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-IA-IA-8(1)
+    order: 20
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-IA
+    title: IA-8(1)
+    description: Accept PIV cards from other agencies.
+    level: 2
+    lft: 181
+    rght: 182
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: IA-8(2)
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-IA-IA-8(2)
+    order: 21
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-IA
+    title: IA-8(2)
+    description: Accept third-party authenticators.
+    level: 2
+    lft: 183
+    rght: 184
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: IA-8(4)
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-IA-IA-8(4)
+    order: 22
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-IA
+    title: IA-8(4)
+    description: Apply standardized authentication profiles.
+    level: 2
+    lft: 185
+    rght: 186
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: IA-11
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-IA-IA-11
+    order: 23
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-IA
+    title: Re-authentication
+    description: "Requires re-authentication after a period of inactivity or during\
+      \ sensitive actions. \n  \n Enforce re-authentication after a certain session\
+      \ time. \n Require re-authentication to access certain critical resources."
+    level: 2
+    lft: 187
+    rght: 188
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: IA-12
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-IA-IA-12
+    order: 24
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-IA
+    title: Identity Proofing
+    description: "Verifies users' identities before they register. \n  \n Implement\
+      \ multi-step identity verification procedures. \n Require documentary proof\
+      \ of identity before the credentials are issued."
+    level: 2
+    lft: 189
+    rght: 190
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: IR
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-IR
+    order: 8
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c
+    title: Incident Response
+    description: ''
+    level: 1
+    lft: 192
+    rght: 209
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: IR-1
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-IR-IR-1
+    order: 1
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-IR
+    title: Policy and Procedures
+    description: "Establish a clear policy and procedures for incident management.\
+      \ \n  \n Define EO-specific procedures for responding to incidents. \n Ensure\
+      \ alignment with IT and cybersecurity policies. \n Train OT staff on incident\
+      \ response requirements."
+    level: 2
+    lft: 193
+    rght: 194
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: IR-2
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-IR-IR-2
+    order: 2
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-IR
+    title: Incident Response Training
+    description: "Training of staff on best practices in incident response. \n Organize\
+      \ regular training sessions for OT teams. \n Conduct simulated incidents (IR-2(1)).\
+      \ \n Deploy automated training environments (IR-2(2))."
+    level: 2
+    lft: 195
+    rght: 196
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: IR-3
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-IR-IR-3
+    order: 3
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-IR
+    title: Incident Response Testing
+    description: "Test the ability of systems and teams to respond to incidents. \n\
+      \  \n Conduct hands-on incident management exercises. \n Coordinate these tests\
+      \ with other plans (continuity, disaster recovery) (IR-3(2)). \n Analyze results\
+      \ and improve procedures"
+    level: 2
+    lft: 197
+    rght: 198
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: IR-4
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-IR-IR-4
+    order: 4
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-IR
+    title: Incident Handling
+    description: "Manage incidents in real time to limit their impact. \n  \n Implement\
+      \ automation processes (IR-4(1)). \n Correlate incident information to other\
+      \ sources for better analysis (IR-4(4)). \n Integrate an OT Incident Response\
+      \ Team (IR-4(11)). \n Collaborate with vendors and partners to manage embedded\
+      \ component incidents."
+    level: 2
+    lft: 199
+    rght: 200
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: IR-5
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-IR-IR-5
+    order: 5
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-IR
+    title: Incident Monitoring
+    description: "Actively monitor for security incidents. \n  \n Deploy automated\
+      \ incident collection and analysis tools (IR-5(1)). \n Continuously monitor\
+      \ OT systems and identify anomalies. \n Set up automated alerts for critical\
+      \ incidents"
+    level: 2
+    lft: 201
+    rght: 202
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: IR-6
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-IR-IR-6
+    order: 6
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-IR
+    title: Incident Reporting
+    description: "Formalize incident reporting to internal and external stakeholders.\
+      \ \n  \n Ensure rapid escalation of incidents to the teams concerned. \n Automate\
+      \ reporting for efficiency (IR-6(1)). \n Coordinating reports with the supply\
+      \ chain and partners (IR-6(3)). \n Collaborate with international organizations\
+      \ and CERTs (Cyber Emergency Response Teams)."
+    level: 2
+    lft: 203
+    rght: 204
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: IR-7
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-IR-IR-7
+    order: 7
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-IR
+    title: Incident Response Assistance
+    description: "Provide support to assist OT teams with incident management. \n\
+      \  \n Set up a help desk for OT incidents. \n Automate information management\
+      \ and resource availability (IR-7(1)). \n Develop a network of partners specialized\
+      \ in OT incident response."
+    level: 2
+    lft: 205
+    rght: 206
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: IR-8
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-IR-IR-8
+    order: 8
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-IR
+    title: Incident Response Plan
+    description: "Develop a detailed plan to organize incident response. \n  \n Define\
+      \ the roles and responsibilities of staff. \n Create an incident response workflow.\
+      \ \n Integrate a classification of incidents based on their OT impact. \n Document\
+      \ internal and external contacts to be notified in the event of an incident"
+    level: 2
+    lft: 207
+    rght: 208
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MA
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-MA
+    order: 9
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c
+    title: Maintenance
+    description: ''
+    level: 1
+    lft: 210
+    rght: 225
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MA-1
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-MA-MA-1
+    order: 1
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-MA
+    title: Policy and Procedures
+    description: "Defines maintenance policies and procedures specific to OT environments.\
+      \ \n  Tailors these policies to the unique needs of industrial systems. \n \
+      \ \n  Write and maintain documented procedures for the maintenance of OT equipment.\
+      \ \n  Integrate cybersecurity requirements into maintenance policies. \n  Train\
+      \ maintenance personnel on the cybersecurity risks associated with interventions."
+    level: 2
+    lft: 211
+    rght: 212
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MA-2
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-MA-MA-2
+    order: 2
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-MA
+    title: Controlled Maintenance
+    description: "Ensures that equipment maintenance is planned, authorized, and tracked.\
+      \ \n  Preserves the integrity and safety of OT components during interventions.\
+      \ \n  \n  Implement a process for validating maintenance interventions. \n \
+      \ Document each intervention in a secure maintenance log. \n  Verify the integrity\
+      \ of systems after each maintenance operation"
+    level: 2
+    lft: 213
+    rght: 214
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MA-3
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-MA-MA-3
+    order: 3
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-MA
+    title: Maintenance Tools
+    description: "Controls the use of maintenance tools to avoid the risk of compromise.\
+      \ \n  Includes monitoring of storage media and external devices used during\
+      \ interventions. \n  \n  Restrict the use of unapproved maintenance tools. \n\
+      \  Check and sanitize tools before connecting them to OT systems. \n  Apply\
+      \ measures to protect against copying and exfiltration of data on external media."
+    level: 2
+    lft: 215
+    rght: 216
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MA-4
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-MA-MA-4
+    order: 4
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-MA
+    title: Nonlocal Maintenance
+    description: "Manages maintenance interventions carried out remotely via secure\
+      \ connections. \n  Implements mechanisms for monitoring and tracing remote access.\
+      \ \n  \n  Use secure connections for any remote maintenance (VPN, strong authentication).\
+      \ \n  Record and audit all remote maintenance sessions (logs and captures).\
+      \ \n  Define procedures for automatic access shut-off after the intervention"
+    level: 2
+    lft: 217
+    rght: 218
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MA-5
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-MA-MA-5
+    order: 5
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-MA
+    title: Maintenance Personnel
+    description: "Ensures that only authorized individuals can perform maintenance\
+      \ on OT systems. \n  Involves background checks and assigning specific permissions.\
+      \ \n  \n  Implement a clearance control process for maintenance technicians.\
+      \ \n  Limit access to only necessary equipment based on the operator's role.\
+      \ \n  Conduct regular security checks on maintenance personnel"
+    level: 2
+    lft: 219
+    rght: 220
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MA-6
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-MA-MA-6
+    order: 6
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-MA
+    title: Timely Maintenance
+    description: "Ensures that maintenance operations are carried out in a timely\
+      \ manner to avoid critical failures. \n  Prevents failures through preventive\
+      \ maintenance programs. \n  \n  Establish a preventive maintenance schedule\
+      \ to avoid unexpected interruptions. \n  Use monitoring sensors to detect anomalies\
+      \ before the outage. \n  Prioritize maintenance of critical components to avoid\
+      \ security risks."
+    level: 2
+    lft: 221
+    rght: 222
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MA-7
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-MA-MA-7
+    order: 7
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-MA
+    title: Field Maintenance
+    description: "Manages maintenance interventions carried out directly in the field\
+      \ (off-site). \n  Involves specific precautions for sensitive or critical OT\
+      \ equipment. \n  \n  Identify systems that require special calibration or controlled\
+      \ maintenance. \n  Restrict maintenance to qualified people with specific tools.\
+      \ \n  Verify the compliance of interventions with regulatory and industrial\
+      \ standards."
+    level: 2
+    lft: 223
+    rght: 224
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MP
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-MP
+    order: 10
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c
+    title: Media Protection
+    description: ''
+    level: 1
+    lft: 226
+    rght: 241
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MP-1
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-MP-MP-1
+    order: 1
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-MP
+    title: Policy and Procedures
+    description: "Establishes policies and procedures to manage and protect media\
+      \ containing sensitive information, including those in OT environments. \n \
+      \ \n Define a specific policy for the management of OT storage media. \n Identify\
+      \ the special requirements related to OT-IT interactions. \n Ensure that these\
+      \ procedures are regularly updated according to risks and emerging threats."
+    level: 2
+    lft: 227
+    rght: 228
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MP-2
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-MP-MP-2
+    order: 2
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-MP
+    title: Media Access
+    description: "Controls access to physical and digital media to prevent unauthorized\
+      \ access. \n  \n Restrict access to media to authorized users only. \n Implement\
+      \ authentication checks before use. \n Regularly audit access for anomalies"
+    level: 2
+    lft: 229
+    rght: 230
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MP-3
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-MP-MP-3
+    order: 3
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-MP
+    title: Media Marking
+    description: "Ensures that media containing sensitive information is properly\
+      \ labeled to prevent data leakage and mismanagement. \n  \n Clearly label all\
+      \ media containing critical information. \n Use appropriate security classifications\
+      \ for OT media. \n Train staff on the importance of marking and safe handling\
+      \ of media."
+    level: 2
+    lft: 231
+    rght: 232
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MP-4
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-MP-MP-4
+    order: 4
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-MP
+    title: Media Storage
+    description: "Defines measures to securely store physical and digital media to\
+      \ prevent unauthorized access or alteration. \n  \n Store sensitive media in\
+      \ secure areas with restricted access. \n Use safes or locked cabinets for critical\
+      \ media. \n Control and log access to physical and digital media"
+    level: 2
+    lft: 233
+    rght: 234
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MP-5
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-MP-MP-5
+    order: 5
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-MP
+    title: Media Transport
+    description: "Establishes secure transport protocols to prevent data exposure\
+      \ when moving media. \n  \n Encrypt the data stored on the media being transported.\
+      \ \n Use secure means of transport with supervision (e.g. authorised personnel,\
+      \ secure transport chains). \n Establish procedures for tracking media in transit"
+    level: 2
+    lft: 235
+    rght: 236
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MP-6
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-MP-MP-6
+    order: 6
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-MP
+    title: Media Sanitization
+    description: "Ensures that media is properly cleaned or destroyed before disposal\
+      \ or reuse to prevent unauthorized data recovery. \n  \n Apply standards-compliant\
+      \ data suppression methods (e.g., NIST SP 800-88). \n Check that the media is\
+      \ effectively disinfected before they are recycled. \n Document all media destruction\
+      \ procedures."
+    level: 2
+    lft: 237
+    rght: 238
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MP-7
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-MP-MP-7
+    order: 7
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-MP
+    title: Media Use
+    description: "Sets restrictions on media usage to prevent data leakage and malware\
+      \ infections. \n  \n Prohibit the use of unauthorized removable media on OT\
+      \ systems. \n Implement tools to control and log access to media. \n Train employees\
+      \ on the risks of inappropriate media use."
+    level: 2
+    lft: 239
+    rght: 240
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PE
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-PE
+    order: 11
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c
+    title: Physical and Environmental Protection
+    description: ''
+    level: 1
+    lft: 242
+    rght: 267
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PE-1
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-PE-PE-1
+    order: 1
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-PE
+    title: Policy and Procedures
+    description: "Defines policies and procedures for the physical and environmental\
+      \ protection of OT systems. This includes regulatory aspects and EO-specific\
+      \ requirements. \n  \n  Establish physical security policies that are appropriate\
+      \ for OT systems. \n  Develop documented procedures for physical access, monitoring,\
+      \ and infrastructure management. \n  Ensure regulatory compliance with applicable\
+      \ laws and standards"
+    level: 2
+    lft: 243
+    rght: 244
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PE-2
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-PE-PE-2
+    order: 2
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-PE
+    title: Physical Access Authorizations
+    description: "Manages physical access authorization to areas containing critical\
+      \ OT equipment. \n  \n  Set up an allowlist to restrict access to OT areas.\
+      \ \n  Use access badges and biometric systems to identify authorized users.\
+      \ \n  Ensure regular review of access to remove obsolete permissions."
+    level: 2
+    lft: 245
+    rght: 246
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PE-3
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-PE-PE-3
+    order: 3
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-PE
+    title: Physical Access Control
+    description: "Implements physical controls to restrict and monitor access to OT\
+      \ facilities. \n  \n  Install physical barriers (secure gates, fences, etc.).\
+      \ \n  Deploy surveillance cameras and alarms. \n  Enforce strict access control\
+      \ in case of emergency to ensure the safety of critical equipment."
+    level: 2
+    lft: 247
+    rght: 248
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PE-6
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-PE-PE-6
+    order: 4
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-PE
+    title: Monitoring Physical Access
+    description: "Monitors physical access to OT systems and infrastructure. \n  \n\
+      \  Use intrusion sensors and alarms. \n  Provide real-time video monitoring.\
+      \ \n  Maintain an I/O history for incident analysis"
+    level: 2
+    lft: 249
+    rght: 250
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PE-8
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-PE-PE-8
+    order: 5
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-PE
+    title: Visitor Access Records
+    description: "Records visitor access to sensitive areas. \n  \n  Maintain a visitor\
+      \ log with identity and reason for visit. \n  Supervise visits by authorized\
+      \ personnel. \n  Restricting access to critical areas to employees only"
+    level: 2
+    lft: 251
+    rght: 252
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PE-9
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-PE-PE-9
+    order: 6
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-PE
+    title: Power Equipment and Cabling
+    description: "Secures electrical equipment and wiring from damage and sabotage.\
+      \ \n  \n  Use cable trays that are secure and protected from interference. \n\
+      \  Establish restricted areas for access to electrical equipment. \n  Monitor\
+      \ the temperature and health of power systems"
+    level: 2
+    lft: 253
+    rght: 254
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PE-10
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-PE-PE-10
+    order: 7
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-PE
+    title: Emergency Shutoff
+    description: "Allows for the emergency shutdown of certain critical OT systems\
+      \ in the event of an incident. \n  \n  Implement emergency shutdown procedures.\
+      \ \n  Test the emergency stop buttons regularly. \n  Ensure that the emergency\
+      \ stop does not cause additional danger."
+    level: 2
+    lft: 255
+    rght: 256
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PE-11
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-PE-PE-11
+    order: 8
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-PE
+    title: Emergency Power
+    description: "Manages backup power for critical OT systems. \n  Install backup\
+      \ UPS and generators. \n  Test the automatic failover capability regularly.\
+      \ \n  Ensure redundant power to prevent critical failures"
+    level: 2
+    lft: 257
+    rght: 258
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PE-12
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-PE-PE-12
+    order: 9
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-PE
+    title: Emergency Lighting
+    description: "Provides emergency lighting in the event of a power outage. \n \
+      \ \n  Install stand-alone emergency lights. \n  Periodically check the capacity\
+      \ of the batteries. \n  Ensure critical areas remain visible in the event of\
+      \ an incident"
+    level: 2
+    lft: 259
+    rght: 260
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PE-13
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-PE-PE-13
+    order: 10
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-PE
+    title: Fire Protection
+    description: "Protects OT installations from fire hazards. \n  \n  Install smoke\
+      \ detectors and sprinklers. \n  Ensure that fire suppression systems are suitable\
+      \ for OT environments (avoid water in certain areas). \n  Conduct regular testing\
+      \ of firefighting equipment"
+    level: 2
+    lft: 261
+    rght: 262
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PE-14
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-PE-PE-14
+    order: 11
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-PE
+    title: Environmental Controls
+    description: "Manages temperature, humidity and other environmental parameters.\
+      \ \n  \n  Install HVAC systems suitable for OT infrastructures. \n  Monitor\
+      \ environmental conditions in real-time. \n  Use equipment that is designed\
+      \ to withstand extreme conditions."
+    level: 2
+    lft: 263
+    rght: 264
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PE-15
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-PE-PE-15
+    order: 12
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-PE
+    title: Water Damage Protection
+    description: "Prevents water damage to OT equipment. \n  \n  Install leak sensors\
+      \ and automatic shut-off valves. \n  Ensure that wiring and equipment are protected\
+      \ from water. \n  Regularly test drainage and drainage systems."
+    level: 2
+    lft: 265
+    rght: 266
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PL
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-PL
+    order: 12
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c
+    title: Planning
+    description: ''
+    level: 1
+    lft: 268
+    rght: 283
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PL-1
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-PL-PL-1
+    order: 1
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-PL
+    title: Policy and Procedures
+    description: "This control requires the establishment of security policies and\
+      \ procedures that are appropriate for OT environments and how they interact\
+      \ with non-OT systems. \n  \n  Draft and approve a security policy specific\
+      \ to OTs. \n  Define roles and responsibilities for OT cybersecurity management.\
+      \ \n  Establish a process for updating and revising policies based on technological\
+      \ developments and threats."
+    level: 2
+    lft: 269
+    rght: 270
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PL-2
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-PL-PL-2
+    order: 2
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-PL
+    title: System Security and Privacy Plans
+    description: "Develop and maintain a security and privacy plan for OT systems,\
+      \ to ensure consistency in risk management. \n  \n  Develop an OT security planning\
+      \ document outlining the security controls and measures in place. \n  Integrate\
+      \ specific risk management scenarios into critical OT systems. \n  Achieve inter-system\
+      \ coordination to prevent a low-impact system from compromising a high-impact\
+      \ system"
+    level: 2
+    lft: 271
+    rght: 272
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PL-4
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-PL-PL-4
+    order: 3
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-PL
+    title: Rules of Behavior
+    description: "Define rules of behavior to be followed to ensure the secure use\
+      \ of OT systems. \n  \n  Establish a clear access and usage policy for OT users.\
+      \ \n  Train operators in good cybersecurity practices. \n  Raise awareness of\
+      \ the risks of non-compliant actions, such as installing unauthorized software."
+    level: 2
+    lft: 273
+    rght: 274
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PL-7
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-PL-PL-7
+    order: 4
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-PL
+    title: Concept of Operations
+    description: "Document known operational procedures and analyze their relationship\
+      \ with IT and OT technologies. \n  \n  Write a reference document detailing\
+      \ OT business processes. \n  Identify critical interdependencies between IT\
+      \ and OT. \n  Implement an OT incident response guide based on existing procedures."
+    level: 2
+    lft: 275
+    rght: 276
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PL-8
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-PL-PL-8
+    order: 5
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-PL
+    title: Security and Privacy Architecture
+    description: "Establish a robust security and privacy architecture for OT systems.\
+      \ \n  \n  Implement a \"Defense in Depth\" approach. \n  Segment OT networks\
+      \ to limit the spread of attacks. \n  Integrate encryption and authentication\
+      \ controls adapted to OT constraints."
+    level: 2
+    lft: 277
+    rght: 278
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PL-9
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-PL-PL-9
+    order: 6
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-PL
+    title: Centralized Management
+    description: "Centrally manage OT security, including breach remediation, malware\
+      \ protection, and event logging. \n  \n  Implement a centralized OT vulnerability\
+      \ management platform. \n  Automate security log monitoring and anomaly detection.\
+      \ \n  Manage organization-wide security updates."
+    level: 2
+    lft: 279
+    rght: 280
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PL-10
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-PL-PL-10
+    order: 7
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-PL
+    title: Baseline Selection
+    description: "Select an appropriate security baseline based on OT risks and constraints.\
+      \ \n  \n  Define minimum security standards for OT equipment and infrastructure.\
+      \ \n  Implement selection criteria for OT suppliers and equipment. \n  Perform\
+      \ compliance analyses to validate the implementation of baselines."
+    level: 2
+    lft: 281
+    rght: 282
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PM
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-PM
+    order: 13
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c
+    title: Organization-Wide Information Security Program Management Controls
+    description: ''
+    level: 1
+    lft: 284
+    rght: 297
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PM-1
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-PM-PM-1
+    order: 1
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-PM
+    title: Information Security Program Plan
+    description: "The information security program plan defines the structure, objectives,\
+      \ resources, and responsibilities to ensure the ongoing management of cyber\
+      \ security. \n  \n  Develop and document an information security plan covering\
+      \ all OT and IT systems. \n  Define cybersecurity roles and responsibilities.\
+      \ \n  Establish a process for evaluating and regularly updating the plan. \n\
+      \  Coordinate with other organizational initiatives (risk management, safety,\
+      \ regulatory compliance)."
+    level: 2
+    lft: 285
+    rght: 286
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PM-2
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-PM-PM-2
+    order: 2
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-PM
+    title: Information Security Program Leadership Role
+    description: "Refers to a manager or team responsible for leading and managing\
+      \ the information security program. \n  \n  Appoint a cybersecurity program\
+      \ manager (e.g., CISO, OT manager). \n  Clearly define their responsibilities\
+      \ and authority. \n  Coordinate with other stakeholders in the organization."
+    level: 2
+    lft: 287
+    rght: 288
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PM-3
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-PM-PM-3
+    order: 3
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-PM
+    title: Information Security and Privacy Resources
+    description: "Ensure the availability of the necessary resources (human, financial\
+      \ and technological) for the implementation of the security program. \n  \n\
+      \  Allocate a specific budget to OT cybersecurity. \n  Identify and train qualified\
+      \ personnel in industrial cybersecurity. \n  Implement tools and technologies\
+      \ for monitoring and protecting OT systems."
+    level: 2
+    lft: 289
+    rght: 290
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PM-4
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-PM-PM-4
+    order: 4
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-PM
+    title: Plan of Action and Milestones Process
+    description: "Defines a formal process for identifying, tracking, and resolving\
+      \ cybersecurity gaps. \n  \n  Establish a register of risks and corrective actions.\
+      \ \n  Assign responsibilities and timelines for each action. \n  Ensure regular\
+      \ follow-up and updates of action plans"
+    level: 2
+    lft: 291
+    rght: 292
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PM-5
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-PM-PM-5
+    order: 5
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-PM
+    title: System Inventory
+    description: "Maintain an accurate inventory of information systems and OT equipment.\
+      \ \n  \n  Document all OT and IT assets in a centralized ledger. \n  Ensure\
+      \ regular updates of equipment configurations and connections. \n  Identify\
+      \ critical components that require enhanced protection"
+    level: 2
+    lft: 293
+    rght: 294
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PM-6
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-PM-PM-6
+    order: 6
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-PM
+    title: Measures of Performance
+    description: "Establish indicators to measure the effectiveness of the security\
+      \ program. \n  \n  Define KPIs (Key Performance Indicators) to track compliance\
+      \ with cybersecurity policies. \n  Conduct regular audits to assess the performance\
+      \ of security measures. \n  Use dashboards to monitor trends and identify areas\
+      \ for improvement."
+    level: 2
+    lft: 295
+    rght: 296
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PS
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-PS
+    order: 14
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c
+    title: Personnel Security
+    description: ''
+    level: 1
+    lft: 298
+    rght: 317
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PS-1
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-PS-PS-1
+    order: 1
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-PS
+    title: Policy and Procedures
+    description: "Establish policies and procedures for the management of personnel\
+      \ security, including responsibilities and processes for the selection, hiring,\
+      \ evaluation, training and separation of employees. \n   \n Write a personnel\
+      \ security policy specific to OT systems. \n Train staff on the safety requirements\
+      \ of operations. \n Periodically evaluate the effectiveness of procedures."
+    level: 2
+    lft: 299
+    rght: 300
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PS-2
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-PS-PS-2
+    order: 2
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-PS
+    title: Position Risk Designation
+    description: "Identify critical positions and assign a level of risk based on\
+      \ their responsibilities and access to sensitive resources.  \n Use industry-specific\
+      \ regulations to define risk levels. \n Perform a job analysis to determine\
+      \ safety requirements. \n Regularly update risk designations based on evolving\
+      \ threats."
+    level: 2
+    lft: 301
+    rght: 302
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PS-3
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-PS-PS-3
+    order: 3
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-PS
+    title: Personnel Screening
+    description: "Conduct background checks on employees and contractors based on\
+      \ their level of access to OT systems. \n   \n Implement a pre-employment background\
+      \ check process. \n Perform periodic checks for employees in sensitive positions.\
+      \ \n Apply enhanced checks for system administrators and other critical roles."
+    level: 2
+    lft: 303
+    rght: 304
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PS-4
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-PS-PS-4
+    order: 4
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-PS
+    title: Personnel Termination
+    description: "Define a secure employee departure management process to minimize\
+      \ security risks related to unauthorized residual access. \n   \n Immediately\
+      \ revoke access to OT systems after the departure notification. \n Ensure the\
+      \ return of all equipment and access badges. \n Conduct post-departure follow-up\
+      \ to ensure that no security breaches have occurred."
+    level: 2
+    lft: 305
+    rght: 306
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PS-5
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-PS-PS-5
+    order: 5
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-PS
+    title: Personnel Transfer
+    description: "Manage the internal transfer of employees to adapt their access\
+      \ privileges to their new responsibilities. \n   \n Update the access rights\
+      \ of transferred employees. \n Inform new departments of security responsibilities.\
+      \ \n Verify that the old extension does not retain any residual access"
+    level: 2
+    lft: 307
+    rght: 308
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PS-6
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-PS-PS-6
+    order: 6
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-PS
+    title: Access Agreements
+    description: "Ensure that any employee or contractor with access to OT systems\
+      \ understands and agrees to the security requirements and associated responsibilities.\
+      \ \n   \n Draft clear and detailed access agreements. \n Require the signing\
+      \ of a confidentiality and security compliance agreement before any access.\
+      \ \n Conduct periodic reminders of user obligations"
+    level: 2
+    lft: 309
+    rght: 310
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PS-7
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-PS-PS-7
+    order: 7
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-PS
+    title: External Personnel Security
+    description: "Apply specific controls for external service providers, subcontractors\
+      \ and consultants with access to critical infrastructure. \n   \n Impose background\
+      \ checks on contractors. \n Restrict their access to only the resources necessary\
+      \ for their missions. \n Implement security training and awareness sessions."
+    level: 2
+    lft: 311
+    rght: 312
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PS-8
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-PS-PS-8
+    order: 8
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-PS
+    title: Personnel Sanctions
+    description: "Define a disciplinary framework for non-compliance with security\
+      \ policies. \n   \n Establish a clear disciplinary procedure. \n Communicate\
+      \ to employees the consequences of violations of safety rules. \n Implement\
+      \ a follow-up of violations and penalties applied."
+    level: 2
+    lft: 313
+    rght: 314
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PS-9
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-PS-PS-9
+    order: 9
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-PS
+    title: Position Descriptions
+    description: "Ensure that each job description includes security responsibilities\
+      \ and requirements for the protection of critical assets. \n   \n Add a safety\
+      \ section in all job descriptions. \n Clarify cybersecurity and OT protection\
+      \ expectations for each role. \n Train employees on their specific responsibilities\
+      \ for OT security."
+    level: 2
+    lft: 315
+    rght: 316
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RA
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-RA
+    order: 15
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c
+    title: Risk Assessment
+    description: ''
+    level: 1
+    lft: 318
+    rght: 329
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RA-1
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-RA-RA-1
+    order: 1
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-RA
+    title: Policy and Procedures
+    description: "Define a policy and procedures for assessing cybersecurity risks\
+      \ in an OT environment. \n Develop a policy adapted to OT systems, taking into\
+      \ account the interdependencies with IT systems. \n Ensure that the policy covers\
+      \ threat assessments specific to industrial environments. \n Train OT and IT\
+      \ teams on how to apply risk assessment procedures."
+    level: 2
+    lft: 319
+    rght: 320
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RA-2
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-RA-RA-2
+    order: 2
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-RA
+    title: Security Categorization
+    description: "Determine the level of impact of OT systems based on potential threats\
+      \ and operational requirements. \n Use Process Hazard Analysis (PHA) and Functional\
+      \ Safety Assessments. \n Classify OT assets according to their criticality to\
+      \ production and safe operations. \n Adapt protective measures according to\
+      \ the level of risk assigned to OT systems"
+    level: 2
+    lft: 321
+    rght: 322
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RA-3
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-RA-RA-3
+    order: 3
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-RA
+    title: Risk Assessment
+    description: "Identify and assess cybersecurity risks based on potential threats,\
+      \ vulnerabilities, and impacts. \n Perform regular risk assessments by integrating\
+      \ scenarios specific to OT environments (e.g. SCADA compromise). \n Combine\
+      \ cybersecurity and industrial engineering experts for in-depth threat analysis.\
+      \ \n Assess the impact of threats on critical infrastructure and business continuity."
+    level: 2
+    lft: 323
+    rght: 324
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RA-5
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-RA-RA-5
+    order: 4
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-RA
+    title: Vulnerability Monitoring and Scanning
+    description: "Implement mechanisms to monitor and detect vulnerabilities in OT\
+      \ systems. \n Perform vulnerability scans with tools adapted to OT environments\
+      \ (e.g. passive rather than active analysis to avoid disruptions). \n Maintain\
+      \ an inventory of OT assets and cross-reference it with recognized vulnerability\
+      \ databases (CISA, NIST, NVD). \n Plan vulnerability assessments during periods\
+      \ of planned shutdown of industrial systems"
+    level: 2
+    lft: 325
+    rght: 326
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RA-9
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-RA-RA-9
+    order: 5
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-RA
+    title: Criticality Analysis
+    description: "Determine the critical components of an OT environment and their\
+      \ impact in the event of a failure or attack. \n Define criticality criteria\
+      \ based on production and safety implications. \n Assess the interdependencies\
+      \ between OT and IT components to identify points of vulnerability. \n Implement\
+      \ specific mitigation measures for assets identified as critical."
+    level: 2
+    lft: 327
+    rght: 328
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SA
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SA
+    order: 16
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c
+    title: System and Services Acquisition
+    description: ''
+    level: 1
+    lft: 330
+    rght: 341
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SA-1
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SA-SA-1
+    order: 1
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SA
+    title: Policy and Procedures
+    description: "Establish policies and procedures to ensure that the procurement\
+      \ of systems and services takes into account OT security. \n Write a policy\
+      \ covering OT specificities and its interactions with non-OT systems. \n Integrate\
+      \ cybersecurity requirements from the procurement phase of OT equipment."
+    level: 2
+    lft: 331
+    rght: 332
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SA-2
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SA-SA-2
+    order: 2
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SA
+    title: Allocation of Resources
+    description: "Determine the financial, human and technical resources required\
+      \ to ensure the security of acquisitions. \n Assess costs and needs to secure\
+      \ existing and future OT systems. \n Ensure adequate funding for the upgrade\
+      \ of critical equipment. \n Allocate teams dedicated to the management and security\
+      \ of new acquisitions"
+    level: 2
+    lft: 333
+    rght: 334
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SA-3
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SA-SA-3
+    order: 3
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SA
+    title: System Development Life Cycle
+    description: "Ensure that cybersecurity is integrated into every phase of the\
+      \ OT systems lifecycle. \n Define a lifecycle management process that takes\
+      \ into account the longevity of OT equipment. \n Work with third-party integrators\
+      \ to mitigate security risks. \n Plan for technology updates to limit the use\
+      \ of outdated systems"
+    level: 2
+    lft: 335
+    rght: 336
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SA-4
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SA-SA-4
+    order: 4
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SA
+    title: Acquisition Process
+    description: "Manage acquisitions to include cybersecurity requirements by design\
+      \ of OT systems. \n Include cybersecurity clauses in acquisition contracts.\
+      \ \n Take into account the security specifications and protocols used (e.g.\
+      \ SCADA). \n Verify that purchased OT products comply with applicable standards\
+      \ (NIST, IEC 62443)"
+    level: 2
+    lft: 337
+    rght: 338
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SA-5
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SA-SA-5
+    order: 5
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SA
+    title: System Documentation
+    description: "Ensure complete documentation of acquired systems to ensure their\
+      \ secure management. \n Require vendors to provide documentation detailing the\
+      \ architecture, protocols, and potential vulnerabilities of acquired systems.\
+      \ \n Set up an internal repository of OT equipment and available updates. \n\
+      \ Train OT teams on documentation and secure use of new systems"
+    level: 2
+    lft: 339
+    rght: 340
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SC
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SC
+    order: 17
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c
+    title: System and Communications Protection
+    description: ''
+    level: 1
+    lft: 342
+    rght: 369
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SC-1
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SC-SC-1
+    order: 1
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SC
+    title: Policy and Procedures
+    description: "Define policies and procedures to ensure the protection of OT systems\
+      \ and communications. \n Develop a policy that incorporates the specific requirements\
+      \ for OT systems. \n Include guidance on the use of secure protocols and defence-in-depth\
+      \ mechanisms. \n Provide training for OT staff on the implementation of protection\
+      \ procedures"
+    level: 2
+    lft: 343
+    rght: 344
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SC-2
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SC-SC-2
+    order: 2
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SC
+    title: Separation of System and User Functionality
+    description: "Ensure the separation of administrative and operational functions\
+      \ of OT systems to minimize the risk of intrusion. \n Set up separate accounts\
+      \ for the administration and operation of systems. \n Use separate systems for\
+      \ OT management and operations. \n Implement enhanced logging measures to detect\
+      \ anomalous activity."
+    level: 2
+    lft: 345
+    rght: 346
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SC-3
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SC-SC-3
+    order: 3
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SC
+    title: Security Function Isolation
+    description: "Ensure the isolation of security functions to prevent them from\
+      \ being compromised by unauthorized users. \n Implement secure architectures\
+      \ with strong access controls. \n Deploy OT equipment with dedicated security\
+      \ modules (e.g. industrial firewalls). \n Regularly check that security features\
+      \ cannot be disabled by a standard user"
+    level: 2
+    lft: 347
+    rght: 348
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SC-4
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SC-SC-4
+    order: 4
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SC
+    title: Information in System Shared Resources
+    description: "Prevent sensitive information from leaking when resources are shared\
+      \ between different processes. \n Restrict access to critical information to\
+      \ only authorized users and processes. \n Implement mechanisms for segmenting\
+      \ and isolating OT systems. \n Conduct audits to identify risks related to shared\
+      \ resources"
+    level: 2
+    lft: 349
+    rght: 350
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SC-5
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SC-SC-5
+    order: 5
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SC
+    title: Denial-of-Service Protection
+    description: "Protect OT systems from DoS attacks that can disrupt critical operations.\
+      \ \n Prioritize protection against DoS attacks based on OT risk analysis. \n\
+      \ Use industrial firewalls and anomaly detection systems to block attacks in\
+      \ advance. \n Implement incident response plans to quickly restore services\
+      \ in the event of an attack"
+    level: 2
+    lft: 351
+    rght: 352
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SC-7
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SC-SC-7
+    order: 6
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SC
+    title: Boundary Protection
+    description: "Secure OT system boundaries to prevent unauthorized access. \n Segment\
+      \ OT and IT networks with separate security zones. \n Deploy secure gateways\
+      \ to filter exchanges between OT and IT. \n Use secure protocols and VPNs for\
+      \ traffic between industrial sites."
+    level: 2
+    lft: 353
+    rght: 354
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SC-8
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SC-SC-8
+    order: 7
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SC
+    title: Transmission Confidentiality and Integrity
+    description: "Ensure the confidentiality and integrity of OT communications in\
+      \ transit. \n Implement encryption protocols for sensitive communications. \n\
+      \ Verify that transmission mechanisms do not generate critical latency for OT\
+      \ operations. \n Regularly assess the security of communication channels"
+    level: 2
+    lft: 355
+    rght: 356
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SC-10
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SC-SC-10
+    order: 8
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SC
+    title: Network Disconnect
+    description: "Manage network disconnection based on risk and operational needs.\
+      \ \n Define scenarios for secure disconnection in the event of an incident.\
+      \ \n Automate the cutting of unauthorized connections through real-time monitoring\
+      \ systems. \n Regularly test logout procedures to ensure they are effective."
+    level: 2
+    lft: 357
+    rght: 358
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SC-12
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SC-SC-12
+    order: 9
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SC
+    title: Cryptographic Key Establishment and Management
+    description: "Ensure effective management of cryptographic keys used to secure\
+      \ OT communications. \n Establish a key management process that aligns with\
+      \ industry best practices. \n Use secure hardware modules (HSMs) to store and\
+      \ protect keys. \n Regularly audit key management mechanisms to identify potential\
+      \ vulnerabilities."
+    level: 2
+    lft: 359
+    rght: 360
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SC-15
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SC-SC-15
+    order: 10
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SC
+    title: Collaborative Computing Devices and Applications
+    description: "Manage the risks of using collaborative applications in an OT environment.\
+      \ \n Restrict the use of collaborative tools that could compromise the security\
+      \ of OT systems. \n Verify that the applications used comply with industrial\
+      \ cybersecurity standards. \n Disable non-essential functions on devices connected\
+      \ to critical systems."
+    level: 2
+    lft: 361
+    rght: 362
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SC-28
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SC-SC-28
+    order: 11
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SC
+    title: Protection of Information at Rest
+    description: "Ensure the protection of sensitive data stored in OT systems. \n\
+      \ Use encryption of sensitive data stored on industrial systems. \n Restrict\
+      \ physical and logical access to critical data storage servers. \n Set up secure\
+      \ backups to prevent data loss."
+    level: 2
+    lft: 363
+    rght: 364
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SC-45
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SC-SC-45
+    order: 12
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SC
+    title: System Time Synchronization
+    description: "Ensure synchronization of OT system clocks to ensure consistency\
+      \ of events and audit logs. \n Use reliable reference time sources (e.g., GPS,\
+      \ IEEE 1588). \n Implement centralized synchronization mechanisms for all OT\
+      \ equipment. \n Regularly check timestamps for consistency in system and network\
+      \ logs"
+    level: 2
+    lft: 365
+    rght: 366
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SC-47
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SC-SC-47
+    order: 13
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SC
+    title: Alternate Communications Path
+    description: "Implement communication alternatives to ensure business continuity\
+      \ in the event of an incident. \n Define backup communication paths to ensure\
+      \ the resiliency of OT networks. \n Regularly test backup communication mechanisms.\
+      \ \n Train staff on the use of alternative routes in the event of a breakdown\
+      \ or attack"
+    level: 2
+    lft: 367
+    rght: 368
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SI
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SI
+    order: 18
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c
+    title: System and Information Integrity
+    description: ''
+    level: 1
+    lft: 370
+    rght: 395
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SI-1
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SI-SI-1
+    order: 1
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SI
+    title: Policy and Procedures
+    description: "Establish specific policies and procedures to ensure the integrity\
+      \ of OT systems and information. \n Develop policies that take into account\
+      \ the specificities of OT and their relationship with IT systems. \n Define\
+      \ processes for managing incidents related to the integrity of industrial systems.\
+      \ \n Train OT teams on data integrity best practices"
+    level: 2
+    lft: 371
+    rght: 372
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SI-2
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SI-SI-2
+    order: 2
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SI
+    title: Flaw Remediation
+    description: "Identify, remediate, and manage vulnerabilities in OT systems while\
+      \ minimizing the impact on availability. \n Implement validation and testing\
+      \ processes before patching. \n Employ compensatory measures (e.g., network\
+      \ segmentation, access throttling) when patches are not available. \n Follow\
+      \ the cybersecurity recommendations of specialized organizations (e.g. CISA,\
+      \ ICS-CERT)"
+    level: 2
+    lft: 373
+    rght: 374
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SI-3
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SI-SI-3
+    order: 3
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SI
+    title: Malicious Code Protection
+    description: "Deploy malware protections without impacting critical OT system\
+      \ operations. \n Check that the protection mechanisms do not affect the performance\
+      \ of industrial equipment. \n Restrict the use of removable media and other\
+      \ potential vectors of infection. \n Perform security scans on software updates\
+      \ before they are installed."
+    level: 2
+    lft: 375
+    rght: 376
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SI-4
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SI-SI-4
+    order: 4
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SI
+    title: System Monitoring
+    description: "Implement monitoring mechanisms to detect suspicious activity and\
+      \ threats in real-time. \n Deploy monitoring solutions adapted to OT environments\
+      \ (e.g. IDS specific to industrial networks). \n Set up alerts on unusual events\
+      \ without generating disruptions. \n Regularly audit security logs and access\
+      \ to critical systems."
+    level: 2
+    lft: 377
+    rght: 378
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SI-5
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SI-SI-5
+    order: 5
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SI
+    title: Security Alerts, Advisories, and Directives
+    description: "Ensure effective updating and dissemination of OT cybersecurity\
+      \ alerts and recommendations. \n Use cybersecurity alerts published by specialized\
+      \ agencies (e.g. CISA, ICS-CERT). \n Integrate an active monitoring process\
+      \ on vulnerabilities impacting industrial equipment. \n Train teams on emerging\
+      \ threat management and appropriate responses"
+    level: 2
+    lft: 379
+    rght: 380
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SI-6
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SI-SI-6
+    order: 6
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SI
+    title: Security and Privacy Function Verification
+    description: "Validate the effectiveness of the security mechanisms put in place\
+      \ on OT systems. \n Plan periodic security tests in accordance with operational\
+      \ constraints. \n Verify that protection mechanisms do not impact the availability\
+      \ of critical systems. \n Document detected deviations and improvement plans"
+    level: 2
+    lft: 381
+    rght: 382
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SI-7
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SI-SI-7
+    order: 7
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SI
+    title: Software, Firmware, and Information Integrity
+    description: "Ensure that software and firmware used in OT systems have not been\
+      \ tampered with. \n Use digital signatures and integrity validation mechanisms.\
+      \ \n Verify that updates are applied securely. \n Implement real-time monitoring\
+      \ solutions to detect unauthorized changes"
+    level: 2
+    lft: 383
+    rght: 384
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SI-8
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SI-SI-8
+    order: 8
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SI
+    title: Spam Protection
+    description: "Prevent the intrusion of spam and other forms of unwanted traffic\
+      \ into OT systems. \n Disable non-essential features like email and web browsing\
+      \ on OT systems. \n Restrict access to network services to only necessary equipment.\
+      \ \n Verify the effectiveness of spam controls applied to connected networks."
+    level: 2
+    lft: 385
+    rght: 386
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SI-10
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SI-SI-10
+    order: 9
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SI
+    title: Information Input Validation
+    description: "Ensure that data entered into OT systems is valid and does not contain\
+      \ malicious content. \n Verify input data on critical interfaces (e.g. SCADA,\
+      \ HMI). \n Implement filtering and validation mechanisms for orders sent to\
+      \ industrial equipment. \n Restrict the types of input accepted to limit the\
+      \ risk of injection attacks"
+    level: 2
+    lft: 387
+    rght: 388
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SI-11
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SI-SI-11
+    order: 10
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SI
+    title: Error Handling
+    description: "Ensure error handling that does not disclose sensitive information\
+      \ on OT systems. \n Define error handling mechanisms specific to OT environments.\
+      \ \n Avoid overly detailed error messages that can help an attacker. \n Ensure\
+      \ critical errors trigger appropriate alerts."
+    level: 2
+    lft: 389
+    rght: 390
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SI-12
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SI-SI-12
+    order: 11
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SI
+    title: Information Handling and Retention
+    description: "Ensure the retention of critical information for the continuity\
+      \ and security of OT operations. \n Define retention and archiving policies\
+      \ adapted to industrial systems. \n Ensure restricted access to critical data.\
+      \ \n Automate the backup of essential information to prevent data loss"
+    level: 2
+    lft: 391
+    rght: 392
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SI-13
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SI-SI-13
+    order: 12
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SI
+    title: Predictable Failure Prevention
+    description: "Identify and mitigate potential causes of outages in OT systems.\
+      \ \n Implement mechanisms to monitor hardware and software failures. \n Perform\
+      \ risk analyses on critical components. \n Plan preventive interventions on\
+      \ aging equipment"
+    level: 2
+    lft: 393
+    rght: 394
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SR
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SR
+    order: 19
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c
+    title: Supply Chain Risk Management
+    description: ''
+    level: 1
+    lft: 396
+    rght: 417
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SR-1
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SR-SR-1
+    order: 1
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SR
+    title: Policy and Procedures
+    description: "Develop policies and procedures to manage risks related to the supply\
+      \ chain of OT components. \n Integrate cybersecurity controls into vendor selection.\
+      \ \n Define evaluation criteria for incoming and produced components. \n Implement\
+      \ compensating controls for OT systems using outdated components"
+    level: 2
+    lft: 397
+    rght: 398
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SR-2
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SR-SR-2
+    order: 2
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SR
+    title: Supply Chain Risk Management Plan
+    description: "Establish a structured supply chain risk management plan, incorporating\
+      \ the identification and mitigation of potential threats. \n Identify critical\
+      \ assets dependent on the supply chain. \n Establish a team dedicated to supplier\
+      \ risk management. \n Ensure continuous monitoring of threats affecting key\
+      \ suppliers."
+    level: 2
+    lft: 399
+    rght: 400
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SR-3
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SR-SR-3
+    order: 3
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SR
+    title: Supply Chain Controls and Processes
+    description: "Implement secure processes to minimize risk from third-party suppliers\
+      \ and components. \n Diversify suppliers to avoid failures common to a single\
+      \ source. \n Assess suppliers' manufacturing and cybersecurity practices. \n\
+      \ Verify the conformity of components before they are integrated into OT systems."
+    level: 2
+    lft: 401
+    rght: 402
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SR-5
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SR-SR-5
+    order: 4
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SR
+    title: Acquisition Strategies, Tools, and Methods
+    description: "Develop robust acquisition strategies to ensure the availability\
+      \ of critical components of OT systems. \n Maintain a stock of critical spare\
+      \ parts to avoid interruptions in the event of a shortage. \n Establish trusted\
+      \ partnerships with certified suppliers. \n Verify the reliability of suppliers\
+      \ by conducting regular audits."
+    level: 2
+    lft: 403
+    rght: 404
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SR-6
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SR-SR-6
+    order: 5
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SR
+    title: Supplier Assessments and Reviews
+    description: "Conduct periodic vendor assessments to ensure compliance with OT\
+      \ security requirements. \n Assess vendor cybersecurity posture through compliance\
+      \ audits. \n Require safety reports on critical components. \n Set up a watch\
+      \ to identify potential vulnerabilities in suppliers."
+    level: 2
+    lft: 405
+    rght: 406
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SR-8
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SR-SR-8
+    order: 6
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SR
+    title: Notification Agreements
+    description: "Establish agreements with vendors to ensure transparency and timely\
+      \ communication in the event of vulnerabilities or security incidents. \n Require\
+      \ vendors to provide prompt notification when vulnerabilities are discovered\
+      \ in their products. \n Define SLAs (Service Level Agreements) to govern incident\
+      \ response and remediation times. \n Proactively monitor cybersecurity alerts\
+      \ affecting OT components."
+    level: 2
+    lft: 407
+    rght: 408
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SR-9
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SR-SR-9
+    order: 7
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SR
+    title: Tamper Resistance and Detection
+    description: "Implement measures to detect any physical or software tampering\
+      \ with OT components throughout their lifecycle. \n Verify the integrity of\
+      \ the equipment received by implementing authenticity checks. \n Deploy mechanisms\
+      \ to detect unauthorized changes to critical components. \n Raise awareness\
+      \ among operators to identify signs of physical tampering on industrial equipment."
+    level: 2
+    lft: 409
+    rght: 410
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SR-10
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SR-SR-10
+    order: 8
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SR
+    title: Inspection of Systems or Components
+    description: "Implement a process for systematically inspecting components before\
+      \ they are integrated into OT systems. \n Require compliance certifications\
+      \ for critical equipment. \n Verify the provenance and authenticity of components\
+      \ prior to installation. \n Use analysis tools to detect possible software or\
+      \ hardware alterations"
+    level: 2
+    lft: 411
+    rght: 412
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SR-11
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SR-SR-11
+    order: 9
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SR
+    title: Component Authenticity
+    description: "Ensure that components used in OT systems are authentic and free\
+      \ of counterfeits. \n Implement authenticity validation processes, including\
+      \ verification of serial numbers and digital signatures. \n Require suppliers\
+      \ to provide guarantees on the authenticity and traceability of components.\
+      \ \n Actively monitor alerts about counterfeit components in the marketplace."
+    level: 2
+    lft: 413
+    rght: 414
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SR-12
+    name: CISO-nist-sp-800-82-annex-f-0ec87e8c-SR-SR-12
+    order: 10
+    framework:
+    - NIST SP 800-82 Annex F
+    parent:
+    - CISO-nist-sp-800-82-annex-f-0ec87e8c-SR
+    title: Component Disposal
+    description: "Ensure secure disposal of obsolete or compromised OT components\
+      \ to prevent unauthorized reuse. \n Define a procedure for the secure destruction\
+      \ of critical components. \n Follow e-waste disposal regulations. \n Ensure\
+      \ traceability of disposed components to avoid potential leaks."
+    level: 2
+    lft: 415
+    rght: 416
+    tree_id: 1

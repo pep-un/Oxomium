@@ -1,0 +1,2151 @@
+# Generated from CISO Assistant library file: nist-csf-2.0.yaml
+# Library URN: urn:intuitem:risk:library:nist-csf-2.0
+# Source copyright: With the exception of material marked as copyrighted, information presented on NIST sites are considered public information and may be distributed or copied.
+- model: conformity.framework
+  fields:
+    name: NIST CSF version 2.0
+    version: 6
+    publish_by: NIST
+    type: OTHER
+    language: en
+- model: conformity.requirement
+  fields:
+    code: CISO-nist-csf-2-0-743bb1c7
+    name: CISO-nist-csf-2-0-743bb1c7
+    order: 1
+    framework:
+    - NIST CSF version 2.0
+    parent: null
+    title: NIST CSF v2.0
+    description: NIST Cybersecurity Framework
+    level: 0
+    lft: 1
+    rght: 270
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV
+    name: CISO-nist-csf-2-0-743bb1c7-GV
+    order: 1
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7
+    title: GOVERN
+    description: The organization's cybersecurity risk management strategy, expectations,
+      and policy are established, communicated, and monitored
+    level: 1
+    lft: 2
+    rght: 77
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.OC
+    name: CISO-nist-csf-2-0-743bb1c7-GV-GV.OC
+    order: 1
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-GV
+    title: Organizational Context
+    description: The circumstances - mission, stakeholder expectations, dependencies,
+      and legal, regulatory, and contractual requirements - surrounding the organization's
+      cybersecurity risk management decisions are understood
+    level: 2
+    lft: 3
+    rght: 14
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.OC-01
+    name: CISO-nist-csf-2-0-743bb1c7-GV-GV.OC-GV.OC-01
+    order: 1
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-GV-GV.OC
+    title: GV.OC-01
+    description: The organizational mission is understood and informs cybersecurity
+      risk management
+    level: 3
+    lft: 4
+    rght: 5
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.OC-02
+    name: CISO-nist-csf-2-0-743bb1c7-GV-GV.OC-GV.OC-02
+    order: 2
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-GV-GV.OC
+    title: GV.OC-02
+    description: Internal and external stakeholders are understood, and their needs
+      and expectations regarding cybersecurity risk management are understood and
+      considered
+    level: 3
+    lft: 6
+    rght: 7
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.OC-03
+    name: CISO-nist-csf-2-0-743bb1c7-GV-GV.OC-GV.OC-03
+    order: 3
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-GV-GV.OC
+    title: GV.OC-03
+    description: Legal, regulatory, and contractual requirements regarding cybersecurity
+      - including privacy and civil liberties obligations - are understood and managed
+    level: 3
+    lft: 8
+    rght: 9
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.OC-04
+    name: CISO-nist-csf-2-0-743bb1c7-GV-GV.OC-GV.OC-04
+    order: 4
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-GV-GV.OC
+    title: GV.OC-04
+    description: Critical objectives, capabilities, and services that stakeholders
+      depend on or expect from the organization are understood and communicated
+    level: 3
+    lft: 10
+    rght: 11
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.OC-05
+    name: CISO-nist-csf-2-0-743bb1c7-GV-GV.OC-GV.OC-05
+    order: 5
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-GV-GV.OC
+    title: GV.OC-05
+    description: Outcomes, capabilities, and services that the organization depends
+      on are understood and communicated
+    level: 3
+    lft: 12
+    rght: 13
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.RM
+    name: CISO-nist-csf-2-0-743bb1c7-GV-GV.RM
+    order: 2
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-GV
+    title: Risk Management Strategy
+    description: The organization's priorities, constraints, risk tolerance and appetite
+      statements, and assumptions are established, communicated, and used to support
+      operational risk decisions
+    level: 2
+    lft: 15
+    rght: 30
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.RM-01
+    name: CISO-nist-csf-2-0-743bb1c7-GV-GV.RM-GV.RM-01
+    order: 1
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-GV-GV.RM
+    title: GV.RM-01
+    description: Risk management objectives are established and agreed to by organizational
+      stakeholders
+    level: 3
+    lft: 16
+    rght: 17
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.RM-02
+    name: CISO-nist-csf-2-0-743bb1c7-GV-GV.RM-GV.RM-02
+    order: 2
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-GV-GV.RM
+    title: GV.RM-02
+    description: Risk appetite and risk tolerance statements are established, communicated,
+      and maintained
+    level: 3
+    lft: 18
+    rght: 19
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.RM-03
+    name: CISO-nist-csf-2-0-743bb1c7-GV-GV.RM-GV.RM-03
+    order: 3
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-GV-GV.RM
+    title: GV.RM-03
+    description: Cybersecurity risk management activities and outcomes are included
+      in enterprise risk management processes
+    level: 3
+    lft: 20
+    rght: 21
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.RM-04
+    name: CISO-nist-csf-2-0-743bb1c7-GV-GV.RM-GV.RM-04
+    order: 4
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-GV-GV.RM
+    title: GV.RM-04
+    description: Strategic direction that describes appropriate risk response options
+      is established and communicated
+    level: 3
+    lft: 22
+    rght: 23
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.RM-05
+    name: CISO-nist-csf-2-0-743bb1c7-GV-GV.RM-GV.RM-05
+    order: 5
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-GV-GV.RM
+    title: GV.RM-05
+    description: Lines of communication across the organization are established for
+      cybersecurity risks, including risks from suppliers and other third parties
+    level: 3
+    lft: 24
+    rght: 25
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.RM-06
+    name: CISO-nist-csf-2-0-743bb1c7-GV-GV.RM-GV.RM-06
+    order: 6
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-GV-GV.RM
+    title: GV.RM-06
+    description: A standardized method for calculating, documenting, categorizing,
+      and prioritizing cybersecurity risks is established and communicated
+    level: 3
+    lft: 26
+    rght: 27
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.RM-07
+    name: CISO-nist-csf-2-0-743bb1c7-GV-GV.RM-GV.RM-07
+    order: 7
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-GV-GV.RM
+    title: GV.RM-07
+    description: Strategic opportunities (i.e., positive risks) are characterized
+      and are included in organizational cybersecurity risk discussions
+    level: 3
+    lft: 28
+    rght: 29
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.RR
+    name: CISO-nist-csf-2-0-743bb1c7-GV-GV.RR
+    order: 3
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-GV
+    title: Roles, Responsibilities, and Authorities
+    description: Cybersecurity roles, responsibilities, and authorities to foster
+      accountability, performance assessment, and continuous improvement are established
+      and communicated
+    level: 2
+    lft: 31
+    rght: 40
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.RR-01
+    name: CISO-nist-csf-2-0-743bb1c7-GV-GV.RR-GV.RR-01
+    order: 1
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-GV-GV.RR
+    title: GV.RR-01
+    description: Organizational leadership is responsible and accountable for cybersecurity
+      risk and fosters a culture that is risk-aware, ethical, and continually improving
+    level: 3
+    lft: 32
+    rght: 33
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.RR-02
+    name: CISO-nist-csf-2-0-743bb1c7-GV-GV.RR-GV.RR-02
+    order: 2
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-GV-GV.RR
+    title: GV.RR-02
+    description: Roles, responsibilities, and authorities related to cybersecurity
+      risk management are established, communicated, understood, and enforced
+    level: 3
+    lft: 34
+    rght: 35
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.RR-03
+    name: CISO-nist-csf-2-0-743bb1c7-GV-GV.RR-GV.RR-03
+    order: 3
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-GV-GV.RR
+    title: GV.RR-03
+    description: Adequate resources are allocated commensurate with the cybersecurity
+      risk strategy, roles, responsibilities, and policies
+    level: 3
+    lft: 36
+    rght: 37
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.RR-04
+    name: CISO-nist-csf-2-0-743bb1c7-GV-GV.RR-GV.RR-04
+    order: 4
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-GV-GV.RR
+    title: GV.RR-04
+    description: Cybersecurity is included in human resources practices
+    level: 3
+    lft: 38
+    rght: 39
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.PO
+    name: CISO-nist-csf-2-0-743bb1c7-GV-GV.PO
+    order: 4
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-GV
+    title: Policy
+    description: Organizational cybersecurity policy is established, communicated,
+      and enforced
+    level: 2
+    lft: 41
+    rght: 46
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.PO-01
+    name: CISO-nist-csf-2-0-743bb1c7-GV-GV.PO-GV.PO-01
+    order: 1
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-GV-GV.PO
+    title: GV.PO-01
+    description: Policy for managing cybersecurity risks is established based on organizational
+      context, cybersecurity strategy, and priorities and is communicated and enforced
+    level: 3
+    lft: 42
+    rght: 43
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.PO-02
+    name: CISO-nist-csf-2-0-743bb1c7-GV-GV.PO-GV.PO-02
+    order: 2
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-GV-GV.PO
+    title: GV.PO-02
+    description: Policy for managing cybersecurity risks is reviewed, updated, communicated,
+      and enforced to reflect changes in requirements, threats, technology, and organizational
+      mission
+    level: 3
+    lft: 44
+    rght: 45
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.OV
+    name: CISO-nist-csf-2-0-743bb1c7-GV-GV.OV
+    order: 5
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-GV
+    title: Oversight
+    description: Results of organization-wide cybersecurity risk management activities
+      and performance are used to inform, improve, and adjust the risk management
+      strategy
+    level: 2
+    lft: 47
+    rght: 54
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.OV-01
+    name: CISO-nist-csf-2-0-743bb1c7-GV-GV.OV-GV.OV-01
+    order: 1
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-GV-GV.OV
+    title: GV.OV-01
+    description: Cybersecurity risk management strategy outcomes are reviewed to inform
+      and adjust strategy and direction
+    level: 3
+    lft: 48
+    rght: 49
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.OV-02
+    name: CISO-nist-csf-2-0-743bb1c7-GV-GV.OV-GV.OV-02
+    order: 2
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-GV-GV.OV
+    title: GV.OV-02
+    description: The cybersecurity risk management strategy is reviewed and adjusted
+      to ensure coverage of organizational requirements and risks
+    level: 3
+    lft: 50
+    rght: 51
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.OV-03
+    name: CISO-nist-csf-2-0-743bb1c7-GV-GV.OV-GV.OV-03
+    order: 3
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-GV-GV.OV
+    title: GV.OV-03
+    description: Organizational cybersecurity risk management performance is evaluated
+      and reviewed for adjustments needed
+    level: 3
+    lft: 52
+    rght: 53
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.SC
+    name: CISO-nist-csf-2-0-743bb1c7-GV-GV.SC
+    order: 6
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-GV
+    title: Cybersecurity Supply Chain Risk Management
+    description: Cyber supply chain risk management processes are identified, established,
+      managed, monitored, and improved by organizational stakeholders
+    level: 2
+    lft: 55
+    rght: 76
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.SC-01
+    name: CISO-nist-csf-2-0-743bb1c7-GV-GV.SC-GV.SC-01
+    order: 1
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-GV-GV.SC
+    title: GV.SC-01
+    description: A cybersecurity supply chain risk management program, strategy, objectives,
+      policies, and processes are established and agreed to by organizational stakeholders
+    level: 3
+    lft: 56
+    rght: 57
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.SC-02
+    name: CISO-nist-csf-2-0-743bb1c7-GV-GV.SC-GV.SC-02
+    order: 2
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-GV-GV.SC
+    title: GV.SC-02
+    description: Cybersecurity roles and responsibilities for suppliers, customers,
+      and partners are established, communicated, and coordinated internally and externally
+    level: 3
+    lft: 58
+    rght: 59
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.SC-03
+    name: CISO-nist-csf-2-0-743bb1c7-GV-GV.SC-GV.SC-03
+    order: 3
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-GV-GV.SC
+    title: GV.SC-03
+    description: Cybersecurity supply chain risk management is integrated into cybersecurity
+      and enterprise risk management, risk assessment, and improvement processes
+    level: 3
+    lft: 60
+    rght: 61
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.SC-04
+    name: CISO-nist-csf-2-0-743bb1c7-GV-GV.SC-GV.SC-04
+    order: 4
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-GV-GV.SC
+    title: GV.SC-04
+    description: Suppliers are known and prioritized by criticality
+    level: 3
+    lft: 62
+    rght: 63
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.SC-05
+    name: CISO-nist-csf-2-0-743bb1c7-GV-GV.SC-GV.SC-05
+    order: 5
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-GV-GV.SC
+    title: GV.SC-05
+    description: Requirements to address cybersecurity risks in supply chains are
+      established, prioritized, and integrated into contracts and other types of agreements
+      with suppliers and other relevant third parties
+    level: 3
+    lft: 64
+    rght: 65
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.SC-06
+    name: CISO-nist-csf-2-0-743bb1c7-GV-GV.SC-GV.SC-06
+    order: 6
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-GV-GV.SC
+    title: GV.SC-06
+    description: Planning and due diligence are performed to reduce risks before entering
+      into formal supplier or other third-party relationships
+    level: 3
+    lft: 66
+    rght: 67
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.SC-07
+    name: CISO-nist-csf-2-0-743bb1c7-GV-GV.SC-GV.SC-07
+    order: 7
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-GV-GV.SC
+    title: GV.SC-07
+    description: The risks posed by a supplier, their products and services, and other
+      third parties are understood, recorded, prioritized, assessed, responded to,
+      and monitored over the course of the relationship
+    level: 3
+    lft: 68
+    rght: 69
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.SC-08
+    name: CISO-nist-csf-2-0-743bb1c7-GV-GV.SC-GV.SC-08
+    order: 8
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-GV-GV.SC
+    title: GV.SC-08
+    description: Relevant suppliers and other third parties are included in incident
+      planning, response, and recovery activities
+    level: 3
+    lft: 70
+    rght: 71
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.SC-09
+    name: CISO-nist-csf-2-0-743bb1c7-GV-GV.SC-GV.SC-09
+    order: 9
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-GV-GV.SC
+    title: GV.SC-09
+    description: Supply chain security practices are integrated into cybersecurity
+      and enterprise risk management programs, and their performance is monitored
+      throughout the technology product and service life cycle
+    level: 3
+    lft: 72
+    rght: 73
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.SC-10
+    name: CISO-nist-csf-2-0-743bb1c7-GV-GV.SC-GV.SC-10
+    order: 10
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-GV-GV.SC
+    title: GV.SC-10
+    description: Cybersecurity supply chain risk management plans include provisions
+      for activities that occur after the conclusion of a partnership or service agreement
+    level: 3
+    lft: 74
+    rght: 75
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID
+    name: CISO-nist-csf-2-0-743bb1c7-ID
+    order: 2
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7
+    title: IDENTIFY
+    description: The organization's current cybersecurity risks are understood
+    level: 1
+    lft: 78
+    rght: 127
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.AM
+    name: CISO-nist-csf-2-0-743bb1c7-ID-ID.AM
+    order: 1
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-ID
+    title: Asset Management
+    description: Assets (e.g., data, hardware, software, systems, facilities, services,
+      people) that enable the organization to achieve business purposes are identified
+      and managed consistent with their relative importance to organizational objectives
+      and the organization's risk strategy
+    level: 2
+    lft: 79
+    rght: 94
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.AM-01
+    name: CISO-nist-csf-2-0-743bb1c7-ID-ID.AM-ID.AM-01
+    order: 1
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-ID-ID.AM
+    title: ID.AM-01
+    description: Inventories of hardware managed by the organization are maintained
+    level: 3
+    lft: 80
+    rght: 81
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.AM-02
+    name: CISO-nist-csf-2-0-743bb1c7-ID-ID.AM-ID.AM-02
+    order: 2
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-ID-ID.AM
+    title: ID.AM-02
+    description: Inventories of software, services, and systems managed by the organization
+      are maintained
+    level: 3
+    lft: 82
+    rght: 83
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.AM-03
+    name: CISO-nist-csf-2-0-743bb1c7-ID-ID.AM-ID.AM-03
+    order: 3
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-ID-ID.AM
+    title: ID.AM-03
+    description: Representations of the organization's authorized network communication
+      and internal and external network data flows are maintained
+    level: 3
+    lft: 84
+    rght: 85
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.AM-04
+    name: CISO-nist-csf-2-0-743bb1c7-ID-ID.AM-ID.AM-04
+    order: 4
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-ID-ID.AM
+    title: ID.AM-04
+    description: Inventories of services provided by suppliers are maintained
+    level: 3
+    lft: 86
+    rght: 87
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.AM-05
+    name: CISO-nist-csf-2-0-743bb1c7-ID-ID.AM-ID.AM-05
+    order: 5
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-ID-ID.AM
+    title: ID.AM-05
+    description: Assets are prioritized based on classification, criticality, resources,
+      and impact on the mission
+    level: 3
+    lft: 88
+    rght: 89
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.AM-07
+    name: CISO-nist-csf-2-0-743bb1c7-ID-ID.AM-ID.AM-07
+    order: 6
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-ID-ID.AM
+    title: ID.AM-07
+    description: Inventories of data and corresponding metadata for designated data
+      types are maintained
+    level: 3
+    lft: 90
+    rght: 91
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.AM-08
+    name: CISO-nist-csf-2-0-743bb1c7-ID-ID.AM-ID.AM-08
+    order: 7
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-ID-ID.AM
+    title: ID.AM-08
+    description: Systems, hardware, software, services, and data are managed throughout
+      their life cycles
+    level: 3
+    lft: 92
+    rght: 93
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.RA
+    name: CISO-nist-csf-2-0-743bb1c7-ID-ID.RA
+    order: 2
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-ID
+    title: Risk Assessment
+    description: The cybersecurity risk to the organization, assets, and individuals
+      is understood by the organization
+    level: 2
+    lft: 95
+    rght: 116
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.RA-01
+    name: CISO-nist-csf-2-0-743bb1c7-ID-ID.RA-ID.RA-01
+    order: 1
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-ID-ID.RA
+    title: ID.RA-01
+    description: Vulnerabilities in assets are identified, validated, and recorded
+    level: 3
+    lft: 96
+    rght: 97
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.RA-02
+    name: CISO-nist-csf-2-0-743bb1c7-ID-ID.RA-ID.RA-02
+    order: 2
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-ID-ID.RA
+    title: ID.RA-02
+    description: Cyber threat intelligence is received from information sharing forums
+      and sources
+    level: 3
+    lft: 98
+    rght: 99
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.RA-03
+    name: CISO-nist-csf-2-0-743bb1c7-ID-ID.RA-ID.RA-03
+    order: 3
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-ID-ID.RA
+    title: ID.RA-03
+    description: Internal and external threats to the organization are identified
+      and recorded
+    level: 3
+    lft: 100
+    rght: 101
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.RA-04
+    name: CISO-nist-csf-2-0-743bb1c7-ID-ID.RA-ID.RA-04
+    order: 4
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-ID-ID.RA
+    title: ID.RA-04
+    description: Potential impacts and likelihoods of threats exploiting vulnerabilities
+      are identified and recorded
+    level: 3
+    lft: 102
+    rght: 103
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.RA-05
+    name: CISO-nist-csf-2-0-743bb1c7-ID-ID.RA-ID.RA-05
+    order: 5
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-ID-ID.RA
+    title: ID.RA-05
+    description: Threats, vulnerabilities, likelihoods, and impacts are used to understand
+      inherent risk and inform risk response prioritization
+    level: 3
+    lft: 104
+    rght: 105
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.RA-06
+    name: CISO-nist-csf-2-0-743bb1c7-ID-ID.RA-ID.RA-06
+    order: 6
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-ID-ID.RA
+    title: ID.RA-06
+    description: Risk responses are chosen, prioritized, planned, tracked, and communicated
+    level: 3
+    lft: 106
+    rght: 107
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.RA-07
+    name: CISO-nist-csf-2-0-743bb1c7-ID-ID.RA-ID.RA-07
+    order: 7
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-ID-ID.RA
+    title: ID.RA-07
+    description: Changes and exceptions are managed, assessed for risk impact, recorded,
+      and tracked
+    level: 3
+    lft: 108
+    rght: 109
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.RA-08
+    name: CISO-nist-csf-2-0-743bb1c7-ID-ID.RA-ID.RA-08
+    order: 8
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-ID-ID.RA
+    title: ID.RA-08
+    description: Processes for receiving, analyzing, and responding to vulnerability
+      disclosures are established
+    level: 3
+    lft: 110
+    rght: 111
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.RA-09
+    name: CISO-nist-csf-2-0-743bb1c7-ID-ID.RA-ID.RA-09
+    order: 9
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-ID-ID.RA
+    title: ID.RA-09
+    description: The authenticity and integrity of hardware and software are assessed
+      prior to acquisition and use
+    level: 3
+    lft: 112
+    rght: 113
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.RA-10
+    name: CISO-nist-csf-2-0-743bb1c7-ID-ID.RA-ID.RA-10
+    order: 10
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-ID-ID.RA
+    title: ID.RA-10
+    description: Critical suppliers are assessed prior to acquisition
+    level: 3
+    lft: 114
+    rght: 115
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.IM
+    name: CISO-nist-csf-2-0-743bb1c7-ID-ID.IM
+    order: 3
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-ID
+    title: Improvement
+    description: Improvements to organizational cybersecurity risk management processes,
+      procedures and activities are identified across all CSF Functions
+    level: 2
+    lft: 117
+    rght: 126
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.IM-01
+    name: CISO-nist-csf-2-0-743bb1c7-ID-ID.IM-ID.IM-01
+    order: 1
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-ID-ID.IM
+    title: ID.IM-01
+    description: Improvements are identified from evaluations
+    level: 3
+    lft: 118
+    rght: 119
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.IM-02
+    name: CISO-nist-csf-2-0-743bb1c7-ID-ID.IM-ID.IM-02
+    order: 2
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-ID-ID.IM
+    title: ID.IM-02
+    description: Improvements are identified from security tests and exercises, including
+      those done in coordination with suppliers and relevant third parties
+    level: 3
+    lft: 120
+    rght: 121
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.IM-03
+    name: CISO-nist-csf-2-0-743bb1c7-ID-ID.IM-ID.IM-03
+    order: 3
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-ID-ID.IM
+    title: ID.IM-03
+    description: Improvements are identified from execution of operational processes,
+      procedures, and activities
+    level: 3
+    lft: 122
+    rght: 123
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.IM-04
+    name: CISO-nist-csf-2-0-743bb1c7-ID-ID.IM-ID.IM-04
+    order: 4
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-ID-ID.IM
+    title: ID.IM-04
+    description: Incident response plans and other cybersecurity plans that affect
+      operations are established, communicated, maintained, and improved
+    level: 3
+    lft: 124
+    rght: 125
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR
+    name: CISO-nist-csf-2-0-743bb1c7-PR
+    order: 3
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7
+    title: PROTECT
+    description: Safeguards to manage the organization's cybersecurity risks are used
+    level: 1
+    lft: 128
+    rght: 183
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.AA
+    name: CISO-nist-csf-2-0-743bb1c7-PR-PR.AA
+    order: 1
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-PR
+    title: Identity Management, Authentication, and Access Control
+    description: Access to physical and logical assets is limited to authorized users,
+      services, and hardware and  managed commensurate with the assessed risk of unauthorized
+      access
+    level: 2
+    lft: 129
+    rght: 142
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.AA-01
+    name: CISO-nist-csf-2-0-743bb1c7-PR-PR.AA-PR.AA-01
+    order: 1
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-PR-PR.AA
+    title: PR.AA-01
+    description: Identities and credentials for authorized users, services, and hardware
+      are managed by the organization
+    level: 3
+    lft: 130
+    rght: 131
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.AA-02
+    name: CISO-nist-csf-2-0-743bb1c7-PR-PR.AA-PR.AA-02
+    order: 2
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-PR-PR.AA
+    title: PR.AA-02
+    description: Identities are proofed and bound to credentials based on the context
+      of interactions
+    level: 3
+    lft: 132
+    rght: 133
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.AA-03
+    name: CISO-nist-csf-2-0-743bb1c7-PR-PR.AA-PR.AA-03
+    order: 3
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-PR-PR.AA
+    title: PR.AA-03
+    description: Users, services, and hardware are authenticated
+    level: 3
+    lft: 134
+    rght: 135
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.AA-04
+    name: CISO-nist-csf-2-0-743bb1c7-PR-PR.AA-PR.AA-04
+    order: 4
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-PR-PR.AA
+    title: PR.AA-04
+    description: Identity assertions are protected, conveyed, and verified
+    level: 3
+    lft: 136
+    rght: 137
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.AA-05
+    name: CISO-nist-csf-2-0-743bb1c7-PR-PR.AA-PR.AA-05
+    order: 5
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-PR-PR.AA
+    title: PR.AA-05
+    description: Access permissions, entitlements, and authorizations are defined
+      in a policy, managed, enforced, and reviewed, and incorporate the principles
+      of least privilege and separation of duties
+    level: 3
+    lft: 138
+    rght: 139
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.AA-06
+    name: CISO-nist-csf-2-0-743bb1c7-PR-PR.AA-PR.AA-06
+    order: 6
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-PR-PR.AA
+    title: PR.AA-06
+    description: Physical access to assets is managed, monitored, and enforced commensurate
+      with risk
+    level: 3
+    lft: 140
+    rght: 141
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.AT
+    name: CISO-nist-csf-2-0-743bb1c7-PR-PR.AT
+    order: 2
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-PR
+    title: Awareness and Training
+    description: The organization's personnel are provided with cybersecurity awareness
+      and training so that they can perform their cybersecurity-related tasks
+    level: 2
+    lft: 143
+    rght: 148
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.AT-01
+    name: CISO-nist-csf-2-0-743bb1c7-PR-PR.AT-PR.AT-01
+    order: 1
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-PR-PR.AT
+    title: PR.AT-01
+    description: Personnel are provided with awareness and training so that they possess
+      the knowledge and skills to perform general tasks with cybersecurity risks in
+      mind
+    level: 3
+    lft: 144
+    rght: 145
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.AT-02
+    name: CISO-nist-csf-2-0-743bb1c7-PR-PR.AT-PR.AT-02
+    order: 2
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-PR-PR.AT
+    title: PR.AT-02
+    description: Individuals in specialized roles are provided with awareness and
+      training so that they possess the knowledge and skills to perform relevant tasks
+      with cybersecurity risks in mind
+    level: 3
+    lft: 146
+    rght: 147
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.DS
+    name: CISO-nist-csf-2-0-743bb1c7-PR-PR.DS
+    order: 3
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-PR
+    title: Data Security
+    description: Data are managed consistent with the organization's risk strategy
+      to protect the confidentiality, integrity, and availability of information
+    level: 2
+    lft: 149
+    rght: 158
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.DS-01
+    name: CISO-nist-csf-2-0-743bb1c7-PR-PR.DS-PR.DS-01
+    order: 1
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-PR-PR.DS
+    title: PR.DS-01
+    description: The confidentiality, integrity, and availability of data-at-rest
+      are protected
+    level: 3
+    lft: 150
+    rght: 151
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.DS-02
+    name: CISO-nist-csf-2-0-743bb1c7-PR-PR.DS-PR.DS-02
+    order: 2
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-PR-PR.DS
+    title: PR.DS-02
+    description: The confidentiality, integrity, and availability of data-in-transit
+      are protected
+    level: 3
+    lft: 152
+    rght: 153
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.DS-10
+    name: CISO-nist-csf-2-0-743bb1c7-PR-PR.DS-PR.DS-10
+    order: 3
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-PR-PR.DS
+    title: PR.DS-10
+    description: The confidentiality, integrity, and availability of data-in-use are
+      protected
+    level: 3
+    lft: 154
+    rght: 155
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.DS-11
+    name: CISO-nist-csf-2-0-743bb1c7-PR-PR.DS-PR.DS-11
+    order: 4
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-PR-PR.DS
+    title: PR.DS-11
+    description: Backups of data are created, protected, maintained, and tested
+    level: 3
+    lft: 156
+    rght: 157
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.PS
+    name: CISO-nist-csf-2-0-743bb1c7-PR-PR.PS
+    order: 4
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-PR
+    title: Platform Security
+    description: The hardware, software (e.g., firmware, operating systems, applications),
+      and services of physical and virtual platforms are managed consistent with the
+      organization's risk strategy to protect their confidentiality, integrity, and
+      availability
+    level: 2
+    lft: 159
+    rght: 172
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.PS-01
+    name: CISO-nist-csf-2-0-743bb1c7-PR-PR.PS-PR.PS-01
+    order: 1
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-PR-PR.PS
+    title: PR.PS-01
+    description: Configuration management practices are established and applied
+    level: 3
+    lft: 160
+    rght: 161
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.PS-02
+    name: CISO-nist-csf-2-0-743bb1c7-PR-PR.PS-PR.PS-02
+    order: 2
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-PR-PR.PS
+    title: PR.PS-02
+    description: Software is maintained, replaced, and removed commensurate with risk
+    level: 3
+    lft: 162
+    rght: 163
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.PS-03
+    name: CISO-nist-csf-2-0-743bb1c7-PR-PR.PS-PR.PS-03
+    order: 3
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-PR-PR.PS
+    title: PR.PS-03
+    description: Hardware is maintained, replaced, and removed commensurate with risk
+    level: 3
+    lft: 164
+    rght: 165
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.PS-04
+    name: CISO-nist-csf-2-0-743bb1c7-PR-PR.PS-PR.PS-04
+    order: 4
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-PR-PR.PS
+    title: PR.PS-04
+    description: Log records are generated and made available for continuous monitoring
+    level: 3
+    lft: 166
+    rght: 167
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.PS-05
+    name: CISO-nist-csf-2-0-743bb1c7-PR-PR.PS-PR.PS-05
+    order: 5
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-PR-PR.PS
+    title: PR.PS-05
+    description: Installation and execution of unauthorized software are prevented
+    level: 3
+    lft: 168
+    rght: 169
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.PS-06
+    name: CISO-nist-csf-2-0-743bb1c7-PR-PR.PS-PR.PS-06
+    order: 6
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-PR-PR.PS
+    title: PR.PS-06
+    description: Secure software development practices are integrated, and their performance
+      is monitored throughout the software development life cycle
+    level: 3
+    lft: 170
+    rght: 171
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.IR
+    name: CISO-nist-csf-2-0-743bb1c7-PR-PR.IR
+    order: 5
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-PR
+    title: Technology Infrastructure Resilience
+    description: Security architectures are managed with the organization's risk strategy
+      to protect asset confidentiality, integrity, and availability, and organizational
+      resilience
+    level: 2
+    lft: 173
+    rght: 182
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.IR-01
+    name: CISO-nist-csf-2-0-743bb1c7-PR-PR.IR-PR.IR-01
+    order: 1
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-PR-PR.IR
+    title: PR.IR-01
+    description: Networks and environments are protected from unauthorized logical
+      access and usage
+    level: 3
+    lft: 174
+    rght: 175
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.IR-02
+    name: CISO-nist-csf-2-0-743bb1c7-PR-PR.IR-PR.IR-02
+    order: 2
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-PR-PR.IR
+    title: PR.IR-02
+    description: The organization's technology assets are protected from environmental
+      threats
+    level: 3
+    lft: 176
+    rght: 177
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.IR-03
+    name: CISO-nist-csf-2-0-743bb1c7-PR-PR.IR-PR.IR-03
+    order: 3
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-PR-PR.IR
+    title: PR.IR-03
+    description: Mechanisms are implemented to achieve resilience requirements in
+      normal and adverse situations
+    level: 3
+    lft: 178
+    rght: 179
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.IR-04
+    name: CISO-nist-csf-2-0-743bb1c7-PR-PR.IR-PR.IR-04
+    order: 4
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-PR-PR.IR
+    title: PR.IR-04
+    description: Adequate resource capacity to ensure availability is maintained
+    level: 3
+    lft: 180
+    rght: 181
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: DE
+    name: CISO-nist-csf-2-0-743bb1c7-DE
+    order: 4
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7
+    title: DETECT
+    description: Possible cybersecurity attacks and compromises are found and analyzed
+    level: 1
+    lft: 184
+    rght: 211
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: DE.CM
+    name: CISO-nist-csf-2-0-743bb1c7-DE-DE.CM
+    order: 1
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-DE
+    title: Continuous Monitoring
+    description: Assets are monitored to find anomalies, indicators of compromise,
+      and other potentially adverse events
+    level: 2
+    lft: 185
+    rght: 196
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: DE.CM-01
+    name: CISO-nist-csf-2-0-743bb1c7-DE-DE.CM-DE.CM-01
+    order: 1
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-DE-DE.CM
+    title: DE.CM-01
+    description: Networks and network services are monitored to find potentially adverse
+      events
+    level: 3
+    lft: 186
+    rght: 187
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: DE.CM-02
+    name: CISO-nist-csf-2-0-743bb1c7-DE-DE.CM-DE.CM-02
+    order: 2
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-DE-DE.CM
+    title: DE.CM-02
+    description: The physical environment is monitored to find potentially adverse
+      events
+    level: 3
+    lft: 188
+    rght: 189
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: DE.CM-03
+    name: CISO-nist-csf-2-0-743bb1c7-DE-DE.CM-DE.CM-03
+    order: 3
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-DE-DE.CM
+    title: DE.CM-03
+    description: Personnel activity and technology usage are monitored to find potentially
+      adverse events
+    level: 3
+    lft: 190
+    rght: 191
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: DE.CM-06
+    name: CISO-nist-csf-2-0-743bb1c7-DE-DE.CM-DE.CM-06
+    order: 4
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-DE-DE.CM
+    title: DE.CM-06
+    description: External service provider activities and services are monitored to
+      find potentially adverse events
+    level: 3
+    lft: 192
+    rght: 193
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: DE.CM-09
+    name: CISO-nist-csf-2-0-743bb1c7-DE-DE.CM-DE.CM-09
+    order: 5
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-DE-DE.CM
+    title: DE.CM-09
+    description: Computing hardware and software, runtime environments, and their
+      data are monitored to find potentially adverse events
+    level: 3
+    lft: 194
+    rght: 195
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: DE.AE
+    name: CISO-nist-csf-2-0-743bb1c7-DE-DE.AE
+    order: 2
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-DE
+    title: Adverse Event Analysis
+    description: Anomalies, indicators of compromise, and other potentially adverse
+      events are analyzed to characterize the events and detect cybersecurity incidents
+    level: 2
+    lft: 197
+    rght: 210
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: DE.AE-02
+    name: CISO-nist-csf-2-0-743bb1c7-DE-DE.AE-DE.AE-02
+    order: 1
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-DE-DE.AE
+    title: DE.AE-02
+    description: Potentially adverse events are analyzed to better understand associated
+      activities
+    level: 3
+    lft: 198
+    rght: 199
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: DE.AE-03
+    name: CISO-nist-csf-2-0-743bb1c7-DE-DE.AE-DE.AE-03
+    order: 2
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-DE-DE.AE
+    title: DE.AE-03
+    description: Information is correlated from multiple sources
+    level: 3
+    lft: 200
+    rght: 201
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: DE.AE-04
+    name: CISO-nist-csf-2-0-743bb1c7-DE-DE.AE-DE.AE-04
+    order: 3
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-DE-DE.AE
+    title: DE.AE-04
+    description: The estimated impact and scope of adverse events are understood
+    level: 3
+    lft: 202
+    rght: 203
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: DE.AE-06
+    name: CISO-nist-csf-2-0-743bb1c7-DE-DE.AE-DE.AE-06
+    order: 4
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-DE-DE.AE
+    title: DE.AE-06
+    description: Information on adverse events is provided to authorized staff and
+      tools
+    level: 3
+    lft: 204
+    rght: 205
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: DE.AE-07
+    name: CISO-nist-csf-2-0-743bb1c7-DE-DE.AE-DE.AE-07
+    order: 5
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-DE-DE.AE
+    title: DE.AE-07
+    description: Cyber threat intelligence and other contextual information are integrated
+      into the analysis
+    level: 3
+    lft: 206
+    rght: 207
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: DE.AE-08
+    name: CISO-nist-csf-2-0-743bb1c7-DE-DE.AE-DE.AE-08
+    order: 6
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-DE-DE.AE
+    title: DE.AE-08
+    description: Incidents are declared when adverse events meet the defined incident
+      criteria
+    level: 3
+    lft: 208
+    rght: 209
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RS
+    name: CISO-nist-csf-2-0-743bb1c7-RS
+    order: 5
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7
+    title: RESPOND
+    description: Actions regarding a detected cybersecurity incident are taken
+    level: 1
+    lft: 212
+    rght: 247
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RS.MA
+    name: CISO-nist-csf-2-0-743bb1c7-RS-RS.MA
+    order: 1
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-RS
+    title: Incident Management
+    description: Responses to detected cybersecurity incidents are managed
+    level: 2
+    lft: 213
+    rght: 224
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RS.MA-01
+    name: CISO-nist-csf-2-0-743bb1c7-RS-RS.MA-RS.MA-01
+    order: 1
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-RS-RS.MA
+    title: RS.MA-01
+    description: The incident response plan is executed in coordination with relevant
+      third parties once an incident is declared
+    level: 3
+    lft: 214
+    rght: 215
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RS.MA-02
+    name: CISO-nist-csf-2-0-743bb1c7-RS-RS.MA-RS.MA-02
+    order: 2
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-RS-RS.MA
+    title: RS.MA-02
+    description: Incident reports are triaged and validated
+    level: 3
+    lft: 216
+    rght: 217
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RS.MA-03
+    name: CISO-nist-csf-2-0-743bb1c7-RS-RS.MA-RS.MA-03
+    order: 3
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-RS-RS.MA
+    title: RS.MA-03
+    description: Incidents are categorized and prioritized
+    level: 3
+    lft: 218
+    rght: 219
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RS.MA-04
+    name: CISO-nist-csf-2-0-743bb1c7-RS-RS.MA-RS.MA-04
+    order: 4
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-RS-RS.MA
+    title: RS.MA-04
+    description: Incidents are escalated or elevated as needed
+    level: 3
+    lft: 220
+    rght: 221
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RS.MA-05
+    name: CISO-nist-csf-2-0-743bb1c7-RS-RS.MA-RS.MA-05
+    order: 5
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-RS-RS.MA
+    title: RS.MA-05
+    description: The criteria for initiating incident recovery are applied
+    level: 3
+    lft: 222
+    rght: 223
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RS.AN
+    name: CISO-nist-csf-2-0-743bb1c7-RS-RS.AN
+    order: 2
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-RS
+    title: Incident Analysis
+    description: Investigations are conducted to ensure effective response and support
+      forensics and recovery activities
+    level: 2
+    lft: 225
+    rght: 234
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RS.AN-03
+    name: CISO-nist-csf-2-0-743bb1c7-RS-RS.AN-RS.AN-03
+    order: 1
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-RS-RS.AN
+    title: RS.AN-03
+    description: Analysis is performed to establish what has taken place during an
+      incident and the root cause of the incident
+    level: 3
+    lft: 226
+    rght: 227
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RS.AN-06
+    name: CISO-nist-csf-2-0-743bb1c7-RS-RS.AN-RS.AN-06
+    order: 2
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-RS-RS.AN
+    title: RS.AN-06
+    description: Actions performed during an investigation are recorded, and the records'
+      integrity and provenance are preserved
+    level: 3
+    lft: 228
+    rght: 229
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RS.AN-07
+    name: CISO-nist-csf-2-0-743bb1c7-RS-RS.AN-RS.AN-07
+    order: 3
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-RS-RS.AN
+    title: RS.AN-07
+    description: Incident data and metadata are collected, and their integrity and
+      provenance are preserved
+    level: 3
+    lft: 230
+    rght: 231
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RS.AN-08
+    name: CISO-nist-csf-2-0-743bb1c7-RS-RS.AN-RS.AN-08
+    order: 4
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-RS-RS.AN
+    title: RS.AN-08
+    description: An incident's magnitude is estimated and validated
+    level: 3
+    lft: 232
+    rght: 233
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RS.CO
+    name: CISO-nist-csf-2-0-743bb1c7-RS-RS.CO
+    order: 3
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-RS
+    title: Incident Response Reporting and Communication
+    description: Response activities are coordinated with internal and external stakeholders
+      as required by laws, regulations, or policies
+    level: 2
+    lft: 235
+    rght: 240
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RS.CO-02
+    name: CISO-nist-csf-2-0-743bb1c7-RS-RS.CO-RS.CO-02
+    order: 1
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-RS-RS.CO
+    title: RS.CO-02
+    description: Internal and external stakeholders are notified of incidents
+    level: 3
+    lft: 236
+    rght: 237
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RS.CO-03
+    name: CISO-nist-csf-2-0-743bb1c7-RS-RS.CO-RS.CO-03
+    order: 2
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-RS-RS.CO
+    title: RS.CO-03
+    description: Information is shared with designated internal and external stakeholders
+    level: 3
+    lft: 238
+    rght: 239
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RS.MI
+    name: CISO-nist-csf-2-0-743bb1c7-RS-RS.MI
+    order: 4
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-RS
+    title: Incident Mitigation
+    description: Activities are performed to prevent expansion of an event and mitigate
+      its effects
+    level: 2
+    lft: 241
+    rght: 246
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RS.MI-01
+    name: CISO-nist-csf-2-0-743bb1c7-RS-RS.MI-RS.MI-01
+    order: 1
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-RS-RS.MI
+    title: RS.MI-01
+    description: Incidents are contained
+    level: 3
+    lft: 242
+    rght: 243
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RS.MI-02
+    name: CISO-nist-csf-2-0-743bb1c7-RS-RS.MI-RS.MI-02
+    order: 2
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-RS-RS.MI
+    title: RS.MI-02
+    description: Incidents are eradicated
+    level: 3
+    lft: 244
+    rght: 245
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC
+    name: CISO-nist-csf-2-0-743bb1c7-RC
+    order: 6
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7
+    title: RECOVER
+    description: Assets and operations affected by a cybersecurity incident are restored
+    level: 1
+    lft: 248
+    rght: 269
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.RP
+    name: CISO-nist-csf-2-0-743bb1c7-RC-RC.RP
+    order: 1
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-RC
+    title: Incident Recovery Plan Execution
+    description: Restoration activities are performed to ensure operational availability
+      of systems and services affected by cybersecurity incidents
+    level: 2
+    lft: 249
+    rght: 262
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.RP-01
+    name: CISO-nist-csf-2-0-743bb1c7-RC-RC.RP-RC.RP-01
+    order: 1
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-RC-RC.RP
+    title: RC.RP-01
+    description: The recovery portion of the incident response plan is executed once
+      initiated from the incident response process
+    level: 3
+    lft: 250
+    rght: 251
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.RP-02
+    name: CISO-nist-csf-2-0-743bb1c7-RC-RC.RP-RC.RP-02
+    order: 2
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-RC-RC.RP
+    title: RC.RP-02
+    description: Recovery actions are selected, scoped, prioritized, and performed
+    level: 3
+    lft: 252
+    rght: 253
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.RP-03
+    name: CISO-nist-csf-2-0-743bb1c7-RC-RC.RP-RC.RP-03
+    order: 3
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-RC-RC.RP
+    title: RC.RP-03
+    description: The integrity of backups and other restoration assets is verified
+      before using them for restoration
+    level: 3
+    lft: 254
+    rght: 255
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.RP-04
+    name: CISO-nist-csf-2-0-743bb1c7-RC-RC.RP-RC.RP-04
+    order: 4
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-RC-RC.RP
+    title: RC.RP-04
+    description: Critical mission functions and cybersecurity risk management are
+      considered to establish post-incident operational norms
+    level: 3
+    lft: 256
+    rght: 257
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.RP-05
+    name: CISO-nist-csf-2-0-743bb1c7-RC-RC.RP-RC.RP-05
+    order: 5
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-RC-RC.RP
+    title: RC.RP-05
+    description: The integrity of restored assets is verified, systems and services
+      are restored, and normal operating status is confirmed
+    level: 3
+    lft: 258
+    rght: 259
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.RP-06
+    name: CISO-nist-csf-2-0-743bb1c7-RC-RC.RP-RC.RP-06
+    order: 6
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-RC-RC.RP
+    title: RC.RP-06
+    description: The end of incident recovery is declared based on criteria, and incident-related
+      documentation is completed
+    level: 3
+    lft: 260
+    rght: 261
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.CO
+    name: CISO-nist-csf-2-0-743bb1c7-RC-RC.CO
+    order: 2
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-RC
+    title: Incident Recovery Communication
+    description: Restoration activities are coordinated with internal and external
+      parties
+    level: 2
+    lft: 263
+    rght: 268
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.CO-03
+    name: CISO-nist-csf-2-0-743bb1c7-RC-RC.CO-RC.CO-03
+    order: 1
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-RC-RC.CO
+    title: RC.CO-03
+    description: Recovery activities and progress in restoring operational capabilities
+      are communicated to designated internal and external stakeholders
+    level: 3
+    lft: 264
+    rght: 265
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.CO-04
+    name: CISO-nist-csf-2-0-743bb1c7-RC-RC.CO-RC.CO-04
+    order: 2
+    framework:
+    - NIST CSF version 2.0
+    parent:
+    - CISO-nist-csf-2-0-743bb1c7-RC-RC.CO
+    title: RC.CO-04
+    description: Public updates on incident recovery are shared using approved methods
+      and messaging
+    level: 3
+    lft: 266
+    rght: 267
+    tree_id: 1

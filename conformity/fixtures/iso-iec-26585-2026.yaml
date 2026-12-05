@@ -1,0 +1,1135 @@
+# Generated from CISO Assistant library file: iso-iec-26585-2026.yaml
+# Library URN: urn:intuitem:risk:library:iso-iec-26585-2026
+# Source copyright: This is the outline of the ISO/IEC 26585:2026 standard (clause titles). Descriptions are taken from NIST SP 800-218, which is public information. You can purchase the full standard from https://www.iso.org/standard/93532.html
+- model: conformity.framework
+  fields:
+    name: International standard ISO/IEC 26585:2026
+    version: 1
+    publish_by: ISO/IEC
+    type: OTHER
+    language: en
+- model: conformity.requirement
+  fields:
+    code: CISO-iso-iec-26585-2026-25d5bf19
+    name: CISO-iso-iec-26585-2026-25d5bf19
+    order: 1
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent: null
+    title: ISO/IEC 26585:2026 — Secure software development framework
+    description: Information technology — Cybersecurity — Secure software development
+      framework. A core set of high-level secure software development practices that
+      can be integrated into any SDLC. Adopted under the JTC 1 PAS procedure from
+      INCITS 585-2025, itself based on NIST SP 800-218 (SSDF) version 1.1.
+    level: 0
+    lft: 1
+    rght: 132
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '5'
+    name: CISO-iso-iec-26585-2026-25d5bf19-5
+    order: 1
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19
+    title: Prepare the Organization
+    description: Organizations should ensure that their people, processes, and technology
+      are prepared to perform secure software development at the organization level.
+      Many organizations will find some PO practices to also be applicable to subsets
+      of their software development, like individual development groups or projects.
+    level: 1
+    lft: 2
+    rght: 39
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '5.1'
+    name: CISO-iso-iec-26585-2026-25d5bf19-5-5.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-5
+    title: Define Security Requirements for Software Development
+    description: Ensure that security requirements for software development are known
+      at all times so that they can be taken into account throughout the SDLC and
+      duplication of effort can be minimized because the requirements information
+      can be collected once and shared. This includes requirements from internal sources
+      (e.g., the organization’s policies, business objectives, and risk management
+      strategy) and external sources (e.g., applicable laws and regulations).
+    level: 2
+    lft: 3
+    rght: 10
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 5.1.1
+    name: CISO-iso-iec-26585-2026-25d5bf19-5-5.1-5.1.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-5-5.1
+    title: Identify and document security requirements for software development infrastructures
+      and processes
+    description: Identify and document all security requirements for the organization’s
+      software development infrastructures and processes, and maintain the requirements
+      over time.
+    level: 3
+    lft: 4
+    rght: 5
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 5.1.2
+    name: CISO-iso-iec-26585-2026-25d5bf19-5-5.1-5.1.2
+    order: 2
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-5-5.1
+    title: Identify and document security requirements for developed software
+    description: Identify and document all security requirements for organization-developed
+      software to meet, and maintain the requirements over time.
+    level: 3
+    lft: 6
+    rght: 7
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 5.1.3
+    name: CISO-iso-iec-26585-2026-25d5bf19-5-5.1-5.1.3
+    order: 3
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-5-5.1
+    title: Communicate requirements
+    description: Communicate requirements to all third parties who will provide commercial
+      software components to the organization for reuse by the organization’s own
+      software. [Formerly PW.3.1]
+    level: 3
+    lft: 8
+    rght: 9
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '5.2'
+    name: CISO-iso-iec-26585-2026-25d5bf19-5-5.2
+    order: 2
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-5
+    title: Implement Roles and Responsibilities
+    description: Ensure that everyone inside and outside of the organization involved
+      in the SDLC is prepared to perform their SDLC-related roles and responsibilities
+      throughout the SDLC.
+    level: 2
+    lft: 11
+    rght: 18
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 5.2.1
+    name: CISO-iso-iec-26585-2026-25d5bf19-5-5.2-5.2.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-5-5.2
+    title: Update role definitions
+    description: Create new roles and alter responsibilities for existing roles as
+      needed to encompass all parts of the SDLC. Periodically review and maintain
+      the defined roles and responsibilities, updating them as needed.
+    level: 3
+    lft: 12
+    rght: 13
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 5.2.2
+    name: CISO-iso-iec-26585-2026-25d5bf19-5-5.2-5.2.2
+    order: 2
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-5-5.2
+    title: Provide training
+    description: Provide role-based training for all personnel with responsibilities
+      that contribute to secure development. Periodically review personnel proficiency
+      and role-based training, and update the training as needed.
+    level: 3
+    lft: 14
+    rght: 15
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 5.2.3
+    name: CISO-iso-iec-26585-2026-25d5bf19-5-5.2-5.2.3
+    order: 3
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-5-5.2
+    title: Obtain and convey management commitment
+    description: Obtain upper management or authorizing official commitment to secure
+      development, and convey that commitment to all with development-related roles
+      and responsibilities.
+    level: 3
+    lft: 16
+    rght: 17
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '5.3'
+    name: CISO-iso-iec-26585-2026-25d5bf19-5-5.3
+    order: 3
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-5
+    title: Implement Supporting Toolchains
+    description: Use automation to reduce human effort and improve the accuracy, reproducibility,
+      usability, and comprehensiveness of security practices throughout the SDLC,
+      as well as provide a way to document and demonstrate the use of these practices.
+      Toolchains and tools may be used at different levels of the organization, such
+      as organization-wide or project-specific, and may address a particular part
+      of the SDLC, like a build pipeline.
+    level: 2
+    lft: 19
+    rght: 26
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 5.3.1
+    name: CISO-iso-iec-26585-2026-25d5bf19-5-5.3-5.3.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-5-5.3
+    title: Specify tools
+    description: Specify which tools or tool types must or should be included in each
+      toolchain to mitigate identified risks, as well as how the toolchain components
+      are to be integrated with each other.
+    level: 3
+    lft: 20
+    rght: 21
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 5.3.2
+    name: CISO-iso-iec-26585-2026-25d5bf19-5-5.3-5.3.2
+    order: 2
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-5-5.3
+    title: Secure tools and toolchains
+    description: Follow recommended security practices to deploy, operate, and maintain
+      tools and toolchains.
+    level: 3
+    lft: 22
+    rght: 23
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 5.3.3
+    name: CISO-iso-iec-26585-2026-25d5bf19-5-5.3-5.3.3
+    order: 3
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-5-5.3
+    title: Configure tools to generate artifacts
+    description: Configure tools to generate artifacts  of their support of secure
+      software development practices as defined by the organization.
+    level: 3
+    lft: 24
+    rght: 25
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '5.4'
+    name: CISO-iso-iec-26585-2026-25d5bf19-5-5.4
+    order: 4
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-5
+    title: Define and Use Criteria for Software Security Checks
+    description: Help ensure that the software resulting from the SDLC meets the organization’s
+      expectations by defining and using criteria for checking the software’s security
+      during development.
+    level: 2
+    lft: 27
+    rght: 32
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 5.4.1
+    name: CISO-iso-iec-26585-2026-25d5bf19-5-5.4-5.4.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-5-5.4
+    title: Define security check criteria
+    description: Define criteria for software security checks and track throughout
+      the SDLC.
+    level: 3
+    lft: 28
+    rght: 29
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 5.4.2
+    name: CISO-iso-iec-26585-2026-25d5bf19-5-5.4-5.4.2
+    order: 2
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-5-5.4
+    title: Gather and safeguard information for security checks
+    description: Implement processes, mechanisms, etc. to gather and safeguard the
+      necessary information in support of the criteria.
+    level: 3
+    lft: 30
+    rght: 31
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '5.5'
+    name: CISO-iso-iec-26585-2026-25d5bf19-5-5.5
+    order: 5
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-5
+    title: Implement and Maintain Secure Environments for Software Development
+    description: Ensure that all components of the environments for software development
+      are strongly protected from internal and external threats to prevent compromises
+      of the environments or the software being developed or maintained within them.
+      Examples of environments for software development include development, build,
+      test, and distribution environments.
+    level: 2
+    lft: 33
+    rght: 38
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 5.5.1
+    name: CISO-iso-iec-26585-2026-25d5bf19-5-5.5-5.5.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-5-5.5
+    title: Separate and protect environments
+    description: Separate and protect each environment involved in software development.
+    level: 3
+    lft: 34
+    rght: 35
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 5.5.2
+    name: CISO-iso-iec-26585-2026-25d5bf19-5-5.5-5.5.2
+    order: 2
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-5-5.5
+    title: Secure and harden endpoints
+    description: Secure and harden development endpoints (i.e., endpoints for software
+      designers, developers, testers, builders, etc.) to perform development-related
+      tasks using a risk-based approach.
+    level: 3
+    lft: 36
+    rght: 37
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '6'
+    name: CISO-iso-iec-26585-2026-25d5bf19-6
+    order: 2
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19
+    title: Protect the Software
+    description: Organizations should protect all components of their software from
+      tampering and unauthorized access.
+    level: 1
+    lft: 40
+    rght: 55
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '6.1'
+    name: CISO-iso-iec-26585-2026-25d5bf19-6-6.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-6
+    title: Protect All Forms of Code from Unauthorized Access and Tampering
+    description: Help prevent unauthorized changes to code, both inadvertent and intentional,
+      which could circumvent or negate the intended security characteristics of the
+      software. For code that is not intended to be publicly accessible, this helps
+      prevent theft of the software and may make it more difficult or time-consuming
+      for attackers to find vulnerabilities in the software.
+    level: 2
+    lft: 41
+    rght: 44
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 6.1.1
+    name: CISO-iso-iec-26585-2026-25d5bf19-6-6.1-6.1.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-6-6.1
+    title: Securely store code
+    description: Store all forms of code – including source code, executable code,
+      and configuration-as-code –  based on the principle of least privilege so that
+      only authorized personnel, tools, services, etc. have access.
+    level: 3
+    lft: 42
+    rght: 43
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '6.2'
+    name: CISO-iso-iec-26585-2026-25d5bf19-6-6.2
+    order: 2
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-6
+    title: Provide a Mechanism for Verifying Software Release Integrity
+    description: Help software acquirers ensure that the software they acquire is
+      legitimate and has not been tampered with.
+    level: 2
+    lft: 45
+    rght: 48
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 6.2.1
+    name: CISO-iso-iec-26585-2026-25d5bf19-6-6.2-6.2.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-6-6.2
+    title: Share software integrity verification information
+    description: Make software integrity verification information available to software
+      acquirers.
+    level: 3
+    lft: 46
+    rght: 47
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '6.3'
+    name: CISO-iso-iec-26585-2026-25d5bf19-6-6.3
+    order: 3
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-6
+    title: Archive and Protect Each Software Release
+    description: Preserve software releases in order to help identify, analyze, and
+      eliminate vulnerabilities discovered in the software after release.
+    level: 2
+    lft: 49
+    rght: 54
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 6.3.1
+    name: CISO-iso-iec-26585-2026-25d5bf19-6-6.3-6.3.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-6-6.3
+    title: Retain software releases
+    description: Securely archive the necessary files and supporting data (e.g., integrity
+      verification information, provenance data) to be retained for each software
+      release.
+    level: 3
+    lft: 50
+    rght: 51
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 6.3.2
+    name: CISO-iso-iec-26585-2026-25d5bf19-6-6.3-6.3.2
+    order: 2
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-6-6.3
+    title: Track software provenance data
+    description: Collect, safeguard, maintain, and share provenance data for all components
+      of each software release (e.g., in a software bill of materials [SBOM]).
+    level: 3
+    lft: 52
+    rght: 53
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7'
+    name: CISO-iso-iec-26585-2026-25d5bf19-7
+    order: 3
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19
+    title: Produce Well-Secured Software
+    description: Organizations should produce well-secured software with minimal security
+      vulnerabilities in its releases.
+    level: 1
+    lft: 56
+    rght: 105
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7.1'
+    name: CISO-iso-iec-26585-2026-25d5bf19-7-7.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-7
+    title: Design Software to Meet Security Requirements and Mitigate Security Risks
+    description: Identify and evaluate the security requirements for the software;
+      determine what security risks the software is likely to face during operation
+      and how the software’s design and architecture should mitigate those risks;
+      and justify any cases where risk-based analysis indicates that security requirements
+      should be relaxed or waived. Addressing security requirements and risks during
+      software design (secure by design) is key for improving software security and
+      also helps improve development efficiency.
+    level: 2
+    lft: 57
+    rght: 64
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 7.1.1
+    name: CISO-iso-iec-26585-2026-25d5bf19-7-7.1-7.1.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-7-7.1
+    title: Model the security risk
+    description: Use forms of risk modeling – such as threat modeling, attack modeling,
+      or attack surface mapping – to help assess the security risk for the software.
+    level: 3
+    lft: 58
+    rght: 59
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 7.1.2
+    name: CISO-iso-iec-26585-2026-25d5bf19-7-7.1-7.1.2
+    order: 2
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-7-7.1
+    title: Track design decisions
+    description: Track and maintain the software’s security requirements, risks, and
+      design decisions.
+    level: 3
+    lft: 60
+    rght: 61
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 7.1.3
+    name: CISO-iso-iec-26585-2026-25d5bf19-7-7.1-7.1.3
+    order: 3
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-7-7.1
+    title: Use standardized security features and services
+    description: Where appropriate, build in support for using standardized security
+      features and services (e.g., enabling software to integrate with existing log
+      management, identity management, access control, and vulnerability management
+      systems) instead of creating proprietary implementations of security features
+      and services. [Formerly PW.4.3]
+    level: 3
+    lft: 62
+    rght: 63
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7.2'
+    name: CISO-iso-iec-26585-2026-25d5bf19-7-7.2
+    order: 2
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-7
+    title: Review the Software Design to Verify Compliance with Security Requirements
+      and Risk Information
+    description: Help ensure that the software will meet the security requirements
+      and satisfactorily address the identified risk information.
+    level: 2
+    lft: 65
+    rght: 68
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 7.2.1
+    name: CISO-iso-iec-26585-2026-25d5bf19-7-7.2-7.2.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-7-7.2
+    title: Validate the software design
+    description: Have 1) a qualified person (or people) who were not involved with
+      the design and/or 2) automated processes instantiated in the toolchain review
+      the software design to confirm and enforce that it meets all of the security
+      requirements and satisfactorily addresses the identified risk information.
+    level: 3
+    lft: 66
+    rght: 67
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7.3'
+    name: CISO-iso-iec-26585-2026-25d5bf19-7-7.3
+    order: 3
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-7
+    title: Reuse Existing, Well-Secured Software When Feasible Instead of Duplicating
+      Functionality
+    description: Lower the costs of software development, expedite software development,
+      and decrease the likelihood of introducing additional security vulnerabilities
+      into the software by reusing software modules and services that have already
+      had their security posture checked. This is particularly important for software
+      that implements security functionality, such as cryptographic modules and protocols.
+    level: 2
+    lft: 69
+    rght: 76
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 7.3.1
+    name: CISO-iso-iec-26585-2026-25d5bf19-7-7.3-7.3.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-7-7.3
+    title: Maintain well-secured third-party software components
+    description: Acquire and maintain well-secured software components (e.g., software
+      libraries, modules, middleware, frameworks) from commercial, open-source, and
+      other third-party developers for use by the organization’s software.
+    level: 3
+    lft: 70
+    rght: 71
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 7.3.2
+    name: CISO-iso-iec-26585-2026-25d5bf19-7-7.3-7.3.2
+    order: 2
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-7-7.3
+    title: Create and maintain well-secured in-house software components
+    description: Create and maintain well-secured software components in-house following
+      SDLC processes to meet common internal software development needs that cannot
+      be better met by third-party software components.
+    level: 3
+    lft: 72
+    rght: 73
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 7.3.3
+    name: CISO-iso-iec-26585-2026-25d5bf19-7-7.3-7.3.3
+    order: 3
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-7-7.3
+    title: Verify security of third-party software components
+    description: Verify that acquired commercial, open-source, and all other third-party
+      software components comply with the requirements, as defined by the organization,
+      throughout their life cycles.
+    level: 3
+    lft: 74
+    rght: 75
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7.4'
+    name: CISO-iso-iec-26585-2026-25d5bf19-7-7.4
+    order: 4
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-7
+    title: Create Source Code by Adhering to Secure Coding Practices
+    description: Decrease the number of security vulnerabilities in the software,
+      and reduce costs by minimizing vulnerabilities introduced during source code
+      creation that meet or exceed organization-defined vulnerability severity criteria.
+    level: 2
+    lft: 77
+    rght: 80
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 7.4.1
+    name: CISO-iso-iec-26585-2026-25d5bf19-7-7.4-7.4.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-7-7.4
+    title: Follow appropriate secure coding practices
+    description: Follow all secure coding practices that are appropriate to the development
+      languages and environment to meet the organization’s requirements.
+    level: 3
+    lft: 78
+    rght: 79
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7.5'
+    name: CISO-iso-iec-26585-2026-25d5bf19-7-7.5
+    order: 5
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-7
+    title: Configure the Compilation, Interpreter, and Build Processes to Improve
+      Executable Security
+    description: Decrease the number of security vulnerabilities in the software and
+      reduce costs by eliminating vulnerabilities before testing occurs.
+    level: 2
+    lft: 81
+    rght: 86
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 7.5.1
+    name: CISO-iso-iec-26585-2026-25d5bf19-7-7.5-7.5.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-7-7.5
+    title: Choose compiler, interpreter, and build tools
+    description: Use compiler, interpreter, and build tools that offer features to
+      improve executable security.
+    level: 3
+    lft: 82
+    rght: 83
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 7.5.2
+    name: CISO-iso-iec-26585-2026-25d5bf19-7-7.5-7.5.2
+    order: 2
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-7-7.5
+    title: Configure compiler, interpreter, and build tools
+    description: Determine which compiler, interpreter, and build tool features should
+      be used and how each should be configured, then implement and use the approved
+      configurations.
+    level: 3
+    lft: 84
+    rght: 85
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7.6'
+    name: CISO-iso-iec-26585-2026-25d5bf19-7-7.6
+    order: 6
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-7
+    title: Review and/or Analyze Human-Readable Code to Identify Vulnerabilities and
+      Verify Compliance with Security Requirements
+    description: Help identify vulnerabilities so that they can be corrected before
+      the software is released to prevent exploitation. Using automated methods lowers
+      the effort and resources needed to detect vulnerabilities. Human-readable code
+      includes source code, scripts, and any other form of code that an organization
+      deems human-readable.
+    level: 2
+    lft: 87
+    rght: 92
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 7.6.1
+    name: CISO-iso-iec-26585-2026-25d5bf19-7-7.6-7.6.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-7-7.6
+    title: Determine when to review or analyze code
+    description: Determine whether code review (a person looks directly at the code
+      to find issues) and/or code analysis (tools are used to find issues in code,
+      either in a fully automated way or in conjunction with a person) should be used,
+      as defined by the organization.
+    level: 3
+    lft: 88
+    rght: 89
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 7.6.2
+    name: CISO-iso-iec-26585-2026-25d5bf19-7-7.6-7.6.2
+    order: 2
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-7-7.6
+    title: Review and analyze code
+    description: Perform the code review and/or code analysis based on the organization’s
+      secure coding standards, and record and triage all discovered issues and recommended
+      remediations in the development team’s workflow or issue tracking system.
+    level: 3
+    lft: 90
+    rght: 91
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7.7'
+    name: CISO-iso-iec-26585-2026-25d5bf19-7-7.7
+    order: 7
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-7
+    title: Test Executable Code to Identify Vulnerabilities and Verify Compliance
+      with Security Requirements
+    description: Help identify vulnerabilities so that they can be corrected before
+      the software is released in order to prevent exploitation. Using automated methods
+      lowers the effort and resources needed to detect vulnerabilities and improves
+      traceability and repeatability. Executable code includes binaries, directly
+      executed bytecode and source code, and any other form of code that an organization
+      deems executable.
+    level: 2
+    lft: 93
+    rght: 98
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 7.7.1
+    name: CISO-iso-iec-26585-2026-25d5bf19-7-7.7-7.7.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-7-7.7
+    title: Determine when and how to test code
+    description: Determine whether executable code testing should be performed to
+      find vulnerabilities not identified by previous reviews, analysis, or testing
+      and, if so, which types of testing should be used.
+    level: 3
+    lft: 94
+    rght: 95
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 7.7.2
+    name: CISO-iso-iec-26585-2026-25d5bf19-7-7.7-7.7.2
+    order: 2
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-7-7.7
+    title: Test code
+    description: Scope the testing, design the tests, perform the testing, and document
+      the results, including recording and triaging all discovered issues and recommended
+      remediations in the development team’s workflow or issue tracking system.
+    level: 3
+    lft: 96
+    rght: 97
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7.8'
+    name: CISO-iso-iec-26585-2026-25d5bf19-7-7.8
+    order: 8
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-7
+    title: Configure Software to Have Secure Settings by Default
+    description: Help improve the security of the software at the time of installation
+      to reduce the likelihood of the software being deployed with weak security settings,
+      putting it at greater risk of compromise.
+    level: 2
+    lft: 99
+    rght: 104
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 7.8.1
+    name: CISO-iso-iec-26585-2026-25d5bf19-7-7.8-7.8.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-7-7.8
+    title: Define a secure baseline
+    description: Define a secure baseline by determining how to configure each setting
+      that has an effect on security or a security-related setting so that the default
+      settings are secure and do not weaken the security functions provided by the
+      platform, network infrastructure, or services.
+    level: 3
+    lft: 100
+    rght: 101
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 7.8.2
+    name: CISO-iso-iec-26585-2026-25d5bf19-7-7.8-7.8.2
+    order: 2
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-7-7.8
+    title: Implement and document the secure baseline
+    description: Implement the default settings (or groups of default settings, if
+      applicable), and document each setting for software administrators.
+    level: 3
+    lft: 102
+    rght: 103
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '8'
+    name: CISO-iso-iec-26585-2026-25d5bf19-8
+    order: 4
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19
+    title: Respond to Vulnerabilities
+    description: Organizations should identify residual vulnerabilities in their software
+      releases and respond appropriately to address those vulnerabilities and prevent
+      similar ones from occurring in the future.
+    level: 1
+    lft: 106
+    rght: 131
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '8.1'
+    name: CISO-iso-iec-26585-2026-25d5bf19-8-8.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-8
+    title: Identify and Confirm Vulnerabilities on an Ongoing Basis
+    description: Help ensure that vulnerabilities are identified more quickly so that
+      they can be remediated more quickly in accordance with risk, reducing the window
+      of opportunity for attackers.
+    level: 2
+    lft: 107
+    rght: 114
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 8.1.1
+    name: CISO-iso-iec-26585-2026-25d5bf19-8-8.1-8.1.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-8-8.1
+    title: Investigate vulnerability reports
+    description: Gather information from software acquirers, users, and public sources
+      on potential vulnerabilities in the software and third-party components that
+      the software uses, and investigate all credible reports.
+    level: 3
+    lft: 108
+    rght: 109
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 8.1.2
+    name: CISO-iso-iec-26585-2026-25d5bf19-8-8.1-8.1.2
+    order: 2
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-8-8.1
+    title: Evaluate software for vulnerabilities
+    description: Review, analyze, and/or test the software’s code to identify or confirm
+      the presence of previously undetected vulnerabilities.
+    level: 3
+    lft: 110
+    rght: 111
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 8.1.3
+    name: CISO-iso-iec-26585-2026-25d5bf19-8-8.1-8.1.3
+    order: 3
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-8-8.1
+    title: Implement vulnerability disclosure and remediation
+    description: Have a policy that addresses vulnerability disclosure and remediation,
+      and implement the roles, responsibilities, and processes needed to support that
+      policy.
+    level: 3
+    lft: 112
+    rght: 113
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '8.2'
+    name: CISO-iso-iec-26585-2026-25d5bf19-8-8.2
+    order: 2
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-8
+    title: Assess, Prioritize, and Remediate Vulnerabilities
+    description: Help ensure that vulnerabilities are remediated in accordance with
+      risk to reduce the window of opportunity for attackers.
+    level: 2
+    lft: 115
+    rght: 120
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 8.2.1
+    name: CISO-iso-iec-26585-2026-25d5bf19-8-8.2-8.2.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-8-8.2
+    title: Analyze vulnerabilities
+    description: Analyze each vulnerability to gather sufficient information about
+      risk to plan its remediation or other risk response.
+    level: 3
+    lft: 116
+    rght: 117
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 8.2.2
+    name: CISO-iso-iec-26585-2026-25d5bf19-8-8.2-8.2.2
+    order: 2
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-8-8.2
+    title: Implement risk responses
+    description: Plan and implement risk responses for vulnerabilities.
+    level: 3
+    lft: 118
+    rght: 119
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '8.3'
+    name: CISO-iso-iec-26585-2026-25d5bf19-8-8.3
+    order: 3
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-8
+    title: Analyze Vulnerabilities to Identify Their Root Causes
+    description: Help reduce the frequency of vulnerabilities in the future.
+    level: 2
+    lft: 121
+    rght: 130
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 8.3.1
+    name: CISO-iso-iec-26585-2026-25d5bf19-8-8.3-8.3.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-8-8.3
+    title: Determine root causes
+    description: Analyze identified vulnerabilities to determine their root causes.
+    level: 3
+    lft: 122
+    rght: 123
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 8.3.2
+    name: CISO-iso-iec-26585-2026-25d5bf19-8-8.3-8.3.2
+    order: 2
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-8-8.3
+    title: Identify patterns with root causes
+    description: Analyze the root causes over time to identify patterns, such as a
+      particular secure coding practice not being followed consistently.
+    level: 3
+    lft: 124
+    rght: 125
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 8.3.3
+    name: CISO-iso-iec-26585-2026-25d5bf19-8-8.3-8.3.3
+    order: 3
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-8-8.3
+    title: Eradicate similar vulnerabilities
+    description: Review the software for similar vulnerabilities to eradicate a class
+      of vulnerabilities, and proactively fix them rather than waiting for external
+      reports.
+    level: 3
+    lft: 126
+    rght: 127
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 8.3.4
+    name: CISO-iso-iec-26585-2026-25d5bf19-8-8.3-8.3.4
+    order: 4
+    framework:
+    - International standard ISO/IEC 26585:2026
+    parent:
+    - CISO-iso-iec-26585-2026-25d5bf19-8-8.3
+    title: Update the SDLC process
+    description: Review the SDLC process, and update it if appropriate to prevent
+      (or reduce the likelihood of) the root cause recurring in updates to the software
+      or in new software that is created.
+    level: 3
+    lft: 128
+    rght: 129
+    tree_id: 1

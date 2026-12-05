@@ -1,0 +1,2876 @@
+# Generated from CISO Assistant library file: nist-csf-20-combined-library.yaml
+# Library URN: urn:intuitem:risk:library:nist-csf-2.0-journey
+# Source copyright: Threat scenarios and reference controls are original content informed by NIST SP 800-30 Rev.1, NIST CSF 2.0, and MITRE ATT&CK. NIST CSF 2.0 framework content is public domain per NIST policy. MITRE ATT&CK is used under CC BY 4.0. Packaged for use with the intuitem/CISO Assistant platform.
+- model: conformity.framework
+  fields:
+    name: NIST CSF 2.0 — Journey Threat and Control Library
+    version: 3
+    publish_by: NIST CSF
+    type: OTHER
+    language: en
+- model: conformity.requirement
+  fields:
+    code: CISO-nist-csf-20-combined-library-436b9d46
+    name: CISO-nist-csf-20-combined-library-436b9d46
+    order: 1
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent: null
+    title: NIST CSF 2.0 — Journey Threat and Control Library
+    description: Threat and reference control library supporting the NIST CSF 2.0
+      organisational journey preset. Defines eight threat scenarios aligned to all
+      six CSF 2.0 Functions (Govern, Identify, Protect, Detect, Respond, Recover)
+      and thirty reference controls mapped to NIST CSF 2.0 subcategories. Draws on
+      NIST SP 800-30 Rev.1 and MITRE ATT&CK.
+    level: 0
+    lft: 1
+    rght: 348
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.GV-01
+    name: CISO-nist-csf-20-combined-library-436b9d46-RC.GV-01
+    order: 1
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: Cybersecurity Governance Charter and Policy
+    description: Establish and document a cybersecurity governance charter defining
+      executive accountability, cybersecurity roles and responsibilities, and organisational
+      risk appetite. Approve at board or executive level and review annually. Aligned
+      to GV.OC-01, GV.RR-01, GV.RR-02, GV.PO-01.
+    level: 1
+    lft: 2
+    rght: 3
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.GV-02
+    name: CISO-nist-csf-20-combined-library-436b9d46-RC.GV-02
+    order: 2
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: Risk Appetite and Risk Tolerance Statements
+    description: Document and communicate organisational risk appetite and risk tolerance
+      statements for cybersecurity. Translate into measurable thresholds used to prioritise
+      risk response decisions. Aligned to GV.RM-01, GV.RM-02.
+    level: 1
+    lft: 4
+    rght: 5
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.GV-03
+    name: CISO-nist-csf-20-combined-library-436b9d46-RC.GV-03
+    order: 3
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: Cybersecurity Roles, Responsibilities, and Authorities
+    description: Document all cybersecurity roles, responsibilities, and authorities
+      in organisational policy. Include performance requirements in personnel descriptions.
+      Establish separation of duties across critical security functions. Aligned to
+      GV.RR-02, GV.RR-03, GV.RR-04.
+    level: 1
+    lft: 6
+    rght: 7
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.GV-04
+    name: CISO-nist-csf-20-combined-library-436b9d46-RC.GV-04
+    order: 4
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: Cybersecurity Policy Lifecycle Management
+    description: Review and update cybersecurity policies at least annually and when
+      significant changes occur to threats, technology, regulations, or business objectives.
+      Require staff acknowledgement of policy receipt. Aligned to GV.PO-01, GV.PO-02,
+      GV.OV-01, GV.OV-02.
+    level: 1
+    lft: 8
+    rght: 9
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.GV-05
+    name: CISO-nist-csf-20-combined-library-436b9d46-RC.GV-05
+    order: 5
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: Supply Chain Risk Management Programme
+    description: Establish a cybersecurity supply chain risk management programme
+      including supplier criticality register, contractual security requirements,
+      and incident notification SLAs. Conduct supplier due diligence proportional
+      to access level and criticality. Aligned to GV.SC-01, GV.SC-02, GV.SC-04, GV.SC-05,
+      GV.SC-06, GV.SC-07.
+    level: 1
+    lft: 10
+    rght: 11
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.GV-06
+    name: CISO-nist-csf-20-combined-library-436b9d46-RC.GV-06
+    order: 6
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: Cybersecurity Performance Measurement and Oversight
+    description: Define and track key performance indicators (KPIs) and key risk indicators
+      (KRIs) for cybersecurity risk management. Report metrics to senior leadership
+      at defined intervals. Conduct periodic governance reviews. Aligned to GV.OV-01,
+      GV.OV-02, GV.OV-03.
+    level: 1
+    lft: 12
+    rght: 13
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.ID-01
+    name: CISO-nist-csf-20-combined-library-436b9d46-RC.ID-01
+    order: 7
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: Comprehensive Asset Inventory
+    description: Maintain regularly updated inventories of all hardware, software,
+      data, services, and third-party dependencies. Include cloud-based resources,
+      IoT and OT assets, and SaaS applications. Assign asset owners and criticality
+      ratings. Aligned to ID.AM-01, ID.AM-02, ID.AM-04, ID.AM-05, ID.AM-07, ID.AM-08.
+    level: 1
+    lft: 14
+    rght: 15
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.ID-02
+    name: CISO-nist-csf-20-combined-library-436b9d46-RC.ID-02
+    order: 8
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: Network Topology and Data Flow Documentation
+    description: Maintain accurate documentation of current network topology, authorised
+      communication baselines, and internal and external data flows. Review and update
+      annually or when topology changes. Aligned to ID.AM-03.
+    level: 1
+    lft: 16
+    rght: 17
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.ID-03
+    name: CISO-nist-csf-20-combined-library-436b9d46-RC.ID-03
+    order: 9
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: Vulnerability Management Programme
+    description: Implement a vulnerability management programme covering scanning,
+      risk rating, and patch timelines by criticality. Prioritise internet-facing
+      and privileged systems. Apply compensating controls for legacy systems where
+      patching is infeasible. Aligned to ID.RA-01, ID.RA-05, ID.RA-06, ID.RA-07, ID.RA-08.
+    level: 1
+    lft: 18
+    rght: 19
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.ID-04
+    name: CISO-nist-csf-20-combined-library-436b9d46-RC.ID-04
+    order: 10
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: Cyber Threat Intelligence Integration
+    description: Receive and analyse cyber threat intelligence from reputable sources
+      and information sharing forums. Use intelligence to identify current threat
+      actors, TTPs, and new vulnerabilities relevant to the organisation's technology
+      stack. Aligned to ID.RA-02, ID.RA-03.
+    level: 1
+    lft: 20
+    rght: 21
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.ID-05
+    name: CISO-nist-csf-20-combined-library-436b9d46-RC.ID-05
+    order: 11
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: Cybersecurity Improvement and Lessons Learned
+    description: Identify improvements from security assessments, penetration tests,
+      incident post-mortems, tabletop exercises, and operational metrics. Review and
+      update all cybersecurity plans annually. Conduct collaborative lessons learned
+      with critical suppliers. Aligned to ID.IM-01, ID.IM-02, ID.IM-03, ID.IM-04.
+    level: 1
+    lft: 22
+    rght: 23
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.PR-01
+    name: CISO-nist-csf-20-combined-library-436b9d46-RC.PR-01
+    order: 12
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: Multi-Factor Authentication Deployment
+    description: Require MFA for all users with remote access, prioritising phishing-resistant
+      methods (FIDO2/passkeys, PKI-based). Enforce MFA for all privileged accounts.
+      Periodically reauthenticate users based on risk context. Aligned to PR.AA-03,
+      PR.AA-05.
+    level: 1
+    lft: 24
+    rght: 25
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.PR-02
+    name: CISO-nist-csf-20-combined-library-436b9d46-RC.PR-02
+    order: 13
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: Identity and Credential Lifecycle Management
+    description: Manage provisioning, review, and revocation of user credentials and
+      access rights. Enforce unique credentials per account and service. Disable inactive
+      accounts after a defined period. Revoke all access promptly upon offboarding.
+      Aligned to PR.AA-01, PR.AA-02, PR.AA-05.
+    level: 1
+    lft: 26
+    rght: 27
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.PR-03
+    name: CISO-nist-csf-20-combined-library-436b9d46-RC.PR-03
+    order: 14
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: Least Privilege and Privileged Account Separation
+    description: Enforce least privilege for all user accounts, system roles, and
+      processes. Require administrators to maintain separate accounts for privileged
+      and non-privileged activities. Conduct quarterly access reviews. Aligned to
+      PR.AA-05, PR.AA-06.
+    level: 1
+    lft: 28
+    rght: 29
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.PR-04
+    name: CISO-nist-csf-20-combined-library-436b9d46-RC.PR-04
+    order: 15
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: Security Awareness and Training Programme
+    description: Provide cybersecurity awareness training to all staff before system
+      access and at least annually thereafter. Include social engineering recognition,
+      phishing simulations, acceptable use, and basic cyber hygiene. Provide role-based
+      training for privileged users and security practitioners. Aligned to PR.AT-01,
+      PR.AT-02.
+    level: 1
+    lft: 30
+    rght: 31
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.PR-05
+    name: CISO-nist-csf-20-combined-library-436b9d46-RC.PR-05
+    order: 16
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: Data Protection and Encryption Controls
+    description: Use encryption, digital signatures, and cryptographic hashes to protect
+      data confidentiality and integrity in transit and at rest. Prevent plaintext
+      storage of sensitive data and credentials. Enforce full disk encryption on endpoints.
+      Aligned to PR.DS-01, PR.DS-02, PR.DS-10.
+    level: 1
+    lft: 32
+    rght: 33
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.PR-06
+    name: CISO-nist-csf-20-combined-library-436b9d46-RC.PR-06
+    order: 17
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: Backup and Recovery Controls
+    description: Create, protect, and test backups of all critical data and systems.
+      Implement a 3-2-1 backup strategy with offline or immutable copies. Define and
+      validate RTO and RPO targets. Test restoration procedures at least annually.
+      Aligned to PR.DS-11.
+    level: 1
+    lft: 34
+    rght: 35
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.PR-07
+    name: CISO-nist-csf-20-combined-library-436b9d46-RC.PR-07
+    order: 18
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: Vulnerability and Patch Management
+    description: Perform routine and emergency patching within timelines defined by
+      vulnerability criticality. Establish and enforce security configuration baselines
+      for all platforms. Replace end-of-life software and hardware. Apply allowlisting
+      and restrict unauthorised software installation. Aligned to PR.PS-01, PR.PS-02,
+      PR.PS-03, PR.PS-05.
+    level: 1
+    lft: 36
+    rght: 37
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.PR-08
+    name: CISO-nist-csf-20-combined-library-436b9d46-RC.PR-08
+    order: 19
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: Security Log Collection and Management
+    description: Configure all operating systems, applications, and services to generate
+      log records. Centralise log collection in a SIEM or log management platform
+      with restricted access. Retain logs for a risk-informed duration (minimum 12
+      months recommended). Aligned to PR.PS-04.
+    level: 1
+    lft: 38
+    rght: 39
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.PR-09
+    name: CISO-nist-csf-20-combined-library-436b9d46-RC.PR-09
+    order: 20
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: Network Segmentation and Access Controls
+    description: Segment organisation networks by trust boundaries and platform type.
+      Restrict traffic between segments to only what is required. Implement zero trust
+      principles to limit lateral movement. Minimise internet-facing assets and harden
+      all external-facing services. Aligned to PR.IR-01, PR.IR-03, PR.IR-04.
+    level: 1
+    lft: 40
+    rght: 41
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.DE-01
+    name: CISO-nist-csf-20-combined-library-436b9d46-RC.DE-01
+    order: 21
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: Continuous Monitoring and Anomaly Detection
+    description: Deploy SIEM or XDR capabilities with detection rules covering network
+      anomalies, authentication events, endpoint activity, and known threat techniques.
+      Monitor networks, endpoints, identity systems, and cloud activity for indicators
+      of compromise. Use behaviour analytics to detect insider threats. Aligned to
+      DE.CM-01, DE.CM-03, DE.CM-06, DE.CM-09.
+    level: 1
+    lft: 42
+    rght: 43
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.DE-02
+    name: CISO-nist-csf-20-combined-library-436b9d46-RC.DE-02
+    order: 22
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: Adverse Event Analysis and Incident Declaration
+    description: Define adverse event criteria and automated alert escalation processes.
+      Correlate events from multiple log sources to identify patterns. Integrate cyber
+      threat intelligence into log analysis. Declare incidents when events meet defined
+      criteria. Aligned to DE.AE-02, DE.AE-03, DE.AE-04, DE.AE-06, DE.AE-07, DE.AE-08.
+    level: 1
+    lft: 44
+    rght: 45
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.DE-03
+    name: CISO-nist-csf-20-combined-library-436b9d46-RC.DE-03
+    order: 23
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: Malicious Code Detection and Prevention
+    description: Implement endpoint detection and response (EDR) or antivirus solutions
+      using both signature-based and behavioural detection mechanisms. Ensure solutions
+      are actively updated and configured for automated scanning of emails, files,
+      and removable media. Aligned to DE.CM-09.
+    level: 1
+    lft: 46
+    rght: 47
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.RS-01
+    name: CISO-nist-csf-20-combined-library-436b9d46-RC.RS-01
+    order: 24
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: Incident Response Plan
+    description: Develop, document, and regularly test an Incident Response Plan covering
+      common scenarios including ransomware, data breach, account compromise, and
+      supply chain incidents. Define escalation paths, containment playbooks, communication
+      procedures, and recovery criteria. Review and drill at least annually. Aligned
+      to RS.MA-01, RS.MA-02, RS.MA-03, RS.MA-04, RS.MA-05.
+    level: 1
+    lft: 48
+    rght: 49
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.RS-02
+    name: CISO-nist-csf-20-combined-library-436b9d46-RC.RS-02
+    order: 25
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: Incident Analysis and Forensic Evidence Preservation
+    description: Conduct root cause analysis for all significant incidents. Collect,
+      preserve, and safeguard the integrity of incident data and forensic evidence
+      using defined chain-of-custody procedures. Document all response actions with
+      immutable records. Aligned to RS.AN-03, RS.AN-06, RS.AN-07, RS.AN-08.
+    level: 1
+    lft: 50
+    rght: 51
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.RS-03
+    name: CISO-nist-csf-20-combined-library-436b9d46-RC.RS-03
+    order: 26
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: Incident Communication and Notification Procedures
+    description: Establish internal and external incident communication procedures
+      including stakeholder notification, regulatory reporting obligations, media
+      communications, and supplier coordination. Notify relevant national cybersecurity
+      agencies (e.g. CERT NZ, ACSC) within regulatory timeframes. Aligned to RS.CO-02,
+      RS.CO-03.
+    level: 1
+    lft: 52
+    rght: 53
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.RS-04
+    name: CISO-nist-csf-20-combined-library-436b9d46-RC.RS-04
+    order: 27
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: Incident Containment and Eradication
+    description: Implement containment and eradication capabilities for detected incidents
+      including network isolation, account suspension, endpoint quarantine, and removal
+      of malicious artefacts. Allow automated and manual execution of containment
+      actions. Aligned to RS.MI-01, RS.MI-02.
+    level: 1
+    lft: 54
+    rght: 55
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.RC-01
+    name: CISO-nist-csf-20-combined-library-436b9d46-RC.RC-01
+    order: 28
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: Incident Recovery Plan Execution
+    description: Execute recovery procedures to restore affected systems and services
+      following a cybersecurity incident. Validate backup integrity before restoration.
+      Confirm the absence of indicators of compromise in restored assets before returning
+      to production. Document recovery actions and declare end of incident based on
+      defined criteria. Aligned to RC.RP-01, RC.RP-02, RC.RP-03, RC.RP-04, RC.RP-05,
+      RC.RP-06.
+    level: 1
+    lft: 56
+    rght: 57
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.RC-02
+    name: CISO-nist-csf-20-combined-library-436b9d46-RC.RC-02
+    order: 29
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: Business Continuity and Disaster Recovery Plans
+    description: Develop, maintain, and test Business Continuity and Disaster Recovery
+      plans covering cyber incident scenarios. Define RTO and RPO for all critical
+      systems. Enable degraded operations capability. Conduct tabletop exercises simulating
+      ransomware and destructive attack recovery at least annually. Aligned to RC.RP-04,
+      RC.CO-03.
+    level: 1
+    lft: 58
+    rght: 59
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.RC-03
+    name: CISO-nist-csf-20-combined-library-436b9d46-RC.RC-03
+    order: 30
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: Recovery Communication and Public Updates
+    description: Communicate recovery activities and restoration progress to designated
+      internal stakeholders, senior leadership, and external parties as required.
+      Share public updates on incident recovery using approved messaging. Follow breach
+      notification obligations where applicable. Aligned to RC.CO-03, RC.CO-04.
+    level: 1
+    lft: 60
+    rght: 61
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: T-GV-01
+    name: CISO-nist-csf-20-combined-library-436b9d46-T-GV-01
+    order: 31
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: Inadequate Cybersecurity Governance and Accountability
+    description: Absence of defined cybersecurity roles, executive accountability,
+      documented policies, or an organisational risk management strategy results in
+      uncoordinated security decisions and unmanaged enterprise risk. Security investments
+      become misaligned with business objectives, compliance obligations are missed,
+      and incident response authority is unclear. This threat underpins failures across
+      all other CSF functions.
+    level: 1
+    lft: 62
+    rght: 63
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: T-ID-01
+    name: CISO-nist-csf-20-combined-library-436b9d46-T-ID-01
+    order: 32
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: Unknown or Unmanaged Assets Exploited
+    description: Attackers target shadow IT, unmanaged endpoints, undocumented cloud
+      instances, or legacy systems that fall outside the organisation's asset inventory,
+      vulnerability management, and patch management processes. Without comprehensive
+      asset visibility the organisation cannot assess exposure, apply controls, or
+      respond effectively to incidents involving untracked resources. Commonly exploited
+      via internet-facing services, forgotten VPNs, and unmanaged SaaS accounts.
+    level: 1
+    lft: 64
+    rght: 65
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: T-PR-01
+    name: CISO-nist-csf-20-combined-library-436b9d46-T-PR-01
+    order: 33
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: Credential Theft via Phishing or Social Engineering
+    description: An employee or privileged user is deceived into disclosing credentials,
+      approving fraudulent MFA prompts (MFA fatigue), or executing malicious payloads
+      through phishing emails, spear-phishing, smishing, or voice-based social engineering.
+      Compromised credentials provide attackers with authenticated access to email,
+      collaboration platforms, business applications, and identity systems — often
+      bypassing perimeter controls entirely.
+    level: 1
+    lft: 66
+    rght: 67
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: T-PR-02
+    name: CISO-nist-csf-20-combined-library-436b9d46-T-PR-02
+    order: 34
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: Exploitation of Unpatched Software or Systems
+    description: Attackers exploit publicly known vulnerabilities (CVEs) in unpatched
+      operating systems, business applications, network devices, or internet-facing
+      services to achieve initial access, privilege escalation, or lateral movement.
+      Exploitation may be opportunistic via automated scanning or targeted. Unpatched
+      vulnerabilities in internet-exposed assets are among the most common initial
+      access vectors in ransomware and data breach incidents.
+    level: 1
+    lft: 68
+    rght: 69
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: T-PR-03
+    name: CISO-nist-csf-20-combined-library-436b9d46-T-PR-03
+    order: 35
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: Supply Chain or Third-Party Compromise
+    description: A trusted vendor, managed service provider (MSP), SaaS platform,
+      or software supplier is compromised, providing attackers with a legitimate and
+      trusted pathway into the organisation's systems, data, or networks. Supply chain
+      attacks may exploit software update mechanisms, shared remote access credentials,
+      or API integrations. MSP-delivered tooling with broad administrative access
+      represents a particularly high-risk vector.
+    level: 1
+    lft: 70
+    rght: 71
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: T-DE-01
+    name: CISO-nist-csf-20-combined-library-436b9d46-T-DE-01
+    order: 36
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: Undetected Intrusion and Lateral Movement
+    description: An attacker who has achieved initial access maintains persistent
+      presence and moves laterally across internal systems for an extended period
+      — often weeks or months — without triggering detection. During this dwell time
+      the attacker escalates privileges, maps the environment, establishes additional
+      persistence mechanisms, and exfiltrates data. Insufficient logging coverage,
+      lack of centralised log correlation, or absence of behavioural detection significantly
+      increase dwell time and breach impact.
+    level: 1
+    lft: 72
+    rght: 73
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: T-RS-01
+    name: CISO-nist-csf-20-combined-library-436b9d46-T-RS-01
+    order: 37
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: Ransomware Deployment and Business Disruption
+    description: Ransomware is deployed across endpoints, servers, and shared storage
+      systems following an initial compromise — typically via phishing, exploitation
+      of unpatched vulnerabilities, or compromised remote access. Ransomware encrypts
+      critical business data, may exfiltrate sensitive information for double-extortion,
+      and causes significant operational disruption. Without a tested incident response
+      plan and resilient backups, recovery may take days to weeks and incur substantial
+      financial and reputational damage.
+    level: 1
+    lft: 74
+    rght: 75
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: T-RC-01
+    name: CISO-nist-csf-20-combined-library-436b9d46-T-RC-01
+    order: 38
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: Failure to Recover from a Significant Cyber Incident
+    description: Inadequate, untested, or undocumented backup and recovery procedures
+      result in extended downtime, permanent data loss, or failed restoration following
+      a significant cyber incident. Recovery failures may stem from backups not isolated
+      from ransomware encryption, missing recovery runbooks, undefined RTO/RPO, lack
+      of tested Business Continuity Plans, or insufficient personnel trained to execute
+      recovery procedures under incident conditions.
+    level: 1
+    lft: 76
+    rght: 77
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: NIST-CSF-2.0-journey
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey
+    order: 39
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46
+    title: NIST CSF v2.0 — Journey
+    description: NIST Cybersecurity Framework 2.0 with mapped reference controls for
+      the organisational journey preset
+    level: 1
+    lft: 78
+    rght: 347
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV
+    order: 1
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey
+    title: GOVERN
+    description: The organization's cybersecurity risk management strategy, expectations,
+      and policy are established, communicated, and monitored.
+    level: 2
+    lft: 79
+    rght: 154
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.OC
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.OC
+    order: 1
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV
+    title: Organizational Context
+    description: The circumstances surrounding the organization's cybersecurity risk
+      management decisions are understood.
+    level: 3
+    lft: 80
+    rght: 91
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.OC-01
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.OC-GV.OC-01
+    order: 1
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.OC
+    title: GV.OC-01
+    description: The organizational mission is understood and informs cybersecurity
+      risk management.
+    level: 4
+    lft: 81
+    rght: 82
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.OC-02
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.OC-GV.OC-02
+    order: 2
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.OC
+    title: GV.OC-02
+    description: Internal and external stakeholders are understood, and their needs
+      and expectations regarding cybersecurity risk management are understood and
+      considered.
+    level: 4
+    lft: 83
+    rght: 84
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.OC-03
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.OC-GV.OC-03
+    order: 3
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.OC
+    title: GV.OC-03
+    description: Legal, regulatory, and contractual requirements regarding cybersecurity
+      are understood and managed.
+    level: 4
+    lft: 85
+    rght: 86
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.OC-04
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.OC-GV.OC-04
+    order: 4
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.OC
+    title: GV.OC-04
+    description: Critical objectives, capabilities, and services that stakeholders
+      depend on or expect from the organization are understood and communicated.
+    level: 4
+    lft: 87
+    rght: 88
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.OC-05
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.OC-GV.OC-05
+    order: 5
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.OC
+    title: GV.OC-05
+    description: Outcomes, capabilities, and services that the organization depends
+      on are understood and communicated.
+    level: 4
+    lft: 89
+    rght: 90
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.RM
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.RM
+    order: 2
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV
+    title: Risk Management Strategy
+    description: The organization's priorities, constraints, risk tolerance and appetite
+      statements, and assumptions are established, communicated, and used to support
+      operational risk decisions.
+    level: 3
+    lft: 92
+    rght: 107
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.RM-01
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.RM-GV.RM-01
+    order: 1
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.RM
+    title: GV.RM-01
+    description: Risk management objectives are established and agreed to by organizational
+      stakeholders.
+    level: 4
+    lft: 93
+    rght: 94
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.RM-02
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.RM-GV.RM-02
+    order: 2
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.RM
+    title: GV.RM-02
+    description: Risk appetite and risk tolerance statements are established, communicated,
+      and maintained.
+    level: 4
+    lft: 95
+    rght: 96
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.RM-03
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.RM-GV.RM-03
+    order: 3
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.RM
+    title: GV.RM-03
+    description: Cybersecurity risk management activities and outcomes are included
+      in enterprise risk management processes.
+    level: 4
+    lft: 97
+    rght: 98
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.RM-04
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.RM-GV.RM-04
+    order: 4
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.RM
+    title: GV.RM-04
+    description: Strategic direction that describes appropriate risk response options
+      is established and communicated.
+    level: 4
+    lft: 99
+    rght: 100
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.RM-05
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.RM-GV.RM-05
+    order: 5
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.RM
+    title: GV.RM-05
+    description: Lines of communication across the organization are established for
+      cybersecurity risks, including risks from suppliers and other third parties.
+    level: 4
+    lft: 101
+    rght: 102
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.RM-06
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.RM-GV.RM-06
+    order: 6
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.RM
+    title: GV.RM-06
+    description: A standardized method for calculating, documenting, categorizing,
+      and prioritizing cybersecurity risks is established and communicated.
+    level: 4
+    lft: 103
+    rght: 104
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.RM-07
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.RM-GV.RM-07
+    order: 7
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.RM
+    title: GV.RM-07
+    description: Strategic opportunities (i.e., positive risks) are characterized
+      and are included in organizational cybersecurity risk discussions.
+    level: 4
+    lft: 105
+    rght: 106
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.RR
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.RR
+    order: 3
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV
+    title: Roles, Responsibilities, and Authorities
+    description: Cybersecurity roles, responsibilities, and authorities to foster
+      accountability, performance assessment, and continuous improvement are established
+      and communicated.
+    level: 3
+    lft: 108
+    rght: 117
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.RR-01
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.RR-GV.RR-01
+    order: 1
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.RR
+    title: GV.RR-01
+    description: Organizational leadership is responsible and accountable for cybersecurity
+      risk and fosters a culture that is risk-aware, ethical, and continually improving.
+    level: 4
+    lft: 109
+    rght: 110
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.RR-02
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.RR-GV.RR-02
+    order: 2
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.RR
+    title: GV.RR-02
+    description: Roles, responsibilities, and authorities related to cybersecurity
+      risk management are established, communicated, understood, and enforced.
+    level: 4
+    lft: 111
+    rght: 112
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.RR-03
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.RR-GV.RR-03
+    order: 3
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.RR
+    title: GV.RR-03
+    description: Adequate resources are allocated commensurate with the cybersecurity
+      risk strategy, roles, responsibilities, and policies.
+    level: 4
+    lft: 113
+    rght: 114
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.RR-04
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.RR-GV.RR-04
+    order: 4
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.RR
+    title: GV.RR-04
+    description: Cybersecurity is included in human resources practices.
+    level: 4
+    lft: 115
+    rght: 116
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.PO
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.PO
+    order: 4
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV
+    title: Policy
+    description: Organizational cybersecurity policy is established, communicated,
+      and enforced.
+    level: 3
+    lft: 118
+    rght: 123
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.PO-01
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.PO-GV.PO-01
+    order: 1
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.PO
+    title: GV.PO-01
+    description: Policy for managing cybersecurity risks is established based on organizational
+      context, cybersecurity strategy, and priorities and is communicated and enforced.
+    level: 4
+    lft: 119
+    rght: 120
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.PO-02
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.PO-GV.PO-02
+    order: 2
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.PO
+    title: GV.PO-02
+    description: Policy for managing cybersecurity risks is reviewed, updated, communicated,
+      and enforced to reflect changes in requirements, threats, technology, and organizational
+      mission.
+    level: 4
+    lft: 121
+    rght: 122
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.OV
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.OV
+    order: 5
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV
+    title: Oversight
+    description: Results of organization-wide cybersecurity risk management activities
+      and performance are used to inform, improve, and adjust the risk management
+      strategy.
+    level: 3
+    lft: 124
+    rght: 131
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.OV-01
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.OV-GV.OV-01
+    order: 1
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.OV
+    title: GV.OV-01
+    description: Cybersecurity risk management strategy outcomes are reviewed to inform
+      and adjust strategy and direction.
+    level: 4
+    lft: 125
+    rght: 126
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.OV-02
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.OV-GV.OV-02
+    order: 2
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.OV
+    title: GV.OV-02
+    description: The cybersecurity risk management strategy is reviewed and adjusted
+      to ensure coverage of organizational requirements and risks.
+    level: 4
+    lft: 127
+    rght: 128
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.OV-03
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.OV-GV.OV-03
+    order: 3
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.OV
+    title: GV.OV-03
+    description: Organizational cybersecurity risk management performance is evaluated
+      and reviewed for adjustments needed.
+    level: 4
+    lft: 129
+    rght: 130
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.SC
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.SC
+    order: 6
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV
+    title: Cybersecurity Supply Chain Risk Management
+    description: Cyber supply chain risk management processes are identified, established,
+      managed, monitored, and improved by organizational stakeholders.
+    level: 3
+    lft: 132
+    rght: 153
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.SC-01
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.SC-GV.SC-01
+    order: 1
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.SC
+    title: GV.SC-01
+    description: A cybersecurity supply chain risk management program, strategy, objectives,
+      policies, and processes are established and agreed to by organizational stakeholders.
+    level: 4
+    lft: 133
+    rght: 134
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.SC-02
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.SC-GV.SC-02
+    order: 2
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.SC
+    title: GV.SC-02
+    description: Cybersecurity roles and responsibilities for suppliers, customers,
+      and partners are established, communicated, and coordinated internally and externally.
+    level: 4
+    lft: 135
+    rght: 136
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.SC-03
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.SC-GV.SC-03
+    order: 3
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.SC
+    title: GV.SC-03
+    description: Cybersecurity supply chain risk management is integrated into cybersecurity
+      and enterprise risk management, risk assessment, and improvement processes.
+    level: 4
+    lft: 137
+    rght: 138
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.SC-04
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.SC-GV.SC-04
+    order: 4
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.SC
+    title: GV.SC-04
+    description: Suppliers are known and prioritized by criticality.
+    level: 4
+    lft: 139
+    rght: 140
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.SC-05
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.SC-GV.SC-05
+    order: 5
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.SC
+    title: GV.SC-05
+    description: Requirements to address cybersecurity risks in supply chains are
+      established, prioritized, and integrated into contracts and other types of agreements
+      with suppliers and other relevant third parties.
+    level: 4
+    lft: 141
+    rght: 142
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.SC-06
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.SC-GV.SC-06
+    order: 6
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.SC
+    title: GV.SC-06
+    description: Planning and due diligence are performed to reduce risks before entering
+      into formal supplier or other third-party relationships.
+    level: 4
+    lft: 143
+    rght: 144
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.SC-07
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.SC-GV.SC-07
+    order: 7
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.SC
+    title: GV.SC-07
+    description: The risks posed by a supplier, their products and services, and other
+      third parties are understood, recorded, prioritized, assessed, responded to,
+      and monitored over the course of the relationship.
+    level: 4
+    lft: 145
+    rght: 146
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.SC-08
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.SC-GV.SC-08
+    order: 8
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.SC
+    title: GV.SC-08
+    description: Relevant suppliers and other third parties are included in incident
+      planning, response, and recovery activities.
+    level: 4
+    lft: 147
+    rght: 148
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.SC-09
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.SC-GV.SC-09
+    order: 9
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.SC
+    title: GV.SC-09
+    description: Supply chain security practices are integrated into cybersecurity
+      and enterprise risk management programs, and their performance is monitored
+      throughout the technology product and service life cycle.
+    level: 4
+    lft: 149
+    rght: 150
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GV.SC-10
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.SC-GV.SC-10
+    order: 10
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-GV-GV.SC
+    title: GV.SC-10
+    description: Cybersecurity supply chain risk management plans include provisions
+      for activities that occur after the conclusion of a partnership or service agreement.
+    level: 4
+    lft: 151
+    rght: 152
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID
+    order: 2
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey
+    title: IDENTIFY
+    description: The organization's current cybersecurity risks are understood.
+    level: 2
+    lft: 155
+    rght: 204
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.AM
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.AM
+    order: 1
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID
+    title: Asset Management
+    description: Assets that enable the organization to achieve business purposes
+      are identified and managed consistent with their relative importance to organizational
+      objectives and the organization's risk strategy.
+    level: 3
+    lft: 156
+    rght: 171
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.AM-01
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.AM-ID.AM-01
+    order: 1
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.AM
+    title: ID.AM-01
+    description: Inventories of hardware managed by the organization are maintained.
+    level: 4
+    lft: 157
+    rght: 158
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.AM-02
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.AM-ID.AM-02
+    order: 2
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.AM
+    title: ID.AM-02
+    description: Inventories of software, services, and systems managed by the organization
+      are maintained.
+    level: 4
+    lft: 159
+    rght: 160
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.AM-03
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.AM-ID.AM-03
+    order: 3
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.AM
+    title: ID.AM-03
+    description: Representations of the organization's authorized network communication
+      and internal and external network data flows are maintained.
+    level: 4
+    lft: 161
+    rght: 162
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.AM-04
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.AM-ID.AM-04
+    order: 4
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.AM
+    title: ID.AM-04
+    description: Inventories of services provided by suppliers are maintained.
+    level: 4
+    lft: 163
+    rght: 164
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.AM-05
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.AM-ID.AM-05
+    order: 5
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.AM
+    title: ID.AM-05
+    description: Assets are prioritized based on classification, criticality, resources,
+      and impact on the mission.
+    level: 4
+    lft: 165
+    rght: 166
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.AM-07
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.AM-ID.AM-07
+    order: 6
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.AM
+    title: ID.AM-07
+    description: Inventories of data and corresponding metadata for designated data
+      types are maintained.
+    level: 4
+    lft: 167
+    rght: 168
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.AM-08
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.AM-ID.AM-08
+    order: 7
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.AM
+    title: ID.AM-08
+    description: Systems, hardware, software, services, and data are managed throughout
+      their life cycles.
+    level: 4
+    lft: 169
+    rght: 170
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.RA
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.RA
+    order: 2
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID
+    title: Risk Assessment
+    description: The cybersecurity risk to the organization, assets, and individuals
+      is understood by the organization.
+    level: 3
+    lft: 172
+    rght: 193
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.RA-01
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.RA-ID.RA-01
+    order: 1
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.RA
+    title: ID.RA-01
+    description: Vulnerabilities in assets are identified, validated, and recorded.
+    level: 4
+    lft: 173
+    rght: 174
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.RA-02
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.RA-ID.RA-02
+    order: 2
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.RA
+    title: ID.RA-02
+    description: Cyber threat intelligence is received from information sharing forums
+      and sources.
+    level: 4
+    lft: 175
+    rght: 176
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.RA-03
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.RA-ID.RA-03
+    order: 3
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.RA
+    title: ID.RA-03
+    description: Internal and external threats to the organization are identified
+      and recorded.
+    level: 4
+    lft: 177
+    rght: 178
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.RA-04
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.RA-ID.RA-04
+    order: 4
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.RA
+    title: ID.RA-04
+    description: Potential impacts and likelihoods of threats exploiting vulnerabilities
+      are identified and recorded.
+    level: 4
+    lft: 179
+    rght: 180
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.RA-05
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.RA-ID.RA-05
+    order: 5
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.RA
+    title: ID.RA-05
+    description: Threats, vulnerabilities, likelihoods, and impacts are used to understand
+      inherent risk and inform risk response prioritization.
+    level: 4
+    lft: 181
+    rght: 182
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.RA-06
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.RA-ID.RA-06
+    order: 6
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.RA
+    title: ID.RA-06
+    description: Risk responses are chosen, prioritized, planned, tracked, and communicated.
+    level: 4
+    lft: 183
+    rght: 184
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.RA-07
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.RA-ID.RA-07
+    order: 7
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.RA
+    title: ID.RA-07
+    description: Changes and exceptions are managed, assessed for risk impact, recorded,
+      and tracked.
+    level: 4
+    lft: 185
+    rght: 186
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.RA-08
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.RA-ID.RA-08
+    order: 8
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.RA
+    title: ID.RA-08
+    description: Processes for receiving, analyzing, and responding to vulnerability
+      disclosures are established.
+    level: 4
+    lft: 187
+    rght: 188
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.RA-09
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.RA-ID.RA-09
+    order: 9
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.RA
+    title: ID.RA-09
+    description: The authenticity and integrity of hardware and software are assessed
+      prior to acquisition and use.
+    level: 4
+    lft: 189
+    rght: 190
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.RA-10
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.RA-ID.RA-10
+    order: 10
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.RA
+    title: ID.RA-10
+    description: Critical suppliers are assessed prior to acquisition.
+    level: 4
+    lft: 191
+    rght: 192
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.IM
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.IM
+    order: 3
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID
+    title: Improvement
+    description: Improvements to organizational cybersecurity risk management processes,
+      procedures and activities are identified across all CSF Functions.
+    level: 3
+    lft: 194
+    rght: 203
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.IM-01
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.IM-ID.IM-01
+    order: 1
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.IM
+    title: ID.IM-01
+    description: Improvements are identified from evaluations.
+    level: 4
+    lft: 195
+    rght: 196
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.IM-02
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.IM-ID.IM-02
+    order: 2
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.IM
+    title: ID.IM-02
+    description: Improvements are identified from security tests and exercises, including
+      those done in coordination with suppliers and relevant third parties.
+    level: 4
+    lft: 197
+    rght: 198
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.IM-03
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.IM-ID.IM-03
+    order: 3
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.IM
+    title: ID.IM-03
+    description: Improvements are identified from execution of operational processes,
+      procedures, and activities.
+    level: 4
+    lft: 199
+    rght: 200
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID.IM-04
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.IM-ID.IM-04
+    order: 4
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-ID-ID.IM
+    title: ID.IM-04
+    description: Incident response plans and other cybersecurity plans that affect
+      operations are established, communicated, maintained, and improved.
+    level: 4
+    lft: 201
+    rght: 202
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR
+    order: 3
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey
+    title: PROTECT
+    description: Safeguards to manage the organization's cybersecurity risks are used.
+    level: 2
+    lft: 205
+    rght: 260
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.AA
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.AA
+    order: 1
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR
+    title: Identity Management, Authentication, and Access Control
+    description: Access to physical and logical assets is limited to authorized users,
+      services, and hardware and managed commensurate with the assessed risk of unauthorized
+      access.
+    level: 3
+    lft: 206
+    rght: 219
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.AA-01
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.AA-PR.AA-01
+    order: 1
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.AA
+    title: PR.AA-01
+    description: Identities and credentials for authorized users, services, and hardware
+      are managed by the organization.
+    level: 4
+    lft: 207
+    rght: 208
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.AA-02
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.AA-PR.AA-02
+    order: 2
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.AA
+    title: PR.AA-02
+    description: Identities are proofed and bound to credentials based on the context
+      of interactions.
+    level: 4
+    lft: 209
+    rght: 210
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.AA-03
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.AA-PR.AA-03
+    order: 3
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.AA
+    title: PR.AA-03
+    description: Users, services, and hardware are authenticated.
+    level: 4
+    lft: 211
+    rght: 212
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.AA-04
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.AA-PR.AA-04
+    order: 4
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.AA
+    title: PR.AA-04
+    description: Identity assertions are protected, conveyed, and verified.
+    level: 4
+    lft: 213
+    rght: 214
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.AA-05
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.AA-PR.AA-05
+    order: 5
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.AA
+    title: PR.AA-05
+    description: Access permissions, entitlements, and authorizations are defined
+      in a policy, managed, enforced, and reviewed, and incorporate the principles
+      of least privilege and separation of duties.
+    level: 4
+    lft: 215
+    rght: 216
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.AA-06
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.AA-PR.AA-06
+    order: 6
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.AA
+    title: PR.AA-06
+    description: Physical access to assets is managed, monitored, and enforced commensurate
+      with risk.
+    level: 4
+    lft: 217
+    rght: 218
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.AT
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.AT
+    order: 2
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR
+    title: Awareness and Training
+    description: The organization's personnel are provided with cybersecurity awareness
+      and training so that they can perform their cybersecurity-related tasks.
+    level: 3
+    lft: 220
+    rght: 225
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.AT-01
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.AT-PR.AT-01
+    order: 1
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.AT
+    title: PR.AT-01
+    description: Personnel are provided with awareness and training so that they possess
+      the knowledge and skills to perform general tasks with cybersecurity risks in
+      mind.
+    level: 4
+    lft: 221
+    rght: 222
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.AT-02
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.AT-PR.AT-02
+    order: 2
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.AT
+    title: PR.AT-02
+    description: Individuals in specialized roles are provided with awareness and
+      training so that they possess the knowledge and skills to perform relevant tasks
+      with cybersecurity risks in mind.
+    level: 4
+    lft: 223
+    rght: 224
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.DS
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.DS
+    order: 3
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR
+    title: Data Security
+    description: Data are managed consistent with the organization's risk strategy
+      to protect the confidentiality, integrity, and availability of information.
+    level: 3
+    lft: 226
+    rght: 235
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.DS-01
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.DS-PR.DS-01
+    order: 1
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.DS
+    title: PR.DS-01
+    description: The confidentiality, integrity, and availability of data-at-rest
+      are protected.
+    level: 4
+    lft: 227
+    rght: 228
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.DS-02
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.DS-PR.DS-02
+    order: 2
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.DS
+    title: PR.DS-02
+    description: The confidentiality, integrity, and availability of data-in-transit
+      are protected.
+    level: 4
+    lft: 229
+    rght: 230
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.DS-10
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.DS-PR.DS-10
+    order: 3
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.DS
+    title: PR.DS-10
+    description: The confidentiality, integrity, and availability of data-in-use are
+      protected.
+    level: 4
+    lft: 231
+    rght: 232
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.DS-11
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.DS-PR.DS-11
+    order: 4
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.DS
+    title: PR.DS-11
+    description: Backups of data are created, protected, maintained, and tested.
+    level: 4
+    lft: 233
+    rght: 234
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.PS
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.PS
+    order: 4
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR
+    title: Platform Security
+    description: The hardware, software, and services of physical and virtual platforms
+      are managed consistent with the organization's risk strategy.
+    level: 3
+    lft: 236
+    rght: 249
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.PS-01
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.PS-PR.PS-01
+    order: 1
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.PS
+    title: PR.PS-01
+    description: Configuration management practices are established and applied.
+    level: 4
+    lft: 237
+    rght: 238
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.PS-02
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.PS-PR.PS-02
+    order: 2
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.PS
+    title: PR.PS-02
+    description: Software is maintained, replaced, and removed commensurate with risk.
+    level: 4
+    lft: 239
+    rght: 240
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.PS-03
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.PS-PR.PS-03
+    order: 3
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.PS
+    title: PR.PS-03
+    description: Hardware is maintained, replaced, and removed commensurate with risk.
+    level: 4
+    lft: 241
+    rght: 242
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.PS-04
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.PS-PR.PS-04
+    order: 4
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.PS
+    title: PR.PS-04
+    description: Log records are generated and made available for continuous monitoring.
+    level: 4
+    lft: 243
+    rght: 244
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.PS-05
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.PS-PR.PS-05
+    order: 5
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.PS
+    title: PR.PS-05
+    description: Installation and execution of unauthorized software are prevented.
+    level: 4
+    lft: 245
+    rght: 246
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.PS-06
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.PS-PR.PS-06
+    order: 6
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.PS
+    title: PR.PS-06
+    description: Secure software development practices are integrated, and their performance
+      is monitored throughout the software development life cycle.
+    level: 4
+    lft: 247
+    rght: 248
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.IR
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.IR
+    order: 5
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR
+    title: Technology Infrastructure Resilience
+    description: Security architectures are managed with the organization's risk strategy
+      to protect asset confidentiality, integrity, and availability, and organizational
+      resilience.
+    level: 3
+    lft: 250
+    rght: 259
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.IR-01
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.IR-PR.IR-01
+    order: 1
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.IR
+    title: PR.IR-01
+    description: Networks and environments are protected from unauthorized logical
+      access and usage.
+    level: 4
+    lft: 251
+    rght: 252
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.IR-02
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.IR-PR.IR-02
+    order: 2
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.IR
+    title: PR.IR-02
+    description: The organization's technology assets are protected from environmental
+      threats.
+    level: 4
+    lft: 253
+    rght: 254
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.IR-03
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.IR-PR.IR-03
+    order: 3
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.IR
+    title: PR.IR-03
+    description: Mechanisms are implemented to achieve resilience requirements in
+      normal and adverse situations.
+    level: 4
+    lft: 255
+    rght: 256
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PR.IR-04
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.IR-PR.IR-04
+    order: 4
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-PR-PR.IR
+    title: PR.IR-04
+    description: Adequate resource capacity to ensure availability is maintained.
+    level: 4
+    lft: 257
+    rght: 258
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: DE
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-DE
+    order: 4
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey
+    title: DETECT
+    description: Possible cybersecurity attacks and compromises are found and analyzed.
+    level: 2
+    lft: 261
+    rght: 288
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: DE.CM
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-DE-DE.CM
+    order: 1
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-DE
+    title: Continuous Monitoring
+    description: Assets are monitored to find anomalies, indicators of compromise,
+      and other potentially adverse events.
+    level: 3
+    lft: 262
+    rght: 273
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: DE.CM-01
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-DE-DE.CM-DE.CM-01
+    order: 1
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-DE-DE.CM
+    title: DE.CM-01
+    description: Networks and network services are monitored to find potentially adverse
+      events.
+    level: 4
+    lft: 263
+    rght: 264
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: DE.CM-02
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-DE-DE.CM-DE.CM-02
+    order: 2
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-DE-DE.CM
+    title: DE.CM-02
+    description: The physical environment is monitored to find potentially adverse
+      events.
+    level: 4
+    lft: 265
+    rght: 266
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: DE.CM-03
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-DE-DE.CM-DE.CM-03
+    order: 3
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-DE-DE.CM
+    title: DE.CM-03
+    description: Personnel activity and technology usage are monitored to find potentially
+      adverse events.
+    level: 4
+    lft: 267
+    rght: 268
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: DE.CM-06
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-DE-DE.CM-DE.CM-06
+    order: 4
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-DE-DE.CM
+    title: DE.CM-06
+    description: External service provider activities and services are monitored to
+      find potentially adverse events.
+    level: 4
+    lft: 269
+    rght: 270
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: DE.CM-09
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-DE-DE.CM-DE.CM-09
+    order: 5
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-DE-DE.CM
+    title: DE.CM-09
+    description: Computing hardware and software, runtime environments, and their
+      data are monitored to find potentially adverse events.
+    level: 4
+    lft: 271
+    rght: 272
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: DE.AE
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-DE-DE.AE
+    order: 2
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-DE
+    title: Adverse Event Analysis
+    description: Anomalies, indicators of compromise, and other potentially adverse
+      events are analyzed to characterize the events and detect cybersecurity incidents.
+    level: 3
+    lft: 274
+    rght: 287
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: DE.AE-02
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-DE-DE.AE-DE.AE-02
+    order: 1
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-DE-DE.AE
+    title: DE.AE-02
+    description: Potentially adverse events are analyzed to better understand associated
+      activities.
+    level: 4
+    lft: 275
+    rght: 276
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: DE.AE-03
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-DE-DE.AE-DE.AE-03
+    order: 2
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-DE-DE.AE
+    title: DE.AE-03
+    description: Information is correlated from multiple sources.
+    level: 4
+    lft: 277
+    rght: 278
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: DE.AE-04
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-DE-DE.AE-DE.AE-04
+    order: 3
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-DE-DE.AE
+    title: DE.AE-04
+    description: The estimated impact and scope of adverse events are understood.
+    level: 4
+    lft: 279
+    rght: 280
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: DE.AE-06
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-DE-DE.AE-DE.AE-06
+    order: 4
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-DE-DE.AE
+    title: DE.AE-06
+    description: Information on adverse events is provided to authorized staff and
+      tools.
+    level: 4
+    lft: 281
+    rght: 282
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: DE.AE-07
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-DE-DE.AE-DE.AE-07
+    order: 5
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-DE-DE.AE
+    title: DE.AE-07
+    description: Cyber threat intelligence and other contextual information are integrated
+      into the analysis.
+    level: 4
+    lft: 283
+    rght: 284
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: DE.AE-08
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-DE-DE.AE-DE.AE-08
+    order: 6
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-DE-DE.AE
+    title: DE.AE-08
+    description: Incidents are declared when adverse events meet the defined incident
+      criteria.
+    level: 4
+    lft: 285
+    rght: 286
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RS
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RS
+    order: 5
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey
+    title: RESPOND
+    description: Actions regarding a detected cybersecurity incident are taken.
+    level: 2
+    lft: 289
+    rght: 324
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RS.MA
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RS-RS.MA
+    order: 1
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RS
+    title: Incident Management
+    description: Responses to detected cybersecurity incidents are managed.
+    level: 3
+    lft: 290
+    rght: 301
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RS.MA-01
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RS-RS.MA-RS.MA-01
+    order: 1
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RS-RS.MA
+    title: RS.MA-01
+    description: The incident response plan is executed in coordination with relevant
+      third parties once an incident is declared.
+    level: 4
+    lft: 291
+    rght: 292
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RS.MA-02
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RS-RS.MA-RS.MA-02
+    order: 2
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RS-RS.MA
+    title: RS.MA-02
+    description: Incident reports are triaged and validated.
+    level: 4
+    lft: 293
+    rght: 294
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RS.MA-03
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RS-RS.MA-RS.MA-03
+    order: 3
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RS-RS.MA
+    title: RS.MA-03
+    description: Incidents are categorized and prioritized.
+    level: 4
+    lft: 295
+    rght: 296
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RS.MA-04
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RS-RS.MA-RS.MA-04
+    order: 4
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RS-RS.MA
+    title: RS.MA-04
+    description: Incidents are escalated or elevated as needed.
+    level: 4
+    lft: 297
+    rght: 298
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RS.MA-05
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RS-RS.MA-RS.MA-05
+    order: 5
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RS-RS.MA
+    title: RS.MA-05
+    description: The criteria for initiating incident recovery are applied.
+    level: 4
+    lft: 299
+    rght: 300
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RS.AN
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RS-RS.AN
+    order: 2
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RS
+    title: Incident Analysis
+    description: Investigations are conducted to ensure effective response and support
+      forensics and recovery activities.
+    level: 3
+    lft: 302
+    rght: 311
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RS.AN-03
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RS-RS.AN-RS.AN-03
+    order: 1
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RS-RS.AN
+    title: RS.AN-03
+    description: Analysis is performed to establish what has taken place during an
+      incident and the root cause of the incident.
+    level: 4
+    lft: 303
+    rght: 304
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RS.AN-06
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RS-RS.AN-RS.AN-06
+    order: 2
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RS-RS.AN
+    title: RS.AN-06
+    description: Actions performed during an investigation are recorded, and the records'
+      integrity and provenance are preserved.
+    level: 4
+    lft: 305
+    rght: 306
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RS.AN-07
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RS-RS.AN-RS.AN-07
+    order: 3
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RS-RS.AN
+    title: RS.AN-07
+    description: Incident data and metadata are collected, and their integrity and
+      provenance are preserved.
+    level: 4
+    lft: 307
+    rght: 308
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RS.AN-08
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RS-RS.AN-RS.AN-08
+    order: 4
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RS-RS.AN
+    title: RS.AN-08
+    description: An incident's magnitude is estimated and validated.
+    level: 4
+    lft: 309
+    rght: 310
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RS.CO
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RS-RS.CO
+    order: 3
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RS
+    title: Incident Response Reporting and Communication
+    description: Response activities are coordinated with internal and external stakeholders
+      as required by laws, regulations, or policies.
+    level: 3
+    lft: 312
+    rght: 317
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RS.CO-02
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RS-RS.CO-RS.CO-02
+    order: 1
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RS-RS.CO
+    title: RS.CO-02
+    description: Internal and external stakeholders are notified of incidents.
+    level: 4
+    lft: 313
+    rght: 314
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RS.CO-03
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RS-RS.CO-RS.CO-03
+    order: 2
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RS-RS.CO
+    title: RS.CO-03
+    description: Information is shared with designated internal and external stakeholders.
+    level: 4
+    lft: 315
+    rght: 316
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RS.MI
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RS-RS.MI
+    order: 4
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RS
+    title: Incident Mitigation
+    description: Activities are performed to prevent expansion of an event and mitigate
+      its effects.
+    level: 3
+    lft: 318
+    rght: 323
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RS.MI-01
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RS-RS.MI-RS.MI-01
+    order: 1
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RS-RS.MI
+    title: RS.MI-01
+    description: Incidents are contained.
+    level: 4
+    lft: 319
+    rght: 320
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RS.MI-02
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RS-RS.MI-RS.MI-02
+    order: 2
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RS-RS.MI
+    title: RS.MI-02
+    description: Incidents are eradicated.
+    level: 4
+    lft: 321
+    rght: 322
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RC
+    order: 6
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey
+    title: RECOVER
+    description: Assets and operations affected by a cybersecurity incident are restored.
+    level: 2
+    lft: 325
+    rght: 346
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.RP
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RC-RC.RP
+    order: 1
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RC
+    title: Incident Recovery Plan Execution
+    description: Restoration activities are performed to ensure operational availability
+      of systems and services affected by cybersecurity incidents.
+    level: 3
+    lft: 326
+    rght: 339
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.RP-01
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RC-RC.RP-RC.RP-01
+    order: 1
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RC-RC.RP
+    title: RC.RP-01
+    description: The recovery portion of the incident response plan is executed once
+      initiated from the incident response process.
+    level: 4
+    lft: 327
+    rght: 328
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.RP-02
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RC-RC.RP-RC.RP-02
+    order: 2
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RC-RC.RP
+    title: RC.RP-02
+    description: Recovery actions are selected, scoped, prioritized, and performed.
+    level: 4
+    lft: 329
+    rght: 330
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.RP-03
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RC-RC.RP-RC.RP-03
+    order: 3
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RC-RC.RP
+    title: RC.RP-03
+    description: The integrity of backups and other restoration assets is verified
+      before using them for restoration.
+    level: 4
+    lft: 331
+    rght: 332
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.RP-04
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RC-RC.RP-RC.RP-04
+    order: 4
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RC-RC.RP
+    title: RC.RP-04
+    description: Critical mission functions and cybersecurity risk management are
+      considered to establish post-incident operational norms.
+    level: 4
+    lft: 333
+    rght: 334
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.RP-05
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RC-RC.RP-RC.RP-05
+    order: 5
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RC-RC.RP
+    title: RC.RP-05
+    description: The integrity of restored assets is verified, systems and services
+      are restored, and normal operating status is confirmed.
+    level: 4
+    lft: 335
+    rght: 336
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.RP-06
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RC-RC.RP-RC.RP-06
+    order: 6
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RC-RC.RP
+    title: RC.RP-06
+    description: The end of incident recovery is declared based on criteria, and incident-related
+      documentation is completed.
+    level: 4
+    lft: 337
+    rght: 338
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.CO
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RC-RC.CO
+    order: 2
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RC
+    title: Incident Recovery Communication
+    description: Restoration activities are coordinated with internal and external
+      parties.
+    level: 3
+    lft: 340
+    rght: 345
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.CO-03
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RC-RC.CO-RC.CO-03
+    order: 1
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RC-RC.CO
+    title: RC.CO-03
+    description: Recovery activities and progress in restoring operational capabilities
+      are communicated to designated internal and external stakeholders.
+    level: 4
+    lft: 341
+    rght: 342
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RC.CO-04
+    name: CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RC-RC.CO-RC.CO-04
+    order: 2
+    framework:
+    - NIST CSF 2.0 — Journey Threat and Control Library
+    parent:
+    - CISO-nist-csf-20-combined-library-436b9d46-NIST-CSF-2.0-journey-RC-RC.CO
+    title: RC.CO-04
+    description: Public updates on incident recovery are shared using approved methods
+      and messaging.
+    level: 4
+    lft: 343
+    rght: 344
+    tree_id: 1
