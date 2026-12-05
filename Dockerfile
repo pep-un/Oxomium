@@ -5,7 +5,8 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
 
 WORKDIR /app
 
-RUN apk add --no-cache libmagic \
+RUN apk upgrade --no-cache \
+    && apk add --no-cache libmagic \
     && addgroup -S app \
     && adduser -S -G app app
 
