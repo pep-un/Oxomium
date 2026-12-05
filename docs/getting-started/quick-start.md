@@ -28,12 +28,18 @@ There are two common ways to start with a framework.
 
 ### Load a framework shipped with Oxomium
 
-The repository contains Django fixtures for example/reference frameworks.
+The framework fixtures use natural keys, so they can be loaded without relying on database-specific primary keys.
 
-To load the ISO/IEC 27001:2022 framework and its Annex A controls:
+Load the ISO/IEC 27001:2022 clauses:
 
 ```shell
 python manage.py loaddata conformity/fixtures/iso-27001.yaml
+```
+
+Annex A controls are in a separate fixture. Both fixtures create or reuse the same ISO 27001 framework and can be loaded in either order:
+
+```shell
+python manage.py loaddata conformity/fixtures/iso-27001-annex-a.yaml
 ```
 
 To load the NIST Cybersecurity Framework fixture:
@@ -42,10 +48,17 @@ To load the NIST Cybersecurity Framework fixture:
 python manage.py loaddata conformity/fixtures/nist-csf.yaml
 ```
 
-For Docker deployments, run the ISO fixture command inside the application container:
+To load the ANSSI Guide for a Healthy Information System:
+
+```shell
+python manage.py loaddata conformity/fixtures/anssi-ghis.yaml
+```
+
+For Docker deployments, run both ISO fixture commands inside the application container:
 
 ```shell
 docker compose exec web python manage.py loaddata conformity/fixtures/iso-27001.yaml
+docker compose exec web python manage.py loaddata conformity/fixtures/iso-27001-annex-a.yaml
 ```
 
 ### Load fictional demonstration data independently

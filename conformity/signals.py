@@ -28,8 +28,10 @@ def requirement_pre_save_naming(instance, raw=False, using='default', **kwargs):
             'level', 'lft', 'rght', 'tree_id',
         ).first()
         if existing_tree:
+            incoming_rght = instance.rght
             for field, value in existing_tree.items():
                 setattr(instance, field, value)
+            instance.rght = max(instance.rght, incoming_rght)
             return
 
     if instance.parent_id:
