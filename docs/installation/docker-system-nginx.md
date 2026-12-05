@@ -33,7 +33,23 @@ docker compose ps
 
 The image entrypoint runs migrations and `collectstatic` before Gunicorn starts.
 
-## 3. Configure host Nginx
+## 3. Import optional data
+
+Load the reference frameworks into the application database:
+
+```shell
+docker compose exec web python manage.py loadframeworks
+```
+
+For a demo or test instance only, load the fictional organizations and assessment data separately:
+
+```shell
+docker compose exec web python manage.py loaddata conformity/fixtures/demo-data.yaml
+```
+
+Do not load the demo fixture into a production database.
+
+## 4. Configure host Nginx
 
 ```shell
 sudo cp /path/to/Oxomium/deploy/nginx/docker-system.conf /etc/nginx/sites-available/oxomium
@@ -45,13 +61,13 @@ sudo systemctl reload nginx
 
 Replace the example hostname and configure TLS using the host certificate-management process. Nginx serves `/opt/oxomium-docker/staticfiles` and proxies application requests to `127.0.0.1:8001`.
 
-## 4. Create an administrator
+## 5. Create an administrator
 
 ```shell
 docker compose exec web python manage.py createsuperuser
 ```
 
-## 5. Upgrade
+## 6. Upgrade
 
 Use the common [Upgrade Oxomium](../operations/upgrade.md) procedure. It includes backup, image update, validation, and rollback guidance.
 
