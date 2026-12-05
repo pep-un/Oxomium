@@ -2,19 +2,13 @@
 {% load django_bootstrap5 %}
 
 {% block header %}
-<h1 class="h1 d-flex align-items-center gap-2">
-    {% if object %}
-        <a href="{% url 'conformity:organization_detail' object.pk %}" class="header-back-link" aria-label="Back to organization" title="Back to organization">
-            <i class="bi bi-chevron-left" aria-hidden="true"></i>
-        </a>
-        {{ object.name }}
-    {% else %}
-        <a href="{% url 'conformity:organization_index' %}" class="header-back-link" aria-label="Back to organizations" title="Back to organizations">
-            <i class="bi bi-chevron-left" aria-hidden="true"></i>
-        </a>
-        Create organization
-    {% endif %}
-</h1>
+{% if object %}
+    {% url 'conformity:organization_detail' object.pk as back_url %}
+    {% include "includes/form_header.html" with back_url=back_url back_label="Back to organization" editing=True object_name=object.name %}
+{% else %}
+    {% url 'conformity:organization_index' as back_url %}
+    {% include "includes/form_header.html" with back_url=back_url back_label="Back to organizations" object_type="organization" %}
+{% endif %}
 {% endblock %}
 
 {% block content %}

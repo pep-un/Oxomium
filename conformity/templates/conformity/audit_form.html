@@ -2,19 +2,13 @@
 {% load django_bootstrap5 %}
 
 {% block header %}
-<h1 class="h1 d-flex align-items-center gap-2">
-    {% if object %}
-        <a href="{% url 'conformity:audit_detail' object.pk %}" class="header-back-link" aria-label="Back to audit" title="Back to audit">
-            <i class="bi bi-chevron-left" aria-hidden="true"></i>
-        </a>
-        {{ object.name|default:"Audit" }}
-    {% else %}
-        <a href="{% url 'conformity:audit_index' %}" class="header-back-link" aria-label="Back to audits" title="Back to audits">
-            <i class="bi bi-chevron-left" aria-hidden="true"></i>
-        </a>
-        Create audit
-    {% endif %}
-</h1>
+{% if object %}
+    {% url 'conformity:audit_detail' object.pk as back_url %}
+    {% include "includes/form_header.html" with back_url=back_url back_label="Back to audit" editing=True object_name=object.name|default:"Audit" %}
+{% else %}
+    {% url 'conformity:audit_index' as back_url %}
+    {% include "includes/form_header.html" with back_url=back_url back_label="Back to audits" object_type="audit" %}
+{% endif %}
 {% endblock %}
 
 {% block content %}

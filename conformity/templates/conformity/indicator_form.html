@@ -3,19 +3,13 @@
 {% load ui_tags %}
 
 {% block header %}
-<h1 class="h1 d-flex align-items-center gap-2">
-    {% if object %}
-        <a href="{% url 'conformity:indicator_detail' object.pk %}" class="header-back-link" aria-label="Back to indicator" title="Back to indicator">
-            <i class="bi bi-chevron-left" aria-hidden="true"></i>
-        </a>
-        {{ object.name }}
-    {% else %}
-        <a href="{% url 'conformity:indicator_index' %}" class="header-back-link" aria-label="Back to indicators" title="Back to indicators">
-            <i class="bi bi-chevron-left" aria-hidden="true"></i>
-        </a>
-        Create indicator
-    {% endif %}
-</h1>
+{% if object %}
+    {% url 'conformity:indicator_detail' object.pk as back_url %}
+    {% include "includes/form_header.html" with back_url=back_url back_label="Back to indicator" editing=True object_name=object.name %}
+{% else %}
+    {% url 'conformity:indicator_index' as back_url %}
+    {% include "includes/form_header.html" with back_url=back_url back_label="Back to indicators" object_type="indicator" %}
+{% endif %}
 {% endblock %}
 
 {% block content %}

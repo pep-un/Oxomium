@@ -3,12 +3,8 @@
 {% load django_bootstrap5 %}
 
 {% block header %}
-<h1 class="h1 d-flex align-items-center gap-2">
-    <a href="{% url 'conformity:indicator_detail' indicatorpoint.indicator.pk %}" class="header-back-link" aria-label="Back to indicator" title="Back to indicator">
-        <i class="bi bi-chevron-left" aria-hidden="true"></i>
-    </a>
-    {{ indicatorpoint.indicator.name }}
-</h1>
+{% url 'conformity:indicator_detail' indicatorpoint.indicator.pk as back_url %}
+{% include "includes/form_header.html" with back_url=back_url back_label="Back to indicator" editing=True object_name=indicatorpoint.indicator.name %}
 {% endblock %}
 
 {% block content %}

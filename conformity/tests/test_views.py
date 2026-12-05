@@ -275,6 +275,37 @@ class SharedUxComponentsTests(BaseDataMixin, TestCase):
                 self.assertContains(response, 'name="action" value="save_stay"')
                 self.assertContains(response, "btn btn-outline-danger w-100")
 
+    def test_create_form_headers(self):
+        for kind in ("action", "audit", "control", "finding", "indicator", "organization"):
+            with self.subTest(kind=kind):
+                response = self.client.get(reverse(f"conformity:{kind}_create"))
+                self.assertEqual(response.status_code, 200)
+                self.assertContains(response, f'<span class="text-break">Create {kind}</span>', html=True)
+                self.assertContains(response, reverse(f"conformity:{kind}_index"))
+
+    def test_edit_form_headers_use_object_names(self):
+        indicator = Indicator.objects.create(name="Header indicator", responsible=self.user)
+        point = IndicatorPoint.objects.create(
+            indicator=indicator, period_start_date=timezone.localdate(),
+            period_end_date=timezone.localdate(),
+        )
+        for kind, obj, name in (
+            ("action", self.act1, self.act1.title),
+            ("audit", self.audit, self.audit.name or "Audit"),
+            ("control", self.ctrl_q, self.ctrl_q.title),
+            ("finding", self.find_obs, self.find_obs.short_description),
+            ("organization", self.org, self.org.name),
+            ("indicator", indicator, indicator.name),
+            ("controlpoint", self.cp, self.cp.control.title),
+            ("indicatorpoint", point, indicator.name),
+            ("conformity", self.c_a, f"{self.c_a.requirement.full_path} — {self.org.name}"),
+        ):
+            with self.subTest(kind=kind):
+                response = self.client.get(reverse(f"conformity:{kind}_form", args=[obj.pk]))
+                self.assertEqual(response.status_code, 200)
+                self.assertContains(response, "header-back-link")
+                self.assertContains(response, f"Edit {name}")
+
     def test_save_next_only_appears_on_conformity_form(self):
         conformity_response = self.client.get(
             reverse("conformity:conformity_form", args=[self.c_a.pk])

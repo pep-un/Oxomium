@@ -3,12 +3,8 @@
 {% load ui_tags %}
 
 {% block header %}
-<h1 class="h1 d-flex align-items-center gap-2">
-    <a href="{% url 'conformity:action_index' %}" class="header-back-link" aria-label="Back to actions" title="Back to actions">
-        <i class="bi bi-chevron-left" aria-hidden="true"></i>
-    </a>
-    {% if object %}{{ object.title }}{% else %}Create action{% endif %}
-</h1>
+{% url 'conformity:action_index' as back_url %}
+{% include "includes/form_header.html" with back_url=back_url back_label="Back to actions" editing=object object_name=object.title object_type="action" %}
 {% endblock %}
 
 {% block content %}

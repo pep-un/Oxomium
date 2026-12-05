@@ -3,19 +3,13 @@
 {% load ui_tags %}
 
 {% block header %}
-<h1 class="h1 d-flex align-items-center gap-2">
-    {% if object %}
-        <a href="{% url 'conformity:control_detail' object.pk %}" class="header-back-link" aria-label="Back to control" title="Back to control">
-            <i class="bi bi-chevron-left" aria-hidden="true"></i>
-        </a>
-        {{ object.title }}
-    {% else %}
-        <a href="{% url 'conformity:control_index' %}" class="header-back-link" aria-label="Back to controls" title="Back to controls">
-            <i class="bi bi-chevron-left" aria-hidden="true"></i>
-        </a>
-        Create control
-    {% endif %}
-</h1>
+{% if object %}
+    {% url 'conformity:control_detail' object.pk as back_url %}
+    {% include "includes/form_header.html" with back_url=back_url back_label="Back to control" editing=True object_name=object.title %}
+{% else %}
+    {% url 'conformity:control_index' as back_url %}
+    {% include "includes/form_header.html" with back_url=back_url back_label="Back to controls" object_type="control" %}
+{% endif %}
 {% endblock %}
 
 {% block content %}

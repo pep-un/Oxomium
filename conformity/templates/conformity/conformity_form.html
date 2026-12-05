@@ -4,12 +4,10 @@
 {% load mptt_tags %}
 
 {% block header %}
-<h1 class="h1 d-flex align-items-center gap-2">
-    <a href="{% url 'conformity:conformity_detail_index' conformity.organization.pk conformity.requirement.framework.pk %}" class="header-back-link" aria-label="Back to conformity review" title="Back to conformity review">
-        <i class="bi bi-chevron-left" aria-hidden="true"></i>
-    </a>
-    {{ conformity.requirement.full_path }} — {{ conformity.organization.name }}
-</h1>
+{% url 'conformity:conformity_detail_index' conformity.organization.pk conformity.requirement.framework.pk as back_url %}
+{% with object_name=conformity.requirement.full_path|add:" — "|add:conformity.organization.name %}
+    {% include "includes/form_header.html" with back_url=back_url back_label="Back to conformity review" editing=True object_name=object_name %}
+{% endwith %}
 {% endblock %}
 
 {% block content %}
