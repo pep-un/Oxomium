@@ -122,16 +122,17 @@ class HomeView(LoginRequiredMixin, TemplateView):
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
         user = self.request.user
-        context['organization_list'] = Organization.objects.all()
-        context['framework_list'] = Framework.objects.all()
-        context['conformity_list'] = Conformity.objects.with_related().roots()
-        context['audit_list'] = Audit.objects.all()
-        context['action_list'] = Action.objects.all()
-        context['my_action'] = Action.objects.filter(owner=user).filter(active=True).order_by('status', 'pk')[:constance_config.HOME_ITEMS_LIMIT]
+        limit = constance_config.HOME_ITEMS_LIMIT
+        context['organization_list'] = Organization.objects.order_by('name', 'pk')[:limit]
+        context['framework_list'] = Framework.objects.order_by('name', 'pk')[:limit]
+        context['conformity_list'] = Conformity.objects.with_related().roots()[:limit]
+        context['audit_list'] = Audit.objects.order_by('-report_date', '-start_date', 'pk')[:limit]
+        context['action_list'] = Action.objects.order_by('status', '-update_date', 'pk')[:limit]
+        context['my_action'] = Action.objects.filter(owner=user, active=True).order_by('status', 'pk')[:limit]
         context['my_conformity'] = Conformity.objects.with_related().filter(
             responsible=user
-        ).order_by('status', 'pk')[:50]
-        context['cp_list'] = ControlPoint.objects.filter(status='TOBE').order_by('period_end_date', 'pk')[:constance_config.HOME_ITEMS_LIMIT]
+        ).order_by('status', 'pk')[:limit]
+        context['cp_list'] = ControlPoint.objects.filter(status='TOBE').order_by('period_end_date', 'pk')[:limit]
 
         return context
 
