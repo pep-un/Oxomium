@@ -156,7 +156,17 @@ class AuditDetailView(LoginRequiredMixin, DetailView):
 
 
 class AttachmentUploadViewMixin:
-    """Surface attachment validation errors from the shared upload forms."""
+    """Persist validated uploads and surface shared form errors."""
+
+    def save_attachments(self, form):
+        for uploaded_file in form.cleaned_data.get('attachments', ()):
+            attachment, _created = Attachment.get_or_create_for_upload(uploaded_file)
+            self.object.attachment.add(attachment)
+
+    def form_valid(self, form):
+        response = super().form_valid(form)
+        self.save_attachments(form)
+        return response
 
     def form_invalid(self, form):
         for error in form.errors.get('attachments', ()):
@@ -173,28 +183,12 @@ class AuditUpdateView(AttachmentUploadViewMixin, LoginRequiredMixin, SaveStayMix
     model = Audit
     form_class = AuditForm
 
-    def form_valid(self, form):
-        response = super().form_valid(form)
-        attachments = self.request.FILES.getlist('attachments')
-        for file in attachments:
-            attachment = Attachment.get_or_create_for_upload(file)[0]
-            self.object.attachment.add(attachment)
-        return response
-
-
 
 class AuditCreateView(AttachmentUploadViewMixin, LoginRequiredMixin, SaveStayMixin, CreateView):
     stay_url_name = "conformity:audit_form"
     model = Audit
     form_class = AuditForm
 
-    def form_valid(self, form):
-        response = super().form_valid(form)
-        attachments = self.request.FILES.getlist('attachments')
-        for file in attachments:
-            attachment = Attachment.get_or_create_for_upload(file)[0]
-            self.object.attachment.add(attachment)
-        return response
 
 
 class AuditExportView(LoginRequiredMixin, FilteredExportMixin, View):
@@ -310,9 +304,7 @@ class OrganizationFrameworkFormMixin(AttachmentUploadViewMixin):
             self.object = form.save(commit=False)
             self.object.save()
             set_frameworks(self.object, form.cleaned_data['applicable_frameworks'])
-            for file in self.request.FILES.getlist('attachments'):
-                attachment = Attachment.get_or_create_for_upload(file)[0]
-                self.object.attachment.add(attachment)
+            self.save_attachments(form)
         return HttpResponseRedirect(self.get_success_url())
 
 
@@ -638,13 +630,6 @@ class ControlPointUpdateView(AttachmentUploadViewMixin, LoginRequiredMixin, Save
         kwargs['user'] = self.request.user
         return kwargs
 
-    def form_valid(self, form):
-        response = super().form_valid(form)
-        attachments = self.request.FILES.getlist('attachments')
-        for file in attachments:
-            attachment = Attachment.get_or_create_for_upload(file)[0]
-            self.object.attachment.add(attachment)
-        return response
 
 
 class ControlExportView(LoginRequiredMixin, FilteredExportMixin, View):
@@ -697,13 +682,7 @@ class IndicatorPointUpdateView(AttachmentUploadViewMixin, LoginRequiredMixin, Sa
     model = IndicatorPoint
     form_class = IndicatorPointForm
 
-    def form_valid(self, form):
-        response = super().form_valid(form)
-        attachments = self.request.FILES.getlist('attachments')
-        for file in attachments:
-            attachment = Attachment.get_or_create_for_upload(file)[0]
-            self.object.attachment.add(attachment)
-        return response
+
 
 class IndicatorExportView(LoginRequiredMixin, FilteredExportMixin, View):
     resource_class = IndicatorResource

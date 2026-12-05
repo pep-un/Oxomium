@@ -1038,7 +1038,7 @@ class Attachment(models.Model):
         ordering = ['-create_date', 'file']
 
     def __str__(self):
-        return self.file.name.split("/")[1]
+        return self.file.name.rsplit("/", 1)[-1]
 
     def clean(self):
         super().clean()

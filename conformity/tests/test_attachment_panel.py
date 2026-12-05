@@ -1,6 +1,8 @@
+import hashlib
 import os
 from datetime import date
 from tempfile import TemporaryDirectory
+from unittest.mock import patch
 
 from django.contrib.auth import get_user_model
 from django.core.files.uploadedfile import SimpleUploadedFile
@@ -17,6 +19,8 @@ from conformity.models import (
     IndicatorPoint,
     Organization,
 )
+
+from conformity.validators import inspect_attachment
 
 
 User = get_user_model()
@@ -200,6 +204,68 @@ class AttachmentPanelTests(TestCase):
                     html.index("card border-info mb-3"),
                     html.index("form-toolbar"),
                 )
+
+    def attachment_upload_cases(self):
+        audit_data = {
+            "organization": self.organization.pk,
+            "auditor": "Attachment auditor",
+            "type": Audit.Type.OTHER,
+        }
+        return (
+            ("audit-create", reverse("conformity:audit_create"),
+             {**audit_data, "name": "New upload audit"}, None),
+            ("audit-update", reverse("conformity:audit_form", args=[self.audit.pk]),
+             {**audit_data, "name": "Updated upload audit"}, self.audit),
+            ("organization-create", reverse("conformity:organization_create"),
+             {"name": "New upload organization"}, None),
+            ("organization-update", reverse("conformity:organization_form", args=[self.organization.pk]),
+             {"name": "Updated upload organization"}, self.organization),
+            ("control-point", reverse("conformity:controlpoint_form", args=[self.control_point.pk]),
+             {"status": ControlPoint.Status.COMPLIANT, "comment": "Control upload"}, self.control_point),
+            ("indicator-point", reverse("conformity:indicatorpoint_form", args=[self.indicator_point.pk]),
+             {"value": 50, "comment": "Indicator upload"}, self.indicator_point),
+        )
+
+    def test_all_upload_views_inspect_each_file_once(self):
+        for label, url, data, owner in self.attachment_upload_cases():
+            with self.subTest(view=label):
+                content = [f"%PDF-1.4 {label} {number}".encode() for number in (1, 2)]
+                uploads = [
+                    SimpleUploadedFile(f"{label}-{number}.pdf", value)
+                    for number, value in enumerate(content)
+                ]
+                with patch("conformity.validators.inspect_attachment", wraps=inspect_attachment) as inspect:
+                    response = self.client.post(url, {**data, "attachments": uploads})
+                self.assertEqual(response.status_code, 302)
+                self.assertEqual(inspect.call_count, 2)
+                if owner is None:
+                    model = Audit if label == "audit-create" else Organization
+                    owner = model.objects.get(name=data["name"])
+                self.assertEqual(
+                    set(owner.attachment.values_list("sha256", flat=True)),
+                    {hashlib.sha256(value).hexdigest() for value in content},
+                )
+
+    def test_all_upload_views_reject_invalid_files_before_persistence(self):
+        for label, url, data, owner in self.attachment_upload_cases():
+            with self.subTest(view=label):
+                before_counts = (Audit.objects.count(), Organization.objects.count(), Attachment.objects.count())
+                before_fields = type(owner).objects.filter(pk=owner.pk).values().get() if owner else None
+                before_links = set(owner.attachment.values_list("pk", flat=True)) if owner else set()
+                response = self.client.post(url, {**data, "attachments": [
+                    SimpleUploadedFile("valid.pdf", b"%PDF-1.4 valid"),
+                    SimpleUploadedFile("invalid.exe", b"%PDF-1.4 invalid"),
+                ]})
+                self.assertEqual(response.status_code, 200)
+                self.assertIn("attachments", response.context["form"].errors)
+                self.assertContains(response, "Attachment upload failed:")
+                self.assertEqual(
+                    (Audit.objects.count(), Organization.objects.count(), Attachment.objects.count()),
+                    before_counts,
+                )
+                if owner:
+                    self.assertEqual(type(owner).objects.filter(pk=owner.pk).values().get(), before_fields)
+                    self.assertEqual(set(owner.attachment.values_list("pk", flat=True)), before_links)
 
     def test_indicator_point_upload_creates_multiple_attachment_relations(self):
         uploads = [
