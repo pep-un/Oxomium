@@ -4,14 +4,14 @@
 - model: conformity.framework
   fields:
     name: 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
-    version: 4
+    version: 2
     publish_by: ANSSI
-    type: OTHER
+    type: NAT
     language: fr
 - model: conformity.requirement
   fields:
-    code: CISO-recyf-ba8994ff
-    name: CISO-recyf-ba8994ff
+    code: RRFR
+    name: RRFR
     order: 1
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
@@ -28,12 +28,12 @@
 - model: conformity.requirement
   fields:
     code: '1'
-    name: CISO-recyf-ba8994ff-1
+    name: RRFR-1
     order: 1
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff
+    - RRFR
     title: 'Objectif de sécurité 1: Recensement des systèmes d''information'
     description: ''
     level: 1
@@ -43,12 +43,12 @@
 - model: conformity.requirement
   fields:
     code: '1.1'
-    name: CISO-recyf-ba8994ff-1-1.1
+    name: RRFR-1-1.1
     order: 1
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-1
+    - RRFR-1
     title: '1.1'
     description: "L’entité liste l’ensemble de ses activités et services, y compris\
       \ les activités et services qui ne correspondent pas aux critères pour lesquels\
@@ -67,12 +67,12 @@
 - model: conformity.requirement
   fields:
     code: '1.2'
-    name: CISO-recyf-ba8994ff-1-1.2
+    name: RRFR-1-1.2
     order: 2
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-1
+    - RRFR-1
     title: '1.2'
     description: 'L’entité précise dans la liste prévue au 1.1-EI/EE les systèmes
       d’information qui ne sont exposés à aucun des risques mentionnés à l’alinéa
@@ -86,12 +86,12 @@
 - model: conformity.requirement
   fields:
     code: '1.3'
-    name: CISO-recyf-ba8994ff-1-1.3
+    name: RRFR-1-1.3
     order: 3
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-1
+    - RRFR-1
     title: '1.3'
     description: L’entité valide et réexamine annuellement la liste prévue au 1.1-EI/EE,
       et en tant que de besoin, notamment en cas d’évolution des activités et services
@@ -103,12 +103,12 @@
 - model: conformity.requirement
   fields:
     code: '2'
-    name: CISO-recyf-ba8994ff-2
+    name: RRFR-2
     order: 2
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff
+    - RRFR
     title: 'Objectif de sécurité 2: Mise en œuvre d''un cadre de gouvernance de la
       sécurité numérique'
     description: ''
@@ -119,12 +119,12 @@
 - model: conformity.requirement
   fields:
     code: 2.A
-    name: CISO-recyf-ba8994ff-2-2.A
+    name: RRFR-2-2.A
     order: 1
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-2
+    - RRFR-2
     title: Rôles et responsabilités
     description: ''
     level: 2
@@ -134,12 +134,12 @@
 - model: conformity.requirement
   fields:
     code: 2.A.1
-    name: CISO-recyf-ba8994ff-2-2.A-2.A.1
+    name: RRFR-2-2.A-2.A.1
     order: 1
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-2-2.A
+    - RRFR-2-2.A
     title: 2.A.1
     description: Le dirigeant exécutif de l’entité est responsable de la sécurité
       numérique au sein de son entité et en particulier du suivi de la conformité
@@ -151,12 +151,12 @@
 - model: conformity.requirement
   fields:
     code: 2.A.2
-    name: CISO-recyf-ba8994ff-2-2.A-2.A.2
+    name: RRFR-2-2.A-2.A.2
     order: 2
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-2-2.A
+    - RRFR-2-2.A
     title: 2.A.2
     description: Il désigne au moins une personne qui le conseille et l’accompagne
       dans l’exercice de cette responsabilité. Cette personne est le point de contact
@@ -170,12 +170,12 @@
 - model: conformity.requirement
   fields:
     code: 2.A.3
-    name: CISO-recyf-ba8994ff-2-2.A-2.A.3
+    name: RRFR-2-2.A-2.A.3
     order: 3
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-2-2.A
+    - RRFR-2-2.A
     title: 2.A.3
     description: 'L’entité définit et met en œuvre une organisation adaptée pour assurer
       sa sécurité numérique (par exemple : la désignation d’un responsable de la sécurité
@@ -187,12 +187,12 @@
 - model: conformity.requirement
   fields:
     code: 2.B
-    name: CISO-recyf-ba8994ff-2-2.B
+    name: RRFR-2-2.B
     order: 2
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-2
+    - RRFR-2
     title: Politique de sécurité des systèmes d'information
     description: ''
     level: 2
@@ -202,12 +202,12 @@
 - model: conformity.requirement
   fields:
     code: 2.B.1
-    name: CISO-recyf-ba8994ff-2-2.B-2.B.1
+    name: RRFR-2-2.B-2.B.1
     order: 1
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-2-2.B
+    - RRFR-2-2.B
     title: 2.B.1
     description: L’entité définit et met en œuvre une politique de sécurité des systèmes
       d’information (PSSI).
@@ -218,12 +218,12 @@
 - model: conformity.requirement
   fields:
     code: 2.B.2
-    name: CISO-recyf-ba8994ff-2-2.B-2.B.2
+    name: RRFR-2-2.B-2.B.2
     order: 2
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-2-2.B
+    - RRFR-2-2.B
     title: 2.B.2
     description: "Cette PSSI comprend au moins :\n•\tL’organisation de la gouvernance\
       \ de la sécurité numérique et notamment les rôles et les responsabilités du\
@@ -243,12 +243,12 @@
 - model: conformity.requirement
   fields:
     code: 2.B.3
-    name: CISO-recyf-ba8994ff-2-2.B-2.B.3
+    name: RRFR-2-2.B-2.B.3
     order: 3
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-2-2.B
+    - RRFR-2-2.B
     title: 2.B.3
     description: Le dirigeant exécutif de l’entité approuve la PSSI.
     level: 3
@@ -258,12 +258,12 @@
 - model: conformity.requirement
   fields:
     code: 2.B.4
-    name: CISO-recyf-ba8994ff-2-2.B-2.B.4
+    name: RRFR-2-2.B-2.B.4
     order: 4
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-2-2.B
+    - RRFR-2-2.B
     title: 2.B.4
     description: La PSSI est au minimum revue annuellement et mise à jour lorsque
       nécessaire, notamment en cas d’évolutions majeures de la menace, du contexte
@@ -275,12 +275,12 @@
 - model: conformity.requirement
   fields:
     code: 2.B.5
-    name: CISO-recyf-ba8994ff-2-2.B-2.B.5
+    name: RRFR-2-2.B-2.B.5
     order: 5
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-2-2.B
+    - RRFR-2-2.B
     title: 2.B.5
     description: "L’entité décline, en tant que de besoin, la PSSI en politiques de\
       \ sécurité relatives à des thèmes précis permettant de couvrir tout ou partie\
@@ -295,12 +295,12 @@
 - model: conformity.requirement
   fields:
     code: 2.C
-    name: CISO-recyf-ba8994ff-2-2.C
+    name: RRFR-2-2.C
     order: 3
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-2
+    - RRFR-2
     title: Gestion de la conformité
     description: ''
     level: 2
@@ -310,12 +310,12 @@
 - model: conformity.requirement
   fields:
     code: 2.C.1
-    name: CISO-recyf-ba8994ff-2-2.C-2.C.1
+    name: RRFR-2-2.C-2.C.1
     order: 1
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-2-2.C
+    - RRFR-2-2.C
     title: 2.C.1
     description: 'Pour chaque système d’information, l’entité réalise et maintient
       à jour une analyse de la conformité du système d’information vis-à-vis des mesures
@@ -332,12 +332,12 @@
 - model: conformity.requirement
   fields:
     code: 2.C.2
-    name: CISO-recyf-ba8994ff-2-2.C-2.C.2
+    name: RRFR-2-2.C-2.C.2
     order: 2
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-2-2.C
+    - RRFR-2-2.C
     title: 2.C.2
     description: 'L’entité établit, met en œuvre et suit dans la durée un plan d’action
       adapté à la structure et à l’environnement dans lequel elle opère afin de corriger
@@ -359,12 +359,12 @@
 - model: conformity.requirement
   fields:
     code: 2.C.3
-    name: CISO-recyf-ba8994ff-2-2.C-2.C.3
+    name: RRFR-2-2.C-2.C.3
     order: 3
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-2-2.C
+    - RRFR-2-2.C
     title: 2.C.3
     description: Lorsque l’entité n’est pas tenue de mettre en œuvre le référentiel
       mais qu’elle décide de l’appliquer pour démontrer sa conformité aux objectifs
@@ -380,12 +380,12 @@
 - model: conformity.requirement
   fields:
     code: '3'
-    name: CISO-recyf-ba8994ff-3
+    name: RRFR-3
     order: 3
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff
+    - RRFR
     title: 'Objectif de sécurité 3: Maîtrise de l''écosystème'
     description: ''
     level: 1
@@ -395,12 +395,12 @@
 - model: conformity.requirement
   fields:
     code: 3.A
-    name: CISO-recyf-ba8994ff-3-3.A
+    name: RRFR-3-3.A
     order: 1
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-3
+    - RRFR-3
     title: Cartographie de l'écosystème
     description: ''
     level: 2
@@ -410,12 +410,12 @@
 - model: conformity.requirement
   fields:
     code: 3.A.1
-    name: CISO-recyf-ba8994ff-3-3.A-3.A.1
+    name: RRFR-3-3.A-3.A.1
     order: 1
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-3-3.A
+    - RRFR-3-3.A
     title: 3.A.1
     description: "L’entité définit et maintient à jour une cartographie de l’écosystème\
       \ dans lequel ses systèmes d’information sont mis en œuvre et contenant, au\
@@ -435,12 +435,12 @@
 - model: conformity.requirement
   fields:
     code: 3.A.2
-    name: CISO-recyf-ba8994ff-3-3.A-3.A.2
+    name: RRFR-3-3.A-3.A.2
     order: 2
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-3-3.A
+    - RRFR-3-3.A
     title: 3.A.2
     description: L’entité renseigne et maintient à jour les coordonnées d’au moins
       un point de contact pour chaque entrée figurant dans la cartographie de l’écosystème.
@@ -451,12 +451,12 @@
 - model: conformity.requirement
   fields:
     code: 3.B
-    name: CISO-recyf-ba8994ff-3-3.B
+    name: RRFR-3-3.B
     order: 2
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-3
+    - RRFR-3
     title: Sécurité numérique dans les contrats avec les prestataires et fournisseurs
       informatiques
     description: ''
@@ -467,12 +467,12 @@
 - model: conformity.requirement
   fields:
     code: 3.B.1
-    name: CISO-recyf-ba8994ff-3-3.B-3.B.1
+    name: RRFR-3-3.B-3.B.1
     order: 1
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-3-3.B
+    - RRFR-3-3.B
     title: 3.B.1
     description: 'En cas de recours à un prestataire ou à un fournisseur informatique,
       l’entité s’assure que la prestation est conforme aux obligations auxquelles
@@ -488,12 +488,12 @@
 - model: conformity.requirement
   fields:
     code: 3.B.2
-    name: CISO-recyf-ba8994ff-3-3.B-3.B.2
+    name: RRFR-3-3.B-3.B.2
     order: 2
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-3-3.B
+    - RRFR-3-3.B
     title: 3.B.2
     description: L'entité vérifie périodiquement la conformité de la prestation aux
       obligations auxquelles l’entité est assujettie notamment en matière de gestion
@@ -508,12 +508,12 @@
 - model: conformity.requirement
   fields:
     code: '4'
-    name: CISO-recyf-ba8994ff-4
+    name: RRFR-4
     order: 4
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff
+    - RRFR
     title: 'Objectif de sécurité 4: Prise en compte de la sécurité numérique dans
       la gestion des ressources humaines'
     description: ''
@@ -524,12 +524,12 @@
 - model: conformity.requirement
   fields:
     code: '4.1'
-    name: CISO-recyf-ba8994ff-4-4.1
+    name: RRFR-4-4.1
     order: 1
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-4
+    - RRFR-4
     title: '4.1'
     description: 'L''entité définit et met en œuvre une charte d''usage des systèmes
       d''information, et la rend opposable à chacun des utilisateurs de ces systèmes
@@ -546,12 +546,12 @@
 - model: conformity.requirement
   fields:
     code: '4.2'
-    name: CISO-recyf-ba8994ff-4-4.2
+    name: RRFR-4-4.2
     order: 2
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-4
+    - RRFR-4
     title: '4.2'
     description: 'L’entité définit et met en œuvre un programme de sensibilisation
       à la sécurité numérique de l’ensemble des utilisateurs.
@@ -565,12 +565,12 @@
 - model: conformity.requirement
   fields:
     code: '4.3'
-    name: CISO-recyf-ba8994ff-4-4.3
+    name: RRFR-4-4.3
     order: 3
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-4
+    - RRFR-4
     title: '4.3'
     description: 'L’entité prévoit des clauses de sécurité dans ses contrats de travail
       (par exemple : clauses de confidentialité de nature à garantir la confidentialité
@@ -583,12 +583,12 @@
 - model: conformity.requirement
   fields:
     code: '4.4'
-    name: CISO-recyf-ba8994ff-4-4.4
+    name: RRFR-4-4.4
     order: 4
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-4
+    - RRFR-4
     title: '4.4'
     description: "L’entité définit et met en œuvre un processus de gestion des arrivées,\
       \ des départs et des changements de fonction des personnels et des tiers accédant\
@@ -605,12 +605,12 @@
 - model: conformity.requirement
   fields:
     code: '4.5'
-    name: CISO-recyf-ba8994ff-4-4.5
+    name: RRFR-4-4.5
     order: 5
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-4
+    - RRFR-4
     title: '4.5'
     description: L’entité définit et met en œuvre, pour les fonctions assumant des
       responsabilités dans le domaine du numérique, un programme de formations dédiées
@@ -622,12 +622,12 @@
 - model: conformity.requirement
   fields:
     code: '5'
-    name: CISO-recyf-ba8994ff-5
+    name: RRFR-5
     order: 5
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff
+    - RRFR
     title: 'Objectif de sécurité 5: Maitrise des systèmes d''information'
     description: ''
     level: 1
@@ -637,12 +637,12 @@
 - model: conformity.requirement
   fields:
     code: 5.A
-    name: CISO-recyf-ba8994ff-5-5.A
+    name: RRFR-5-5.A
     order: 1
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-5
+    - RRFR-5
     title: Cartographie des systèmes d'information
     description: ''
     level: 2
@@ -652,12 +652,12 @@
 - model: conformity.requirement
   fields:
     code: 5.A.1
-    name: CISO-recyf-ba8994ff-5-5.A-5.A.1
+    name: RRFR-5-5.A-5.A.1
     order: 1
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-5-5.A
+    - RRFR-5-5.A
     title: 5.A.1
     description: "L’entité élabore et maintient à jour au moins une cartographie de\
       \ ses systèmes d’information dont le niveau de détail est suffisant pour lui\
@@ -677,12 +677,12 @@
 - model: conformity.requirement
   fields:
     code: 5.B
-    name: CISO-recyf-ba8994ff-5-5.B
+    name: RRFR-5-5.B
     order: 2
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-5
+    - RRFR-5
     title: Maintien en condition opérationnelle et de sécurité
     description: ''
     level: 2
@@ -692,12 +692,12 @@
 - model: conformity.requirement
   fields:
     code: 5.B.1
-    name: CISO-recyf-ba8994ff-5-5.B-5.B.1
+    name: RRFR-5-5.B-5.B.1
     order: 1
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-5-5.B
+    - RRFR-5-5.B
     title: 5.B.1
     description: L’entité élabore, met en œuvre et maintient à jour une procédure
       de maintien en conditions opérationnelle et de sécurité des ressources matérielles
@@ -709,12 +709,12 @@
 - model: conformity.requirement
   fields:
     code: 5.B.2
-    name: CISO-recyf-ba8994ff-5-5.B-5.B.2
+    name: RRFR-5-5.B-5.B.2
     order: 2
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-5-5.B
+    - RRFR-5-5.B
     title: 5.B.2
     description: 'L’entité maintient à jour les bases de connaissances des outils
       de protection contre les codes malveillants qu’elle utilise (par exemple : la
@@ -727,12 +727,12 @@
 - model: conformity.requirement
   fields:
     code: 5.B.3
-    name: CISO-recyf-ba8994ff-5-5.B-5.B.3
+    name: RRFR-5-5.B-5.B.3
     order: 3
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-5-5.B
+    - RRFR-5-5.B
     title: 5.B.3
     description: L’entité met en œuvre une veille sur les vulnérabilités, les correctifs
       de sécurité et les mesures d’atténuation préconisées susceptibles de concerner
@@ -749,12 +749,12 @@
 - model: conformity.requirement
   fields:
     code: 5.B.4
-    name: CISO-recyf-ba8994ff-5-5.B-5.B.4
+    name: RRFR-5-5.B-5.B.4
     order: 4
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-5-5.B
+    - RRFR-5-5.B
     title: 5.B.4
     description: "L’entité met en œuvre, au regard de la nature de la vulnérabilité\
       \ :\n•\tsans délai : les actions visant à l’installation des correctifs de sécurité\
@@ -771,12 +771,12 @@
 - model: conformity.requirement
   fields:
     code: 5.B.5
-    name: CISO-recyf-ba8994ff-5-5.B-5.B.5
+    name: RRFR-5-5.B-5.B.5
     order: 5
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-5-5.B
+    - RRFR-5-5.B
     title: 5.B.5
     description: L’entité planifie et installe sur l’ensemble de ses ressources, y
       compris celles non exposées à des systèmes d’information tiers, les correctifs
@@ -788,12 +788,12 @@
 - model: conformity.requirement
   fields:
     code: 5.B.6
-    name: CISO-recyf-ba8994ff-5-5.B-5.B.6
+    name: RRFR-5-5.B-5.B.6
     order: 6
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-5-5.B
+    - RRFR-5-5.B
     title: 5.B.6
     description: 'Lorsque des raisons techniques ou opérationnelles ne permettent
       pas l’installation des correctifs de sécurité sur les ressources concernées,
@@ -807,12 +807,12 @@
 - model: conformity.requirement
   fields:
     code: 5.B.7
-    name: CISO-recyf-ba8994ff-5-5.B-5.B.7
+    name: RRFR-5-5.B-5.B.7
     order: 7
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-5-5.B
+    - RRFR-5-5.B
     title: 5.B.7
     description: L’entité met en œuvre sans délai les actions visant à l’installation
       et le maintien à jour des ressources logicielles de ses systèmes d’information,
@@ -826,12 +826,12 @@
 - model: conformity.requirement
   fields:
     code: 5.B.8
-    name: CISO-recyf-ba8994ff-5-5.B-5.B.8
+    name: RRFR-5-5.B-5.B.8
     order: 8
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-5-5.B
+    - RRFR-5-5.B
     title: 5.B.8
     description: L’entité vérifie que toute nouvelle version d’un logiciel est téléchargée
       depuis les ressources officielles mises à disposition par les éditeurs ou les
@@ -843,12 +843,12 @@
 - model: conformity.requirement
   fields:
     code: 5.B.9
-    name: CISO-recyf-ba8994ff-5-5.B-5.B.9
+    name: RRFR-5-5.B-5.B.9
     order: 9
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-5-5.B
+    - RRFR-5-5.B
     title: 5.B.9
     description: Lorsque des raisons techniques ou opérationnelles ne permettent pas
       l’installation d’une version supportée par le fournisseur ou l’éditeur, l’entité
@@ -861,12 +861,12 @@
 - model: conformity.requirement
   fields:
     code: '6'
-    name: CISO-recyf-ba8994ff-6
+    name: RRFR-6
     order: 6
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff
+    - RRFR
     title: 'Objectif de sécurité 6: Maitrise des accès physiques aux locaux'
     description: ''
     level: 1
@@ -876,12 +876,12 @@
 - model: conformity.requirement
   fields:
     code: '6.1'
-    name: CISO-recyf-ba8994ff-6-6.1
+    name: RRFR-6-6.1
     order: 1
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-6
+    - RRFR-6
     title: '6.1'
     description: 'L’entité met en place des mesures de sécurité permettant de limiter
       l’accès de personnes non autorisées à ses locaux, ses salles serveurs et ses
@@ -894,12 +894,12 @@
 - model: conformity.requirement
   fields:
     code: '6.2'
-    name: CISO-recyf-ba8994ff-6-6.2
+    name: RRFR-6-6.2
     order: 2
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-6
+    - RRFR-6
     title: '6.2'
     description: 'L’entité s’assure de la protection physique des locaux, salles serveurs
       et locaux techniques (par exemple : vidéosurveillance, gardiennage, alarme).
@@ -913,12 +913,12 @@
 - model: conformity.requirement
   fields:
     code: '6.3'
-    name: CISO-recyf-ba8994ff-6-6.3
+    name: RRFR-6-6.3
     order: 3
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-6
+    - RRFR-6
     title: '6.3'
     description: L’entité s’assure que les droits d'accès physique sont attribués
       au regard du besoin strictement nécessaire à l’exécution des missions des personnes.
@@ -929,12 +929,12 @@
 - model: conformity.requirement
   fields:
     code: '6.4'
-    name: CISO-recyf-ba8994ff-6-6.4
+    name: RRFR-6-6.4
     order: 4
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-6
+    - RRFR-6
     title: '6.4'
     description: L'entité s'assure que les personnes externes accédant aux locaux
       techniques et salles serveurs de l’entité sont accompagnées ou dûment autorisées.
@@ -945,12 +945,12 @@
 - model: conformity.requirement
   fields:
     code: '7'
-    name: CISO-recyf-ba8994ff-7
+    name: RRFR-7
     order: 7
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff
+    - RRFR
     title: 'Objectif de sécurité 7: Sécurisation de l''architecture des systèmes d''information'
     description: ''
     level: 1
@@ -960,12 +960,12 @@
 - model: conformity.requirement
   fields:
     code: 7.A
-    name: CISO-recyf-ba8994ff-7-7.A
+    name: RRFR-7-7.A
     order: 1
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-7
+    - RRFR-7
     title: Cloisonnement
     description: ''
     level: 2
@@ -975,12 +975,12 @@
 - model: conformity.requirement
   fields:
     code: 7.A.1
-    name: CISO-recyf-ba8994ff-7-7.A-7.A.1
+    name: RRFR-7-7.A-7.A.1
     order: 1
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-7-7.A
+    - RRFR-7-7.A
     title: 7.A.1
     description: 'L’entité cloisonne physiquement et/ou logiquement l’ensemble de
       ses systèmes d’information vis-à-vis des autres systèmes d’information, y compris
@@ -995,12 +995,12 @@
 - model: conformity.requirement
   fields:
     code: 7.A.2
-    name: CISO-recyf-ba8994ff-7-7.A-7.A.2
+    name: RRFR-7-7.A-7.A.2
     order: 2
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-7-7.A
+    - RRFR-7-7.A
     title: 7.A.2
     description: 'L’entité cloisonne physiquement et/ou logiquement chaque système
       d’information vis-à-vis des autres systèmes d’information, y compris des systèmes
@@ -1016,12 +1016,12 @@
 - model: conformity.requirement
   fields:
     code: 7.A.3
-    name: CISO-recyf-ba8994ff-7-7.A-7.A.3
+    name: RRFR-7-7.A-7.A.3
     order: 3
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-7-7.A
+    - RRFR-7-7.A
     title: 7.A.3
     description: 'L’entité mène des réflexions, pour chaque système d’information,
       sur la pertinence de définir des sous-systèmes. Lorsqu’elle n’identifie aucun
@@ -1036,12 +1036,12 @@
 - model: conformity.requirement
   fields:
     code: 7.A.4
-    name: CISO-recyf-ba8994ff-7-7.A-7.A.4
+    name: RRFR-7-7.A-7.A.4
     order: 4
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-7-7.A
+    - RRFR-7-7.A
     title: 7.A.4
     description: Les sous-systèmes identifiés à la mesure 7.A.3-EE sont cloisonnés
       entre eux physiquement et/ou logiquement.
@@ -1052,12 +1052,12 @@
 - model: conformity.requirement
   fields:
     code: 7.A.5
-    name: CISO-recyf-ba8994ff-7-7.A-7.A.5
+    name: RRFR-7-7.A-7.A.5
     order: 5
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-7-7.A
+    - RRFR-7-7.A
     title: 7.A.5
     description: "L’entité met en œuvre au moins un sous-système “passerelle sortante”\
       \ permettant :\n•\taux ressources de ses systèmes d’information d’accéder aux\
@@ -1070,12 +1070,12 @@
 - model: conformity.requirement
   fields:
     code: 7.A.6
-    name: CISO-recyf-ba8994ff-7-7.A-7.A.6
+    name: RRFR-7-7.A-7.A.6
     order: 6
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-7-7.A
+    - RRFR-7-7.A
     title: 7.A.6
     description: "L’entité met en œuvre au moins un sous-système “passerelle entrante”\
       \ permettant :\n•\td’exposer des ressources de ses systèmes d’information aux\
@@ -1089,12 +1089,12 @@
 - model: conformity.requirement
   fields:
     code: 7.A.7
-    name: CISO-recyf-ba8994ff-7-7.A-7.A.7
+    name: RRFR-7-7.A-7.A.7
     order: 7
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-7-7.A
+    - RRFR-7-7.A
     title: 7.A.7
     description: Seules les interconnexions nécessaires à la réalisation des activités
       et services de l’entité ou au maintien en condition opérationnelle ou de sécurité
@@ -1109,12 +1109,12 @@
 - model: conformity.requirement
   fields:
     code: 7.A.8
-    name: CISO-recyf-ba8994ff-7-7.A-7.A.8
+    name: RRFR-7-7.A-7.A.8
     order: 8
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-7-7.A
+    - RRFR-7-7.A
     title: 7.A.8
     description: Seules les interconnexions nécessaires à la réalisation des activités
       et services de l’entité ou au maintien en condition opérationnelle ou de sécurité
@@ -1129,12 +1129,12 @@
 - model: conformity.requirement
   fields:
     code: 7.B
-    name: CISO-recyf-ba8994ff-7-7.B
+    name: RRFR-7-7.B
     order: 2
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-7
+    - RRFR-7
     title: Filtrage des communications
     description: ''
     level: 2
@@ -1144,12 +1144,12 @@
 - model: conformity.requirement
   fields:
     code: 7.B.1
-    name: CISO-recyf-ba8994ff-7-7.B-7.B.1
+    name: RRFR-7-7.B-7.B.1
     order: 1
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-7-7.B
+    - RRFR-7-7.B
     title: 7.B.1
     description: "L’entité définit et documente les communications nécessaires :\n\
       •\tà la réalisation de ses activités et services ;\n•\tau maintien en condition\
@@ -1164,12 +1164,12 @@
 - model: conformity.requirement
   fields:
     code: 7.B.2
-    name: CISO-recyf-ba8994ff-7-7.B-7.B.2
+    name: RRFR-7-7.B-7.B.2
     order: 2
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-7-7.B
+    - RRFR-7-7.B
     title: 7.B.2
     description: L’entité définit et documente les communications nécessaires au maintien
       en condition opérationnelle de sécurité circulant entre les sous-systèmes du
@@ -1181,12 +1181,12 @@
 - model: conformity.requirement
   fields:
     code: 7.B.3
-    name: CISO-recyf-ba8994ff-7-7.B-7.B.3
+    name: RRFR-7-7.B-7.B.3
     order: 3
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-7-7.B
+    - RRFR-7-7.B
     title: 7.B.3
     description: L’entité met en œuvre, au niveau des interconnexions, les règles
       de filtrage pour n’autoriser que les communications identifiées à la mesure
@@ -1198,12 +1198,12 @@
 - model: conformity.requirement
   fields:
     code: 7.B.4
-    name: CISO-recyf-ba8994ff-7-7.B-7.B.4
+    name: RRFR-7-7.B-7.B.4
     order: 4
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-7-7.B
+    - RRFR-7-7.B
     title: 7.B.4
     description: "L’entité filtre par un ou plusieurs pares-feux dédiés à cet usage,\
       \ au minimum :\n•\tles communications entre les systèmes d’information de l’entité\
@@ -1219,12 +1219,12 @@
 - model: conformity.requirement
   fields:
     code: 7.B.5
-    name: CISO-recyf-ba8994ff-7-7.B-7.B.5
+    name: RRFR-7-7.B-7.B.5
     order: 5
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-7-7.B
+    - RRFR-7-7.B
     title: 7.B.5
     description: L’entité effectue annuellement une revue de la mise en œuvre technique
       des règles de filtrage mentionnées à la mesure 7.B.4-EI/EE.
@@ -1235,12 +1235,12 @@
 - model: conformity.requirement
   fields:
     code: '8'
-    name: CISO-recyf-ba8994ff-8
+    name: RRFR-8
     order: 8
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff
+    - RRFR
     title: 'Objectif de sécurité 8: Sécurisation des accès distants aux systèmes d''information'
     description: ''
     level: 1
@@ -1250,12 +1250,12 @@
 - model: conformity.requirement
   fields:
     code: '8.1'
-    name: CISO-recyf-ba8994ff-8-8.1
+    name: RRFR-8-8.1
     order: 1
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-8
+    - RRFR-8
     title: '8.1'
     description: 'L’entité protège les accès à ses systèmes d’information effectués
       à travers un système d’information tiers au moyen de mécanismes de chiffrement
@@ -1269,12 +1269,12 @@
 - model: conformity.requirement
   fields:
     code: '8.2'
-    name: CISO-recyf-ba8994ff-8-8.2
+    name: RRFR-8-8.2
     order: 2
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-8
+    - RRFR-8
     title: '8.2'
     description: Lorsque les accès visés à la mesure 8.2-EI/EE sont effectués par
       les personnels et prestataires qu’elle a autorisée, l’entité protège les accès
@@ -1287,12 +1287,12 @@
 - model: conformity.requirement
   fields:
     code: '8.3'
-    name: CISO-recyf-ba8994ff-8-8.3
+    name: RRFR-8-8.3
     order: 3
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-8
+    - RRFR-8
     title: '8.3'
     description: 'Pour les accès visés à la mesure 8.2-EI/EE le mécanisme d’authentification
       est multifacteur et repose sur au moins un facteur de connaissance (par exemple
@@ -1304,12 +1304,12 @@
 - model: conformity.requirement
   fields:
     code: '8.4'
-    name: CISO-recyf-ba8994ff-8-8.4
+    name: RRFR-8-8.4
     order: 4
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-8
+    - RRFR-8
     title: '8.4'
     description: Lorsque des raisons techniques ou opérationnelles ne permettent pas
       la mise en œuvre d’une authentification multifacteur, l’entité met en œuvre
@@ -1321,12 +1321,12 @@
 - model: conformity.requirement
   fields:
     code: '8.5'
-    name: CISO-recyf-ba8994ff-8-8.5
+    name: RRFR-8-8.5
     order: 5
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-8
+    - RRFR-8
     title: '8.5'
     description: 'Les mémoires de masse (par exemple : les « disques ») des postes
       de travail et équipements mobiles permettant aux personnels et prestataires
@@ -1342,12 +1342,12 @@
 - model: conformity.requirement
   fields:
     code: '9'
-    name: CISO-recyf-ba8994ff-9
+    name: RRFR-9
     order: 9
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff
+    - RRFR
     title: 'Objectif de sécurité 9: Protection des systèmes d''information contre
       les codes malveillants'
     description: ''
@@ -1358,12 +1358,12 @@
 - model: conformity.requirement
   fields:
     code: '9.1'
-    name: CISO-recyf-ba8994ff-9-9.1
+    name: RRFR-9-9.1
     order: 1
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-9
+    - RRFR-9
     title: '9.1'
     description: 'L’entité définit les ressources matérielles, en particulier les
       terminaux, autorisées à se connecter à ses systèmes d’information.
@@ -1377,12 +1377,12 @@
 - model: conformity.requirement
   fields:
     code: '9.2'
-    name: CISO-recyf-ba8994ff-9-9.2
+    name: RRFR-9-9.2
     order: 2
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-9
+    - RRFR-9
     title: '9.2'
     description: 'Seules les ressources matérielles dont l’entité, ou le prestataire
       qu’elle a mandaté à cet effet, assure la gestion et qui participent à la réalisation
@@ -1398,12 +1398,12 @@
 - model: conformity.requirement
   fields:
     code: '9.3'
-    name: CISO-recyf-ba8994ff-9-9.3
+    name: RRFR-9-9.3
     order: 3
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-9
+    - RRFR-9
     title: '9.3'
     description: L’entité met en œuvre des mesures organisationnelles ou techniques
       visant à empêcher la connexion des ressources matérielles autres que celles
@@ -1415,12 +1415,12 @@
 - model: conformity.requirement
   fields:
     code: '9.4'
-    name: CISO-recyf-ba8994ff-9-9.4
+    name: RRFR-9-9.4
     order: 4
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-9
+    - RRFR-9
     title: '9.4'
     description: L’entité met en œuvre des mesures organisationnelles ou techniques
       visant à empêcher la connexion des ressources matérielles autres que celles
@@ -1432,12 +1432,12 @@
 - model: conformity.requirement
   fields:
     code: '9.5'
-    name: CISO-recyf-ba8994ff-9-9.5
+    name: RRFR-9-9.5
     order: 5
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-9
+    - RRFR-9
     title: '9.5'
     description: 'Seuls les supports amovibles réinscriptibles nécessaires à la réalisation
       des activités et services de l’entité ou au maintien en condition opérationnelle
@@ -1450,12 +1450,12 @@
 - model: conformity.requirement
   fields:
     code: '9.6'
-    name: CISO-recyf-ba8994ff-9-9.6
+    name: RRFR-9-9.6
     order: 6
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-9
+    - RRFR-9
     title: '9.6'
     description: 'Les postes de travail, les serveurs et les équipements mobiles maîtrisés
       par l’entité, qui sont amenés à traiter de données provenant de sources externes
@@ -1471,12 +1471,12 @@
 - model: conformity.requirement
   fields:
     code: '9.7'
-    name: CISO-recyf-ba8994ff-9-9.7
+    name: RRFR-9-9.7
     order: 7
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-9
+    - RRFR-9
     title: '9.7'
     description: 'L’entité procède à l’analyse des données provenant de sources externes
       lors de leur réception, pour y rechercher des codes malveillants, à l’exception
@@ -1491,12 +1491,12 @@
 - model: conformity.requirement
   fields:
     code: '10'
-    name: CISO-recyf-ba8994ff-10
+    name: RRFR-10
     order: 10
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff
+    - RRFR
     title: 'Objectif de sécurité 10: Gestion des identités et des accès des utilisateurs
       aux systèmes d''information'
     description: ''
@@ -1507,12 +1507,12 @@
 - model: conformity.requirement
   fields:
     code: 10.A
-    name: CISO-recyf-ba8994ff-10-10.A
+    name: RRFR-10-10.A
     order: 1
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-10
+    - RRFR-10
     title: Identification
     description: ''
     level: 2
@@ -1522,12 +1522,12 @@
 - model: conformity.requirement
   fields:
     code: 10.A.1
-    name: CISO-recyf-ba8994ff-10-10.A-10.A.1
+    name: RRFR-10-10.A-10.A.1
     order: 1
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-10-10.A
+    - RRFR-10-10.A
     title: 10.A.1
     description: Les utilisateurs et les processus automatiques accédant aux ressources
       des systèmes d’information de l’entité disposent de comptes individuels. Les
@@ -1539,12 +1539,12 @@
 - model: conformity.requirement
   fields:
     code: 10.A.2
-    name: CISO-recyf-ba8994ff-10-10.A-10.A.2
+    name: RRFR-10-10.A-10.A.2
     order: 2
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-10-10.A
+    - RRFR-10-10.A
     title: 10.A.2
     description: L’emploi d’un compte individuel du système d’information est réservé
       à l’utilisateur ou au processus automatique auquel ce compte a été attribué.
@@ -1555,12 +1555,12 @@
 - model: conformity.requirement
   fields:
     code: 10.A.3
-    name: CISO-recyf-ba8994ff-10-10.A-10.A.3
+    name: RRFR-10-10.A-10.A.3
     order: 3
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-10-10.A
+    - RRFR-10-10.A
     title: 10.A.3
     description: 'Lorsque des raisons techniques ou opérationnelles ne permettent
       pas de créer de comptes individuels pour les utilisateurs ou pour les processus
@@ -1575,12 +1575,12 @@
 - model: conformity.requirement
   fields:
     code: 10.A.4
-    name: CISO-recyf-ba8994ff-10-10.A-10.A.4
+    name: RRFR-10-10.A-10.A.4
     order: 4
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-10-10.A
+    - RRFR-10-10.A
     title: 10.A.4
     description: 'Lorsqu''un système d’information est utilisé pour diffuser de l''information
       au public, l’entité n''est pas tenue de créer de comptes pour l''accès du public
@@ -1594,12 +1594,12 @@
 - model: conformity.requirement
   fields:
     code: 10.A.5
-    name: CISO-recyf-ba8994ff-10-10.A-10.A.5
+    name: RRFR-10-10.A-10.A.5
     order: 5
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-10-10.A
+    - RRFR-10-10.A
     title: 10.A.5
     description: 'L’entité désactive les comptes qui ne sont plus nécessaires dans
       les délais prévus par sa politique de gestion des comptes (par exemple : sous
@@ -1611,12 +1611,12 @@
 - model: conformity.requirement
   fields:
     code: 10.A.6
-    name: CISO-recyf-ba8994ff-10-10.A-10.A.6
+    name: RRFR-10-10.A-10.A.6
     order: 6
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-10-10.A
+    - RRFR-10-10.A
     title: 10.A.6
     description: L’entité effectue périodiquement, au moins annuellement, une revue
       des comptes. Cette revue doit notamment vérifier le respect des présentes mesures
@@ -1628,12 +1628,12 @@
 - model: conformity.requirement
   fields:
     code: 10.B
-    name: CISO-recyf-ba8994ff-10-10.B
+    name: RRFR-10-10.B
     order: 2
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-10
+    - RRFR-10
     title: Authentification
     description: ''
     level: 2
@@ -1643,12 +1643,12 @@
 - model: conformity.requirement
   fields:
     code: 10.B.1
-    name: CISO-recyf-ba8994ff-10-10.B-10.B.1
+    name: RRFR-10-10.B-10.B.1
     order: 1
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-10-10.B
+    - RRFR-10-10.B
     title: 10.B.1
     description: 'L’entité protège les accès des utilisateurs et processus automatiques
       aux ressources de ses systèmes d’information au moyen d''un mécanisme d''authentification
@@ -1662,12 +1662,12 @@
 - model: conformity.requirement
   fields:
     code: 10.B.2
-    name: CISO-recyf-ba8994ff-10-10.B-10.B.2
+    name: RRFR-10-10.B-10.B.2
     order: 2
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-10-10.B
+    - RRFR-10-10.B
     title: 10.B.2
     description: L’entité change les éléments secrets configurés par défaut, avant
       la mise en service d’une ressource. À cet effet, l’entité s'assure auprès du
@@ -1680,12 +1680,12 @@
 - model: conformity.requirement
   fields:
     code: 10.B.3
-    name: CISO-recyf-ba8994ff-10-10.B-10.B.3
+    name: RRFR-10-10.B-10.B.3
     order: 3
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-10-10.B
+    - RRFR-10-10.B
     title: 10.B.3
     description: L’élément secret d'un compte partagé est renouvelé à chaque retrait
       d'un utilisateur de ce compte.
@@ -1696,12 +1696,12 @@
 - model: conformity.requirement
   fields:
     code: 10.B.4
-    name: CISO-recyf-ba8994ff-10-10.B-10.B.4
+    name: RRFR-10-10.B-10.B.4
     order: 4
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-10-10.B
+    - RRFR-10-10.B
     title: 10.B.4
     description: 'L’élément secret d’un compte n’est connu, que des utilisateurs autorisés
       à utiliser le compte (par exemple : les mots de passe des comptes partagés peuvent
@@ -1713,12 +1713,12 @@
 - model: conformity.requirement
   fields:
     code: 10.B.5
-    name: CISO-recyf-ba8994ff-10-10.B-10.B.5
+    name: RRFR-10-10.B-10.B.5
     order: 5
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-10-10.B
+    - RRFR-10-10.B
     title: 10.B.5
     description: Les facteurs d’authentification sont conformes aux recommandations
       de l’autorité nationale de sécurité des systèmes d’information en matière de
@@ -1731,12 +1731,12 @@
 - model: conformity.requirement
   fields:
     code: 10.B.6
-    name: CISO-recyf-ba8994ff-10-10.B-10.B.6
+    name: RRFR-10-10.B-10.B.6
     order: 6
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-10-10.B
+    - RRFR-10-10.B
     title: 10.B.6
     description: Lorsque des raisons techniques ou opérationnelles ne permettent pas
       de modifier l'élément secret, l’entité met en œuvre un contrôle d'accès approprié
@@ -1749,12 +1749,12 @@
 - model: conformity.requirement
   fields:
     code: 10.B.7
-    name: CISO-recyf-ba8994ff-10-10.B-10.B.7
+    name: RRFR-10-10.B-10.B.7
     order: 7
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-10-10.B
+    - RRFR-10-10.B
     title: 10.B.7
     description: Dans le cadre de cette exception, l’entité met également en œuvre
       des mesures de sécurité permettant d'assurer la traçabilité des accès.
@@ -1765,12 +1765,12 @@
 - model: conformity.requirement
   fields:
     code: 10.C
-    name: CISO-recyf-ba8994ff-10-10.C
+    name: RRFR-10-10.C
     order: 3
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-10
+    - RRFR-10
     title: Droits d'accès
     description: ''
     level: 2
@@ -1780,12 +1780,12 @@
 - model: conformity.requirement
   fields:
     code: 10.C.1
-    name: CISO-recyf-ba8994ff-10-10.C-10.C.1
+    name: RRFR-10-10.C-10.C.1
     order: 1
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-10-10.C
+    - RRFR-10-10.C
     title: 10.C.1
     description: L’entité n’attribue des droits qu’aux utilisateurs et processus automatiques
       authentifiés.
@@ -1796,12 +1796,12 @@
 - model: conformity.requirement
   fields:
     code: 10.C.2
-    name: CISO-recyf-ba8994ff-10-10.C-10.C.2
+    name: RRFR-10-10.C-10.C.2
     order: 2
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-10-10.C
+    - RRFR-10-10.C
     title: 10.C.2
     description: Pour chaque utilisateur ou chaque processus automatique, l’entité
       n'attribue les droits d'accès qu’aux seules ressources nécessaires à la réalisation
@@ -1814,12 +1814,12 @@
 - model: conformity.requirement
   fields:
     code: 10.C.3
-    name: CISO-recyf-ba8994ff-10-10.C-10.C.3
+    name: RRFR-10-10.C-10.C.3
     order: 3
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-10-10.C
+    - RRFR-10-10.C
     title: 10.C.3
     description: Pour chaque ressource du système d’information, l’entité n’attribue
       les droits d’accès qu’aux seuls utilisateurs et processus automatiques justifiant
@@ -1831,12 +1831,12 @@
 - model: conformity.requirement
   fields:
     code: 10.C.4
-    name: CISO-recyf-ba8994ff-10-10.C-10.C.4
+    name: RRFR-10-10.C-10.C.4
     order: 4
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-10-10.C
+    - RRFR-10-10.C
     title: 10.C.4
     description: L’entité effectue périodiquement, au moins annuellement, une revue
       des droits d’accès. Cette revue doit notamment vérifier le respect des présentes
@@ -1848,12 +1848,12 @@
 - model: conformity.requirement
   fields:
     code: '11'
-    name: CISO-recyf-ba8994ff-11
+    name: RRFR-11
     order: 11
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff
+    - RRFR
     title: 'Objectif de sécurité 11: Maitrise de l''administration des systèmes d''information'
     description: ''
     level: 1
@@ -1863,12 +1863,12 @@
 - model: conformity.requirement
   fields:
     code: 11.A
-    name: CISO-recyf-ba8994ff-11-11.A
+    name: RRFR-11-11.A
     order: 1
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-11
+    - RRFR-11
     title: Comptes d'administration
     description: ''
     level: 2
@@ -1878,12 +1878,12 @@
 - model: conformity.requirement
   fields:
     code: 11.A.1
-    name: CISO-recyf-ba8994ff-11-11.A-11.A.1
+    name: RRFR-11-11.A-11.A.1
     order: 1
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-11-11.A
+    - RRFR-11-11.A
     title: 11.A.1
     description: 'Les actions d''administration sont effectuées exclusivement à partir
       de comptes d''administration et les comptes d''administration sont utilisés
@@ -1899,12 +1899,12 @@
 - model: conformity.requirement
   fields:
     code: 11.A.2
-    name: CISO-recyf-ba8994ff-11-11.A-11.A.2
+    name: RRFR-11-11.A-11.A.2
     order: 2
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-11-11.A
+    - RRFR-11-11.A
     title: 11.A.2
     description: Les comptes d’administration ne sont utilisés que par des administrateurs
       ou des personnes autorisées.
@@ -1915,12 +1915,12 @@
 - model: conformity.requirement
   fields:
     code: 11.A.3
-    name: CISO-recyf-ba8994ff-11-11.A-11.A.3
+    name: RRFR-11-11.A-11.A.3
     order: 3
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-11-11.A
+    - RRFR-11-11.A
     title: 11.A.3
     description: Les comptes d’administration respectent les mesures relatives à la
       gestion des identités et des accès des utilisateurs aux systèmes d’information.
@@ -1931,12 +1931,12 @@
 - model: conformity.requirement
   fields:
     code: 11.A.4
-    name: CISO-recyf-ba8994ff-11-11.A-11.A.4
+    name: RRFR-11-11.A-11.A.4
     order: 4
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-11-11.A
+    - RRFR-11-11.A
     title: 11.A.4
     description: 'Un compte d''administration est utilisé exclusivement pour se connecter
       aux ressources que ce compte administre pour effectuer des actions d’administration,
@@ -1950,12 +1950,12 @@
 - model: conformity.requirement
   fields:
     code: 11.A.5
-    name: CISO-recyf-ba8994ff-11-11.A-11.A.5
+    name: RRFR-11-11.A-11.A.5
     order: 5
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-11-11.A
+    - RRFR-11-11.A
     title: 11.A.5
     description: Lorsque des raisons techniques ou opérationnelles ne permettent pas
       d’effectuer des actions d’administration à partir d'un compte d'administration,
@@ -1969,12 +1969,12 @@
 - model: conformity.requirement
   fields:
     code: 11.A.6
-    name: CISO-recyf-ba8994ff-11-11.A-11.A.6
+    name: RRFR-11-11.A-11.A.6
     order: 6
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-11-11.A
+    - RRFR-11-11.A
     title: 11.A.6
     description: L’entité établit et tient à jour la liste des comptes d'administration
       de ses systèmes d’information.
@@ -1985,12 +1985,12 @@
 - model: conformity.requirement
   fields:
     code: 11.A.7
-    name: CISO-recyf-ba8994ff-11-11.A-11.A.7
+    name: RRFR-11-11.A-11.A.7
     order: 7
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-11-11.A
+    - RRFR-11-11.A
     title: 11.A.7
     description: 'Lors de toute modification d''un compte d’administration (ajout,
       suppression, suspension ou modification des droits associés), l’entité vérifie
@@ -2010,12 +2010,12 @@
 - model: conformity.requirement
   fields:
     code: 11.B
-    name: CISO-recyf-ba8994ff-11-11.B
+    name: RRFR-11-11.B
     order: 2
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-11
+    - RRFR-11
     title: Sécurité des annuaires
     description: ''
     level: 2
@@ -2025,12 +2025,12 @@
 - model: conformity.requirement
   fields:
     code: 11.B.1
-    name: CISO-recyf-ba8994ff-11-11.B-11.B.1
+    name: RRFR-11-11.B-11.B.1
     order: 1
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-11-11.B
+    - RRFR-11-11.B
     title: 11.B.1
     description: L’entité applique sans retard injustifié les correctifs de sécurité
       sur les annuaires gérant les utilisateurs ou les ressources de ses systèmes
@@ -2042,12 +2042,12 @@
 - model: conformity.requirement
   fields:
     code: 11.B.2
-    name: CISO-recyf-ba8994ff-11-11.B-11.B.2
+    name: RRFR-11-11.B-11.B.2
     order: 2
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-11-11.B
+    - RRFR-11-11.B
     title: 11.B.2
     description: 'La sécurité des systèmes d’information de l’entité repose en grande
       partie sur la sécurité du ou des annuaires gérant les utilisateurs ou les ressources
@@ -2068,12 +2068,12 @@
 - model: conformity.requirement
   fields:
     code: 11.B.3
-    name: CISO-recyf-ba8994ff-11-11.B-11.B.3
+    name: RRFR-11-11.B-11.B.3
     order: 3
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-11-11.B
+    - RRFR-11-11.B
     title: 11.B.3
     description: Les actions d’administration d’un cœur de confiance sont réalisées
       depuis des comptes d’administration dédiés à l’administration de cœurs de confiance.
@@ -2084,12 +2084,12 @@
 - model: conformity.requirement
   fields:
     code: 11.B.4
-    name: CISO-recyf-ba8994ff-11-11.B-11.B.4
+    name: RRFR-11-11.B-11.B.4
     order: 4
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-11-11.B
+    - RRFR-11-11.B
     title: 11.B.4
     description: Les actions d'administration d’un cœur de confiance sont réalisées
       depuis des ressources dédiées exclusivement à l’administration de cœurs de confiance.
@@ -2100,12 +2100,12 @@
 - model: conformity.requirement
   fields:
     code: 11.B.5
-    name: CISO-recyf-ba8994ff-11-11.B-11.B.5
+    name: RRFR-11-11.B-11.B.5
     order: 5
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-11-11.B
+    - RRFR-11-11.B
     title: 11.B.5
     description: 'Les connexions externes à un cœur de confiance, à destination des
       ressources d’administration de cœurs de confiance sont interdites par un dispositif
@@ -2119,12 +2119,12 @@
 - model: conformity.requirement
   fields:
     code: 11.B.6
-    name: CISO-recyf-ba8994ff-11-11.B-11.B.6
+    name: RRFR-11-11.B-11.B.6
     order: 6
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-11-11.B
+    - RRFR-11-11.B
     title: 11.B.6
     description: 'L’entité effectue annuellement une revue de la configuration des
       annuaires gérant les utilisateurs ou les ressources de ses systèmes d’information,
@@ -2138,12 +2138,12 @@
 - model: conformity.requirement
   fields:
     code: 11.B.7
-    name: CISO-recyf-ba8994ff-11-11.B-11.B.7
+    name: RRFR-11-11.B-11.B.7
     order: 7
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-11-11.B
+    - RRFR-11-11.B
     title: 11.B.7
     description: 'Lorsqu’elles existent, les recommandations de l’autorité nationale
       de sécurité des systèmes d’information relatives au cœur de confiance sont mises
@@ -2156,12 +2156,12 @@
 - model: conformity.requirement
   fields:
     code: '12'
-    name: CISO-recyf-ba8994ff-12
+    name: RRFR-12
     order: 12
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff
+    - RRFR
     title: 'Objectif de sécurité 12: Identification et réaction aux incidents de sécurité'
     description: ''
     level: 1
@@ -2171,12 +2171,12 @@
 - model: conformity.requirement
   fields:
     code: '12.1'
-    name: CISO-recyf-ba8994ff-12-12.1
+    name: RRFR-12-12.1
     order: 1
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-12
+    - RRFR-12
     title: '12.1'
     description: L’entité s’assure de l’élaboration, du maintien à jour et de la mise
       en œuvre d’une procédure de traitement des incidents de sécurité affectant ses
@@ -2188,12 +2188,12 @@
 - model: conformity.requirement
   fields:
     code: '12.2'
-    name: CISO-recyf-ba8994ff-12-12.2
+    name: RRFR-12-12.2
     order: 2
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-12
+    - RRFR-12
     title: '12.2'
     description: "L’entité s’assure de la mise en œuvre des outils permettant de collecter\
       \ les signalements remontés, en particulier par les sources suivantes :\n•\t\
@@ -2207,12 +2207,12 @@
 - model: conformity.requirement
   fields:
     code: '12.3'
-    name: CISO-recyf-ba8994ff-12-12.3
+    name: RRFR-12-12.3
     order: 3
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-12
+    - RRFR-12
     title: '12.3'
     description: L’entité s’assure de la définition et de la mise en œuvre des mécanismes
       permettant d’analyser et de qualifier les événements remontés et d’identifier
@@ -2224,12 +2224,12 @@
 - model: conformity.requirement
   fields:
     code: '12.4'
-    name: CISO-recyf-ba8994ff-12-12.4
+    name: RRFR-12-12.4
     order: 4
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-12
+    - RRFR-12
     title: '12.4'
     description: 'L’entité s’assure de la définition et de la mise en œuvre des mécanismes
       organisationnels et techniques permettant de réagir en cas d’incident et de
@@ -2244,12 +2244,12 @@
 - model: conformity.requirement
   fields:
     code: '12.5'
-    name: CISO-recyf-ba8994ff-12-12.5
+    name: RRFR-12-12.5
     order: 5
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-12
+    - RRFR-12
     title: '12.5'
     description: 'En complément des dispositions de l’article 17 de la loi XXX, l’entité
       s’assure, après chaque incident de sécurité, qu’une analyse des causes de l’incident
@@ -2265,12 +2265,12 @@
 - model: conformity.requirement
   fields:
     code: '12.6'
-    name: CISO-recyf-ba8994ff-12-12.6
+    name: RRFR-12-12.6
     order: 6
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-12
+    - RRFR-12
     title: '12.6'
     description: 'L’entité conserve les relevés techniques dont elles disposent (par
       exemple : rapport d’analyse, alertes remontées par les outils de protection
@@ -2285,12 +2285,12 @@
 - model: conformity.requirement
   fields:
     code: '12.7'
-    name: CISO-recyf-ba8994ff-12-12.7
+    name: RRFR-12-12.7
     order: 7
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-12
+    - RRFR-12
     title: '12.7'
     description: 'Les relevés techniques relatifs aux analyses des incidents sont
       protégés d’un incident qui les rendrait inexploitables (par exemple : le stockage
@@ -2302,12 +2302,12 @@
 - model: conformity.requirement
   fields:
     code: '13'
-    name: CISO-recyf-ba8994ff-13
+    name: RRFR-13
     order: 13
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff
+    - RRFR
     title: 'Objectif de sécurité 13: Continuité et reprise d''activité'
     description: ''
     level: 1
@@ -2317,12 +2317,12 @@
 - model: conformity.requirement
   fields:
     code: '13.1'
-    name: CISO-recyf-ba8994ff-13-13.1
+    name: RRFR-13-13.1
     order: 1
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-13
+    - RRFR-13
     title: '13.1'
     description: L’entité définit et met en œuvre des procédures de sauvegarde et
       de restauration de ses systèmes d’information et des données qu’ils manipulent.
@@ -2333,12 +2333,12 @@
 - model: conformity.requirement
   fields:
     code: '13.2'
-    name: CISO-recyf-ba8994ff-13-13.2
+    name: RRFR-13-13.2
     order: 2
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-13
+    - RRFR-13
     title: '13.2'
     description: L’entité s’assure que les processus de sauvegarde et de restauration
       sont testés au minimum une fois par an. Ces tests visent notamment à vérifier
@@ -2350,12 +2350,12 @@
 - model: conformity.requirement
   fields:
     code: '13.3'
-    name: CISO-recyf-ba8994ff-13-13.3
+    name: RRFR-13-13.3
     order: 3
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-13
+    - RRFR-13
     title: '13.3'
     description: 'Les sauvegardes sont protégées d’un incident les rendant inexploitables
       (par exemple : le stockage hors-ligne pour répondre à un incident de type rançongiciel).'
@@ -2366,12 +2366,12 @@
 - model: conformity.requirement
   fields:
     code: '13.4'
-    name: CISO-recyf-ba8994ff-13-13.4
+    name: RRFR-13-13.4
     order: 4
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-13
+    - RRFR-13
     title: '13.4'
     description: L’entité, pour chacun de ses activités et services, définit et documente
       la durée maximale d’interruption admissible (DMIA) et le point de rétablissement
@@ -2383,12 +2383,12 @@
 - model: conformity.requirement
   fields:
     code: '13.5'
-    name: CISO-recyf-ba8994ff-13-13.5
+    name: RRFR-13-13.5
     order: 5
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-13
+    - RRFR-13
     title: '13.5'
     description: Les mécanismes de sauvegarde sont dimensionnés pour répondre aux
       besoins de disponibilité associés aux différents services et aux différentes
@@ -2400,12 +2400,12 @@
 - model: conformity.requirement
   fields:
     code: '13.6'
-    name: CISO-recyf-ba8994ff-13-13.6
+    name: RRFR-13-13.6
     order: 6
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-13
+    - RRFR-13
     title: '13.6'
     description: L’entité définit et met en œuvre un plan de continuité d’activité
       (PCA) et un plan de reprise d’activité (PRA) adaptés aux scénarios de crises
@@ -2418,12 +2418,12 @@
 - model: conformity.requirement
   fields:
     code: '13.7'
-    name: CISO-recyf-ba8994ff-13-13.7
+    name: RRFR-13-13.7
     order: 7
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-13
+    - RRFR-13
     title: '13.7'
     description: "L’identification de ces mesures de continuité s’appuie notamment\
       \ :\n•\tSur la cartographie de l’écosystème ;\n•\tSur la procédure de gestion\
@@ -2437,12 +2437,12 @@
 - model: conformity.requirement
   fields:
     code: '14'
-    name: CISO-recyf-ba8994ff-14
+    name: RRFR-14
     order: 14
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff
+    - RRFR
     title: 'Objectif de sécurité 14: Réaction aux crises d''origine cyber'
     description: ''
     level: 1
@@ -2452,12 +2452,12 @@
 - model: conformity.requirement
   fields:
     code: '14.1'
-    name: CISO-recyf-ba8994ff-14-14.1
+    name: RRFR-14-14.1
     order: 1
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-14
+    - RRFR-14
     title: '14.1'
     description: 'L’entité s’assure de la définition, du maintien à jour et de la
       mise en œuvre d’une procédure de gestion de crises en cas d’incident de sécurité
@@ -2470,12 +2470,12 @@
 - model: conformity.requirement
   fields:
     code: '14.2'
-    name: CISO-recyf-ba8994ff-14-14.2
+    name: RRFR-14-14.2
     order: 2
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-14
+    - RRFR-14
     title: '14.2'
     description: L’entité s’assure du maintien à jour d’une liste imprimée des personnes
       mobilisables dans la gestion de la crise sur les sujets relatifs à la sécurité
@@ -2487,12 +2487,12 @@
 - model: conformity.requirement
   fields:
     code: '14.3'
-    name: CISO-recyf-ba8994ff-14-14.3
+    name: RRFR-14-14.3
     order: 3
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-14
+    - RRFR-14
     title: '14.3'
     description: L’entité s’assure que la liste des personnes mobilisables prévue
       au 14.2-EI/EE est accessible dans un format adapté à la nature de la crise (par
@@ -2506,12 +2506,12 @@
 - model: conformity.requirement
   fields:
     code: '14.4'
-    name: CISO-recyf-ba8994ff-14-14.4
+    name: RRFR-14-14.4
     order: 4
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-14
+    - RRFR-14
     title: '14.4'
     description: L’entité s’assure du maintien à jour d’un annuaire des parties prenantes
       externes à l’entité pertinente dans la gestion de la crise en s’appuyant sur
@@ -2523,12 +2523,12 @@
 - model: conformity.requirement
   fields:
     code: '14.5'
-    name: CISO-recyf-ba8994ff-14-14.5
+    name: RRFR-14-14.5
     order: 5
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-14
+    - RRFR-14
     title: '14.5'
     description: L’entité essentielle s’assure de la mise en œuvre de retour d’expérience
       (RETEX) permettant d’identifier les axes d’amélioration et les mesures associées
@@ -2540,12 +2540,12 @@
 - model: conformity.requirement
   fields:
     code: '14.6'
-    name: CISO-recyf-ba8994ff-14-14.6
+    name: RRFR-14-14.6
     order: 6
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-14
+    - RRFR-14
     title: '14.6'
     description: L’entité s’assure de la définition, du maintien à jour et de la mise
       en œuvre des critères permettant d’activer et de désactiver le dispositif de
@@ -2557,12 +2557,12 @@
 - model: conformity.requirement
   fields:
     code: '14.7'
-    name: CISO-recyf-ba8994ff-14-14.7
+    name: RRFR-14-14.7
     order: 7
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-14
+    - RRFR-14
     title: '14.7'
     description: L’entité s’assure de la définition, du maintien à jour et de la mise
       en œuvre des procédures et des mécanismes de gestion de la crise adaptés à la
@@ -2575,12 +2575,12 @@
 - model: conformity.requirement
   fields:
     code: '14.8'
-    name: CISO-recyf-ba8994ff-14-14.8
+    name: RRFR-14-14.8
     order: 8
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-14
+    - RRFR-14
     title: '14.8'
     description: 'L’entité s’assure de la définition et de la mise en œuvre des mesures
       pour isoler, protéger et, le cas échéant, reconstruire les systèmes d’information
@@ -2596,12 +2596,12 @@
 - model: conformity.requirement
   fields:
     code: '14.9'
-    name: CISO-recyf-ba8994ff-14-14.9
+    name: RRFR-14-14.9
     order: 9
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-14
+    - RRFR-14
     title: '14.9'
     description: L’entité s’assure de la définition d’une stratégie de communication
       adaptée aux crises d’origine cyber, incluant des scénarios de crise, le schéma
@@ -2615,12 +2615,12 @@
 - model: conformity.requirement
   fields:
     code: '14.10'
-    name: CISO-recyf-ba8994ff-14-14.10
+    name: RRFR-14-14.10
     order: 10
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-14
+    - RRFR-14
     title: '14.10'
     description: L’entité s’assure de la disponibilité de moyens de communication
       de secours, si possible, sécurisés en temps de crise lorsque les moyens de communication
@@ -2632,12 +2632,12 @@
 - model: conformity.requirement
   fields:
     code: '15'
-    name: CISO-recyf-ba8994ff-15
+    name: RRFR-15
     order: 15
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff
+    - RRFR
     title: 'Objectif de sécurité 15: Exercices, tests et entrainements'
     description: ''
     level: 1
@@ -2647,12 +2647,12 @@
 - model: conformity.requirement
   fields:
     code: '15.1'
-    name: CISO-recyf-ba8994ff-15-15.1
+    name: RRFR-15-15.1
     order: 1
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-15
+    - RRFR-15
     title: '15.1'
     description: L’entité s’assure de la sensibilisation et de la mise en œuvre d’un
       exercice sur table à une fréquence qu’elle définit pour les personnes mobilisables
@@ -2664,12 +2664,12 @@
 - model: conformity.requirement
   fields:
     code: '15.2'
-    name: CISO-recyf-ba8994ff-15-15.2
+    name: RRFR-15-15.2
     order: 2
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-15
+    - RRFR-15
     title: '15.2'
     description: "L’entité définit et met en œuvre une stratégie d’entraînement qui\
       \ comporte, au minimum, les éléments suivants :\n•\tUne liste des acteurs amenés\
@@ -2686,12 +2686,12 @@
 - model: conformity.requirement
   fields:
     code: '15.3'
-    name: CISO-recyf-ba8994ff-15-15.3
+    name: RRFR-15-15.3
     order: 3
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-15
+    - RRFR-15
     title: '15.3'
     description: "Cette stratégie d’entraînement vise à tester les dispositifs mis\
       \ en œuvre par l’entité en matière :\n•\tDe gestion des alertes relatives aux\
@@ -2704,12 +2704,12 @@
 - model: conformity.requirement
   fields:
     code: '15.4'
-    name: CISO-recyf-ba8994ff-15-15.4
+    name: RRFR-15-15.4
     order: 4
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-15
+    - RRFR-15
     title: '15.4'
     description: 'L’entité décline cette stratégie dans la définition et la mise en
       œuvre d’un programme triennal d’entraînement et d’exercice. Ce programme précise
@@ -2726,12 +2726,12 @@
 - model: conformity.requirement
   fields:
     code: '16'
-    name: CISO-recyf-ba8994ff-16
+    name: RRFR-16
     order: 16
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff
+    - RRFR
     title: 'Objectif de sécurité 16: Mise en œuvre d''une approche par les risques'
     description: ''
     level: 1
@@ -2741,12 +2741,12 @@
 - model: conformity.requirement
   fields:
     code: '16.1'
-    name: CISO-recyf-ba8994ff-16-16.1
+    name: RRFR-16-16.1
     order: 1
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-16
+    - RRFR-16
     title: '16.1'
     description: 'L’entité définit, met en œuvre et maintient à jour une gouvernance
       par les risques.
@@ -2767,12 +2767,12 @@
 - model: conformity.requirement
   fields:
     code: '16.2'
-    name: CISO-recyf-ba8994ff-16-16.2
+    name: RRFR-16-16.2
     order: 2
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-16
+    - RRFR-16
     title: '16.2'
     description: "L’entité s’assure que chaque système d’information fait l’objet\
       \ d’une analyse de risques.\nCette exigence peut être satisfaite via la réalisation\
@@ -2790,12 +2790,12 @@
 - model: conformity.requirement
   fields:
     code: '16.3'
-    name: CISO-recyf-ba8994ff-16-16.3
+    name: RRFR-16-16.3
     order: 3
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-16
+    - RRFR-16
     title: '16.3'
     description: 'L’entité valide l’analyse de risques, accepte les risques résiduels
       et met en œuvre le plan d’action pour maîtriser ces risques.
@@ -2809,12 +2809,12 @@
 - model: conformity.requirement
   fields:
     code: '16.4'
-    name: CISO-recyf-ba8994ff-16-16.4
+    name: RRFR-16-16.4
     order: 4
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-16
+    - RRFR-16
     title: '16.4'
     description: L’entité réexamine l’analyse de risques au minimum tous les trois
       ans et en tant que de besoin, notamment en cas d’incident de sécurité ou d’évolutions
@@ -2826,12 +2826,12 @@
 - model: conformity.requirement
   fields:
     code: '17'
-    name: CISO-recyf-ba8994ff-17
+    name: RRFR-17
     order: 17
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff
+    - RRFR
     title: 'Objectif de sécurité 17: Audit de la sécurité des systèmes d''information'
     description: ''
     level: 1
@@ -2841,12 +2841,12 @@
 - model: conformity.requirement
   fields:
     code: '17.1'
-    name: CISO-recyf-ba8994ff-17-17.1
+    name: RRFR-17-17.1
     order: 1
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-17
+    - RRFR-17
     title: '17.1'
     description: 'L’entité définit et met en œuvre un programme d’audit de l’ensemble
       de ses systèmes d’information et s’assure que les audits associés à ce programme
@@ -2865,12 +2865,12 @@
 - model: conformity.requirement
   fields:
     code: '17.2'
-    name: CISO-recyf-ba8994ff-17-17.2
+    name: RRFR-17-17.2
     order: 2
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-17
+    - RRFR-17
     title: '17.2'
     description: "L’audit de sécurité permet, de manière indépendante :\n•\tDe vérifier,\
       \ sur le périmètre défini, l’atteinte des objectifs fixés par la réglementation\
@@ -2884,12 +2884,12 @@
 - model: conformity.requirement
   fields:
     code: '17.3'
-    name: CISO-recyf-ba8994ff-17-17.3
+    name: RRFR-17-17.3
     order: 3
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-17
+    - RRFR-17
     title: '17.3'
     description: 'Sans préjudice d’autres obligations légales et réglementaires, l’audit
       de sécurité comprend au minimum une activité parmi les suivantes : un test d’intrusion
@@ -2905,12 +2905,12 @@
 - model: conformity.requirement
   fields:
     code: '17.4'
-    name: CISO-recyf-ba8994ff-17-17.4
+    name: RRFR-17-17.4
     order: 4
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-17
+    - RRFR-17
     title: '17.4'
     description: "Le rapport de l’audit de sécurité présente :\n•\tUne synthèse de\
       \ la conformité aux présentes mesures ou aux mesures définies par l’entité pour\
@@ -2924,12 +2924,12 @@
 - model: conformity.requirement
   fields:
     code: '17.5'
-    name: CISO-recyf-ba8994ff-17-17.5
+    name: RRFR-17-17.5
     order: 5
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-17
+    - RRFR-17
     title: '17.5'
     description: 'L’entité définit et met en œuvre un plan d’action visant à corriger
       les non-conformités et les vulnérabilités identifiées.
@@ -2943,12 +2943,12 @@
 - model: conformity.requirement
   fields:
     code: '18'
-    name: CISO-recyf-ba8994ff-18
+    name: RRFR-18
     order: 18
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff
+    - RRFR
     title: 'Objectif de sécurité 18: Sécurisation de la configuration des ressources
       des systèmes d''information'
     description: ''
@@ -2959,12 +2959,12 @@
 - model: conformity.requirement
   fields:
     code: '18.1'
-    name: CISO-recyf-ba8994ff-18-18.1
+    name: RRFR-18-18.1
     order: 1
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-18
+    - RRFR-18
     title: '18.1'
     description: 'L’entité n’installe et ne conserve sur ses systèmes d’information
       que les ressources logicielles nécessaires à la réalisation de ses activités
@@ -2979,12 +2979,12 @@
 - model: conformity.requirement
   fields:
     code: '18.2'
-    name: CISO-recyf-ba8994ff-18-18.2
+    name: RRFR-18-18.2
     order: 2
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-18
+    - RRFR-18
     title: '18.2'
     description: Lorsque des raisons techniques ou opérationnelles ne permettent pas
       de désactiver ou désinstaller une ressource logicielle, l’entité met en œuvre
@@ -2996,12 +2996,12 @@
 - model: conformity.requirement
   fields:
     code: '18.3'
-    name: CISO-recyf-ba8994ff-18-18.3
+    name: RRFR-18-18.3
     order: 3
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-18
+    - RRFR-18
     title: '18.3'
     description: L’entité configure les ressources de ses systèmes d’information de
       manière sécurisée en s’appuyant sur les recommandations de l’éditeur de la fonctionnalité,
@@ -3014,12 +3014,12 @@
 - model: conformity.requirement
   fields:
     code: '18.4'
-    name: CISO-recyf-ba8994ff-18-18.4
+    name: RRFR-18-18.4
     order: 4
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-18
+    - RRFR-18
     title: '18.4'
     description: 'L’entité effectue annuellement une revue de configuration des ressources
       de ses systèmes d’information pour vérifier l’application des mesures précédentes.
@@ -3033,12 +3033,12 @@
 - model: conformity.requirement
   fields:
     code: '19'
-    name: CISO-recyf-ba8994ff-19
+    name: RRFR-19
     order: 19
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff
+    - RRFR
     title: 'Objectif de sécurité 19: Administration des systèmes d''information depuis
       des ressources dédiées'
     description: ''
@@ -3049,12 +3049,12 @@
 - model: conformity.requirement
   fields:
     code: '19.1'
-    name: CISO-recyf-ba8994ff-19-19.1
+    name: RRFR-19-19.1
     order: 1
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-19
+    - RRFR-19
     title: '19.1'
     description: Les actions d’administration sont effectuées au moyen d’un réseau
       d’administration dédié.
@@ -3065,12 +3065,12 @@
 - model: conformity.requirement
   fields:
     code: '19.2'
-    name: CISO-recyf-ba8994ff-19-19.2
+    name: RRFR-19-19.2
     order: 2
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-19
+    - RRFR-19
     title: '19.2'
     description: Les ressources des réseaux d'administration sont gérées et configurées
       par l’entité ou par le prestataire qu'elle a mandaté pour réaliser les actions
@@ -3082,12 +3082,12 @@
 - model: conformity.requirement
   fields:
     code: '19.3'
-    name: CISO-recyf-ba8994ff-19-19.3
+    name: RRFR-19-19.3
     order: 3
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-19
+    - RRFR-19
     title: '19.3'
     description: Les ressources matérielles des réseaux d’administration sont utilisées
       exclusivement pour réaliser des actions d’administration.
@@ -3098,12 +3098,12 @@
 - model: conformity.requirement
   fields:
     code: '19.4'
-    name: CISO-recyf-ba8994ff-19-19.4
+    name: RRFR-19-19.4
     order: 4
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-19
+    - RRFR-19
     title: '19.4'
     description: Le poste physique utilisé pour effectuer des actions d'administration
       est utilisé exclusivement pour réaliser des actions d’administration.
@@ -3114,12 +3114,12 @@
 - model: conformity.requirement
   fields:
     code: '19.5'
-    name: CISO-recyf-ba8994ff-19-19.5
+    name: RRFR-19-19.5
     order: 5
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-19
+    - RRFR-19
     title: '19.5'
     description: La connexion des administrateurs à un réseau d’administration s’effectue
       au moyen d’un poste physique utilisé exclusivement pour des actions d’administration.
@@ -3130,12 +3130,12 @@
 - model: conformity.requirement
   fields:
     code: '19.6'
-    name: CISO-recyf-ba8994ff-19-19.6
+    name: RRFR-19-19.6
     order: 6
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-19
+    - RRFR-19
     title: '19.6'
     description: Lorsque des raisons techniques ou opérationnelles ne permettent pas
       de dédier le poste de travail physique de l'administrateur pour les actions
@@ -3152,12 +3152,12 @@
 - model: conformity.requirement
   fields:
     code: '19.7'
-    name: CISO-recyf-ba8994ff-19-19.7
+    name: RRFR-19-19.7
     order: 7
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-19
+    - RRFR-19
     title: '19.7'
     description: Les réseaux d'administration sont connectés aux ressources du système
       d’information à administrer au travers d'une liaison réseau physique utilisée
@@ -3170,12 +3170,12 @@
 - model: conformity.requirement
   fields:
     code: '19.8'
-    name: CISO-recyf-ba8994ff-19-19.8
+    name: RRFR-19-19.8
     order: 8
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-19
+    - RRFR-19
     title: '19.8'
     description: 'Les modalités de cloisonnement et de filtrage du réseau d’administration
       respectent les modalités de cloisonnement et de filtrage mis en œuvre entre
@@ -3189,12 +3189,12 @@
 - model: conformity.requirement
   fields:
     code: '19.9'
-    name: CISO-recyf-ba8994ff-19-19.9
+    name: RRFR-19-19.9
     order: 9
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-19
+    - RRFR-19
     title: '19.9'
     description: Lorsque des raisons techniques ou opérationnelles ne permettent pas
       d'administrer une ressource au travers d'une liaison réseau physique ou de son
@@ -3209,12 +3209,12 @@
 - model: conformity.requirement
   fields:
     code: '19.10'
-    name: CISO-recyf-ba8994ff-19-19.10
+    name: RRFR-19-19.10
     order: 10
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-19
+    - RRFR-19
     title: '19.10'
     description: 'Les communications associées à des actions d’administration sont
       protégées par des mécanismes de chiffrement et d’authentification conformes
@@ -3229,12 +3229,12 @@
 - model: conformity.requirement
   fields:
     code: '19.11'
-    name: CISO-recyf-ba8994ff-19-19.11
+    name: RRFR-19-19.11
     order: 11
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-19
+    - RRFR-19
     title: '19.11'
     description: 'Les communications associées à des actions d’administration qui
       transitent sur des réseaux non dédiés à ces communications sont cloisonnées
@@ -3248,12 +3248,12 @@
 - model: conformity.requirement
   fields:
     code: '19.12'
-    name: CISO-recyf-ba8994ff-19-19.12
+    name: RRFR-19-19.12
     order: 12
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-19
+    - RRFR-19
     title: '19.12'
     description: Lorsque des raisons techniques ou opérationnelles ne permettent pas
       de recourir à des mécanismes de chiffrement ou d’authentification de ces communications,
@@ -3267,12 +3267,12 @@
 - model: conformity.requirement
   fields:
     code: '20'
-    name: CISO-recyf-ba8994ff-20
+    name: RRFR-20
     order: 20
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff
+    - RRFR
     title: 'Objectif de sécurité 20: Supervision de la sécurité des systèmes d''information'
     description: ''
     level: 1
@@ -3282,12 +3282,12 @@
 - model: conformity.requirement
   fields:
     code: '20.1'
-    name: CISO-recyf-ba8994ff-20-20.1
+    name: RRFR-20-20.1
     order: 1
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-20
+    - RRFR-20
     title: '20.1'
     description: 'L’entité s’assure que les équipes en charge de l’activité de supervision
       de sécurité dimensionnent et opèrent le système d’information supportant l’activité
@@ -3302,12 +3302,12 @@
 - model: conformity.requirement
   fields:
     code: '20.2'
-    name: CISO-recyf-ba8994ff-20-20.2
+    name: RRFR-20-20.2
     order: 2
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-20
+    - RRFR-20
     title: '20.2'
     description: 'L’entité élabore et met en œuvre une démarche d’amélioration continue
       de son activité de supervision de sécurité, afin d’améliorer la couverture des
@@ -3325,12 +3325,12 @@
 - model: conformity.requirement
   fields:
     code: '20.3'
-    name: CISO-recyf-ba8994ff-20-20.3
+    name: RRFR-20-20.3
     order: 3
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-20
+    - RRFR-20
     title: '20.3'
     description: 'L’entité ou le prestataire qu’elle a mandaté à cet effet maîtrise
       l’architecture et la configuration du système d’information supportant l’activité
@@ -3343,12 +3343,12 @@
 - model: conformity.requirement
   fields:
     code: '20.4'
-    name: CISO-recyf-ba8994ff-20-20.4
+    name: RRFR-20-20.4
     order: 4
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-20
+    - RRFR-20
     title: '20.4'
     description: 'En lien avec la démarche d’amélioration continue, l’entité collecte
       les données de supervision et les évènements de sécurité utiles à la détection
@@ -3362,12 +3362,12 @@
 - model: conformity.requirement
   fields:
     code: '20.5'
-    name: CISO-recyf-ba8994ff-20-20.5
+    name: RRFR-20-20.5
     order: 5
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-20
+    - RRFR-20
     title: '20.5'
     description: 'L’entité s’assure que les données de supervision et les événements
       de sécurité sont conservés pour une durée d''au moins trois mois, sans préjudice
@@ -3380,12 +3380,12 @@
 - model: conformity.requirement
   fields:
     code: '20.6'
-    name: CISO-recyf-ba8994ff-20-20.6
+    name: RRFR-20-20.6
     order: 6
     framework:
     - 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
     parent:
-    - CISO-recyf-ba8994ff-20
+    - RRFR-20
     title: '20.6'
     description: 'Les données de supervision et les événements de sécurité sont protégés
       d’un incident les rendant inexploitables (par exemple : le stockage hors-ligne

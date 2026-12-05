@@ -11,14 +11,14 @@
 - model: conformity.framework
   fields:
     name: Cyber Resilience Act - Annexes (CRA)
-    version: 4
+    version: 2024
     publish_by: EU
-    type: OTHER
+    type: LAW
     language: en
 - model: conformity.requirement
   fields:
-    code: CISO-cra-regulation-annexes-dceb71cc
-    name: CISO-cra-regulation-annexes-dceb71cc
+    code: CRAA
+    name: CRAA
     order: 1
     framework:
     - Cyber Resilience Act - Annexes (CRA)
@@ -35,12 +35,12 @@
 - model: conformity.requirement
   fields:
     code: '1'
-    name: CISO-cra-regulation-annexes-dceb71cc-1
+    name: CRAA-1
     order: 1
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: ANNEX I
     description: ESSENTIAL CYBERSECURITY REQUIREMENTS
     level: 1
@@ -50,12 +50,12 @@
 - model: conformity.requirement
   fields:
     code: '1.1'
-    name: CISO-cra-regulation-annexes-dceb71cc-1-1.1
+    name: CRAA-1-1.1
     order: 1
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-1
+    - CRAA-1
     title: Part I
     description: Cybersecurity requirements relating to the properties of products
       with digital elements
@@ -66,12 +66,12 @@
 - model: conformity.requirement
   fields:
     code: 1.1.1
-    name: CISO-cra-regulation-annexes-dceb71cc-1-1.1-1.1.1
+    name: CRAA-1-1.1-1.1.1
     order: 1
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-1-1.1
+    - CRAA-1-1.1
     title: 1.1.1
     description: Products with digital elements shall be designed, developed and produced
       in such a way that they ensure an appropriate level of cybersecurity based on
@@ -83,12 +83,12 @@
 - model: conformity.requirement
   fields:
     code: 1.1.2
-    name: CISO-cra-regulation-annexes-dceb71cc-1-1.1-1.1.2
+    name: CRAA-1-1.1-1.1.2
     order: 2
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-1-1.1
+    - CRAA-1-1.1
     title: 1.1.2
     description: 'On the basis of the cybersecurity risk assessment referred to in
       Article 13(2) and where applicable, products with digital elements shall:'
@@ -99,12 +99,12 @@
 - model: conformity.requirement
   fields:
     code: 1.1.2.a
-    name: CISO-cra-regulation-annexes-dceb71cc-1-1.1-1.1.2-1.1.2.a
+    name: CRAA-1-1.1-1.1.2-1.1.2.a
     order: 1
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-1-1.1-1.1.2
+    - CRAA-1-1.1-1.1.2
     title: 1.1.2.a
     description: be made available on the market without known exploitable vulnerabilities;
     level: 4
@@ -114,12 +114,12 @@
 - model: conformity.requirement
   fields:
     code: 1.1.2.b
-    name: CISO-cra-regulation-annexes-dceb71cc-1-1.1-1.1.2-1.1.2.b
+    name: CRAA-1-1.1-1.1.2-1.1.2.b
     order: 2
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-1-1.1-1.1.2
+    - CRAA-1-1.1-1.1.2
     title: 1.1.2.b
     description: be made available on the market with a secure by default configuration,
       unless otherwise agreed between manufacturer and business user in relation to
@@ -132,12 +132,12 @@
 - model: conformity.requirement
   fields:
     code: 1.1.2.c
-    name: CISO-cra-regulation-annexes-dceb71cc-1-1.1-1.1.2-1.1.2.c
+    name: CRAA-1-1.1-1.1.2-1.1.2.c
     order: 3
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-1-1.1-1.1.2
+    - CRAA-1-1.1-1.1.2
     title: 1.1.2.c
     description: ensure that vulnerabilities can be addressed through security updates,
       including, where applicable, through automatic security updates that are installed
@@ -151,12 +151,12 @@
 - model: conformity.requirement
   fields:
     code: 1.1.2.d
-    name: CISO-cra-regulation-annexes-dceb71cc-1-1.1-1.1.2-1.1.2.d
+    name: CRAA-1-1.1-1.1.2-1.1.2.d
     order: 4
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-1-1.1-1.1.2
+    - CRAA-1-1.1-1.1.2
     title: 1.1.2.d
     description: ensure protection from unauthorised access by appropriate control
       mechanisms, including but not limited to authentication, identity or access
@@ -168,12 +168,12 @@
 - model: conformity.requirement
   fields:
     code: 1.1.2.e
-    name: CISO-cra-regulation-annexes-dceb71cc-1-1.1-1.1.2-1.1.2.e
+    name: CRAA-1-1.1-1.1.2-1.1.2.e
     order: 5
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-1-1.1-1.1.2
+    - CRAA-1-1.1-1.1.2
     title: 1.1.2.e
     description: protect the confidentiality of stored, transmitted or otherwise processed
       data, personal or other, such as by encrypting relevant data at rest or in transit
@@ -185,12 +185,12 @@
 - model: conformity.requirement
   fields:
     code: 1.1.2.f
-    name: CISO-cra-regulation-annexes-dceb71cc-1-1.1-1.1.2-1.1.2.f
+    name: CRAA-1-1.1-1.1.2-1.1.2.f
     order: 6
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-1-1.1-1.1.2
+    - CRAA-1-1.1-1.1.2
     title: 1.1.2.f
     description: protect the integrity of stored, transmitted or otherwise processed
       data, personal or other, commands, programs and configuration against any manipulation
@@ -202,12 +202,12 @@
 - model: conformity.requirement
   fields:
     code: 1.1.2.g
-    name: CISO-cra-regulation-annexes-dceb71cc-1-1.1-1.1.2-1.1.2.g
+    name: CRAA-1-1.1-1.1.2-1.1.2.g
     order: 7
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-1-1.1-1.1.2
+    - CRAA-1-1.1-1.1.2
     title: 1.1.2.g
     description: process only data, personal or other, that are adequate, relevant
       and limited to what is necessary in relation to the intended purpose of the
@@ -219,12 +219,12 @@
 - model: conformity.requirement
   fields:
     code: 1.1.2.h
-    name: CISO-cra-regulation-annexes-dceb71cc-1-1.1-1.1.2-1.1.2.h
+    name: CRAA-1-1.1-1.1.2-1.1.2.h
     order: 8
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-1-1.1-1.1.2
+    - CRAA-1-1.1-1.1.2
     title: 1.1.2.h
     description: protect the availability of essential and basic functions, also after
       an incident, including through resilience and mitigation measures against denial-of-service
@@ -236,12 +236,12 @@
 - model: conformity.requirement
   fields:
     code: 1.1.2.i
-    name: CISO-cra-regulation-annexes-dceb71cc-1-1.1-1.1.2-1.1.2.i
+    name: CRAA-1-1.1-1.1.2-1.1.2.i
     order: 9
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-1-1.1-1.1.2
+    - CRAA-1-1.1-1.1.2
     title: 1.1.2.i
     description: minimise the negative impact by the products themselves or connected
       devices on the availability of services provided by other devices or networks;
@@ -252,12 +252,12 @@
 - model: conformity.requirement
   fields:
     code: 1.1.2.j
-    name: CISO-cra-regulation-annexes-dceb71cc-1-1.1-1.1.2-1.1.2.j
+    name: CRAA-1-1.1-1.1.2-1.1.2.j
     order: 10
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-1-1.1-1.1.2
+    - CRAA-1-1.1-1.1.2
     title: 1.1.2.j
     description: be designed, developed and produced to limit attack surfaces, including
       external interfaces;
@@ -268,12 +268,12 @@
 - model: conformity.requirement
   fields:
     code: 1.1.2.k
-    name: CISO-cra-regulation-annexes-dceb71cc-1-1.1-1.1.2-1.1.2.k
+    name: CRAA-1-1.1-1.1.2-1.1.2.k
     order: 11
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-1-1.1-1.1.2
+    - CRAA-1-1.1-1.1.2
     title: 1.1.2.k
     description: be designed, developed and produced to reduce the impact of an incident
       using appropriate exploitation mitigation mechanisms and techniques;
@@ -284,12 +284,12 @@
 - model: conformity.requirement
   fields:
     code: 1.1.2.l
-    name: CISO-cra-regulation-annexes-dceb71cc-1-1.1-1.1.2-1.1.2.l
+    name: CRAA-1-1.1-1.1.2-1.1.2.l
     order: 12
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-1-1.1-1.1.2
+    - CRAA-1-1.1-1.1.2
     title: 1.1.2.l
     description: provide security related information by recording and monitoring
       relevant internal activity, including the access to or modification of data,
@@ -301,12 +301,12 @@
 - model: conformity.requirement
   fields:
     code: 1.1.2.m
-    name: CISO-cra-regulation-annexes-dceb71cc-1-1.1-1.1.2-1.1.2.m
+    name: CRAA-1-1.1-1.1.2-1.1.2.m
     order: 13
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-1-1.1-1.1.2
+    - CRAA-1-1.1-1.1.2
     title: 1.1.2.m
     description: provide the possibility for users to securely and easily remove on
       a permanent basis all data and settings and, where such data can be transferred
@@ -318,12 +318,12 @@
 - model: conformity.requirement
   fields:
     code: '1.2'
-    name: CISO-cra-regulation-annexes-dceb71cc-1-1.2
+    name: CRAA-1-1.2
     order: 2
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-1
+    - CRAA-1
     title: Part II
     description: Vulnerability handling requirements
     level: 2
@@ -333,12 +333,12 @@
 - model: conformity.requirement
   fields:
     code: 1.2.1
-    name: CISO-cra-regulation-annexes-dceb71cc-1.2.1
+    name: CRAA-1.2.1
     order: 2
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: 1.2.1
     description: identify and document vulnerabilities and components contained in
       products with digital elements, including by drawing up a software bill of materials
@@ -351,12 +351,12 @@
 - model: conformity.requirement
   fields:
     code: 1.2.2
-    name: CISO-cra-regulation-annexes-dceb71cc-1.2.2
+    name: CRAA-1.2.2
     order: 3
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: 1.2.2
     description: in relation to the risks posed to products with digital elements,
       address and remediate vulnerabilities without delay, including by providing
@@ -369,12 +369,12 @@
 - model: conformity.requirement
   fields:
     code: 1.2.3
-    name: CISO-cra-regulation-annexes-dceb71cc-1.2.3
+    name: CRAA-1.2.3
     order: 4
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: 1.2.3
     description: apply effective and regular tests and reviews of the security of
       the product with digital elements;
@@ -385,12 +385,12 @@
 - model: conformity.requirement
   fields:
     code: 1.2.4
-    name: CISO-cra-regulation-annexes-dceb71cc-1.2.4
+    name: CRAA-1.2.4
     order: 5
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: 1.2.4
     description: once a security update has been made available, share and publicly
       disclose information about fixed vulnerabilities, including a description of
@@ -408,12 +408,12 @@
 - model: conformity.requirement
   fields:
     code: 1.2.5
-    name: CISO-cra-regulation-annexes-dceb71cc-1.2.5
+    name: CRAA-1.2.5
     order: 6
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: 1.2.5
     description: put in place and enforce a policy on coordinated vulnerability disclosure;
     level: 1
@@ -423,12 +423,12 @@
 - model: conformity.requirement
   fields:
     code: 1.2.6
-    name: CISO-cra-regulation-annexes-dceb71cc-1.2.6
+    name: CRAA-1.2.6
     order: 7
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: 1.2.6
     description: take measures to facilitate the sharing of information about potential
       vulnerabilities in their product with digital elements as well as in third-party
@@ -442,12 +442,12 @@
 - model: conformity.requirement
   fields:
     code: 1.2.7
-    name: CISO-cra-regulation-annexes-dceb71cc-1.2.7
+    name: CRAA-1.2.7
     order: 8
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: 1.2.7
     description: provide for mechanisms to securely distribute updates for products
       with digital elements to ensure that vulnerabilities are fixed or mitigated
@@ -460,12 +460,12 @@
 - model: conformity.requirement
   fields:
     code: 1.2.8
-    name: CISO-cra-regulation-annexes-dceb71cc-1.2.8
+    name: CRAA-1.2.8
     order: 9
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: 1.2.8
     description: ensure that, where security updates are available to address identified
       security issues, they are disseminated without delay and, unless otherwise agreed
@@ -479,12 +479,12 @@
 - model: conformity.requirement
   fields:
     code: '2'
-    name: CISO-cra-regulation-annexes-dceb71cc-2
+    name: CRAA-2
     order: 10
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: ANNEX II
     description: INFORMATION AND INSTRUCTIONS TO THE USER
     level: 1
@@ -494,12 +494,12 @@
 - model: conformity.requirement
   fields:
     code: '2.1'
-    name: CISO-cra-regulation-annexes-dceb71cc-2.1
+    name: CRAA-2.1
     order: 11
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: '2.1'
     description: the name, registered trade name or registered trademark of the manufacturer,
       and the postal address, the email address or other digital contact as well as,
@@ -511,12 +511,12 @@
 - model: conformity.requirement
   fields:
     code: '2.2'
-    name: CISO-cra-regulation-annexes-dceb71cc-2.2
+    name: CRAA-2.2
     order: 12
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: '2.2'
     description: the single point of contact where information about vulnerabilities
       of the product with digital elements can be reported and received, and where
@@ -528,12 +528,12 @@
 - model: conformity.requirement
   fields:
     code: '2.3'
-    name: CISO-cra-regulation-annexes-dceb71cc-2.3
+    name: CRAA-2.3
     order: 13
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: '2.3'
     description: name and type and any additional information enabling the unique
       identification of the product with digital elements;
@@ -544,12 +544,12 @@
 - model: conformity.requirement
   fields:
     code: '2.4'
-    name: CISO-cra-regulation-annexes-dceb71cc-2.4
+    name: CRAA-2.4
     order: 14
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: '2.4'
     description: the intended purpose of the product with digital elements, including
       the security environment provided by the manufacturer, as well as the product’s
@@ -561,12 +561,12 @@
 - model: conformity.requirement
   fields:
     code: '2.5'
-    name: CISO-cra-regulation-annexes-dceb71cc-2.5
+    name: CRAA-2.5
     order: 15
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: '2.5'
     description: any known or foreseeable circumstance, related to the use of the
       product with digital elements in accordance with its intended purpose or under
@@ -579,12 +579,12 @@
 - model: conformity.requirement
   fields:
     code: '2.6'
-    name: CISO-cra-regulation-annexes-dceb71cc-2.6
+    name: CRAA-2.6
     order: 16
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: '2.6'
     description: where applicable, the internet address at which the EU declaration
       of conformity can be accessed;
@@ -595,12 +595,12 @@
 - model: conformity.requirement
   fields:
     code: '2.7'
-    name: CISO-cra-regulation-annexes-dceb71cc-2.7
+    name: CRAA-2.7
     order: 17
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: '2.7'
     description: the type of technical security support offered by the manufacturer
       and the end-date of the support period during which users can expect vulnerabilities
@@ -612,12 +612,12 @@
 - model: conformity.requirement
   fields:
     code: '2.8'
-    name: CISO-cra-regulation-annexes-dceb71cc-2.8
+    name: CRAA-2.8
     order: 18
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: '2.8'
     description: 'detailed instructions or an internet address referring to such detailed
       instructions and information on:'
@@ -628,12 +628,12 @@
 - model: conformity.requirement
   fields:
     code: 2.8.a
-    name: CISO-cra-regulation-annexes-dceb71cc-2.8-2.8.a
+    name: CRAA-2.8-2.8.a
     order: 1
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-2.8
+    - CRAA-2.8
     title: 2.8.a
     description: the necessary measures during initial commissioning and throughout
       the lifetime of the product with digital elements to ensure its secure use;
@@ -644,12 +644,12 @@
 - model: conformity.requirement
   fields:
     code: 2.8.b
-    name: CISO-cra-regulation-annexes-dceb71cc-2.8-2.8.b
+    name: CRAA-2.8-2.8.b
     order: 2
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-2.8
+    - CRAA-2.8
     title: 2.8.b
     description: how changes to the product with digital elements can affect the security
       of data;
@@ -660,12 +660,12 @@
 - model: conformity.requirement
   fields:
     code: 2.8.c
-    name: CISO-cra-regulation-annexes-dceb71cc-2.8-2.8.c
+    name: CRAA-2.8-2.8.c
     order: 3
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-2.8
+    - CRAA-2.8
     title: 2.8.c
     description: how security-relevant updates can be installed;
     level: 2
@@ -675,12 +675,12 @@
 - model: conformity.requirement
   fields:
     code: 2.8.d
-    name: CISO-cra-regulation-annexes-dceb71cc-2.8-2.8.d
+    name: CRAA-2.8-2.8.d
     order: 4
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-2.8
+    - CRAA-2.8
     title: 2.8.d
     description: the secure decommissioning of the product with digital elements,
       including information on how user data can be securely removed;
@@ -691,12 +691,12 @@
 - model: conformity.requirement
   fields:
     code: 2.8.e
-    name: CISO-cra-regulation-annexes-dceb71cc-2.8-2.8.e
+    name: CRAA-2.8-2.8.e
     order: 5
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-2.8
+    - CRAA-2.8
     title: 2.8.e
     description: how the default setting enabling the automatic installation of security
       updates, as required by Part I, point (2)(c), of Annex I, can be turned off;
@@ -707,12 +707,12 @@
 - model: conformity.requirement
   fields:
     code: 2.8.f
-    name: CISO-cra-regulation-annexes-dceb71cc-2.8-2.8.f
+    name: CRAA-2.8-2.8.f
     order: 6
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-2.8
+    - CRAA-2.8
     title: 2.8.f
     description: where the product with digital elements is intended for integration
       into other products with digital elements, the information necessary for the
@@ -725,12 +725,12 @@
 - model: conformity.requirement
   fields:
     code: '2.9'
-    name: CISO-cra-regulation-annexes-dceb71cc-2.9
+    name: CRAA-2.9
     order: 19
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: '2.9'
     description: If the manufacturer decides to make available the software bill of
       materials to the user, information on where the software bill of materials can
@@ -742,12 +742,12 @@
 - model: conformity.requirement
   fields:
     code: '3'
-    name: CISO-cra-regulation-annexes-dceb71cc-3
+    name: CRAA-3
     order: 20
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: ANNEX III
     description: IMPORTANT PRODUCTS WITH DIGITAL ELEMENTS
     level: 1
@@ -757,12 +757,12 @@
 - model: conformity.requirement
   fields:
     code: '3.1'
-    name: CISO-cra-regulation-annexes-dceb71cc-3-3.1
+    name: CRAA-3-3.1
     order: 1
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-3
+    - CRAA-3
     title: Class I
     description: ''
     level: 2
@@ -772,12 +772,12 @@
 - model: conformity.requirement
   fields:
     code: 3.1.1
-    name: CISO-cra-regulation-annexes-dceb71cc-3-3.1-3.1.1
+    name: CRAA-3-3.1-3.1.1
     order: 1
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-3-3.1
+    - CRAA-3-3.1
     title: 3.1.1
     description: Identity management systems and privileged access management software
       and hardware, including authentication and access control readers, including
@@ -789,12 +789,12 @@
 - model: conformity.requirement
   fields:
     code: 3.1.2
-    name: CISO-cra-regulation-annexes-dceb71cc-3-3.1-3.1.2
+    name: CRAA-3-3.1-3.1.2
     order: 2
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-3-3.1
+    - CRAA-3-3.1
     title: 3.1.2
     description: Standalone and embedded browsers
     level: 3
@@ -804,12 +804,12 @@
 - model: conformity.requirement
   fields:
     code: 3.1.3
-    name: CISO-cra-regulation-annexes-dceb71cc-3-3.1-3.1.3
+    name: CRAA-3-3.1-3.1.3
     order: 3
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-3-3.1
+    - CRAA-3-3.1
     title: 3.1.3
     description: Password managers
     level: 3
@@ -819,12 +819,12 @@
 - model: conformity.requirement
   fields:
     code: 3.1.4
-    name: CISO-cra-regulation-annexes-dceb71cc-3-3.1-3.1.4
+    name: CRAA-3-3.1-3.1.4
     order: 4
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-3-3.1
+    - CRAA-3-3.1
     title: 3.1.4
     description: Software that searches for, removes, or quarantines malicious software
     level: 3
@@ -834,12 +834,12 @@
 - model: conformity.requirement
   fields:
     code: 3.1.5
-    name: CISO-cra-regulation-annexes-dceb71cc-3-3.1-3.1.5
+    name: CRAA-3-3.1-3.1.5
     order: 5
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-3-3.1
+    - CRAA-3-3.1
     title: 3.1.5
     description: Products with digital elements with the function of virtual private
       network (VPN)
@@ -850,12 +850,12 @@
 - model: conformity.requirement
   fields:
     code: 3.1.6
-    name: CISO-cra-regulation-annexes-dceb71cc-3-3.1-3.1.6
+    name: CRAA-3-3.1-3.1.6
     order: 6
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-3-3.1
+    - CRAA-3-3.1
     title: 3.1.6
     description: Network management systems
     level: 3
@@ -865,12 +865,12 @@
 - model: conformity.requirement
   fields:
     code: 3.1.7
-    name: CISO-cra-regulation-annexes-dceb71cc-3-3.1-3.1.7
+    name: CRAA-3-3.1-3.1.7
     order: 7
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-3-3.1
+    - CRAA-3-3.1
     title: 3.1.7
     description: Security information and event management (SIEM) systems
     level: 3
@@ -880,12 +880,12 @@
 - model: conformity.requirement
   fields:
     code: 3.1.8
-    name: CISO-cra-regulation-annexes-dceb71cc-3-3.1-3.1.8
+    name: CRAA-3-3.1-3.1.8
     order: 8
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-3-3.1
+    - CRAA-3-3.1
     title: 3.1.8
     description: Boot managers
     level: 3
@@ -895,12 +895,12 @@
 - model: conformity.requirement
   fields:
     code: 3.1.9
-    name: CISO-cra-regulation-annexes-dceb71cc-3-3.1-3.1.9
+    name: CRAA-3-3.1-3.1.9
     order: 9
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-3-3.1
+    - CRAA-3-3.1
     title: 3.1.9
     description: Public key infrastructure and digital certificate issuance software
     level: 3
@@ -910,12 +910,12 @@
 - model: conformity.requirement
   fields:
     code: 3.1.10
-    name: CISO-cra-regulation-annexes-dceb71cc-3-3.1-3.1.10
+    name: CRAA-3-3.1-3.1.10
     order: 10
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-3-3.1
+    - CRAA-3-3.1
     title: 3.1.10
     description: Physical and virtual network interfaces
     level: 3
@@ -925,12 +925,12 @@
 - model: conformity.requirement
   fields:
     code: 3.1.11
-    name: CISO-cra-regulation-annexes-dceb71cc-3-3.1-3.1.11
+    name: CRAA-3-3.1-3.1.11
     order: 11
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-3-3.1
+    - CRAA-3-3.1
     title: 3.1.11
     description: Operating systems
     level: 3
@@ -940,12 +940,12 @@
 - model: conformity.requirement
   fields:
     code: 3.1.12
-    name: CISO-cra-regulation-annexes-dceb71cc-3-3.1-3.1.12
+    name: CRAA-3-3.1-3.1.12
     order: 12
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-3-3.1
+    - CRAA-3-3.1
     title: 3.1.12
     description: Routers, modems intended for the connection to the internet, and
       switches
@@ -956,12 +956,12 @@
 - model: conformity.requirement
   fields:
     code: 3.1.13
-    name: CISO-cra-regulation-annexes-dceb71cc-3-3.1-3.1.13
+    name: CRAA-3-3.1-3.1.13
     order: 13
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-3-3.1
+    - CRAA-3-3.1
     title: 3.1.13
     description: Microprocessors with security-related functionalities
     level: 3
@@ -971,12 +971,12 @@
 - model: conformity.requirement
   fields:
     code: 3.1.14
-    name: CISO-cra-regulation-annexes-dceb71cc-3-3.1-3.1.14
+    name: CRAA-3-3.1-3.1.14
     order: 14
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-3-3.1
+    - CRAA-3-3.1
     title: 3.1.14
     description: Microcontrollers with security-related functionalities
     level: 3
@@ -986,12 +986,12 @@
 - model: conformity.requirement
   fields:
     code: 3.1.15
-    name: CISO-cra-regulation-annexes-dceb71cc-3-3.1-3.1.15
+    name: CRAA-3-3.1-3.1.15
     order: 15
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-3-3.1
+    - CRAA-3-3.1
     title: 3.1.15
     description: Application specific integrated circuits (ASIC) and field-programmable
       gate arrays (FPGA) with security-related functionalities
@@ -1002,12 +1002,12 @@
 - model: conformity.requirement
   fields:
     code: 3.1.16
-    name: CISO-cra-regulation-annexes-dceb71cc-3-3.1-3.1.16
+    name: CRAA-3-3.1-3.1.16
     order: 16
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-3-3.1
+    - CRAA-3-3.1
     title: 3.1.16
     description: Smart home general purpose virtual assistants
     level: 3
@@ -1017,12 +1017,12 @@
 - model: conformity.requirement
   fields:
     code: 3.1.17
-    name: CISO-cra-regulation-annexes-dceb71cc-3-3.1-3.1.17
+    name: CRAA-3-3.1-3.1.17
     order: 17
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-3-3.1
+    - CRAA-3-3.1
     title: 3.1.17
     description: Smart home products with security functionalities, including smart
       door locks, security cameras, baby monitoring systems and alarm systems
@@ -1033,12 +1033,12 @@
 - model: conformity.requirement
   fields:
     code: 3.1.18
-    name: CISO-cra-regulation-annexes-dceb71cc-3-3.1-3.1.18
+    name: CRAA-3-3.1-3.1.18
     order: 18
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-3-3.1
+    - CRAA-3-3.1
     title: 3.1.18
     description: 'Internet connected toys covered by Directive 2009/48/EC of the European
       Parliament and of the Council that have social interactive features (e.g. speaking
@@ -1054,12 +1054,12 @@
 - model: conformity.requirement
   fields:
     code: 3.1.19
-    name: CISO-cra-regulation-annexes-dceb71cc-3-3.1-3.1.19
+    name: CRAA-3-3.1-3.1.19
     order: 19
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-3-3.1
+    - CRAA-3-3.1
     title: 3.1.19
     description: Personal wearable products to be worn or placed on a human body that
       have a health monitoring (such as tracking) purpose and to which Regulation
@@ -1072,12 +1072,12 @@
 - model: conformity.requirement
   fields:
     code: '3.2'
-    name: CISO-cra-regulation-annexes-dceb71cc-3-3.2
+    name: CRAA-3-3.2
     order: 2
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-3
+    - CRAA-3
     title: Class II
     description: ''
     level: 2
@@ -1087,12 +1087,12 @@
 - model: conformity.requirement
   fields:
     code: 3.2.1
-    name: CISO-cra-regulation-annexes-dceb71cc-3-3.2-3.2.1
+    name: CRAA-3-3.2-3.2.1
     order: 1
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-3-3.2
+    - CRAA-3-3.2
     title: 3.2.1
     description: Hypervisors and container runtime systems that support virtualised
       execution of operating systems and similar environments
@@ -1103,12 +1103,12 @@
 - model: conformity.requirement
   fields:
     code: 3.2.2
-    name: CISO-cra-regulation-annexes-dceb71cc-3-3.2-3.2.2
+    name: CRAA-3-3.2-3.2.2
     order: 2
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-3-3.2
+    - CRAA-3-3.2
     title: 3.2.2
     description: Firewalls, intrusion detection and prevention systems
     level: 3
@@ -1118,12 +1118,12 @@
 - model: conformity.requirement
   fields:
     code: 3.2.3
-    name: CISO-cra-regulation-annexes-dceb71cc-3-3.2-3.2.3
+    name: CRAA-3-3.2-3.2.3
     order: 3
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-3-3.2
+    - CRAA-3-3.2
     title: 3.2.3
     description: Tamper-resistant microprocessors
     level: 3
@@ -1133,12 +1133,12 @@
 - model: conformity.requirement
   fields:
     code: 3.2.4
-    name: CISO-cra-regulation-annexes-dceb71cc-3-3.2-3.2.4
+    name: CRAA-3-3.2-3.2.4
     order: 4
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-3-3.2
+    - CRAA-3-3.2
     title: 3.2.4
     description: Tamper-resistant microcontrollers
     level: 3
@@ -1148,12 +1148,12 @@
 - model: conformity.requirement
   fields:
     code: '4'
-    name: CISO-cra-regulation-annexes-dceb71cc-4
+    name: CRAA-4
     order: 21
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: ANNEX IV
     description: CRITICAL PRODUCTS WITH DIGITAL ELEMENTS
     level: 1
@@ -1163,12 +1163,12 @@
 - model: conformity.requirement
   fields:
     code: '4.1'
-    name: CISO-cra-regulation-annexes-dceb71cc-4-4.1
+    name: CRAA-4-4.1
     order: 1
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-4
+    - CRAA-4
     title: '4.1'
     description: Hardware Devices with Security Boxes
     level: 2
@@ -1178,12 +1178,12 @@
 - model: conformity.requirement
   fields:
     code: '4.2'
-    name: CISO-cra-regulation-annexes-dceb71cc-4-4.2
+    name: CRAA-4-4.2
     order: 2
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-4
+    - CRAA-4
     title: '4.2'
     description: 'Smart meter gateways within smart metering systems as defined in
       Article 2, point (23) of Directive (EU) 2019/944 of the European Parliament
@@ -1201,12 +1201,12 @@
 - model: conformity.requirement
   fields:
     code: '4.3'
-    name: CISO-cra-regulation-annexes-dceb71cc-4-4.3
+    name: CRAA-4-4.3
     order: 3
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-4
+    - CRAA-4
     title: '4.3'
     description: Smartcards or similar devices, including secure elements
     level: 2
@@ -1216,12 +1216,12 @@
 - model: conformity.requirement
   fields:
     code: '5'
-    name: CISO-cra-regulation-annexes-dceb71cc-5
+    name: CRAA-5
     order: 22
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: ANNEX V
     description: EU DECLARATION OF CONFORMITY
     level: 1
@@ -1231,12 +1231,12 @@
 - model: conformity.requirement
   fields:
     code: '5.1'
-    name: CISO-cra-regulation-annexes-dceb71cc-5.1
+    name: CRAA-5.1
     order: 23
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: '5.1'
     description: Name and type and any additional information enabling the unique
       identification of the product with digital elements
@@ -1247,12 +1247,12 @@
 - model: conformity.requirement
   fields:
     code: '5.2'
-    name: CISO-cra-regulation-annexes-dceb71cc-5.2
+    name: CRAA-5.2
     order: 24
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: '5.2'
     description: Name and address of the manufacturer or its authorised representative
     level: 1
@@ -1262,12 +1262,12 @@
 - model: conformity.requirement
   fields:
     code: '5.3'
-    name: CISO-cra-regulation-annexes-dceb71cc-5.3
+    name: CRAA-5.3
     order: 25
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: '5.3'
     description: A statement that the EU declaration of conformity is issued under
       the sole responsibility of the provider
@@ -1278,12 +1278,12 @@
 - model: conformity.requirement
   fields:
     code: '5.4'
-    name: CISO-cra-regulation-annexes-dceb71cc-5.4
+    name: CRAA-5.4
     order: 26
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: '5.4'
     description: Object of the declaration (identification of the product with digital
       elements allowing traceability, which may include a photograph, where appropriate)
@@ -1294,12 +1294,12 @@
 - model: conformity.requirement
   fields:
     code: '5.5'
-    name: CISO-cra-regulation-annexes-dceb71cc-5.5
+    name: CRAA-5.5
     order: 27
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: '5.5'
     description: A statement that the object of the declaration described above is
       in conformity with the relevant Union harmonisation legislation
@@ -1310,12 +1310,12 @@
 - model: conformity.requirement
   fields:
     code: '5.6'
-    name: CISO-cra-regulation-annexes-dceb71cc-5.6
+    name: CRAA-5.6
     order: 28
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: '5.6'
     description: References to any relevant harmonised standards used or any other
       common specification or cybersecurity certification in relation to which conformity
@@ -1327,12 +1327,12 @@
 - model: conformity.requirement
   fields:
     code: '5.7'
-    name: CISO-cra-regulation-annexes-dceb71cc-5.7
+    name: CRAA-5.7
     order: 29
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: '5.7'
     description: Where applicable, the name and number of the notified body, a description
       of the conformity assessment procedure performed and identification of the certificate
@@ -1344,12 +1344,12 @@
 - model: conformity.requirement
   fields:
     code: '5.8'
-    name: CISO-cra-regulation-annexes-dceb71cc-5.8
+    name: CRAA-5.8
     order: 30
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: '5.8'
     description: 'Additional information:
 
@@ -1365,12 +1365,12 @@
 - model: conformity.requirement
   fields:
     code: '6'
-    name: CISO-cra-regulation-annexes-dceb71cc-6
+    name: CRAA-6
     order: 31
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: ANNEX VI
     description: SIMPLIFIED EU DECLARATION OF CONFORMITY
     level: 1
@@ -1380,12 +1380,12 @@
 - model: conformity.requirement
   fields:
     code: '7'
-    name: CISO-cra-regulation-annexes-dceb71cc-7
+    name: CRAA-7
     order: 32
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: ANNEX VII
     description: CONTENT OF THE TECHNICAL DOCUMENTATION
     level: 1
@@ -1395,12 +1395,12 @@
 - model: conformity.requirement
   fields:
     code: '7.1'
-    name: CISO-cra-regulation-annexes-dceb71cc-7.1
+    name: CRAA-7.1
     order: 33
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: '7.1'
     description: 'a general description of the product with digital elements, including:'
     level: 1
@@ -1410,12 +1410,12 @@
 - model: conformity.requirement
   fields:
     code: 7.1.a
-    name: CISO-cra-regulation-annexes-dceb71cc-7.1-7.1.a
+    name: CRAA-7.1-7.1.a
     order: 1
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-7.1
+    - CRAA-7.1
     title: 7.1.a
     description: its intended purpose;
     level: 2
@@ -1425,12 +1425,12 @@
 - model: conformity.requirement
   fields:
     code: 7.1.b
-    name: CISO-cra-regulation-annexes-dceb71cc-7.1-7.1.b
+    name: CRAA-7.1-7.1.b
     order: 2
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-7.1
+    - CRAA-7.1
     title: 7.1.b
     description: versions of software affecting compliance with essential cybersecurity
       requirements;
@@ -1441,12 +1441,12 @@
 - model: conformity.requirement
   fields:
     code: 7.1.c
-    name: CISO-cra-regulation-annexes-dceb71cc-7.1-7.1.c
+    name: CRAA-7.1-7.1.c
     order: 3
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-7.1
+    - CRAA-7.1
     title: 7.1.c
     description: where the product with digital elements is a hardware product, photographs
       or illustrations showing external features, marking and internal layout;
@@ -1457,12 +1457,12 @@
 - model: conformity.requirement
   fields:
     code: 7.1.d
-    name: CISO-cra-regulation-annexes-dceb71cc-7.1-7.1.d
+    name: CRAA-7.1-7.1.d
     order: 4
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-7.1
+    - CRAA-7.1
     title: 7.1.d
     description: user information and instructions as set out in Annex II;
     level: 2
@@ -1472,12 +1472,12 @@
 - model: conformity.requirement
   fields:
     code: '7.2'
-    name: CISO-cra-regulation-annexes-dceb71cc-7.2
+    name: CRAA-7.2
     order: 34
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: '7.2'
     description: 'a description of the design, development and production of the product
       with digital elements and vulnerability handling processes, including:'
@@ -1488,12 +1488,12 @@
 - model: conformity.requirement
   fields:
     code: 7.2.a
-    name: CISO-cra-regulation-annexes-dceb71cc-7.2-7.2.a
+    name: CRAA-7.2-7.2.a
     order: 1
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-7.2
+    - CRAA-7.2
     title: 7.2.a
     description: necessary information on the design and development of the product
       with digital elements, including, where applicable, drawings and schemes and
@@ -1506,12 +1506,12 @@
 - model: conformity.requirement
   fields:
     code: 7.2.b
-    name: CISO-cra-regulation-annexes-dceb71cc-7.2-7.2.b
+    name: CRAA-7.2-7.2.b
     order: 2
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-7.2
+    - CRAA-7.2
     title: 7.2.b
     description: necessary information and specifications of the vulnerability handling
       processes put in place by the manufacturer, including the software bill of materials,
@@ -1525,12 +1525,12 @@
 - model: conformity.requirement
   fields:
     code: 7.2.c
-    name: CISO-cra-regulation-annexes-dceb71cc-7.2-7.2.c
+    name: CRAA-7.2-7.2.c
     order: 3
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-7.2
+    - CRAA-7.2
     title: 7.2.c
     description: necessary information and specifications of the production and monitoring
       processes of the product with digital elements and the validation of those processes;
@@ -1541,12 +1541,12 @@
 - model: conformity.requirement
   fields:
     code: '7.3'
-    name: CISO-cra-regulation-annexes-dceb71cc-7.3
+    name: CRAA-7.3
     order: 35
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: '7.3'
     description: an assessment of the cybersecurity risks against which the product
       with digital elements is designed, developed, produced, delivered and maintained
@@ -1559,12 +1559,12 @@
 - model: conformity.requirement
   fields:
     code: '7.4'
-    name: CISO-cra-regulation-annexes-dceb71cc-7.4
+    name: CRAA-7.4
     order: 36
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: '7.4'
     description: relevant information that was taken into account to determine the
       support period pursuant to Article 13(8) of the product with digital elements;
@@ -1575,12 +1575,12 @@
 - model: conformity.requirement
   fields:
     code: '7.5'
-    name: CISO-cra-regulation-annexes-dceb71cc-7.5
+    name: CRAA-7.5
     order: 37
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: '7.5'
     description: a list of the harmonised standards applied in full or in part the
       references of which have been published in the Official Journal of the European
@@ -1601,12 +1601,12 @@
 - model: conformity.requirement
   fields:
     code: '7.6'
-    name: CISO-cra-regulation-annexes-dceb71cc-7.6
+    name: CRAA-7.6
     order: 38
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: '7.6'
     description: reports of the tests carried out to verify the conformity of the
       product with digital elements and of the vulnerability handling processes with
@@ -1619,12 +1619,12 @@
 - model: conformity.requirement
   fields:
     code: '7.7'
-    name: CISO-cra-regulation-annexes-dceb71cc-7.7
+    name: CRAA-7.7
     order: 39
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: '7.7'
     description: a copy of the EU declaration of conformity;
     level: 1
@@ -1634,12 +1634,12 @@
 - model: conformity.requirement
   fields:
     code: '7.8'
-    name: CISO-cra-regulation-annexes-dceb71cc-7.8
+    name: CRAA-7.8
     order: 40
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: '7.8'
     description: where applicable, the software bill of materials, further to a reasoned
       request from a market surveillance authority provided that it is necessary in
@@ -1652,12 +1652,12 @@
 - model: conformity.requirement
   fields:
     code: '8'
-    name: CISO-cra-regulation-annexes-dceb71cc-8
+    name: CRAA-8
     order: 41
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: ANNEX VIII
     description: CONFORMITY ASSESSMENT PROCEDURES
     level: 1
@@ -1667,12 +1667,12 @@
 - model: conformity.requirement
   fields:
     code: '8.1'
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.1
+    name: CRAA-8-8.1
     order: 1
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8
+    - CRAA-8
     title: Part I
     description: Conformity assessment procedure based on internal control (based
       on module A)
@@ -1683,12 +1683,12 @@
 - model: conformity.requirement
   fields:
     code: 8.1.1
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.1-8.1.1
+    name: CRAA-8-8.1-8.1.1
     order: 1
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.1
+    - CRAA-8-8.1
     title: 8.1.1
     description: Internal control is the conformity assessment procedure whereby the
       manufacturer fulfils the obligations set out in points 2, 3 and 4 of this Part,
@@ -1703,12 +1703,12 @@
 - model: conformity.requirement
   fields:
     code: 8.1.2
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.1-8.1.2
+    name: CRAA-8-8.1-8.1.2
     order: 2
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.1
+    - CRAA-8-8.1
     title: 8.1.2
     description: The manufacturer shall draw up the technical documentation described
       in Annex VII.
@@ -1719,12 +1719,12 @@
 - model: conformity.requirement
   fields:
     code: 8.1.3
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.1-8.1.3
+    name: CRAA-8-8.1-8.1.3
     order: 3
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.1
+    - CRAA-8-8.1
     title: 8.1.3
     description: 'Design, development, production and vulnerability handling of products
       with digital elements
@@ -1741,12 +1741,12 @@
 - model: conformity.requirement
   fields:
     code: 8.1.4
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.1-8.1.4
+    name: CRAA-8-8.1-8.1.4
     order: 4
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.1
+    - CRAA-8-8.1
     title: Conformity marking and declaration of conformity
     description: ''
     level: 3
@@ -1756,12 +1756,12 @@
 - model: conformity.requirement
   fields:
     code: 8.1.4.1
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.1-8.1.4-8.1.4.1
+    name: CRAA-8-8.1-8.1.4-8.1.4.1
     order: 1
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.1-8.1.4
+    - CRAA-8-8.1-8.1.4
     title: 8.1.4.1
     description: The manufacturer shall affix the CE marking to each individual product
       with digital elements that satisfies the applicable requirements set out in
@@ -1773,12 +1773,12 @@
 - model: conformity.requirement
   fields:
     code: 8.1.4.2
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.1-8.1.4-8.1.4.2
+    name: CRAA-8-8.1-8.1.4-8.1.4.2
     order: 2
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.1-8.1.4
+    - CRAA-8-8.1-8.1.4
     title: 8.1.4.2
     description: The manufacturer shall draw up a written EU declaration of conformity
       for each product with digital elements in accordance with Article 28 and keep
@@ -1795,12 +1795,12 @@
 - model: conformity.requirement
   fields:
     code: 8.1.5
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.1-8.1.5
+    name: CRAA-8-8.1-8.1.5
     order: 5
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.1
+    - CRAA-8-8.1
     title: 8.1.5
     description: Authorised representatives
     level: 3
@@ -1810,12 +1810,12 @@
 - model: conformity.requirement
   fields:
     code: '8.2'
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.2
+    name: CRAA-8-8.2
     order: 2
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8
+    - CRAA-8
     title: Part II
     description: EU-type examination (based on module B)
     level: 2
@@ -1825,12 +1825,12 @@
 - model: conformity.requirement
   fields:
     code: 8.2.1
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.2-8.2.1
+    name: CRAA-8-8.2-8.2.1
     order: 1
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.2
+    - CRAA-8-8.2
     title: 8.2.1
     description: EU-type examination is the part of a conformity assessment procedure
       in which a notified body examines the technical design and development of a
@@ -1846,12 +1846,12 @@
 - model: conformity.requirement
   fields:
     code: 8.2.2
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.2-8.2.2
+    name: CRAA-8-8.2-8.2.2
     order: 2
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.2
+    - CRAA-8-8.2
     title: 8.2.2
     description: EU-type examination shall be carried out by assessing the adequacy
       of the technical design and development of the product with digital elements
@@ -1865,12 +1865,12 @@
 - model: conformity.requirement
   fields:
     code: 8.2.3
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.2-8.2.3
+    name: CRAA-8-8.2-8.2.3
     order: 3
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.2
+    - CRAA-8-8.2
     title: 8.2.3
     description: The manufacturer shall lodge an application for EU-type examination
       with a single notified body of its choice.
@@ -1881,12 +1881,12 @@
 - model: conformity.requirement
   fields:
     code: 8.2.4
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.2-8.2.4
+    name: CRAA-8-8.2-8.2.4
     order: 4
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.2
+    - CRAA-8-8.2
     title: 8.2.4
     description: 'The notified body shall:'
     level: 3
@@ -1896,12 +1896,12 @@
 - model: conformity.requirement
   fields:
     code: 8.2.4.1
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.2-8.2.4-8.2.4.1
+    name: CRAA-8-8.2-8.2.4-8.2.4.1
     order: 1
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.2-8.2.4
+    - CRAA-8-8.2-8.2.4
     title: 8.2.4.1
     description: examine the technical documentation and supporting evidence to assess
       the adequacy of the technical design and development of the product with digital
@@ -1915,12 +1915,12 @@
 - model: conformity.requirement
   fields:
     code: 8.2.4.2
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.2-8.2.4-8.2.4.2
+    name: CRAA-8-8.2-8.2.4-8.2.4.2
     order: 2
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.2-8.2.4
+    - CRAA-8-8.2-8.2.4
     title: 8.2.4.2
     description: verify that specimens have been developed or manufactured in conformity
       with the technical documentation, and identify the elements which have been
@@ -1935,12 +1935,12 @@
 - model: conformity.requirement
   fields:
     code: 8.2.4.3
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.2-8.2.4-8.2.4.3
+    name: CRAA-8-8.2-8.2.4-8.2.4.3
     order: 3
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.2-8.2.4
+    - CRAA-8-8.2-8.2.4
     title: 8.2.4.3
     description: carry out appropriate examinations and tests, or have them carried
       out, to check that, where the manufacturer has chosen to apply the solutions
@@ -1953,12 +1953,12 @@
 - model: conformity.requirement
   fields:
     code: 8.2.4.4
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.2-8.2.4-8.2.4.4
+    name: CRAA-8-8.2-8.2.4-8.2.4.4
     order: 4
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.2-8.2.4
+    - CRAA-8-8.2-8.2.4
     title: 8.2.4.4
     description: carry out appropriate examinations and tests, or have them carried
       out, to check that, where the solutions in the relevant harmonised standards
@@ -1972,12 +1972,12 @@
 - model: conformity.requirement
   fields:
     code: 8.2.4.5
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.2-8.2.4-8.2.4.5
+    name: CRAA-8-8.2-8.2.4-8.2.4.5
     order: 5
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.2-8.2.4
+    - CRAA-8-8.2-8.2.4
     title: 8.2.4.5
     description: agree with the manufacturer on a location where the examinations
       and tests will be carried out.
@@ -1988,12 +1988,12 @@
 - model: conformity.requirement
   fields:
     code: 8.2.5
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.2-8.2.5
+    name: CRAA-8-8.2-8.2.5
     order: 5
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.2
+    - CRAA-8-8.2
     title: 8.2.5
     description: The notified body shall draw up an evaluation report that records
       the activities undertaken in accordance with point 4 and their outcomes. Without
@@ -2007,12 +2007,12 @@
 - model: conformity.requirement
   fields:
     code: 8.2.6
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.2-8.2.6
+    name: CRAA-8-8.2-8.2.6
     order: 6
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.2
+    - CRAA-8-8.2
     title: 8.2.6
     description: Where the type and the vulnerability handling processes meet the
       essential cybersecurity requirements set out in Annex I, the notified body shall
@@ -2028,12 +2028,12 @@
 - model: conformity.requirement
   fields:
     code: 8.2.7
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.2-8.2.7
+    name: CRAA-8-8.2-8.2.7
     order: 7
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.2
+    - CRAA-8-8.2
     title: 8.2.7
     description: The notified body shall keep itself apprised of any changes in the
       generally acknowledged state of the art which indicate that the approved type
@@ -2048,12 +2048,12 @@
 - model: conformity.requirement
   fields:
     code: 8.2.8
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.2-8.2.8
+    name: CRAA-8-8.2-8.2.8
     order: 8
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.2
+    - CRAA-8-8.2
     title: 8.2.8
     description: The notified body shall carry out periodic audits to ensure that
       the vulnerability handling processes as set out in Part II of Annex I are implemented
@@ -2065,12 +2065,12 @@
 - model: conformity.requirement
   fields:
     code: 8.2.9
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.2-8.2.9
+    name: CRAA-8-8.2-8.2.9
     order: 9
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.2
+    - CRAA-8-8.2
     title: 8.2.9
     description: Each notified body shall inform its notifying authorities concerning
       the EU-type examination certificates and any additions thereto which it has
@@ -2084,12 +2084,12 @@
 - model: conformity.requirement
   fields:
     code: 8.2.10
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.2-8.2.10
+    name: CRAA-8-8.2-8.2.10
     order: 10
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.2
+    - CRAA-8-8.2
     title: 8.2.10
     description: The manufacturer shall keep a copy of the EU-type examination certificate,
       its annexes and additions together with the technical documentation at the disposal
@@ -2102,12 +2102,12 @@
 - model: conformity.requirement
   fields:
     code: 8.2.11
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.2-8.2.11
+    name: CRAA-8-8.2-8.2.11
     order: 11
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.2
+    - CRAA-8-8.2
     title: 8.2.11
     description: The manufacturer’s authorised representative may lodge the application
       referred to in point 3 and fulfil the obligations set out in points 7 and 10,
@@ -2119,12 +2119,12 @@
 - model: conformity.requirement
   fields:
     code: '8.3'
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.3
+    name: CRAA-8-8.3
     order: 3
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8
+    - CRAA-8
     title: Part III
     description: Conformity to type based on internal production control (based on
       module C)
@@ -2135,12 +2135,12 @@
 - model: conformity.requirement
   fields:
     code: 8.3.1
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.3-8.3.1
+    name: CRAA-8-8.3-8.3.1
     order: 1
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.3
+    - CRAA-8-8.3
     title: 8.3.1
     description: Conformity to type based on internal production control is the part
       of a conformity assessment procedure whereby the manufacturer fulfils the obligations
@@ -2156,12 +2156,12 @@
 - model: conformity.requirement
   fields:
     code: 8.3.2
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.3-8.3.2
+    name: CRAA-8-8.3-8.3.2
     order: 2
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.3
+    - CRAA-8-8.3
     title: Production
     description: The manufacturer shall take all measures necessary so that the production
       and its monitoring ensure conformity of the manufactured products with digital
@@ -2176,12 +2176,12 @@
 - model: conformity.requirement
   fields:
     code: 8.3.3
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.3-8.3.3
+    name: CRAA-8-8.3-8.3.3
     order: 3
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.3
+    - CRAA-8-8.3
     title: Conformity marking and declaration of conformity
     description: ''
     level: 3
@@ -2191,12 +2191,12 @@
 - model: conformity.requirement
   fields:
     code: 8.3.3.1
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.3-8.3.3-8.3.3.1
+    name: CRAA-8-8.3-8.3.3-8.3.3.1
     order: 1
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.3-8.3.3
+    - CRAA-8-8.3-8.3.3
     title: 8.3.3.1
     description: The manufacturer shall affix the CE marking to each individual product
       with digital elements that is in conformity with the type described in the EU-type
@@ -2209,12 +2209,12 @@
 - model: conformity.requirement
   fields:
     code: 8.3.3.2
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.3-8.3.3-8.3.3.2
+    name: CRAA-8-8.3-8.3.3-8.3.3.2
     order: 2
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.3-8.3.3
+    - CRAA-8-8.3-8.3.3
     title: 8.3.3.2
     description: The manufacturer shall draw up a written declaration of conformity
       for a product model and keep it at the disposal of the national authorities
@@ -2230,12 +2230,12 @@
 - model: conformity.requirement
   fields:
     code: 8.3.4
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.3-8.3.4
+    name: CRAA-8-8.3-8.3.4
     order: 4
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.3
+    - CRAA-8-8.3
     title: Authorised representative
     description: The manufacturer’s obligations set out in point 3 may be fulfilled
       by its authorised representative, on its behalf and under its responsibility,
@@ -2247,12 +2247,12 @@
 - model: conformity.requirement
   fields:
     code: '8.4'
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.4
+    name: CRAA-8-8.4
     order: 4
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8
+    - CRAA-8
     title: Part IV
     description: Conformity based on full quality assurance (based on module H)
     level: 2
@@ -2262,12 +2262,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.1
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.1
+    name: CRAA-8-8.4-8.4.1
     order: 1
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.4
+    - CRAA-8-8.4
     title: 8.4.1
     description: Conformity based on full quality assurance is the conformity assessment
       procedure whereby the manufacturer fulfils the obligations set out in points
@@ -2283,12 +2283,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.2
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.2
+    name: CRAA-8-8.4-8.4.2
     order: 2
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.4
+    - CRAA-8-8.4
     title: 8.4.2
     description: 'Design, development, production and vulnerability handling of products
       with digital elements
@@ -2305,12 +2305,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.3
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.3
+    name: CRAA-8-8.4-8.4.3
     order: 3
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.4
+    - CRAA-8-8.4
     title: Quality system
     description: ''
     level: 3
@@ -2320,12 +2320,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.3.1
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.3-8.4.3.1
+    name: CRAA-8-8.4-8.4.3-8.4.3.1
     order: 1
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.3
+    - CRAA-8-8.4-8.4.3
     title: 8.4.3.1
     description: The manufacturer shall lodge an application for assessment of its
       quality system with the notified body of its choice, for the products with digital
@@ -2337,12 +2337,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.3.2
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.3-8.4.3.2
+    name: CRAA-8-8.4-8.4.3-8.4.3.2
     order: 2
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.3
+    - CRAA-8-8.4-8.4.3
     title: 8.4.3.2
     description: The quality system shall ensure compliance of the products with digital
       elements with the essential cybersecurity requirements set out in Part I of
@@ -2355,12 +2355,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.3.3
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.3-8.4.3.3
+    name: CRAA-8-8.4-8.4.3-8.4.3.3
     order: 3
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.3
+    - CRAA-8-8.4-8.4.3
     title: 8.4.3.3
     description: The notified body shall assess the quality system to determine whether
       it satisfies the requirements referred to in point 3.2.
@@ -2371,12 +2371,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.3.4
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.3-8.4.3.4
+    name: CRAA-8-8.4-8.4.3-8.4.3.4
     order: 4
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.3
+    - CRAA-8-8.4-8.4.3
     title: 8.4.3.4
     description: The manufacturer shall undertake to fulfil the obligations arising
       out of the quality system as approved and to maintain it so that it remains
@@ -2388,12 +2388,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.3.5
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.3-8.4.3.5
+    name: CRAA-8-8.4-8.4.3-8.4.3.5
     order: 5
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.3
+    - CRAA-8-8.4-8.4.3
     title: 8.4.3.5
     description: The manufacturer shall keep the notified body that has approved the
       quality system informed of any intended change to the quality system.
@@ -2404,12 +2404,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.4
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.4
+    name: CRAA-8-8.4-8.4.4
     order: 4
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.4
+    - CRAA-8-8.4
     title: Surveillance under the responsibility of the notified body
     description: ''
     level: 3
@@ -2419,12 +2419,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.4.1
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.4-8.4.4.1
+    name: CRAA-8-8.4-8.4.4-8.4.4.1
     order: 1
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.4
+    - CRAA-8-8.4-8.4.4
     title: 8.4.4.1
     description: The purpose of surveillance is to make sure that the manufacturer
       duly fulfils the obligations arising out of the approved quality system.
@@ -2435,12 +2435,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.4.2
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.4-8.4.4.2
+    name: CRAA-8-8.4-8.4.4-8.4.4.2
     order: 2
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.4
+    - CRAA-8-8.4-8.4.4
     title: 8.4.4.2
     description: 'The manufacturer shall, for assessment purposes, allow the notified
       body access to the design, development, production, inspection, testing and
@@ -2452,12 +2452,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.4.2.1
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.4-8.4.4.2-8.4.4.2.1
+    name: CRAA-8-8.4-8.4.4-8.4.4.2-8.4.4.2.1
     order: 1
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.4-8.4.4.2
+    - CRAA-8-8.4-8.4.4-8.4.4.2
     title: 8.4.4.2.1
     description: the quality system documentation;
     level: 5
@@ -2467,12 +2467,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.4.2.2
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.4-8.4.4.2-8.4.4.2.2
+    name: CRAA-8-8.4-8.4.4-8.4.4.2-8.4.4.2.2
     order: 2
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.4-8.4.4.2
+    - CRAA-8-8.4-8.4.4-8.4.4.2
     title: 8.4.4.2.2
     description: the quality records as provided for by the design part of the quality
       system, such as results of analyses, calculations and tests;
@@ -2483,12 +2483,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.4.2.3
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.4-8.4.4.2-8.4.4.2.3
+    name: CRAA-8-8.4-8.4.4-8.4.4.2-8.4.4.2.3
     order: 3
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.4-8.4.4.2
+    - CRAA-8-8.4-8.4.4-8.4.4.2
     title: 8.4.4.2.3
     description: the quality records as provided for by the manufacturing part of
       the quality system, such as inspection reports and test data, calibration data
@@ -2500,12 +2500,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.4.3
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.4-8.4.4.3
+    name: CRAA-8-8.4-8.4.4-8.4.4.3
     order: 3
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.4
+    - CRAA-8-8.4-8.4.4
     title: 8.4.4.3
     description: The notified body shall carry out periodic audits to make sure that
       the manufacturer maintains and applies the quality system and shall provide
@@ -2517,12 +2517,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.5
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.5
+    name: CRAA-8-8.4-8.4.5
     order: 5
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.4
+    - CRAA-8-8.4
     title: Conformity marking and declaration of conformity
     description: ''
     level: 3
@@ -2532,12 +2532,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.5.1
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.5-8.4.5.1
+    name: CRAA-8-8.4-8.4.5-8.4.5.1
     order: 1
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.5
+    - CRAA-8-8.4-8.4.5
     title: 8.4.5.1
     description: The manufacturer shall affix the CE marking, and, under the responsibility
       of the notified body referred to in point 3.1, the latter’s identification number
@@ -2550,12 +2550,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.5.2
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.5-8.4.5.2
+    name: CRAA-8-8.4-8.4.5-8.4.5.2
     order: 2
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.5
+    - CRAA-8-8.4-8.4.5
     title: 8.4.5.2
     description: The manufacturer shall draw up a written declaration of conformity
       for each product model and keep it at the disposal of the national authorities
@@ -2569,12 +2569,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.6
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.6
+    name: CRAA-8-8.4-8.4.6
     order: 6
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.4
+    - CRAA-8-8.4
     title: 8.4.6
     description: 'The manufacturer shall, for a period ending at least 10 years after
       the product with digital elements has been placed on the market or for the support
@@ -2586,12 +2586,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.6.1
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.6-8.4.6.1
+    name: CRAA-8-8.4-8.4.6-8.4.6.1
     order: 1
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.6
+    - CRAA-8-8.4-8.4.6
     title: 8.4.6.1
     description: the technical documentation referred to in point 3.1;
     level: 4
@@ -2601,12 +2601,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.6.2
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.6-8.4.6.2
+    name: CRAA-8-8.4-8.4.6-8.4.6.2
     order: 2
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.6
+    - CRAA-8-8.4-8.4.6
     title: 8.4.6.2
     description: the documentation concerning the quality system referred to in point
       3.1;
@@ -2617,12 +2617,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.6.3
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.6-8.4.6.3
+    name: CRAA-8-8.4-8.4.6-8.4.6.3
     order: 3
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.6
+    - CRAA-8-8.4-8.4.6
     title: 8.4.6.3
     description: the change referred to in point 3.5, as approved;
     level: 4
@@ -2632,12 +2632,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.6.4
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.6-8.4.6.4
+    name: CRAA-8-8.4-8.4.6-8.4.6.4
     order: 4
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.6
+    - CRAA-8-8.4-8.4.6
     title: 8.4.6.4
     description: the decisions and reports of the notified body referred to in points
       3.5 and 4.3.
@@ -2648,12 +2648,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.7
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.7
+    name: CRAA-8-8.4-8.4.7
     order: 7
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.4
+    - CRAA-8-8.4
     title: 8.4.7
     description: Each notified body shall inform its notifying authorities of quality
       system approvals issued or withdrawn, and shall, periodically or upon request,
@@ -2666,12 +2666,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.8
-    name: CISO-cra-regulation-annexes-dceb71cc-8-8.4-8.4.8
+    name: CRAA-8-8.4-8.4.8
     order: 8
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc-8-8.4
+    - CRAA-8-8.4
     title: Authorised representative
     description: The manufacturer’s obligations set out in points 3.1, 3.5, 5 and
       6 may be fulfilled by its authorised representative, on its behalf and under
@@ -2684,12 +2684,12 @@
 - model: conformity.requirement
   fields:
     code: 8.2.3.1
-    name: CISO-cra-regulation-annexes-dceb71cc-8.2.3.1
+    name: CRAA-8.2.3.1
     order: 42
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: 8.2.3.1
     description: the name and address of the manufacturer and, if the application
       is lodged by the authorised representative, the name and address of that authorised
@@ -2701,12 +2701,12 @@
 - model: conformity.requirement
   fields:
     code: 8.2.3.2
-    name: CISO-cra-regulation-annexes-dceb71cc-8.2.3.2
+    name: CRAA-8.2.3.2
     order: 43
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: 8.2.3.2
     description: a written declaration that the same application has not been lodged
       with any other notified body;
@@ -2717,12 +2717,12 @@
 - model: conformity.requirement
   fields:
     code: 8.2.3.3
-    name: CISO-cra-regulation-annexes-dceb71cc-8.2.3.3
+    name: CRAA-8.2.3.3
     order: 44
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: 8.2.3.3
     description: the technical documentation, which shall make it possible to assess
       the conformity of the product with digital elements with the applicable essential
@@ -2740,12 +2740,12 @@
 - model: conformity.requirement
   fields:
     code: 8.2.3.4
-    name: CISO-cra-regulation-annexes-dceb71cc-8.2.3.4
+    name: CRAA-8.2.3.4
     order: 45
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: 8.2.3.4
     description: the supporting evidence for the adequacy of the technical design
       and development solutions and vulnerability handling processes. This supporting
@@ -2761,12 +2761,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.3.1.1
-    name: CISO-cra-regulation-annexes-dceb71cc-8.4.3.1.1
+    name: CRAA-8.4.3.1.1
     order: 46
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: 8.4.3.1.1
     description: the name and address of the manufacturer and, if the application
       is lodged by the authorised representative, the name and address of that authorised
@@ -2778,12 +2778,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.3.1.2
-    name: CISO-cra-regulation-annexes-dceb71cc-8.4.3.1.2
+    name: CRAA-8.4.3.1.2
     order: 47
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: 8.4.3.1.2
     description: the technical documentation for one model of each category of products
       with digital elements intended to be manufactured or developed. The technical
@@ -2796,12 +2796,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.3.1.3
-    name: CISO-cra-regulation-annexes-dceb71cc-8.4.3.1.3
+    name: CRAA-8.4.3.1.3
     order: 48
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: 8.4.3.1.3
     description: the documentation concerning the quality system; and
     level: 1
@@ -2811,12 +2811,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.3.1.4
-    name: CISO-cra-regulation-annexes-dceb71cc-8.4.3.1.4
+    name: CRAA-8.4.3.1.4
     order: 49
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: 8.4.3.1.4
     description: a written declaration that the same application has not been lodged
       with any other notified body.
@@ -2827,12 +2827,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.3.2.1
-    name: CISO-cra-regulation-annexes-dceb71cc-8.4.3.2.1
+    name: CRAA-8.4.3.2.1
     order: 50
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: 8.4.3.2.1
     description: the quality objectives and the organisational structure, responsibilities
       and powers of the management with regard to design, development, product quality
@@ -2844,12 +2844,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.3.2.2
-    name: CISO-cra-regulation-annexes-dceb71cc-8.4.3.2.2
+    name: CRAA-8.4.3.2.2
     order: 51
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: 8.4.3.2.2
     description: the technical design and development specifications, including standards,
       that will be applied and, where the relevant harmonised standards or technical
@@ -2863,12 +2863,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.3.2.3
-    name: CISO-cra-regulation-annexes-dceb71cc-8.4.3.2.3
+    name: CRAA-8.4.3.2.3
     order: 52
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: 8.4.3.2.3
     description: the procedural specifications, including standards, that will be
       applied and, where the relevant harmonised standards or technical specifications
@@ -2882,12 +2882,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.3.2.4
-    name: CISO-cra-regulation-annexes-dceb71cc-8.4.3.2.4
+    name: CRAA-8.4.3.2.4
     order: 53
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: 8.4.3.2.4
     description: the design and development control, as well as design and development
       verification techniques, processes and systematic actions that will be used
@@ -2900,12 +2900,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.3.2.5
-    name: CISO-cra-regulation-annexes-dceb71cc-8.4.3.2.5
+    name: CRAA-8.4.3.2.5
     order: 54
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: 8.4.3.2.5
     description: the corresponding production, quality control and quality assurance
       techniques, processes and systematic actions that will be used;
@@ -2916,12 +2916,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.3.2.6
-    name: CISO-cra-regulation-annexes-dceb71cc-8.4.3.2.6
+    name: CRAA-8.4.3.2.6
     order: 55
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: 8.4.3.2.6
     description: the examinations and tests that will be carried out before, during
       and after production, and the frequency with which they will be carried out;
@@ -2932,12 +2932,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.3.2.7
-    name: CISO-cra-regulation-annexes-dceb71cc-8.4.3.2.7
+    name: CRAA-8.4.3.2.7
     order: 56
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: 8.4.3.2.7
     description: the quality records, such as inspection reports and test data, calibration
       data and qualification reports on the personnel concerned;
@@ -2948,12 +2948,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.3.2.8
-    name: CISO-cra-regulation-annexes-dceb71cc-8.4.3.2.8
+    name: CRAA-8.4.3.2.8
     order: 57
     framework:
     - Cyber Resilience Act - Annexes (CRA)
     parent:
-    - CISO-cra-regulation-annexes-dceb71cc
+    - CRAA
     title: 8.4.3.2.8
     description: the means of monitoring the achievement of the required design and
       product quality and the effective operation of the quality system.

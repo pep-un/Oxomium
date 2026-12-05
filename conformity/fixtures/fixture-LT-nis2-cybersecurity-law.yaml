@@ -4,14 +4,14 @@
 - model: conformity.framework
   fields:
     name: Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
-    version: 1
+    version: 2
     publish_by: Lietuvos Respublikos Vyriausybė
-    type: OTHER
+    type: LAW
     language: lt
 - model: conformity.requirement
   fields:
-    code: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9
+    code: LRKS
+    name: LRKS
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
@@ -26,12 +26,12 @@
 - model: conformity.requirement
   fields:
     code: sec1
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec1
+    name: LRKS-sec1
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9
+    - LRKS
     title: 1 skyrius
     description: Bendrosios nuostatos
     level: 1
@@ -41,12 +41,12 @@
 - model: conformity.requirement
   fields:
     code: '1'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec1-1
+    name: LRKS-sec1-1
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec1
+    - LRKS-sec1
     title: Reikalavimų aprašas
     description: Kibernetinio saugumo reikalavimų apraše (toliau – Aprašas) nustatomi
       kibernetinio saugumo subjektams taikomi kibernetinio saugumo reikalavimai.
@@ -57,12 +57,12 @@
 - model: conformity.requirement
   fields:
     code: '2'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec1-2
+    name: LRKS-sec1-2
     order: 2
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec1
+    - LRKS-sec1
     title: Naudojami terminai
     description: Apraše vartojamos sąvokos apibrėžtos Lietuvos Respublikos elektroninių
       ryšių įstatyme, Lietuvos Respublikos informacinės visuomenės paslaugų įstatyme,
@@ -76,12 +76,12 @@
 - model: conformity.requirement
   fields:
     code: '3'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec1-3
+    name: LRKS-sec1-3
     order: 3
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec1
+    - LRKS-sec1
     title: Subjektas turi teisę dėstyti nuostatas viename arba atskiruose dokumentuose
     description: Kibernetinio saugumo subjektas, įgyvendindamas Aprašo reikalavimus,
       susijusius su dokumentų tvirtinimu, turi teisę pasirinkti nurodytus reikalavimus
@@ -94,12 +94,12 @@
 - model: conformity.requirement
   fields:
     code: sec2
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2
+    name: LRKS-sec2
     order: 2
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9
+    - LRKS
     title: 2 skyrius
     description: Kibernetinio saugumo reikalavimai
     level: 1
@@ -108,13 +108,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: sec2.subsec1
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec1
+    code: 1S
+    name: LRKS-sec2-1S
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2
+    - LRKS-sec2
     title: 1 skirsnis
     description: Tinklų ir informacinių sistemų saugumo politika
     level: 2
@@ -124,12 +124,12 @@
 - model: conformity.requirement
   fields:
     code: '4'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec1-4
+    name: LRKS-sec2-1S-4
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec1
+    - LRKS-sec2-1S
     title: Tinklų ir informacinių sistemų kibernetinio saugumo politika
     description: 'Kibernetinio saugumo subjekto vadovas arba jo įgaliotas asmuo turi
       patvirtinti tinklų ir informacinių sistemų kibernetinio saugumo politikos dokumentą,
@@ -156,12 +156,12 @@
 - model: conformity.requirement
   fields:
     code: '5'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec1-5
+    name: LRKS-sec2-1S-5
     order: 2
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec1
+    - LRKS-sec2-1S
     title: Tinklų ir informacinių sistemų kibernetinio saugumo politikos pateikimas
       NKSC
     description: Kibernetinio saugumo subjektai turi pateikti ir (ar) atnaujinti kibernetinio
@@ -177,12 +177,12 @@
 - model: conformity.requirement
   fields:
     code: '6'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec1-6
+    name: LRKS-sec2-1S-6
     order: 3
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec1
+    - LRKS-sec2-1S
     title: NKSC gali pareikalauti dokumentų
     description: NKSC, atlikdamas kibernetinio saugumo subjekto patikrinimą, turi
       teisę pareikalauti pateikti Aprašo 3 punkte nurodytų dokumentų kopijas į KSIS
@@ -193,13 +193,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: sec2.subsec2
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec2
+    code: 2S
+    name: LRKS-sec2-2S
     order: 2
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2
+    - LRKS-sec2
     title: 2 skirsnis
     description: Kibernetinio saugumo rizikos analizė
     level: 2
@@ -209,12 +209,12 @@
 - model: conformity.requirement
   fields:
     code: '7'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec2-7
+    name: LRKS-sec2-2S-7
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec2
+    - LRKS-sec2-2S
     title: Rizikos vertinimo ir valdymo politika
     description: 'Kibernetinio saugumo subjekto vadovas arba jo įgaliotas asmuo turi
       nustatyti kibernetinio saugumo subjekto tinklų ir informacinių sistemų rizikos
@@ -235,12 +235,12 @@
 - model: conformity.requirement
   fields:
     code: '8'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec2-8
+    name: LRKS-sec2-2S-8
     order: 2
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec2
+    - LRKS-sec2-2S
     title: Rizikos vertinimo ir valdymo procesas
     description: 'Rizikos vertinimo ir valdymo procesas turi apimti bent šiuos elementus:
 
@@ -257,12 +257,12 @@
 - model: conformity.requirement
   fields:
     code: '9'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec2-9
+    name: LRKS-sec2-2S-9
     order: 3
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec2
+    - LRKS-sec2-2S
     title: Rizikos vertinimo dažnumas
     description: Rizikos vertinimas turi būti atliekamas ne rečiau kaip kartą per
       metus, įvykus esminiams kibernetinio saugumo subjekto organizaciniams ar kitiems
@@ -274,12 +274,12 @@
 - model: conformity.requirement
   fields:
     code: '10'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec2-10
+    name: LRKS-sec2-2S-10
     order: 4
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec2
+    - LRKS-sec2-2S
     title: Rizikos vertinimo ataskaita
     description: Atlikus rizikos vertinimą, kibernetinio saugumo subjektai turi parengti
       rizikos vertinimo ataskaitą ir, jei rizikos vertinimo metu yra nustatoma šalinamų
@@ -292,12 +292,12 @@
 - model: conformity.requirement
   fields:
     code: '11'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec2-11
+    name: LRKS-sec2-2S-11
     order: 5
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec2
+    - LRKS-sec2-2S
     title: Rizikos vertinimo ataskaitos turinys
     description: Rizikos vertinimo ataskaita turi apimti bent tinklų ir informacinių
       sistemų turto identifikavimą, poveikio vertinimą, grėsmių ir spragų vertinimo
@@ -310,12 +310,12 @@
 - model: conformity.requirement
   fields:
     code: '12'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec2-12
+    name: LRKS-sec2-2S-12
     order: 6
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec2
+    - LRKS-sec2-2S
     title: Rizikos valdymo plano turinys
     description: Rizikos valdymo planas turi apimti bent priemonių nepriimtinoms rizikoms
       valdyti nustatymą ir reikalingus išteklius, už priemonių įgyvendinimą atsakingus
@@ -327,12 +327,12 @@
 - model: conformity.requirement
   fields:
     code: '13'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec2-13
+    name: LRKS-sec2-2S-13
     order: 7
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec2
+    - LRKS-sec2-2S
     title: Rizikos vertinimo ir valdymo ataskaitos
     description: 'Kibernetinio saugumo subjektas teikia rizikos vertinimo ataskaitos
       ir rizikos valdymo plano patvirtinimo duomenis, nurodydamas patvirtinimo datą
@@ -347,12 +347,12 @@
 - model: conformity.requirement
   fields:
     code: '14'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec2-14
+    name: LRKS-sec2-2S-14
     order: 8
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec2
+    - LRKS-sec2-2S
     title: Rizikos vertinimo ir valdymo ataskaitų saugojimas
     description: Kibernetinio saugumo subjekto vadovo arba jo įgalioto asmens patvirtintos
       rizikos vertinimo ataskaitos ir rizikos valdymo planai turi būti saugomi ne
@@ -364,12 +364,12 @@
 - model: conformity.requirement
   fields:
     code: '15'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec2-15
+    name: LRKS-sec2-2S-15
     order: 9
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec2
+    - LRKS-sec2-2S
     title: NKSC gali pareikalauti ataskaitų
     description: NKSC, atlikdamas kibernetinio saugumo subjekto patikrinimą, turi
       teisę pareikalauti kibernetinio saugumo subjekto pateikti rizikos vertinimo
@@ -382,13 +382,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: sec2.subsec3
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec3
+    code: 3S
+    name: LRKS-sec2-3S
     order: 3
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2
+    - LRKS-sec2
     title: 3 skirsnis
     description: Už kibernetinį saugumą atsakingų asmenų ir kibernetinio saugumo subjekto
       vadovo ar j įgalioto asmens pareigos
@@ -399,12 +399,12 @@
 - model: conformity.requirement
   fields:
     code: '16'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec3-16
+    name: LRKS-sec2-3S-16
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec3
+    - LRKS-sec2-3S
     title: Asmenų atsakingų už kibernetinį saugumą paskyrimas
     description: Kibernetinio saugumo subjekto vadovas ar jo įgaliotas asmuo turi
       paskirti už kibernetinį saugumą atsakingus asmenis, nurodytus Kibernetinio saugumo
@@ -417,12 +417,12 @@
 - model: conformity.requirement
   fields:
     code: '17'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec3-17
+    name: LRKS-sec2-3S-17
     order: 2
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec3
+    - LRKS-sec2-3S
     title: Asmenų paskyrimo informavimas NKSC
     description: Kibernetinio saugumo subjekto vadovas arba jo įgaliotas asmuo turi
       užtikrinti, kad NKSC būtų informuotas apie paskirtus už kibernetinį saugumą
@@ -435,12 +435,12 @@
 - model: conformity.requirement
   fields:
     code: '18'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec3-18
+    name: LRKS-sec2-3S-18
     order: 3
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec3
+    - LRKS-sec2-3S
     title: Asmenų paskyrimo informavimas darbuotojus
     description: Kibernetinio saugumo subjekto darbuotojai turi būti informuoti apie
       paskirtus už kibernetinį saugumą atsakingus asmenis.
@@ -451,12 +451,12 @@
 - model: conformity.requirement
   fields:
     code: '19'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec3-19
+    name: LRKS-sec2-3S-19
     order: 4
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec3
+    - LRKS-sec2-3S
     title: Paskirti asmenys negali vykdyti IT administracijos
     description: Kibernetinio saugumo vadovas ir (ar) saugos įgaliotinis negali vykdyti
       funkcijų, susijusių su tinklų ar informacinių sistemų administravimu ar kitomis
@@ -469,12 +469,12 @@
 - model: conformity.requirement
   fields:
     code: '20'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec3-20
+    name: LRKS-sec2-3S-20
     order: 5
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec3
+    - LRKS-sec2-3S
     title: Atsakingų asmenų funkcijos
     description: 'Kibernetinio saugumo vadovas ir (ar) saugos įgaliotinis, koordinuodami
       ir prižiūrėdami kibernetinio saugumo politikos dokumentuose nustatytų reikalavimų
@@ -512,12 +512,12 @@
 - model: conformity.requirement
   fields:
     code: '21'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec3-21
+    name: LRKS-sec2-3S-21
     order: 6
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec3
+    - LRKS-sec2-3S
     title: Asmenų atsakingų už sistemų priežiūrą paskyrimas
     description: Kibernetinio saugumo subjekto vadovas arba jo įgaliotas asmuo turi
       paskirti atsakingą asmenį (administratorių) tinklams ir (ar) informacinėms sistemoms
@@ -534,13 +534,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: sec2.subsec4
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4
+    code: 4S
+    name: LRKS-sec2-4S
     order: 4
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2
+    - LRKS-sec2
     title: 4 skirsnis
     description: Kibernetinių incidentų valdymas
     level: 2
@@ -550,12 +550,12 @@
 - model: conformity.requirement
   fields:
     code: '22'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-22
+    name: LRKS-sec2-4S-22
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4
+    - LRKS-sec2-4S
     title: Kibernetinių incidentų valdymo planas
     description: Kibernetinio saugumo subjekto vadovas arba jo įgaliotas asmuo turi
       patvirtinti kibernetinių incidentų valdymo planą, kuris turi atitikti Lietuvos
@@ -568,12 +568,12 @@
 - model: conformity.requirement
   fields:
     code: '23'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-23
+    name: LRKS-sec2-4S-23
     order: 2
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4
+    - LRKS-sec2-4S
     title: Incidentų valdymo suderinimas su paslaugų tiekėjais
     description: Tais atvejais, kai kibernetinio saugumo subjektui tinklų ir informacinių
       sistemų paslaugas, susijusias su kibernetinių incidentų valdymu, teikia paslaugų
@@ -586,12 +586,12 @@
 - model: conformity.requirement
   fields:
     code: '24'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-24
+    name: LRKS-sec2-4S-24
     order: 3
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4
+    - LRKS-sec2-4S
     title: Incidentų valdymo plano turinys
     description: 'Kibernetinių incidentų valdymo plane turi būti nurodyta:
 
@@ -620,12 +620,12 @@
 - model: conformity.requirement
   fields:
     code: '25'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-25
+    name: LRKS-sec2-4S-25
     order: 4
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4
+    - LRKS-sec2-4S
     title: Žurnalinių įrašų reikalavimai
     description: 'Kibernetinio saugumo subjektas turi nustatyti žurnalinių įrašų (angl.
       log) administravimo ir saugojimo, įsibrovimų aptikimo ir prevencijos reikalavimus,
@@ -647,12 +647,12 @@
 - model: conformity.requirement
   fields:
     code: '26'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26
+    name: LRKS-sec2-4S-26
     order: 5
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4
+    - LRKS-sec2-4S
     title: Techniniai reikalavimai
     description: Kibernetinio saugumo subjektams taikomi techniniai reikalavimai nurodyti
       1 lentelėje.
@@ -663,12 +663,12 @@
 - model: conformity.requirement
   fields:
     code: 26.t1
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1
+    name: LRKS-sec2-4S-26-26.t1
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26
+    - LRKS-sec2-4S-26
     title: 1 lentelė
     description: ''
     level: 4
@@ -678,12 +678,12 @@
 - model: conformity.requirement
   fields:
     code: 26.t1.1
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.1
+    name: LRKS-sec2-4S-26-26.t1-26.t1.1
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1
+    - LRKS-sec2-4S-26-26.t1
     title: Žurnalinių įrašų fiksavimas
     description: Turi būti fiksuojami bent jau šie žurnaliniai įrašai (jei tinklų
       ir informacinės sistemos dalys palaiko tokį funkcionalumą)
@@ -694,12 +694,12 @@
 - model: conformity.requirement
   fields:
     code: 26.t1.1.1
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.1-26.t1.1.1
+    name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.1
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.1
+    - LRKS-sec2-4S-26-26.t1-26.t1.1
     title: Komponentų įjungimo įrašai
     description: 'Fiksuojami žurnaliniai įrašai: tinklų ir informacinės sistemos komponentų
       (serverių, virtualių serverių, saugasienių, maršrutizatorių, komutatorių ir
@@ -711,12 +711,12 @@
 - model: conformity.requirement
   fields:
     code: 26.t1.1.2
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.1-26.t1.1.2
+    name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.2
     order: 2
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.1
+    - LRKS-sec2-4S-26-26.t1-26.t1.1
     title: Autentifikavimo įvykių įrašai
     description: 'Fiksuojami žurnaliniai įrašai: naudotojų ir administratorių autentifikavimo
       įvykiai;'
@@ -727,12 +727,12 @@
 - model: conformity.requirement
   fields:
     code: 26.t1.1.3
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.1-26.t1.1.3
+    name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.3
     order: 3
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.1
+    - LRKS-sec2-4S-26-26.t1-26.t1.1
     title: Paskyrų ir prieigų įrašai
     description: 'Fiksuojami žurnaliniai įrašai: naudotojų, administratorių paskyrų
       sukūrimas, prieigų prie tinklų ir informacinių sistemų pakeitimai;'
@@ -743,12 +743,12 @@
 - model: conformity.requirement
   fields:
     code: 26.t1.1.4
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.1-26.t1.1.4
+    name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.4
     order: 4
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.1
+    - LRKS-sec2-4S-26-26.t1-26.t1.1
     title: Administratorių veiksmų įrašai
     description: 'Fiksuojami žurnaliniai įrašai: administratorių atliekami veiksmai;'
     level: 6
@@ -758,12 +758,12 @@
 - model: conformity.requirement
   fields:
     code: 26.t1.1.5
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.1-26.t1.1.5
+    name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.5
     order: 5
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.1
+    - LRKS-sec2-4S-26-26.t1-26.t1.1
     title: Uždavynių įvykių įrašai
     description: 'Fiksuojami žurnaliniai įrašai: operacinėse sistemose sukurti ir
       atlikti sisteminiai uždavinių įvykiai (angl. Scheduled task);'
@@ -774,12 +774,12 @@
 - model: conformity.requirement
   fields:
     code: 26.t1.1.6
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.1-26.t1.1.6
+    name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.6
     order: 6
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.1
+    - LRKS-sec2-4S-26-26.t1-26.t1.1
     title: Grupinių politikų įrašai
     description: 'Fiksuojami žurnaliniai įrašai: grupinių politikų pakeitimai;'
     level: 6
@@ -789,12 +789,12 @@
 - model: conformity.requirement
   fields:
     code: 26.t1.1.7
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.1-26.t1.1.7
+    name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.7
     order: 7
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.1
+    - LRKS-sec2-4S-26-26.t1-26.t1.1
     title: Saugasienių įrašai
     description: 'Fiksuojami žurnaliniai įrašai: saugasienių taisyklių pakeitimai;'
     level: 6
@@ -804,12 +804,12 @@
 - model: conformity.requirement
   fields:
     code: 26.t1.1.8
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.1-26.t1.1.8
+    name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.8
     order: 8
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.1
+    - LRKS-sec2-4S-26-26.t1-26.t1.1
     title: Įrašų sistemos įrašai
     description: 'Fiksuojami žurnaliniai įrašai: žurnalinių įrašų rinkimo funkcijos
       įjungimas, išjungimas;'
@@ -820,12 +820,12 @@
 - model: conformity.requirement
   fields:
     code: 26.t1.1.9
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.1-26.t1.1.9
+    name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.9
     order: 9
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.1
+    - LRKS-sec2-4S-26-26.t1-26.t1.1
     title: Laiko ir datos įrašai
     description: 'Fiksuojami žurnaliniai įrašai: operacinių sistemų laiko ir datos
       pakeitimai;'
@@ -836,12 +836,12 @@
 - model: conformity.requirement
   fields:
     code: 26.t1.1.10
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.1-26.t1.1.10
+    name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.10
     order: 10
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.1
+    - LRKS-sec2-4S-26-26.t1-26.t1.1
     title: Saugumo sistemų įjungimo įrašai
     description: 'Fiksuojami žurnaliniai įrašai: saugumo sistemų (antivirusinių, įsibrovimo
       aptikimo sistemų) įjungimas ir išjungimas;'
@@ -852,12 +852,12 @@
 - model: conformity.requirement
   fields:
     code: 26.t1.1.11
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.1-26.t1.1.11
+    name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.11
     order: 11
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.1
+    - LRKS-sec2-4S-26-26.t1-26.t1.1
     title: Servisų įrašai
     description: 'Fiksuojami žurnaliniai įrašai: operacinėse sistemose vykstančių
       procesų ar servisų įvykiai;'
@@ -868,12 +868,12 @@
 - model: conformity.requirement
   fields:
     code: 26.t1.1.12
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.1-26.t1.1.12
+    name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.12
     order: 12
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.1
+    - LRKS-sec2-4S-26-26.t1-26.t1.1
     title: Tinklų ir prietaisų autentifikavimo įvykiai
     description: 'Fiksuojami žurnaliniai įrašai: tinklų ir informacinių sistemų galinių
       įrenginių autentifikavimo įvykiai;'
@@ -884,12 +884,12 @@
 - model: conformity.requirement
   fields:
     code: 26.t1.1.13
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.1-26.t1.1.13
+    name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.13
     order: 13
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.1
+    - LRKS-sec2-4S-26-26.t1-26.t1.1
     title: Įrašių preigos įrašai
     description: 'Fiksuojami žurnaliniai įrašai: žurnalinių įrašų peržiūrėjimas, trynimas,
       kūrimas ar keitimas.'
@@ -900,12 +900,12 @@
 - model: conformity.requirement
   fields:
     code: 26.t1.2
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.2
+    name: LRKS-sec2-4S-26-26.t1-26.t1.2
     order: 2
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1
+    - LRKS-sec2-4S-26-26.t1
     title: Laiko šaltiniai
     description: Tinklai ir informacinės sistemos turi turėti ne mažiau kaip 2 laiko
       šaltinius.
@@ -916,12 +916,12 @@
 - model: conformity.requirement
   fields:
     code: 26.t1.3
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.3
+    name: LRKS-sec2-4S-26-26.t1-26.t1.3
     order: 3
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1
+    - LRKS-sec2-4S-26-26.t1
     title: Žurnalinių įrašų metaduomenys
     description: 'Žurnaliniuose įrašuose turi būti fiksuojami bent jau šie duomenys
       (jei tinklų ir informacinės sistemos dalys palaiko tokį funkcionalumą):'
@@ -932,12 +932,12 @@
 - model: conformity.requirement
   fields:
     code: 26.t1.3.1
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.3-26.t1.3.1
+    name: LRKS-sec2-4S-26-26.t1-26.t1.3-26.t1.3.1
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.3
+    - LRKS-sec2-4S-26-26.t1-26.t1.3
     title: Įrašų laikas
     description: 'Fiksuojami žurnalinų įrašų: įvykio data ir tikslus laikas;'
     level: 6
@@ -947,12 +947,12 @@
 - model: conformity.requirement
   fields:
     code: 26.t1.3.2
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.3-26.t1.3.2
+    name: LRKS-sec2-4S-26-26.t1-26.t1.3-26.t1.3.2
     order: 2
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.3
+    - LRKS-sec2-4S-26-26.t1-26.t1.3
     title: Įrašų rūšis
     description: 'Fiksuojami žurnalinų įrašų: įvykio rūšis (informacija, klaida, saugumo
       pranešimas, sisteminis pranešimas, perspėjimas (angl. warning));'
@@ -963,12 +963,12 @@
 - model: conformity.requirement
   fields:
     code: 26.t1.3.3
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.3-26.t1.3.3
+    name: LRKS-sec2-4S-26-26.t1-26.t1.3-26.t1.3.3
     order: 3
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.3
+    - LRKS-sec2-4S-26-26.t1-26.t1.3
     title: Identifikavimo duomenys
     description: 'Fiksuojami žurnalinų įrašų: naudotojo / administratoriaus ir (arba)
       tinklų ir informacinės sistemos įrenginio, susijusio su įvykiu, identifikavimo
@@ -980,12 +980,12 @@
 - model: conformity.requirement
   fields:
     code: 26.t1.3.4
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.3-26.t1.3.4
+    name: LRKS-sec2-4S-26-26.t1-26.t1.3-26.t1.3.4
     order: 4
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.3
+    - LRKS-sec2-4S-26-26.t1-26.t1.3
     title: Įvykio aprašymas
     description: 'Fiksuojami žurnalinų įrašų: įvykio aprašymas.'
     level: 6
@@ -995,12 +995,12 @@
 - model: conformity.requirement
   fields:
     code: 26.t1.4
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.4
+    name: LRKS-sec2-4S-26-26.t1-26.t1.4
     order: 4
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1
+    - LRKS-sec2-4S-26-26.t1
     title: Duomenų srautų įrašai
     description: Priemonės, naudojamos vidinės tinklų ir informacinės sistemos sąsajoje
       su viešųjų elektroninių ryšių tinklu, turi būti nustatytos taip, kad žurnaliniuose
@@ -1013,12 +1013,12 @@
 - model: conformity.requirement
   fields:
     code: 26.t1.5
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.5
+    name: LRKS-sec2-4S-26-26.t1-26.t1.5
     order: 5
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1
+    - LRKS-sec2-4S-26-26.t1
     title: Įrašų saugojimo įranga
     description: Tinklų ir informacinės sistemos fiksuojami žurnaliniai įrašai turi
       būti saugomi specializuotoje tam pritaikytoje techninėje ar programinėje įrangoje.
@@ -1029,12 +1029,12 @@
 - model: conformity.requirement
   fields:
     code: 26.t1.6
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.6
+    name: LRKS-sec2-4S-26-26.t1-26.t1.6
     order: 6
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1
+    - LRKS-sec2-4S-26-26.t1
     title: Audito sutrikimo pranešimai
     description: Dėl įvairių trikdžių nustojus fiksuoti auditui skirtus duomenis,
       apie tai nedelsiant (automatiniu pranešimu angl. alert), bet ne vėliau kaip
@@ -1047,12 +1047,12 @@
 - model: conformity.requirement
   fields:
     code: 26.t1.7
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.7
+    name: LRKS-sec2-4S-26-26.t1-26.t1.7
     order: 7
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1
+    - LRKS-sec2-4S-26-26.t1
     title: Įrašų saugojimo trukmė
     description: Žurnaliniai įrašai turi būti saugomi ne trumpiau kaip 90 kalendorinių
       dienų.
@@ -1063,12 +1063,12 @@
 - model: conformity.requirement
   fields:
     code: 26.t1.8
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.8
+    name: LRKS-sec2-4S-26-26.t1-26.t1.8
     order: 8
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1
+    - LRKS-sec2-4S-26-26.t1
     title: Įrašų trinimas
     description: Draudžiama žurnalinius įrašus trinti, keisti, kol nesibaigęs žurnalinių
       įrašų saugojimo terminas.
@@ -1079,12 +1079,12 @@
 - model: conformity.requirement
   fields:
     code: 26.t1.9
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.9
+    name: LRKS-sec2-4S-26-26.t1-26.t1.9
     order: 9
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1
+    - LRKS-sec2-4S-26-26.t1
     title: Įrašų kopijos
     description: Žurnalinių įrašų kopijos turi būti apsaugotos nuo pažeidimo, praradimo,
       nesankcionuoto pakeitimo ar sunaikinimo.
@@ -1095,12 +1095,12 @@
 - model: conformity.requirement
   fields:
     code: 26.t1.10
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.10
+    name: LRKS-sec2-4S-26-26.t1-26.t1.10
     order: 10
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1
+    - LRKS-sec2-4S-26-26.t1
     title: Įrašų naudojimo kontrolė
     description: Naudojimasis žurnaliniais įrašais turi būti kontroliuojamas ir fiksuojamas,
       žurnaliniai įrašai turi būti pasiekiami tik kibernetinio saugumo subjekto įgaliotiems
@@ -1112,12 +1112,12 @@
 - model: conformity.requirement
   fields:
     code: 26.t1.11
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.11
+    name: LRKS-sec2-4S-26-26.t1-26.t1.11
     order: 11
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1
+    - LRKS-sec2-4S-26-26.t1
     title: Įrašų analizė
     description: Žurnalinių įrašų duomenys turi būti analizuojami įgalioto asmens
       ne rečiau kaip kartą per mėnesį ir apie analizės rezultatų nuokrypius informuojamas
@@ -1129,12 +1129,12 @@
 - model: conformity.requirement
   fields:
     code: 26.t1.12
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.12
+    name: LRKS-sec2-4S-26-26.t1-26.t1.12
     order: 12
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1
+    - LRKS-sec2-4S-26-26.t1
     title: Įsybrovimo aptikimo sistemos
     description: Turi būti įdiegtos ir veikti įsibrovimo aptikimo sistemos, kurios
       stebėtų į tinklų ir informacinę sistemą įeinantį ir iš jos išeinantį duomenų
@@ -1146,12 +1146,12 @@
 - model: conformity.requirement
   fields:
     code: 26.t1.13
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.13
+    name: LRKS-sec2-4S-26-26.t1-26.t1.13
     order: 13
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1
+    - LRKS-sec2-4S-26-26.t1
     title: Neįprasta veikla
     description: Neįprasta veikla turi būti užfiksuojama žurnaliniuose įrašuose ir,
       jei įmanoma, automatizuotomis priemonėmis sukuriamas automatinis pranešimas,
@@ -1163,12 +1163,12 @@
 - model: conformity.requirement
   fields:
     code: 26.t1.14
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.14
+    name: LRKS-sec2-4S-26-26.t1-26.t1.14
     order: 14
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1
+    - LRKS-sec2-4S-26-26.t1
     title: Tinklų atskyrimas
     description: Kibernetinio saugumo subjekto vidinės tinklų ir informacinės sistemos
       turi būti atskirtos nuo viešųjų ryšių tinklų naudojant saugasienę.
@@ -1179,12 +1179,12 @@
 - model: conformity.requirement
   fields:
     code: 26.t1.15
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1-26.t1.15
+    name: LRKS-sec2-4S-26-26.t1-26.t1.15
     order: 15
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec4-26-26.t1
+    - LRKS-sec2-4S-26-26.t1
     title: Saugasienių peržiūra
     description: Saugasienės saugumo taisyklės turi būti nuolat peržiūrimos ir prireikus
       atnaujinamos. Būtina atlikti detalią taisyklių analizę ne rečiau kaip kartą
@@ -1195,13 +1195,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: sec2.subsec5
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec5
+    code: 5S
+    name: LRKS-sec2-5S
     order: 5
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2
+    - LRKS-sec2
     title: 5 skirsnis
     description: Veiklos tęstinumas
     level: 2
@@ -1211,12 +1211,12 @@
 - model: conformity.requirement
   fields:
     code: '27'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec5-27
+    name: LRKS-sec2-5S-27
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec5
+    - LRKS-sec2-5S
     title: Veiklos tęstinumo planas
     description: 'Kibernetinio saugumo subjekto vadovas arba jo įgaliotas asmuo turi
       patvirtinti tinklų ir informacinių sistemų veiklos tęstinumo valdymo planą,
@@ -1260,12 +1260,12 @@
 - model: conformity.requirement
   fields:
     code: '28'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec5-28
+    name: LRKS-sec2-5S-28
     order: 2
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec5
+    - LRKS-sec2-5S
     title: Atsarginių kopijų reikalavimai
     description: Kibernetinio saugumo subjektas turi nustatyti atsarginių duomenų
       kopijų kūrimo, saugojimo ir duomenų atkūrimo iš jų reikalavimus, apibrėžti atsarginio
@@ -1279,12 +1279,12 @@
 - model: conformity.requirement
   fields:
     code: '29'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec5-29
+    name: LRKS-sec2-5S-29
     order: 3
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec5
+    - LRKS-sec2-5S
     title: Veiklos tęstinumo plano išbandymo ataskaitos pateikimas
     description: Kibernetinio saugumo subjektas teikia tinklų ir informacinių sistemų
       veiklos tęstinumo valdymo plano išbandymo ataskaitos patvirtinimo duomenis,
@@ -1297,12 +1297,12 @@
 - model: conformity.requirement
   fields:
     code: '30'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec5-30
+    name: LRKS-sec2-5S-30
     order: 4
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec5
+    - LRKS-sec2-5S
     title: NKSC gali pareikalauti ataskaitų
     description: NKSC, atlikdamas kibernetinio saugumo subjekto patikrinimą, turi
       teisę pareikalauti kibernetinio saugumo subjekto pateikti veiklos tęstinumo
@@ -1316,12 +1316,12 @@
 - model: conformity.requirement
   fields:
     code: '31'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec5-31
+    name: LRKS-sec2-5S-31
     order: 5
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec5
+    - LRKS-sec2-5S
     title: Techniniai reikalavimai
     description: Kibernetinio saugumo subjektams taikomi techniniai reikalavimai nurodyti
       2 lentelėje.
@@ -1332,12 +1332,12 @@
 - model: conformity.requirement
   fields:
     code: 31.t2
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec5-31-31.t2
+    name: LRKS-sec2-5S-31-31.t2
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec5-31
+    - LRKS-sec2-5S-31
     title: 2 lentelė
     description: ''
     level: 4
@@ -1347,12 +1347,12 @@
 - model: conformity.requirement
   fields:
     code: 31.t2.16
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec5-31-31.t2-31.t2.16
+    name: LRKS-sec2-5S-31-31.t2-31.t2.16
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec5-31-31.t2
+    - LRKS-sec2-5S-31-31.t2
     title: Sistemų prieinamumas
     description: Turi būti užtikrintas kibernetinio saugumo subjekto įvertintų kaip
       kritinių veiklos tęstinumui būtinų tinklų ir informacinių sistemų prieinamumas
@@ -1363,12 +1363,12 @@
 - model: conformity.requirement
   fields:
     code: 31.t2.16.1
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec5-31-31.t2-31.t2.16-31.t2.16.1
+    name: LRKS-sec2-5S-31-31.t2-31.t2.16-31.t2.16.1
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec5-31-31.t2-31.t2.16
+    - LRKS-sec2-5S-31-31.t2-31.t2.16
     title: 'Sistemų prieinamumas: 96 proc'
     description: 'Kritinių veiklos tęstinumui būtinų tinklų ir informacinių sistemų
       prieinamumas: ne mažiau kaip 96 proc. laiko;'
@@ -1379,12 +1379,12 @@
 - model: conformity.requirement
   fields:
     code: 31.t2.16.2
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec5-31-31.t2-31.t2.16-31.t2.16.2
+    name: LRKS-sec2-5S-31-31.t2-31.t2.16-31.t2.16.2
     order: 2
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec5-31-31.t2-31.t2.16
+    - LRKS-sec2-5S-31-31.t2-31.t2.16
     title: 'Sistemų prieinamumas: 99 proc'
     description: 'Kritinių veiklos tęstinumui būtinų tinklų ir informacinių sistemų
       prieinamumas: ne mažiau kaip 99 proc. laiko.'
@@ -1395,12 +1395,12 @@
 - model: conformity.requirement
   fields:
     code: 31.t2.17
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec5-31-31.t2-31.t2.17
+    name: LRKS-sec2-5S-31-31.t2-31.t2.17
     order: 2
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec5-31-31.t2
+    - LRKS-sec2-5S-31-31.t2
     title: Atsarginių kopijų vieta
     description: Kibernetinio saugumo subjekto nustatyta tvarka ir nustatytu reguliarumu
       turi būti daromos atsarginės duomenų kopijos (toliau – kopijos) ir turi būti
@@ -1412,12 +1412,12 @@
 - model: conformity.requirement
   fields:
     code: 31.t2.18
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec5-31-31.t2-31.t2.18
+    name: LRKS-sec2-5S-31-31.t2-31.t2.18
     order: 3
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec5-31-31.t2
+    - LRKS-sec2-5S-31-31.t2
     title: Atsarginių kopijų testavimas
     description: Kopijos turi būti reguliariai testuojamos įgalioto asmens arba turi
       būti naudojama speciali programinė įranga, kuri automatiškai patikrina, ar iš
@@ -1429,12 +1429,12 @@
 - model: conformity.requirement
   fields:
     code: 31.t2.19
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec5-31-31.t2-31.t2.19
+    name: LRKS-sec2-5S-31-31.t2-31.t2.19
     order: 4
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec5-31-31.t2
+    - LRKS-sec2-5S-31-31.t2
     title: Atsarginės patalpos
     description: Turi būti numatytos atsarginės patalpos, į kurias galima būtų laikinai
       perkelti tinklų ir informacinių sistemų įrangą, nesant galimybių tęsti veiklos
@@ -1447,12 +1447,12 @@
 - model: conformity.requirement
   fields:
     code: 31.t2.20
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec5-31-31.t2-31.t2.20
+    name: LRKS-sec2-5S-31-31.t2-31.t2.20
     order: 5
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec5-31-31.t2
+    - LRKS-sec2-5S-31-31.t2
     title: Įrangos dubliavimas
     description: Svarbiausia tinklų ir informacinių sistemų įranga, duomenų perdavimo
       tinklo mazgai ir ryšio linijos turi būti dubliuoti ir jų techninė būklė nuolat
@@ -1463,13 +1463,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: sec2.subsec6
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec6
+    code: 6S
+    name: LRKS-sec2-6S
     order: 6
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2
+    - LRKS-sec2
     title: 6 skirsnis
     description: Tiekimo grandinės saugumas
     level: 2
@@ -1479,12 +1479,12 @@
 - model: conformity.requirement
   fields:
     code: '32'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec6-32
+    name: LRKS-sec2-6S-32
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec6
+    - LRKS-sec2-6S
     title: Tiekimo grandinės saugumo valdymo planas
     description: Kibernetinio saugumo subjekto vadovas arba jo įgaliotas asmuo turi
       nustatyti tiekimo grandinės saugumo valdymo tvarką, taikomą paslaugų, darbų
@@ -1499,12 +1499,12 @@
 - model: conformity.requirement
   fields:
     code: '33'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec6-33
+    name: LRKS-sec2-6S-33
     order: 2
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec6
+    - LRKS-sec2-6S
     title: Tiekėjų atrankos kriterijai
     description: 'Kibernetinio saugumo subjektas, nustatydamas tiekimo grandinės saugumo
       valdymo tvarką, turi numatyti tinklų ir informacinių sistemų tiekėjų atrankos
@@ -1522,12 +1522,12 @@
 - model: conformity.requirement
   fields:
     code: '34'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec6-34
+    name: LRKS-sec2-6S-34
     order: 3
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec6
+    - LRKS-sec2-6S
     title: Sutarčių su tiekėjais reikalavimai
     description: 'Kibernetinio saugumo subjektas sutartyse su tiekėjais (įskaitant
       subtiekėjus), kiek tai susiję su teikiamomis paslaugomis, turi numatyti:
@@ -1568,12 +1568,12 @@
 - model: conformity.requirement
   fields:
     code: '35'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec6-35
+    name: LRKS-sec2-6S-35
     order: 4
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec6
+    - LRKS-sec2-6S
     title: Tiekėjų rizikos vertinimo reikalavimai
     description: Kibernetinio saugumo subjektas, tvirtindamas tiekimo grandinės saugumo
       valdymo tvarką, turi numatyti tinklų ir informacinių sistemų paslaugų teikėjų
@@ -1585,12 +1585,12 @@
 - model: conformity.requirement
   fields:
     code: '36'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec6-36
+    name: LRKS-sec2-6S-36
     order: 5
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec6
+    - LRKS-sec2-6S
     title: Esminio subjekto interneto paslaugų sutartis
     description: 'Esminis kibernetinio saugumo subjektas su interneto paslaugos, jei
       duomenų perdavimo paslauga yra esminė paslaugai teikti, teikėju turi būti sudaręs
@@ -1615,12 +1615,12 @@
 - model: conformity.requirement
   fields:
     code: '37'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec6-37
+    name: LRKS-sec2-6S-37
     order: 6
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec6
+    - LRKS-sec2-6S
     title: Svarbaus subjekto interneto paslaugų sutartis
     description: 'Svarbus kibernetinio saugumo subjektas su interneto paslaugos, jei
       duomenų perdavimo paslauga yra esminė paslaugai teikti, teikėju turi būti sudaręs
@@ -1640,12 +1640,12 @@
 - model: conformity.requirement
   fields:
     code: '38'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec6-38
+    name: LRKS-sec2-6S-38
     order: 7
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec6
+    - LRKS-sec2-6S
     title: Sutartyje nurodytų reikalavimų kontrolė
     description: Kibernetinio saugumo subjektas turi vykdyti sutartyje su tiekėju
       nurodytų kibernetinio saugumo reikalavimų įgyvendinimo kontrolę.
@@ -1656,12 +1656,12 @@
 - model: conformity.requirement
   fields:
     code: '39'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec6-39
+    name: LRKS-sec2-6S-39
     order: 8
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec6
+    - LRKS-sec2-6S
     title: Tiekėjų sąrašas
     description: Kibernetinio saugumo subjektas turi būti sudaręs tiekėjų sąrašą,
       jį tvarkyti ir pasikeitus sutartims peržiūrėti ir atnaujinti numatytu periodiškumu
@@ -1672,13 +1672,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: sec2.subsec7
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7
+    code: 7S
+    name: LRKS-sec2-7S
     order: 7
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2
+    - LRKS-sec2
     title: 7 skirsnis
     description: Tinklų ir informacinių sistemų įsigijimas, plėtojimas ir priežiūros
       saugumas, įskaitant spragų valdymą ir atskleidimą
@@ -1689,12 +1689,12 @@
 - model: conformity.requirement
   fields:
     code: '40'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-40
+    name: LRKS-sec2-7S-40
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7
+    - LRKS-sec2-7S
     title: Įsigijimo, plėtojimo ir priežiūros saugumo užtikrinimo tvarka
     description: 'Kibernetinio saugumo subjekto vadovas arba jo įgaliotas asmuo turi
       nustatyti tinklų ir informacinių sistemų įsigijimo, plėtojimo ir priežiūros
@@ -1724,12 +1724,12 @@
 - model: conformity.requirement
   fields:
     code: '41'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-41
+    name: LRKS-sec2-7S-41
     order: 2
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7
+    - LRKS-sec2-7S
     title: Įrangos diegimas
     description: Programinę įrangą diegia tik kibernetinio saugumo subjekto įgalioti
       asmenys. Sistemų naudotojai negali būti įgaliojami diegti programinę įrangą
@@ -1741,12 +1741,12 @@
 - model: conformity.requirement
   fields:
     code: '42'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-42
+    name: LRKS-sec2-7S-42
     order: 3
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7
+    - LRKS-sec2-7S
     title: Pokyčių valdymo tvarka
     description: Kibernetinio saugumo subjektas turi nustatyti tinklų ir informacinių
       sistemų pokyčių (toliau – pokyčiai) valdymo tvarką, apimančią planavimą, pokyčių
@@ -1759,12 +1759,12 @@
 - model: conformity.requirement
   fields:
     code: '43'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-43
+    name: LRKS-sec2-7S-43
     order: 4
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7
+    - LRKS-sec2-7S
     title: Pokyčių patvirtinimas
     description: Visi pokyčiai, galintys sutrikdyti ar sustabdyti kibernetinio saugumo
       subjekto veiklą, turi būti suderinti su kibernetinio saugumo subjekto vadovu
@@ -1776,12 +1776,12 @@
 - model: conformity.requirement
   fields:
     code: '44'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-44
+    name: LRKS-sec2-7S-44
     order: 5
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7
+    - LRKS-sec2-7S
     title: Pataisų valdymo politika
     description: Kibernetinio saugumo subjektas turi nustatyti pataisų valdymo tvarką.
       Saugos pataisos turi būti testuojamos prieš jas diegiant produkcinėje aplinkoje.
@@ -1795,12 +1795,12 @@
 - model: conformity.requirement
   fields:
     code: '45'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-45
+    name: LRKS-sec2-7S-45
     order: 6
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7
+    - LRKS-sec2-7S
     title: Spragų valdymo ir atskleidimo nuostatos
     description: 'Kibernetinio saugumo subjekto vadovas arba jo įgaliotas asmuo turi
       patvirtinti spragų valdymo ir atskleidimo nuostatas, kuriose turi būti nustatyta:
@@ -1832,12 +1832,12 @@
 - model: conformity.requirement
   fields:
     code: '46'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-46
+    name: LRKS-sec2-7S-46
     order: 7
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7
+    - LRKS-sec2-7S
     title: Spragų tvarkymo patvirtinimas
     description: Spragų tvarkymas turi būti suderintas su kibernetinio saugumo subjekto
       pokyčių ir incidentų valdymo nuostatomis.
@@ -1848,12 +1848,12 @@
 - model: conformity.requirement
   fields:
     code: '47'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47
+    name: LRKS-sec2-7S-47
     order: 8
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7
+    - LRKS-sec2-7S
     title: Techniniai reikalavimai
     description: Kibernetinio saugumo subjektams taikomi techniniai reikalavimai nurodyti
       3 lentelėje.
@@ -1864,12 +1864,12 @@
 - model: conformity.requirement
   fields:
     code: 47.t3
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3
+    name: LRKS-sec2-7S-47-47.t3
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47
+    - LRKS-sec2-7S-47
     title: 3 lentelė
     description: ''
     level: 4
@@ -1879,12 +1879,12 @@
 - model: conformity.requirement
   fields:
     code: 47.t3.21
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3-47.t3.21
+    name: LRKS-sec2-7S-47-47.t3-47.t3.21
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3
+    - LRKS-sec2-7S-47-47.t3
     title: Infrastruktūros schemos
     description: Kibernetinio saugumo subjektas turi turėti aktualią tinklų ir informacinių
       sistemų infrastruktūros loginę schemą ir visų tinklų ir informacinių sistemų
@@ -1896,12 +1896,12 @@
 - model: conformity.requirement
   fields:
     code: 47.t3.22
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3-47.t3.22
+    name: LRKS-sec2-7S-47-47.t3-47.t3.22
     order: 2
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3
+    - LRKS-sec2-7S-47-47.t3
     title: Įsilaužimo atakų pėdsakai
     description: Įsilaužimo atakų pėdsakai (angl. attack signature) turi būti atnaujinami
       naudojant patikimus aktualią informaciją teikiančius šaltinius. Naujausi įsilaužimo
@@ -1918,12 +1918,12 @@
 - model: conformity.requirement
   fields:
     code: 47.t3.23
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3-47.t3.23
+    name: LRKS-sec2-7S-47-47.t3-47.t3.23
     order: 3
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3
+    - LRKS-sec2-7S-47-47.t3
     title: Saugasienės
     description: Serveriuose (įskaitant ir virtualias mašinas) ir darbo stotyse turi
       būti įjungtos ir sukonfigūruotos saugasienės, kurios kontroliuoja visą įeinantį
@@ -1935,12 +1935,12 @@
 - model: conformity.requirement
   fields:
     code: 47.t3.24
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3-47.t3.24
+    name: LRKS-sec2-7S-47-47.t3-47.t3.24
     order: 4
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3
+    - LRKS-sec2-7S-47-47.t3
     title: El laiškų filtravimas
     description: Iš išorės gaunami elektroniniai laiškai turi būti filtruojami, siekiant
       aptikti ir blokuoti kenksmingą turinį.
@@ -1951,12 +1951,12 @@
 - model: conformity.requirement
   fields:
     code: 47.t3.25
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3-47.t3.25
+    name: LRKS-sec2-7S-47-47.t3-47.t3.25
     order: 5
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3
+    - LRKS-sec2-7S-47-47.t3
     title: Konfigūracjų saugojimas
     description: Techninės ir programinės įrangos, kuri skirta kibernetiniams incidentams
       aptikti, konfigūracijos taisyklės turi būti saugomos elektronine forma atskirai
@@ -1969,12 +1969,12 @@
 - model: conformity.requirement
   fields:
     code: 47.t3.26
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3-47.t3.26
+    name: LRKS-sec2-7S-47-47.t3-47.t3.26
     order: 6
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3
+    - LRKS-sec2-7S-47-47.t3
     title: Belaidžiai tinklai
     description: Prisijungiant prie belaidžio tinklo (jeigu jungiamasi prie tinklų
       ir informacinės sistemos vidinio tinklo), turi būti taikomas tinklų ir informacinių
@@ -1988,12 +1988,12 @@
 - model: conformity.requirement
   fields:
     code: 47.t3.27
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3-47.t3.27
+    name: LRKS-sec2-7S-47-47.t3-47.t3.27
     order: 7
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3
+    - LRKS-sec2-7S-47-47.t3
     title: Tinklo valdymas
     description: Tinklui valdyti turi būti naudojami saugūs tinklo protokolai.
     level: 5
@@ -2003,12 +2003,12 @@
 - model: conformity.requirement
   fields:
     code: 47.t3.28
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3-47.t3.28
+    name: LRKS-sec2-7S-47-47.t3-47.t3.28
     order: 8
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3
+    - LRKS-sec2-7S-47-47.t3
     title: Pirevadų uždarymas
     description: Turi būti uždrausti / išjungti visi nebūtini protokolai ir atviri
       prievadai (angl. port).
@@ -2019,12 +2019,12 @@
 - model: conformity.requirement
   fields:
     code: 47.t3.29
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3-47.t3.29
+    name: LRKS-sec2-7S-47-47.t3-47.t3.29
     order: 9
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3
+    - LRKS-sec2-7S-47-47.t3
     title: P2P funcionalumai
     description: Kompiuteriuose, mobiliuosiuose įrenginiuose turi būti išjungtas lygiarangis
       (angl. peer to peer) funkcionalumas, jei tai nėra reikalinga darbo funkcijoms
@@ -2036,12 +2036,12 @@
 - model: conformity.requirement
   fields:
     code: 47.t3.30
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3-47.t3.30
+    name: LRKS-sec2-7S-47-47.t3-47.t3.30
     order: 10
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3
+    - LRKS-sec2-7S-47-47.t3
     title: Atnaujinimų diegimai
     description: Turi būti diegiami naudojamos programinės įrangos gamintojų ir operacinių
       sistemų rekomenduojami atnaujinimai.
@@ -2052,12 +2052,12 @@
 - model: conformity.requirement
   fields:
     code: 47.t3.31
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3-47.t3.31
+    name: LRKS-sec2-7S-47-47.t3-47.t3.31
     order: 11
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3
+    - LRKS-sec2-7S-47-47.t3
     title: Nepalaikomų versijų įrangos atskyrimas
     description: Tinklų ir informacinės sistemos, dėl objektyvių priežasčių naudojančios
       nepalaikomas operacinių sistemų ir kitos programinės įrangos versijas, turi
@@ -2070,12 +2070,12 @@
 - model: conformity.requirement
   fields:
     code: 47.t3.32
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3-47.t3.32
+    name: LRKS-sec2-7S-47-47.t3-47.t3.32
     order: 12
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3
+    - LRKS-sec2-7S-47-47.t3
     title: Tinklo segmentavimas
     description: 'Vidinis kibernetinio saugumo subjekto kompiuterių tinklas turėtų
       būti segmentuotas, jame atskiriant bent:
@@ -2102,12 +2102,12 @@
 - model: conformity.requirement
   fields:
     code: 47.t3.33
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3-47.t3.33
+    name: LRKS-sec2-7S-47-47.t3-47.t3.33
     order: 13
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3
+    - LRKS-sec2-7S-47-47.t3
     title: Vykdomojo kodo kontrolės priemonės
     description: Mobiliuosiuose įrenginiuose ir kompiuterinėse darbo vietose turi
       būti naudojamos vykdomojo kodo (angl. Executable code) kontrolės priemonės,
@@ -2120,12 +2120,12 @@
 - model: conformity.requirement
   fields:
     code: 47.t3.34
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3-47.t3.34
+    name: LRKS-sec2-7S-47-47.t3-47.t3.34
     order: 14
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3
+    - LRKS-sec2-7S-47-47.t3
     title: Darbo vietų sistemų atvaizdai ir nustatymai
     description: Turi būti parengti ir įdiegti kompiuterinių darbo vietų (įskaitant
       nešiojamuosius įrenginius) operacinių sistemų atvaizdai ir (arba) kitos priemonės
@@ -2143,12 +2143,12 @@
 - model: conformity.requirement
   fields:
     code: 47.t3.35
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3-47.t3.35
+    name: LRKS-sec2-7S-47-47.t3-47.t3.35
     order: 15
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3
+    - LRKS-sec2-7S-47-47.t3
     title: Sesijos duomenų saugojimas
     description: Draudžiama svetainės serveriuose saugoti sesijos duomenis (identifikatorių)
       prisijungimo tikslams, pasibaigus susijungimo sesijai.
@@ -2159,12 +2159,12 @@
 - model: conformity.requirement
   fields:
     code: 47.t3.36
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3-47.t3.36
+    name: LRKS-sec2-7S-47-47.t3-47.t3.36
     order: 16
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3
+    - LRKS-sec2-7S-47-47.t3
     title: WAF
     description: Internetu prieinamoms svetainėms, tinklų ir informacinėms sistemoms
       turi būti naudojama svetainės saugasienė (angl. Web Application Firewall).
@@ -2175,12 +2175,12 @@
 - model: conformity.requirement
   fields:
     code: 47.t3.37
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3-47.t3.37
+    name: LRKS-sec2-7S-47-47.t3-47.t3.37
     order: 17
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3
+    - LRKS-sec2-7S-47-47.t3
     title: OWASP
     description: Internetu prieinamoms svetainėms, tinklų ir informacinėms sistemoms
       turi būti naudojamos apsaugos nuo pagrindinių per tinklą vykdomų atakų remiantis
@@ -2193,12 +2193,12 @@
 - model: conformity.requirement
   fields:
     code: 47.t3.38
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3-47.t3.38
+    name: LRKS-sec2-7S-47-47.t3-47.t3.38
     order: 18
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3
+    - LRKS-sec2-7S-47-47.t3
     title: Web formų kontrolė
     description: Žiniatinklio (angl. Web) formose turi būti naudojama svetainės naudotojo
       įvedamų duomenų kontrolė (angl. Input validation).
@@ -2209,12 +2209,12 @@
 - model: conformity.requirement
   fields:
     code: 47.t3.39
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3-47.t3.39
+    name: LRKS-sec2-7S-47-47.t3-47.t3.39
     order: 19
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3
+    - LRKS-sec2-7S-47-47.t3
     title: Klaidų pranešimai naudotojams
     description: Internetu prieinamos tinklų ir informacinės sistemos neturi rodyti
       naudotojui klaidų pranešimų apie tinklų ir informacinės sistemos ir programinį
@@ -2226,12 +2226,12 @@
 - model: conformity.requirement
   fields:
     code: 47.t3.40
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3-47.t3.40
+    name: LRKS-sec2-7S-47-47.t3-47.t3.40
     order: 20
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3
+    - LRKS-sec2-7S-47-47.t3
     title: HTTPS metodai
     description: Internetu naudojant HTTPS protokolą (angl. HyperText Transfer Protocol
       Secure, HTTPS) prieinamos tinklų ir informacinės sistemos saugumo priemonės
@@ -2243,12 +2243,12 @@
 - model: conformity.requirement
   fields:
     code: 47.t3.41
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3-47.t3.41
+    name: LRKS-sec2-7S-47-47.t3-47.t3.41
     order: 21
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3
+    - LRKS-sec2-7S-47-47.t3
     title: Kenkimo įrangos aptikimo priemonės
     description: Kibernetinio saugumo subjekto serveriuose ir kompiuterinėse darbo
       vietose turi būti naudojamos (jei įmanoma, centralizuotai) valdomos ir atnaujinamos
@@ -2260,12 +2260,12 @@
 - model: conformity.requirement
   fields:
     code: 47.t3.42
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3-47.t3.42
+    name: LRKS-sec2-7S-47-47.t3-47.t3.42
     order: 22
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3
+    - LRKS-sec2-7S-47-47.t3
     title: Legali įranga
     description: Naudojama tik legali ir leistina (pagal kibernetinio saugumo subjekto
       patvirtintą sąrašą) programinė įranga.
@@ -2276,12 +2276,12 @@
 - model: conformity.requirement
   fields:
     code: 47.t3.43
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3-47.t3.43
+    name: LRKS-sec2-7S-47-47.t3-47.t3.43
     order: 23
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec7-47-47.t3
+    - LRKS-sec2-7S-47-47.t3
     title: Diskų vietos stebėjimas
     description: Nuolatos turi būti stebimas tinklų ir informacinių sistemų įrangos
       laisvos atminties ar vietos diske kiekis, stebima apkrova, resursų naudojimas.
@@ -2293,13 +2293,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: sec2.subsec8
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec8
+    code: 8S
+    name: LRKS-sec2-8S
     order: 8
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2
+    - LRKS-sec2
     title: 8 skirsnis
     description: Kibernetinio saugumo reikalavimų veiksmingumo tvirtinimas
     level: 2
@@ -2309,12 +2309,12 @@
 - model: conformity.requirement
   fields:
     code: '48'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec8-48
+    name: LRKS-sec2-8S-48
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec8
+    - LRKS-sec2-8S
     title: Kibernetinio saugumo reikalavimų veiksmingumo vertinimo tvarka
     description: 'Kibernetinio saugumo subjekto vadovas arba jo įgaliotas asmuo turi
       nustatyti kibernetinio saugumo reikalavimų veiksmingumo vertinimo tvarką, apimančią:
@@ -2342,12 +2342,12 @@
 - model: conformity.requirement
   fields:
     code: '49'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec8-49
+    name: LRKS-sec2-8S-49
     order: 2
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec8
+    - LRKS-sec2-8S
     title: Kibernetinio saugumo priemonių veiksmingumo vertinimo reikalavimus
     description: "Kibernetinio saugumo subjektas, atsižvelgdamas į rizikų vertinimo\
       \ rezultatus, įvykusius kibernetinio saugumo incidentus ir jų valdymo rezultatus,\
@@ -2366,12 +2366,12 @@
 - model: conformity.requirement
   fields:
     code: '50'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec8-50
+    name: LRKS-sec2-8S-50
     order: 3
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec8
+    - LRKS-sec2-8S
     title: NKSC gali pareikalauti ataskaitų
     description: NKSC, atlikdamas kibernetinio saugumo subjekto patikrinimą, turi
       teisę pareikalauti kibernetinio saugumo subjekto pateikti atliktų kibernetinio
@@ -2386,12 +2386,12 @@
 - model: conformity.requirement
   fields:
     code: '51'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec8-51
+    name: LRKS-sec2-8S-51
     order: 4
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec8
+    - LRKS-sec2-8S
     title: Atitikimo vertinimo siuntimas NKSC
     description: Esminis kibernetinio saugumo subjektas ne rečiau kaip kartą per metus
       teikia atitikties kibernetinio saugumo reikalavimams vertinimą, užpildydamas
@@ -2402,13 +2402,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: sec2.subsec9
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec9
+    code: 9S
+    name: LRKS-sec2-9S
     order: 9
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2
+    - LRKS-sec2
     title: 9 skirsnis
     description: Kibernetinės higienos praktika ir kibernetinio saugumo mokymai
     level: 2
@@ -2418,12 +2418,12 @@
 - model: conformity.requirement
   fields:
     code: '52'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec9-52
+    name: LRKS-sec2-9S-52
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec9
+    - LRKS-sec2-9S
     title: Kibernetinės higienos mokymų organizavimo ir vykdymo tvarka
     description: Kibernetinio saugumo subjekto vadovas arba jo įgaliotas asmuo turi
       nustatyti kibernetinės higienos praktikos organizavimo ir kibernetinio saugumo
@@ -2437,12 +2437,12 @@
 - model: conformity.requirement
   fields:
     code: '53'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec9-53
+    name: LRKS-sec2-9S-53
     order: 2
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec9
+    - LRKS-sec2-9S
     title: Kibernetinio saugumo aktualijos
     description: Kibernetinio saugumo subjektas turi užtikrinti darbuotojų informavimą
       apie kibernetinio saugumo aktualijas (mokymo ir informavimo būdai pasirenkami
@@ -2454,12 +2454,12 @@
 - model: conformity.requirement
   fields:
     code: '54'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec9-54
+    name: LRKS-sec2-9S-54
     order: 3
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec9
+    - LRKS-sec2-9S
     title: Mokymų ataskaitos
     description: Per tris mėnesius po kibernetinio saugumo klausimais organizuotų
       mokymų turi būti parengta mokymų ataskaita, kurioje turi būti nurodyta mokymų
@@ -2473,13 +2473,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: sec2.subsec10
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec10
+    code: 10S
+    name: LRKS-sec2-10S
     order: 10
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2
+    - LRKS-sec2
     title: 10 skirsnis
     description: Kriptografijos ir šifravimo naudojimo pilitika ir procedūros
     level: 2
@@ -2489,12 +2489,12 @@
 - model: conformity.requirement
   fields:
     code: '55'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec10-55
+    name: LRKS-sec2-10S-55
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec10
+    - LRKS-sec2-10S
     title: Kriptografijos ir šifravimo naudojimo tvarka
     description: 'Kibernetinio saugumo subjekto vadovas arba jo įgaliotas asmuo turi
       nustatyti kriptografijos ir šifravimo naudojimo tvarką, apimančią:
@@ -2511,12 +2511,12 @@
 - model: conformity.requirement
   fields:
     code: '56'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec10-56
+    name: LRKS-sec2-10S-56
     order: 2
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec10
+    - LRKS-sec2-10S
     title: Raktų praradimo informavimas
     description: Praradus kriptografinį raktą turi būti informuojamas atsakingas asmuo.
     level: 3
@@ -2526,12 +2526,12 @@
 - model: conformity.requirement
   fields:
     code: '57'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec10-57
+    name: LRKS-sec2-10S-57
     order: 3
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec10
+    - LRKS-sec2-10S
     title: Techniniai reikalavimai
     description: Kibernetinio saugumo subjektams taikomi techniniai reikalavimai nurodyti
       4 lentelėje.
@@ -2542,12 +2542,12 @@
 - model: conformity.requirement
   fields:
     code: 57.t4
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec10-57-57.t4
+    name: LRKS-sec2-10S-57-57.t4
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec10-57
+    - LRKS-sec2-10S-57
     title: 4 lentelė
     description: ''
     level: 4
@@ -2557,12 +2557,12 @@
 - model: conformity.requirement
   fields:
     code: 57.t4.44
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec10-57-57.t4-57.t4.44
+    name: LRKS-sec2-10S-57-57.t4-57.t4.44
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec10-57-57.t4
+    - LRKS-sec2-10S-57-57.t4
     title: VPN
     description: Viešaisiais elektroninių ryšių tinklais perduodamos kibernetinio
       saugumo subjektui jautrios informacijos konfidencialumas turi būti užtikrintas
@@ -2575,12 +2575,12 @@
 - model: conformity.requirement
   fields:
     code: 57.t4.45
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec10-57-57.t4-57.t4.45
+    name: LRKS-sec2-10S-57-57.t4-57.t4.45
     order: 2
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec10-57-57.t4
+    - LRKS-sec2-10S-57-57.t4
     title: Belaidžio ryšio šifravimas
     description: Belaidis ryšys turi būti šifruojamas pagal gerąją saugumo praktiką
       rekomenduojamu šifravimo ilgio raktu. Naudoti visuotinai saugiais pripažįstamus
@@ -2593,12 +2593,12 @@
 - model: conformity.requirement
   fields:
     code: 57.t4.46
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec10-57-57.t4-57.t4.46
+    name: LRKS-sec2-10S-57-57.t4-57.t4.46
     order: 3
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec10-57-57.t4
+    - LRKS-sec2-10S-57-57.t4
     title: Duomenų perdavimo šifravimas
     description: Duomenys, perduodami tarp mobiliojo įrenginio ir tinklų ir informacinės
       sistemos, turi būti šifruojami taikant virtualaus privataus tinklo (VPN) technologiją
@@ -2613,12 +2613,12 @@
 - model: conformity.requirement
   fields:
     code: 57.t4.47
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec10-57-57.t4-57.t4.47
+    name: LRKS-sec2-10S-57-57.t4-57.t4.47
     order: 4
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec10-57-57.t4
+    - LRKS-sec2-10S-57-57.t4
     title: Laikmenų šifravimas
     description: Mobiliųjų įrenginių laikmenose ir išorinėse kompiuterinėse laikmenose
       laikomi tinklų ir informacinių sistemų duomenys turi būti šifruojami.
@@ -2629,12 +2629,12 @@
 - model: conformity.requirement
   fields:
     code: 57.t4.48
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec10-57-57.t4-57.t4.48
+    name: LRKS-sec2-10S-57-57.t4-57.t4.48
     order: 5
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec10-57-57.t4
+    - LRKS-sec2-10S-57-57.t4
     title: Kriptografijos reikalavimai
     description: Turi būti įgyvendinti svetainės kriptografijos reikalavimai
     level: 5
@@ -2644,12 +2644,12 @@
 - model: conformity.requirement
   fields:
     code: 57.t4.48.1
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec10-57-57.t4-57.t4.48-57.t4.48.1
+    name: LRKS-sec2-10S-57-57.t4-57.t4.48-57.t4.48.1
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec10-57-57.t4-57.t4.48
+    - LRKS-sec2-10S-57-57.t4-57.t4.48
     title: Raktų ilgis
     description: turi būti naudojami oficialiai pripažinti saugus ilgio raktai;
     level: 6
@@ -2659,12 +2659,12 @@
 - model: conformity.requirement
   fields:
     code: 57.t4.48.2
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec10-57-57.t4-57.t4.48-57.t4.48.2
+    name: LRKS-sec2-10S-57-57.t4-57.t4.48-57.t4.48.2
     order: 2
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec10-57-57.t4-57.t4.48
+    - LRKS-sec2-10S-57-57.t4-57.t4.48
     title: Administravimo ryšio šifravimas
     description: atliekant svetainės administravimo darbus, ryšys turi būti šifruojamas;
     level: 6
@@ -2674,12 +2674,12 @@
 - model: conformity.requirement
   fields:
     code: 57.t4.48.3
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec10-57-57.t4-57.t4.48-57.t4.48.3
+    name: LRKS-sec2-10S-57-57.t4-57.t4.48-57.t4.48.3
     order: 3
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec10-57-57.t4-57.t4.48
+    - LRKS-sec2-10S-57-57.t4-57.t4.48
     title: Sertifikatų išdavimo tarnybos
     description: šifruojant naudojami skaitmeniniai sertifikatai privalo būti išduoti
       patikimų sertifikavimo tarnybų;
@@ -2690,12 +2690,12 @@
 - model: conformity.requirement
   fields:
     code: 57.t4.48.4
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec10-57-57.t4-57.t4.48-57.t4.48.4
+    name: LRKS-sec2-10S-57-57.t4-57.t4.48-57.t4.48.4
     order: 4
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec10-57-57.t4-57.t4.48
+    - LRKS-sec2-10S-57-57.t4-57.t4.48
     title: TLS versijos
     description: turi būti naudojamas TLS standartas (1.3 versija arba naujesnė);
     level: 6
@@ -2705,12 +2705,12 @@
 - model: conformity.requirement
   fields:
     code: 57.t4.48.5
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec10-57-57.t4-57.t4.48-57.t4.48.5
+    name: LRKS-sec2-10S-57-57.t4-57.t4.48-57.t4.48.5
     order: 5
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec10-57-57.t4-57.t4.48
+    - LRKS-sec2-10S-57-57.t4-57.t4.48
     title: Kriptografinės funkcijos
     description: svetainės kriptografinės funkcijos turi būti įdiegtos serverio, kuriame
       yra svetainė, dalyje arba kriptografiniame saugumo modulyje (angl. Hardware
@@ -2722,12 +2722,12 @@
 - model: conformity.requirement
   fields:
     code: 57.t4.48.6
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec10-57-57.t4-57.t4.48-57.t4.48.6
+    name: LRKS-sec2-10S-57-57.t4-57.t4.48-57.t4.48.6
     order: 6
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec10-57-57.t4-57.t4.48
+    - LRKS-sec2-10S-57-57.t4-57.t4.48
     title: Kriptografinių modulių trikimas
     description: visi kriptografiniai moduliai turi gebėti saugiai sutrikti (angl.
       fail securely).
@@ -2738,12 +2738,12 @@
 - model: conformity.requirement
   fields:
     code: 57.t4.49
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec10-57-57.t4-57.t4.49
+    name: LRKS-sec2-10S-57-57.t4-57.t4.49
     order: 6
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec10-57-57.t4
+    - LRKS-sec2-10S-57-57.t4
     title: Atsarginių kopijų šifravimas
     description: Duomenys atsarginėse kopijose turi būti užšifruoti (šifravimo raktai
       turi būti saugomi atskirai nuo kopijų) arba turi būti imtasi kitų priemonių,
@@ -2755,12 +2755,12 @@
 - model: conformity.requirement
   fields:
     code: 57.t4.50
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec10-57-57.t4-57.t4.50
+    name: LRKS-sec2-10S-57-57.t4-57.t4.50
     order: 7
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec10-57-57.t4
+    - LRKS-sec2-10S-57-57.t4
     title: Audito įrašai
     description: Turi būti saugomi ir stebimi audito įrašai, susiję su kriptografinių
       raktų valdymo veikla (generavimas, sunaikinimas, archyvavimas, naudotojų veiksmai).
@@ -2770,13 +2770,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: sec2.subsec11
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11
+    code: 11S
+    name: LRKS-sec2-11S
     order: 11
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2
+    - LRKS-sec2
     title: 11 skirsnis
     description: Žmogiškųjų išteklių saugumas, fizinės prieigos pilitika ir turto
       valdymas
@@ -2787,12 +2787,12 @@
 - model: conformity.requirement
   fields:
     code: '58'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-58
+    name: LRKS-sec2-11S-58
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11
+    - LRKS-sec2-11S
     title: Žmogiškųjų išteklių saugumo reikalavimai
     description: "Kibernetinio saugumo subjekto vadovas arba jo įgaliotas asmuo turi\
       \ nustatyti žmogiškųjų išteklių saugumo reikalavimus, kurie apimtų: \n58.1.\
@@ -2809,12 +2809,12 @@
 - model: conformity.requirement
   fields:
     code: '59'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-59
+    name: LRKS-sec2-11S-59
     order: 2
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11
+    - LRKS-sec2-11S
     title: Tinklų ir sistemų fizinės priegos reikalavimai
     description: "Kibernetinio saugumo subjekto vadovas arba jo įgaliotas asmuo turi\
       \ patvirtinti tinklų ir informacinių sistemų fizinės prieigos reikalavimus,\
@@ -2832,12 +2832,12 @@
 - model: conformity.requirement
   fields:
     code: '60'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-60
+    name: LRKS-sec2-11S-60
     order: 3
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11
+    - LRKS-sec2-11S
     title: Techniniai reikalavimai
     description: Kibernetinio saugumo subjektams taikomi techniniai reikalavimai nurodyti
       5 lentelėje
@@ -2848,12 +2848,12 @@
 - model: conformity.requirement
   fields:
     code: 60.t5
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-60-60.t5
+    name: LRKS-sec2-11S-60-60.t5
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-60
+    - LRKS-sec2-11S-60
     title: 5 lentelė
     description: ''
     level: 4
@@ -2863,12 +2863,12 @@
 - model: conformity.requirement
   fields:
     code: 60.t5.51
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-60-60.t5-60.t5.51
+    name: LRKS-sec2-11S-60-60.t5-60.t5.51
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-60-60.t5
+    - LRKS-sec2-11S-60-60.t5
     title: Patalpų apsauga
     description: Tinklų ir informacinės sistemos serverių patalpos ir patalpos, kuriose
       saugomos atsarginės duomenų kopijos, turi būti apsaugotos nuo neteisėto asmenų
@@ -2880,12 +2880,12 @@
 - model: conformity.requirement
   fields:
     code: 60.t5.52
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-60-60.t5-60.t5.52
+    name: LRKS-sec2-11S-60-60.t5-60.t5.52
     order: 2
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-60-60.t5
+    - LRKS-sec2-11S-60-60.t5
     title: Atsarginių kopijų patalpų apsauga
     description: Kibernetinio saugumo subjekto nustatyta tvarka turi būti kontroliuojamas
       patekimas į tinklų ir informacinės sistemos serverių patalpas ir patalpas, kuriose
@@ -2897,12 +2897,12 @@
 - model: conformity.requirement
   fields:
     code: '61'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-61
+    name: LRKS-sec2-11S-61
     order: 4
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11
+    - LRKS-sec2-11S
     title: Turto valdymo tvarka
     description: "Kibernetinio saugumo subjekto vadovas arba jo įgaliotas asmuo turi\
       \ nustatyti kibernetinio saugumo subjekto turto valdymo tvarką, apimančią: \n\
@@ -2925,12 +2925,12 @@
 - model: conformity.requirement
   fields:
     code: '62'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-62
+    name: LRKS-sec2-11S-62
     order: 5
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11
+    - LRKS-sec2-11S
     title: Kvalifikuoti įrangos specialistai
     description: Tinklų ir informacinės sistemos įrangos priežiūrą ir gedimų šalinimą
       turi atlikti kvalifikuoti specialistai.
@@ -2941,12 +2941,12 @@
 - model: conformity.requirement
   fields:
     code: '63'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-63
+    name: LRKS-sec2-11S-63
     order: 6
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11
+    - LRKS-sec2-11S
     title: Gedimų registracija
     description: Tinklų ir informacinių sistemų techninės įrangos gedimai turi būti
       registruojami.
@@ -2957,12 +2957,12 @@
 - model: conformity.requirement
   fields:
     code: '64'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-64
+    name: LRKS-sec2-11S-64
     order: 7
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11
+    - LRKS-sec2-11S
     title: Techniniai reikalavimai
     description: Kibernetinio saugumo subjektams taikomi techniniai reikalavimai nurodyti
       6 lentelėje.
@@ -2973,12 +2973,12 @@
 - model: conformity.requirement
   fields:
     code: 64.t6
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-64-64.t6
+    name: LRKS-sec2-11S-64-64.t6
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-64
+    - LRKS-sec2-11S-64
     title: 6 lentelė
     description: ''
     level: 4
@@ -2988,12 +2988,12 @@
 - model: conformity.requirement
   fields:
     code: 64.t6.53
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-64-64.t6-64.t6.53
+    name: LRKS-sec2-11S-64-64.t6-64.t6.53
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-64-64.t6
+    - LRKS-sec2-11S-64-64.t6
     title: Įrangos naudojimo kontrolė
     description: Naudojamos techninės priemonės, kurios apribotų neleistinų (turto
       sąraše nesančių) įrenginių prijungimą prie kibernetinio saugumo subjekto tinklų
@@ -3006,12 +3006,12 @@
 - model: conformity.requirement
   fields:
     code: 64.t6.54
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-64-64.t6-64.t6.54
+    name: LRKS-sec2-11S-64-64.t6-64.t6.54
     order: 2
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-64-64.t6
+    - LRKS-sec2-11S-64-64.t6
     title: Mobiliųjų įrenginių valdymas
     description: Kibernetinio saugumo subjektas turi centralizuotai valdyti mobiliuosius
       įrenginius, kurie turi prieigą prie tinklų ir informacinių sistemų, ir juose
@@ -3023,12 +3023,12 @@
 - model: conformity.requirement
   fields:
     code: 64.t6.55
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-64-64.t6-64.t6.55
+    name: LRKS-sec2-11S-64-64.t6-64.t6.55
     order: 3
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-64-64.t6
+    - LRKS-sec2-11S-64-64.t6
     title: Mobiliųjų įrenginių grėsmės
     description: Mobilieji įrenginiai, kuriais naršoma internete, turi būti apsaugoti
       nuo judriųjų programų (angl. mobile code) keliamų grėsmių.
@@ -3039,12 +3039,12 @@
 - model: conformity.requirement
   fields:
     code: 64.t6.56
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-64-64.t6-64.t6.56
+    name: LRKS-sec2-11S-64-64.t6-64.t6.56
     order: 4
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-64-64.t6
+    - LRKS-sec2-11S-64-64.t6
     title: Mobiliųjų įrenginių duomenų valdymas
     description: Mobiliuosiuose įrenginiuose privalo būti įdiegtos priemonės, leisiančios
       nuotoliniu būdu neatkuriamai ištrinti mobiliuosiuose įrenginiuose esančius duomenis.
@@ -3055,12 +3055,12 @@
 - model: conformity.requirement
   fields:
     code: 64.t6.57
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-64-64.t6-64.t6.57
+    name: LRKS-sec2-11S-64-64.t6-64.t6.57
     order: 5
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-64-64.t6
+    - LRKS-sec2-11S-64-64.t6
     title: Įrangos ir patalpų reikalavimai
     description: Reikalavimai tinklų ir informacinės sistemos techninei ir programinei
       įrangai ir patalpoms
@@ -3071,12 +3071,12 @@
 - model: conformity.requirement
   fields:
     code: 64.t6.57.1
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-64-64.t6-64.t6.57-64.t6.57.1
+    name: LRKS-sec2-11S-64-64.t6-64.t6.57-64.t6.57.1
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-64-64.t6-64.t6.57
+    - LRKS-sec2-11S-64-64.t6-64.t6.57
     title: Svarbios įrangos matinimo šaltiniai
     description: tinklų ir informacinių sistemų kompiuterinė įranga, kurią kibernetinio
       saugumo subjektas įvertino kaip svarbią, turi turėti įtampos filtrą ir nepertraukiamo
@@ -3088,12 +3088,12 @@
 - model: conformity.requirement
   fields:
     code: 64.t6.57.2
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-64-64.t6-64.t6.57-64.t6.57.2
+    name: LRKS-sec2-11S-64-64.t6-64.t6.57-64.t6.57.2
     order: 2
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-64-64.t6-64.t6.57
+    - LRKS-sec2-11S-64-64.t6-64.t6.57
     title: Oro kondicionavimo įranga
     description: jei tinklų ir informacinių sistemų serverių patalpose esančios įrangos
       bendras galingumas yra daugiau nei 10 kilovatų, turi būti įrengta oro kondicionavimo
@@ -3105,12 +3105,12 @@
 - model: conformity.requirement
   fields:
     code: 64.t6.57.3
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-64-64.t6-64.t6.57-64.t6.57.3
+    name: LRKS-sec2-11S-64-64.t6-64.t6.57-64.t6.57.3
     order: 3
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-64-64.t6-64.t6.57
+    - LRKS-sec2-11S-64-64.t6-64.t6.57
     title: Oro kondicionavimo ir drėgmės kontrolė
     description: serverių patalpose turi būti oro kondicionavimo ir drėgmės kontrolės
       įranga;
@@ -3121,12 +3121,12 @@
 - model: conformity.requirement
   fields:
     code: 64.t6.57.4
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-64-64.t6-64.t6.57-64.t6.57.4
+    name: LRKS-sec2-11S-64-64.t6-64.t6.57-64.t6.57.4
     order: 4
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-64-64.t6-64.t6.57
+    - LRKS-sec2-11S-64-64.t6-64.t6.57
     title: Gamintojo rekomendacijos
     description: tinklų ir informacinės sistemos techninė ir programinė įranga turi
       būti prižiūrima laikantis gamintojo rekomendacijų;
@@ -3137,12 +3137,12 @@
 - model: conformity.requirement
   fields:
     code: 64.t6.57.5
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-64-64.t6-64.t6.57-64.t6.57.5
+    name: LRKS-sec2-11S-64-64.t6-64.t6.57-64.t6.57.5
     order: 5
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-64-64.t6-64.t6.57
+    - LRKS-sec2-11S-64-64.t6-64.t6.57
     title: Gaisro ir įsilaužimo jutikliai
     description: tinklų ir informacinės sistemos serverių patalpose turi būti įrengti
       gaisro ir įsilaužimo jutikliai, prijungti prie pastato signalizacijos ir (arba)
@@ -3154,12 +3154,12 @@
 - model: conformity.requirement
   fields:
     code: 64.t6.57.6
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-64-64.t6-64.t6.57-64.t6.57.6
+    name: LRKS-sec2-11S-64-64.t6-64.t6.57-64.t6.57.6
     order: 6
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-64-64.t6-64.t6.57
+    - LRKS-sec2-11S-64-64.t6-64.t6.57
     title: Gaisro ir įsilaužimo jutikliai visose patalpose
     description: visose patalpose, kuriose yra kibernetinio saugumo subjekto techninė
       įranga, turi būti įrengti gaisro jutikliai ir (ar) kitos fizinės apsaugos priemonės;
@@ -3170,12 +3170,12 @@
 - model: conformity.requirement
   fields:
     code: 64.t6.57.7
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-64-64.t6-64.t6.57-64.t6.57.7
+    name: LRKS-sec2-11S-64-64.t6-64.t6.57-64.t6.57.7
     order: 7
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec11-64-64.t6-64.t6.57
+    - LRKS-sec2-11S-64-64.t6-64.t6.57
     title: Kritinių elementų dublikavimas
     description: kritiniai elementai (oro kondicionavimo įranga, vėdinimas ir drėgmės
       kontrolė, el. energijos tiekimas) turi būti dubliuojami, siekiant užtikrinti
@@ -3186,13 +3186,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: sec2.subsec12
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12
+    code: 12S
+    name: LRKS-sec2-12S
     order: 12
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2
+    - LRKS-sec2
     title: 12 skirsnis
     description: Prieigos valdymas ir kelių veiksnių tapatumo nustatymo priemonės
     level: 2
@@ -3202,12 +3202,12 @@
 - model: conformity.requirement
   fields:
     code: '65'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-65
+    name: LRKS-sec2-12S-65
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12
+    - LRKS-sec2-12S
     title: Prieigos valdymo tvarka
     description: "Kibernetinio saugumo subjekto vadovas arba jo įgaliotas asmuo turi\
       \ nustatyti prieigos valdymo tvarką, apimančią: \n65.1.    kibernetinio saugumo\
@@ -3241,12 +3241,12 @@
 - model: conformity.requirement
   fields:
     code: '66'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-66
+    name: LRKS-sec2-12S-66
     order: 2
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12
+    - LRKS-sec2-12S
     title: Administratorių sąrašas
     description: Kibernetinio saugumo subjektas turi patvirtinti asmenų, kuriems suteiktos
       administratoriaus teisės prisijungti prie tinklų ir informacinių sistemų, sąrašą,
@@ -3260,12 +3260,12 @@
 - model: conformity.requirement
   fields:
     code: '67'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-67
+    name: LRKS-sec2-12S-67
     order: 3
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12
+    - LRKS-sec2-12S
     title: Slaptažodžių šifravimas
     description: Slaptažodžiai negali būti saugomi ar perduodami atviru tekstu. Tik
       laikinas slaptažodis gali būti perduodamas atviru tekstu, tačiau atskirai nuo
@@ -3279,12 +3279,12 @@
 - model: conformity.requirement
   fields:
     code: '68'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-68
+    name: LRKS-sec2-12S-68
     order: 4
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12
+    - LRKS-sec2-12S
     title: MFA
     description: Kibernetinio saugumo subjekto vadovas arba jo įgaliotas asmuo turi
       patvirtinti kelių veiksnių tapatumo nustatymo ar nuolatinio tapatumo nustatymo
@@ -3297,12 +3297,12 @@
 - model: conformity.requirement
   fields:
     code: '69'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69
+    name: LRKS-sec2-12S-69
     order: 5
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12
+    - LRKS-sec2-12S
     title: Techniniai reikalavimai
     description: Kibernetinio saugumo subjektams taikomi techniniai reikalavimai nurodyti
       7 lentelėje.
@@ -3313,12 +3313,12 @@
 - model: conformity.requirement
   fields:
     code: 69.t7
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7
+    name: LRKS-sec2-12S-69-69.t7
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69
+    - LRKS-sec2-12S-69
     title: 7 lentelė
     description: ''
     level: 4
@@ -3328,12 +3328,12 @@
 - model: conformity.requirement
   fields:
     code: 69.t7.58
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.58
+    name: LRKS-sec2-12S-69-69.t7-69.t7.58
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7
+    - LRKS-sec2-12S-69-69.t7
     title: Atskira administrtoriaus paskyra
     description: Administratoriaus funkcijos turi būti atliekamos naudojant atskirą
       tam skirtą paskyrą, kuri negali būti naudojama kasdienėms naudotojo funkcijoms
@@ -3345,12 +3345,12 @@
 - model: conformity.requirement
   fields:
     code: 69.t7.59
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.59
+    name: LRKS-sec2-12S-69-69.t7-69.t7.59
     order: 2
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7
+    - LRKS-sec2-12S-69-69.t7
     title: Administratoriaus teisės
     description: Naudotojams negali būti suteikiamos administratoriaus teisės.
     level: 5
@@ -3360,12 +3360,12 @@
 - model: conformity.requirement
   fields:
     code: 69.t7.60
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.60
+    name: LRKS-sec2-12S-69-69.t7-69.t7.60
     order: 3
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7
+    - LRKS-sec2-12S-69-69.t7
     title: Unikalūs naudotojai
     description: Kiekvienas naudotojas turi būti unikaliai atpažįstamas.
     level: 5
@@ -3375,12 +3375,12 @@
 - model: conformity.requirement
   fields:
     code: 69.t7.61
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.61
+    name: LRKS-sec2-12S-69-69.t7-69.t7.61
     order: 4
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7
+    - LRKS-sec2-12S-69-69.t7
     title: Kelių veiksnių tapatumo nustatymas
     description: Naudotojas ir administratorius turi patvirtinti savo tapatybę slaptažodžiu
       ir papildoma tapatumo nustatymo priemone (kelių veiksnių tapatumo nustatymo
@@ -3392,12 +3392,12 @@
 - model: conformity.requirement
   fields:
     code: 69.t7.62
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.62
+    name: LRKS-sec2-12S-69-69.t7-69.t7.62
     order: 5
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7
+    - LRKS-sec2-12S-69-69.t7
     title: Naudotojo galiojimas 3 mėn.
     description: Naudotojo teisė dirbti su konkrečia tinklų ir informacine sistema
       turi būti sustabdoma, kai naudotojas nesinaudoja tinklų ir informacine sistema
@@ -3409,12 +3409,12 @@
 - model: conformity.requirement
   fields:
     code: 69.t7.63
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.63
+    name: LRKS-sec2-12S-69-69.t7-69.t7.63
     order: 6
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7
+    - LRKS-sec2-12S-69-69.t7
     title: Administratoriaus galiojimas 2 mėn.
     description: Administratoriaus teisė dirbti su tinklų ir informacine sistema turi
       būti sustabdoma, kai administratorius nesinaudoja tinklų ir informacine sistema
@@ -3426,12 +3426,12 @@
 - model: conformity.requirement
   fields:
     code: 69.t7.64
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.64
+    name: LRKS-sec2-12S-69-69.t7-69.t7.64
     order: 7
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7
+    - LRKS-sec2-12S-69-69.t7
     title: Vartotojo nušalinimas
     description: Kai naudotojas ar administratorius nušalinamas nuo darbo (pareigų),
       neatitinka kituose teisės aktuose nustatytų naudotojo ar administratoriaus kvalifikacinių
@@ -3445,12 +3445,12 @@
 - model: conformity.requirement
   fields:
     code: 69.t7.65
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.65
+    name: LRKS-sec2-12S-69-69.t7-69.t7.65
     order: 8
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7
+    - LRKS-sec2-12S-69-69.t7
     title: Paskyrų blokavimas
     description: Nereikalingos ar nenaudojamos tinklų ir informacinių sistemų paskyros
       turi būti blokuojamos nedelsiant, bet ne vėliau kaip per kibernetinio saugumo
@@ -3463,12 +3463,12 @@
 - model: conformity.requirement
   fields:
     code: 69.t7.66
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.66
+    name: LRKS-sec2-12S-69-69.t7-69.t7.66
     order: 9
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7
+    - LRKS-sec2-12S-69-69.t7
     title: Darbo vietos apsauga
     description: Baigus darbą arba pasitraukiant iš darbo vietos, turi būti atsijungiama
       nuo tinklų ir informacinių sistemų, įjungiama ekrano užsklanda su slaptažodžiu.
@@ -3479,12 +3479,12 @@
 - model: conformity.requirement
   fields:
     code: 69.t7.67
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.67
+    name: LRKS-sec2-12S-69-69.t7-69.t7.67
     order: 10
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7
+    - LRKS-sec2-12S-69-69.t7
     title: Neaktyvumo režimas
     description: Tinkluose ir informacinėse sistemose neatliekant jokių veiksmų, darbo
       stotis turi užsirakinti (ne ilgiau nei po 15 minučių), kad toliau naudotis tinklų
@@ -3496,12 +3496,12 @@
 - model: conformity.requirement
   fields:
     code: 69.t7.68
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.68
+    name: LRKS-sec2-12S-69-69.t7-69.t7.68
     order: 11
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7
+    - LRKS-sec2-12S-69-69.t7
     title: Slaptažodžių tvarkyklės
     description: Tinklų ir informacinės sistemos dalys, tarp jų ir svetainės ir naršyklės,
       patvirtinančios naudotojo tapatumą, turi drausti išsaugoti slaptažodžius, išskyrus
@@ -3513,12 +3513,12 @@
 - model: conformity.requirement
   fields:
     code: 69.t7.69
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.69
+    name: LRKS-sec2-12S-69-69.t7-69.t7.69
     order: 12
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7
+    - LRKS-sec2-12S-69-69.t7
     title: Slaptažodžių sudėtingumas
     description: Slaptažodis turi būti sudarytas iš didžiųjų ir mažųjų raidžių, skaičių
       ir specialiųjų simbolių.
@@ -3529,12 +3529,12 @@
 - model: conformity.requirement
   fields:
     code: 69.t7.70
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.70
+    name: LRKS-sec2-12S-69-69.t7-69.t7.70
     order: 13
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7
+    - LRKS-sec2-12S-69-69.t7
     title: Bandymai prisijungti
     description: Turi būti nustatytas maksimalus leistinas naudotojų mėginimų prisijungti
       prie tinklų ir informacinių sistemų skaičius – ne daugiau negu 5 kartai iš eilės.
@@ -3547,12 +3547,12 @@
 - model: conformity.requirement
   fields:
     code: 69.t7.71
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.71
+    name: LRKS-sec2-12S-69-69.t7-69.t7.71
     order: 14
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7
+    - LRKS-sec2-12S-69-69.t7
     title: Naudotojų slaptažodžių reikalavimai
     description: Papildomi naudotojo slaptažodžių reikalavimai
     level: 5
@@ -3562,12 +3562,12 @@
 - model: conformity.requirement
   fields:
     code: 69.t7.71.1
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.71-69.t7.71.1
+    name: LRKS-sec2-12S-69-69.t7-69.t7.71-69.t7.71.1
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.71
+    - LRKS-sec2-12S-69-69.t7-69.t7.71
     title: Slaptažodžiai keičiami kas 6 mėn
     description: naudotojo slaptažodis turi būti keičiamas ne rečiau kaip kas 6 mėnesius;
     level: 6
@@ -3577,12 +3577,12 @@
 - model: conformity.requirement
   fields:
     code: 69.t7.71.2
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.71-69.t7.71.2
+    name: LRKS-sec2-12S-69-69.t7-69.t7.71-69.t7.71.2
     order: 2
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.71
+    - LRKS-sec2-12S-69-69.t7-69.t7.71
     title: 10 simbolių
     description: naudotojo slaptažodį turi sudaryti ne mažiau kaip 10 simbolių;
     level: 6
@@ -3592,12 +3592,12 @@
 - model: conformity.requirement
   fields:
     code: 69.t7.71.3
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.71-69.t7.71.3
+    name: LRKS-sec2-12S-69-69.t7-69.t7.71-69.t7.71.3
     order: 3
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.71
+    - LRKS-sec2-12S-69-69.t7-69.t7.71
     title: Ne paskutiniai 6 slaptažodžiai
     description: naudotojo keičiamo slaptažodžio neturi būti leidžiama sudaryti iš
       buvusių 6 paskutinių slaptažodžių;
@@ -3608,12 +3608,12 @@
 - model: conformity.requirement
   fields:
     code: 69.t7.71.4
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.71-69.t7.71.4
+    name: LRKS-sec2-12S-69-69.t7-69.t7.71-69.t7.71.4
     order: 4
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.71
+    - LRKS-sec2-12S-69-69.t7-69.t7.71
     title: Slaptažodžio keitimas pirmą kartą
     description: pirmąkart jungiantis prie tinklų ir informacinių sistemų, turi būti
       reikalaujama, kad naudotojas pakeistų slaptažodį;
@@ -3624,12 +3624,12 @@
 - model: conformity.requirement
   fields:
     code: 69.t7.71.5
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.71-69.t7.71.5
+    name: LRKS-sec2-12S-69-69.t7-69.t7.71-69.t7.71.5
     order: 5
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.71
+    - LRKS-sec2-12S-69-69.t7-69.t7.71
     title: Slaptažodžio keitimas pirmą kartą
     description: naudotojas turi turėti galimybę bet kuriuo metu pasikeisti slaptažodį.
     level: 6
@@ -3639,12 +3639,12 @@
 - model: conformity.requirement
   fields:
     code: 69.t7.72
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.72
+    name: LRKS-sec2-12S-69-69.t7-69.t7.72
     order: 15
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7
+    - LRKS-sec2-12S-69-69.t7
     title: Administratorių slaptažodžių reikalavimai
     description: Papildomi administratorių slaptažodžių reikalavimai
     level: 5
@@ -3654,12 +3654,12 @@
 - model: conformity.requirement
   fields:
     code: 69.t7.72.1
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.72-69.t7.72.1
+    name: LRKS-sec2-12S-69-69.t7-69.t7.72-69.t7.72.1
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.72
+    - LRKS-sec2-12S-69-69.t7-69.t7.72
     title: Slaptažodžiai keičiami kas 6 mėn
     description: administratorių slaptažodis turi būti keičiamas ne rečiau kaip kas
       6 mėnesius;
@@ -3670,12 +3670,12 @@
 - model: conformity.requirement
   fields:
     code: 69.t7.72.2
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.72-69.t7.72.2
+    name: LRKS-sec2-12S-69-69.t7-69.t7.72-69.t7.72.2
     order: 2
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.72
+    - LRKS-sec2-12S-69-69.t7-69.t7.72
     title: 15 simbolių
     description: administratorių slaptažodį turi sudaryti ne mažiau kaip 15 simbolių;
     level: 6
@@ -3685,12 +3685,12 @@
 - model: conformity.requirement
   fields:
     code: 69.t7.72.3
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.72-69.t7.72.3
+    name: LRKS-sec2-12S-69-69.t7-69.t7.72-69.t7.72.3
     order: 3
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.72
+    - LRKS-sec2-12S-69-69.t7-69.t7.72
     title: Ne paskutiniai 8 slaptažodžiai
     description: administratoriui keičiant slaptažodį, neturi būti leidžiama naudoti
       slaptažodžio iš buvusių 8 paskutinių slaptažodžių.
@@ -3701,12 +3701,12 @@
 - model: conformity.requirement
   fields:
     code: 69.t7.73
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.73
+    name: LRKS-sec2-12S-69-69.t7-69.t7.73
     order: 16
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7
+    - LRKS-sec2-12S-69-69.t7
     title: Administratorių paskyrų kontrolė
     description: Turi būti vykdoma administratorių paskyrų kontrolė
     level: 5
@@ -3716,12 +3716,12 @@
 - model: conformity.requirement
   fields:
     code: 69.t7.73.1
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.73-69.t7.73.1
+    name: LRKS-sec2-12S-69-69.t7-69.t7.73-69.t7.73.1
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.73
+    - LRKS-sec2-12S-69-69.t7-69.t7.73
     title: Paskyrų tikrinimas
     description: reguliariai, ne rečiau kaip kartą per metus, tikrinama, ar administratoriaus
       paskyros atitinka šiame skyriuje nustatytus reikalavimus, ir pranešama įgaliotam
@@ -3734,12 +3734,12 @@
 - model: conformity.requirement
   fields:
     code: 69.t7.73.2
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.73-69.t7.73.2
+    name: LRKS-sec2-12S-69-69.t7-69.t7.73-69.t7.73.2
     order: 2
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.73
+    - LRKS-sec2-12S-69-69.t7-69.t7.73
     title: Paskyrų kontrolės priemonės
     description: naudojamos administratorių paskyrų kontrolės priemonės, kurios periodiškai
       tikrina administratoriaus paskyras. Apie administratoriaus paskyras, kurios
@@ -3752,12 +3752,12 @@
 - model: conformity.requirement
   fields:
     code: 69.t7.74
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.74
+    name: LRKS-sec2-12S-69-69.t7-69.t7.74
     order: 17
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7
+    - LRKS-sec2-12S-69-69.t7
     title: Naudotojų paskyrų kontrolė
     description: Vykdoma naudotojų paskyrų kontrolė
     level: 5
@@ -3767,12 +3767,12 @@
 - model: conformity.requirement
   fields:
     code: 69.t7.74.1
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.74-69.t7.74.1
+    name: LRKS-sec2-12S-69-69.t7-69.t7.74-69.t7.74.1
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.74
+    - LRKS-sec2-12S-69-69.t7-69.t7.74
     title: Paskyrų tikrinimas
     description: reguliariai tikrinama, ar naudotojų paskyros atitinka šiame skirsnyje
       nustatytus reikalavimus. Apie naudotojų paskyras, kurios neatitinka šiame skirsnyje
@@ -3784,12 +3784,12 @@
 - model: conformity.requirement
   fields:
     code: 69.t7.74.2
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.74-69.t7.74.2
+    name: LRKS-sec2-12S-69-69.t7-69.t7.74-69.t7.74.2
     order: 2
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.74
+    - LRKS-sec2-12S-69-69.t7-69.t7.74
     title: Paskyrų kontrolės priemonės
     description: naudojamos naudotojų paskyrų kontrolės priemonės, kurios periodiškai
       tikrina naudotojų paskyras. Apie naudotojų paskyras, kurios neatitinka šiame
@@ -3801,12 +3801,12 @@
 - model: conformity.requirement
   fields:
     code: 69.t7.75
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.75
+    name: LRKS-sec2-12S-69-69.t7-69.t7.75
     order: 18
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7
+    - LRKS-sec2-12S-69-69.t7
     title: Lokalios paskyros
     description: Lokalios naudotojų ir administratorių paskyros turi atitikti reikalavimus,
       nurodytus šiame skirsnyje.
@@ -3817,12 +3817,12 @@
 - model: conformity.requirement
   fields:
     code: 69.t7.76
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.76
+    name: LRKS-sec2-12S-69-69.t7-69.t7.76
     order: 19
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7
+    - LRKS-sec2-12S-69-69.t7
     title: Papildomi reikalavimai
     description: Papildomi atpažinties, tapatumo patvirtinimo ir naudojimosi kontrolės
       reikalavimai (kibernetinio saugumo subjekto svetainėms, pasiekiamoms iš viešųjų
@@ -3834,12 +3834,12 @@
 - model: conformity.requirement
   fields:
     code: 69.t7.76.1
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.76-69.t7.76.1
+    name: LRKS-sec2-12S-69-69.t7-69.t7.76-69.t7.76.1
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec2-sec2.subsec12-69-69.t7-69.t7.76
+    - LRKS-sec2-12S-69-69.t7-69.t7.76
     title: Nesaugoti prisijungimo duomenų programiniame kode
     description: programiniame kode draudžiama išsaugoti duomenis (vardą, slaptažodį,
       aplikacijų programavimo sąsajas (angl. Application programming interface) raktus
@@ -3852,12 +3852,12 @@
 - model: conformity.requirement
   fields:
     code: sec3
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec3
+    name: LRKS-sec3
     order: 3
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9
+    - LRKS
     title: 3 skyrius
     description: Baigiamosios nuostatos
     level: 1
@@ -3867,12 +3867,12 @@
 - model: conformity.requirement
   fields:
     code: '70'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec3-70
+    name: LRKS-sec3-70
     order: 1
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec3
+    - LRKS-sec3
     title: Kiti teisės aktai
     description: Aprašo reikalavimų įgyvendinimas kibernetinio saugumo subjektų neatleidžia
       nuo pareigos įgyvendinti ir kituose teisės aktuose nustatytų reikalavimų, kuriais
@@ -3885,12 +3885,12 @@
 - model: conformity.requirement
   fields:
     code: '71'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec3-71
+    name: LRKS-sec3-71
     order: 2
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec3
+    - LRKS-sec3
     title: Organizacinių reikalavimų terminas
     description: Kibernetinio saugumo subjektai kibernetinio saugumo reikalavimus
       privalo įgyvendinti ne vėliau kaip per 12 mėnesių nuo jų įregistravimo Kibernetinio
@@ -3903,12 +3903,12 @@
 - model: conformity.requirement
   fields:
     code: '72'
-    name: CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec3-72
+    name: LRKS-sec3-72
     order: 3
     framework:
     - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     parent:
-    - CISO-lt-nis2-kibernetinio-saugumo-istatymas-b248ecc9-sec3
+    - LRKS-sec3
     title: Techninių reikalavimų terminas
     description: Kibernetinio saugumo subjektai techninius kibernetinio saugumo reikalavimus,
       nustatytus Aprašo 26, 31, 47, 57, 60, 64, 69 punktuose, privalo įgyvendinti

@@ -4,14 +4,14 @@
 - model: conformity.framework
   fields:
     name: International standard ISO/IEC 27001:2013
-    version: 2
+    version: 2013
     publish_by: ISO/IEC
-    type: OTHER
+    type: INT
     language: en
 - model: conformity.requirement
   fields:
-    code: CISO-iso27001-2013-7d3a0d3f
-    name: CISO-iso27001-2013-7d3a0d3f
+    code: ISIS
+    name: ISIS
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
@@ -26,12 +26,12 @@
 - model: conformity.requirement
   fields:
     code: core
-    name: CISO-iso27001-2013-7d3a0d3f-core
+    name: ISIS-core
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f
+    - ISIS
     title: Core
     description: ''
     level: 1
@@ -41,12 +41,12 @@
 - model: conformity.requirement
   fields:
     code: '4'
-    name: CISO-iso27001-2013-7d3a0d3f-core-4
+    name: ISIS-core-4
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-core
+    - ISIS-core
     title: Context of the organization
     description: ''
     level: 2
@@ -56,12 +56,12 @@
 - model: conformity.requirement
   fields:
     code: '4.1'
-    name: CISO-iso27001-2013-7d3a0d3f-core-4-4.1
+    name: ISIS-core-4-4.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-core-4
+    - ISIS-core-4
     title: Understanding the organization and its context
     description: Understand the context and the organization.
     level: 3
@@ -71,12 +71,12 @@
 - model: conformity.requirement
   fields:
     code: '4.2'
-    name: CISO-iso27001-2013-7d3a0d3f-core-4-4.2
+    name: ISIS-core-4-4.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-core-4
+    - ISIS-core-4
     title: Understanding the needs and expectations of interested parties
     description: Determine interested parties and understand their requirements in
       relation with the ISMS.
@@ -87,12 +87,12 @@
 - model: conformity.requirement
   fields:
     code: '4.3'
-    name: CISO-iso27001-2013-7d3a0d3f-core-4-4.3
+    name: ISIS-core-4-4.3
     order: 3
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-core-4
+    - ISIS-core-4
     title: Determining the scope of the information security management system
     description: Determine the scope of the ISMS.
     level: 3
@@ -102,12 +102,12 @@
 - model: conformity.requirement
   fields:
     code: '4.4'
-    name: CISO-iso27001-2013-7d3a0d3f-core-4-4.4
+    name: ISIS-core-4-4.4
     order: 4
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-core-4
+    - ISIS-core-4
     title: Information security management system
     description: Design and implement the ISMS.
     level: 3
@@ -117,12 +117,12 @@
 - model: conformity.requirement
   fields:
     code: '5'
-    name: CISO-iso27001-2013-7d3a0d3f-core-5
+    name: ISIS-core-5
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-core
+    - ISIS-core
     title: Leadership
     description: ''
     level: 2
@@ -132,12 +132,12 @@
 - model: conformity.requirement
   fields:
     code: '5.1'
-    name: CISO-iso27001-2013-7d3a0d3f-core-5-5.1
+    name: ISIS-core-5-5.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-core-5
+    - ISIS-core-5
     title: Leadership and commitment
     description: Ensure top management provides adequate commitment and resources
       for the ISMS.
@@ -148,12 +148,12 @@
 - model: conformity.requirement
   fields:
     code: '5.2'
-    name: CISO-iso27001-2013-7d3a0d3f-core-5-5.2
+    name: ISIS-core-5-5.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-core-5
+    - ISIS-core-5
     title: Policy
     description: Define an adequate security policy.
     level: 3
@@ -163,12 +163,12 @@
 - model: conformity.requirement
   fields:
     code: '5.3'
-    name: CISO-iso27001-2013-7d3a0d3f-core-5-5.3
+    name: ISIS-core-5-5.3
     order: 3
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-core-5
+    - ISIS-core-5
     title: Organizational roles, responsibilities and authorities
     description: Ensure roles and responsibilities are properly defined.
     level: 3
@@ -178,12 +178,12 @@
 - model: conformity.requirement
   fields:
     code: '6'
-    name: CISO-iso27001-2013-7d3a0d3f-core-6
+    name: ISIS-core-6
     order: 3
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-core
+    - ISIS-core
     title: Planning
     description: ''
     level: 2
@@ -193,12 +193,12 @@
 - model: conformity.requirement
   fields:
     code: '6.1'
-    name: CISO-iso27001-2013-7d3a0d3f-core-6-6.1
+    name: ISIS-core-6-6.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-core-6
+    - ISIS-core-6
     title: Actions to address risks and opportunities
     description: ''
     level: 3
@@ -208,12 +208,12 @@
 - model: conformity.requirement
   fields:
     code: 6.1.1
-    name: CISO-iso27001-2013-7d3a0d3f-core-6-6.1-6.1.1
+    name: ISIS-core-6-6.1-6.1.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-core-6-6.1
+    - ISIS-core-6-6.1
     title: General
     description: When planning for the ISMS, take into account risks and opportunities,
       and actions to address them.
@@ -224,12 +224,12 @@
 - model: conformity.requirement
   fields:
     code: 6.1.2
-    name: CISO-iso27001-2013-7d3a0d3f-core-6-6.1-6.1.2
+    name: ISIS-core-6-6.1-6.1.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-core-6-6.1
+    - ISIS-core-6-6.1
     title: Information security risk assessment requirement
     description: Establish a proper risk assessment process.
     level: 4
@@ -239,12 +239,12 @@
 - model: conformity.requirement
   fields:
     code: 6.1.3
-    name: CISO-iso27001-2013-7d3a0d3f-core-6-6.1-6.1.3
+    name: ISIS-core-6-6.1-6.1.3
     order: 3
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-core-6-6.1
+    - ISIS-core-6-6.1
     title: Information security risk treatment
     description: Establish a proper risk treatment process, and produce a Statement
       of Applicability.
@@ -255,12 +255,12 @@
 - model: conformity.requirement
   fields:
     code: '6.2'
-    name: CISO-iso27001-2013-7d3a0d3f-core-6-6.2
+    name: ISIS-core-6-6.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-core-6
+    - ISIS-core-6
     title: Information security objectives and planning to achieve them
     description: Define and maintain relevant security objectives.
     level: 3
@@ -270,12 +270,12 @@
 - model: conformity.requirement
   fields:
     code: '7'
-    name: CISO-iso27001-2013-7d3a0d3f-core-7
+    name: ISIS-core-7
     order: 4
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-core
+    - ISIS-core
     title: Support
     description: ''
     level: 2
@@ -285,12 +285,12 @@
 - model: conformity.requirement
   fields:
     code: '7.1'
-    name: CISO-iso27001-2013-7d3a0d3f-core-7-7.1
+    name: ISIS-core-7-7.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-core-7
+    - ISIS-core-7
     title: Resources
     description: Provide adequate resources for the ISMS.
     level: 3
@@ -300,12 +300,12 @@
 - model: conformity.requirement
   fields:
     code: '7.2'
-    name: CISO-iso27001-2013-7d3a0d3f-core-7-7.2
+    name: ISIS-core-7-7.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-core-7
+    - ISIS-core-7
     title: Competence
     description: Manage competence of workforce interacting with the ISMS.
     level: 3
@@ -315,12 +315,12 @@
 - model: conformity.requirement
   fields:
     code: '7.3'
-    name: CISO-iso27001-2013-7d3a0d3f-core-7-7.3
+    name: ISIS-core-7-7.3
     order: 3
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-core-7
+    - ISIS-core-7
     title: Awareness
     description: Manage awareness of all employees and contractors.
     level: 3
@@ -330,12 +330,12 @@
 - model: conformity.requirement
   fields:
     code: '7.4'
-    name: CISO-iso27001-2013-7d3a0d3f-core-7-7.4
+    name: ISIS-core-7-7.4
     order: 4
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-core-7
+    - ISIS-core-7
     title: Communication
     description: Manage communication relevant to the ISMS.
     level: 3
@@ -345,12 +345,12 @@
 - model: conformity.requirement
   fields:
     code: '7.5'
-    name: CISO-iso27001-2013-7d3a0d3f-core-7-7.5
+    name: ISIS-core-7-7.5
     order: 5
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-core-7
+    - ISIS-core-7
     title: Documented Information
     description: ''
     level: 3
@@ -360,12 +360,12 @@
 - model: conformity.requirement
   fields:
     code: 7.5.1
-    name: CISO-iso27001-2013-7d3a0d3f-core-7-7.5-7.5.1
+    name: ISIS-core-7-7.5-7.5.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-core-7-7.5
+    - ISIS-core-7-7.5
     title: General
     description: Document adequate information relevant to the ISMS.
     level: 4
@@ -375,12 +375,12 @@
 - model: conformity.requirement
   fields:
     code: 7.5.2
-    name: CISO-iso27001-2013-7d3a0d3f-core-7-7.5-7.5.2
+    name: ISIS-core-7-7.5-7.5.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-core-7-7.5
+    - ISIS-core-7-7.5
     title: Creating and updating documented information
     description: Identify properly the documents, and manage reviews and approvals.
     level: 4
@@ -390,12 +390,12 @@
 - model: conformity.requirement
   fields:
     code: 7.5.3
-    name: CISO-iso27001-2013-7d3a0d3f-core-7-7.5-7.5.3
+    name: ISIS-core-7-7.5-7.5.3
     order: 3
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-core-7-7.5
+    - ISIS-core-7-7.5
     title: Control of documented information
     description: Ensure the ISMS documentation is available and adequately protected.
     level: 4
@@ -405,12 +405,12 @@
 - model: conformity.requirement
   fields:
     code: '8'
-    name: CISO-iso27001-2013-7d3a0d3f-core-8
+    name: ISIS-core-8
     order: 5
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-core
+    - ISIS-core
     title: Operations
     description: ''
     level: 2
@@ -420,12 +420,12 @@
 - model: conformity.requirement
   fields:
     code: '8.1'
-    name: CISO-iso27001-2013-7d3a0d3f-core-8-8.1
+    name: ISIS-core-8-8.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-core-8
+    - ISIS-core-8
     title: Operational planning and control
     description: Define and implement adequate processes, and control them.
     level: 3
@@ -435,12 +435,12 @@
 - model: conformity.requirement
   fields:
     code: '8.2'
-    name: CISO-iso27001-2013-7d3a0d3f-core-8-8.2
+    name: ISIS-core-8-8.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-core-8
+    - ISIS-core-8
     title: Information security risk assessment
     description: Perform risk assessments periodically.
     level: 3
@@ -450,12 +450,12 @@
 - model: conformity.requirement
   fields:
     code: '8.3'
-    name: CISO-iso27001-2013-7d3a0d3f-core-8-8.3
+    name: ISIS-core-8-8.3
     order: 3
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-core-8
+    - ISIS-core-8
     title: Information security risk treatment
     description: Implement risk treatment plan.
     level: 3
@@ -465,12 +465,12 @@
 - model: conformity.requirement
   fields:
     code: '9'
-    name: CISO-iso27001-2013-7d3a0d3f-core-9
+    name: ISIS-core-9
     order: 6
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-core
+    - ISIS-core
     title: Performance evaluation
     description: ''
     level: 2
@@ -480,12 +480,12 @@
 - model: conformity.requirement
   fields:
     code: '9.1'
-    name: CISO-iso27001-2013-7d3a0d3f-core-9-9.1
+    name: ISIS-core-9-9.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-core-9
+    - ISIS-core-9
     title: Monitoring, measurement, analysis, evaluation
     description: Implement relevant monitoring, and evaluate performance and effectiveness
       of the ISMS.
@@ -496,12 +496,12 @@
 - model: conformity.requirement
   fields:
     code: '9.2'
-    name: CISO-iso27001-2013-7d3a0d3f-core-9-9.2
+    name: ISIS-core-9-9.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-core-9
+    - ISIS-core-9
     title: Internal audit
     description: 'Perform regular internal audits of the ISMS.
 
@@ -513,12 +513,12 @@
 - model: conformity.requirement
   fields:
     code: '9.3'
-    name: CISO-iso27001-2013-7d3a0d3f-core-9-9.3
+    name: ISIS-core-9-9.3
     order: 3
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-core-9
+    - ISIS-core-9
     title: Management review
     description: 'Organize management reviews of the ISMS periodically.
 
@@ -532,12 +532,12 @@
 - model: conformity.requirement
   fields:
     code: '10'
-    name: CISO-iso27001-2013-7d3a0d3f-core-10
+    name: ISIS-core-10
     order: 7
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-core
+    - ISIS-core
     title: Improvement
     description: ''
     level: 2
@@ -547,12 +547,12 @@
 - model: conformity.requirement
   fields:
     code: '10.1'
-    name: CISO-iso27001-2013-7d3a0d3f-core-10-10.1
+    name: ISIS-core-10-10.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-core-10
+    - ISIS-core-10
     title: Nonconformity and corrective action
     description: Manage nonconformities appropriately.
     level: 3
@@ -562,12 +562,12 @@
 - model: conformity.requirement
   fields:
     code: '10.2'
-    name: CISO-iso27001-2013-7d3a0d3f-core-10-10.2
+    name: ISIS-core-10-10.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-core-10
+    - ISIS-core-10
     title: Continual improvement
     description: Improve the ISMS continuously.
     level: 3
@@ -577,12 +577,12 @@
 - model: conformity.requirement
   fields:
     code: annex-a
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a
+    name: ISIS-annex-a
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f
+    - ISIS
     title: Annex A
     description: ''
     level: 1
@@ -592,12 +592,12 @@
 - model: conformity.requirement
   fields:
     code: A.5
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.5
+    name: ISIS-annex-a-A.5
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a
+    - ISIS-annex-a
     title: Information security policies
     description: ''
     level: 2
@@ -607,12 +607,12 @@
 - model: conformity.requirement
   fields:
     code: A.5.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.5-A.5.1
+    name: ISIS-annex-a-A.5-A.5.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.5
+    - ISIS-annex-a-A.5
     title: Management direction for information security
     description: ''
     level: 3
@@ -622,12 +622,12 @@
 - model: conformity.requirement
   fields:
     code: A.5.1.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.5-A.5.1-A.5.1.1
+    name: ISIS-annex-a-A.5-A.5.1-A.5.1.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.5-A.5.1
+    - ISIS-annex-a-A.5-A.5.1
     title: Policies for information security
     description: ''
     level: 4
@@ -637,12 +637,12 @@
 - model: conformity.requirement
   fields:
     code: A.5.1.2
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.5-A.5.1-A.5.1.2
+    name: ISIS-annex-a-A.5-A.5.1-A.5.1.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.5-A.5.1
+    - ISIS-annex-a-A.5-A.5.1
     title: Review of the policies for information security
     description: ''
     level: 4
@@ -652,12 +652,12 @@
 - model: conformity.requirement
   fields:
     code: A.6
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.6
+    name: ISIS-annex-a-A.6
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a
+    - ISIS-annex-a
     title: Organization of information security
     description: ''
     level: 2
@@ -667,12 +667,12 @@
 - model: conformity.requirement
   fields:
     code: A.6.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.6-A.6.1
+    name: ISIS-annex-a-A.6-A.6.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.6
+    - ISIS-annex-a-A.6
     title: Internal organization
     description: ''
     level: 3
@@ -682,12 +682,12 @@
 - model: conformity.requirement
   fields:
     code: A.6.1.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.6-A.6.1-A.6.1.1
+    name: ISIS-annex-a-A.6-A.6.1-A.6.1.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.6-A.6.1
+    - ISIS-annex-a-A.6-A.6.1
     title: Information security roles and responsibilities
     description: ''
     level: 4
@@ -697,12 +697,12 @@
 - model: conformity.requirement
   fields:
     code: A.6.1.2
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.6-A.6.1-A.6.1.2
+    name: ISIS-annex-a-A.6-A.6.1-A.6.1.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.6-A.6.1
+    - ISIS-annex-a-A.6-A.6.1
     title: Segregation of duties
     description: ''
     level: 4
@@ -712,12 +712,12 @@
 - model: conformity.requirement
   fields:
     code: A.6.1.3
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.6-A.6.1-A.6.1.3
+    name: ISIS-annex-a-A.6-A.6.1-A.6.1.3
     order: 3
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.6-A.6.1
+    - ISIS-annex-a-A.6-A.6.1
     title: Contact with authorities
     description: ''
     level: 4
@@ -727,12 +727,12 @@
 - model: conformity.requirement
   fields:
     code: A.6.1.4
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.6-A.6.1-A.6.1.4
+    name: ISIS-annex-a-A.6-A.6.1-A.6.1.4
     order: 4
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.6-A.6.1
+    - ISIS-annex-a-A.6-A.6.1
     title: Contact with special interest groups
     description: ''
     level: 4
@@ -742,12 +742,12 @@
 - model: conformity.requirement
   fields:
     code: A.6.1.5
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.6-A.6.1-A.6.1.5
+    name: ISIS-annex-a-A.6-A.6.1-A.6.1.5
     order: 5
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.6-A.6.1
+    - ISIS-annex-a-A.6-A.6.1
     title: Information security in project management
     description: ''
     level: 4
@@ -757,12 +757,12 @@
 - model: conformity.requirement
   fields:
     code: A.6.2
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.6-A.6.2
+    name: ISIS-annex-a-A.6-A.6.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.6
+    - ISIS-annex-a-A.6
     title: Mobile devices and teleworking
     description: ''
     level: 3
@@ -772,12 +772,12 @@
 - model: conformity.requirement
   fields:
     code: A.6.2.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.6-A.6.2-A.6.2.1
+    name: ISIS-annex-a-A.6-A.6.2-A.6.2.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.6-A.6.2
+    - ISIS-annex-a-A.6-A.6.2
     title: Mobile device policy
     description: ''
     level: 4
@@ -787,12 +787,12 @@
 - model: conformity.requirement
   fields:
     code: A.6.2.2
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.6-A.6.2-A.6.2.2
+    name: ISIS-annex-a-A.6-A.6.2-A.6.2.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.6-A.6.2
+    - ISIS-annex-a-A.6-A.6.2
     title: Teleworking
     description: ''
     level: 4
@@ -802,12 +802,12 @@
 - model: conformity.requirement
   fields:
     code: A.7
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.7
+    name: ISIS-annex-a-A.7
     order: 3
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a
+    - ISIS-annex-a
     title: Human resource security
     description: ''
     level: 2
@@ -817,12 +817,12 @@
 - model: conformity.requirement
   fields:
     code: A.7.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.7-A.7.1
+    name: ISIS-annex-a-A.7-A.7.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.7
+    - ISIS-annex-a-A.7
     title: Prior to employment
     description: ''
     level: 3
@@ -832,12 +832,12 @@
 - model: conformity.requirement
   fields:
     code: A.7.1.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.7-A.7.1-A.7.1.1
+    name: ISIS-annex-a-A.7-A.7.1-A.7.1.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.7-A.7.1
+    - ISIS-annex-a-A.7-A.7.1
     title: Screening
     description: ''
     level: 4
@@ -847,12 +847,12 @@
 - model: conformity.requirement
   fields:
     code: A.7.1.2
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.7-A.7.1-A.7.1.2
+    name: ISIS-annex-a-A.7-A.7.1-A.7.1.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.7-A.7.1
+    - ISIS-annex-a-A.7-A.7.1
     title: Terms and conditions of employment
     description: ''
     level: 4
@@ -862,12 +862,12 @@
 - model: conformity.requirement
   fields:
     code: A.7.2
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.7-A.7.2
+    name: ISIS-annex-a-A.7-A.7.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.7
+    - ISIS-annex-a-A.7
     title: During employment
     description: ''
     level: 3
@@ -877,12 +877,12 @@
 - model: conformity.requirement
   fields:
     code: A.7.2.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.7-A.7.2-A.7.2.1
+    name: ISIS-annex-a-A.7-A.7.2-A.7.2.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.7-A.7.2
+    - ISIS-annex-a-A.7-A.7.2
     title: Management responsibilities
     description: ''
     level: 4
@@ -892,12 +892,12 @@
 - model: conformity.requirement
   fields:
     code: A.7.2.2
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.7-A.7.2-A.7.2.2
+    name: ISIS-annex-a-A.7-A.7.2-A.7.2.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.7-A.7.2
+    - ISIS-annex-a-A.7-A.7.2
     title: Information security awareness, education and training
     description: ''
     level: 4
@@ -907,12 +907,12 @@
 - model: conformity.requirement
   fields:
     code: A.7.2.3
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.7-A.7.2-A.7.2.3
+    name: ISIS-annex-a-A.7-A.7.2-A.7.2.3
     order: 3
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.7-A.7.2
+    - ISIS-annex-a-A.7-A.7.2
     title: Disciplinary process
     description: ''
     level: 4
@@ -922,12 +922,12 @@
 - model: conformity.requirement
   fields:
     code: A.7.3
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.7-A.7.3
+    name: ISIS-annex-a-A.7-A.7.3
     order: 3
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.7
+    - ISIS-annex-a-A.7
     title: Termination and change of employment
     description: ''
     level: 3
@@ -937,12 +937,12 @@
 - model: conformity.requirement
   fields:
     code: A.7.3.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.7-A.7.3-A.7.3.1
+    name: ISIS-annex-a-A.7-A.7.3-A.7.3.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.7-A.7.3
+    - ISIS-annex-a-A.7-A.7.3
     title: Termination or change of employment responsibilities
     description: ''
     level: 4
@@ -952,12 +952,12 @@
 - model: conformity.requirement
   fields:
     code: A.8
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.8
+    name: ISIS-annex-a-A.8
     order: 4
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a
+    - ISIS-annex-a
     title: Asset management
     description: ''
     level: 2
@@ -967,12 +967,12 @@
 - model: conformity.requirement
   fields:
     code: A.8.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.8-A.8.1
+    name: ISIS-annex-a-A.8-A.8.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.8
+    - ISIS-annex-a-A.8
     title: Responsibility for assets
     description: ''
     level: 3
@@ -982,12 +982,12 @@
 - model: conformity.requirement
   fields:
     code: A.8.1.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.8-A.8.1-A.8.1.1
+    name: ISIS-annex-a-A.8-A.8.1-A.8.1.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.8-A.8.1
+    - ISIS-annex-a-A.8-A.8.1
     title: Inventory of assets
     description: ''
     level: 4
@@ -997,12 +997,12 @@
 - model: conformity.requirement
   fields:
     code: A.8.1.2
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.8-A.8.1-A.8.1.2
+    name: ISIS-annex-a-A.8-A.8.1-A.8.1.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.8-A.8.1
+    - ISIS-annex-a-A.8-A.8.1
     title: Ownership of assets
     description: ''
     level: 4
@@ -1012,12 +1012,12 @@
 - model: conformity.requirement
   fields:
     code: A.8.1.3
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.8-A.8.1-A.8.1.3
+    name: ISIS-annex-a-A.8-A.8.1-A.8.1.3
     order: 3
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.8-A.8.1
+    - ISIS-annex-a-A.8-A.8.1
     title: Acceptable use of assets
     description: ''
     level: 4
@@ -1027,12 +1027,12 @@
 - model: conformity.requirement
   fields:
     code: A.8.1.4
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.8-A.8.1-A.8.1.4
+    name: ISIS-annex-a-A.8-A.8.1-A.8.1.4
     order: 4
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.8-A.8.1
+    - ISIS-annex-a-A.8-A.8.1
     title: Return of assets
     description: ''
     level: 4
@@ -1042,12 +1042,12 @@
 - model: conformity.requirement
   fields:
     code: A.8.2
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.8-A.8.2
+    name: ISIS-annex-a-A.8-A.8.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.8
+    - ISIS-annex-a-A.8
     title: Information classification
     description: ''
     level: 3
@@ -1057,12 +1057,12 @@
 - model: conformity.requirement
   fields:
     code: A.8.2.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.8-A.8.2-A.8.2.1
+    name: ISIS-annex-a-A.8-A.8.2-A.8.2.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.8-A.8.2
+    - ISIS-annex-a-A.8-A.8.2
     title: Classification of information
     description: ''
     level: 4
@@ -1072,12 +1072,12 @@
 - model: conformity.requirement
   fields:
     code: A.8.2.2
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.8-A.8.2-A.8.2.2
+    name: ISIS-annex-a-A.8-A.8.2-A.8.2.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.8-A.8.2
+    - ISIS-annex-a-A.8-A.8.2
     title: Labelling of information
     description: ''
     level: 4
@@ -1087,12 +1087,12 @@
 - model: conformity.requirement
   fields:
     code: A.8.2.3
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.8-A.8.2-A.8.2.3
+    name: ISIS-annex-a-A.8-A.8.2-A.8.2.3
     order: 3
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.8-A.8.2
+    - ISIS-annex-a-A.8-A.8.2
     title: Handling of assets
     description: ''
     level: 4
@@ -1102,12 +1102,12 @@
 - model: conformity.requirement
   fields:
     code: A.8.3
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.8-A.8.3
+    name: ISIS-annex-a-A.8-A.8.3
     order: 3
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.8
+    - ISIS-annex-a-A.8
     title: Media handling
     description: ''
     level: 3
@@ -1117,12 +1117,12 @@
 - model: conformity.requirement
   fields:
     code: A.8.3.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.8-A.8.3-A.8.3.1
+    name: ISIS-annex-a-A.8-A.8.3-A.8.3.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.8-A.8.3
+    - ISIS-annex-a-A.8-A.8.3
     title: Management of removable media
     description: ''
     level: 4
@@ -1132,12 +1132,12 @@
 - model: conformity.requirement
   fields:
     code: A.8.3.2
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.8-A.8.3-A.8.3.2
+    name: ISIS-annex-a-A.8-A.8.3-A.8.3.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.8-A.8.3
+    - ISIS-annex-a-A.8-A.8.3
     title: Disposal of media
     description: ''
     level: 4
@@ -1147,12 +1147,12 @@
 - model: conformity.requirement
   fields:
     code: A.8.3.3
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.8-A.8.3-A.8.3.3
+    name: ISIS-annex-a-A.8-A.8.3-A.8.3.3
     order: 3
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.8-A.8.3
+    - ISIS-annex-a-A.8-A.8.3
     title: Physical media transfer
     description: ''
     level: 4
@@ -1162,12 +1162,12 @@
 - model: conformity.requirement
   fields:
     code: A.9
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.9
+    name: ISIS-annex-a-A.9
     order: 5
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a
+    - ISIS-annex-a
     title: Access control
     description: ''
     level: 2
@@ -1177,12 +1177,12 @@
 - model: conformity.requirement
   fields:
     code: A.9.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.9-A.9.1
+    name: ISIS-annex-a-A.9-A.9.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.9
+    - ISIS-annex-a-A.9
     title: Business requirements of access control
     description: ''
     level: 3
@@ -1192,12 +1192,12 @@
 - model: conformity.requirement
   fields:
     code: A.9.1.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.9-A.9.1-A.9.1.1
+    name: ISIS-annex-a-A.9-A.9.1-A.9.1.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.9-A.9.1
+    - ISIS-annex-a-A.9-A.9.1
     title: Access control policy
     description: ''
     level: 4
@@ -1207,12 +1207,12 @@
 - model: conformity.requirement
   fields:
     code: A.9.1.2
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.9-A.9.1-A.9.1.2
+    name: ISIS-annex-a-A.9-A.9.1-A.9.1.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.9-A.9.1
+    - ISIS-annex-a-A.9-A.9.1
     title: Access to networks and network services
     description: ''
     level: 4
@@ -1222,12 +1222,12 @@
 - model: conformity.requirement
   fields:
     code: A.9.2
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.9-A.9.2
+    name: ISIS-annex-a-A.9-A.9.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.9
+    - ISIS-annex-a-A.9
     title: User access management
     description: ''
     level: 3
@@ -1237,12 +1237,12 @@
 - model: conformity.requirement
   fields:
     code: A.9.2.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.9-A.9.2-A.9.2.1
+    name: ISIS-annex-a-A.9-A.9.2-A.9.2.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.9-A.9.2
+    - ISIS-annex-a-A.9-A.9.2
     title: User registration and de-registration
     description: ''
     level: 4
@@ -1252,12 +1252,12 @@
 - model: conformity.requirement
   fields:
     code: A.9.2.2
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.9-A.9.2-A.9.2.2
+    name: ISIS-annex-a-A.9-A.9.2-A.9.2.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.9-A.9.2
+    - ISIS-annex-a-A.9-A.9.2
     title: User access provisioning
     description: ''
     level: 4
@@ -1267,12 +1267,12 @@
 - model: conformity.requirement
   fields:
     code: A.9.2.3
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.9-A.9.2-A.9.2.3
+    name: ISIS-annex-a-A.9-A.9.2-A.9.2.3
     order: 3
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.9-A.9.2
+    - ISIS-annex-a-A.9-A.9.2
     title: Management of privileged access rights
     description: ''
     level: 4
@@ -1282,12 +1282,12 @@
 - model: conformity.requirement
   fields:
     code: A.9.2.4
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.9-A.9.2-A.9.2.4
+    name: ISIS-annex-a-A.9-A.9.2-A.9.2.4
     order: 4
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.9-A.9.2
+    - ISIS-annex-a-A.9-A.9.2
     title: Management of secret authentication information of users
     description: ''
     level: 4
@@ -1297,12 +1297,12 @@
 - model: conformity.requirement
   fields:
     code: A.9.2.5
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.9-A.9.2-A.9.2.5
+    name: ISIS-annex-a-A.9-A.9.2-A.9.2.5
     order: 5
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.9-A.9.2
+    - ISIS-annex-a-A.9-A.9.2
     title: Review of user access rights
     description: ''
     level: 4
@@ -1312,12 +1312,12 @@
 - model: conformity.requirement
   fields:
     code: A.9.2.6
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.9-A.9.2-A.9.2.6
+    name: ISIS-annex-a-A.9-A.9.2-A.9.2.6
     order: 6
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.9-A.9.2
+    - ISIS-annex-a-A.9-A.9.2
     title: Removal or adjustment of access rights
     description: ''
     level: 4
@@ -1327,12 +1327,12 @@
 - model: conformity.requirement
   fields:
     code: A.9.3
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.9-A.9.3
+    name: ISIS-annex-a-A.9-A.9.3
     order: 3
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.9
+    - ISIS-annex-a-A.9
     title: User responsibilities
     description: ''
     level: 3
@@ -1342,12 +1342,12 @@
 - model: conformity.requirement
   fields:
     code: A.9.3.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.9-A.9.3-A.9.3.1
+    name: ISIS-annex-a-A.9-A.9.3-A.9.3.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.9-A.9.3
+    - ISIS-annex-a-A.9-A.9.3
     title: Use of secret authentication information
     description: ''
     level: 4
@@ -1357,12 +1357,12 @@
 - model: conformity.requirement
   fields:
     code: A.9.4
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.9-A.9.4
+    name: ISIS-annex-a-A.9-A.9.4
     order: 4
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.9
+    - ISIS-annex-a-A.9
     title: System and application access control
     description: ''
     level: 3
@@ -1372,12 +1372,12 @@
 - model: conformity.requirement
   fields:
     code: A.9.4.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.9-A.9.4-A.9.4.1
+    name: ISIS-annex-a-A.9-A.9.4-A.9.4.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.9-A.9.4
+    - ISIS-annex-a-A.9-A.9.4
     title: Information access restriction
     description: ''
     level: 4
@@ -1387,12 +1387,12 @@
 - model: conformity.requirement
   fields:
     code: A.9.4.2
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.9-A.9.4-A.9.4.2
+    name: ISIS-annex-a-A.9-A.9.4-A.9.4.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.9-A.9.4
+    - ISIS-annex-a-A.9-A.9.4
     title: Secure log-on procedures
     description: ''
     level: 4
@@ -1402,12 +1402,12 @@
 - model: conformity.requirement
   fields:
     code: A.9.4.3
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.9-A.9.4-A.9.4.3
+    name: ISIS-annex-a-A.9-A.9.4-A.9.4.3
     order: 3
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.9-A.9.4
+    - ISIS-annex-a-A.9-A.9.4
     title: Password management system
     description: ''
     level: 4
@@ -1417,12 +1417,12 @@
 - model: conformity.requirement
   fields:
     code: A.9.4.4
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.9-A.9.4-A.9.4.4
+    name: ISIS-annex-a-A.9-A.9.4-A.9.4.4
     order: 4
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.9-A.9.4
+    - ISIS-annex-a-A.9-A.9.4
     title: Use of privileged utility programs
     description: ''
     level: 4
@@ -1432,12 +1432,12 @@
 - model: conformity.requirement
   fields:
     code: A.9.4.5
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.9-A.9.4-A.9.4.5
+    name: ISIS-annex-a-A.9-A.9.4-A.9.4.5
     order: 5
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.9-A.9.4
+    - ISIS-annex-a-A.9-A.9.4
     title: Access control to program source code
     description: ''
     level: 4
@@ -1447,12 +1447,12 @@
 - model: conformity.requirement
   fields:
     code: A.10
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.10
+    name: ISIS-annex-a-A.10
     order: 6
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a
+    - ISIS-annex-a
     title: Cryptography
     description: ''
     level: 2
@@ -1462,12 +1462,12 @@
 - model: conformity.requirement
   fields:
     code: A.10.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.10-A.10.1
+    name: ISIS-annex-a-A.10-A.10.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.10
+    - ISIS-annex-a-A.10
     title: Cryptographic controls
     description: ''
     level: 3
@@ -1477,12 +1477,12 @@
 - model: conformity.requirement
   fields:
     code: A.10.1.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.10-A.10.1-A.10.1.1
+    name: ISIS-annex-a-A.10-A.10.1-A.10.1.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.10-A.10.1
+    - ISIS-annex-a-A.10-A.10.1
     title: Policy on the use of cryptographic controls
     description: ''
     level: 4
@@ -1492,12 +1492,12 @@
 - model: conformity.requirement
   fields:
     code: A.10.1.2
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.10-A.10.1-A.10.1.2
+    name: ISIS-annex-a-A.10-A.10.1-A.10.1.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.10-A.10.1
+    - ISIS-annex-a-A.10-A.10.1
     title: Key management
     description: ''
     level: 4
@@ -1507,12 +1507,12 @@
 - model: conformity.requirement
   fields:
     code: A.11
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.11
+    name: ISIS-annex-a-A.11
     order: 7
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a
+    - ISIS-annex-a
     title: Physical and environmental security
     description: ''
     level: 2
@@ -1522,12 +1522,12 @@
 - model: conformity.requirement
   fields:
     code: A.11.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.11-A.11.1
+    name: ISIS-annex-a-A.11-A.11.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.11
+    - ISIS-annex-a-A.11
     title: Secure areas
     description: ''
     level: 3
@@ -1537,12 +1537,12 @@
 - model: conformity.requirement
   fields:
     code: A.11.1.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.11-A.11.1-A.11.1.1
+    name: ISIS-annex-a-A.11-A.11.1-A.11.1.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.11-A.11.1
+    - ISIS-annex-a-A.11-A.11.1
     title: Physical security perimeter
     description: ''
     level: 4
@@ -1552,12 +1552,12 @@
 - model: conformity.requirement
   fields:
     code: A.11.1.2
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.11-A.11.1-A.11.1.2
+    name: ISIS-annex-a-A.11-A.11.1-A.11.1.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.11-A.11.1
+    - ISIS-annex-a-A.11-A.11.1
     title: Physical entry controls
     description: ''
     level: 4
@@ -1567,12 +1567,12 @@
 - model: conformity.requirement
   fields:
     code: A.11.1.3
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.11-A.11.1-A.11.1.3
+    name: ISIS-annex-a-A.11-A.11.1-A.11.1.3
     order: 3
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.11-A.11.1
+    - ISIS-annex-a-A.11-A.11.1
     title: Securing offices, rooms and facilities
     description: ''
     level: 4
@@ -1582,12 +1582,12 @@
 - model: conformity.requirement
   fields:
     code: A.11.1.4
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.11-A.11.1-A.11.1.4
+    name: ISIS-annex-a-A.11-A.11.1-A.11.1.4
     order: 4
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.11-A.11.1
+    - ISIS-annex-a-A.11-A.11.1
     title: Protecting against external and environmental threats
     description: ''
     level: 4
@@ -1597,12 +1597,12 @@
 - model: conformity.requirement
   fields:
     code: A.11.1.5
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.11-A.11.1-A.11.1.5
+    name: ISIS-annex-a-A.11-A.11.1-A.11.1.5
     order: 5
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.11-A.11.1
+    - ISIS-annex-a-A.11-A.11.1
     title: Working in secure areas
     description: ''
     level: 4
@@ -1612,12 +1612,12 @@
 - model: conformity.requirement
   fields:
     code: A.11.1.6
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.11-A.11.1-A.11.1.6
+    name: ISIS-annex-a-A.11-A.11.1-A.11.1.6
     order: 6
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.11-A.11.1
+    - ISIS-annex-a-A.11-A.11.1
     title: Delivery and loading areas
     description: ''
     level: 4
@@ -1627,12 +1627,12 @@
 - model: conformity.requirement
   fields:
     code: A.11.2
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.11-A.11.2
+    name: ISIS-annex-a-A.11-A.11.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.11
+    - ISIS-annex-a-A.11
     title: Equipment
     description: ''
     level: 3
@@ -1642,12 +1642,12 @@
 - model: conformity.requirement
   fields:
     code: A.11.2.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.11-A.11.2-A.11.2.1
+    name: ISIS-annex-a-A.11-A.11.2-A.11.2.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.11-A.11.2
+    - ISIS-annex-a-A.11-A.11.2
     title: Equipment siting and protection
     description: ''
     level: 4
@@ -1657,12 +1657,12 @@
 - model: conformity.requirement
   fields:
     code: A.11.2.2
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.11-A.11.2-A.11.2.2
+    name: ISIS-annex-a-A.11-A.11.2-A.11.2.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.11-A.11.2
+    - ISIS-annex-a-A.11-A.11.2
     title: Supporting utilities
     description: ''
     level: 4
@@ -1672,12 +1672,12 @@
 - model: conformity.requirement
   fields:
     code: A.11.2.3
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.11-A.11.2-A.11.2.3
+    name: ISIS-annex-a-A.11-A.11.2-A.11.2.3
     order: 3
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.11-A.11.2
+    - ISIS-annex-a-A.11-A.11.2
     title: Cabling security
     description: ''
     level: 4
@@ -1687,12 +1687,12 @@
 - model: conformity.requirement
   fields:
     code: A.11.2.4
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.11-A.11.2-A.11.2.4
+    name: ISIS-annex-a-A.11-A.11.2-A.11.2.4
     order: 4
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.11-A.11.2
+    - ISIS-annex-a-A.11-A.11.2
     title: Equipment maintenance
     description: ''
     level: 4
@@ -1702,12 +1702,12 @@
 - model: conformity.requirement
   fields:
     code: A.11.2.5
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.11-A.11.2-A.11.2.5
+    name: ISIS-annex-a-A.11-A.11.2-A.11.2.5
     order: 5
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.11-A.11.2
+    - ISIS-annex-a-A.11-A.11.2
     title: Removal of assets
     description: ''
     level: 4
@@ -1717,12 +1717,12 @@
 - model: conformity.requirement
   fields:
     code: A.11.2.6
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.11-A.11.2-A.11.2.6
+    name: ISIS-annex-a-A.11-A.11.2-A.11.2.6
     order: 6
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.11-A.11.2
+    - ISIS-annex-a-A.11-A.11.2
     title: Security of equipment and assets off-premises
     description: ''
     level: 4
@@ -1732,12 +1732,12 @@
 - model: conformity.requirement
   fields:
     code: A.11.2.7
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.11-A.11.2-A.11.2.7
+    name: ISIS-annex-a-A.11-A.11.2-A.11.2.7
     order: 7
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.11-A.11.2
+    - ISIS-annex-a-A.11-A.11.2
     title: Secure disposal or reuse of equipment
     description: ''
     level: 4
@@ -1747,12 +1747,12 @@
 - model: conformity.requirement
   fields:
     code: A.11.2.8
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.11-A.11.2-A.11.2.8
+    name: ISIS-annex-a-A.11-A.11.2-A.11.2.8
     order: 8
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.11-A.11.2
+    - ISIS-annex-a-A.11-A.11.2
     title: Unattended user equipment
     description: ''
     level: 4
@@ -1762,12 +1762,12 @@
 - model: conformity.requirement
   fields:
     code: A.11.2.9
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.11-A.11.2-A.11.2.9
+    name: ISIS-annex-a-A.11-A.11.2-A.11.2.9
     order: 9
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.11-A.11.2
+    - ISIS-annex-a-A.11-A.11.2
     title: Clear desk and clear screen policy
     description: ''
     level: 4
@@ -1777,12 +1777,12 @@
 - model: conformity.requirement
   fields:
     code: A.12
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.12
+    name: ISIS-annex-a-A.12
     order: 8
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a
+    - ISIS-annex-a
     title: Operations security
     description: ''
     level: 2
@@ -1792,12 +1792,12 @@
 - model: conformity.requirement
   fields:
     code: A.12.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.12-A.12.1
+    name: ISIS-annex-a-A.12-A.12.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.12
+    - ISIS-annex-a-A.12
     title: Operational procedures and responsibilities
     description: ''
     level: 3
@@ -1807,12 +1807,12 @@
 - model: conformity.requirement
   fields:
     code: A.12.1.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.12-A.12.1-A.12.1.1
+    name: ISIS-annex-a-A.12-A.12.1-A.12.1.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.12-A.12.1
+    - ISIS-annex-a-A.12-A.12.1
     title: Documented operating procedures
     description: ''
     level: 4
@@ -1822,12 +1822,12 @@
 - model: conformity.requirement
   fields:
     code: A.12.1.2
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.12-A.12.1-A.12.1.2
+    name: ISIS-annex-a-A.12-A.12.1-A.12.1.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.12-A.12.1
+    - ISIS-annex-a-A.12-A.12.1
     title: Change management
     description: ''
     level: 4
@@ -1837,12 +1837,12 @@
 - model: conformity.requirement
   fields:
     code: A.12.1.3
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.12-A.12.1-A.12.1.3
+    name: ISIS-annex-a-A.12-A.12.1-A.12.1.3
     order: 3
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.12-A.12.1
+    - ISIS-annex-a-A.12-A.12.1
     title: Capacity management
     description: ''
     level: 4
@@ -1852,12 +1852,12 @@
 - model: conformity.requirement
   fields:
     code: A.12.1.4
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.12-A.12.1-A.12.1.4
+    name: ISIS-annex-a-A.12-A.12.1-A.12.1.4
     order: 4
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.12-A.12.1
+    - ISIS-annex-a-A.12-A.12.1
     title: Separation of development, testing and operational environments
     description: ''
     level: 4
@@ -1867,12 +1867,12 @@
 - model: conformity.requirement
   fields:
     code: A.12.2
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.12-A.12.2
+    name: ISIS-annex-a-A.12-A.12.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.12
+    - ISIS-annex-a-A.12
     title: Protection from malware
     description: ''
     level: 3
@@ -1882,12 +1882,12 @@
 - model: conformity.requirement
   fields:
     code: A.12.2.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.12-A.12.2-A.12.2.1
+    name: ISIS-annex-a-A.12-A.12.2-A.12.2.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.12-A.12.2
+    - ISIS-annex-a-A.12-A.12.2
     title: Controls against malware
     description: ''
     level: 4
@@ -1897,12 +1897,12 @@
 - model: conformity.requirement
   fields:
     code: A.12.3
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.12-A.12.3
+    name: ISIS-annex-a-A.12-A.12.3
     order: 3
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.12
+    - ISIS-annex-a-A.12
     title: Backup
     description: ''
     level: 3
@@ -1912,12 +1912,12 @@
 - model: conformity.requirement
   fields:
     code: A.12.3.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.12-A.12.3-A.12.3.1
+    name: ISIS-annex-a-A.12-A.12.3-A.12.3.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.12-A.12.3
+    - ISIS-annex-a-A.12-A.12.3
     title: Information backup
     description: ''
     level: 4
@@ -1927,12 +1927,12 @@
 - model: conformity.requirement
   fields:
     code: A.12.4
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.12-A.12.4
+    name: ISIS-annex-a-A.12-A.12.4
     order: 4
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.12
+    - ISIS-annex-a-A.12
     title: Logging and monitoring
     description: ''
     level: 3
@@ -1942,12 +1942,12 @@
 - model: conformity.requirement
   fields:
     code: A.12.4.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.12-A.12.4-A.12.4.1
+    name: ISIS-annex-a-A.12-A.12.4-A.12.4.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.12-A.12.4
+    - ISIS-annex-a-A.12-A.12.4
     title: Event logging
     description: ''
     level: 4
@@ -1957,12 +1957,12 @@
 - model: conformity.requirement
   fields:
     code: A.12.4.2
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.12-A.12.4-A.12.4.2
+    name: ISIS-annex-a-A.12-A.12.4-A.12.4.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.12-A.12.4
+    - ISIS-annex-a-A.12-A.12.4
     title: Protection of log information
     description: ''
     level: 4
@@ -1972,12 +1972,12 @@
 - model: conformity.requirement
   fields:
     code: A.12.4.3
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.12-A.12.4-A.12.4.3
+    name: ISIS-annex-a-A.12-A.12.4-A.12.4.3
     order: 3
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.12-A.12.4
+    - ISIS-annex-a-A.12-A.12.4
     title: Administrator and operator logs
     description: ''
     level: 4
@@ -1987,12 +1987,12 @@
 - model: conformity.requirement
   fields:
     code: A.12.4.4
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.12-A.12.4-A.12.4.4
+    name: ISIS-annex-a-A.12-A.12.4-A.12.4.4
     order: 4
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.12-A.12.4
+    - ISIS-annex-a-A.12-A.12.4
     title: Clock synchronisation
     description: ''
     level: 4
@@ -2002,12 +2002,12 @@
 - model: conformity.requirement
   fields:
     code: A.12.5
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.12-A.12.5
+    name: ISIS-annex-a-A.12-A.12.5
     order: 5
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.12
+    - ISIS-annex-a-A.12
     title: Control of operational software
     description: ''
     level: 3
@@ -2017,12 +2017,12 @@
 - model: conformity.requirement
   fields:
     code: A.12.5.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.12-A.12.5-A.12.5.1
+    name: ISIS-annex-a-A.12-A.12.5-A.12.5.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.12-A.12.5
+    - ISIS-annex-a-A.12-A.12.5
     title: Installation of software on operational systems
     description: ''
     level: 4
@@ -2032,12 +2032,12 @@
 - model: conformity.requirement
   fields:
     code: A.12.6
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.12-A.12.6
+    name: ISIS-annex-a-A.12-A.12.6
     order: 6
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.12
+    - ISIS-annex-a-A.12
     title: Technical vulnerability management
     description: ''
     level: 3
@@ -2047,12 +2047,12 @@
 - model: conformity.requirement
   fields:
     code: A.12.6.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.12-A.12.6-A.12.6.1
+    name: ISIS-annex-a-A.12-A.12.6-A.12.6.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.12-A.12.6
+    - ISIS-annex-a-A.12-A.12.6
     title: Management of technial vulnerabilities
     description: ''
     level: 4
@@ -2062,12 +2062,12 @@
 - model: conformity.requirement
   fields:
     code: A.12.6.2
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.12-A.12.6-A.12.6.2
+    name: ISIS-annex-a-A.12-A.12.6-A.12.6.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.12-A.12.6
+    - ISIS-annex-a-A.12-A.12.6
     title: Restrictions on software installation
     description: ''
     level: 4
@@ -2077,12 +2077,12 @@
 - model: conformity.requirement
   fields:
     code: A.12.7
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.12-A.12.7
+    name: ISIS-annex-a-A.12-A.12.7
     order: 7
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.12
+    - ISIS-annex-a-A.12
     title: Information systems audit considerations
     description: ''
     level: 3
@@ -2092,12 +2092,12 @@
 - model: conformity.requirement
   fields:
     code: A.12.7.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.12-A.12.7-A.12.7.1
+    name: ISIS-annex-a-A.12-A.12.7-A.12.7.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.12-A.12.7
+    - ISIS-annex-a-A.12-A.12.7
     title: Information systems audit controls
     description: ''
     level: 4
@@ -2107,12 +2107,12 @@
 - model: conformity.requirement
   fields:
     code: A.13
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.13
+    name: ISIS-annex-a-A.13
     order: 9
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a
+    - ISIS-annex-a
     title: Communications security
     description: ''
     level: 2
@@ -2122,12 +2122,12 @@
 - model: conformity.requirement
   fields:
     code: A.13.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.13-A.13.1
+    name: ISIS-annex-a-A.13-A.13.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.13
+    - ISIS-annex-a-A.13
     title: Network security management
     description: ''
     level: 3
@@ -2137,12 +2137,12 @@
 - model: conformity.requirement
   fields:
     code: A.13.1.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.13-A.13.1-A.13.1.1
+    name: ISIS-annex-a-A.13-A.13.1-A.13.1.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.13-A.13.1
+    - ISIS-annex-a-A.13-A.13.1
     title: Network controls
     description: ''
     level: 4
@@ -2152,12 +2152,12 @@
 - model: conformity.requirement
   fields:
     code: A.13.1.2
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.13-A.13.1-A.13.1.2
+    name: ISIS-annex-a-A.13-A.13.1-A.13.1.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.13-A.13.1
+    - ISIS-annex-a-A.13-A.13.1
     title: Security of network services
     description: ''
     level: 4
@@ -2167,12 +2167,12 @@
 - model: conformity.requirement
   fields:
     code: A.13.1.3
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.13-A.13.1-A.13.1.3
+    name: ISIS-annex-a-A.13-A.13.1-A.13.1.3
     order: 3
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.13-A.13.1
+    - ISIS-annex-a-A.13-A.13.1
     title: Segregation in networks
     description: ''
     level: 4
@@ -2182,12 +2182,12 @@
 - model: conformity.requirement
   fields:
     code: A.13.2
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.13-A.13.2
+    name: ISIS-annex-a-A.13-A.13.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.13
+    - ISIS-annex-a-A.13
     title: Information transfer
     description: ''
     level: 3
@@ -2197,12 +2197,12 @@
 - model: conformity.requirement
   fields:
     code: A.13.2.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.13-A.13.2-A.13.2.1
+    name: ISIS-annex-a-A.13-A.13.2-A.13.2.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.13-A.13.2
+    - ISIS-annex-a-A.13-A.13.2
     title: Information transfer policies and procedures
     description: ''
     level: 4
@@ -2212,12 +2212,12 @@
 - model: conformity.requirement
   fields:
     code: A.13.2.2
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.13-A.13.2-A.13.2.2
+    name: ISIS-annex-a-A.13-A.13.2-A.13.2.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.13-A.13.2
+    - ISIS-annex-a-A.13-A.13.2
     title: Agreements on information transfer
     description: ''
     level: 4
@@ -2227,12 +2227,12 @@
 - model: conformity.requirement
   fields:
     code: A.13.2.3
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.13-A.13.2-A.13.2.3
+    name: ISIS-annex-a-A.13-A.13.2-A.13.2.3
     order: 3
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.13-A.13.2
+    - ISIS-annex-a-A.13-A.13.2
     title: Electronic messaging
     description: ''
     level: 4
@@ -2242,12 +2242,12 @@
 - model: conformity.requirement
   fields:
     code: A.13.2.4
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.13-A.13.2-A.13.2.4
+    name: ISIS-annex-a-A.13-A.13.2-A.13.2.4
     order: 4
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.13-A.13.2
+    - ISIS-annex-a-A.13-A.13.2
     title: Confidentiality or non-disclosure agreements
     description: ''
     level: 4
@@ -2257,12 +2257,12 @@
 - model: conformity.requirement
   fields:
     code: A.14
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.14
+    name: ISIS-annex-a-A.14
     order: 10
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a
+    - ISIS-annex-a
     title: System acquisition, development and maintenance
     description: ''
     level: 2
@@ -2272,12 +2272,12 @@
 - model: conformity.requirement
   fields:
     code: A.14.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.14-A.14.1
+    name: ISIS-annex-a-A.14-A.14.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.14
+    - ISIS-annex-a-A.14
     title: Security requirements of information systems
     description: ''
     level: 3
@@ -2287,12 +2287,12 @@
 - model: conformity.requirement
   fields:
     code: A.14.1.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.14-A.14.1-A.14.1.1
+    name: ISIS-annex-a-A.14-A.14.1-A.14.1.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.14-A.14.1
+    - ISIS-annex-a-A.14-A.14.1
     title: Information security requirements analysis and specification
     description: ''
     level: 4
@@ -2302,12 +2302,12 @@
 - model: conformity.requirement
   fields:
     code: A.14.1.2
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.14-A.14.1-A.14.1.2
+    name: ISIS-annex-a-A.14-A.14.1-A.14.1.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.14-A.14.1
+    - ISIS-annex-a-A.14-A.14.1
     title: Securing application services on public networks
     description: ''
     level: 4
@@ -2317,12 +2317,12 @@
 - model: conformity.requirement
   fields:
     code: A.14.1.3
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.14-A.14.1-A.14.1.3
+    name: ISIS-annex-a-A.14-A.14.1-A.14.1.3
     order: 3
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.14-A.14.1
+    - ISIS-annex-a-A.14-A.14.1
     title: Protecting application services transactions
     description: ''
     level: 4
@@ -2332,12 +2332,12 @@
 - model: conformity.requirement
   fields:
     code: A.14.2
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.14-A.14.2
+    name: ISIS-annex-a-A.14-A.14.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.14
+    - ISIS-annex-a-A.14
     title: Security in development and support processes
     description: ''
     level: 3
@@ -2347,12 +2347,12 @@
 - model: conformity.requirement
   fields:
     code: A.14.2.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.14-A.14.2-A.14.2.1
+    name: ISIS-annex-a-A.14-A.14.2-A.14.2.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.14-A.14.2
+    - ISIS-annex-a-A.14-A.14.2
     title: Secure development policy
     description: ''
     level: 4
@@ -2362,12 +2362,12 @@
 - model: conformity.requirement
   fields:
     code: A.14.2.2
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.14-A.14.2-A.14.2.2
+    name: ISIS-annex-a-A.14-A.14.2-A.14.2.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.14-A.14.2
+    - ISIS-annex-a-A.14-A.14.2
     title: System change control procedures
     description: ''
     level: 4
@@ -2377,12 +2377,12 @@
 - model: conformity.requirement
   fields:
     code: A.14.2.3
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.14-A.14.2-A.14.2.3
+    name: ISIS-annex-a-A.14-A.14.2-A.14.2.3
     order: 3
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.14-A.14.2
+    - ISIS-annex-a-A.14-A.14.2
     title: Technical review of applications after operating platform changes
     description: ''
     level: 4
@@ -2392,12 +2392,12 @@
 - model: conformity.requirement
   fields:
     code: A.14.2.4
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.14-A.14.2-A.14.2.4
+    name: ISIS-annex-a-A.14-A.14.2-A.14.2.4
     order: 4
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.14-A.14.2
+    - ISIS-annex-a-A.14-A.14.2
     title: Restrictions on changes to software packages
     description: ''
     level: 4
@@ -2407,12 +2407,12 @@
 - model: conformity.requirement
   fields:
     code: A.14.2.5
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.14-A.14.2-A.14.2.5
+    name: ISIS-annex-a-A.14-A.14.2-A.14.2.5
     order: 5
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.14-A.14.2
+    - ISIS-annex-a-A.14-A.14.2
     title: Secure system engineering principles
     description: ''
     level: 4
@@ -2422,12 +2422,12 @@
 - model: conformity.requirement
   fields:
     code: A.14.2.6
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.14-A.14.2-A.14.2.6
+    name: ISIS-annex-a-A.14-A.14.2-A.14.2.6
     order: 6
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.14-A.14.2
+    - ISIS-annex-a-A.14-A.14.2
     title: Secure development environment
     description: ''
     level: 4
@@ -2437,12 +2437,12 @@
 - model: conformity.requirement
   fields:
     code: A.14.2.7
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.14-A.14.2-A.14.2.7
+    name: ISIS-annex-a-A.14-A.14.2-A.14.2.7
     order: 7
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.14-A.14.2
+    - ISIS-annex-a-A.14-A.14.2
     title: Outsourced development
     description: ''
     level: 4
@@ -2452,12 +2452,12 @@
 - model: conformity.requirement
   fields:
     code: A.14.2.8
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.14-A.14.2-A.14.2.8
+    name: ISIS-annex-a-A.14-A.14.2-A.14.2.8
     order: 8
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.14-A.14.2
+    - ISIS-annex-a-A.14-A.14.2
     title: System security testing
     description: ''
     level: 4
@@ -2467,12 +2467,12 @@
 - model: conformity.requirement
   fields:
     code: A.14.2.9
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.14-A.14.2-A.14.2.9
+    name: ISIS-annex-a-A.14-A.14.2-A.14.2.9
     order: 9
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.14-A.14.2
+    - ISIS-annex-a-A.14-A.14.2
     title: System acceptance testing
     description: ''
     level: 4
@@ -2482,12 +2482,12 @@
 - model: conformity.requirement
   fields:
     code: A.14.3
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.14-A.14.3
+    name: ISIS-annex-a-A.14-A.14.3
     order: 3
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.14
+    - ISIS-annex-a-A.14
     title: Test data
     description: ''
     level: 3
@@ -2497,12 +2497,12 @@
 - model: conformity.requirement
   fields:
     code: A.14.3.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.14-A.14.3-A.14.3.1
+    name: ISIS-annex-a-A.14-A.14.3-A.14.3.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.14-A.14.3
+    - ISIS-annex-a-A.14-A.14.3
     title: Protection of test data
     description: ''
     level: 4
@@ -2512,12 +2512,12 @@
 - model: conformity.requirement
   fields:
     code: A.15
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.15
+    name: ISIS-annex-a-A.15
     order: 11
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a
+    - ISIS-annex-a
     title: Supplier relationships
     description: ''
     level: 2
@@ -2527,12 +2527,12 @@
 - model: conformity.requirement
   fields:
     code: A.15.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.15-A.15.1
+    name: ISIS-annex-a-A.15-A.15.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.15
+    - ISIS-annex-a-A.15
     title: Information security in supplier relationships
     description: ''
     level: 3
@@ -2542,12 +2542,12 @@
 - model: conformity.requirement
   fields:
     code: A.15.1.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.15-A.15.1-A.15.1.1
+    name: ISIS-annex-a-A.15-A.15.1-A.15.1.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.15-A.15.1
+    - ISIS-annex-a-A.15-A.15.1
     title: Information security policy for supplier relationships
     description: ''
     level: 4
@@ -2557,12 +2557,12 @@
 - model: conformity.requirement
   fields:
     code: A.15.1.2
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.15-A.15.1-A.15.1.2
+    name: ISIS-annex-a-A.15-A.15.1-A.15.1.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.15-A.15.1
+    - ISIS-annex-a-A.15-A.15.1
     title: Addressing security within supplier agreements
     description: ''
     level: 4
@@ -2572,12 +2572,12 @@
 - model: conformity.requirement
   fields:
     code: A.15.1.3
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.15-A.15.1-A.15.1.3
+    name: ISIS-annex-a-A.15-A.15.1-A.15.1.3
     order: 3
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.15-A.15.1
+    - ISIS-annex-a-A.15-A.15.1
     title: Information and communication technology supply chain
     description: ''
     level: 4
@@ -2587,12 +2587,12 @@
 - model: conformity.requirement
   fields:
     code: A.15.2
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.15-A.15.2
+    name: ISIS-annex-a-A.15-A.15.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.15
+    - ISIS-annex-a-A.15
     title: Supplier service delivery management
     description: ''
     level: 3
@@ -2602,12 +2602,12 @@
 - model: conformity.requirement
   fields:
     code: A.15.2.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.15-A.15.2-A.15.2.1
+    name: ISIS-annex-a-A.15-A.15.2-A.15.2.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.15-A.15.2
+    - ISIS-annex-a-A.15-A.15.2
     title: Monitoring and review of supplier services
     description: ''
     level: 4
@@ -2617,12 +2617,12 @@
 - model: conformity.requirement
   fields:
     code: A.15.2.2
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.15-A.15.2-A.15.2.2
+    name: ISIS-annex-a-A.15-A.15.2-A.15.2.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.15-A.15.2
+    - ISIS-annex-a-A.15-A.15.2
     title: Managing changes to supplier services
     description: ''
     level: 4
@@ -2632,12 +2632,12 @@
 - model: conformity.requirement
   fields:
     code: A.16
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.16
+    name: ISIS-annex-a-A.16
     order: 12
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a
+    - ISIS-annex-a
     title: Information security incident management
     description: ''
     level: 2
@@ -2647,12 +2647,12 @@
 - model: conformity.requirement
   fields:
     code: A.16.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.16-A.16.1
+    name: ISIS-annex-a-A.16-A.16.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.16
+    - ISIS-annex-a-A.16
     title: Management of information security incidents and improvements
     description: ''
     level: 3
@@ -2662,12 +2662,12 @@
 - model: conformity.requirement
   fields:
     code: A.16.1.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.16-A.16.1-A.16.1.1
+    name: ISIS-annex-a-A.16-A.16.1-A.16.1.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.16-A.16.1
+    - ISIS-annex-a-A.16-A.16.1
     title: Responsibilities and procedures
     description: ''
     level: 4
@@ -2677,12 +2677,12 @@
 - model: conformity.requirement
   fields:
     code: A.16.1.2
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.16-A.16.1-A.16.1.2
+    name: ISIS-annex-a-A.16-A.16.1-A.16.1.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.16-A.16.1
+    - ISIS-annex-a-A.16-A.16.1
     title: Reporting information security events
     description: ''
     level: 4
@@ -2692,12 +2692,12 @@
 - model: conformity.requirement
   fields:
     code: A.16.1.3
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.16-A.16.1-A.16.1.3
+    name: ISIS-annex-a-A.16-A.16.1-A.16.1.3
     order: 3
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.16-A.16.1
+    - ISIS-annex-a-A.16-A.16.1
     title: Reporting information security weaknesses
     description: ''
     level: 4
@@ -2707,12 +2707,12 @@
 - model: conformity.requirement
   fields:
     code: A.16.1.4
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.16-A.16.1-A.16.1.4
+    name: ISIS-annex-a-A.16-A.16.1-A.16.1.4
     order: 4
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.16-A.16.1
+    - ISIS-annex-a-A.16-A.16.1
     title: Assessment of and decision on information security events
     description: ''
     level: 4
@@ -2722,12 +2722,12 @@
 - model: conformity.requirement
   fields:
     code: A.16.1.5
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.16-A.16.1-A.16.1.5
+    name: ISIS-annex-a-A.16-A.16.1-A.16.1.5
     order: 5
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.16-A.16.1
+    - ISIS-annex-a-A.16-A.16.1
     title: Response to information security incidents
     description: ''
     level: 4
@@ -2737,12 +2737,12 @@
 - model: conformity.requirement
   fields:
     code: A.16.1.6
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.16-A.16.1-A.16.1.6
+    name: ISIS-annex-a-A.16-A.16.1-A.16.1.6
     order: 6
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.16-A.16.1
+    - ISIS-annex-a-A.16-A.16.1
     title: Learning from information security incidents
     description: ''
     level: 4
@@ -2752,12 +2752,12 @@
 - model: conformity.requirement
   fields:
     code: A.16.1.7
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.16-A.16.1-A.16.1.7
+    name: ISIS-annex-a-A.16-A.16.1-A.16.1.7
     order: 7
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.16-A.16.1
+    - ISIS-annex-a-A.16-A.16.1
     title: Collection of evidence
     description: ''
     level: 4
@@ -2767,12 +2767,12 @@
 - model: conformity.requirement
   fields:
     code: A.17
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.17
+    name: ISIS-annex-a-A.17
     order: 13
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a
+    - ISIS-annex-a
     title: Information security aspects of business continuity management
     description: ''
     level: 2
@@ -2782,12 +2782,12 @@
 - model: conformity.requirement
   fields:
     code: A.17.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.17-A.17.1
+    name: ISIS-annex-a-A.17-A.17.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.17
+    - ISIS-annex-a-A.17
     title: Information security continuity
     description: ''
     level: 3
@@ -2797,12 +2797,12 @@
 - model: conformity.requirement
   fields:
     code: A.17.1.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.17-A.17.1-A.17.1.1
+    name: ISIS-annex-a-A.17-A.17.1-A.17.1.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.17-A.17.1
+    - ISIS-annex-a-A.17-A.17.1
     title: Planning information security continuity
     description: ''
     level: 4
@@ -2812,12 +2812,12 @@
 - model: conformity.requirement
   fields:
     code: A.17.1.2
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.17-A.17.1-A.17.1.2
+    name: ISIS-annex-a-A.17-A.17.1-A.17.1.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.17-A.17.1
+    - ISIS-annex-a-A.17-A.17.1
     title: Implementing information security continuity
     description: ''
     level: 4
@@ -2827,12 +2827,12 @@
 - model: conformity.requirement
   fields:
     code: A.17.1.3
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.17-A.17.1-A.17.1.3
+    name: ISIS-annex-a-A.17-A.17.1-A.17.1.3
     order: 3
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.17-A.17.1
+    - ISIS-annex-a-A.17-A.17.1
     title: Verify, review and evaluate information security continuity
     description: ''
     level: 4
@@ -2842,12 +2842,12 @@
 - model: conformity.requirement
   fields:
     code: A.17.2
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.17-A.17.2
+    name: ISIS-annex-a-A.17-A.17.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.17
+    - ISIS-annex-a-A.17
     title: Redundancies
     description: ''
     level: 3
@@ -2857,12 +2857,12 @@
 - model: conformity.requirement
   fields:
     code: A.17.2.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.17-A.17.2-A.17.2.1
+    name: ISIS-annex-a-A.17-A.17.2-A.17.2.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.17-A.17.2
+    - ISIS-annex-a-A.17-A.17.2
     title: Availability of information processing facilities
     description: ''
     level: 4
@@ -2872,12 +2872,12 @@
 - model: conformity.requirement
   fields:
     code: A.18
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.18
+    name: ISIS-annex-a-A.18
     order: 14
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a
+    - ISIS-annex-a
     title: Compliance
     description: ''
     level: 2
@@ -2887,12 +2887,12 @@
 - model: conformity.requirement
   fields:
     code: A.18.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.18-A.18.1
+    name: ISIS-annex-a-A.18-A.18.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.18
+    - ISIS-annex-a-A.18
     title: Compliance with legal and contractual requirements
     description: ''
     level: 3
@@ -2902,12 +2902,12 @@
 - model: conformity.requirement
   fields:
     code: A.18.1.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.18-A.18.1-A.18.1.1
+    name: ISIS-annex-a-A.18-A.18.1-A.18.1.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.18-A.18.1
+    - ISIS-annex-a-A.18-A.18.1
     title: Identification of applicable legislation and contractual requirements
     description: ''
     level: 4
@@ -2917,12 +2917,12 @@
 - model: conformity.requirement
   fields:
     code: A.18.1.2
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.18-A.18.1-A.18.1.2
+    name: ISIS-annex-a-A.18-A.18.1-A.18.1.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.18-A.18.1
+    - ISIS-annex-a-A.18-A.18.1
     title: Intellectual property rights
     description: ''
     level: 4
@@ -2932,12 +2932,12 @@
 - model: conformity.requirement
   fields:
     code: A.18.1.3
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.18-A.18.1-A.18.1.3
+    name: ISIS-annex-a-A.18-A.18.1-A.18.1.3
     order: 3
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.18-A.18.1
+    - ISIS-annex-a-A.18-A.18.1
     title: Protection of records
     description: ''
     level: 4
@@ -2947,12 +2947,12 @@
 - model: conformity.requirement
   fields:
     code: A.18.1.4
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.18-A.18.1-A.18.1.4
+    name: ISIS-annex-a-A.18-A.18.1-A.18.1.4
     order: 4
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.18-A.18.1
+    - ISIS-annex-a-A.18-A.18.1
     title: Privacy and protection of personally identifiable information
     description: ''
     level: 4
@@ -2962,12 +2962,12 @@
 - model: conformity.requirement
   fields:
     code: A.18.1.5
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.18-A.18.1-A.18.1.5
+    name: ISIS-annex-a-A.18-A.18.1-A.18.1.5
     order: 5
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.18-A.18.1
+    - ISIS-annex-a-A.18-A.18.1
     title: Regulation of cryptographic controls
     description: ''
     level: 4
@@ -2977,12 +2977,12 @@
 - model: conformity.requirement
   fields:
     code: A.18.2
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.18-A.18.2
+    name: ISIS-annex-a-A.18-A.18.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.18
+    - ISIS-annex-a-A.18
     title: Information security reviews
     description: ''
     level: 3
@@ -2992,12 +2992,12 @@
 - model: conformity.requirement
   fields:
     code: A.18.2.1
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.18-A.18.2-A.18.2.1
+    name: ISIS-annex-a-A.18-A.18.2-A.18.2.1
     order: 1
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.18-A.18.2
+    - ISIS-annex-a-A.18-A.18.2
     title: Independent review of information security
     description: ''
     level: 4
@@ -3007,12 +3007,12 @@
 - model: conformity.requirement
   fields:
     code: A.18.2.2
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.18-A.18.2-A.18.2.2
+    name: ISIS-annex-a-A.18-A.18.2-A.18.2.2
     order: 2
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.18-A.18.2
+    - ISIS-annex-a-A.18-A.18.2
     title: Compliance with security policies and standards
     description: ''
     level: 4
@@ -3022,12 +3022,12 @@
 - model: conformity.requirement
   fields:
     code: A.18.2.3
-    name: CISO-iso27001-2013-7d3a0d3f-annex-a-A.18-A.18.2-A.18.2.3
+    name: ISIS-annex-a-A.18-A.18.2-A.18.2.3
     order: 3
     framework:
     - International standard ISO/IEC 27001:2013
     parent:
-    - CISO-iso27001-2013-7d3a0d3f-annex-a-A.18-A.18.2
+    - ISIS-annex-a-A.18-A.18.2
     title: Technical compliance review
     description: ''
     level: 4

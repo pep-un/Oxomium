@@ -6,12 +6,12 @@
     name: Secure Software Development Framework (SSDF)
     version: 1
     publish_by: NIST
-    type: OTHER
+    type: NAT
     language: en
 - model: conformity.requirement
   fields:
-    code: CISO-nist-ssdf-1-1-568b1560
-    name: CISO-nist-ssdf-1-1-568b1560
+    code: SSDF
+    name: SSDF
     order: 1
     framework:
     - Secure Software Development Framework (SSDF)
@@ -28,12 +28,12 @@
 - model: conformity.requirement
   fields:
     code: PO
-    name: CISO-nist-ssdf-1-1-568b1560-PO
+    name: SSDF-PO
     order: 1
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560
+    - SSDF
     title: Prepare the Organization
     description: Organizations should ensure that their people, processes, and technology
       are prepared to perform secure software development at the organization level.
@@ -46,12 +46,12 @@
 - model: conformity.requirement
   fields:
     code: PO.1
-    name: CISO-nist-ssdf-1-1-568b1560-PO-PO.1
+    name: SSDF-PO-PO.1
     order: 1
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PO
+    - SSDF-PO
     title: Define Security Requirements for Software Development
     description: Ensure that security requirements for software development are known
       at all times so that they can be taken into account throughout the SDLC and
@@ -66,12 +66,12 @@
 - model: conformity.requirement
   fields:
     code: PO.1.1
-    name: CISO-nist-ssdf-1-1-568b1560-PO-PO.1-PO.1.1
+    name: SSDF-PO-PO.1-PO.1.1
     order: 1
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PO-PO.1
+    - SSDF-PO-PO.1
     title: PO.1.1
     description: Identify and document all security requirements for the organization’s
       software development infrastructures and processes, and maintain the requirements
@@ -83,12 +83,12 @@
 - model: conformity.requirement
   fields:
     code: PO.1.2
-    name: CISO-nist-ssdf-1-1-568b1560-PO-PO.1-PO.1.2
+    name: SSDF-PO-PO.1-PO.1.2
     order: 2
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PO-PO.1
+    - SSDF-PO-PO.1
     title: PO.1.2
     description: Identify and document all security requirements for organization-developed
       software to meet, and maintain the requirements over time.
@@ -99,12 +99,12 @@
 - model: conformity.requirement
   fields:
     code: PO.1.3
-    name: CISO-nist-ssdf-1-1-568b1560-PO-PO.1-PO.1.3
+    name: SSDF-PO-PO.1-PO.1.3
     order: 3
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PO-PO.1
+    - SSDF-PO-PO.1
     title: PO.1.3
     description: Communicate requirements to all third parties who will provide commercial
       software components to the organization for reuse by the organization’s own
@@ -116,12 +116,12 @@
 - model: conformity.requirement
   fields:
     code: PO.2
-    name: CISO-nist-ssdf-1-1-568b1560-PO-PO.2
+    name: SSDF-PO-PO.2
     order: 2
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PO
+    - SSDF-PO
     title: Implement Roles and Responsibilities
     description: Ensure that everyone inside and outside of the organization involved
       in the SDLC is prepared to perform their SDLC-related roles and responsibilities
@@ -133,12 +133,12 @@
 - model: conformity.requirement
   fields:
     code: PO.2.1
-    name: CISO-nist-ssdf-1-1-568b1560-PO-PO.2-PO.2.1
+    name: SSDF-PO-PO.2-PO.2.1
     order: 1
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PO-PO.2
+    - SSDF-PO-PO.2
     title: PO.2.1
     description: Create new roles and alter responsibilities for existing roles as
       needed to encompass all parts of the SDLC. Periodically review and maintain
@@ -150,12 +150,12 @@
 - model: conformity.requirement
   fields:
     code: PO.2.2
-    name: CISO-nist-ssdf-1-1-568b1560-PO-PO.2-PO.2.2
+    name: SSDF-PO-PO.2-PO.2.2
     order: 2
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PO-PO.2
+    - SSDF-PO-PO.2
     title: PO.2.2
     description: Provide role-based training for all personnel with responsibilities
       that contribute to secure development. Periodically review personnel proficiency
@@ -167,12 +167,12 @@
 - model: conformity.requirement
   fields:
     code: PO.2.3
-    name: CISO-nist-ssdf-1-1-568b1560-PO-PO.2-PO.2.3
+    name: SSDF-PO-PO.2-PO.2.3
     order: 3
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PO-PO.2
+    - SSDF-PO-PO.2
     title: PO.2.3
     description: Obtain upper management or authorizing official commitment to secure
       development, and convey that commitment to all with development-related roles
@@ -184,12 +184,12 @@
 - model: conformity.requirement
   fields:
     code: PO.3
-    name: CISO-nist-ssdf-1-1-568b1560-PO-PO.3
+    name: SSDF-PO-PO.3
     order: 3
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PO
+    - SSDF-PO
     title: Implement Supporting Toolchains
     description: Use automation to reduce human effort and improve the accuracy, reproducibility,
       usability, and comprehensiveness of security practices throughout the SDLC,
@@ -204,12 +204,12 @@
 - model: conformity.requirement
   fields:
     code: PO.3.1
-    name: CISO-nist-ssdf-1-1-568b1560-PO-PO.3-PO.3.1
+    name: SSDF-PO-PO.3-PO.3.1
     order: 1
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PO-PO.3
+    - SSDF-PO-PO.3
     title: PO.3.1
     description: Specify which tools or tool types must or should be included in each
       toolchain to mitigate identified risks, as well as how the toolchain components
@@ -221,12 +221,12 @@
 - model: conformity.requirement
   fields:
     code: PO.3.2
-    name: CISO-nist-ssdf-1-1-568b1560-PO-PO.3-PO.3.2
+    name: SSDF-PO-PO.3-PO.3.2
     order: 2
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PO-PO.3
+    - SSDF-PO-PO.3
     title: PO.3.2
     description: Follow recommended security practices to deploy, operate, and maintain
       tools and toolchains.
@@ -237,12 +237,12 @@
 - model: conformity.requirement
   fields:
     code: PO.3.3
-    name: CISO-nist-ssdf-1-1-568b1560-PO-PO.3-PO.3.3
+    name: SSDF-PO-PO.3-PO.3.3
     order: 3
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PO-PO.3
+    - SSDF-PO-PO.3
     title: PO.3.3
     description: Configure tools to generate artifacts  of their support of secure
       software development practices as defined by the organization.
@@ -253,12 +253,12 @@
 - model: conformity.requirement
   fields:
     code: PO.4
-    name: CISO-nist-ssdf-1-1-568b1560-PO-PO.4
+    name: SSDF-PO-PO.4
     order: 4
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PO
+    - SSDF-PO
     title: Define and Use Criteria for Software Security Checks
     description: Help ensure that the software resulting from the SDLC meets the organization’s
       expectations by defining and using criteria for checking the software’s security
@@ -270,12 +270,12 @@
 - model: conformity.requirement
   fields:
     code: PO.4.1
-    name: CISO-nist-ssdf-1-1-568b1560-PO-PO.4-PO.4.1
+    name: SSDF-PO-PO.4-PO.4.1
     order: 1
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PO-PO.4
+    - SSDF-PO-PO.4
     title: PO.4.1
     description: Define criteria for software security checks and track throughout
       the SDLC.
@@ -286,12 +286,12 @@
 - model: conformity.requirement
   fields:
     code: PO.4.2
-    name: CISO-nist-ssdf-1-1-568b1560-PO-PO.4-PO.4.2
+    name: SSDF-PO-PO.4-PO.4.2
     order: 2
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PO-PO.4
+    - SSDF-PO-PO.4
     title: PO.4.2
     description: Implement processes, mechanisms, etc. to gather and safeguard the
       necessary information in support of the criteria.
@@ -302,12 +302,12 @@
 - model: conformity.requirement
   fields:
     code: PO.5
-    name: CISO-nist-ssdf-1-1-568b1560-PO-PO.5
+    name: SSDF-PO-PO.5
     order: 5
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PO
+    - SSDF-PO
     title: Implement and Maintain Secure Environments for Software Development
     description: Ensure that all components of the environments for software development
       are strongly protected from internal and external threats to prevent compromises
@@ -321,12 +321,12 @@
 - model: conformity.requirement
   fields:
     code: PO.5.1
-    name: CISO-nist-ssdf-1-1-568b1560-PO-PO.5-PO.5.1
+    name: SSDF-PO-PO.5-PO.5.1
     order: 1
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PO-PO.5
+    - SSDF-PO-PO.5
     title: PO.5.1
     description: Separate and protect each environment involved in software development.
     level: 3
@@ -336,12 +336,12 @@
 - model: conformity.requirement
   fields:
     code: PO.5.2
-    name: CISO-nist-ssdf-1-1-568b1560-PO-PO.5-PO.5.2
+    name: SSDF-PO-PO.5-PO.5.2
     order: 2
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PO-PO.5
+    - SSDF-PO-PO.5
     title: PO.5.2
     description: Secure and harden development endpoints (i.e., endpoints for software
       designers, developers, testers, builders, etc.) to perform development-related
@@ -353,12 +353,12 @@
 - model: conformity.requirement
   fields:
     code: PS
-    name: CISO-nist-ssdf-1-1-568b1560-PS
+    name: SSDF-PS
     order: 2
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560
+    - SSDF
     title: Protect the Software
     description: Organizations should protect all components of their software from
       tampering and unauthorized access.
@@ -369,12 +369,12 @@
 - model: conformity.requirement
   fields:
     code: PS.1
-    name: CISO-nist-ssdf-1-1-568b1560-PS-PS.1
+    name: SSDF-PS-PS.1
     order: 1
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PS
+    - SSDF-PS
     title: Protect All Forms of Code from Unauthorized Access and Tampering
     description: Help prevent unauthorized changes to code, both inadvertent and intentional,
       which could circumvent or negate the intended security characteristics of the
@@ -388,12 +388,12 @@
 - model: conformity.requirement
   fields:
     code: PS.1.1
-    name: CISO-nist-ssdf-1-1-568b1560-PS-PS.1-PS.1.1
+    name: SSDF-PS-PS.1-PS.1.1
     order: 1
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PS-PS.1
+    - SSDF-PS-PS.1
     title: PS.1.1
     description: Store all forms of code – including source code, executable code,
       and configuration-as-code –  based on the principle of least privilege so that
@@ -405,12 +405,12 @@
 - model: conformity.requirement
   fields:
     code: PS.2
-    name: CISO-nist-ssdf-1-1-568b1560-PS-PS.2
+    name: SSDF-PS-PS.2
     order: 2
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PS
+    - SSDF-PS
     title: Provide a Mechanism for Verifying Software Release Integrity
     description: Help software acquirers ensure that the software they acquire is
       legitimate and has not been tampered with.
@@ -421,12 +421,12 @@
 - model: conformity.requirement
   fields:
     code: PS.2.1
-    name: CISO-nist-ssdf-1-1-568b1560-PS-PS.2-PS.2.1
+    name: SSDF-PS-PS.2-PS.2.1
     order: 1
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PS-PS.2
+    - SSDF-PS-PS.2
     title: PS.2.1
     description: Make software integrity verification information available to software
       acquirers.
@@ -437,12 +437,12 @@
 - model: conformity.requirement
   fields:
     code: PS.3
-    name: CISO-nist-ssdf-1-1-568b1560-PS-PS.3
+    name: SSDF-PS-PS.3
     order: 3
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PS
+    - SSDF-PS
     title: Archive and Protect Each Software Release
     description: Preserve software releases in order to help identify, analyze, and
       eliminate vulnerabilities discovered in the software after release.
@@ -453,12 +453,12 @@
 - model: conformity.requirement
   fields:
     code: PS.3.1
-    name: CISO-nist-ssdf-1-1-568b1560-PS-PS.3-PS.3.1
+    name: SSDF-PS-PS.3-PS.3.1
     order: 1
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PS-PS.3
+    - SSDF-PS-PS.3
     title: PS.3.1
     description: Securely archive the necessary files and supporting data (e.g., integrity
       verification information, provenance data) to be retained for each software
@@ -470,12 +470,12 @@
 - model: conformity.requirement
   fields:
     code: PS.3.2
-    name: CISO-nist-ssdf-1-1-568b1560-PS-PS.3-PS.3.2
+    name: SSDF-PS-PS.3-PS.3.2
     order: 2
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PS-PS.3
+    - SSDF-PS-PS.3
     title: PS.3.2
     description: Collect, safeguard, maintain, and share provenance data for all components
       of each software release (e.g., in a software bill of materials [SBOM]).
@@ -486,12 +486,12 @@
 - model: conformity.requirement
   fields:
     code: PW
-    name: CISO-nist-ssdf-1-1-568b1560-PW
+    name: SSDF-PW
     order: 3
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560
+    - SSDF
     title: Produce Well-Secured Software
     description: Organizations should produce well-secured software with minimal security
       vulnerabilities in its releases.
@@ -502,12 +502,12 @@
 - model: conformity.requirement
   fields:
     code: PW.1
-    name: CISO-nist-ssdf-1-1-568b1560-PW-PW.1
+    name: SSDF-PW-PW.1
     order: 1
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PW
+    - SSDF-PW
     title: Design Software to Meet Security Requirements and Mitigate Security Risks
     description: Identify and evaluate the security requirements for the software;
       determine what security risks the software is likely to face during operation
@@ -523,12 +523,12 @@
 - model: conformity.requirement
   fields:
     code: PW.1.1
-    name: CISO-nist-ssdf-1-1-568b1560-PW-PW.1-PW.1.1
+    name: SSDF-PW-PW.1-PW.1.1
     order: 1
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PW-PW.1
+    - SSDF-PW-PW.1
     title: PW.1.1
     description: Use forms of risk modeling – such as threat modeling, attack modeling,
       or attack surface mapping – to help assess the security risk for the software.
@@ -539,12 +539,12 @@
 - model: conformity.requirement
   fields:
     code: PW.1.2
-    name: CISO-nist-ssdf-1-1-568b1560-PW-PW.1-PW.1.2
+    name: SSDF-PW-PW.1-PW.1.2
     order: 2
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PW-PW.1
+    - SSDF-PW-PW.1
     title: PW.1.2
     description: Track and maintain the software’s security requirements, risks, and
       design decisions.
@@ -555,12 +555,12 @@
 - model: conformity.requirement
   fields:
     code: PW.1.3
-    name: CISO-nist-ssdf-1-1-568b1560-PW-PW.1-PW.1.3
+    name: SSDF-PW-PW.1-PW.1.3
     order: 3
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PW-PW.1
+    - SSDF-PW-PW.1
     title: PW.1.3
     description: Where appropriate, build in support for using standardized security
       features and services (e.g., enabling software to integrate with existing log
@@ -574,12 +574,12 @@
 - model: conformity.requirement
   fields:
     code: PW.2
-    name: CISO-nist-ssdf-1-1-568b1560-PW-PW.2
+    name: SSDF-PW-PW.2
     order: 2
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PW
+    - SSDF-PW
     title: Review the Software Design to Verify Compliance with Security Requirements
       and Risk Information
     description: Help ensure that the software will meet the security requirements
@@ -591,12 +591,12 @@
 - model: conformity.requirement
   fields:
     code: PW.2.1
-    name: CISO-nist-ssdf-1-1-568b1560-PW-PW.2-PW.2.1
+    name: SSDF-PW-PW.2-PW.2.1
     order: 1
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PW-PW.2
+    - SSDF-PW-PW.2
     title: PW.2.1
     description: Have 1) a qualified person (or people) who were not involved with
       the design and/or 2) automated processes instantiated in the toolchain review
@@ -609,12 +609,12 @@
 - model: conformity.requirement
   fields:
     code: PW.4
-    name: CISO-nist-ssdf-1-1-568b1560-PW-PW.4
+    name: SSDF-PW-PW.4
     order: 3
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PW
+    - SSDF-PW
     title: Reuse Existing, Well-Secured Software When Feasible Instead of Duplicating
       Functionality
     description: Lower the costs of software development, expedite software development,
@@ -629,12 +629,12 @@
 - model: conformity.requirement
   fields:
     code: PW.4.1
-    name: CISO-nist-ssdf-1-1-568b1560-PW-PW.4-PW.4.1
+    name: SSDF-PW-PW.4-PW.4.1
     order: 1
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PW-PW.4
+    - SSDF-PW-PW.4
     title: PW.4.1
     description: Acquire and maintain well-secured software components (e.g., software
       libraries, modules, middleware, frameworks) from commercial, open-source, and
@@ -646,12 +646,12 @@
 - model: conformity.requirement
   fields:
     code: PW.4.2
-    name: CISO-nist-ssdf-1-1-568b1560-PW-PW.4-PW.4.2
+    name: SSDF-PW-PW.4-PW.4.2
     order: 2
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PW-PW.4
+    - SSDF-PW-PW.4
     title: PW.4.2
     description: Create and maintain well-secured software components in-house following
       SDLC processes to meet common internal software development needs that cannot
@@ -663,12 +663,12 @@
 - model: conformity.requirement
   fields:
     code: PW.4.4
-    name: CISO-nist-ssdf-1-1-568b1560-PW-PW.4-PW.4.4
+    name: SSDF-PW-PW.4-PW.4.4
     order: 3
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PW-PW.4
+    - SSDF-PW-PW.4
     title: PW.4.4
     description: Verify that acquired commercial, open-source, and all other third-party
       software components comply with the requirements, as defined by the organization,
@@ -680,12 +680,12 @@
 - model: conformity.requirement
   fields:
     code: PW.5
-    name: CISO-nist-ssdf-1-1-568b1560-PW-PW.5
+    name: SSDF-PW-PW.5
     order: 4
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PW
+    - SSDF-PW
     title: Create Source Code by Adhering to Secure Coding Practices
     description: Decrease the number of security vulnerabilities in the software,
       and reduce costs by minimizing vulnerabilities introduced during source code
@@ -697,12 +697,12 @@
 - model: conformity.requirement
   fields:
     code: PW.5.1
-    name: CISO-nist-ssdf-1-1-568b1560-PW-PW.5-PW.5.1
+    name: SSDF-PW-PW.5-PW.5.1
     order: 1
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PW-PW.5
+    - SSDF-PW-PW.5
     title: PW.5.1
     description: Follow all secure coding practices that are appropriate to the development
       languages and environment to meet the organization’s requirements.
@@ -713,12 +713,12 @@
 - model: conformity.requirement
   fields:
     code: PW.6
-    name: CISO-nist-ssdf-1-1-568b1560-PW-PW.6
+    name: SSDF-PW-PW.6
     order: 5
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PW
+    - SSDF-PW
     title: Configure the Compilation, Interpreter, and Build Processes to Improve
       Executable Security
     description: Decrease the number of security vulnerabilities in the software and
@@ -730,12 +730,12 @@
 - model: conformity.requirement
   fields:
     code: PW.6.1
-    name: CISO-nist-ssdf-1-1-568b1560-PW-PW.6-PW.6.1
+    name: SSDF-PW-PW.6-PW.6.1
     order: 1
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PW-PW.6
+    - SSDF-PW-PW.6
     title: PW.6.1
     description: Use compiler, interpreter, and build tools that offer features to
       improve executable security.
@@ -746,12 +746,12 @@
 - model: conformity.requirement
   fields:
     code: PW.6.2
-    name: CISO-nist-ssdf-1-1-568b1560-PW-PW.6-PW.6.2
+    name: SSDF-PW-PW.6-PW.6.2
     order: 2
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PW-PW.6
+    - SSDF-PW-PW.6
     title: PW.6.2
     description: Determine which compiler, interpreter, and build tool features should
       be used and how each should be configured, then implement and use the approved
@@ -763,12 +763,12 @@
 - model: conformity.requirement
   fields:
     code: PW.7
-    name: CISO-nist-ssdf-1-1-568b1560-PW-PW.7
+    name: SSDF-PW-PW.7
     order: 6
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PW
+    - SSDF-PW
     title: Review and/or Analyze Human-Readable Code to Identify Vulnerabilities and
       Verify Compliance with Security Requirements
     description: Help identify vulnerabilities so that they can be corrected before
@@ -783,12 +783,12 @@
 - model: conformity.requirement
   fields:
     code: PW.7.1
-    name: CISO-nist-ssdf-1-1-568b1560-PW-PW.7-PW.7.1
+    name: SSDF-PW-PW.7-PW.7.1
     order: 1
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PW-PW.7
+    - SSDF-PW-PW.7
     title: PW.7.1
     description: Determine whether code review (a person looks directly at the code
       to find issues) and/or code analysis (tools are used to find issues in code,
@@ -801,12 +801,12 @@
 - model: conformity.requirement
   fields:
     code: PW.7.2
-    name: CISO-nist-ssdf-1-1-568b1560-PW-PW.7-PW.7.2
+    name: SSDF-PW-PW.7-PW.7.2
     order: 2
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PW-PW.7
+    - SSDF-PW-PW.7
     title: PW.7.2
     description: Perform the code review and/or code analysis based on the organization’s
       secure coding standards, and record and triage all discovered issues and recommended
@@ -818,12 +818,12 @@
 - model: conformity.requirement
   fields:
     code: PW.8
-    name: CISO-nist-ssdf-1-1-568b1560-PW-PW.8
+    name: SSDF-PW-PW.8
     order: 7
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PW
+    - SSDF-PW
     title: Test Executable Code to Identify Vulnerabilities and Verify Compliance
       with Security Requirements
     description: Help identify vulnerabilities so that they can be corrected before
@@ -839,12 +839,12 @@
 - model: conformity.requirement
   fields:
     code: PW.8.1
-    name: CISO-nist-ssdf-1-1-568b1560-PW-PW.8-PW.8.1
+    name: SSDF-PW-PW.8-PW.8.1
     order: 1
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PW-PW.8
+    - SSDF-PW-PW.8
     title: PW.8.1
     description: Determine whether executable code testing should be performed to
       find vulnerabilities not identified by previous reviews, analysis, or testing
@@ -856,12 +856,12 @@
 - model: conformity.requirement
   fields:
     code: PW.8.2
-    name: CISO-nist-ssdf-1-1-568b1560-PW-PW.8-PW.8.2
+    name: SSDF-PW-PW.8-PW.8.2
     order: 2
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PW-PW.8
+    - SSDF-PW-PW.8
     title: PW.8.2
     description: Scope the testing, design the tests, perform the testing, and document
       the results, including recording and triaging all discovered issues and recommended
@@ -873,12 +873,12 @@
 - model: conformity.requirement
   fields:
     code: PW.9
-    name: CISO-nist-ssdf-1-1-568b1560-PW-PW.9
+    name: SSDF-PW-PW.9
     order: 8
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PW
+    - SSDF-PW
     title: Configure Software to Have Secure Settings by Default
     description: Help improve the security of the software at the time of installation
       to reduce the likelihood of the software being deployed with weak security settings,
@@ -890,12 +890,12 @@
 - model: conformity.requirement
   fields:
     code: PW.9.1
-    name: CISO-nist-ssdf-1-1-568b1560-PW-PW.9-PW.9.1
+    name: SSDF-PW-PW.9-PW.9.1
     order: 1
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PW-PW.9
+    - SSDF-PW-PW.9
     title: PW.9.1
     description: Define a secure baseline by determining how to configure each setting
       that has an effect on security or a security-related setting so that the default
@@ -908,12 +908,12 @@
 - model: conformity.requirement
   fields:
     code: PW.9.2
-    name: CISO-nist-ssdf-1-1-568b1560-PW-PW.9-PW.9.2
+    name: SSDF-PW-PW.9-PW.9.2
     order: 2
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-PW-PW.9
+    - SSDF-PW-PW.9
     title: PW.9.2
     description: Implement the default settings (or groups of default settings, if
       applicable), and document each setting for software administrators.
@@ -924,12 +924,12 @@
 - model: conformity.requirement
   fields:
     code: RV
-    name: CISO-nist-ssdf-1-1-568b1560-RV
+    name: SSDF-RV
     order: 4
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560
+    - SSDF
     title: Respond to Vulnerabilities
     description: Organizations should identify residual vulnerabilities in their software
       releases and respond appropriately to address those vulnerabilities and prevent
@@ -941,12 +941,12 @@
 - model: conformity.requirement
   fields:
     code: RV.1
-    name: CISO-nist-ssdf-1-1-568b1560-RV-RV.1
+    name: SSDF-RV-RV.1
     order: 1
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-RV
+    - SSDF-RV
     title: Identify and Confirm Vulnerabilities on an Ongoing Basis
     description: Help ensure that vulnerabilities are identified more quickly so that
       they can be remediated more quickly in accordance with risk, reducing the window
@@ -958,12 +958,12 @@
 - model: conformity.requirement
   fields:
     code: RV.1.1
-    name: CISO-nist-ssdf-1-1-568b1560-RV-RV.1-RV.1.1
+    name: SSDF-RV-RV.1-RV.1.1
     order: 1
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-RV-RV.1
+    - SSDF-RV-RV.1
     title: RV.1.1
     description: Gather information from software acquirers, users, and public sources
       on potential vulnerabilities in the software and third-party components that
@@ -975,12 +975,12 @@
 - model: conformity.requirement
   fields:
     code: RV.1.2
-    name: CISO-nist-ssdf-1-1-568b1560-RV-RV.1-RV.1.2
+    name: SSDF-RV-RV.1-RV.1.2
     order: 2
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-RV-RV.1
+    - SSDF-RV-RV.1
     title: RV.1.2
     description: Review, analyze, and/or test the software’s code to identify or confirm
       the presence of previously undetected vulnerabilities.
@@ -991,12 +991,12 @@
 - model: conformity.requirement
   fields:
     code: RV.1.3
-    name: CISO-nist-ssdf-1-1-568b1560-RV-RV.1-RV.1.3
+    name: SSDF-RV-RV.1-RV.1.3
     order: 3
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-RV-RV.1
+    - SSDF-RV-RV.1
     title: RV.1.3
     description: Have a policy that addresses vulnerability disclosure and remediation,
       and implement the roles, responsibilities, and processes needed to support that
@@ -1008,12 +1008,12 @@
 - model: conformity.requirement
   fields:
     code: RV.2
-    name: CISO-nist-ssdf-1-1-568b1560-RV-RV.2
+    name: SSDF-RV-RV.2
     order: 2
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-RV
+    - SSDF-RV
     title: Assess, Prioritize, and Remediate Vulnerabilities
     description: Help ensure that vulnerabilities are remediated in accordance with
       risk to reduce the window of opportunity for attackers.
@@ -1024,12 +1024,12 @@
 - model: conformity.requirement
   fields:
     code: RV.2.1
-    name: CISO-nist-ssdf-1-1-568b1560-RV-RV.2-RV.2.1
+    name: SSDF-RV-RV.2-RV.2.1
     order: 1
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-RV-RV.2
+    - SSDF-RV-RV.2
     title: RV.2.1
     description: Analyze each vulnerability to gather sufficient information about
       risk to plan its remediation or other risk response.
@@ -1040,12 +1040,12 @@
 - model: conformity.requirement
   fields:
     code: RV.2.2
-    name: CISO-nist-ssdf-1-1-568b1560-RV-RV.2-RV.2.2
+    name: SSDF-RV-RV.2-RV.2.2
     order: 2
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-RV-RV.2
+    - SSDF-RV-RV.2
     title: RV.2.2
     description: Plan and implement risk responses for vulnerabilities.
     level: 3
@@ -1055,12 +1055,12 @@
 - model: conformity.requirement
   fields:
     code: RV.3
-    name: CISO-nist-ssdf-1-1-568b1560-RV-RV.3
+    name: SSDF-RV-RV.3
     order: 3
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-RV
+    - SSDF-RV
     title: Analyze Vulnerabilities to Identify Their Root Causes
     description: Help reduce the frequency of vulnerabilities in the future.
     level: 2
@@ -1070,12 +1070,12 @@
 - model: conformity.requirement
   fields:
     code: RV.3.1
-    name: CISO-nist-ssdf-1-1-568b1560-RV-RV.3-RV.3.1
+    name: SSDF-RV-RV.3-RV.3.1
     order: 1
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-RV-RV.3
+    - SSDF-RV-RV.3
     title: RV.3.1
     description: Analyze identified vulnerabilities to determine their root causes.
     level: 3
@@ -1085,12 +1085,12 @@
 - model: conformity.requirement
   fields:
     code: RV.3.2
-    name: CISO-nist-ssdf-1-1-568b1560-RV-RV.3-RV.3.2
+    name: SSDF-RV-RV.3-RV.3.2
     order: 2
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-RV-RV.3
+    - SSDF-RV-RV.3
     title: RV.3.2
     description: Analyze the root causes over time to identify patterns, such as a
       particular secure coding practice not being followed consistently.
@@ -1101,12 +1101,12 @@
 - model: conformity.requirement
   fields:
     code: RV.3.3
-    name: CISO-nist-ssdf-1-1-568b1560-RV-RV.3-RV.3.3
+    name: SSDF-RV-RV.3-RV.3.3
     order: 3
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-RV-RV.3
+    - SSDF-RV-RV.3
     title: RV.3.3
     description: Review the software for similar vulnerabilities to eradicate a class
       of vulnerabilities, and proactively fix them rather than waiting for external
@@ -1118,12 +1118,12 @@
 - model: conformity.requirement
   fields:
     code: RV.3.4
-    name: CISO-nist-ssdf-1-1-568b1560-RV-RV.3-RV.3.4
+    name: SSDF-RV-RV.3-RV.3.4
     order: 4
     framework:
     - Secure Software Development Framework (SSDF)
     parent:
-    - CISO-nist-ssdf-1-1-568b1560-RV-RV.3
+    - SSDF-RV-RV.3
     title: RV.3.4
     description: Review the SDLC process, and update it if appropriate to prevent
       (or reduce the likelihood of) the root cause recurring in updates to the software

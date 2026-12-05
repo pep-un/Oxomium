@@ -4,14 +4,14 @@
 - model: conformity.framework
   fields:
     name: SOC2-2017 Trust Services Criteria
-    version: 1
+    version: 2017
     publish_by: AICPA
-    type: OTHER
+    type: TECH
     language: en
 - model: conformity.requirement
   fields:
-    code: CISO-soc2-2017-495cc76c
-    name: CISO-soc2-2017-495cc76c
+    code: SOC2
+    name: SOC2
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
@@ -24,13 +24,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: control-environment
-    name: CISO-soc2-2017-495cc76c-control-environment
+    code: CE
+    name: SOC2-CE
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c
+    - SOC2
     title: Control Environment
     description: ''
     level: 1
@@ -40,12 +40,12 @@
 - model: conformity.requirement
   fields:
     code: CC1.1
-    name: CISO-soc2-2017-495cc76c-control-environment-CC1.1
+    name: SOC2-CE-CC1.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-control-environment
+    - SOC2-CE
     title: COSO Principle 1
     description: The entity demonstrates a commitment to integrity and ethical values.
     level: 2
@@ -55,12 +55,12 @@
 - model: conformity.requirement
   fields:
     code: CC1.1.1
-    name: CISO-soc2-2017-495cc76c-control-environment-CC1.1-CC1.1.1
+    name: SOC2-CE-CC1.1-CC1.1.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-control-environment-CC1.1
+    - SOC2-CE-CC1.1
     title: CC1.1.1
     description: Sets the Tone at the Top — The board of directors and management,
       at all levels, demonstrate through their directives, actions, and behavior the
@@ -73,12 +73,12 @@
 - model: conformity.requirement
   fields:
     code: CC1.1.2
-    name: CISO-soc2-2017-495cc76c-control-environment-CC1.1-CC1.1.2
+    name: SOC2-CE-CC1.1-CC1.1.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-control-environment-CC1.1
+    - SOC2-CE-CC1.1
     title: CC1.1.2
     description: Establishes Standards of Conduct — The expectations of the board
       of directors and senior management concerning integrity and ethical values are
@@ -91,12 +91,12 @@
 - model: conformity.requirement
   fields:
     code: CC1.1.3
-    name: CISO-soc2-2017-495cc76c-control-environment-CC1.1-CC1.1.3
+    name: SOC2-CE-CC1.1-CC1.1.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-control-environment-CC1.1
+    - SOC2-CE-CC1.1
     title: CC1.1.3
     description: Evaluates Adherence to Standards of Conduct — Processes are in place
       to evaluate the performance of individuals and teams against the entity’s expected
@@ -108,12 +108,12 @@
 - model: conformity.requirement
   fields:
     code: CC1.1.4
-    name: CISO-soc2-2017-495cc76c-control-environment-CC1.1-CC1.1.4
+    name: SOC2-CE-CC1.1-CC1.1.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-control-environment-CC1.1
+    - SOC2-CE-CC1.1
     title: CC1.1.4
     description: Addresses Deviations in a Timely Manner — Deviations from the entity’s
       expected standards of conduct are identified and remedied in a timely and consistent
@@ -125,12 +125,12 @@
 - model: conformity.requirement
   fields:
     code: CC1.1.5
-    name: CISO-soc2-2017-495cc76c-control-environment-CC1.1-CC1.1.5
+    name: SOC2-CE-CC1.1-CC1.1.5
     order: 5
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-control-environment-CC1.1
+    - SOC2-CE-CC1.1
     title: CC1.1.5
     description: Considers Contractors and Vendor Employees in Demonstrating Its Commitment
       — Management and the board of directors consider the use of contractors and
@@ -143,12 +143,12 @@
 - model: conformity.requirement
   fields:
     code: CC1.2
-    name: CISO-soc2-2017-495cc76c-control-environment-CC1.2
+    name: SOC2-CE-CC1.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-control-environment
+    - SOC2-CE
     title: COSO Principle 2
     description: The board of directors demonstrates independence from management
       and exercises oversight of the development and performance of internal control.
@@ -159,12 +159,12 @@
 - model: conformity.requirement
   fields:
     code: CC1.2.1
-    name: CISO-soc2-2017-495cc76c-control-environment-CC1.2-CC1.2.1
+    name: SOC2-CE-CC1.2-CC1.2.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-control-environment-CC1.2
+    - SOC2-CE-CC1.2
     title: CC1.2.1
     description: Establishes Oversight Responsibilities — The board of directors identifies
       and accepts its oversight responsibilities in relation to established requirements
@@ -176,12 +176,12 @@
 - model: conformity.requirement
   fields:
     code: CC1.2.2
-    name: CISO-soc2-2017-495cc76c-control-environment-CC1.2-CC1.2.2
+    name: SOC2-CE-CC1.2-CC1.2.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-control-environment-CC1.2
+    - SOC2-CE-CC1.2
     title: CC1.2.2
     description: Applies Relevant Expertise — The board of directors defines, maintains,
       and periodically evaluates the skills and expertise needed among its members
@@ -194,12 +194,12 @@
 - model: conformity.requirement
   fields:
     code: CC1.2.3
-    name: CISO-soc2-2017-495cc76c-control-environment-CC1.2-CC1.2.3
+    name: SOC2-CE-CC1.2-CC1.2.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-control-environment-CC1.2
+    - SOC2-CE-CC1.2
     title: CC1.2.3
     description: Operates Independently — The board of directors has sufficient members
       who are independent from management and objective in evaluations and decision
@@ -211,12 +211,12 @@
 - model: conformity.requirement
   fields:
     code: CC1.2.4
-    name: CISO-soc2-2017-495cc76c-control-environment-CC1.2-CC1.2.4
+    name: SOC2-CE-CC1.2-CC1.2.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-control-environment-CC1.2
+    - SOC2-CE-CC1.2
     title: CC1.2.4
     description: Supplements Board Expertise — The board of directors supplements
       its expertise relevant to security, availability, processing integrity, confidentiality,
@@ -228,12 +228,12 @@
 - model: conformity.requirement
   fields:
     code: CC1.3
-    name: CISO-soc2-2017-495cc76c-control-environment-CC1.3
+    name: SOC2-CE-CC1.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-control-environment
+    - SOC2-CE
     title: COSO Principle 3
     description: Management establishes, with board oversight, structures, reporting
       lines, and appropriate authorities and responsibilities in the pursuit of objectives.
@@ -244,12 +244,12 @@
 - model: conformity.requirement
   fields:
     code: CC1.3.1
-    name: CISO-soc2-2017-495cc76c-control-environment-CC1.3-CC1.3.1
+    name: SOC2-CE-CC1.3-CC1.3.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-control-environment-CC1.3
+    - SOC2-CE-CC1.3
     title: CC1.3.1
     description: Considers All Structures of the Entity — Management and the board
       of directors consider the multiple structures used (including operating units,
@@ -262,12 +262,12 @@
 - model: conformity.requirement
   fields:
     code: CC1.3.2
-    name: CISO-soc2-2017-495cc76c-control-environment-CC1.3-CC1.3.2
+    name: SOC2-CE-CC1.3-CC1.3.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-control-environment-CC1.3
+    - SOC2-CE-CC1.3
     title: CC1.3.2
     description: Establishes Reporting Lines — Management designs and evaluates lines
       of reporting for each entity structure to enable execution of authorities and
@@ -279,12 +279,12 @@
 - model: conformity.requirement
   fields:
     code: CC1.3.3
-    name: CISO-soc2-2017-495cc76c-control-environment-CC1.3-CC1.3.3
+    name: SOC2-CE-CC1.3-CC1.3.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-control-environment-CC1.3
+    - SOC2-CE-CC1.3
     title: CC1.3.3
     description: Defines, Assigns, and Limits Authorities and Responsibilities — Management
       and the board of directors delegate authority, define responsibilities, and
@@ -297,12 +297,12 @@
 - model: conformity.requirement
   fields:
     code: CC1.3.4
-    name: CISO-soc2-2017-495cc76c-control-environment-CC1.3-CC1.3.4
+    name: SOC2-CE-CC1.3-CC1.3.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-control-environment-CC1.3
+    - SOC2-CE-CC1.3
     title: CC1.3.4
     description: Addresses Specific Requirements When Defining Authorities and Responsibilities
       — Management and the board of directors consider requirements relevant to security,
@@ -315,12 +315,12 @@
 - model: conformity.requirement
   fields:
     code: CC1.3.5
-    name: CISO-soc2-2017-495cc76c-control-environment-CC1.3-CC1.3.5
+    name: SOC2-CE-CC1.3-CC1.3.5
     order: 5
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-control-environment-CC1.3
+    - SOC2-CE-CC1.3
     title: CC1.3.5
     description: Considers Interactions With External Parties When Establishing Structures,
       Reporting Lines, Authorities, and Responsibilities — Management and the board
@@ -334,12 +334,12 @@
 - model: conformity.requirement
   fields:
     code: CC1.4
-    name: CISO-soc2-2017-495cc76c-control-environment-CC1.4
+    name: SOC2-CE-CC1.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-control-environment
+    - SOC2-CE
     title: COSO Principle 4
     description: The entity demonstrates a commitment to attract, develop, and retain
       competent individuals in alignment with objectives.
@@ -350,12 +350,12 @@
 - model: conformity.requirement
   fields:
     code: CC1.4.1
-    name: CISO-soc2-2017-495cc76c-control-environment-CC1.4-CC1.4.1
+    name: SOC2-CE-CC1.4-CC1.4.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-control-environment-CC1.4
+    - SOC2-CE-CC1.4
     title: CC1.4.1
     description: Establishes Policies and Practices — Policies and practices reflect
       expectations of competence necessary to support the achievement of objectives.
@@ -366,12 +366,12 @@
 - model: conformity.requirement
   fields:
     code: CC1.4.2
-    name: CISO-soc2-2017-495cc76c-control-environment-CC1.4-CC1.4.2
+    name: SOC2-CE-CC1.4-CC1.4.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-control-environment-CC1.4
+    - SOC2-CE-CC1.4
     title: CC1.4.2
     description: Evaluates Competence and Addresses Shortcomings — The board of directors
       and management evaluate competence across the entity and in outsourced service
@@ -384,12 +384,12 @@
 - model: conformity.requirement
   fields:
     code: CC1.4.3
-    name: CISO-soc2-2017-495cc76c-control-environment-CC1.4-CC1.4.3
+    name: SOC2-CE-CC1.4-CC1.4.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-control-environment-CC1.4
+    - SOC2-CE-CC1.4
     title: CC1.4.3
     description: Attracts, Develops, and Retains Individuals — The entity provides
       the mentoring and training needed to attract, develop, and retain sufficient
@@ -402,12 +402,12 @@
 - model: conformity.requirement
   fields:
     code: CC1.4.4
-    name: CISO-soc2-2017-495cc76c-control-environment-CC1.4-CC1.4.4
+    name: SOC2-CE-CC1.4-CC1.4.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-control-environment-CC1.4
+    - SOC2-CE-CC1.4
     title: CC1.4.4
     description: Plans and Prepares for Succession — Senior management and the board
       of directors develop contingency plans for assignments of responsibility important
@@ -419,12 +419,12 @@
 - model: conformity.requirement
   fields:
     code: CC1.4.5
-    name: CISO-soc2-2017-495cc76c-control-environment-CC1.4-CC1.4.5
+    name: SOC2-CE-CC1.4-CC1.4.5
     order: 5
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-control-environment-CC1.4
+    - SOC2-CE-CC1.4
     title: CC1.4.5
     description: Considers the Background of Individuals — The entity considers the
       background of potential and existing personnel, contractors, and vendor employees
@@ -436,12 +436,12 @@
 - model: conformity.requirement
   fields:
     code: CC1.4.6
-    name: CISO-soc2-2017-495cc76c-control-environment-CC1.4-CC1.4.6
+    name: SOC2-CE-CC1.4-CC1.4.6
     order: 6
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-control-environment-CC1.4
+    - SOC2-CE-CC1.4
     title: CC1.4.6
     description: Considers the Technical Competency of Individuals — The entity considers
       the technical competency of potential and existing personnel, contractors, and
@@ -453,12 +453,12 @@
 - model: conformity.requirement
   fields:
     code: CC1.4.7
-    name: CISO-soc2-2017-495cc76c-control-environment-CC1.4-CC1.4.7
+    name: SOC2-CE-CC1.4-CC1.4.7
     order: 7
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-control-environment-CC1.4
+    - SOC2-CE-CC1.4
     title: CC1.4.7
     description: Provides Training to Maintain Technical Competencies — The entity
       provides training programs, including continuing education and training, to
@@ -471,12 +471,12 @@
 - model: conformity.requirement
   fields:
     code: CC1.5
-    name: CISO-soc2-2017-495cc76c-control-environment-CC1.5
+    name: SOC2-CE-CC1.5
     order: 5
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-control-environment
+    - SOC2-CE
     title: COSO Principle 5
     description: The entity holds individuals accountable for their internal control
       responsibilities in the pursuit of objectives.
@@ -487,12 +487,12 @@
 - model: conformity.requirement
   fields:
     code: CC1.5.1
-    name: CISO-soc2-2017-495cc76c-control-environment-CC1.5-CC1.5.1
+    name: SOC2-CE-CC1.5-CC1.5.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-control-environment-CC1.5
+    - SOC2-CE-CC1.5
     title: CC1.5.1
     description: Enforces Accountability Through Structures, Authorities, and Responsibilities
       — Management and the board of directors establish the mechanisms to communicate
@@ -505,12 +505,12 @@
 - model: conformity.requirement
   fields:
     code: CC1.5.2
-    name: CISO-soc2-2017-495cc76c-control-environment-CC1.5-CC1.5.2
+    name: SOC2-CE-CC1.5-CC1.5.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-control-environment-CC1.5
+    - SOC2-CE-CC1.5
     title: CC1.5.2
     description: Establishes Performance Measures, Incentives, and Rewards — Management
       and the board of directors establish performance measures, incentives, and other
@@ -524,12 +524,12 @@
 - model: conformity.requirement
   fields:
     code: CC1.5.3
-    name: CISO-soc2-2017-495cc76c-control-environment-CC1.5-CC1.5.3
+    name: SOC2-CE-CC1.5-CC1.5.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-control-environment-CC1.5
+    - SOC2-CE-CC1.5
     title: CC1.5.3
     description: Evaluates Performance Measures, Incentives, and Rewards for Ongoing
       Relevance — Management and the board of directors align incentives and rewards
@@ -542,12 +542,12 @@
 - model: conformity.requirement
   fields:
     code: CC1.5.4
-    name: CISO-soc2-2017-495cc76c-control-environment-CC1.5-CC1.5.4
+    name: SOC2-CE-CC1.5-CC1.5.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-control-environment-CC1.5
+    - SOC2-CE-CC1.5
     title: CC1.5.4
     description: Considers Excessive Pressures — Management and the board of directors
       evaluate and adjust pressures associated with the achievement of objectives
@@ -560,12 +560,12 @@
 - model: conformity.requirement
   fields:
     code: CC1.5.5
-    name: CISO-soc2-2017-495cc76c-control-environment-CC1.5-CC1.5.5
+    name: SOC2-CE-CC1.5-CC1.5.5
     order: 5
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-control-environment-CC1.5
+    - SOC2-CE-CC1.5
     title: CC1.5.5
     description: Evaluates Performance and Rewards or Disciplines Individuals — Management
       and the board of directors evaluate performance of internal control responsibilities,
@@ -578,12 +578,12 @@
 - model: conformity.requirement
   fields:
     code: CC2
-    name: CISO-soc2-2017-495cc76c-CC2
+    name: SOC2-CC2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c
+    - SOC2
     title: Communication and Information
     description: ''
     level: 1
@@ -593,12 +593,12 @@
 - model: conformity.requirement
   fields:
     code: CC2.1
-    name: CISO-soc2-2017-495cc76c-CC2-CC2.1
+    name: SOC2-CC2-CC2.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC2
+    - SOC2-CC2
     title: COSO Principle 13
     description: The entity obtains or generates and uses relevant, quality information
       to support the functioning of internal control.
@@ -609,12 +609,12 @@
 - model: conformity.requirement
   fields:
     code: CC2.1.1
-    name: CISO-soc2-2017-495cc76c-CC2-CC2.1-CC2.1.1
+    name: SOC2-CC2-CC2.1-CC2.1.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC2-CC2.1
+    - SOC2-CC2-CC2.1
     title: CC2.1.1
     description: Identifies Information Requirements — A process is in place to identify
       the information required and expected to support the functioning of the other
@@ -626,12 +626,12 @@
 - model: conformity.requirement
   fields:
     code: CC2.1.2
-    name: CISO-soc2-2017-495cc76c-CC2-CC2.1-CC2.1.2
+    name: SOC2-CC2-CC2.1-CC2.1.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC2-CC2.1
+    - SOC2-CC2-CC2.1
     title: CC2.1.2
     description: Captures Internal and External Sources of Data — Information systems
       capture internal and external sources of data.
@@ -642,12 +642,12 @@
 - model: conformity.requirement
   fields:
     code: CC2.1.3
-    name: CISO-soc2-2017-495cc76c-CC2-CC2.1-CC2.1.3
+    name: SOC2-CC2-CC2.1-CC2.1.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC2-CC2.1
+    - SOC2-CC2-CC2.1
     title: CC2.1.3
     description: Processes Relevant Data Into Information — Information systems process
       and transform relevant data into information.
@@ -658,12 +658,12 @@
 - model: conformity.requirement
   fields:
     code: CC2.1.4
-    name: CISO-soc2-2017-495cc76c-CC2-CC2.1-CC2.1.4
+    name: SOC2-CC2-CC2.1-CC2.1.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC2-CC2.1
+    - SOC2-CC2-CC2.1
     title: CC2.1.4
     description: Maintains Quality Throughout Processing — Information systems produce
       information that is timely, current, accurate, complete, accessible, protected,
@@ -676,12 +676,12 @@
 - model: conformity.requirement
   fields:
     code: CC2.2
-    name: CISO-soc2-2017-495cc76c-CC2-CC2.2
+    name: SOC2-CC2-CC2.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC2
+    - SOC2-CC2
     title: COSO Principle 14
     description: The entity internally communicates information, including objectives
       and responsibilities for internal control, necessary to support the functioning
@@ -693,12 +693,12 @@
 - model: conformity.requirement
   fields:
     code: CC2.2.1
-    name: CISO-soc2-2017-495cc76c-CC2-CC2.2-CC2.2.1
+    name: SOC2-CC2-CC2.2-CC2.2.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC2-CC2.2
+    - SOC2-CC2-CC2.2
     title: CC2.2.1
     description: Communicates Internal Control Information — A process is in place
       to communicate required information to enable all personnel to understand and
@@ -710,12 +710,12 @@
 - model: conformity.requirement
   fields:
     code: CC2.2.2
-    name: CISO-soc2-2017-495cc76c-CC2-CC2.2-CC2.2.2
+    name: SOC2-CC2-CC2.2-CC2.2.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC2-CC2.2
+    - SOC2-CC2-CC2.2
     title: CC2.2.2
     description: Communicates With the Board of Directors — Communication exists between
       management and the board of directors so that both have information needed to
@@ -727,12 +727,12 @@
 - model: conformity.requirement
   fields:
     code: CC2.2.3
-    name: CISO-soc2-2017-495cc76c-CC2-CC2.2-CC2.2.3
+    name: SOC2-CC2-CC2.2-CC2.2.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC2-CC2.2
+    - SOC2-CC2-CC2.2
     title: CC2.2.3
     description: Provides Separate Communication Lines — Separate communication channels,
       such as whistle-blower hotlines, are in place and serve as fail-safe mechanisms
@@ -745,12 +745,12 @@
 - model: conformity.requirement
   fields:
     code: CC2.2.4
-    name: CISO-soc2-2017-495cc76c-CC2-CC2.2-CC2.2.4
+    name: SOC2-CC2-CC2.2-CC2.2.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC2-CC2.2
+    - SOC2-CC2-CC2.2
     title: CC2.2.4
     description: Selects Relevant Method of Communication — The method of communication
       considers the timing, audience, and nature of the information.
@@ -761,12 +761,12 @@
 - model: conformity.requirement
   fields:
     code: CC2.2.5
-    name: CISO-soc2-2017-495cc76c-CC2-CC2.2-CC2.2.5
+    name: SOC2-CC2-CC2.2-CC2.2.5
     order: 5
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC2-CC2.2
+    - SOC2-CC2-CC2.2
     title: CC2.2.5
     description: Communicates Responsibilities — Entity personnel with responsibility
       for designing, developing, implementing, operating, maintaining, or monitoring
@@ -780,12 +780,12 @@
 - model: conformity.requirement
   fields:
     code: CC2.2.6
-    name: CISO-soc2-2017-495cc76c-CC2-CC2.2-CC2.2.6
+    name: SOC2-CC2-CC2.2-CC2.2.6
     order: 6
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC2-CC2.2
+    - SOC2-CC2-CC2.2
     title: CC2.2.6
     description: Communicates Information on Reporting Failures, Incidents, Concerns,
       and Other Matters — Entity personnel are provided with information on how to
@@ -797,12 +797,12 @@
 - model: conformity.requirement
   fields:
     code: CC2.2.7
-    name: CISO-soc2-2017-495cc76c-CC2-CC2.2-CC2.2.7
+    name: SOC2-CC2-CC2.2-CC2.2.7
     order: 7
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC2-CC2.2
+    - SOC2-CC2-CC2.2
     title: CC2.2.7
     description: Communicates Objectives and Changes to Objectives — The entity communicates
       its objectives and changes to those objectives to personnel in a timely manner.
@@ -813,12 +813,12 @@
 - model: conformity.requirement
   fields:
     code: CC2.2.8
-    name: CISO-soc2-2017-495cc76c-CC2-CC2.2-CC2.2.8
+    name: SOC2-CC2-CC2.2-CC2.2.8
     order: 8
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC2-CC2.2
+    - SOC2-CC2-CC2.2
     title: CC2.2.8
     description: Communicates Information to Improve Security Knowledge and Awareness
       — The entity communicates information to improve security knowledge and awareness
@@ -831,12 +831,12 @@
 - model: conformity.requirement
   fields:
     code: CC2.2.9
-    name: CISO-soc2-2017-495cc76c-CC2-CC2.2-CC2.2.9
+    name: SOC2-CC2-CC2.2-CC2.2.9
     order: 9
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC2-CC2.2
+    - SOC2-CC2-CC2.2
     title: CC2.2.9
     description: Communicates Information About System Operation and Boundaries —
       The entity prepares and communicates information about the design and operation
@@ -849,12 +849,12 @@
 - model: conformity.requirement
   fields:
     code: CC2.2.10
-    name: CISO-soc2-2017-495cc76c-CC2-CC2.2-CC2.2.10
+    name: SOC2-CC2-CC2.2-CC2.2.10
     order: 10
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC2-CC2.2
+    - SOC2-CC2-CC2.2
     title: CC2.2.10
     description: Communicates System Objectives — The entity communicates its objectives
       to personnel to enable them to carry out their responsibilities.
@@ -865,12 +865,12 @@
 - model: conformity.requirement
   fields:
     code: CC2.2.11
-    name: CISO-soc2-2017-495cc76c-CC2-CC2.2-CC2.2.11
+    name: SOC2-CC2-CC2.2-CC2.2.11
     order: 11
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC2-CC2.2
+    - SOC2-CC2-CC2.2
     title: CC2.2.11
     description: Communicates System Changes — System changes that affect responsibilities
       or the achievement of the entity's objectives are communicated in a timely manner.
@@ -881,12 +881,12 @@
 - model: conformity.requirement
   fields:
     code: CC2.3
-    name: CISO-soc2-2017-495cc76c-CC2-CC2.3
+    name: SOC2-CC2-CC2.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC2
+    - SOC2-CC2
     title: COSO Principle 15
     description: The entity communicates with external parties regarding matters affecting
       the functioning of internal control.
@@ -897,12 +897,12 @@
 - model: conformity.requirement
   fields:
     code: CC2.3.1
-    name: CISO-soc2-2017-495cc76c-CC2-CC2.3-CC2.3.1
+    name: SOC2-CC2-CC2.3-CC2.3.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC2-CC2.3
+    - SOC2-CC2-CC2.3
     title: CC2.3.1
     description: Communicates to External Parties — Processes are in place to communicate
       relevant and timely information to external parties, including shareholders,
@@ -915,12 +915,12 @@
 - model: conformity.requirement
   fields:
     code: CC2.3.2
-    name: CISO-soc2-2017-495cc76c-CC2-CC2.3-CC2.3.2
+    name: SOC2-CC2-CC2.3-CC2.3.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC2-CC2.3
+    - SOC2-CC2-CC2.3
     title: CC2.3.2
     description: Enables Inbound Communications — Open communication channels allow
       input from customers, consumers, suppliers, external auditors, regulators, financial
@@ -933,12 +933,12 @@
 - model: conformity.requirement
   fields:
     code: CC2.3.3
-    name: CISO-soc2-2017-495cc76c-CC2-CC2.3-CC2.3.3
+    name: SOC2-CC2-CC2.3-CC2.3.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC2-CC2.3
+    - SOC2-CC2-CC2.3
     title: CC2.3.3
     description: Communicates With the Board of Directors — Relevant information resulting
       from assessments conducted by external parties is communicated to the board
@@ -950,12 +950,12 @@
 - model: conformity.requirement
   fields:
     code: CC2.3.4
-    name: CISO-soc2-2017-495cc76c-CC2-CC2.3-CC2.3.4
+    name: SOC2-CC2-CC2.3-CC2.3.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC2-CC2.3
+    - SOC2-CC2-CC2.3
     title: CC2.3.4
     description: Provides Separate Communication Lines — Separate communication channels,
       such as whistle-blower hotlines, are in place and serve as fail-safe mechanisms
@@ -968,12 +968,12 @@
 - model: conformity.requirement
   fields:
     code: CC2.3.5
-    name: CISO-soc2-2017-495cc76c-CC2-CC2.3-CC2.3.5
+    name: SOC2-CC2-CC2.3-CC2.3.5
     order: 5
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC2-CC2.3
+    - SOC2-CC2-CC2.3
     title: CC2.3.5
     description: Selects Relevant Method of Communication — The method of communication
       considers the timing, audience, and nature of the communication and legal, regulatory,
@@ -985,12 +985,12 @@
 - model: conformity.requirement
   fields:
     code: CC2.3.6
-    name: CISO-soc2-2017-495cc76c-CC2-CC2.3-CC2.3.6
+    name: SOC2-CC2-CC2.3-CC2.3.6
     order: 6
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC2-CC2.3
+    - SOC2-CC2-CC2.3
     title: CC2.3.6
     description: Communicates Objectives Related to Confidentiality and Changes to
       Objectives — The entity communicates, to external users, vendors, business partners
@@ -1003,12 +1003,12 @@
 - model: conformity.requirement
   fields:
     code: CC2.3.7
-    name: CISO-soc2-2017-495cc76c-CC2-CC2.3-CC2.3.7
+    name: SOC2-CC2-CC2.3-CC2.3.7
     order: 7
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC2-CC2.3
+    - SOC2-CC2-CC2.3
     title: CC2.3.7
     description: Communicates Objectives Related to Privacy and Changes to Objectives
       — The entity communicates, to external users, vendors, business partners and
@@ -1021,12 +1021,12 @@
 - model: conformity.requirement
   fields:
     code: CC2.3.8
-    name: CISO-soc2-2017-495cc76c-CC2-CC2.3-CC2.3.8
+    name: SOC2-CC2-CC2.3-CC2.3.8
     order: 8
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC2-CC2.3
+    - SOC2-CC2-CC2.3
     title: CC2.3.8
     description: Communicates Information About System Operation and Boundaries—The
       entity prepares and communicates information about the design and operation
@@ -1039,12 +1039,12 @@
 - model: conformity.requirement
   fields:
     code: CC2.3.9
-    name: CISO-soc2-2017-495cc76c-CC2-CC2.3-CC2.3.9
+    name: SOC2-CC2-CC2.3-CC2.3.9
     order: 9
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC2-CC2.3
+    - SOC2-CC2-CC2.3
     title: CC2.3.9
     description: Communicates System Objectives — The entity communicates its system
       objectives to appropriate external users.
@@ -1055,12 +1055,12 @@
 - model: conformity.requirement
   fields:
     code: CC2.3.10
-    name: CISO-soc2-2017-495cc76c-CC2-CC2.3-CC2.3.10
+    name: SOC2-CC2-CC2.3-CC2.3.10
     order: 10
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC2-CC2.3
+    - SOC2-CC2-CC2.3
     title: CC2.3.10
     description: Communicates System Responsibilities — External users with responsibility
       for designing, developing, implementing, operating, maintaining, and monitoring
@@ -1073,12 +1073,12 @@
 - model: conformity.requirement
   fields:
     code: CC2.3.11
-    name: CISO-soc2-2017-495cc76c-CC2-CC2.3-CC2.3.11
+    name: SOC2-CC2-CC2.3-CC2.3.11
     order: 11
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC2-CC2.3
+    - SOC2-CC2-CC2.3
     title: CC2.3.11
     description: Communicates Information on Reporting System Failures, Incidents,
       Concerns, and Other Matters — External users are provided with information on
@@ -1091,12 +1091,12 @@
 - model: conformity.requirement
   fields:
     code: CC3
-    name: CISO-soc2-2017-495cc76c-CC3
+    name: SOC2-CC3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c
+    - SOC2
     title: Risk Assessment
     description: ''
     level: 1
@@ -1106,12 +1106,12 @@
 - model: conformity.requirement
   fields:
     code: CC3.1
-    name: CISO-soc2-2017-495cc76c-CC3-CC3.1
+    name: SOC2-CC3-CC3.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC3
+    - SOC2-CC3
     title: COSO Principle 6
     description: The entity specifies objectives with sufficient clarity to enable
       the identification and assessment of risks relating to objectives.
@@ -1122,12 +1122,12 @@
 - model: conformity.requirement
   fields:
     code: CC3.1.1
-    name: CISO-soc2-2017-495cc76c-CC3-CC3.1-CC3.1.1
+    name: SOC2-CC3-CC3.1-CC3.1.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC3-CC3.1
+    - SOC2-CC3-CC3.1
     title: CC3.1.1
     description: Operations Objectives — Reflects Management's Choices — Operations
       objectives reflect management's choices about structure, industry considerations,
@@ -1139,12 +1139,12 @@
 - model: conformity.requirement
   fields:
     code: CC3.1.2
-    name: CISO-soc2-2017-495cc76c-CC3-CC3.1-CC3.1.2
+    name: SOC2-CC3-CC3.1-CC3.1.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC3-CC3.1
+    - SOC2-CC3-CC3.1
     title: CC3.1.2
     description: Considers Tolerances for Risk — Management considers the acceptable
       levels of variation relative to the achievement of operations objectives.
@@ -1155,12 +1155,12 @@
 - model: conformity.requirement
   fields:
     code: CC3.1.3
-    name: CISO-soc2-2017-495cc76c-CC3-CC3.1-CC3.1.3
+    name: SOC2-CC3-CC3.1-CC3.1.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC3-CC3.1
+    - SOC2-CC3-CC3.1
     title: CC3.1.3
     description: Includes Operations and Financial Performance Goals — The organization
       reflects the desired level of operations and financial performance for the entity
@@ -1172,12 +1172,12 @@
 - model: conformity.requirement
   fields:
     code: CC3.1.4
-    name: CISO-soc2-2017-495cc76c-CC3-CC3.1-CC3.1.4
+    name: SOC2-CC3-CC3.1-CC3.1.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC3-CC3.1
+    - SOC2-CC3-CC3.1
     title: CC3.1.4
     description: Forms a Basis for Committing of Resources — Management uses operations
       objectives as a basis for allocating resources needed to attain desired operations
@@ -1189,12 +1189,12 @@
 - model: conformity.requirement
   fields:
     code: CC3.1.5
-    name: CISO-soc2-2017-495cc76c-CC3-CC3.1-CC3.1.5
+    name: SOC2-CC3-CC3.1-CC3.1.5
     order: 5
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC3-CC3.1
+    - SOC2-CC3-CC3.1
     title: CC3.1.5
     description: External Financial Reporting Objectives — Complies With Applicable
       Accounting Standards — Financial reporting objectives are consistent with accounting
@@ -1207,12 +1207,12 @@
 - model: conformity.requirement
   fields:
     code: CC3.1.6
-    name: CISO-soc2-2017-495cc76c-CC3-CC3.1-CC3.1.6
+    name: SOC2-CC3-CC3.1-CC3.1.6
     order: 6
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC3-CC3.1
+    - SOC2-CC3-CC3.1
     title: CC3.1.6
     description: Considers Materiality — Management considers materiality in financial
       statement presentation.
@@ -1223,12 +1223,12 @@
 - model: conformity.requirement
   fields:
     code: CC3.1.7
-    name: CISO-soc2-2017-495cc76c-CC3-CC3.1-CC3.1.7
+    name: SOC2-CC3-CC3.1-CC3.1.7
     order: 7
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC3-CC3.1
+    - SOC2-CC3-CC3.1
     title: CC3.1.7
     description: Reflects Entity Activities — External reporting reflects the underlying
       transactions and events to show qualitative characteristics and assertions.
@@ -1239,12 +1239,12 @@
 - model: conformity.requirement
   fields:
     code: CC3.1.8
-    name: CISO-soc2-2017-495cc76c-CC3-CC3.1-CC3.1.8
+    name: SOC2-CC3-CC3.1-CC3.1.8
     order: 8
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC3-CC3.1
+    - SOC2-CC3-CC3.1
     title: CC3.1.8
     description: External Nonfinancial Reporting Objectives — Complies With Externally
       Established Frameworks — Management establishes objectives consistent with laws
@@ -1256,12 +1256,12 @@
 - model: conformity.requirement
   fields:
     code: CC3.1.9
-    name: CISO-soc2-2017-495cc76c-CC3-CC3.1-CC3.1.9
+    name: SOC2-CC3-CC3.1-CC3.1.9
     order: 9
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC3-CC3.1
+    - SOC2-CC3-CC3.1
     title: CC3.1.9
     description: Considers the Required Level of Precision — Management reflects the
       required level of precision and accuracy suitable for user needs and based on
@@ -1273,12 +1273,12 @@
 - model: conformity.requirement
   fields:
     code: CC3.1.10
-    name: CISO-soc2-2017-495cc76c-CC3-CC3.1-CC3.1.10
+    name: SOC2-CC3-CC3.1-CC3.1.10
     order: 10
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC3-CC3.1
+    - SOC2-CC3-CC3.1
     title: CC3.1.10
     description: Reflects Entity Activities — External reporting reflects the underlying
       transactions and events within a range of acceptable limits.
@@ -1289,12 +1289,12 @@
 - model: conformity.requirement
   fields:
     code: CC3.1.11
-    name: CISO-soc2-2017-495cc76c-CC3-CC3.1-CC3.1.11
+    name: SOC2-CC3-CC3.1-CC3.1.11
     order: 11
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC3-CC3.1
+    - SOC2-CC3-CC3.1
     title: CC3.1.11
     description: Internal Reporting Objectives — Reflects Management's Choices — Internal
       reporting provides management with accurate and complete information regarding
@@ -1306,12 +1306,12 @@
 - model: conformity.requirement
   fields:
     code: CC3.1.12
-    name: CISO-soc2-2017-495cc76c-CC3-CC3.1-CC3.1.12
+    name: SOC2-CC3-CC3.1-CC3.1.12
     order: 12
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC3-CC3.1
+    - SOC2-CC3-CC3.1
     title: CC3.1.12
     description: Considers the Required Level of Precision — Management reflects the
       required level of precision and accuracy suitable for user needs in nonfinancial
@@ -1323,12 +1323,12 @@
 - model: conformity.requirement
   fields:
     code: CC3.1.13
-    name: CISO-soc2-2017-495cc76c-CC3-CC3.1-CC3.1.13
+    name: SOC2-CC3-CC3.1-CC3.1.13
     order: 13
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC3-CC3.1
+    - SOC2-CC3-CC3.1
     title: CC3.1.13
     description: Reflects Entity Activities — Internal reporting reflects the underlying
       transactions and events within a range of acceptable limits.
@@ -1339,12 +1339,12 @@
 - model: conformity.requirement
   fields:
     code: CC3.1.14
-    name: CISO-soc2-2017-495cc76c-CC3-CC3.1-CC3.1.14
+    name: SOC2-CC3-CC3.1-CC3.1.14
     order: 14
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC3-CC3.1
+    - SOC2-CC3-CC3.1
     title: CC3.1.14
     description: Compliance Objectives — Reflects External Laws and Regulations —
       Laws and regulations establish minimum standards of conduct, which the entity
@@ -1356,12 +1356,12 @@
 - model: conformity.requirement
   fields:
     code: CC3.1.15
-    name: CISO-soc2-2017-495cc76c-CC3-CC3.1-CC3.1.15
+    name: SOC2-CC3-CC3.1-CC3.1.15
     order: 15
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC3-CC3.1
+    - SOC2-CC3-CC3.1
     title: CC3.1.15
     description: Considers Tolerances for Risk — Management considers the acceptable
       levels of variation relative to the achievement of operations objectives.
@@ -1372,12 +1372,12 @@
 - model: conformity.requirement
   fields:
     code: CC3.1.16
-    name: CISO-soc2-2017-495cc76c-CC3-CC3.1-CC3.1.16
+    name: SOC2-CC3-CC3.1-CC3.1.16
     order: 16
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC3-CC3.1
+    - SOC2-CC3-CC3.1
     title: CC3.1.16
     description: Establishes Sub-objectives to Support Objectives — Management identifies
       sub-objectives related to security, availability, processing integrity, confidentiality,
@@ -1390,12 +1390,12 @@
 - model: conformity.requirement
   fields:
     code: CC3.2
-    name: CISO-soc2-2017-495cc76c-CC3-CC3.2
+    name: SOC2-CC3-CC3.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC3
+    - SOC2-CC3
     title: COSO Principle 7
     description: The entity identifies risks to the achievement of its objectives
       across the entity and analyzes risks as a basis for determining how the risks
@@ -1407,12 +1407,12 @@
 - model: conformity.requirement
   fields:
     code: CC3.2.1
-    name: CISO-soc2-2017-495cc76c-CC3-CC3.2-CC3.2.1
+    name: SOC2-CC3-CC3.2-CC3.2.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC3-CC3.2
+    - SOC2-CC3-CC3.2
     title: CC3.2.1
     description: Includes Entity, Subsidiary, Division, Operating Unit, and Functional
       Levels — The entity identifies and assesses risk at the entity, subsidiary,
@@ -1425,12 +1425,12 @@
 - model: conformity.requirement
   fields:
     code: CC3.2.2
-    name: CISO-soc2-2017-495cc76c-CC3-CC3.2-CC3.2.2
+    name: SOC2-CC3-CC3.2-CC3.2.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC3-CC3.2
+    - SOC2-CC3-CC3.2
     title: CC3.2.2
     description: Analyzes Internal and External Factors — Risk identification considers
       both internal and external factors and their impact on the achievement of objectives.
@@ -1441,12 +1441,12 @@
 - model: conformity.requirement
   fields:
     code: CC3.2.3
-    name: CISO-soc2-2017-495cc76c-CC3-CC3.2-CC3.2.3
+    name: SOC2-CC3-CC3.2-CC3.2.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC3-CC3.2
+    - SOC2-CC3-CC3.2
     title: CC3.2.3
     description: Involves Appropriate Levels of Management — The entity puts into
       place effective risk assessment mechanisms that involve appropriate levels of
@@ -1458,12 +1458,12 @@
 - model: conformity.requirement
   fields:
     code: CC3.2.4
-    name: CISO-soc2-2017-495cc76c-CC3-CC3.2-CC3.2.4
+    name: SOC2-CC3-CC3.2-CC3.2.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC3-CC3.2
+    - SOC2-CC3-CC3.2
     title: CC3.2.4
     description: Estimates Significance of Risks Identified — Identified risks are
       analyzed through a process that includes estimating the potential significance
@@ -1475,12 +1475,12 @@
 - model: conformity.requirement
   fields:
     code: CC3.2.5
-    name: CISO-soc2-2017-495cc76c-CC3-CC3.2-CC3.2.5
+    name: SOC2-CC3-CC3.2-CC3.2.5
     order: 5
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC3-CC3.2
+    - SOC2-CC3-CC3.2
     title: CC3.2.5
     description: Determines How to Respond to Risks — Risk assessment includes considering
       how the risk should be managed and whether to accept, avoid, reduce, or share
@@ -1492,12 +1492,12 @@
 - model: conformity.requirement
   fields:
     code: CC3.2.6
-    name: CISO-soc2-2017-495cc76c-CC3-CC3.2-CC3.2.6
+    name: SOC2-CC3-CC3.2-CC3.2.6
     order: 6
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC3-CC3.2
+    - SOC2-CC3-CC3.2
     title: CC3.2.6
     description: Identifies and Assesses Criticality of Information Assets and Identifies
       Threats and Vulnerabilities — The entity's risk identification and assessment
@@ -1514,12 +1514,12 @@
 - model: conformity.requirement
   fields:
     code: CC3.2.7
-    name: CISO-soc2-2017-495cc76c-CC3-CC3.2-CC3.2.7
+    name: SOC2-CC3-CC3.2-CC3.2.7
     order: 7
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC3-CC3.2
+    - SOC2-CC3-CC3.2
     title: CC3.2.7
     description: Analyzes Threats and Vulnerabilities From Vendors, Business Partners,
       and Other Parties — The entity's risk assessment process includes the analysis
@@ -1533,12 +1533,12 @@
 - model: conformity.requirement
   fields:
     code: CC3.2.8
-    name: CISO-soc2-2017-495cc76c-CC3-CC3.2-CC3.2.8
+    name: SOC2-CC3-CC3.2-CC3.2.8
     order: 8
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC3-CC3.2
+    - SOC2-CC3-CC3.2
     title: CC3.2.8
     description: Considers the Significance of the Risk — The entity’s consideration
       of the potential significance of the identified risks includes (1) determining
@@ -1553,12 +1553,12 @@
 - model: conformity.requirement
   fields:
     code: CC3.3
-    name: CISO-soc2-2017-495cc76c-CC3-CC3.3
+    name: SOC2-CC3-CC3.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC3
+    - SOC2-CC3
     title: COSO Principle 8
     description: The entity considers the potential for fraud in assessing risks to
       the achievement of objectives.
@@ -1569,12 +1569,12 @@
 - model: conformity.requirement
   fields:
     code: CC3.3.1
-    name: CISO-soc2-2017-495cc76c-CC3-CC3.3-CC3.3.1
+    name: SOC2-CC3-CC3.3-CC3.3.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC3-CC3.3
+    - SOC2-CC3-CC3.3
     title: CC3.3.1
     description: Considers Various Types of Fraud — The assessment of fraud considers
       fraudulent reporting, possible loss of assets, and corruption resulting from
@@ -1586,12 +1586,12 @@
 - model: conformity.requirement
   fields:
     code: CC3.3.2
-    name: CISO-soc2-2017-495cc76c-CC3-CC3.3-CC3.3.2
+    name: SOC2-CC3-CC3.3-CC3.3.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC3-CC3.3
+    - SOC2-CC3-CC3.3
     title: CC3.3.2
     description: Assesses Incentives and Pressures — The assessment of fraud risks
       considers incentives and pressures.
@@ -1602,12 +1602,12 @@
 - model: conformity.requirement
   fields:
     code: CC3.3.3
-    name: CISO-soc2-2017-495cc76c-CC3-CC3.3-CC3.3.3
+    name: SOC2-CC3-CC3.3-CC3.3.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC3-CC3.3
+    - SOC2-CC3-CC3.3
     title: CC3.3.3
     description: Assesses Opportunities — The assessment of fraud risk considers opportunities
       for unauthorized acquisition, use, or disposal of assets, altering the entity’s
@@ -1619,12 +1619,12 @@
 - model: conformity.requirement
   fields:
     code: CC3.3.4
-    name: CISO-soc2-2017-495cc76c-CC3-CC3.3-CC3.3.4
+    name: SOC2-CC3-CC3.3-CC3.3.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC3-CC3.3
+    - SOC2-CC3-CC3.3
     title: CC3.3.4
     description: Assesses Attitudes and Rationalizations — The assessment of fraud
       risk considers how management and other personnel might engage in or justify
@@ -1636,12 +1636,12 @@
 - model: conformity.requirement
   fields:
     code: CC3.3.5
-    name: CISO-soc2-2017-495cc76c-CC3-CC3.3-CC3.3.5
+    name: SOC2-CC3-CC3.3-CC3.3.5
     order: 5
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC3-CC3.3
+    - SOC2-CC3-CC3.3
     title: CC3.3.5
     description: Considers the Risks Related to the Use of IT and Access to Information
       — The assessment of fraud risks includes consideration of threats and vulnerabilities
@@ -1653,12 +1653,12 @@
 - model: conformity.requirement
   fields:
     code: CC3.4
-    name: CISO-soc2-2017-495cc76c-CC3-CC3.4
+    name: SOC2-CC3-CC3.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC3
+    - SOC2-CC3
     title: COSO Principle 9
     description: The entity identifies and assesses changes that could significantly
       impact the system of internal control.
@@ -1669,12 +1669,12 @@
 - model: conformity.requirement
   fields:
     code: CC3.4.1
-    name: CISO-soc2-2017-495cc76c-CC3-CC3.4-CC3.4.1
+    name: SOC2-CC3-CC3.4-CC3.4.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC3-CC3.4
+    - SOC2-CC3-CC3.4
     title: CC3.4.1
     description: Assesses Changes in the External Environment—The risk identification
       process considers changes to the regulatory, economic, and physical environment
@@ -1686,12 +1686,12 @@
 - model: conformity.requirement
   fields:
     code: CC3.4.2
-    name: CISO-soc2-2017-495cc76c-CC3-CC3.4-CC3.4.2
+    name: SOC2-CC3-CC3.4-CC3.4.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC3-CC3.4
+    - SOC2-CC3-CC3.4
     title: CC3.4.2
     description: Assesses Changes in the Business Model—The entity considers the potential
       impacts of new business lines, dramatically altered compositions of existing
@@ -1704,12 +1704,12 @@
 - model: conformity.requirement
   fields:
     code: CC3.4.3
-    name: CISO-soc2-2017-495cc76c-CC3-CC3.4-CC3.4.3
+    name: SOC2-CC3-CC3.4-CC3.4.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC3-CC3.4
+    - SOC2-CC3-CC3.4
     title: CC3.4.3
     description: Assesses Changes in Leadership—The entity considers changes in management
       and respective attitudes and philosophies on the system of internal control.
@@ -1720,12 +1720,12 @@
 - model: conformity.requirement
   fields:
     code: CC3.4.4
-    name: CISO-soc2-2017-495cc76c-CC3-CC3.4-CC3.4.4
+    name: SOC2-CC3-CC3.4-CC3.4.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC3-CC3.4
+    - SOC2-CC3-CC3.4
     title: CC3.4.4
     description: Assess Changes in Systems and Technology—The risk identification
       process considers changes arising from changes in the entity’s systems and changes
@@ -1737,12 +1737,12 @@
 - model: conformity.requirement
   fields:
     code: CC3.4.5
-    name: CISO-soc2-2017-495cc76c-CC3-CC3.4-CC3.4.5
+    name: SOC2-CC3-CC3.4-CC3.4.5
     order: 5
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC3-CC3.4
+    - SOC2-CC3-CC3.4
     title: CC3.4.5
     description: Assess Changes in Vendor and Business Partner Relationships—The risk
       identification process considers changes in vendor and business partner relationships.
@@ -1753,12 +1753,12 @@
 - model: conformity.requirement
   fields:
     code: CC4
-    name: CISO-soc2-2017-495cc76c-CC4
+    name: SOC2-CC4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c
+    - SOC2
     title: Monitoring Activities
     description: ''
     level: 1
@@ -1768,12 +1768,12 @@
 - model: conformity.requirement
   fields:
     code: CC4.1
-    name: CISO-soc2-2017-495cc76c-CC4-CC4.1
+    name: SOC2-CC4-CC4.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC4
+    - SOC2-CC4
     title: COSO Principle 16
     description: The entity selects, develops, and performs ongoing and/or separate
       evaluations to ascertain whether the components of internal control are present
@@ -1785,12 +1785,12 @@
 - model: conformity.requirement
   fields:
     code: CC4.1.1
-    name: CISO-soc2-2017-495cc76c-CC4-CC4.1-CC4.1.1
+    name: SOC2-CC4-CC4.1-CC4.1.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC4-CC4.1
+    - SOC2-CC4-CC4.1
     title: CC4.1.1
     description: Considers a Mix of Ongoing and Separate Evaluations — Management
       includes a balance of ongoing and separate evaluations.
@@ -1801,12 +1801,12 @@
 - model: conformity.requirement
   fields:
     code: CC4.1.2
-    name: CISO-soc2-2017-495cc76c-CC4-CC4.1-CC4.1.2
+    name: SOC2-CC4-CC4.1-CC4.1.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC4-CC4.1
+    - SOC2-CC4-CC4.1
     title: CC4.1.2
     description: Considers Rate of Change — Management considers the rate of change
       in business and business processes when selecting and developing ongoing and
@@ -1818,12 +1818,12 @@
 - model: conformity.requirement
   fields:
     code: CC4.1.3
-    name: CISO-soc2-2017-495cc76c-CC4-CC4.1-CC4.1.3
+    name: SOC2-CC4-CC4.1-CC4.1.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC4-CC4.1
+    - SOC2-CC4-CC4.1
     title: CC4.1.3
     description: Establishes Baseline Understanding — The design and current state
       of an internal control system are used to establish a baseline for ongoing and
@@ -1835,12 +1835,12 @@
 - model: conformity.requirement
   fields:
     code: CC4.1.4
-    name: CISO-soc2-2017-495cc76c-CC4-CC4.1-CC4.1.4
+    name: SOC2-CC4-CC4.1-CC4.1.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC4-CC4.1
+    - SOC2-CC4-CC4.1
     title: CC4.1.4
     description: Uses Knowledgeable Personnel — Evaluators performing ongoing and
       separate evaluations have sufficient knowledge to understand what is being evaluated.
@@ -1851,12 +1851,12 @@
 - model: conformity.requirement
   fields:
     code: CC4.1.5
-    name: CISO-soc2-2017-495cc76c-CC4-CC4.1-CC4.1.5
+    name: SOC2-CC4-CC4.1-CC4.1.5
     order: 5
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC4-CC4.1
+    - SOC2-CC4-CC4.1
     title: CC4.1.5
     description: Integrates With Business Processes — Ongoing evaluations are built
       into the business processes and adjust to changing conditions.
@@ -1867,12 +1867,12 @@
 - model: conformity.requirement
   fields:
     code: CC4.1.6
-    name: CISO-soc2-2017-495cc76c-CC4-CC4.1-CC4.1.6
+    name: SOC2-CC4-CC4.1-CC4.1.6
     order: 6
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC4-CC4.1
+    - SOC2-CC4-CC4.1
     title: CC4.1.6
     description: Adjusts Scope and Frequency — Management varies the scope and frequency
       of separate evaluations depending on risk.
@@ -1883,12 +1883,12 @@
 - model: conformity.requirement
   fields:
     code: CC4.1.7
-    name: CISO-soc2-2017-495cc76c-CC4-CC4.1-CC4.1.7
+    name: SOC2-CC4-CC4.1-CC4.1.7
     order: 7
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC4-CC4.1
+    - SOC2-CC4-CC4.1
     title: CC4.1.7
     description: Objectively Evaluates — Separate evaluations are performed periodically
       to provide objective feedback.
@@ -1899,12 +1899,12 @@
 - model: conformity.requirement
   fields:
     code: CC4.1.8
-    name: CISO-soc2-2017-495cc76c-CC4-CC4.1-CC4.1.8
+    name: SOC2-CC4-CC4.1-CC4.1.8
     order: 8
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC4-CC4.1
+    - SOC2-CC4-CC4.1
     title: CC4.1.8
     description: Considers Different Types of Ongoing and Separate Evaluations — Management
       uses a variety of different types of ongoing and separate evaluations, including
@@ -1917,12 +1917,12 @@
 - model: conformity.requirement
   fields:
     code: CC4.2
-    name: CISO-soc2-2017-495cc76c-CC4-CC4.2
+    name: SOC2-CC4-CC4.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC4
+    - SOC2-CC4
     title: COSO Principle 17
     description: The entity evaluates and communicates internal control deficiencies
       in a timely manner to those parties responsible for taking corrective action,
@@ -1934,12 +1934,12 @@
 - model: conformity.requirement
   fields:
     code: CC4.2.1
-    name: CISO-soc2-2017-495cc76c-CC4-CC4.2-CC4.2.1
+    name: SOC2-CC4-CC4.2-CC4.2.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC4-CC4.2
+    - SOC2-CC4-CC4.2
     title: CC4.2.1
     description: Assesses Results — Management and the board of directors, as appropriate,
       assess results of ongoing and separate evaluations.
@@ -1950,12 +1950,12 @@
 - model: conformity.requirement
   fields:
     code: CC4.2.2
-    name: CISO-soc2-2017-495cc76c-CC4-CC4.2-CC4.2.2
+    name: SOC2-CC4-CC4.2-CC4.2.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC4-CC4.2
+    - SOC2-CC4-CC4.2
     title: CC4.2.2
     description: Communicates Deficiencies — Deficiencies are communicated to parties
       responsible for taking corrective action and to senior management and the board
@@ -1967,12 +1967,12 @@
 - model: conformity.requirement
   fields:
     code: CC4.2.3
-    name: CISO-soc2-2017-495cc76c-CC4-CC4.2-CC4.2.3
+    name: SOC2-CC4-CC4.2-CC4.2.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC4-CC4.2
+    - SOC2-CC4-CC4.2
     title: CC4.2.3
     description: Monitors Corrective Action — Management tracks whether deficiencies
       are remedied on a timely basis.
@@ -1983,12 +1983,12 @@
 - model: conformity.requirement
   fields:
     code: CC5
-    name: CISO-soc2-2017-495cc76c-CC5
+    name: SOC2-CC5
     order: 5
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c
+    - SOC2
     title: Control Activities
     description: ''
     level: 1
@@ -1998,12 +1998,12 @@
 - model: conformity.requirement
   fields:
     code: CC5.1
-    name: CISO-soc2-2017-495cc76c-CC5-CC5.1
+    name: SOC2-CC5-CC5.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC5
+    - SOC2-CC5
     title: COSO Principle 10
     description: The entity selects and develops control activities that contribute
       to the mitigation of risks to the achievement of objectives to acceptable levels.
@@ -2014,12 +2014,12 @@
 - model: conformity.requirement
   fields:
     code: CC5.1.1
-    name: CISO-soc2-2017-495cc76c-CC5-CC5.1-CC5.1.1
+    name: SOC2-CC5-CC5.1-CC5.1.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC5-CC5.1
+    - SOC2-CC5-CC5.1
     title: CC5.1.1
     description: Integrates With Risk Assessment — Control activities help ensure
       that risk responses that address and mitigate risks are carried out.
@@ -2030,12 +2030,12 @@
 - model: conformity.requirement
   fields:
     code: CC5.1.2
-    name: CISO-soc2-2017-495cc76c-CC5-CC5.1-CC5.1.2
+    name: SOC2-CC5-CC5.1-CC5.1.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC5-CC5.1
+    - SOC2-CC5-CC5.1
     title: CC5.1.2
     description: Considers Entity-Specific Factors — Management considers how the
       environment, complexity, nature, and scope of its operations, as well as the
@@ -2048,12 +2048,12 @@
 - model: conformity.requirement
   fields:
     code: CC5.1.3
-    name: CISO-soc2-2017-495cc76c-CC5-CC5.1-CC5.1.3
+    name: SOC2-CC5-CC5.1-CC5.1.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC5-CC5.1
+    - SOC2-CC5-CC5.1
     title: CC5.1.3
     description: Determines Relevant Business Processes — Management determines which
       relevant business processes require control activities.
@@ -2064,12 +2064,12 @@
 - model: conformity.requirement
   fields:
     code: CC5.1.4
-    name: CISO-soc2-2017-495cc76c-CC5-CC5.1-CC5.1.4
+    name: SOC2-CC5-CC5.1-CC5.1.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC5-CC5.1
+    - SOC2-CC5-CC5.1
     title: CC5.1.4
     description: Evaluates a Mix of Control Activity Types — Control activities include
       a range and variety of controls and may include a balance of approaches to mitigate
@@ -2082,12 +2082,12 @@
 - model: conformity.requirement
   fields:
     code: CC5.1.5
-    name: CISO-soc2-2017-495cc76c-CC5-CC5.1-CC5.1.5
+    name: SOC2-CC5-CC5.1-CC5.1.5
     order: 5
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC5-CC5.1
+    - SOC2-CC5-CC5.1
     title: CC5.1.5
     description: Considers at What Level Activities Are Applied — Management considers
       control activities at various levels in the entity.
@@ -2098,12 +2098,12 @@
 - model: conformity.requirement
   fields:
     code: CC5.1.6
-    name: CISO-soc2-2017-495cc76c-CC5-CC5.1-CC5.1.6
+    name: SOC2-CC5-CC5.1-CC5.1.6
     order: 6
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC5-CC5.1
+    - SOC2-CC5-CC5.1
     title: CC5.1.6
     description: Addresses Segregation of Duties — Management segregates incompatible
       duties, and where such segregation is not practical, management selects and
@@ -2115,12 +2115,12 @@
 - model: conformity.requirement
   fields:
     code: CC5.2
-    name: CISO-soc2-2017-495cc76c-CC5-CC5.2
+    name: SOC2-CC5-CC5.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC5
+    - SOC2-CC5
     title: COSO Principle 11
     description: The entity also selects and develops general control activities over
       technology to support the achievement of objectives.
@@ -2131,12 +2131,12 @@
 - model: conformity.requirement
   fields:
     code: CC5.2.1
-    name: CISO-soc2-2017-495cc76c-CC5-CC5.2-CC5.2.1
+    name: SOC2-CC5-CC5.2-CC5.2.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC5-CC5.2
+    - SOC2-CC5-CC5.2
     title: CC5.2.1
     description: Determines Dependency Between the Use of Technology in Business Processes
       and Technology General Controls — Management understands and determines the
@@ -2149,12 +2149,12 @@
 - model: conformity.requirement
   fields:
     code: CC5.2.2
-    name: CISO-soc2-2017-495cc76c-CC5-CC5.2-CC5.2.2
+    name: SOC2-CC5-CC5.2-CC5.2.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC5-CC5.2
+    - SOC2-CC5-CC5.2
     title: CC5.2.2
     description: Establishes Relevant Technology Infrastructure Control Activities
       — Management selects and develops control activities over the technology infrastructure,
@@ -2167,12 +2167,12 @@
 - model: conformity.requirement
   fields:
     code: CC5.2.3
-    name: CISO-soc2-2017-495cc76c-CC5-CC5.2-CC5.2.3
+    name: SOC2-CC5-CC5.2-CC5.2.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC5-CC5.2
+    - SOC2-CC5-CC5.2
     title: CC5.2.3
     description: Establishes Relevant Security Management Process Controls Activities
       — Management selects and develops control activities that are designed and implemented
@@ -2185,12 +2185,12 @@
 - model: conformity.requirement
   fields:
     code: CC5.2.4
-    name: CISO-soc2-2017-495cc76c-CC5-CC5.2-CC5.2.4
+    name: SOC2-CC5-CC5.2-CC5.2.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC5-CC5.2
+    - SOC2-CC5-CC5.2
     title: CC5.2.4
     description: Establishes Relevant Technology Acquisition, Development, and Maintenance
       Process Control Activities — Management selects and develops control activities
@@ -2203,12 +2203,12 @@
 - model: conformity.requirement
   fields:
     code: CC5.3
-    name: CISO-soc2-2017-495cc76c-CC5-CC5.3
+    name: SOC2-CC5-CC5.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC5
+    - SOC2-CC5
     title: COSO Principle 12
     description: The entity deploys control activities through policies that establish
       what is expected and in procedures that put policies into action.
@@ -2219,12 +2219,12 @@
 - model: conformity.requirement
   fields:
     code: CC5.3.1
-    name: CISO-soc2-2017-495cc76c-CC5-CC5.3-CC5.3.1
+    name: SOC2-CC5-CC5.3-CC5.3.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC5-CC5.3
+    - SOC2-CC5-CC5.3
     title: CC5.3.1
     description: Establishes Policies and Procedures to Support Deployment of Management
       ‘s Directives—Management establishes control activities that are built into
@@ -2237,12 +2237,12 @@
 - model: conformity.requirement
   fields:
     code: CC5.3.2
-    name: CISO-soc2-2017-495cc76c-CC5-CC5.3-CC5.3.2
+    name: SOC2-CC5-CC5.3-CC5.3.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC5-CC5.3
+    - SOC2-CC5-CC5.3
     title: CC5.3.2
     description: Establishes Responsibility and Accountability for Executing Policies
       and Procedures—Management establishes responsibility and accountability for
@@ -2255,12 +2255,12 @@
 - model: conformity.requirement
   fields:
     code: CC5.3.3
-    name: CISO-soc2-2017-495cc76c-CC5-CC5.3-CC5.3.3
+    name: SOC2-CC5-CC5.3-CC5.3.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC5-CC5.3
+    - SOC2-CC5-CC5.3
     title: CC5.3.3
     description: Performs in a Timely Manner—Responsible personnel perform control
       activities in a timely manner as defined by the policies and procedures.
@@ -2271,12 +2271,12 @@
 - model: conformity.requirement
   fields:
     code: CC5.3.4
-    name: CISO-soc2-2017-495cc76c-CC5-CC5.3-CC5.3.4
+    name: SOC2-CC5-CC5.3-CC5.3.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC5-CC5.3
+    - SOC2-CC5-CC5.3
     title: CC5.3.4
     description: Takes Corrective Action—Responsible personnel investigate and act
       on matters identified as a result of executing control activities.
@@ -2287,12 +2287,12 @@
 - model: conformity.requirement
   fields:
     code: CC5.3.5
-    name: CISO-soc2-2017-495cc76c-CC5-CC5.3-CC5.3.5
+    name: SOC2-CC5-CC5.3-CC5.3.5
     order: 5
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC5-CC5.3
+    - SOC2-CC5-CC5.3
     title: CC5.3.5
     description: Performs Using Competent Personnel—Competent personnel with sufficient
       authority perform control activities with diligence and continuing focus.
@@ -2303,12 +2303,12 @@
 - model: conformity.requirement
   fields:
     code: CC5.3.6
-    name: CISO-soc2-2017-495cc76c-CC5-CC5.3-CC5.3.6
+    name: SOC2-CC5-CC5.3-CC5.3.6
     order: 6
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC5-CC5.3
+    - SOC2-CC5-CC5.3
     title: CC5.3.6
     description: Reassesses Policies and Procedures—Management periodically reviews
       control activities to determine their continued relevance and refreshes them
@@ -2320,12 +2320,12 @@
 - model: conformity.requirement
   fields:
     code: CC6
-    name: CISO-soc2-2017-495cc76c-CC6
+    name: SOC2-CC6
     order: 6
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c
+    - SOC2
     title: Logical and Physical Access Controls
     description: ''
     level: 1
@@ -2335,12 +2335,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.1
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.1
+    name: SOC2-CC6-CC6.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6
+    - SOC2-CC6
     title: CC6.1
     description: The entity implements logical access security software, infrastructure,
       and architectures over protected information assets to protect them from security
@@ -2352,12 +2352,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.1.1
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.1-CC6.1.1
+    name: SOC2-CC6-CC6.1-CC6.1.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6-CC6.1
+    - SOC2-CC6-CC6.1
     title: CC6.1.1
     description: Identifies and Manages the Inventory of Information Assets — The
       entity identifies, inventories, classifies, and manages information assets.
@@ -2368,12 +2368,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.1.2
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.1-CC6.1.2
+    name: SOC2-CC6-CC6.1-CC6.1.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6-CC6.1
+    - SOC2-CC6-CC6.1
     title: CC6.1.2
     description: Restricts Logical Access — Logical access to information assets,
       including hardware, data (at-rest, during processing, or in transmission), software,
@@ -2386,12 +2386,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.1.3
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.1-CC6.1.3
+    name: SOC2-CC6-CC6.1-CC6.1.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6-CC6.1
+    - SOC2-CC6-CC6.1
     title: CC6.1.3
     description: Identifies and Authenticates Users — Persons, infrastructure and
       software are identified and authenticated prior to accessing information assets,
@@ -2403,12 +2403,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.1.4
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.1-CC6.1.4
+    name: SOC2-CC6-CC6.1-CC6.1.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6-CC6.1
+    - SOC2-CC6-CC6.1
     title: CC6.1.4
     description: Considers Network Segmentation — Network segmentation permits unrelated
       portions of the entity's information system to be isolated from each other.
@@ -2419,12 +2419,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.1.5
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.1-CC6.1.5
+    name: SOC2-CC6-CC6.1-CC6.1.5
     order: 5
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6-CC6.1
+    - SOC2-CC6-CC6.1
     title: CC6.1.5
     description: Manages Points of Access — Points of access by outside entities and
       the types of data that flow through the points of access are identified, inventoried,
@@ -2437,12 +2437,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.1.6
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.1-CC6.1.6
+    name: SOC2-CC6-CC6.1-CC6.1.6
     order: 6
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6-CC6.1
+    - SOC2-CC6-CC6.1
     title: CC6.1.6
     description: Restricts Access to Information Assets — Combinations of data classification,
       separate data structures, port restrictions, access protocol restrictions, user
@@ -2455,12 +2455,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.1.7
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.1-CC6.1.7
+    name: SOC2-CC6-CC6.1-CC6.1.7
     order: 7
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6-CC6.1
+    - SOC2-CC6-CC6.1
     title: CC6.1.7
     description: Manages Identification and Authentication — Identification and authentication
       requirements are established, documented, and managed for individuals and systems
@@ -2472,12 +2472,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.1.8
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.1-CC6.1.8
+    name: SOC2-CC6-CC6.1-CC6.1.8
     order: 8
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6-CC6.1
+    - SOC2-CC6-CC6.1
     title: CC6.1.8
     description: Manages Credentials for Infrastructure and Software — New internal
       and external infrastructure and software are registered, authorized, and documented
@@ -2491,12 +2491,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.1.9
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.1-CC6.1.9
+    name: SOC2-CC6-CC6.1-CC6.1.9
     order: 9
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6-CC6.1
+    - SOC2-CC6-CC6.1
     title: CC6.1.9
     description: Uses Encryption to Protect Data — The entity uses encryption to supplement
       other measures used to protect data-at-rest, when such protections are deemed
@@ -2508,12 +2508,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.1.10
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.1-CC6.1.10
+    name: SOC2-CC6-CC6.1-CC6.1.10
     order: 10
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6-CC6.1
+    - SOC2-CC6-CC6.1
     title: CC6.1.10
     description: Protects Encryption Keys — Processes are in place to protect encryption
       keys during generation, storage, use, and destruction.
@@ -2524,12 +2524,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.2
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.2
+    name: SOC2-CC6-CC6.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6
+    - SOC2-CC6
     title: CC6.2
     description: Prior to issuing system credentials and granting system access, the
       entity registers and authorizes new internal and external users whose access
@@ -2543,12 +2543,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.2.1
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.2-CC6.2.1
+    name: SOC2-CC6-CC6.2-CC6.2.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6-CC6.2
+    - SOC2-CC6-CC6.2
     title: CC6.2.1
     description: Controls Access Credentials to Protected Assets — Information asset
       access credentials are created based on an authorization from the system's asset
@@ -2560,12 +2560,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.2.2
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.2-CC6.2.2
+    name: SOC2-CC6-CC6.2-CC6.2.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6-CC6.2
+    - SOC2-CC6-CC6.2
     title: CC6.2.2
     description: Removes Access to Protected Assets When Appropriate — Processes are
       in place to remove credential access when an individual no longer requires such
@@ -2577,12 +2577,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.2.3
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.2-CC6.2.3
+    name: SOC2-CC6-CC6.2-CC6.2.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6-CC6.2
+    - SOC2-CC6-CC6.2
     title: CC6.2.3
     description: Reviews Appropriateness of Access Credentials — The appropriateness
       of access credentials is reviewed on a periodic basis for unnecessary and inappropriate
@@ -2594,12 +2594,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.3
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.3
+    name: SOC2-CC6-CC6.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6
+    - SOC2-CC6
     title: CC6.3
     description: The entity authorizes, modifies, or removes access to data, software,
       functions, and other protected information assets based on roles, responsibilities,
@@ -2612,12 +2612,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.3.1
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.3-CC6.3.1
+    name: SOC2-CC6-CC6.3-CC6.3.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6-CC6.3
+    - SOC2-CC6-CC6.3
     title: CC6.3.1
     description: Creates or Modifies Access to Protected Information Assets — Processes
       are in place to create or modify access to protected information assets based
@@ -2629,12 +2629,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.3.2
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.3-CC6.3.2
+    name: SOC2-CC6-CC6.3-CC6.3.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6-CC6.3
+    - SOC2-CC6-CC6.3
     title: CC6.3.2
     description: Removes Access to Protected Information Assets — Processes are in
       place to remove access to protected information assets when an individual no
@@ -2646,12 +2646,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.3.3
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.3-CC6.3.3
+    name: SOC2-CC6-CC6.3-CC6.3.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6-CC6.3
+    - SOC2-CC6-CC6.3
     title: CC6.3.3
     description: Uses Role-Based Access Controls — Role-based access control is utilized
       to support segregation of incompatible functions.
@@ -2662,12 +2662,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.4
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.4
+    name: SOC2-CC6-CC6.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6
+    - SOC2-CC6
     title: CC6.4
     description: The entity restricts physical access to facilities and protected
       information assets (for example, data center facilities, back-up media storage,
@@ -2680,12 +2680,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.4.1
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.4-CC6.4.1
+    name: SOC2-CC6-CC6.4-CC6.4.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6-CC6.4
+    - SOC2-CC6-CC6.4
     title: CC6.4.1
     description: Creates or Modifies Physical Access — Processes are in place to create
       or modify physical access to facilities such as data centers, office spaces,
@@ -2697,12 +2697,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.4.2
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.4-CC6.4.2
+    name: SOC2-CC6-CC6.4-CC6.4.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6-CC6.4
+    - SOC2-CC6-CC6.4
     title: CC6.4.2
     description: Removes Physical Access — Processes are in place to remove access
       to physical resources when an individual no longer requires access.
@@ -2713,12 +2713,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.4.3
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.4-CC6.4.3
+    name: SOC2-CC6-CC6.4-CC6.4.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6-CC6.4
+    - SOC2-CC6-CC6.4
     title: CC6.4.3
     description: Reviews Physical Access — Processes are in place to periodically
       review physical access to ensure consistency with job responsibilities.
@@ -2729,12 +2729,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.5
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.5
+    name: SOC2-CC6-CC6.5
     order: 5
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6
+    - SOC2-CC6
     title: CC6.5
     description: The entity discontinues logical and physical protections over physical
       assets only after the ability to read or recover data and software from those
@@ -2746,12 +2746,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.5.1
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.5-CC6.5.1
+    name: SOC2-CC6-CC6.5-CC6.5.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6-CC6.5
+    - SOC2-CC6-CC6.5
     title: CC6.5.1
     description: Identifies Data and Software for Disposal — Procedures are in place
       to identify data and software stored on equipment to be disposed and to render
@@ -2763,12 +2763,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.5.2
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.5-CC6.5.2
+    name: SOC2-CC6-CC6.5-CC6.5.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6-CC6.5
+    - SOC2-CC6-CC6.5
     title: CC6.5.2
     description: Removes Data and Software From Entity Control — Procedures are in
       place to remove data and software stored on equipment to be removed from the
@@ -2780,12 +2780,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.6
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.6
+    name: SOC2-CC6-CC6.6
     order: 6
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6
+    - SOC2-CC6
     title: CC6.6
     description: The entity implements logical access security measures to protect
       against threats from sources outside its system boundaries.
@@ -2796,12 +2796,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.6.1
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.6-CC6.6.1
+    name: SOC2-CC6-CC6.6-CC6.6.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6-CC6.6
+    - SOC2-CC6-CC6.6
     title: CC6.6.1
     description: Restricts Access — The types of activities that can occur through
       a communication channel (for example, FTP site, router port) are restricted.
@@ -2812,12 +2812,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.6.2
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.6-CC6.6.2
+    name: SOC2-CC6-CC6.6-CC6.6.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6-CC6.6
+    - SOC2-CC6-CC6.6
     title: CC6.6.2
     description: Protects Identification and Authentication Credentials — Identification
       and authentication credentials are protected during transmission outside its
@@ -2829,12 +2829,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.6.3
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.6-CC6.6.3
+    name: SOC2-CC6-CC6.6-CC6.6.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6-CC6.6
+    - SOC2-CC6-CC6.6
     title: CC6.6.3
     description: Requires Additional Authentication or Credentials — Additional authentication
       information or credentials are required when accessing the system from outside
@@ -2846,12 +2846,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.6.4
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.6-CC6.6.4
+    name: SOC2-CC6-CC6.6-CC6.6.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6-CC6.6
+    - SOC2-CC6-CC6.6
     title: CC6.6.4
     description: Implements Boundary Protection Systems — Boundary protection systems
       (for example, firewalls, demilitarized zones, and intrusion detection systems)
@@ -2864,12 +2864,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.7
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.7
+    name: SOC2-CC6-CC6.7
     order: 7
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6
+    - SOC2-CC6
     title: CC6.7
     description: The entity restricts the transmission, movement, and removal of information
       to authorized internal and external users and processes, and protects it during
@@ -2881,12 +2881,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.7.1
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.7-CC6.7.1
+    name: SOC2-CC6-CC6.7-CC6.7.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6-CC6.7
+    - SOC2-CC6-CC6.7
     title: CC6.7.1
     description: Restricts the Ability to Perform Transmission — Data loss prevention
       processes and technologies are used to restrict ability to authorize and execute
@@ -2898,12 +2898,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.7.2
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.7-CC6.7.2
+    name: SOC2-CC6-CC6.7-CC6.7.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6-CC6.7
+    - SOC2-CC6-CC6.7
     title: CC6.7.2
     description: Uses Encryption Technologies or Secure Communication Channels to
       Protect Data — Encryption technologies or secured communication channels are
@@ -2916,12 +2916,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.7.3
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.7-CC6.7.3
+    name: SOC2-CC6-CC6.7-CC6.7.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6-CC6.7
+    - SOC2-CC6-CC6.7
     title: CC6.7.3
     description: Protects Removal Media — Encryption technologies and physical asset
       protections are used for removable media (such as USB drives and back-up tapes),
@@ -2933,12 +2933,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.7.4
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.7-CC6.7.4
+    name: SOC2-CC6-CC6.7-CC6.7.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6-CC6.7
+    - SOC2-CC6-CC6.7
     title: CC6.7.4
     description: Protects Mobile Devices — Processes are in place to protect mobile
       devices (such as laptops, smart phones and tablets) that serve as information
@@ -2950,12 +2950,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.8
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.8
+    name: SOC2-CC6-CC6.8
     order: 8
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6
+    - SOC2-CC6
     title: CC6.8
     description: The entity implements controls to prevent or detect and act upon
       the introduction of unauthorized or malicious software to meet the entity’s
@@ -2967,12 +2967,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.8.1
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.8-CC6.8.1
+    name: SOC2-CC6-CC6.8-CC6.8.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6-CC6.8
+    - SOC2-CC6-CC6.8
     title: CC6.8.1
     description: Restricts Application and Software Installation — The ability to
       install applications and software is restricted to authorized individuals.
@@ -2983,12 +2983,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.8.2
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.8-CC6.8.2
+    name: SOC2-CC6-CC6.8-CC6.8.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6-CC6.8
+    - SOC2-CC6-CC6.8
     title: CC6.8.2
     description: Detects Unauthorized Changes to Software and Configuration Parameters
       — Processes are in place to detect changes to software and configuration parameters
@@ -3000,12 +3000,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.8.3
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.8-CC6.8.3
+    name: SOC2-CC6-CC6.8-CC6.8.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6-CC6.8
+    - SOC2-CC6-CC6.8
     title: CC6.8.3
     description: Uses a Defined Change Control Process — A management-defined change
       control process is used for the implementation of software.
@@ -3016,12 +3016,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.8.4
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.8-CC6.8.4
+    name: SOC2-CC6-CC6.8-CC6.8.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6-CC6.8
+    - SOC2-CC6-CC6.8
     title: CC6.8.4
     description: Uses Antivirus and Anti-Malware Software — Antivirus and anti-malware
       software is implemented and maintained to provide for the interception or detection
@@ -3033,12 +3033,12 @@
 - model: conformity.requirement
   fields:
     code: CC6.8.5
-    name: CISO-soc2-2017-495cc76c-CC6-CC6.8-CC6.8.5
+    name: SOC2-CC6-CC6.8-CC6.8.5
     order: 5
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC6-CC6.8
+    - SOC2-CC6-CC6.8
     title: CC6.8.5
     description: Scans Information Assets from Outside the Entity for Malware and
       Other Unauthorized Software — Procedures are in place to scan information assets
@@ -3052,12 +3052,12 @@
 - model: conformity.requirement
   fields:
     code: CC7
-    name: CISO-soc2-2017-495cc76c-CC7
+    name: SOC2-CC7
     order: 7
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c
+    - SOC2
     title: System Operations
     description: ''
     level: 1
@@ -3067,12 +3067,12 @@
 - model: conformity.requirement
   fields:
     code: CC7.1
-    name: CISO-soc2-2017-495cc76c-CC7-CC7.1
+    name: SOC2-CC7-CC7.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC7
+    - SOC2-CC7
     title: CC7.1
     description: To meet its objectives, the entity uses detection and monitoring
       procedures to identify (1) changes to configurations that result in the introduction
@@ -3084,12 +3084,12 @@
 - model: conformity.requirement
   fields:
     code: CC7.1.1
-    name: CISO-soc2-2017-495cc76c-CC7-CC7.1-CC7.1.1
+    name: SOC2-CC7-CC7.1-CC7.1.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC7-CC7.1
+    - SOC2-CC7-CC7.1
     title: CC7.1.1
     description: Uses Defined Configuration Standards — Management has defined configuration
       standards.
@@ -3100,12 +3100,12 @@
 - model: conformity.requirement
   fields:
     code: CC7.1.2
-    name: CISO-soc2-2017-495cc76c-CC7-CC7.1-CC7.1.2
+    name: SOC2-CC7-CC7.1-CC7.1.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC7-CC7.1
+    - SOC2-CC7-CC7.1
     title: CC7.1.2
     description: Monitors Infrastructure and Software — The entity monitors infrastructure
       and software for noncompliance with the standards, which could threaten the
@@ -3117,12 +3117,12 @@
 - model: conformity.requirement
   fields:
     code: CC7.1.3
-    name: CISO-soc2-2017-495cc76c-CC7-CC7.1-CC7.1.3
+    name: SOC2-CC7-CC7.1-CC7.1.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC7-CC7.1
+    - SOC2-CC7-CC7.1
     title: CC7.1.3
     description: Implements Change-Detection Mechanisms — The IT system includes a
       change-detection mechanism (for example, file integrity monitoring tools) to
@@ -3135,12 +3135,12 @@
 - model: conformity.requirement
   fields:
     code: CC7.1.4
-    name: CISO-soc2-2017-495cc76c-CC7-CC7.1-CC7.1.4
+    name: SOC2-CC7-CC7.1-CC7.1.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC7-CC7.1
+    - SOC2-CC7-CC7.1
     title: CC7.1.4
     description: Detects Unknown or Unauthorized Components — Procedures are in place
       to detect the introduction of unknown or unauthorized components.
@@ -3151,12 +3151,12 @@
 - model: conformity.requirement
   fields:
     code: CC7.1.5
-    name: CISO-soc2-2017-495cc76c-CC7-CC7.1-CC7.1.5
+    name: SOC2-CC7-CC7.1-CC7.1.5
     order: 5
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC7-CC7.1
+    - SOC2-CC7-CC7.1
     title: CC7.1.5
     description: Conducts Vulnerability Scans — The entity conducts vulnerability
       scans designed to identify potential vulnerabilities or misconfigurations on
@@ -3169,12 +3169,12 @@
 - model: conformity.requirement
   fields:
     code: CC7.2
-    name: CISO-soc2-2017-495cc76c-CC7-CC7.2
+    name: SOC2-CC7-CC7.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC7
+    - SOC2-CC7
     title: CC7.2
     description: The entity monitors system components and the operation of those
       components for anomalies that are indicative of malicious acts, natural disasters,
@@ -3187,12 +3187,12 @@
 - model: conformity.requirement
   fields:
     code: CC7.2.1
-    name: CISO-soc2-2017-495cc76c-CC7-CC7.2-CC7.2.1
+    name: SOC2-CC7-CC7.2-CC7.2.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC7-CC7.2
+    - SOC2-CC7-CC7.2
     title: CC7.2.1
     description: Implements Detection Policies, Procedures, and Tools — Detection
       policies and procedures are defined and implemented, and detection tools are
@@ -3208,12 +3208,12 @@
 - model: conformity.requirement
   fields:
     code: CC7.2.2
-    name: CISO-soc2-2017-495cc76c-CC7-CC7.2-CC7.2.2
+    name: SOC2-CC7-CC7.2-CC7.2.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC7-CC7.2
+    - SOC2-CC7-CC7.2
     title: CC7.2.2
     description: Designs Detection Measures — Detection measures are designed to identify
       anomalies that could result from actual or attempted (1) compromise of physical
@@ -3228,12 +3228,12 @@
 - model: conformity.requirement
   fields:
     code: CC7.2.3
-    name: CISO-soc2-2017-495cc76c-CC7-CC7.2-CC7.2.3
+    name: SOC2-CC7-CC7.2-CC7.2.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC7-CC7.2
+    - SOC2-CC7-CC7.2
     title: CC7.2.3
     description: Implements Filters to Analyze Anomalies — Management has implemented
       procedures to filter, summarize, and analyze anomalies to identify security
@@ -3245,12 +3245,12 @@
 - model: conformity.requirement
   fields:
     code: CC7.2.4
-    name: CISO-soc2-2017-495cc76c-CC7-CC7.2-CC7.2.4
+    name: SOC2-CC7-CC7.2-CC7.2.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC7-CC7.2
+    - SOC2-CC7-CC7.2
     title: CC7.2.4
     description: Monitors Detection Tools for Effective Operation — Management has
       implemented processes to monitor the effectiveness of detection tools.
@@ -3261,12 +3261,12 @@
 - model: conformity.requirement
   fields:
     code: CC7.3
-    name: CISO-soc2-2017-495cc76c-CC7-CC7.3
+    name: SOC2-CC7-CC7.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC7
+    - SOC2-CC7
     title: CC7.3
     description: The entity evaluates security events to determine whether they could
       or have resulted in a failure of the entity to meet its objectives (security
@@ -3278,12 +3278,12 @@
 - model: conformity.requirement
   fields:
     code: CC7.3.1
-    name: CISO-soc2-2017-495cc76c-CC7-CC7.3-CC7.3.1
+    name: SOC2-CC7-CC7.3-CC7.3.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC7-CC7.3
+    - SOC2-CC7-CC7.3
     title: CC7.3.1
     description: Responds to Security Incidents — Procedures are in place for responding
       to security incidents and evaluating the effectiveness of those policies and
@@ -3295,12 +3295,12 @@
 - model: conformity.requirement
   fields:
     code: CC7.3.2
-    name: CISO-soc2-2017-495cc76c-CC7-CC7.3-CC7.3.2
+    name: SOC2-CC7-CC7.3-CC7.3.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC7-CC7.3
+    - SOC2-CC7-CC7.3
     title: CC7.3.2
     description: Communicates and Reviews Detected Security Events — Detected security
       events are communicated to and reviewed by the individuals responsible for the
@@ -3312,12 +3312,12 @@
 - model: conformity.requirement
   fields:
     code: CC7.3.3
-    name: CISO-soc2-2017-495cc76c-CC7-CC7.3-CC7.3.3
+    name: SOC2-CC7-CC7.3-CC7.3.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC7-CC7.3
+    - SOC2-CC7-CC7.3
     title: CC7.3.3
     description: Develops and Implements Procedures to Analyze Security Incidents
       — Procedures are in place to analyze security incidents and determine system
@@ -3329,12 +3329,12 @@
 - model: conformity.requirement
   fields:
     code: CC7.3.4
-    name: CISO-soc2-2017-495cc76c-CC7-CC7.3-CC7.3.4
+    name: SOC2-CC7-CC7.3-CC7.3.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC7-CC7.3
+    - SOC2-CC7-CC7.3
     title: CC7.3.4
     description: Assesses the Impact on Personal Information — Detected security events
       are evaluated to determine whether they could or did result in the unauthorized
@@ -3347,12 +3347,12 @@
 - model: conformity.requirement
   fields:
     code: CC7.3.5
-    name: CISO-soc2-2017-495cc76c-CC7-CC7.3-CC7.3.5
+    name: SOC2-CC7-CC7.3-CC7.3.5
     order: 5
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC7-CC7.3
+    - SOC2-CC7-CC7.3
     title: CC7.3.5
     description: Determines Personal Information Used or Disclosed — When an unauthorized
       use or disclosure of personal information has occurred, the affected information
@@ -3364,12 +3364,12 @@
 - model: conformity.requirement
   fields:
     code: CC7.4
-    name: CISO-soc2-2017-495cc76c-CC7-CC7.4
+    name: SOC2-CC7-CC7.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC7
+    - SOC2-CC7
     title: CC7.4
     description: The entity responds to identified security incidents by executing
       a defined incident response program to understand, contain, remediate, and communicate
@@ -3381,12 +3381,12 @@
 - model: conformity.requirement
   fields:
     code: CC7.4.1
-    name: CISO-soc2-2017-495cc76c-CC7-CC7.4-CC7.4.1
+    name: SOC2-CC7-CC7.4-CC7.4.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC7-CC7.4
+    - SOC2-CC7-CC7.4
     title: CC7.4.1
     description: Assigns Roles and Responsibilities — Roles and responsibilities for
       the design, implementation, maintenance, and execution of the incident response
@@ -3398,12 +3398,12 @@
 - model: conformity.requirement
   fields:
     code: CC7.4.2
-    name: CISO-soc2-2017-495cc76c-CC7-CC7.4-CC7.4.2
+    name: SOC2-CC7-CC7.4-CC7.4.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC7-CC7.4
+    - SOC2-CC7-CC7.4
     title: CC7.4.2
     description: Contains Security Incidents — Procedures are in place to contain
       security incidents that actively threaten entity objectives.
@@ -3414,12 +3414,12 @@
 - model: conformity.requirement
   fields:
     code: CC7.4.3
-    name: CISO-soc2-2017-495cc76c-CC7-CC7.4-CC7.4.3
+    name: SOC2-CC7-CC7.4-CC7.4.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC7-CC7.4
+    - SOC2-CC7-CC7.4
     title: CC7.4.3
     description: Mitigates Ongoing Security Incidents — Procedures are in place to
       mitigate the effects of ongoing security incidents.
@@ -3430,12 +3430,12 @@
 - model: conformity.requirement
   fields:
     code: CC7.4.4
-    name: CISO-soc2-2017-495cc76c-CC7-CC7.4-CC7.4.4
+    name: SOC2-CC7-CC7.4-CC7.4.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC7-CC7.4
+    - SOC2-CC7-CC7.4
     title: CC7.4.4
     description: Ends Threats Posed by Security Incidents — Procedures are in place
       to end the threats posed by security incidents through closure of the vulnerability,
@@ -3447,12 +3447,12 @@
 - model: conformity.requirement
   fields:
     code: CC7.4.5
-    name: CISO-soc2-2017-495cc76c-CC7-CC7.4-CC7.4.5
+    name: SOC2-CC7-CC7.4-CC7.4.5
     order: 5
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC7-CC7.4
+    - SOC2-CC7-CC7.4
     title: CC7.4.5
     description: Restores Operations — Procedures are in place to restore data and
       business operations to an interim state that permits the achievement of entity
@@ -3464,12 +3464,12 @@
 - model: conformity.requirement
   fields:
     code: CC7.4.6
-    name: CISO-soc2-2017-495cc76c-CC7-CC7.4-CC7.4.6
+    name: SOC2-CC7-CC7.4-CC7.4.6
     order: 6
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC7-CC7.4
+    - SOC2-CC7-CC7.4
     title: CC7.4.6
     description: Develops and Implements Communication Protocols for Security Incidents
       — Protocols for communicating security incidents and actions taken to affected
@@ -3481,12 +3481,12 @@
 - model: conformity.requirement
   fields:
     code: CC7.4.7
-    name: CISO-soc2-2017-495cc76c-CC7-CC7.4-CC7.4.7
+    name: SOC2-CC7-CC7.4-CC7.4.7
     order: 7
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC7-CC7.4
+    - SOC2-CC7-CC7.4
     title: CC7.4.7
     description: Obtains Understanding of Nature of Incident and Determines Containment
       Strategy — An understanding of the nature (for example, the method by which
@@ -3501,12 +3501,12 @@
 - model: conformity.requirement
   fields:
     code: CC7.4.8
-    name: CISO-soc2-2017-495cc76c-CC7-CC7.4-CC7.4.8
+    name: SOC2-CC7-CC7.4-CC7.4.8
     order: 8
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC7-CC7.4
+    - SOC2-CC7-CC7.4
     title: CC7.4.8
     description: Remediates Identified Vulnerabilities — Identified vulnerabilities
       are remediated through the development and execution of remediation activities.
@@ -3517,12 +3517,12 @@
 - model: conformity.requirement
   fields:
     code: CC7.4.9
-    name: CISO-soc2-2017-495cc76c-CC7-CC7.4-CC7.4.9
+    name: SOC2-CC7-CC7.4-CC7.4.9
     order: 9
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC7-CC7.4
+    - SOC2-CC7-CC7.4
     title: CC7.4.9
     description: Communicates Remediation Activities — Remediation activities are
       documented and communicated in accordance with the incident response program.
@@ -3533,12 +3533,12 @@
 - model: conformity.requirement
   fields:
     code: CC7.4.10
-    name: CISO-soc2-2017-495cc76c-CC7-CC7.4-CC7.4.10
+    name: SOC2-CC7-CC7.4-CC7.4.10
     order: 10
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC7-CC7.4
+    - SOC2-CC7-CC7.4
     title: CC7.4.10
     description: Evaluates the Effectiveness of Incident Response — The design of
       incident response activities is evaluated for effectiveness on a periodic basis.
@@ -3549,12 +3549,12 @@
 - model: conformity.requirement
   fields:
     code: CC7.4.11
-    name: CISO-soc2-2017-495cc76c-CC7-CC7.4-CC7.4.11
+    name: SOC2-CC7-CC7.4-CC7.4.11
     order: 11
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC7-CC7.4
+    - SOC2-CC7-CC7.4
     title: CC7.4.11
     description: Periodically Evaluates Incidents — Periodically, management reviews
       incidents related to security, availability, processing integrity, confidentiality,
@@ -3567,12 +3567,12 @@
 - model: conformity.requirement
   fields:
     code: CC7.4.12
-    name: CISO-soc2-2017-495cc76c-CC7-CC7.4-CC7.4.12
+    name: SOC2-CC7-CC7.4-CC7.4.12
     order: 12
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC7-CC7.4
+    - SOC2-CC7-CC7.4
     title: CC7.4.12
     description: Communicates Unauthorized Use and Disclosure — Events that resulted
       in unauthorized use or disclosure of personal information are communicated to
@@ -3584,12 +3584,12 @@
 - model: conformity.requirement
   fields:
     code: CC7.4.13
-    name: CISO-soc2-2017-495cc76c-CC7-CC7.4-CC7.4.13
+    name: SOC2-CC7-CC7.4-CC7.4.13
     order: 13
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC7-CC7.4
+    - SOC2-CC7-CC7.4
     title: CC7.4.13
     description: Application of Sanctions — The conduct of individuals and organizations
       operating under the authority of the entity and involved in the unauthorized
@@ -3602,12 +3602,12 @@
 - model: conformity.requirement
   fields:
     code: CC7.5
-    name: CISO-soc2-2017-495cc76c-CC7-CC7.5
+    name: SOC2-CC7-CC7.5
     order: 5
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC7
+    - SOC2-CC7
     title: CC7.5
     description: The entity identifies, develops, and implements activities to recover
       from identified security incidents.
@@ -3618,12 +3618,12 @@
 - model: conformity.requirement
   fields:
     code: CC7.5.1
-    name: CISO-soc2-2017-495cc76c-CC7-CC7.5-CC7.5.1
+    name: SOC2-CC7-CC7.5-CC7.5.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC7-CC7.5
+    - SOC2-CC7-CC7.5
     title: CC7.5.1
     description: Restores the Affected Environment — The activities restore the affected
       environment to functional operation by rebuilding systems, updating software,
@@ -3635,12 +3635,12 @@
 - model: conformity.requirement
   fields:
     code: CC7.5.2
-    name: CISO-soc2-2017-495cc76c-CC7-CC7.5-CC7.5.2
+    name: SOC2-CC7-CC7.5-CC7.5.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC7-CC7.5
+    - SOC2-CC7-CC7.5
     title: CC7.5.2
     description: Communicates Information About the Event — Communications about the
       nature of the incident, recovery actions taken, and activities required for
@@ -3653,12 +3653,12 @@
 - model: conformity.requirement
   fields:
     code: CC7.5.3
-    name: CISO-soc2-2017-495cc76c-CC7-CC7.5-CC7.5.3
+    name: SOC2-CC7-CC7.5-CC7.5.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC7-CC7.5
+    - SOC2-CC7-CC7.5
     title: CC7.5.3
     description: Determines Root Cause of the Event — The root cause of the event
       is determined.
@@ -3669,12 +3669,12 @@
 - model: conformity.requirement
   fields:
     code: CC7.5.4
-    name: CISO-soc2-2017-495cc76c-CC7-CC7.5-CC7.5.4
+    name: SOC2-CC7-CC7.5-CC7.5.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC7-CC7.5
+    - SOC2-CC7-CC7.5
     title: CC7.5.4
     description: Implements Changes to Prevent and Detect Recurrences — Additional
       architecture or changes to preventive and detective controls, or both, are implemented
@@ -3686,12 +3686,12 @@
 - model: conformity.requirement
   fields:
     code: CC7.5.5
-    name: CISO-soc2-2017-495cc76c-CC7-CC7.5-CC7.5.5
+    name: SOC2-CC7-CC7.5-CC7.5.5
     order: 5
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC7-CC7.5
+    - SOC2-CC7-CC7.5
     title: CC7.5.5
     description: Improves Response and Recovery Procedures — Lessons learned are analyzed,
       and the incident response plan and recovery procedures are improved.
@@ -3702,12 +3702,12 @@
 - model: conformity.requirement
   fields:
     code: CC7.5.6
-    name: CISO-soc2-2017-495cc76c-CC7-CC7.5-CC7.5.6
+    name: SOC2-CC7-CC7.5-CC7.5.6
     order: 6
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC7-CC7.5
+    - SOC2-CC7-CC7.5
     title: CC7.5.6
     description: Implements Incident Recovery Plan Testing — Incident recovery plan
       testing is performed on a periodic basis. The testing includes (1) development
@@ -3722,12 +3722,12 @@
 - model: conformity.requirement
   fields:
     code: CC8
-    name: CISO-soc2-2017-495cc76c-CC8
+    name: SOC2-CC8
     order: 8
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c
+    - SOC2
     title: Change Management
     description: ''
     level: 1
@@ -3737,12 +3737,12 @@
 - model: conformity.requirement
   fields:
     code: CC8.1
-    name: CISO-soc2-2017-495cc76c-CC8-CC8.1
+    name: SOC2-CC8-CC8.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC8
+    - SOC2-CC8
     title: CC8.1
     description: The entity authorizes, designs, develops or acquires, configures,
       documents, tests, approves, and implements changes to infrastructure, data,
@@ -3754,12 +3754,12 @@
 - model: conformity.requirement
   fields:
     code: CC8.1.1
-    name: CISO-soc2-2017-495cc76c-CC8-CC8.1-CC8.1.1
+    name: SOC2-CC8-CC8.1-CC8.1.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC8-CC8.1
+    - SOC2-CC8-CC8.1
     title: CC8.1.1
     description: Manages Changes Throughout the System Lifecycle — A process for managing
       system changes throughout the lifecycle of the system and its components (infrastructure,
@@ -3772,12 +3772,12 @@
 - model: conformity.requirement
   fields:
     code: CC8.1.2
-    name: CISO-soc2-2017-495cc76c-CC8-CC8.1-CC8.1.2
+    name: SOC2-CC8-CC8.1-CC8.1.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC8-CC8.1
+    - SOC2-CC8-CC8.1
     title: CC8.1.2
     description: Authorizes Changes — A process is in place to authorize system changes
       prior to development.
@@ -3788,12 +3788,12 @@
 - model: conformity.requirement
   fields:
     code: CC8.1.3
-    name: CISO-soc2-2017-495cc76c-CC8-CC8.1-CC8.1.3
+    name: SOC2-CC8-CC8.1-CC8.1.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC8-CC8.1
+    - SOC2-CC8-CC8.1
     title: CC8.1.3
     description: Designs and Develops Changes — A process is in place to design and
       develop system changes.
@@ -3804,12 +3804,12 @@
 - model: conformity.requirement
   fields:
     code: CC8.1.4
-    name: CISO-soc2-2017-495cc76c-CC8-CC8.1-CC8.1.4
+    name: SOC2-CC8-CC8.1-CC8.1.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC8-CC8.1
+    - SOC2-CC8-CC8.1
     title: CC8.1.4
     description: Documents Changes — A process is in place to document system changes
       to support ongoing maintenance of the system and to support system users in
@@ -3821,12 +3821,12 @@
 - model: conformity.requirement
   fields:
     code: CC8.1.5
-    name: CISO-soc2-2017-495cc76c-CC8-CC8.1-CC8.1.5
+    name: SOC2-CC8-CC8.1-CC8.1.5
     order: 5
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC8-CC8.1
+    - SOC2-CC8-CC8.1
     title: CC8.1.5
     description: Tracks System Changes — A process is in place to track system changes
       prior to implementation.
@@ -3837,12 +3837,12 @@
 - model: conformity.requirement
   fields:
     code: CC8.1.6
-    name: CISO-soc2-2017-495cc76c-CC8-CC8.1-CC8.1.6
+    name: SOC2-CC8-CC8.1-CC8.1.6
     order: 6
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC8-CC8.1
+    - SOC2-CC8-CC8.1
     title: CC8.1.6
     description: Configures Software — A process is in place to select and implement
       the configuration parameters used to control the functionality of software.
@@ -3853,12 +3853,12 @@
 - model: conformity.requirement
   fields:
     code: CC8.1.7
-    name: CISO-soc2-2017-495cc76c-CC8-CC8.1-CC8.1.7
+    name: SOC2-CC8-CC8.1-CC8.1.7
     order: 7
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC8-CC8.1
+    - SOC2-CC8-CC8.1
     title: CC8.1.7
     description: Tests System Changes — A process is in place to test system changes
       prior to implementation.
@@ -3869,12 +3869,12 @@
 - model: conformity.requirement
   fields:
     code: CC8.1.8
-    name: CISO-soc2-2017-495cc76c-CC8-CC8.1-CC8.1.8
+    name: SOC2-CC8-CC8.1-CC8.1.8
     order: 8
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC8-CC8.1
+    - SOC2-CC8-CC8.1
     title: CC8.1.8
     description: Approves System Changes — A process is in place to approve system
       changes prior to implementation.
@@ -3885,12 +3885,12 @@
 - model: conformity.requirement
   fields:
     code: CC8.1.9
-    name: CISO-soc2-2017-495cc76c-CC8-CC8.1-CC8.1.9
+    name: SOC2-CC8-CC8.1-CC8.1.9
     order: 9
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC8-CC8.1
+    - SOC2-CC8-CC8.1
     title: CC8.1.9
     description: Deploys System Changes — A process is in place to implement system
       changes.
@@ -3901,12 +3901,12 @@
 - model: conformity.requirement
   fields:
     code: CC8.1.10
-    name: CISO-soc2-2017-495cc76c-CC8-CC8.1-CC8.1.10
+    name: SOC2-CC8-CC8.1-CC8.1.10
     order: 10
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC8-CC8.1
+    - SOC2-CC8-CC8.1
     title: CC8.1.10
     description: Identifies and Evaluates System Changes — Objectives affected by
       system changes are identified, and the ability of the modified system to meet
@@ -3918,12 +3918,12 @@
 - model: conformity.requirement
   fields:
     code: CC8.1.11
-    name: CISO-soc2-2017-495cc76c-CC8-CC8.1-CC8.1.11
+    name: SOC2-CC8-CC8.1-CC8.1.11
     order: 11
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC8-CC8.1
+    - SOC2-CC8-CC8.1
     title: CC8.1.11
     description: Identifies Changes in Infrastructure, Data, Software, and Procedures
       Required to Remediate Incidents — Changes in infrastructure, data, software,
@@ -3936,12 +3936,12 @@
 - model: conformity.requirement
   fields:
     code: CC8.1.12
-    name: CISO-soc2-2017-495cc76c-CC8-CC8.1-CC8.1.12
+    name: SOC2-CC8-CC8.1-CC8.1.12
     order: 12
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC8-CC8.1
+    - SOC2-CC8-CC8.1
     title: CC8.1.12
     description: Creates Baseline Configuration of IT Technology — A baseline configuration
       of IT and control systems is created and maintained.
@@ -3952,12 +3952,12 @@
 - model: conformity.requirement
   fields:
     code: CC8.1.13
-    name: CISO-soc2-2017-495cc76c-CC8-CC8.1-CC8.1.13
+    name: SOC2-CC8-CC8.1-CC8.1.13
     order: 13
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC8-CC8.1
+    - SOC2-CC8-CC8.1
     title: CC8.1.13
     description: Provides for Changes Necessary in Emergency Situations — A process
       is in place for authorizing, designing, testing, approving and implementing
@@ -3970,12 +3970,12 @@
 - model: conformity.requirement
   fields:
     code: CC8.1.14
-    name: CISO-soc2-2017-495cc76c-CC8-CC8.1-CC8.1.14
+    name: SOC2-CC8-CC8.1-CC8.1.14
     order: 14
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC8-CC8.1
+    - SOC2-CC8-CC8.1
     title: CC8.1.14
     description: Protects Confidential Information — The entity protects confidential
       information during system design, development, testing, implementation, and
@@ -3987,12 +3987,12 @@
 - model: conformity.requirement
   fields:
     code: CC8.1.15
-    name: CISO-soc2-2017-495cc76c-CC8-CC8.1-CC8.1.15
+    name: SOC2-CC8-CC8.1-CC8.1.15
     order: 15
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC8-CC8.1
+    - SOC2-CC8-CC8.1
     title: CC8.1.15
     description: Protects Personal Information — The entity protects personal information
       during system design, development, testing, implementation, and change processes
@@ -4004,12 +4004,12 @@
 - model: conformity.requirement
   fields:
     code: CC9
-    name: CISO-soc2-2017-495cc76c-CC9
+    name: SOC2-CC9
     order: 9
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c
+    - SOC2
     title: Risk Mitigation
     description: ''
     level: 1
@@ -4019,12 +4019,12 @@
 - model: conformity.requirement
   fields:
     code: CC9.1
-    name: CISO-soc2-2017-495cc76c-CC9-CC9.1
+    name: SOC2-CC9-CC9.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC9
+    - SOC2-CC9
     title: CC9.1
     description: The entity identifies, selects, and develops risk mitigation activities
       for risks arising from potential business disruptions.
@@ -4035,12 +4035,12 @@
 - model: conformity.requirement
   fields:
     code: CC9.1.1
-    name: CISO-soc2-2017-495cc76c-CC9-CC9.1-CC9.1.1
+    name: SOC2-CC9-CC9.1-CC9.1.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC9-CC9.1
+    - SOC2-CC9-CC9.1
     title: CC9.1.1
     description: Considers Mitigation of Risks of Business Disruption — Risk mitigation
       activities include the development of planned policies, procedures, communications,
@@ -4055,12 +4055,12 @@
 - model: conformity.requirement
   fields:
     code: CC9.1.2
-    name: CISO-soc2-2017-495cc76c-CC9-CC9.1-CC9.1.2
+    name: SOC2-CC9-CC9.1-CC9.1.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC9-CC9.1
+    - SOC2-CC9-CC9.1
     title: CC9.1.2
     description: Considers the Use of Insurance to Mitigate Financial Impact Risks
       — The risk management activities consider the use of insurance to offset the
@@ -4073,12 +4073,12 @@
 - model: conformity.requirement
   fields:
     code: CC9.2
-    name: CISO-soc2-2017-495cc76c-CC9-CC9.2
+    name: SOC2-CC9-CC9.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC9
+    - SOC2-CC9
     title: CC9.2
     description: The entity assesses and manages risks associated with vendors and
       business partners.
@@ -4089,12 +4089,12 @@
 - model: conformity.requirement
   fields:
     code: CC9.2.1
-    name: CISO-soc2-2017-495cc76c-CC9-CC9.2-CC9.2.1
+    name: SOC2-CC9-CC9.2-CC9.2.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC9-CC9.2
+    - SOC2-CC9-CC9.2
     title: CC9.2.1
     description: Establishes Requirements for Vendor and Business Partner Engagements
       — The entity establishes specific requirements for a vendor and business partner
@@ -4107,12 +4107,12 @@
 - model: conformity.requirement
   fields:
     code: CC9.2.2
-    name: CISO-soc2-2017-495cc76c-CC9-CC9.2-CC9.2.2
+    name: SOC2-CC9-CC9.2-CC9.2.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC9-CC9.2
+    - SOC2-CC9-CC9.2
     title: CC9.2.2
     description: Assesses Vendor and Business Partner Risks — The entity assesses,
       on a periodic basis, the risks that vendors and business partners (and those
@@ -4125,12 +4125,12 @@
 - model: conformity.requirement
   fields:
     code: CC9.2.3
-    name: CISO-soc2-2017-495cc76c-CC9-CC9.2-CC9.2.3
+    name: SOC2-CC9-CC9.2-CC9.2.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC9-CC9.2
+    - SOC2-CC9-CC9.2
     title: CC9.2.3
     description: Assigns Responsibility and Accountability for Managing Vendors and
       Business Partners — The entity assigns responsibility and accountability for
@@ -4142,12 +4142,12 @@
 - model: conformity.requirement
   fields:
     code: CC9.2.4
-    name: CISO-soc2-2017-495cc76c-CC9-CC9.2-CC9.2.4
+    name: SOC2-CC9-CC9.2-CC9.2.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC9-CC9.2
+    - SOC2-CC9-CC9.2
     title: CC9.2.4
     description: Establishes Communication Protocols for Vendors and Business Partners
       — The entity establishes communication and resolution protocols for service
@@ -4159,12 +4159,12 @@
 - model: conformity.requirement
   fields:
     code: CC9.2.5
-    name: CISO-soc2-2017-495cc76c-CC9-CC9.2-CC9.2.5
+    name: SOC2-CC9-CC9.2-CC9.2.5
     order: 5
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC9-CC9.2
+    - SOC2-CC9-CC9.2
     title: CC9.2.5
     description: Establishes Exception Handling Procedures From Vendors and Business
       Partners — The entity establishes exception handling procedures for service
@@ -4176,12 +4176,12 @@
 - model: conformity.requirement
   fields:
     code: CC9.2.6
-    name: CISO-soc2-2017-495cc76c-CC9-CC9.2-CC9.2.6
+    name: SOC2-CC9-CC9.2-CC9.2.6
     order: 6
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC9-CC9.2
+    - SOC2-CC9-CC9.2
     title: CC9.2.6
     description: Assesses Vendor and Business Partner Performance — The entity periodically
       assesses the performance of vendors and business partners.
@@ -4192,12 +4192,12 @@
 - model: conformity.requirement
   fields:
     code: CC9.2.7
-    name: CISO-soc2-2017-495cc76c-CC9-CC9.2-CC9.2.7
+    name: SOC2-CC9-CC9.2-CC9.2.7
     order: 7
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC9-CC9.2
+    - SOC2-CC9-CC9.2
     title: CC9.2.7
     description: Implements Procedures for Addressing Issues Identified During Vendor
       and Business Partner Assessments — The entity implements procedures for addressing
@@ -4209,12 +4209,12 @@
 - model: conformity.requirement
   fields:
     code: CC9.2.8
-    name: CISO-soc2-2017-495cc76c-CC9-CC9.2-CC9.2.8
+    name: SOC2-CC9-CC9.2-CC9.2.8
     order: 8
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC9-CC9.2
+    - SOC2-CC9-CC9.2
     title: CC9.2.8
     description: Implements Procedures for Terminating Vendor and Business Partner
       Relationships — The entity implements procedures for terminating vendor and
@@ -4226,12 +4226,12 @@
 - model: conformity.requirement
   fields:
     code: CC9.2.9
-    name: CISO-soc2-2017-495cc76c-CC9-CC9.2-CC9.2.9
+    name: SOC2-CC9-CC9.2-CC9.2.9
     order: 9
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC9-CC9.2
+    - SOC2-CC9-CC9.2
     title: CC9.2.9
     description: Obtains Confidentiality Commitments from Vendors and Business Partners
       — The entity obtains confidentiality commitments that are consistent with the
@@ -4244,12 +4244,12 @@
 - model: conformity.requirement
   fields:
     code: CC9.2.10
-    name: CISO-soc2-2017-495cc76c-CC9-CC9.2-CC9.2.10
+    name: SOC2-CC9-CC9.2-CC9.2.10
     order: 10
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC9-CC9.2
+    - SOC2-CC9-CC9.2
     title: CC9.2.10
     description: Assesses Compliance With Confidentiality Commitments of Vendors and
       Business Partners — On a periodic and as-needed basis, the entity assesses compliance
@@ -4262,12 +4262,12 @@
 - model: conformity.requirement
   fields:
     code: CC9.2.11
-    name: CISO-soc2-2017-495cc76c-CC9-CC9.2-CC9.2.11
+    name: SOC2-CC9-CC9.2-CC9.2.11
     order: 11
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC9-CC9.2
+    - SOC2-CC9-CC9.2
     title: CC9.2.11
     description: Obtains Privacy Commitments from Vendors and Business Partners —
       The entity obtains privacy commitments, consistent with the entity’s privacy
@@ -4280,12 +4280,12 @@
 - model: conformity.requirement
   fields:
     code: CC9.2.12
-    name: CISO-soc2-2017-495cc76c-CC9-CC9.2-CC9.2.12
+    name: SOC2-CC9-CC9.2-CC9.2.12
     order: 12
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-CC9-CC9.2
+    - SOC2-CC9-CC9.2
     title: CC9.2.12
     description: Assesses Compliance with Privacy Commitments of Vendors and Business
       Partners — On a periodic and as-needed basis, the entity assesses compliance
@@ -4298,12 +4298,12 @@
 - model: conformity.requirement
   fields:
     code: A
-    name: CISO-soc2-2017-495cc76c-A
+    name: SOC2-A
     order: 10
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c
+    - SOC2
     title: Additional Criteria for Availability
     description: ''
     level: 1
@@ -4313,12 +4313,12 @@
 - model: conformity.requirement
   fields:
     code: A1.1
-    name: CISO-soc2-2017-495cc76c-A-A1.1
+    name: SOC2-A-A1.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-A
+    - SOC2-A
     title: A1.1
     description: The entity maintains, monitors, and evaluates current processing
       capacity and use of system components (infrastructure, data, and software) to
@@ -4331,12 +4331,12 @@
 - model: conformity.requirement
   fields:
     code: A1.1.1
-    name: CISO-soc2-2017-495cc76c-A-A1.1-A1.1.1
+    name: SOC2-A-A1.1-A1.1.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-A-A1.1
+    - SOC2-A-A1.1
     title: A1.1.1
     description: Measures Current Usage — The use of the system components is measured
       to establish a baseline for capacity management and to use when evaluating the
@@ -4348,12 +4348,12 @@
 - model: conformity.requirement
   fields:
     code: A1.1.2
-    name: CISO-soc2-2017-495cc76c-A-A1.1-A1.1.2
+    name: SOC2-A-A1.1-A1.1.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-A-A1.1
+    - SOC2-A-A1.1
     title: A1.1.2
     description: Forecasts Capacity — The expected average and peak use of system
       components is forecasted and compared to system capacity and associated tolerances.
@@ -4366,12 +4366,12 @@
 - model: conformity.requirement
   fields:
     code: A1.1.3
-    name: CISO-soc2-2017-495cc76c-A-A1.1-A1.1.3
+    name: SOC2-A-A1.1-A1.1.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-A-A1.1
+    - SOC2-A-A1.1
     title: A1.1.3
     description: Makes Changes Based on Forecasts — The system change management process
       is initiated when forecasted usage exceeds capacity tolerances.
@@ -4382,12 +4382,12 @@
 - model: conformity.requirement
   fields:
     code: A1.2
-    name: CISO-soc2-2017-495cc76c-A-A1.2
+    name: SOC2-A-A1.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-A
+    - SOC2-A
     title: A1.2
     description: The entity authorizes, designs, develops or acquires, implements,
       operates, approves, maintains, and monitors environmental protections, software,
@@ -4399,12 +4399,12 @@
 - model: conformity.requirement
   fields:
     code: A1.2.1
-    name: CISO-soc2-2017-495cc76c-A-A1.2-A1.2.1
+    name: SOC2-A-A1.2-A1.2.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-A-A1.2
+    - SOC2-A-A1.2
     title: A1.2.1
     description: Identifies Environmental Threats — As part of the risk assessment
       process, management identifies environmental threats that could impair the availability
@@ -4417,12 +4417,12 @@
 - model: conformity.requirement
   fields:
     code: A1.2.2
-    name: CISO-soc2-2017-495cc76c-A-A1.2-A1.2.2
+    name: SOC2-A-A1.2-A1.2.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-A-A1.2
+    - SOC2-A-A1.2
     title: A1.2.2
     description: Designs Detection Measures — Detection measures are implemented to
       identify anomalies that could result from environmental threat events.
@@ -4433,12 +4433,12 @@
 - model: conformity.requirement
   fields:
     code: A1.2.3
-    name: CISO-soc2-2017-495cc76c-A-A1.2-A1.2.3
+    name: SOC2-A-A1.2-A1.2.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-A-A1.2
+    - SOC2-A-A1.2
     title: A1.2.3
     description: Implements and Maintains Environmental Protection Mechanisms — Management
       implements and maintains environmental protection mechanisms to prevent and
@@ -4450,12 +4450,12 @@
 - model: conformity.requirement
   fields:
     code: A1.2.4
-    name: CISO-soc2-2017-495cc76c-A-A1.2-A1.2.4
+    name: SOC2-A-A1.2-A1.2.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-A-A1.2
+    - SOC2-A-A1.2
     title: A1.2.4
     description: Implements Alerts to Analyze Anomalies — Management implements alerts
       that are communicated to personnel for analysis to identify environmental threat
@@ -4467,12 +4467,12 @@
 - model: conformity.requirement
   fields:
     code: A1.2.5
-    name: CISO-soc2-2017-495cc76c-A-A1.2-A1.2.5
+    name: SOC2-A-A1.2-A1.2.5
     order: 5
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-A-A1.2
+    - SOC2-A-A1.2
     title: A1.2.5
     description: Responds to Environmental Threat Events — Procedures are in place
       for responding to environmental threat events and for evaluating the effectiveness
@@ -4486,12 +4486,12 @@
 - model: conformity.requirement
   fields:
     code: A1.2.6
-    name: CISO-soc2-2017-495cc76c-A-A1.2-A1.2.6
+    name: SOC2-A-A1.2-A1.2.6
     order: 6
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-A-A1.2
+    - SOC2-A-A1.2
     title: A1.2.6
     description: Communicates and Reviews Detected Environmental Threat Events — Detected
       environmental threat events are communicated to and reviewed by the individuals
@@ -4503,12 +4503,12 @@
 - model: conformity.requirement
   fields:
     code: A1.2.7
-    name: CISO-soc2-2017-495cc76c-A-A1.2-A1.2.7
+    name: SOC2-A-A1.2-A1.2.7
     order: 7
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-A-A1.2
+    - SOC2-A-A1.2
     title: A1.2.7
     description: Determines Data Requiring Backup — Data is evaluated to determine
       whether backup is required.
@@ -4519,12 +4519,12 @@
 - model: conformity.requirement
   fields:
     code: A1.2.8
-    name: CISO-soc2-2017-495cc76c-A-A1.2-A1.2.8
+    name: SOC2-A-A1.2-A1.2.8
     order: 8
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-A-A1.2
+    - SOC2-A-A1.2
     title: A1.2.8
     description: Performs Data Backup — Procedures are in place for backing up data,
       monitoring to detect back-up failures, and initiating corrective action when
@@ -4536,12 +4536,12 @@
 - model: conformity.requirement
   fields:
     code: A1.2.9
-    name: CISO-soc2-2017-495cc76c-A-A1.2-A1.2.9
+    name: SOC2-A-A1.2-A1.2.9
     order: 9
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-A-A1.2
+    - SOC2-A-A1.2
     title: A1.2.9
     description: Addresses Offsite Storage — Back-up data is stored in a location
       at a distance from its principal storage location sufficient that the likelihood
@@ -4554,12 +4554,12 @@
 - model: conformity.requirement
   fields:
     code: A1.2.10
-    name: CISO-soc2-2017-495cc76c-A-A1.2-A1.2.10
+    name: SOC2-A-A1.2-A1.2.10
     order: 10
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-A-A1.2
+    - SOC2-A-A1.2
     title: A1.2.10
     description: Implements Alternate Processing Infrastructure — Measures are implemented
       for migrating processing to alternate infrastructure in the event normal processing
@@ -4571,12 +4571,12 @@
 - model: conformity.requirement
   fields:
     code: A1.3
-    name: CISO-soc2-2017-495cc76c-A-A1.3
+    name: SOC2-A-A1.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-A
+    - SOC2-A
     title: A1.3
     description: The entity tests recovery plan procedures supporting system recovery
       to meet its objectives.
@@ -4587,12 +4587,12 @@
 - model: conformity.requirement
   fields:
     code: A1.3.1
-    name: CISO-soc2-2017-495cc76c-A-A1.3-A1.3.1
+    name: SOC2-A-A1.3-A1.3.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-A-A1.3
+    - SOC2-A-A1.3
     title: A1.3.1
     description: Implements Business Continuity Plan Testing — Business continuity
       plan testing is performed on a periodic basis. The testing includes (1) development
@@ -4607,12 +4607,12 @@
 - model: conformity.requirement
   fields:
     code: A1.3.2
-    name: CISO-soc2-2017-495cc76c-A-A1.3-A1.3.2
+    name: SOC2-A-A1.3-A1.3.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-A-A1.3
+    - SOC2-A-A1.3
     title: A1.3.2
     description: Tests Integrity and Completeness of Back-Up Data — The integrity
       and completeness of back-up information is tested on a periodic basis.
@@ -4623,12 +4623,12 @@
 - model: conformity.requirement
   fields:
     code: C
-    name: CISO-soc2-2017-495cc76c-C
+    name: SOC2-C
     order: 11
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c
+    - SOC2
     title: Additional Criteria for Confidentiality
     description: ''
     level: 1
@@ -4638,12 +4638,12 @@
 - model: conformity.requirement
   fields:
     code: C1.1
-    name: CISO-soc2-2017-495cc76c-C-C1.1
+    name: SOC2-C-C1.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-C
+    - SOC2-C
     title: C1.1
     description: The entity identifies and maintains confidential information to meet
       the entity’s objectives related to confidentiality.
@@ -4654,12 +4654,12 @@
 - model: conformity.requirement
   fields:
     code: C1.1.1
-    name: CISO-soc2-2017-495cc76c-C-C1.1-C1.1.1
+    name: SOC2-C-C1.1-C1.1.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-C-C1.1
+    - SOC2-C-C1.1
     title: C1.1.1
     description: Identifies Confidential information — Procedures are in place to
       identify and designate confidential information when it is received or created
@@ -4672,12 +4672,12 @@
 - model: conformity.requirement
   fields:
     code: C1.1.2
-    name: CISO-soc2-2017-495cc76c-C-C1.1-C1.1.2
+    name: SOC2-C-C1.1-C1.1.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-C-C1.1
+    - SOC2-C-C1.1
     title: C1.1.2
     description: Protects Confidential Information from Destruction — Procedures are
       in place to protect confidential information from erasure or destruction during
@@ -4689,12 +4689,12 @@
 - model: conformity.requirement
   fields:
     code: C1.2
-    name: CISO-soc2-2017-495cc76c-C-C1.2
+    name: SOC2-C-C1.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-C
+    - SOC2-C
     title: C1.2
     description: The entity disposes of confidential information to meet the entity’s
       objectives related to confidentiality.
@@ -4705,12 +4705,12 @@
 - model: conformity.requirement
   fields:
     code: C1.2.1
-    name: CISO-soc2-2017-495cc76c-C-C1.2-C1.2.1
+    name: SOC2-C-C1.2-C1.2.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-C-C1.2
+    - SOC2-C-C1.2
     title: C1.2.1
     description: Identifies Confidential Information for Destruction — Procedures
       are in place to identify confidential information requiring destruction when
@@ -4722,12 +4722,12 @@
 - model: conformity.requirement
   fields:
     code: C1.2.2
-    name: CISO-soc2-2017-495cc76c-C-C1.2-C1.2.2
+    name: SOC2-C-C1.2-C1.2.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-C-C1.2
+    - SOC2-C-C1.2
     title: C1.2.2
     description: Destroys Confidential Information — Procedures are in place to erase
       or otherwise destroy confidential information that has been identified for destruction.
@@ -4738,12 +4738,12 @@
 - model: conformity.requirement
   fields:
     code: PI1
-    name: CISO-soc2-2017-495cc76c-PI1
+    name: SOC2-PI1
     order: 12
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c
+    - SOC2
     title: Additional Criteria for Processing Integrity
     description: ''
     level: 1
@@ -4753,12 +4753,12 @@
 - model: conformity.requirement
   fields:
     code: PI1.1
-    name: CISO-soc2-2017-495cc76c-PI1-PI1.1
+    name: SOC2-PI1-PI1.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-PI1
+    - SOC2-PI1
     title: PI1.1
     description: The entity obtains or generates, uses, and communicates relevant,
       quality information regarding the objectives related to processing, including
@@ -4771,12 +4771,12 @@
 - model: conformity.requirement
   fields:
     code: PI1.1.1
-    name: CISO-soc2-2017-495cc76c-PI1-PI1.1-PI1.1.1
+    name: SOC2-PI1-PI1.1-PI1.1.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-PI1-PI1.1
+    - SOC2-PI1-PI1.1
     title: PI1.1.1
     description: Identifies Information Specifications — The entity identifies information
       specifications required to support the use of products and services.
@@ -4787,12 +4787,12 @@
 - model: conformity.requirement
   fields:
     code: PI1.1.2
-    name: CISO-soc2-2017-495cc76c-PI1-PI1.1-PI1.1.2
+    name: SOC2-PI1-PI1.1-PI1.1.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-PI1-PI1.1
+    - SOC2-PI1-PI1.1
     title: PI1.1.2
     description: 'Defines Data Necessary to Support a Product or Service — When data
       is provided as part of a service or product or as part of a reporting obligation
@@ -4820,12 +4820,12 @@
 - model: conformity.requirement
   fields:
     code: PI1.2
-    name: CISO-soc2-2017-495cc76c-PI1-PI1.2
+    name: SOC2-PI1-PI1.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-PI1
+    - SOC2-PI1
     title: PI1.2
     description: The entity implements policies and procedures over system inputs,
       including controls over completeness and accuracy, to result in products, services,
@@ -4837,12 +4837,12 @@
 - model: conformity.requirement
   fields:
     code: PI1.2.1
-    name: CISO-soc2-2017-495cc76c-PI1-PI1.2-PI1.2.1
+    name: SOC2-PI1-PI1.2-PI1.2.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-PI1-PI1.2
+    - SOC2-PI1-PI1.2
     title: PI1.2.1
     description: Defines Characteristics of Processing Inputs — The characteristics
       of processing inputs that are necessary to meet requirements are defined.
@@ -4853,12 +4853,12 @@
 - model: conformity.requirement
   fields:
     code: PI1.2.2
-    name: CISO-soc2-2017-495cc76c-PI1-PI1.2-PI1.2.2
+    name: SOC2-PI1-PI1.2-PI1.2.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-PI1-PI1.2
+    - SOC2-PI1-PI1.2
     title: PI1.2.2
     description: Evaluates Processing Inputs — Processing inputs are evaluated for
       compliance with defined input requirements.
@@ -4869,12 +4869,12 @@
 - model: conformity.requirement
   fields:
     code: PI1.2.3
-    name: CISO-soc2-2017-495cc76c-PI1-PI1.2-PI1.2.3
+    name: SOC2-PI1-PI1.2-PI1.2.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-PI1-PI1.2
+    - SOC2-PI1-PI1.2
     title: PI1.2.3
     description: Creates and Maintains Records of System Inputs — Records of system
       input activities are created and maintained completely and accurately in a timely
@@ -4886,12 +4886,12 @@
 - model: conformity.requirement
   fields:
     code: PI1.3
-    name: CISO-soc2-2017-495cc76c-PI1-PI1.3
+    name: SOC2-PI1-PI1.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-PI1
+    - SOC2-PI1
     title: PI1.3
     description: The entity implements policies and procedures over system processing
       to result in products, services, and reporting to meet the entity’s objectives.
@@ -4902,12 +4902,12 @@
 - model: conformity.requirement
   fields:
     code: PI1.3.1
-    name: CISO-soc2-2017-495cc76c-PI1-PI1.3-PI1.3.1
+    name: SOC2-PI1-PI1.3-PI1.3.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-PI1-PI1.3
+    - SOC2-PI1-PI1.3
     title: PI1.3.1
     description: Defines Processing Specifications — The processing specifications
       that are necessary to meet product or service requirements are defined.
@@ -4918,12 +4918,12 @@
 - model: conformity.requirement
   fields:
     code: PI1.3.2
-    name: CISO-soc2-2017-495cc76c-PI1-PI1.3-PI1.3.2
+    name: SOC2-PI1-PI1.3-PI1.3.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-PI1-PI1.3
+    - SOC2-PI1-PI1.3
     title: PI1.3.2
     description: Defines Processing Activities — Processing activities are defined
       to result in products or services that meet specifications.
@@ -4934,12 +4934,12 @@
 - model: conformity.requirement
   fields:
     code: PI1.3.3
-    name: CISO-soc2-2017-495cc76c-PI1-PI1.3-PI1.3.3
+    name: SOC2-PI1-PI1.3-PI1.3.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-PI1-PI1.3
+    - SOC2-PI1-PI1.3
     title: PI1.3.3
     description: Detects and Corrects Production Errors — Errors in the production
       process are detected and corrected in a timely manner.
@@ -4950,12 +4950,12 @@
 - model: conformity.requirement
   fields:
     code: PI1.3.4
-    name: CISO-soc2-2017-495cc76c-PI1-PI1.3-PI1.3.4
+    name: SOC2-PI1-PI1.3-PI1.3.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-PI1-PI1.3
+    - SOC2-PI1-PI1.3
     title: PI1.3.4
     description: Records System Processing Activities — System processing activities
       are recorded completely and accurately in a timely manner.
@@ -4966,12 +4966,12 @@
 - model: conformity.requirement
   fields:
     code: PI1.3.5
-    name: CISO-soc2-2017-495cc76c-PI1-PI1.3-PI1.3.5
+    name: SOC2-PI1-PI1.3-PI1.3.5
     order: 5
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-PI1-PI1.3
+    - SOC2-PI1-PI1.3
     title: PI1.3.5
     description: Processes Inputs — Inputs are processed completely, accurately, and
       timely as authorized in accordance with defined processing activities.
@@ -4982,12 +4982,12 @@
 - model: conformity.requirement
   fields:
     code: PI1.4
-    name: CISO-soc2-2017-495cc76c-PI1-PI1.4
+    name: SOC2-PI1-PI1.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-PI1
+    - SOC2-PI1
     title: PI1.4
     description: The entity implements policies and procedures to make available or
       deliver output completely, accurately, and timely in accordance with specifications
@@ -4999,12 +4999,12 @@
 - model: conformity.requirement
   fields:
     code: PI1.4.1
-    name: CISO-soc2-2017-495cc76c-PI1-PI1.4-PI1.4.1
+    name: SOC2-PI1-PI1.4-PI1.4.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-PI1-PI1.4
+    - SOC2-PI1-PI1.4
     title: PI1.4.1
     description: Protects Output — Output is protected when stored or delivered, or
       both, to prevent theft, destruction, corruption, or deterioration that would
@@ -5016,12 +5016,12 @@
 - model: conformity.requirement
   fields:
     code: PI1.4.2
-    name: CISO-soc2-2017-495cc76c-PI1-PI1.4-PI1.4.2
+    name: SOC2-PI1-PI1.4-PI1.4.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-PI1-PI1.4
+    - SOC2-PI1-PI1.4
     title: PI1.4.2
     description: Distributes Output Only to Intended Parties — Output is distributed
       or made available only to intended parties.
@@ -5032,12 +5032,12 @@
 - model: conformity.requirement
   fields:
     code: PI1.4.3
-    name: CISO-soc2-2017-495cc76c-PI1-PI1.4-PI1.4.3
+    name: SOC2-PI1-PI1.4-PI1.4.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-PI1-PI1.4
+    - SOC2-PI1-PI1.4
     title: PI1.4.3
     description: Distributes Output Completely and Accurately — Procedures are in
       place to provide for the completeness, accuracy, and timeliness of distributed
@@ -5049,12 +5049,12 @@
 - model: conformity.requirement
   fields:
     code: PI1.4.4
-    name: CISO-soc2-2017-495cc76c-PI1-PI1.4-PI1.4.4
+    name: SOC2-PI1-PI1.4-PI1.4.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-PI1-PI1.4
+    - SOC2-PI1-PI1.4
     title: PI1.4.4
     description: Creates and Maintains Records of System Output Activities — Records
       of system output activities are created and maintained completely and accurately
@@ -5066,12 +5066,12 @@
 - model: conformity.requirement
   fields:
     code: PI1.5
-    name: CISO-soc2-2017-495cc76c-PI1-PI1.5
+    name: SOC2-PI1-PI1.5
     order: 5
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-PI1
+    - SOC2-PI1
     title: PI1.5
     description: The entity implements policies and procedures to store inputs, items
       in processing, and outputs completely, accurately, and timely in accordance
@@ -5083,12 +5083,12 @@
 - model: conformity.requirement
   fields:
     code: PI1.5.1
-    name: CISO-soc2-2017-495cc76c-PI1-PI1.5-PI1.5.1
+    name: SOC2-PI1-PI1.5-PI1.5.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-PI1-PI1.5
+    - SOC2-PI1-PI1.5
     title: PI1.5.1
     description: Protects Stored Items — Stored items are protected to prevent theft,
       corruption, destruction, or deterioration that would prevent output from meeting
@@ -5100,12 +5100,12 @@
 - model: conformity.requirement
   fields:
     code: PI1.5.2
-    name: CISO-soc2-2017-495cc76c-PI1-PI1.5-PI1.5.2
+    name: SOC2-PI1-PI1.5-PI1.5.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-PI1-PI1.5
+    - SOC2-PI1-PI1.5
     title: PI1.5.2
     description: Archives and Protects System Records — System records are archived,
       and archives are protected against theft, corruption, destruction, or deterioration
@@ -5117,12 +5117,12 @@
 - model: conformity.requirement
   fields:
     code: PI1.5.3
-    name: CISO-soc2-2017-495cc76c-PI1-PI1.5-PI1.5.3
+    name: SOC2-PI1-PI1.5-PI1.5.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-PI1-PI1.5
+    - SOC2-PI1-PI1.5
     title: PI1.5.3
     description: Stores Data Completely and Accurately — Procedures are in place to
       provide for the complete, accurate, and timely storage of data.
@@ -5133,12 +5133,12 @@
 - model: conformity.requirement
   fields:
     code: PI1.5.4
-    name: CISO-soc2-2017-495cc76c-PI1-PI1.5-PI1.5.4
+    name: SOC2-PI1-PI1.5-PI1.5.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-PI1-PI1.5
+    - SOC2-PI1-PI1.5
     title: PI1.5.4
     description: Creates and Maintains Records of System Storage Activities — Records
       of system storage activities are created and maintained completely and accurately
@@ -5150,12 +5150,12 @@
 - model: conformity.requirement
   fields:
     code: P
-    name: CISO-soc2-2017-495cc76c-P
+    name: SOC2-P
     order: 13
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c
+    - SOC2
     title: Additional Criteria for Privacy
     description: ''
     level: 1
@@ -5165,12 +5165,12 @@
 - model: conformity.requirement
   fields:
     code: P1.1
-    name: CISO-soc2-2017-495cc76c-P-P1.1
+    name: SOC2-P-P1.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P
+    - SOC2-P
     title: P1.1
     description: The entity provides notice to data subjects about its privacy practices
       to meet the entity’s objectives related to privacy. The notice is updated and
@@ -5184,12 +5184,12 @@
 - model: conformity.requirement
   fields:
     code: P1.1.1
-    name: CISO-soc2-2017-495cc76c-P-P1.1-P1.1.1
+    name: SOC2-P-P1.1-P1.1.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P1.1
+    - SOC2-P-P1.1
     title: P1.1.1
     description: 'Communicates to Data Subjects — Notice is provided to data subjects
       regarding the following: — — Purpose for collecting personal information — —
@@ -5206,12 +5206,12 @@
 - model: conformity.requirement
   fields:
     code: P1.1.2
-    name: CISO-soc2-2017-495cc76c-P-P1.1-P1.1.2
+    name: SOC2-P-P1.1-P1.1.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P1.1
+    - SOC2-P-P1.1
     title: P1.1.2
     description: Provides Notice to Data Subjects — Notice is provided to data subjects
       (1) at or before the time personal information is collected or as soon as practical
@@ -5225,12 +5225,12 @@
 - model: conformity.requirement
   fields:
     code: P1.1.3
-    name: CISO-soc2-2017-495cc76c-P-P1.1-P1.1.3
+    name: SOC2-P-P1.1-P1.1.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P1.1
+    - SOC2-P-P1.1
     title: P1.1.3
     description: Covers Entities and Activities in Notice — An objective description
       of the entities and activities covered is included in the entity’s privacy notice.
@@ -5241,12 +5241,12 @@
 - model: conformity.requirement
   fields:
     code: P1.1.4
-    name: CISO-soc2-2017-495cc76c-P-P1.1-P1.1.4
+    name: SOC2-P-P1.1-P1.1.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P1.1
+    - SOC2-P-P1.1
     title: P1.1.4
     description: Uses Clear and Conspicuous Language — The entity’s privacy notice
       is conspicuous and uses clear language.
@@ -5257,12 +5257,12 @@
 - model: conformity.requirement
   fields:
     code: P2.1
-    name: CISO-soc2-2017-495cc76c-P-P2.1
+    name: SOC2-P-P2.1
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P
+    - SOC2-P
     title: P2.1
     description: The entity communicates choices available regarding the collection,
       use, retention, disclosure, and disposal of personal information to the data
@@ -5280,12 +5280,12 @@
 - model: conformity.requirement
   fields:
     code: P2.1.1
-    name: CISO-soc2-2017-495cc76c-P-P2.1-P2.1.1
+    name: SOC2-P-P2.1-P2.1.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P2.1
+    - SOC2-P-P2.1
     title: P2.1.1
     description: Communicates to Data Subjects — Data subjects are informed (a) about
       the choices available to them with respect to the collection, use, and disclosure
@@ -5299,12 +5299,12 @@
 - model: conformity.requirement
   fields:
     code: P2.1.2
-    name: CISO-soc2-2017-495cc76c-P-P2.1-P2.1.2
+    name: SOC2-P-P2.1-P2.1.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P2.1
+    - SOC2-P-P2.1
     title: P2.1.2
     description: Communicates Consequences of Denying or Withdrawing Consent — When
       personal information is collected, data subjects are informed of the consequences
@@ -5317,12 +5317,12 @@
 - model: conformity.requirement
   fields:
     code: P2.1.3
-    name: CISO-soc2-2017-495cc76c-P-P2.1-P2.1.3
+    name: SOC2-P-P2.1-P2.1.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P2.1
+    - SOC2-P-P2.1
     title: P2.1.3
     description: Obtains Implicit or Explicit Consent — Implicit or explicit consent
       is obtained from data subjects at or before the time personal information is
@@ -5335,12 +5335,12 @@
 - model: conformity.requirement
   fields:
     code: P2.1.4
-    name: CISO-soc2-2017-495cc76c-P-P2.1-P2.1.4
+    name: SOC2-P-P2.1-P2.1.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P2.1
+    - SOC2-P-P2.1
     title: P2.1.4
     description: Documents and Obtains Consent for New Purposes and Uses — If information
       that was previously collected is to be used for purposes not previously identified
@@ -5353,12 +5353,12 @@
 - model: conformity.requirement
   fields:
     code: P2.1.5
-    name: CISO-soc2-2017-495cc76c-P-P2.1-P2.1.5
+    name: SOC2-P-P2.1-P2.1.5
     order: 5
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P2.1
+    - SOC2-P-P2.1
     title: P2.1.5
     description: Obtains Explicit Consent for Sensitive Information — Explicit consent
       is obtained directly from the data subject when sensitive personal information
@@ -5371,12 +5371,12 @@
 - model: conformity.requirement
   fields:
     code: P2.1.6
-    name: CISO-soc2-2017-495cc76c-P-P2.1-P2.1.6
+    name: SOC2-P-P2.1-P2.1.6
     order: 6
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P2.1
+    - SOC2-P-P2.1
     title: P2.1.6
     description: Obtains Consent for Data Transfers — Consent is obtained before personal
       information is transferred to or from an individual’s computer or other similar
@@ -5388,12 +5388,12 @@
 - model: conformity.requirement
   fields:
     code: P3.1
-    name: CISO-soc2-2017-495cc76c-P-P3.1
+    name: SOC2-P-P3.1
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P
+    - SOC2-P
     title: P3.1
     description: Personal information is collected consistent with the entity’s objectives
       related to privacy.
@@ -5404,12 +5404,12 @@
 - model: conformity.requirement
   fields:
     code: P3.1.1
-    name: CISO-soc2-2017-495cc76c-P-P3.1-P3.1.1
+    name: SOC2-P-P3.1-P3.1.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P3.1
+    - SOC2-P-P3.1
     title: P3.1.1
     description: Limits the Collection of Personal Information — The collection of
       personal information is limited to that necessary to meet the entity’s objectives.
@@ -5420,12 +5420,12 @@
 - model: conformity.requirement
   fields:
     code: P3.1.2
-    name: CISO-soc2-2017-495cc76c-P-P3.1-P3.1.2
+    name: SOC2-P-P3.1-P3.1.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P3.1
+    - SOC2-P-P3.1
     title: P3.1.2
     description: Collects Information by Fair and Lawful Means — Methods of collecting
       personal information are reviewed by management before they are implemented
@@ -5439,12 +5439,12 @@
 - model: conformity.requirement
   fields:
     code: P3.1.3
-    name: CISO-soc2-2017-495cc76c-P-P3.1-P3.1.3
+    name: SOC2-P-P3.1-P3.1.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P3.1
+    - SOC2-P-P3.1
     title: P3.1.3
     description: Collects Information From Reliable Sources — Management confirms
       that third parties from whom personal information is collected (that is, sources
@@ -5457,12 +5457,12 @@
 - model: conformity.requirement
   fields:
     code: P3.1.4
-    name: CISO-soc2-2017-495cc76c-P-P3.1-P3.1.4
+    name: SOC2-P-P3.1-P3.1.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P3.1
+    - SOC2-P-P3.1
     title: P3.1.4
     description: Informs Data Subjects When Additional Information Is Acquired — Data
       subjects are informed if the entity develops or acquires additional information
@@ -5474,12 +5474,12 @@
 - model: conformity.requirement
   fields:
     code: P3.2
-    name: CISO-soc2-2017-495cc76c-P-P3.2
+    name: SOC2-P-P3.2
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P
+    - SOC2-P
     title: P3.2
     description: For information requiring explicit consent, the entity communicates
       the need for such consent, as well as the consequences of a failure to provide
@@ -5493,12 +5493,12 @@
 - model: conformity.requirement
   fields:
     code: P3.2.1
-    name: CISO-soc2-2017-495cc76c-P-P3.2-P3.2.1
+    name: SOC2-P-P3.2-P3.2.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P3.2
+    - SOC2-P-P3.2
     title: P3.2.1
     description: Obtains Explicit Consent for Sensitive Information — Explicit consent
       is obtained directly from the data subject when sensitive personal information
@@ -5511,12 +5511,12 @@
 - model: conformity.requirement
   fields:
     code: P3.2.2
-    name: CISO-soc2-2017-495cc76c-P-P3.2-P3.2.2
+    name: SOC2-P-P3.2-P3.2.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P3.2
+    - SOC2-P-P3.2
     title: P3.2.2
     description: Documents Explicit Consent to Retain Information — Documentation
       of explicit consent for the collection, use, or disclosure of sensitive personal
@@ -5528,12 +5528,12 @@
 - model: conformity.requirement
   fields:
     code: P4.1
-    name: CISO-soc2-2017-495cc76c-P-P4.1
+    name: SOC2-P-P4.1
     order: 5
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P
+    - SOC2-P
     title: P4.1
     description: The entity limits the use of personal information to the purposes
       identified in the entity’s objectives related to privacy.
@@ -5544,12 +5544,12 @@
 - model: conformity.requirement
   fields:
     code: P4.1.1
-    name: CISO-soc2-2017-495cc76c-P-P4.1-P4.1.1
+    name: SOC2-P-P4.1-P4.1.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P4.1
+    - SOC2-P-P4.1
     title: P4.1.1
     description: Uses Personal Information for Intended Purposes — Personal information
       is used only for the intended purposes for which it was collected and only when
@@ -5562,12 +5562,12 @@
 - model: conformity.requirement
   fields:
     code: P4.2
-    name: CISO-soc2-2017-495cc76c-P-P4.2
+    name: SOC2-P-P4.2
     order: 6
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P
+    - SOC2-P
     title: P4.2
     description: The entity retains personal information consistent with the entity’s
       objectives related to privacy.
@@ -5578,12 +5578,12 @@
 - model: conformity.requirement
   fields:
     code: P4.2.1
-    name: CISO-soc2-2017-495cc76c-P-P4.2-P4.2.1
+    name: SOC2-P-P4.2-P4.2.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P4.2
+    - SOC2-P-P4.2
     title: P4.2.1
     description: Retains Personal Information — Personal information is retained for
       no longer than necessary to fulfill the stated purposes, unless a law or regulation
@@ -5595,12 +5595,12 @@
 - model: conformity.requirement
   fields:
     code: P4.2.2
-    name: CISO-soc2-2017-495cc76c-P-P4.2-P4.2.2
+    name: SOC2-P-P4.2-P4.2.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P4.2
+    - SOC2-P-P4.2
     title: P4.2.2
     description: Protects Personal Information — Policies and procedures have been
       implemented to protect personal information from erasure or destruction during
@@ -5612,12 +5612,12 @@
 - model: conformity.requirement
   fields:
     code: P4.3
-    name: CISO-soc2-2017-495cc76c-P-P4.3
+    name: SOC2-P-P4.3
     order: 7
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P
+    - SOC2-P
     title: P4.3
     description: The entity securely disposes of personal information to meet the
       entity’s objectives related to privacy.
@@ -5628,12 +5628,12 @@
 - model: conformity.requirement
   fields:
     code: P4.3.1
-    name: CISO-soc2-2017-495cc76c-P-P4.3-P4.3.1
+    name: SOC2-P-P4.3-P4.3.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P4.3
+    - SOC2-P-P4.3
     title: P4.3.1
     description: Captures, Identifies, and Flags Requests for Deletion — Requests
       for deletion of personal information are captured, and information related to
@@ -5646,12 +5646,12 @@
 - model: conformity.requirement
   fields:
     code: P4.3.2
-    name: CISO-soc2-2017-495cc76c-P-P4.3-P4.3.2
+    name: SOC2-P-P4.3-P4.3.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P4.3
+    - SOC2-P-P4.3
     title: P4.3.2
     description: Disposes of, Destroys, and Redacts Personal Information — Personal
       information no longer retained is anonymized, disposed of, or destroyed in a
@@ -5663,12 +5663,12 @@
 - model: conformity.requirement
   fields:
     code: P4.3.3
-    name: CISO-soc2-2017-495cc76c-P-P4.3-P4.3.3
+    name: SOC2-P-P4.3-P4.3.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P4.3
+    - SOC2-P-P4.3
     title: P4.3.3
     description: Destroys Personal Information — Policies and procedures are implemented
       to erase or otherwise destroy personal information that has been identified
@@ -5680,12 +5680,12 @@
 - model: conformity.requirement
   fields:
     code: P5.1
-    name: CISO-soc2-2017-495cc76c-P-P5.1
+    name: SOC2-P-P5.1
     order: 8
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P
+    - SOC2-P
     title: P5.1
     description: The entity grants identified and authenticated data subjects the
       ability to access their stored personal information for review and, upon request,
@@ -5700,12 +5700,12 @@
 - model: conformity.requirement
   fields:
     code: P5.1.1
-    name: CISO-soc2-2017-495cc76c-P-P5.1-P5.1.1
+    name: SOC2-P-P5.1-P5.1.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P5.1
+    - SOC2-P-P5.1
     title: P5.1.1
     description: Authenticates Data Subjects’ Identity — The identity of data subjects
       who request access to their personal information is authenticated before they
@@ -5717,12 +5717,12 @@
 - model: conformity.requirement
   fields:
     code: P5.1.2
-    name: CISO-soc2-2017-495cc76c-P-P5.1-P5.1.2
+    name: SOC2-P-P5.1-P5.1.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P5.1
+    - SOC2-P-P5.1
     title: P5.1.2
     description: Permits Data Subjects Access to Their Personal Information — Data
       subjects are able to determine whether the entity maintains personal information
@@ -5734,12 +5734,12 @@
 - model: conformity.requirement
   fields:
     code: P5.1.3
-    name: CISO-soc2-2017-495cc76c-P-P5.1-P5.1.3
+    name: SOC2-P-P5.1-P5.1.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P5.1
+    - SOC2-P-P5.1
     title: P5.1.3
     description: Provides Understandable Personal Information Within Reasonable Time
       — Personal information is provided to data subjects in an understandable form,
@@ -5751,12 +5751,12 @@
 - model: conformity.requirement
   fields:
     code: P5.1.4
-    name: CISO-soc2-2017-495cc76c-P-P5.1-P5.1.4
+    name: SOC2-P-P5.1-P5.1.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P5.1
+    - SOC2-P-P5.1
     title: P5.1.4
     description: Informs Data Subjects If Access Is Denied — When data subjects are
       denied access to their personal information, the entity informs them of the
@@ -5769,12 +5769,12 @@
 - model: conformity.requirement
   fields:
     code: P5.2
-    name: CISO-soc2-2017-495cc76c-P-P5.2
+    name: SOC2-P-P5.2
     order: 9
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P
+    - SOC2-P
     title: P5.2
     description: The entity corrects, amends, or appends personal information based
       on information provided by data subjects and communicates such information to
@@ -5789,12 +5789,12 @@
 - model: conformity.requirement
   fields:
     code: P5.2.1
-    name: CISO-soc2-2017-495cc76c-P-P5.2-P5.2.1
+    name: SOC2-P-P5.2-P5.2.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P5.2
+    - SOC2-P-P5.2
     title: P5.2.1
     description: Communicates Denial of Access Requests — Data subjects are informed,
       in writing, of the reason a request for access to their personal information
@@ -5808,12 +5808,12 @@
 - model: conformity.requirement
   fields:
     code: P5.2.2
-    name: CISO-soc2-2017-495cc76c-P-P5.2-P5.2.2
+    name: SOC2-P-P5.2-P5.2.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P5.2
+    - SOC2-P-P5.2
     title: P5.2.2
     description: Permits Data Subjects to Update or Correct Personal Information —
       Data subjects are able to update or correct personal information held by the
@@ -5827,12 +5827,12 @@
 - model: conformity.requirement
   fields:
     code: P5.2.3
-    name: CISO-soc2-2017-495cc76c-P-P5.2-P5.2.3
+    name: SOC2-P-P5.2-P5.2.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P5.2
+    - SOC2-P-P5.2
     title: P5.2.3
     description: Communicates Denial of Correction Requests — Data subjects are informed,
       in writing, about the reason a request for correction of personal information
@@ -5844,12 +5844,12 @@
 - model: conformity.requirement
   fields:
     code: P6.1
-    name: CISO-soc2-2017-495cc76c-P-P5.2-P6.1
+    name: SOC2-P-P5.2-P6.1
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P5.2
+    - SOC2-P-P5.2
     title: P6.1
     description: The entity discloses personal information to third parties with the
       explicit consent of data subjects, and such consent is obtained prior to disclosure
@@ -5861,12 +5861,12 @@
 - model: conformity.requirement
   fields:
     code: P6.1.1
-    name: CISO-soc2-2017-495cc76c-P-P5.2-P6.1.1
+    name: SOC2-P-P5.2-P6.1.1
     order: 5
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P5.2
+    - SOC2-P-P5.2
     title: P6.1.1
     description: Communicates Privacy Policies to Third Parties — Privacy policies
       or other specific instructions or requirements for handling personal information
@@ -5878,12 +5878,12 @@
 - model: conformity.requirement
   fields:
     code: P6.1.2
-    name: CISO-soc2-2017-495cc76c-P-P5.2-P6.1.2
+    name: SOC2-P-P5.2-P6.1.2
     order: 6
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P5.2
+    - SOC2-P-P5.2
     title: P6.1.2
     description: Discloses Personal Information Only When Appropriate — Personal information
       is disclosed to third parties only for the purposes for which it was collected
@@ -5896,12 +5896,12 @@
 - model: conformity.requirement
   fields:
     code: P6.1.3
-    name: CISO-soc2-2017-495cc76c-P-P5.2-P6.1.3
+    name: SOC2-P-P5.2-P6.1.3
     order: 7
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P5.2
+    - SOC2-P-P5.2
     title: P6.1.3
     description: Discloses Personal Information Only to Appropriate Third Parties
       — Personal information is disclosed only to third parties who have agreements
@@ -5917,12 +5917,12 @@
 - model: conformity.requirement
   fields:
     code: P6.1.4
-    name: CISO-soc2-2017-495cc76c-P-P5.2-P6.1.4
+    name: SOC2-P-P5.2-P6.1.4
     order: 8
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P5.2
+    - SOC2-P-P5.2
     title: P6.1.4
     description: Discloses Information to Third Parties for New Purposes and Uses
       — Personal information is disclosed to third parties for new purposes or uses
@@ -5934,12 +5934,12 @@
 - model: conformity.requirement
   fields:
     code: P6.2
-    name: CISO-soc2-2017-495cc76c-P-P5.2-P6.2
+    name: SOC2-P-P5.2-P6.2
     order: 9
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P5.2
+    - SOC2-P-P5.2
     title: P6.2
     description: The entity creates and retains a complete, accurate, and timely record
       of authorized disclosures of personal information to meet the entity’s objectives
@@ -5951,12 +5951,12 @@
 - model: conformity.requirement
   fields:
     code: P6.2.1
-    name: CISO-soc2-2017-495cc76c-P-P5.2-P6.2.1
+    name: SOC2-P-P5.2-P6.2.1
     order: 10
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P5.2
+    - SOC2-P-P5.2
     title: P6.2.1
     description: Creates and Retains Record of Authorized Disclosures — The entity
       creates and maintains a record of authorized disclosures of personal information
@@ -5968,12 +5968,12 @@
 - model: conformity.requirement
   fields:
     code: P6.3
-    name: CISO-soc2-2017-495cc76c-P-P6.3
+    name: SOC2-P-P6.3
     order: 10
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P
+    - SOC2-P
     title: P6.3
     description: The entity creates and retains a complete, accurate, and timely record
       of detected or reported unauthorized disclosures (including breaches) of personal
@@ -5985,12 +5985,12 @@
 - model: conformity.requirement
   fields:
     code: P6.3.1
-    name: CISO-soc2-2017-495cc76c-P-P6.3-P6.3.1
+    name: SOC2-P-P6.3-P6.3.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P6.3
+    - SOC2-P-P6.3
     title: P6.3.1
     description: Creates and Retains Record of Detected or Reported Unauthorized Disclosures
       — The entity creates and maintains a record of detected or reported unauthorized
@@ -6002,12 +6002,12 @@
 - model: conformity.requirement
   fields:
     code: P6.4
-    name: CISO-soc2-2017-495cc76c-P-P6.4
+    name: SOC2-P-P6.4
     order: 11
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P
+    - SOC2-P
     title: P6.4
     description: The entity obtains privacy commitments from vendors and other third
       parties who have access to personal information to meet the entity’s objectives
@@ -6020,12 +6020,12 @@
 - model: conformity.requirement
   fields:
     code: P6.4.1
-    name: CISO-soc2-2017-495cc76c-P-P6.4-P6.4.1
+    name: SOC2-P-P6.4-P6.4.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P6.4
+    - SOC2-P-P6.4
     title: P6.4.1
     description: Discloses Personal Information Only to Appropriate Third Parties
       — Personal information is disclosed only to third parties who have agreements
@@ -6041,12 +6041,12 @@
 - model: conformity.requirement
   fields:
     code: P6.4.2
-    name: CISO-soc2-2017-495cc76c-P-P6.4-P6.4.2
+    name: SOC2-P-P6.4-P6.4.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P6.4
+    - SOC2-P-P6.4
     title: P6.4.2
     description: Remediates Misuse of Personal Information by a Third Party — The
       entity takes remedial action in response to misuse of personal information by
@@ -6058,12 +6058,12 @@
 - model: conformity.requirement
   fields:
     code: P6.5
-    name: CISO-soc2-2017-495cc76c-P-P6.5
+    name: SOC2-P-P6.5
     order: 12
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P
+    - SOC2-P
     title: P6.5
     description: The entity obtains commitments from vendors and other third parties
       with access to personal information to notify the entity in the event of actual
@@ -6077,12 +6077,12 @@
 - model: conformity.requirement
   fields:
     code: P6.5.1
-    name: CISO-soc2-2017-495cc76c-P-P6.5-P6.5.1
+    name: SOC2-P-P6.5-P6.5.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P6.5
+    - SOC2-P-P6.5
     title: P6.5.1
     description: Remediates Misuse of Personal Information by a Third Party — The
       entity takes remedial action in response to misuse of personal information by
@@ -6094,12 +6094,12 @@
 - model: conformity.requirement
   fields:
     code: P6.5.2
-    name: CISO-soc2-2017-495cc76c-P-P6.5-P6.5.2
+    name: SOC2-P-P6.5-P6.5.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P6.5
+    - SOC2-P-P6.5
     title: P6.5.2
     description: Reports Actual or Suspected Unauthorized Disclosures — A process
       exists for obtaining commitments from vendors and other third parties to report
@@ -6111,12 +6111,12 @@
 - model: conformity.requirement
   fields:
     code: P6.6
-    name: CISO-soc2-2017-495cc76c-P-P6.6
+    name: SOC2-P-P6.6
     order: 13
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P
+    - SOC2-P
     title: P6.6
     description: The entity provides notification of breaches and incidents to affected
       data subjects, regulators, and others to meet the entity’s objectives related
@@ -6128,12 +6128,12 @@
 - model: conformity.requirement
   fields:
     code: P6.6.1
-    name: CISO-soc2-2017-495cc76c-P-P6.6-P6.6.1
+    name: SOC2-P-P6.6-P6.6.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P6.6
+    - SOC2-P-P6.6
     title: P6.6.1
     description: Remediates Misuse of Personal Information by a Third Party — The
       entity takes remedial action in response to misuse of personal information by
@@ -6145,12 +6145,12 @@
 - model: conformity.requirement
   fields:
     code: P6.6.2
-    name: CISO-soc2-2017-495cc76c-P-P6.6-P6.6.2
+    name: SOC2-P-P6.6-P6.6.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P6.6
+    - SOC2-P-P6.6
     title: P6.6.2
     description: Provides Notice of Breaches and Incidents — The entity has a process
       for providing notice of breaches and incidents to affected data subjects, regulators,
@@ -6162,12 +6162,12 @@
 - model: conformity.requirement
   fields:
     code: P6.7
-    name: CISO-soc2-2017-495cc76c-P-P6.7
+    name: SOC2-P-P6.7
     order: 14
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P
+    - SOC2-P
     title: P6.7
     description: The entity provides data subjects with an accounting of the personal
       information held and disclosure of the data subjects’ personal information,
@@ -6180,12 +6180,12 @@
 - model: conformity.requirement
   fields:
     code: P6.7.1
-    name: CISO-soc2-2017-495cc76c-P-P6.7-P6.7.1
+    name: SOC2-P-P6.7-P6.7.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P6.7
+    - SOC2-P-P6.7
     title: P6.7.1
     description: Identifies Types of Personal Information and Handling Process — The
       types of personal information and sensitive personal information and the related
@@ -6198,12 +6198,12 @@
 - model: conformity.requirement
   fields:
     code: P6.7.2
-    name: CISO-soc2-2017-495cc76c-P-P6.7-P6.7.2
+    name: SOC2-P-P6.7-P6.7.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P6.7
+    - SOC2-P-P6.7
     title: P6.7.2
     description: Captures, Identifies, and Communicates Requests for Information —
       Requests for an accounting of personal information held and disclosures of the
@@ -6217,12 +6217,12 @@
 - model: conformity.requirement
   fields:
     code: P7.1
-    name: CISO-soc2-2017-495cc76c-P-P7.1
+    name: SOC2-P-P7.1
     order: 15
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P
+    - SOC2-P
     title: P7.1
     description: The entity collects and maintains accurate, up-to-date, complete,
       and relevant personal information to meet the entity’s objectives related to
@@ -6234,12 +6234,12 @@
 - model: conformity.requirement
   fields:
     code: P7.1.1
-    name: CISO-soc2-2017-495cc76c-P-P7.1-P7.1.1
+    name: SOC2-P-P7.1-P7.1.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P7.1
+    - SOC2-P-P7.1
     title: P7.1.1
     description: Ensures Accuracy and Completeness of Personal Information — Personal
       information is accurate and complete for the purposes for which it is to be
@@ -6251,12 +6251,12 @@
 - model: conformity.requirement
   fields:
     code: P7.1.2
-    name: CISO-soc2-2017-495cc76c-P-P7.1-P7.1.2
+    name: SOC2-P-P7.1-P7.1.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P7.1
+    - SOC2-P-P7.1
     title: P7.1.2
     description: Ensures Relevance of Personal Information — Personal information
       is relevant to the purposes for which it is to be used.
@@ -6267,12 +6267,12 @@
 - model: conformity.requirement
   fields:
     code: P8.1
-    name: CISO-soc2-2017-495cc76c-P-P8.1
+    name: SOC2-P-P8.1
     order: 16
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P
+    - SOC2-P
     title: P8.1
     description: The entity implements a process for receiving, addressing, resolving,
       and communicating the resolution of inquiries, complaints, and disputes from
@@ -6286,12 +6286,12 @@
 - model: conformity.requirement
   fields:
     code: P8.1.1
-    name: CISO-soc2-2017-495cc76c-P-P8.1-P8.1.1
+    name: SOC2-P-P8.1-P8.1.1
     order: 1
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P8.1
+    - SOC2-P-P8.1
     title: P8.1.1
     description: Communicates to Data Subjects — Data subjects are informed about
       how to contact the entity with inquiries, complaints, and disputes.
@@ -6302,12 +6302,12 @@
 - model: conformity.requirement
   fields:
     code: P8.1.2
-    name: CISO-soc2-2017-495cc76c-P-P8.1-P8.1.2
+    name: SOC2-P-P8.1-P8.1.2
     order: 2
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P8.1
+    - SOC2-P-P8.1
     title: P8.1.2
     description: Addresses Inquiries, Complaints, and Disputes — A process is in place
       to address inquiries, complaints, and disputes.
@@ -6318,12 +6318,12 @@
 - model: conformity.requirement
   fields:
     code: P8.1.3
-    name: CISO-soc2-2017-495cc76c-P-P8.1-P8.1.3
+    name: SOC2-P-P8.1-P8.1.3
     order: 3
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P8.1
+    - SOC2-P-P8.1
     title: P8.1.3
     description: Documents and Communicates Dispute Resolution and Recourse — Each
       complaint is addressed, and the resolution is documented and communicated to
@@ -6335,12 +6335,12 @@
 - model: conformity.requirement
   fields:
     code: P8.1.4
-    name: CISO-soc2-2017-495cc76c-P-P8.1-P8.1.4
+    name: SOC2-P-P8.1-P8.1.4
     order: 4
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P8.1
+    - SOC2-P-P8.1
     title: P8.1.4
     description: Documents and Reports Compliance Review Results — Compliance with
       objectives related to privacy are reviewed and documented, and the results of
@@ -6353,12 +6353,12 @@
 - model: conformity.requirement
   fields:
     code: P8.1.5
-    name: CISO-soc2-2017-495cc76c-P-P8.1-P8.1.5
+    name: SOC2-P-P8.1-P8.1.5
     order: 5
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P8.1
+    - SOC2-P-P8.1
     title: P8.1.5
     description: Documents and Reports Instances of Noncompliance — Instances of noncompliance
       with objectives related to privacy are documented and reported and, if needed,
@@ -6370,12 +6370,12 @@
 - model: conformity.requirement
   fields:
     code: P8.1.6
-    name: CISO-soc2-2017-495cc76c-P-P8.1-P8.1.6
+    name: SOC2-P-P8.1-P8.1.6
     order: 6
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - CISO-soc2-2017-495cc76c-P-P8.1
+    - SOC2-P-P8.1
     title: P8.1.6
     description: Performs Ongoing Monitoring — Ongoing procedures are performed for
       monitoring the effectiveness of controls over personal information and for taking

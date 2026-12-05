@@ -28,12 +28,36 @@ class FrameworksBundleFixtureTests(TestCase):
             self.assertEqual(root.lft, 1)
             self.assertEqual(root.get_descendant_count(), root.get_descendants().count())
 
+        for fixture_path in fixture_dir.glob('*.yaml'):
+            fixture_data = yaml.safe_load(fixture_path.read_text(encoding='utf-8'))
+            if not isinstance(fixture_data, list):
+                continue
+            for fixture_object in fixture_data:
+                if fixture_object.get('model') == 'conformity.requirement':
+                    self.assertLessEqual(
+                        len(fixture_object['fields']['code']),
+                        10,
+                        msg=f'{fixture_path.name} has an overlong requirement code',
+                    )
+
         iso_framework = Framework.objects.get_by_natural_key('ISO 27001')
         iso_root = Requirement.objects.get_by_natural_key('27K1')
         self.assertEqual(iso_root.framework, iso_framework)
+        self.assertEqual(iso_framework.version, 2022)
+        self.assertEqual(iso_framework.type, Framework.Type.INTERNATIONAL)
         self.assertEqual(iso_root.get_descendants().count(), 128)
         self.assertTrue(Requirement.objects.get_by_natural_key('27K1-4-4.1'))
         self.assertTrue(Requirement.objects.get_by_natural_key('27K1-ANXA-A.5-A.5.1'))
+
+        itil_framework = Framework.objects.get(name='ITIL 4 Management Practices')
+        self.assertEqual(itil_framework.version, 4)
+        nis2_framework = Framework.objects.get(name='NIS 2 directive requirements')
+        self.assertEqual(nis2_framework.version, 2)
+        self.assertEqual(nis2_framework.type, Framework.Type.LAW)
+        self.assertEqual(
+            Framework.objects.get(name='EU Artificial Intelligence Act (AI Act)').type,
+            Framework.Type.LAW,
+        )
 
     def test_bundle_preserves_existing_database_rows_and_merges_iso_trees(self):
         call_command(

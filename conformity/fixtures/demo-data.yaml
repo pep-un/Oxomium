@@ -3,7 +3,7 @@
     name: Oxomium Demonstration Security Framework
     version: 1
     publish_by: Oxomium
-    type: POL
+    type: OTHER
     language: en
 - model: conformity.requirement
   fields:

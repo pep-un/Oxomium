@@ -3,7 +3,7 @@
     name: Test policy
     version: 1
     publish_by: Oxomium
-    type: OTHER
+    type: POL
     language: en
 - model: conformity.requirement
   fields:

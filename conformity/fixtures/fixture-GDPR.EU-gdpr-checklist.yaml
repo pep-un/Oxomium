@@ -36,14 +36,14 @@
 - model: conformity.framework
   fields:
     name: GDPR checklist for data controllers
-    version: 3
+    version: 0
     publish_by: GDPR.EU
-    type: OTHER
+    type: RECO
     language: en
 - model: conformity.requirement
   fields:
-    code: CISO-gdpr-checklist-cbba8f60
-    name: CISO-gdpr-checklist-cbba8f60
+    code: GDPR
+    name: GDPR
     order: 1
     framework:
     - GDPR checklist for data controllers
@@ -57,12 +57,12 @@
 - model: conformity.requirement
   fields:
     code: node2
-    name: CISO-gdpr-checklist-cbba8f60-node2
+    name: GDPR-node2
     order: 1
     framework:
     - GDPR checklist for data controllers
     parent:
-    - CISO-gdpr-checklist-cbba8f60
+    - GDPR
     title: Lawful basis and transparency
     description: ''
     level: 1
@@ -72,12 +72,12 @@
 - model: conformity.requirement
   fields:
     code: node3
-    name: CISO-gdpr-checklist-cbba8f60-node2-node3
+    name: GDPR-node2-node3
     order: 1
     framework:
     - GDPR checklist for data controllers
     parent:
-    - CISO-gdpr-checklist-cbba8f60-node2
+    - GDPR-node2
     title: Conduct an information audit to determine what information you process
       and who has access to it.
     description: 'Organizations that have at least 250 employees or conduct higher-risk
@@ -99,12 +99,12 @@
 - model: conformity.requirement
   fields:
     code: node4
-    name: CISO-gdpr-checklist-cbba8f60-node2-node4
+    name: GDPR-node2-node4
     order: 2
     framework:
     - GDPR checklist for data controllers
     parent:
-    - CISO-gdpr-checklist-cbba8f60-node2
+    - GDPR-node2
     title: Have a legal justification for your data processing activities.
     description: Processing of data is illegal under the GDPR unless you can justify
       it according to one of six conditions listed in Article 6. There are other provisions
@@ -121,12 +121,12 @@
 - model: conformity.requirement
   fields:
     code: node5
-    name: CISO-gdpr-checklist-cbba8f60-node2-node5
+    name: GDPR-node2-node5
     order: 3
     framework:
     - GDPR checklist for data controllers
     parent:
-    - CISO-gdpr-checklist-cbba8f60-node2
+    - GDPR-node2
     title: Provide clear information about your data processing and legal justification
       in your privacy policy.
     description: You need to tell people that you're collecting their data and why
@@ -143,12 +143,12 @@
 - model: conformity.requirement
   fields:
     code: node6
-    name: CISO-gdpr-checklist-cbba8f60-node6
+    name: GDPR-node6
     order: 2
     framework:
     - GDPR checklist for data controllers
     parent:
-    - CISO-gdpr-checklist-cbba8f60
+    - GDPR
     title: Data security
     description: ''
     level: 1
@@ -158,12 +158,12 @@
 - model: conformity.requirement
   fields:
     code: node7
-    name: CISO-gdpr-checklist-cbba8f60-node6-node7
+    name: GDPR-node6-node7
     order: 1
     framework:
     - GDPR checklist for data controllers
     parent:
-    - CISO-gdpr-checklist-cbba8f60-node6
+    - GDPR-node6
     title: Take data protection into account at all times, from the moment you begin
       developing a product to each time you process data.
     description: You must follow the principles of "data protection by design and
@@ -182,12 +182,12 @@
 - model: conformity.requirement
   fields:
     code: node8
-    name: CISO-gdpr-checklist-cbba8f60-node6-node8
+    name: GDPR-node6-node8
     order: 2
     framework:
     - GDPR checklist for data controllers
     parent:
-    - CISO-gdpr-checklist-cbba8f60-node6
+    - GDPR-node6
     title: Encrypt, pseudonymize, or anonymize personal data wherever possible.
     description: Most of the productivity tools used by businesses are now available
       with end-to-end encryption built in, including email, messaging, notes, and
@@ -200,12 +200,12 @@
 - model: conformity.requirement
   fields:
     code: node9
-    name: CISO-gdpr-checklist-cbba8f60-node6-node9
+    name: GDPR-node6-node9
     order: 3
     framework:
     - GDPR checklist for data controllers
     parent:
-    - CISO-gdpr-checklist-cbba8f60-node6
+    - GDPR-node6
     title: Create an internal security policy for your team members, and build awareness
       about data protection.
     description: Even if your technical security is strong, operational security can
@@ -221,12 +221,12 @@
 - model: conformity.requirement
   fields:
     code: node10
-    name: CISO-gdpr-checklist-cbba8f60-node6-node10
+    name: GDPR-node6-node10
     order: 4
     framework:
     - GDPR checklist for data controllers
     parent:
-    - CISO-gdpr-checklist-cbba8f60-node6
+    - GDPR-node6
     title: Know when to conduct a data protection impact assessment, and have a process
       in place to carry it out.
     description: A data protection impact assessment (aka privacy impact assessment)
@@ -244,12 +244,12 @@
 - model: conformity.requirement
   fields:
     code: node11
-    name: CISO-gdpr-checklist-cbba8f60-node6-node11
+    name: GDPR-node6-node11
     order: 5
     framework:
     - GDPR checklist for data controllers
     parent:
-    - CISO-gdpr-checklist-cbba8f60-node6
+    - GDPR-node6
     title: Have a process in place to notify the authorities and your data subjects
       in the event of a data breach.
     description: If there's a data breach and personal data is exposed, you are required
@@ -268,12 +268,12 @@
 - model: conformity.requirement
   fields:
     code: node12
-    name: CISO-gdpr-checklist-cbba8f60-node12
+    name: GDPR-node12
     order: 3
     framework:
     - GDPR checklist for data controllers
     parent:
-    - CISO-gdpr-checklist-cbba8f60
+    - GDPR
     title: Accountability and governance
     description: ''
     level: 1
@@ -283,12 +283,12 @@
 - model: conformity.requirement
   fields:
     code: node13
-    name: CISO-gdpr-checklist-cbba8f60-node12-node13
+    name: GDPR-node12-node13
     order: 1
     framework:
     - GDPR checklist for data controllers
     parent:
-    - CISO-gdpr-checklist-cbba8f60-node12
+    - GDPR-node12
     title: Designate someone responsible for ensuring GDPR compliance across your
       organization.
     description: Another part of "data protection by design and by default" (article
@@ -302,12 +302,12 @@
 - model: conformity.requirement
   fields:
     code: node14
-    name: CISO-gdpr-checklist-cbba8f60-node12-node14
+    name: GDPR-node12-node14
     order: 2
     framework:
     - GDPR checklist for data controllers
     parent:
-    - CISO-gdpr-checklist-cbba8f60-node12
+    - GDPR-node12
     title: Sign a data processing agreement between your organization and any third
       parties that process personal data on your behalf.
     description: This includes any third-party services that handle the personal data
@@ -323,12 +323,12 @@
 - model: conformity.requirement
   fields:
     code: node15
-    name: CISO-gdpr-checklist-cbba8f60-node12-node15
+    name: GDPR-node12-node15
     order: 3
     framework:
     - GDPR checklist for data controllers
     parent:
-    - CISO-gdpr-checklist-cbba8f60-node12
+    - GDPR-node12
     title: If your organization is outside the EU, appoint a representative within
       one of the EU member states.
     description: If you process data relating to people in one particular member state,
@@ -346,12 +346,12 @@
 - model: conformity.requirement
   fields:
     code: node16
-    name: CISO-gdpr-checklist-cbba8f60-node12-node16
+    name: GDPR-node12-node16
     order: 4
     framework:
     - GDPR checklist for data controllers
     parent:
-    - CISO-gdpr-checklist-cbba8f60-node12
+    - GDPR-node12
     title: Appoint a Data Protection Officer (if necessary)
     description: There are three circumstances in which organizations are required
       to have a Data Protection Officer (DPO), but it's not a bad idea to have one
@@ -365,12 +365,12 @@
 - model: conformity.requirement
   fields:
     code: node17
-    name: CISO-gdpr-checklist-cbba8f60-node17
+    name: GDPR-node17
     order: 4
     framework:
     - GDPR checklist for data controllers
     parent:
-    - CISO-gdpr-checklist-cbba8f60
+    - GDPR
     title: Privacy rights
     description: ''
     level: 1
@@ -380,12 +380,12 @@
 - model: conformity.requirement
   fields:
     code: node18
-    name: CISO-gdpr-checklist-cbba8f60-node17-node18
+    name: GDPR-node17-node18
     order: 1
     framework:
     - GDPR checklist for data controllers
     parent:
-    - CISO-gdpr-checklist-cbba8f60-node17
+    - GDPR-node17
     title: It's easy for your customers to request and receive all the information
       you have about them.
     description: People have the right to see what personal data you have about them (Article
@@ -402,12 +402,12 @@
 - model: conformity.requirement
   fields:
     code: node19
-    name: CISO-gdpr-checklist-cbba8f60-node17-node19
+    name: GDPR-node17-node19
     order: 2
     framework:
     - GDPR checklist for data controllers
     parent:
-    - CISO-gdpr-checklist-cbba8f60-node17
+    - GDPR-node17
     title: It's easy for your customers to correct or update inaccurate or incomplete
       information.
     description: Do your best to keep data up to date by putting a data quality process
@@ -422,12 +422,12 @@
 - model: conformity.requirement
   fields:
     code: node20
-    name: CISO-gdpr-checklist-cbba8f60-node17-node20
+    name: GDPR-node17-node20
     order: 3
     framework:
     - GDPR checklist for data controllers
     parent:
-    - CISO-gdpr-checklist-cbba8f60-node17
+    - GDPR-node17
     title: It's easy for your customers to request to have their personal data deleted.
     description: People generally have the right to ask you to delete all the personal
       data you have about them, and you have to honor their request within about a
@@ -441,12 +441,12 @@
 - model: conformity.requirement
   fields:
     code: node21
-    name: CISO-gdpr-checklist-cbba8f60-node17-node21
+    name: GDPR-node17-node21
     order: 4
     framework:
     - GDPR checklist for data controllers
     parent:
-    - CISO-gdpr-checklist-cbba8f60-node17
+    - GDPR-node17
     title: It's easy for your customers to ask you to stop processing their data.
     description: Your data subjects can request to restrict or stop processing of
       their data (Article 18) if certain grounds apply, mainly if there's some dispute
@@ -461,12 +461,12 @@
 - model: conformity.requirement
   fields:
     code: node22
-    name: CISO-gdpr-checklist-cbba8f60-node17-node22
+    name: GDPR-node17-node22
     order: 5
     framework:
     - GDPR checklist for data controllers
     parent:
-    - CISO-gdpr-checklist-cbba8f60-node17
+    - GDPR-node17
     title: It's easy for your customers to receive a copy of their personal data in
       a format that can be easily transferred to another company.
     description: This means that you should be able to send their personal data (Article
@@ -481,12 +481,12 @@
 - model: conformity.requirement
   fields:
     code: node23
-    name: CISO-gdpr-checklist-cbba8f60-node17-node23
+    name: GDPR-node17-node23
     order: 6
     framework:
     - GDPR checklist for data controllers
     parent:
-    - CISO-gdpr-checklist-cbba8f60-node17
+    - GDPR-node17
     title: It's easy for your customers to object to you processing their data.
     description: If you're processing their data for the purposes of direct marketing,
       you have to stop processing it immediately (Article 21) for that purpose. Otherwise,
@@ -499,12 +499,12 @@
 - model: conformity.requirement
   fields:
     code: node24
-    name: CISO-gdpr-checklist-cbba8f60-node17-node24
+    name: GDPR-node17-node24
     order: 7
     framework:
     - GDPR checklist for data controllers
     parent:
-    - CISO-gdpr-checklist-cbba8f60-node17
+    - GDPR-node17
     title: If you make decisions about people based on automated processes, you have
       a procedure to protect their rights.
     description: Some types of organizations use automated processes (Article 22)

@@ -44,6 +44,7 @@ class Framework(models.Model):
     class Type(models.TextChoices):
         """ List of the Type of framework """
         INTERNATIONAL = 'INT', _('International Standard')
+        LAW = 'LAW', _('Law')
         NATIONAL = 'NAT', _('National Standard')
         TECHNICAL = 'TECH', _('Technical Standard')
         RECOMMENDATION = 'RECO', _('Technical Recommendation')
@@ -176,7 +177,7 @@ class Requirement(MPTTModel):
     A Requirement is not representing the conformity level, see Conformity class.
     """
     objects = RequirementManager()
-    code = models.CharField(max_length=255, blank=True)
+    code = models.CharField(max_length=10, blank=True)
     name = models.CharField(max_length=255, blank=True, unique=True)
     order = models.IntegerField(default=1)
     framework = models.ForeignKey(Framework, on_delete=models.CASCADE, related_name='requirements')
@@ -214,8 +215,8 @@ class Requirement(MPTTModel):
 
     @property
     def full_path(self):
-        """Display the path without relying on the stored hierarchical name."""
-        return "-".join(node.code or node.name for node in (*self.get_ancestors(), self))
+        """Display the mnemonic requirement codes without falling back to long names."""
+        return "-".join(node.code for node in (*self.get_ancestors(), self) if node.code)
 
     @property
     def has_children(self):

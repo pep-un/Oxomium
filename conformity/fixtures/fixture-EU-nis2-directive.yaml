@@ -4,14 +4,14 @@
 - model: conformity.framework
   fields:
     name: NIS 2 directive requirements
-    version: 3
+    version: 2
     publish_by: EU
-    type: OTHER
+    type: LAW
     language: en
 - model: conformity.requirement
   fields:
-    code: CISO-nis2-directive-86dbd91b
-    name: CISO-nis2-directive-86dbd91b
+    code: NIS2
+    name: NIS2
     order: 1
     framework:
     - NIS 2 directive requirements
@@ -27,12 +27,12 @@
 - model: conformity.requirement
   fields:
     code: node2
-    name: CISO-nis2-directive-86dbd91b-node2
+    name: NIS2-node2
     order: 1
     framework:
     - NIS 2 directive requirements
     parent:
-    - CISO-nis2-directive-86dbd91b
+    - NIS2
     title: Article 21
     description: Cybersecurity risk-management measures
     level: 1
@@ -42,12 +42,12 @@
 - model: conformity.requirement
   fields:
     code: '21.1'
-    name: CISO-nis2-directive-86dbd91b-node2-21.1
+    name: NIS2-node2-21.1
     order: 1
     framework:
     - NIS 2 directive requirements
     parent:
-    - CISO-nis2-directive-86dbd91b-node2
+    - NIS2-node2
     title: '21.1'
     description: Member States shall ensure that essential and important entities
       take appropriate and proportionate technical, operational and organisational
@@ -62,12 +62,12 @@
 - model: conformity.requirement
   fields:
     code: 21.1.sp2
-    name: CISO-nis2-directive-86dbd91b-node2-21.1-21.1.sp2
+    name: NIS2-node2-21.1-21.1.sp2
     order: 1
     framework:
     - NIS 2 directive requirements
     parent:
-    - CISO-nis2-directive-86dbd91b-node2-21.1
+    - NIS2-node2-21.1
     title: 21.1.sp2
     description: Taking into account the state-of-the-art and, where applicable, relevant
       European and international standards, as well as the cost of implementation,
@@ -80,12 +80,12 @@
 - model: conformity.requirement
   fields:
     code: '21.2'
-    name: CISO-nis2-directive-86dbd91b-node2-21.2
+    name: NIS2-node2-21.2
     order: 2
     framework:
     - NIS 2 directive requirements
     parent:
-    - CISO-nis2-directive-86dbd91b-node2
+    - NIS2-node2
     title: '21.2'
     description: 'The measures referred to in paragraph 1 shall be based on an all-hazards
       approach that aims to protect network and information systems and the physical
@@ -98,12 +98,12 @@
 - model: conformity.requirement
   fields:
     code: 21.2.a
-    name: CISO-nis2-directive-86dbd91b-node2-21.2-21.2.a
+    name: NIS2-node2-21.2-21.2.a
     order: 1
     framework:
     - NIS 2 directive requirements
     parent:
-    - CISO-nis2-directive-86dbd91b-node2-21.2
+    - NIS2-node2-21.2
     title: 21.2.a
     description: policies on risk analysis and information system security;
     level: 3
@@ -113,12 +113,12 @@
 - model: conformity.requirement
   fields:
     code: 21.2.b
-    name: CISO-nis2-directive-86dbd91b-node2-21.2-21.2.b
+    name: NIS2-node2-21.2-21.2.b
     order: 2
     framework:
     - NIS 2 directive requirements
     parent:
-    - CISO-nis2-directive-86dbd91b-node2-21.2
+    - NIS2-node2-21.2
     title: 21.2.b
     description: incident handling;
     level: 3
@@ -128,12 +128,12 @@
 - model: conformity.requirement
   fields:
     code: 21.2.c
-    name: CISO-nis2-directive-86dbd91b-node2-21.2-21.2.c
+    name: NIS2-node2-21.2-21.2.c
     order: 3
     framework:
     - NIS 2 directive requirements
     parent:
-    - CISO-nis2-directive-86dbd91b-node2-21.2
+    - NIS2-node2-21.2
     title: 21.2.c
     description: business continuity, such as backup management and disaster recovery,
       and crisis management;
@@ -144,12 +144,12 @@
 - model: conformity.requirement
   fields:
     code: 21.2.d
-    name: CISO-nis2-directive-86dbd91b-node2-21.2-21.2.d
+    name: NIS2-node2-21.2-21.2.d
     order: 4
     framework:
     - NIS 2 directive requirements
     parent:
-    - CISO-nis2-directive-86dbd91b-node2-21.2
+    - NIS2-node2-21.2
     title: 21.2.d
     description: supply chain security, including security-related aspects concerning
       the relationships between each entity and its direct suppliers or service providers;
@@ -160,12 +160,12 @@
 - model: conformity.requirement
   fields:
     code: 21.2.e
-    name: CISO-nis2-directive-86dbd91b-node2-21.2-21.2.e
+    name: NIS2-node2-21.2-21.2.e
     order: 5
     framework:
     - NIS 2 directive requirements
     parent:
-    - CISO-nis2-directive-86dbd91b-node2-21.2
+    - NIS2-node2-21.2
     title: 21.2.e
     description: security in network and information systems acquisition, development
       and maintenance, including vulnerability handling and disclosure;
@@ -176,12 +176,12 @@
 - model: conformity.requirement
   fields:
     code: 21.2.f
-    name: CISO-nis2-directive-86dbd91b-node2-21.2-21.2.f
+    name: NIS2-node2-21.2-21.2.f
     order: 6
     framework:
     - NIS 2 directive requirements
     parent:
-    - CISO-nis2-directive-86dbd91b-node2-21.2
+    - NIS2-node2-21.2
     title: 21.2.f
     description: policies and procedures to assess the effectiveness of cybersecurity
       risk-management measures;
@@ -192,12 +192,12 @@
 - model: conformity.requirement
   fields:
     code: 21.2.g
-    name: CISO-nis2-directive-86dbd91b-node2-21.2-21.2.g
+    name: NIS2-node2-21.2-21.2.g
     order: 7
     framework:
     - NIS 2 directive requirements
     parent:
-    - CISO-nis2-directive-86dbd91b-node2-21.2
+    - NIS2-node2-21.2
     title: 21.2.g
     description: basic cyber hygiene practices and cybersecurity training;
     level: 3
@@ -207,12 +207,12 @@
 - model: conformity.requirement
   fields:
     code: 21.2.h
-    name: CISO-nis2-directive-86dbd91b-node2-21.2-21.2.h
+    name: NIS2-node2-21.2-21.2.h
     order: 8
     framework:
     - NIS 2 directive requirements
     parent:
-    - CISO-nis2-directive-86dbd91b-node2-21.2
+    - NIS2-node2-21.2
     title: 21.2.h
     description: policies and procedures regarding the use of cryptography and, where
       appropriate, encryption;
@@ -223,12 +223,12 @@
 - model: conformity.requirement
   fields:
     code: 21.2.i
-    name: CISO-nis2-directive-86dbd91b-node2-21.2-21.2.i
+    name: NIS2-node2-21.2-21.2.i
     order: 9
     framework:
     - NIS 2 directive requirements
     parent:
-    - CISO-nis2-directive-86dbd91b-node2-21.2
+    - NIS2-node2-21.2
     title: 21.2.i
     description: human resources security, access control policies and asset management;
     level: 3
@@ -238,12 +238,12 @@
 - model: conformity.requirement
   fields:
     code: 21.2.j
-    name: CISO-nis2-directive-86dbd91b-node2-21.2-21.2.j
+    name: NIS2-node2-21.2-21.2.j
     order: 10
     framework:
     - NIS 2 directive requirements
     parent:
-    - CISO-nis2-directive-86dbd91b-node2-21.2
+    - NIS2-node2-21.2
     title: 21.2.j
     description: the use of multi-factor authentication or continuous authentication
       solutions, secured voice, video and text communications and secured emergency
@@ -255,12 +255,12 @@
 - model: conformity.requirement
   fields:
     code: '21.3'
-    name: CISO-nis2-directive-86dbd91b-node2-21.3
+    name: NIS2-node2-21.3
     order: 3
     framework:
     - NIS 2 directive requirements
     parent:
-    - CISO-nis2-directive-86dbd91b-node2
+    - NIS2-node2
     title: '21.3'
     description: Member States shall ensure that, when considering which measures
       referred to in paragraph 2, point (d), of this Article are appropriate, entities
@@ -278,12 +278,12 @@
 - model: conformity.requirement
   fields:
     code: '21.4'
-    name: CISO-nis2-directive-86dbd91b-node2-21.4
+    name: NIS2-node2-21.4
     order: 4
     framework:
     - NIS 2 directive requirements
     parent:
-    - CISO-nis2-directive-86dbd91b-node2
+    - NIS2-node2
     title: '21.4'
     description: Member States shall ensure that an entity that finds that it does
       not comply with the measures provided for in paragraph 2 takes, without undue
@@ -295,12 +295,12 @@
 - model: conformity.requirement
   fields:
     code: '21.5'
-    name: CISO-nis2-directive-86dbd91b-node2-21.5
+    name: NIS2-node2-21.5
     order: 5
     framework:
     - NIS 2 directive requirements
     parent:
-    - CISO-nis2-directive-86dbd91b-node2
+    - NIS2-node2
     title: '21.5'
     description: 'By 17 October 2024, the Commission shall adopt implementing acts
       laying down the technical and the methodological requirements of the measures

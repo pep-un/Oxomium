@@ -1,9 +1,9 @@
 - model: conformity.framework
   fields:
     name: Guideline for a healthy IS
-    version: 2
+    version: 0
     publish_by: ANSSI
-    type: NAT
+    type: RECO
     language: en
 - model: conformity.requirement
   fields:

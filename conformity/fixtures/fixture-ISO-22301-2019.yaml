@@ -4,14 +4,14 @@
 - model: conformity.framework
   fields:
     name: ISO 22301:2019 — Business continuity management systems — Requirements outline
-    version: 1
+    version: 2019
     publish_by: ISO
-    type: OTHER
+    type: INT
     language: en
 - model: conformity.requirement
   fields:
-    code: CISO-iso22301-2019-7bdc591f
-    name: CISO-iso22301-2019-7bdc591f
+    code: ISO2
+    name: ISO2
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
@@ -29,12 +29,12 @@
 - model: conformity.requirement
   fields:
     code: '4'
-    name: CISO-iso22301-2019-7bdc591f-4
+    name: ISO2-4
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f
+    - ISO2
     title: Context of the organization
     description: ''
     level: 1
@@ -44,12 +44,12 @@
 - model: conformity.requirement
   fields:
     code: '4.1'
-    name: CISO-iso22301-2019-7bdc591f-4-4.1
+    name: ISO2-4-4.1
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-4
+    - ISO2-4
     title: Understanding the organization and its context
     description: Determine internal and external issues relevant to BCMS purpose and
       outcomes.
@@ -60,12 +60,12 @@
 - model: conformity.requirement
   fields:
     code: '4.2'
-    name: CISO-iso22301-2019-7bdc591f-4-4.2
+    name: ISO2-4-4.2
     order: 2
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-4
+    - ISO2-4
     title: Understanding the needs and expectations of interested parties
     description: Identify needs and expectations of interested parties relevant to
       BCMS.
@@ -76,12 +76,12 @@
 - model: conformity.requirement
   fields:
     code: 4.2.1
-    name: CISO-iso22301-2019-7bdc591f-4-4.2-4.2.1
+    name: ISO2-4-4.2-4.2.1
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-4-4.2
+    - ISO2-4-4.2
     title: General
     description: Determine interested parties that are relevant to the BCMS and their
       requirements.
@@ -92,12 +92,12 @@
 - model: conformity.requirement
   fields:
     code: 4.2.2
-    name: CISO-iso22301-2019-7bdc591f-4-4.2-4.2.2
+    name: ISO2-4-4.2-4.2.2
     order: 2
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-4-4.2
+    - ISO2-4-4.2
     title: Legal and regulatory requirements
     description: Determine applicable legal, regulatory and other requirements related
       to BCMS.
@@ -108,12 +108,12 @@
 - model: conformity.requirement
   fields:
     code: '4.3'
-    name: CISO-iso22301-2019-7bdc591f-4-4.3
+    name: ISO2-4-4.3
     order: 3
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-4
+    - ISO2-4
     title: Determining the scope of the business continuity management system
     description: ''
     level: 2
@@ -123,12 +123,12 @@
 - model: conformity.requirement
   fields:
     code: 4.3.1
-    name: CISO-iso22301-2019-7bdc591f-4-4.3-4.3.1
+    name: ISO2-4-4.3-4.3.1
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-4-4.3
+    - ISO2-4-4.3
     title: General
     description: Determine BCMS boundaries and applicability considering context and
       requirements.
@@ -139,12 +139,12 @@
 - model: conformity.requirement
   fields:
     code: 4.3.2
-    name: CISO-iso22301-2019-7bdc591f-4-4.3-4.3.2
+    name: ISO2-4-4.3-4.3.2
     order: 2
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-4-4.3
+    - ISO2-4-4.3
     title: Scope of the business continuity management system
     description: Maintain documented information defining the BCMS scope.
     level: 3
@@ -154,12 +154,12 @@
 - model: conformity.requirement
   fields:
     code: '4.4'
-    name: CISO-iso22301-2019-7bdc591f-4-4.4
+    name: ISO2-4-4.4
     order: 4
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-4
+    - ISO2-4
     title: Business continuity management system
     description: ''
     level: 2
@@ -169,12 +169,12 @@
 - model: conformity.requirement
   fields:
     code: '5'
-    name: CISO-iso22301-2019-7bdc591f-5
+    name: ISO2-5
     order: 2
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f
+    - ISO2
     title: Leadership
     description: ''
     level: 1
@@ -184,12 +184,12 @@
 - model: conformity.requirement
   fields:
     code: '5.1'
-    name: CISO-iso22301-2019-7bdc591f-5-5.1
+    name: ISO2-5-5.1
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-5
+    - ISO2-5
     title: Leadership and commitment
     description: Top management shall demonstrate leadership and commitment to BCMS
       effectiveness.
@@ -200,12 +200,12 @@
 - model: conformity.requirement
   fields:
     code: '5.2'
-    name: CISO-iso22301-2019-7bdc591f-5-5.2
+    name: ISO2-5-5.2
     order: 2
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-5
+    - ISO2-5
     title: Policy
     description: ''
     level: 2
@@ -215,12 +215,12 @@
 - model: conformity.requirement
   fields:
     code: 5.2.1
-    name: CISO-iso22301-2019-7bdc591f-5-5.2-5.2.1
+    name: ISO2-5-5.2-5.2.1
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-5-5.2
+    - ISO2-5-5.2
     title: Establishing the business continuity policy
     description: Establish a business continuity policy aligned with strategic direction.
     level: 3
@@ -230,12 +230,12 @@
 - model: conformity.requirement
   fields:
     code: 5.2.2
-    name: CISO-iso22301-2019-7bdc591f-5-5.2-5.2.2
+    name: ISO2-5-5.2-5.2.2
     order: 2
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-5-5.2
+    - ISO2-5-5.2
     title: Communicating the business continuity policy
     description: Communicate the policy within the organization and make it available
       externally.
@@ -246,12 +246,12 @@
 - model: conformity.requirement
   fields:
     code: '5.3'
-    name: CISO-iso22301-2019-7bdc591f-5-5.3
+    name: ISO2-5-5.3
     order: 3
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-5
+    - ISO2-5
     title: Roles, responsibilities and authorities
     description: Assign and communicate BCMS roles, responsibilities and authorities.
     level: 2
@@ -261,12 +261,12 @@
 - model: conformity.requirement
   fields:
     code: '6'
-    name: CISO-iso22301-2019-7bdc591f-6
+    name: ISO2-6
     order: 3
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f
+    - ISO2
     title: Planning
     description: ''
     level: 1
@@ -276,12 +276,12 @@
 - model: conformity.requirement
   fields:
     code: '6.1'
-    name: CISO-iso22301-2019-7bdc591f-6-6.1
+    name: ISO2-6-6.1
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-6
+    - ISO2-6
     title: Actions to address risks and opportunities
     description: ''
     level: 2
@@ -291,12 +291,12 @@
 - model: conformity.requirement
   fields:
     code: 6.1.1
-    name: CISO-iso22301-2019-7bdc591f-6-6.1-6.1.1
+    name: ISO2-6-6.1-6.1.1
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-6-6.1
+    - ISO2-6-6.1
     title: Determining risks and opportunities
     description: Determine risks and opportunities that need to be addressed to ensure
       BCMS achieves outcomes.
@@ -307,12 +307,12 @@
 - model: conformity.requirement
   fields:
     code: 6.1.2
-    name: CISO-iso22301-2019-7bdc591f-6-6.1-6.1.2
+    name: ISO2-6-6.1-6.1.2
     order: 2
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-6-6.1
+    - ISO2-6-6.1
     title: Addressing risks and opportunities
     description: Plan actions to address risks and integrate them into BCMS processes.
     level: 3
@@ -322,12 +322,12 @@
 - model: conformity.requirement
   fields:
     code: '6.2'
-    name: CISO-iso22301-2019-7bdc591f-6-6.2
+    name: ISO2-6-6.2
     order: 2
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-6
+    - ISO2-6
     title: Business continuity objectives and planning to achieve them
     description: ''
     level: 2
@@ -337,12 +337,12 @@
 - model: conformity.requirement
   fields:
     code: 6.2.1
-    name: CISO-iso22301-2019-7bdc591f-6-6.2-6.2.1
+    name: ISO2-6-6.2-6.2.1
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-6-6.2
+    - ISO2-6-6.2
     title: Establishing business continuity objectives
     description: Establish measurable business continuity objectives consistent with
       the policy.
@@ -353,12 +353,12 @@
 - model: conformity.requirement
   fields:
     code: 6.2.2
-    name: CISO-iso22301-2019-7bdc591f-6-6.2-6.2.2
+    name: ISO2-6-6.2-6.2.2
     order: 2
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-6-6.2
+    - ISO2-6-6.2
     title: Determining business continuity objectives
     description: Plan how objectives will be achieved and monitored.
     level: 3
@@ -368,12 +368,12 @@
 - model: conformity.requirement
   fields:
     code: '6.3'
-    name: CISO-iso22301-2019-7bdc591f-6-6.3
+    name: ISO2-6-6.3
     order: 3
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-6
+    - ISO2-6
     title: Planning changes to the business continuity management system
     description: Carry out BCMS changes in a planned and controlled manner.
     level: 2
@@ -383,12 +383,12 @@
 - model: conformity.requirement
   fields:
     code: '7'
-    name: CISO-iso22301-2019-7bdc591f-7
+    name: ISO2-7
     order: 4
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f
+    - ISO2
     title: Support
     description: ''
     level: 1
@@ -398,12 +398,12 @@
 - model: conformity.requirement
   fields:
     code: '7.1'
-    name: CISO-iso22301-2019-7bdc591f-7-7.1
+    name: ISO2-7-7.1
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-7
+    - ISO2-7
     title: Resources
     description: Determine and provide resources needed for the BCMS.
     level: 2
@@ -413,12 +413,12 @@
 - model: conformity.requirement
   fields:
     code: '7.2'
-    name: CISO-iso22301-2019-7bdc591f-7-7.2
+    name: ISO2-7-7.2
     order: 2
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-7
+    - ISO2-7
     title: Competence
     description: Ensure personnel are competent on the basis of education, training,
       or experience.
@@ -429,12 +429,12 @@
 - model: conformity.requirement
   fields:
     code: '7.3'
-    name: CISO-iso22301-2019-7bdc591f-7-7.3
+    name: ISO2-7-7.3
     order: 3
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-7
+    - ISO2-7
     title: Awareness
     description: Ensure awareness of BCMS policy, roles and potential impact of nonconformity.
     level: 2
@@ -444,12 +444,12 @@
 - model: conformity.requirement
   fields:
     code: '7.4'
-    name: CISO-iso22301-2019-7bdc591f-7-7.4
+    name: ISO2-7-7.4
     order: 4
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-7
+    - ISO2-7
     title: Communication
     description: Determine internal and external communications relevant to BCMS.
     level: 2
@@ -459,12 +459,12 @@
 - model: conformity.requirement
   fields:
     code: '7.5'
-    name: CISO-iso22301-2019-7bdc591f-7-7.5
+    name: ISO2-7-7.5
     order: 5
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-7
+    - ISO2-7
     title: Documented information
     description: ''
     level: 2
@@ -474,12 +474,12 @@
 - model: conformity.requirement
   fields:
     code: 7.5.1
-    name: CISO-iso22301-2019-7bdc591f-7-7.5-7.5.1
+    name: ISO2-7-7.5-7.5.1
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-7-7.5
+    - ISO2-7-7.5
     title: General
     description: Ensure BCMS documentation includes required information for effectiveness.
     level: 3
@@ -489,12 +489,12 @@
 - model: conformity.requirement
   fields:
     code: 7.5.2
-    name: CISO-iso22301-2019-7bdc591f-7-7.5-7.5.2
+    name: ISO2-7-7.5-7.5.2
     order: 2
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-7-7.5
+    - ISO2-7-7.5
     title: Creating and updating
     description: Ensure documented information is properly created and updated.
     level: 3
@@ -504,12 +504,12 @@
 - model: conformity.requirement
   fields:
     code: 7.5.3
-    name: CISO-iso22301-2019-7bdc591f-7-7.5-7.5.3
+    name: ISO2-7-7.5-7.5.3
     order: 3
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-7-7.5
+    - ISO2-7-7.5
     title: Control of documented information
     description: Control BCMS documents to ensure availability, integrity and confidentiality.
     level: 3
@@ -519,12 +519,12 @@
 - model: conformity.requirement
   fields:
     code: '8'
-    name: CISO-iso22301-2019-7bdc591f-8
+    name: ISO2-8
     order: 5
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f
+    - ISO2
     title: Operation
     description: ''
     level: 1
@@ -534,12 +534,12 @@
 - model: conformity.requirement
   fields:
     code: '8.1'
-    name: CISO-iso22301-2019-7bdc591f-8-8.1
+    name: ISO2-8-8.1
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-8
+    - ISO2-8
     title: Operational planning and control
     description: Plan, implement, and control processes to meet BCMS requirements.
     level: 2
@@ -549,12 +549,12 @@
 - model: conformity.requirement
   fields:
     code: '8.2'
-    name: CISO-iso22301-2019-7bdc591f-8-8.2
+    name: ISO2-8-8.2
     order: 2
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-8
+    - ISO2-8
     title: Business impact analysis and risk assessment
     description: ''
     level: 2
@@ -564,12 +564,12 @@
 - model: conformity.requirement
   fields:
     code: 8.2.1
-    name: CISO-iso22301-2019-7bdc591f-8-8.2-8.2.1
+    name: ISO2-8-8.2-8.2.1
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-8-8.2
+    - ISO2-8-8.2
     title: General
     description: Establish and maintain processes for BIA and risk assessment.
     level: 3
@@ -579,12 +579,12 @@
 - model: conformity.requirement
   fields:
     code: 8.2.2
-    name: CISO-iso22301-2019-7bdc591f-8-8.2-8.2.2
+    name: ISO2-8-8.2-8.2.2
     order: 2
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-8-8.2
+    - ISO2-8-8.2
     title: Business impact analysis
     description: Conduct a Business Impact Analysis to determine priorities and impacts.
     level: 3
@@ -594,12 +594,12 @@
 - model: conformity.requirement
   fields:
     code: 8.2.3
-    name: CISO-iso22301-2019-7bdc591f-8-8.2-8.2.3
+    name: ISO2-8-8.2-8.2.3
     order: 3
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-8-8.2
+    - ISO2-8-8.2
     title: Risk assessment
     description: Conduct risk assessment to identify and evaluate threats to continuity.
     level: 3
@@ -609,12 +609,12 @@
 - model: conformity.requirement
   fields:
     code: '8.3'
-    name: CISO-iso22301-2019-7bdc591f-8-8.3
+    name: ISO2-8-8.3
     order: 3
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-8
+    - ISO2-8
     title: Business continuity strategies and solutions
     description: ''
     level: 2
@@ -624,12 +624,12 @@
 - model: conformity.requirement
   fields:
     code: 8.3.1
-    name: CISO-iso22301-2019-7bdc591f-8-8.3-8.3.1
+    name: ISO2-8-8.3-8.3.1
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-8-8.3
+    - ISO2-8-8.3
     title: General
     description: Determine strategies and solutions to ensure continuity and recovery.
     level: 3
@@ -639,12 +639,12 @@
 - model: conformity.requirement
   fields:
     code: 8.3.2
-    name: CISO-iso22301-2019-7bdc591f-8-8.3-8.3.2
+    name: ISO2-8-8.3-8.3.2
     order: 2
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-8-8.3
+    - ISO2-8-8.3
     title: Identification of strategies and solutions
     description: Identify potential continuity strategies and solutions.
     level: 3
@@ -654,12 +654,12 @@
 - model: conformity.requirement
   fields:
     code: 8.3.3
-    name: CISO-iso22301-2019-7bdc591f-8-8.3-8.3.3
+    name: ISO2-8-8.3-8.3.3
     order: 3
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-8-8.3
+    - ISO2-8-8.3
     title: Selection of strategies and solutions
     description: Select appropriate strategies and solutions for implementation.
     level: 3
@@ -669,12 +669,12 @@
 - model: conformity.requirement
   fields:
     code: 8.3.4
-    name: CISO-iso22301-2019-7bdc591f-8-8.3-8.3.4
+    name: ISO2-8-8.3-8.3.4
     order: 4
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-8-8.3
+    - ISO2-8-8.3
     title: Resource requirements
     description: Identify and document resource requirements for continuity solutions.
     level: 3
@@ -684,12 +684,12 @@
 - model: conformity.requirement
   fields:
     code: 8.3.5
-    name: CISO-iso22301-2019-7bdc591f-8-8.3-8.3.5
+    name: ISO2-8-8.3-8.3.5
     order: 5
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-8-8.3
+    - ISO2-8-8.3
     title: Implementation of solutions
     description: Implement chosen continuity and recovery solutions.
     level: 3
@@ -699,12 +699,12 @@
 - model: conformity.requirement
   fields:
     code: '8.4'
-    name: CISO-iso22301-2019-7bdc591f-8-8.4
+    name: ISO2-8-8.4
     order: 4
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-8
+    - ISO2-8
     title: Business continuity plans and procedures
     description: ''
     level: 2
@@ -714,12 +714,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.1
-    name: CISO-iso22301-2019-7bdc591f-8-8.4-8.4.1
+    name: ISO2-8-8.4-8.4.1
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-8-8.4
+    - ISO2-8-8.4
     title: General
     description: Establish and implement business continuity procedures and plans.
     level: 3
@@ -729,12 +729,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.2
-    name: CISO-iso22301-2019-7bdc591f-8-8.4-8.4.2
+    name: ISO2-8-8.4-8.4.2
     order: 2
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-8-8.4
+    - ISO2-8-8.4
     title: Response structure
     description: Define structure and responsibilities for response management.
     level: 3
@@ -744,12 +744,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.3
-    name: CISO-iso22301-2019-7bdc591f-8-8.4-8.4.3
+    name: ISO2-8-8.4-8.4.3
     order: 3
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-8-8.4
+    - ISO2-8-8.4
     title: Warning and communication
     description: Establish warning and communication procedures during disruptions.
     level: 3
@@ -759,12 +759,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.4
-    name: CISO-iso22301-2019-7bdc591f-8-8.4-8.4.4
+    name: ISO2-8-8.4-8.4.4
     order: 4
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-8-8.4
+    - ISO2-8-8.4
     title: Business continuity plans
     description: Maintain documented business continuity plans addressing recovery
       steps.
@@ -775,12 +775,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.5
-    name: CISO-iso22301-2019-7bdc591f-8-8.4-8.4.5
+    name: ISO2-8-8.4-8.4.5
     order: 5
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-8-8.4
+    - ISO2-8-8.4
     title: Recovery
     description: Define recovery activities and ensure post-disruption resumption
       of operations.
@@ -791,12 +791,12 @@
 - model: conformity.requirement
   fields:
     code: '8.5'
-    name: CISO-iso22301-2019-7bdc591f-8-8.5
+    name: ISO2-8-8.5
     order: 5
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-8
+    - ISO2-8
     title: Exercise programme
     description: Develop, implement and maintain an exercise programme to test capabilities.
     level: 2
@@ -806,12 +806,12 @@
 - model: conformity.requirement
   fields:
     code: '8.6'
-    name: CISO-iso22301-2019-7bdc591f-8-8.6
+    name: ISO2-8-8.6
     order: 6
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-8
+    - ISO2-8
     title: Evaluation of business continuity documentation and capabilities
     description: Evaluate BC documentation and capabilities to ensure effectiveness.
     level: 2
@@ -821,12 +821,12 @@
 - model: conformity.requirement
   fields:
     code: '9'
-    name: CISO-iso22301-2019-7bdc591f-9
+    name: ISO2-9
     order: 6
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f
+    - ISO2
     title: Performance evaluation
     description: ''
     level: 1
@@ -836,12 +836,12 @@
 - model: conformity.requirement
   fields:
     code: '9.1'
-    name: CISO-iso22301-2019-7bdc591f-9-9.1
+    name: ISO2-9-9.1
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-9
+    - ISO2-9
     title: Monitoring, measurement, analysis and evaluation
     description: Monitor, measure, analyze and evaluate BCMS performance and effectiveness.
     level: 2
@@ -851,12 +851,12 @@
 - model: conformity.requirement
   fields:
     code: '9.2'
-    name: CISO-iso22301-2019-7bdc591f-9-9.2
+    name: ISO2-9-9.2
     order: 2
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-9
+    - ISO2-9
     title: Internal audit
     description: ''
     level: 2
@@ -866,12 +866,12 @@
 - model: conformity.requirement
   fields:
     code: 9.2.1
-    name: CISO-iso22301-2019-7bdc591f-9-9.2-9.2.1
+    name: ISO2-9-9.2-9.2.1
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-9-9.2
+    - ISO2-9-9.2
     title: General
     description: Plan and conduct internal audits at planned intervals.
     level: 3
@@ -881,12 +881,12 @@
 - model: conformity.requirement
   fields:
     code: 9.2.2
-    name: CISO-iso22301-2019-7bdc591f-9-9.2-9.2.2
+    name: ISO2-9-9.2-9.2.2
     order: 2
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-9-9.2
+    - ISO2-9-9.2
     title: Audit programme(s)
     description: Establish, implement and maintain an internal audit programme.
     level: 3
@@ -896,12 +896,12 @@
 - model: conformity.requirement
   fields:
     code: '9.3'
-    name: CISO-iso22301-2019-7bdc591f-9-9.3
+    name: ISO2-9-9.3
     order: 3
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-9
+    - ISO2-9
     title: Management review
     description: ''
     level: 2
@@ -911,12 +911,12 @@
 - model: conformity.requirement
   fields:
     code: 9.3.1
-    name: CISO-iso22301-2019-7bdc591f-9-9.3-9.3.1
+    name: ISO2-9-9.3-9.3.1
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-9-9.3
+    - ISO2-9-9.3
     title: General
     description: Top management shall review BCMS at planned intervals.
     level: 3
@@ -926,12 +926,12 @@
 - model: conformity.requirement
   fields:
     code: 9.3.2
-    name: CISO-iso22301-2019-7bdc591f-9-9.3-9.3.2
+    name: ISO2-9-9.3-9.3.2
     order: 2
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-9-9.3
+    - ISO2-9-9.3
     title: Management review input
     description: Management review shall include required input elements.
     level: 3
@@ -941,12 +941,12 @@
 - model: conformity.requirement
   fields:
     code: 9.3.3
-    name: CISO-iso22301-2019-7bdc591f-9-9.3-9.3.3
+    name: ISO2-9-9.3-9.3.3
     order: 3
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-9-9.3
+    - ISO2-9-9.3
     title: Management review outputs
     description: Management review shall produce outputs for improvement and change.
     level: 3
@@ -956,12 +956,12 @@
 - model: conformity.requirement
   fields:
     code: '10'
-    name: CISO-iso22301-2019-7bdc591f-10
+    name: ISO2-10
     order: 7
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f
+    - ISO2
     title: Improvement
     description: ''
     level: 1
@@ -971,12 +971,12 @@
 - model: conformity.requirement
   fields:
     code: '10.1'
-    name: CISO-iso22301-2019-7bdc591f-10-10.1
+    name: ISO2-10-10.1
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-10
+    - ISO2-10
     title: Nonconformity and corrective action
     description: Address nonconformities through corrective actions and review effectiveness.
     level: 2
@@ -986,12 +986,12 @@
 - model: conformity.requirement
   fields:
     code: '10.2'
-    name: CISO-iso22301-2019-7bdc591f-10-10.2
+    name: ISO2-10-10.2
     order: 2
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - CISO-iso22301-2019-7bdc591f-10
+    - ISO2-10
     title: Continual improvement
     description: Continually improve the BCMS for suitability, adequacy and effectiveness.
     level: 2

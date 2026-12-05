@@ -4,14 +4,14 @@
 - model: conformity.framework
   fields:
     name: BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
-    version: 1
+    version: 2
     publish_by: Bundesministerium des Innern
-    type: OTHER
+    type: LAW
     language: de
 - model: conformity.requirement
   fields:
-    code: CISO-bsi-bsig-nis2-2025-9a2eaeb0
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0
+    code: BSIG
+    name: BSIG
     order: 1
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
@@ -42,12 +42,12 @@
 - model: conformity.requirement
   fields:
     code: Teil-3
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3
+    name: BSIG-Teil-3
     order: 1
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0
+    - BSIG
     title: Teil 3 - Sicherheit in der Informationstechnik von Einrichtungen
     description: ''
     level: 1
@@ -56,13 +56,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: Teil-3.Kapitel-1
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-1
+    code: K1A
+    name: BSIG-Teil-3-K1A
     order: 1
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3
+    - BSIG-Teil-3
     title: Kapitel 1 - Anwendungsbereich
     description: ''
     level: 2
@@ -72,12 +72,12 @@
 - model: conformity.requirement
   fields:
     code: '28'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-1-28
+    name: BSIG-Teil-3-K1A-28
     order: 1
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-1
+    - BSIG-Teil-3-K1A
     title: § 28 - Besonders wichtige Einrichtungen und wichtige Einrichtungen
     description: ''
     level: 3
@@ -87,12 +87,12 @@
 - model: conformity.requirement
   fields:
     code: '28.1'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-1-28-28.1
+    name: BSIG-Teil-3-K1A-28-28.1
     order: 1
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-1-28
+    - BSIG-Teil-3-K1A-28
     title: § 28 Abs. 1
     description: 'Als besonders wichtige Einrichtung gelten
 
@@ -128,12 +128,12 @@
 - model: conformity.requirement
   fields:
     code: '28.2'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-1-28-28.2
+    name: BSIG-Teil-3-K1A-28-28.2
     order: 2
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-1-28
+    - BSIG-Teil-3-K1A-28
     title: § 28 Abs. 2
     description: 'Als wichtige Einrichtungen gelten
 
@@ -167,12 +167,12 @@
 - model: conformity.requirement
   fields:
     code: '28.3'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-1-28-28.3
+    name: BSIG-Teil-3-K1A-28-28.3
     order: 3
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-1-28
+    - BSIG-Teil-3-K1A-28
     title: § 28 Abs. 3
     description: Bei der Zuordnung zu einer der Einrichtungsarten nach den Anlagen
       1 und 2 können solche Geschäftstätigkeiten unberücksichtigt bleiben, die im
@@ -185,12 +185,12 @@
 - model: conformity.requirement
   fields:
     code: '28.4'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-1-28-28.4
+    name: BSIG-Teil-3-K1A-28-28.4
     order: 4
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-1-28
+    - BSIG-Teil-3-K1A-28
     title: § 28 Abs. 4
     description: Bei der Bestimmung von Mitarbeiteranzahl, Jahresumsatz und Jahresbilanzsumme
       nach den Absätzen 1 und 2 ist außer für rechtlich unselbstständige Organisationseinheiten
@@ -208,12 +208,12 @@
 - model: conformity.requirement
   fields:
     code: '28.5'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-1-28-28.5
+    name: BSIG-Teil-3-K1A-28-28.5
     order: 5
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-1-28
+    - BSIG-Teil-3-K1A-28
     title: § 28 Abs. 5
     description: 'Die §§ 30, 31, 32, 35, 36, 38, 39, 61 und 62 gelten nicht für besonders
       wichtige Einrichtungen und wichtige Einrichtungen, die
@@ -242,12 +242,12 @@
 - model: conformity.requirement
   fields:
     code: '28.6'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-1-28-28.6
+    name: BSIG-Teil-3-K1A-28-28.6
     order: 6
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-1-28
+    - BSIG-Teil-3-K1A-28
     title: § 28 Abs. 6
     description: 'Die §§ 30, 31, 32, 35, 36, 38 und 39 gelten nicht für
 
@@ -269,12 +269,12 @@
 - model: conformity.requirement
   fields:
     code: '28.7'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-1-28-28.7
+    name: BSIG-Teil-3-K1A-28-28.7
     order: 7
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-1-28
+    - BSIG-Teil-3-K1A-28
     title: § 28 Abs. 7
     description: § 32 gilt nicht für Betreiber kritischer Anlagen, soweit sie eine
       Anlage für Unternehmen nach Absatz 6 Nummer 1 betreiben.
@@ -285,12 +285,12 @@
 - model: conformity.requirement
   fields:
     code: '28.8'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-1-28-28.8
+    name: BSIG-Teil-3-K1A-28-28.8
     order: 8
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-1-28
+    - BSIG-Teil-3-K1A-28
     title: § 28 Abs. 8
     description: 'Dieses Gesetz findet keine Anwendung auf rechtlich unselbstständige
       Organisationseinheiten von Gebietskörperschaften und auf juristische Personen,
@@ -309,12 +309,12 @@
 - model: conformity.requirement
   fields:
     code: '29'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-1-29
+    name: BSIG-Teil-3-K1A-29
     order: 2
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-1
+    - BSIG-Teil-3-K1A
     title: § 29 - Einrichtungen der Bundesverwaltung
     description: ''
     level: 3
@@ -324,12 +324,12 @@
 - model: conformity.requirement
   fields:
     code: '29.1'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-1-29-29.1
+    name: BSIG-Teil-3-K1A-29-29.1
     order: 1
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-1-29
+    - BSIG-Teil-3-K1A-29
     title: § 29 Abs. 1
     description: 'Einrichtungen der Bundesverwaltung im Sinne dieses Gesetzes sind,
       mit Ausnahme der Institutionen der Sozialen Sicherung und der Deutschen Bundesbank,
@@ -348,12 +348,12 @@
 - model: conformity.requirement
   fields:
     code: '29.2'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-1-29-29.2
+    name: BSIG-Teil-3-K1A-29-29.2
     order: 2
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-1-29
+    - BSIG-Teil-3-K1A-29
     title: § 29 Abs. 2
     description: Für Einrichtungen der Bundesverwaltung sind die Regelungen für besonders
       wichtige Einrichtungen anzuwenden, nicht jedoch die Regelungen der §§ 38, 40
@@ -365,12 +365,12 @@
 - model: conformity.requirement
   fields:
     code: '29.3'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-1-29-29.3
+    name: BSIG-Teil-3-K1A-29-29.3
     order: 3
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-1-29
+    - BSIG-Teil-3-K1A-29
     title: § 29 Abs. 3
     description: Die Geschäftsbereiche des Auswärtigen Amts und des Bundesministeriums
       der Verteidigung sowie der Bundesnachrichtendienst und das Bundesamt für Verfassungsschutz
@@ -386,13 +386,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: Teil-3.Kapitel-2
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2
+    code: K2RM
+    name: BSIG-Teil-3-K2RM
     order: 2
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3
+    - BSIG-Teil-3
     title: Kapitel 2 - Risikomanagement, Melde-, Registrierungs-, Nachweis- und Unterrichtungspflichten
     description: ''
     level: 2
@@ -402,12 +402,12 @@
 - model: conformity.requirement
   fields:
     code: '30'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30
+    name: BSIG-Teil-3-K2RM-30
     order: 1
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2
+    - BSIG-Teil-3-K2RM
     title: § 30 - Risikomanagementmaßnahmen besonders wichtiger Einrichtungen und
       wichtiger Einrichtungen
     description: ''
@@ -418,12 +418,12 @@
 - model: conformity.requirement
   fields:
     code: '30.1'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30-30.1
+    name: BSIG-Teil-3-K2RM-30-30.1
     order: 1
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30
+    - BSIG-Teil-3-K2RM-30
     title: § 30 Abs. 1
     description: Besonders wichtige Einrichtungen und wichtige Einrichtungen sind
       verpflichtet, geeignete, verhältnismäßige und wirksame technische und organisatorische
@@ -444,12 +444,12 @@
 - model: conformity.requirement
   fields:
     code: '30.2'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30-30.2
+    name: BSIG-Teil-3-K2RM-30-30.2
     order: 2
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30
+    - BSIG-Teil-3-K2RM-30
     title: § 30 Abs. 2
     description: 'Maßnahmen nach Absatz 1 sollen den Stand der Technik einhalten,
       die einschlägigen europäischen und internationalen Normen berücksichtigen und
@@ -462,12 +462,12 @@
 - model: conformity.requirement
   fields:
     code: 30.2.1
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30-30.2-30.2.1
+    name: BSIG-Teil-3-K2RM-30-30.2-30.2.1
     order: 1
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30-30.2
+    - BSIG-Teil-3-K2RM-30-30.2
     title: § 30 Abs. 2 Nr. 1
     description: Konzepte in Bezug auf die Risikoanalyse und auf die Sicherheit in
       der Informationstechnik,
@@ -478,12 +478,12 @@
 - model: conformity.requirement
   fields:
     code: 30.2.2
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30-30.2-30.2.2
+    name: BSIG-Teil-3-K2RM-30-30.2-30.2.2
     order: 2
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30-30.2
+    - BSIG-Teil-3-K2RM-30-30.2
     title: § 30 Abs. 2 Nr. 2
     description: Bewältigung von Sicherheitsvorfällen,
     level: 5
@@ -493,12 +493,12 @@
 - model: conformity.requirement
   fields:
     code: 30.2.3
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30-30.2-30.2.3
+    name: BSIG-Teil-3-K2RM-30-30.2-30.2.3
     order: 3
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30-30.2
+    - BSIG-Teil-3-K2RM-30-30.2
     title: § 30 Abs. 2 Nr. 3
     description: Aufrechterhaltung des Betriebs, wie Backup-Management und Wiederherstellung
       nach einem Notfall, und Krisenmanagement,
@@ -509,12 +509,12 @@
 - model: conformity.requirement
   fields:
     code: 30.2.4
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30-30.2-30.2.4
+    name: BSIG-Teil-3-K2RM-30-30.2-30.2.4
     order: 4
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30-30.2
+    - BSIG-Teil-3-K2RM-30-30.2
     title: § 30 Abs. 2 Nr. 4
     description: Sicherheit der Lieferkette einschließlich sicherheitsbezogener Aspekte
       der Beziehungen zu unmittelbaren Anbietern oder Diensteanbietern,
@@ -525,12 +525,12 @@
 - model: conformity.requirement
   fields:
     code: 30.2.5
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30-30.2-30.2.5
+    name: BSIG-Teil-3-K2RM-30-30.2-30.2.5
     order: 5
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30-30.2
+    - BSIG-Teil-3-K2RM-30-30.2
     title: § 30 Abs. 2 Nr. 5
     description: Sicherheitsmaßnahmen bei Erwerb, Entwicklung und Wartung von informationstechnischen
       Systemen, Komponenten und Prozessen, einschließlich Management und Offenlegung
@@ -542,12 +542,12 @@
 - model: conformity.requirement
   fields:
     code: 30.2.6
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30-30.2-30.2.6
+    name: BSIG-Teil-3-K2RM-30-30.2-30.2.6
     order: 6
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30-30.2
+    - BSIG-Teil-3-K2RM-30-30.2
     title: § 30 Abs. 2 Nr. 6
     description: Konzepte und Verfahren zur Bewertung der Wirksamkeit von Risikomanagementmaßnahmen
       im Bereich der Sicherheit in der Informationstechnik,
@@ -558,12 +558,12 @@
 - model: conformity.requirement
   fields:
     code: 30.2.7
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30-30.2-30.2.7
+    name: BSIG-Teil-3-K2RM-30-30.2-30.2.7
     order: 7
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30-30.2
+    - BSIG-Teil-3-K2RM-30-30.2
     title: § 30 Abs. 2 Nr. 7
     description: grundlegende Schulungen und Sensibilisierungsmaßnahmen im Bereich
       der Sicherheit in der Informationstechnik,
@@ -574,12 +574,12 @@
 - model: conformity.requirement
   fields:
     code: 30.2.8
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30-30.2-30.2.8
+    name: BSIG-Teil-3-K2RM-30-30.2-30.2.8
     order: 8
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30-30.2
+    - BSIG-Teil-3-K2RM-30-30.2
     title: § 30 Abs. 2 Nr. 8
     description: Konzepte und Prozesse für den Einsatz von kryptographischen Verfahren,
     level: 5
@@ -589,12 +589,12 @@
 - model: conformity.requirement
   fields:
     code: 30.2.9
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30-30.2-30.2.9
+    name: BSIG-Teil-3-K2RM-30-30.2-30.2.9
     order: 9
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30-30.2
+    - BSIG-Teil-3-K2RM-30-30.2
     title: § 30 Abs. 2 Nr. 9
     description: Erstellung von Konzepten für die Sicherheit des Personals, die Zugriffskontrolle
       und für die Verwaltung von IKT-Systemen, -Produkten und -Prozessen,
@@ -605,12 +605,12 @@
 - model: conformity.requirement
   fields:
     code: 30.2.10
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30-30.2-30.2.10
+    name: BSIG-Teil-3-K2RM-30-30.2-30.2.10
     order: 10
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30-30.2
+    - BSIG-Teil-3-K2RM-30-30.2
     title: § 30 Abs. 2 Nr. 10
     description: Verwendung von Lösungen zur Multi-Faktor-Authentifizierung oder kontinuierlichen
       Authentifizierung, gesicherte Sprach-, Video- und Textkommunikation sowie gegebenenfalls
@@ -622,12 +622,12 @@
 - model: conformity.requirement
   fields:
     code: '30.3'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30-30.3
+    name: BSIG-Teil-3-K2RM-30-30.3
     order: 3
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30
+    - BSIG-Teil-3-K2RM-30
     title: § 30 Abs. 3
     description: Der von der Europäischen Kommission gemäß Artikel 21 Absatz 5 Unterabsatz
       1 der NIS-2-Richtlinie erlassene Durchführungsrechtsakt zur Festlegung der technischen
@@ -644,12 +644,12 @@
 - model: conformity.requirement
   fields:
     code: '30.4'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30-30.4
+    name: BSIG-Teil-3-K2RM-30-30.4
     order: 4
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30
+    - BSIG-Teil-3-K2RM-30
     title: § 30 Abs. 4
     description: Sofern die Europäische Kommission einen Durchführungsrechtsakt gemäß
       Artikel 21 Absatz 5 Unterabsatz 2 der NIS-2-Richtlinie erlässt, in dem die technischen
@@ -663,12 +663,12 @@
 - model: conformity.requirement
   fields:
     code: '30.5'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30-30.5
+    name: BSIG-Teil-3-K2RM-30-30.5
     order: 5
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30
+    - BSIG-Teil-3-K2RM-30
     title: § 30 Abs. 5
     description: Sofern die Durchführungsrechtsakte der Europäischen Kommission nach
       Artikel 21 Absatz 5 der NIS-2-Richtlinie keine abschließenden Bestimmungen über
@@ -686,12 +686,12 @@
 - model: conformity.requirement
   fields:
     code: '30.6'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30-30.6
+    name: BSIG-Teil-3-K2RM-30-30.6
     order: 6
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30
+    - BSIG-Teil-3-K2RM-30
     title: § 30 Abs. 6
     description: Besonders wichtige Einrichtungen und wichtige Einrichtungen dürfen
       durch Rechtsverordnung nach § 56 Absatz 3 bestimmte IKT-Produkte, IKT-Dienste
@@ -704,12 +704,12 @@
 - model: conformity.requirement
   fields:
     code: '30.7'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30-30.7
+    name: BSIG-Teil-3-K2RM-30-30.7
     order: 7
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30
+    - BSIG-Teil-3-K2RM-30
     title: § 30 Abs. 7
     description: Unbeschadet der Verhütung, Ermittlung, Aufdeckung und Verfolgung
       von Straftaten dürfen der Austausch von Informationen nach § 6 oder die freiwillige
@@ -723,12 +723,12 @@
 - model: conformity.requirement
   fields:
     code: '30.8'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30-30.8
+    name: BSIG-Teil-3-K2RM-30-30.8
     order: 8
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30
+    - BSIG-Teil-3-K2RM-30
     title: § 30 Abs. 8
     description: 'Besonders wichtige Einrichtungen und ihre Branchenverbände können
       branchenspezifische Sicherheitsstandards zur Gewährleistung der Anforderungen
@@ -756,12 +756,12 @@
 - model: conformity.requirement
   fields:
     code: '30.9'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30-30.9
+    name: BSIG-Teil-3-K2RM-30-30.9
     order: 9
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-30
+    - BSIG-Teil-3-K2RM-30
     title: § 30 Abs. 9
     description: Betreiber kritischer Anlagen können branchenspezifische Sicherheitsstandards
       zur Gewährleistung der Anforderungen in Bezug auf kritische Anlagen nach § 30
@@ -774,12 +774,12 @@
 - model: conformity.requirement
   fields:
     code: '31'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-31
+    name: BSIG-Teil-3-K2RM-31
     order: 2
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2
+    - BSIG-Teil-3-K2RM
     title: § 31 - Besondere Anforderungen an die Risikomanagementmaßnahmen von Betreibern
       kritischer Anlagen
     description: ''
@@ -790,12 +790,12 @@
 - model: conformity.requirement
   fields:
     code: '31.1'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-31-31.1
+    name: BSIG-Teil-3-K2RM-31-31.1
     order: 1
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-31
+    - BSIG-Teil-3-K2RM-31
     title: § 31 Abs. 1
     description: Für Betreiber kritischer Anlagen gelten für die informationstechnischen
       Systeme, Komponenten und Prozesse, die für die Funktionsfähigkeit der von ihnen
@@ -812,12 +812,12 @@
 - model: conformity.requirement
   fields:
     code: '31.2'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-31-31.2
+    name: BSIG-Teil-3-K2RM-31-31.2
     order: 2
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-31
+    - BSIG-Teil-3-K2RM-31
     title: § 31 Abs. 2
     description: Betreiber kritischer Anlagen sind verpflichtet, für die informationstechnischen
       Systeme, Komponenten und Prozesse, die für die Funktionsfähigkeit der von ihnen
@@ -837,12 +837,12 @@
 - model: conformity.requirement
   fields:
     code: '32'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-32
+    name: BSIG-Teil-3-K2RM-32
     order: 3
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2
+    - BSIG-Teil-3-K2RM
     title: § 32 - Meldepflichten
     description: ''
     level: 3
@@ -852,12 +852,12 @@
 - model: conformity.requirement
   fields:
     code: '32.1'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-32-32.1
+    name: BSIG-Teil-3-K2RM-32-32.1
     order: 1
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-32
+    - BSIG-Teil-3-K2RM-32
     title: § 32 Abs. 1
     description: 'Besonders wichtige Einrichtungen und wichtige Einrichtungen sind
       verpflichtet, folgende Informationen an eine vom Bundesamt und dem Bundesamt
@@ -872,12 +872,12 @@
 - model: conformity.requirement
   fields:
     code: 32.1.1
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-32-32.1-32.1.1
+    name: BSIG-Teil-3-K2RM-32-32.1-32.1.1
     order: 1
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-32-32.1
+    - BSIG-Teil-3-K2RM-32-32.1
     title: § 32 Abs. 1 Nr. 1
     description: unverzüglich, spätestens jedoch innerhalb von 24 Stunden nach Kenntniserlangung
       von einem erheblichen Sicherheitsvorfall, eine frühe Erstmeldung, in der angegeben
@@ -891,12 +891,12 @@
 - model: conformity.requirement
   fields:
     code: 32.1.2
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-32-32.1-32.1.2
+    name: BSIG-Teil-3-K2RM-32-32.1-32.1.2
     order: 2
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-32-32.1
+    - BSIG-Teil-3-K2RM-32-32.1
     title: § 32 Abs. 1 Nr. 2
     description: unverzüglich, spätestens jedoch innerhalb von 72 Stunden nach Kenntniserlangung
       von einem erheblichen Sicherheitsvorfall, eine Meldung über diesen Sicherheitsvorfall,
@@ -911,12 +911,12 @@
 - model: conformity.requirement
   fields:
     code: 32.1.3
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-32-32.1-32.1.3
+    name: BSIG-Teil-3-K2RM-32-32.1-32.1.3
     order: 3
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-32-32.1
+    - BSIG-Teil-3-K2RM-32-32.1
     title: § 32 Abs. 1 Nr. 3
     description: auf Ersuchen des Bundesamtes eine Zwischenmeldung über relevante
       Statusaktualisierungen;
@@ -927,12 +927,12 @@
 - model: conformity.requirement
   fields:
     code: 32.1.4
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-32-32.1-32.1.4
+    name: BSIG-Teil-3-K2RM-32-32.1-32.1.4
     order: 4
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-32-32.1
+    - BSIG-Teil-3-K2RM-32-32.1
     title: § 32 Abs. 1 Nr. 4
     description: 'spätestens einen Monat nach Übermittlung der Meldung des Sicherheitsvorfalls
       gemäß Nummer 2, vorbehaltlich Absatz 2, eine Abschlussmeldung, die Folgendes
@@ -954,12 +954,12 @@
 - model: conformity.requirement
   fields:
     code: '32.2'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-32-32.2
+    name: BSIG-Teil-3-K2RM-32-32.2
     order: 2
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-32
+    - BSIG-Teil-3-K2RM-32
     title: § 32 Abs. 2
     description: Dauert der Sicherheitsvorfall zum in Absatz 1 Satz 1 Nummer 4 genannten
       Zeitpunkt noch an, legt die betreffende Einrichtung statt einer Abschlussmeldung
@@ -973,12 +973,12 @@
 - model: conformity.requirement
   fields:
     code: '32.3'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-32-32.3
+    name: BSIG-Teil-3-K2RM-32-32.3
     order: 3
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-32
+    - BSIG-Teil-3-K2RM-32
     title: § 32 Abs. 3
     description: Betreiber kritischer Anlagen sind zusätzlich verpflichtet, Angaben
       zur Art der betroffenen Anlage und der kritischen Dienstleistung sowie zu den
@@ -992,12 +992,12 @@
 - model: conformity.requirement
   fields:
     code: '32.4'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-32-32.4
+    name: BSIG-Teil-3-K2RM-32-32.4
     order: 4
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-32
+    - BSIG-Teil-3-K2RM-32
     title: § 32 Abs. 4
     description: Das Bundesamt legt die Einzelheiten zur Ausgestaltung des Meldeverfahrens
       und zur Konkretisierung der Meldungsinhalte nach Anhörung der betroffenen Betreiber
@@ -1012,12 +1012,12 @@
 - model: conformity.requirement
   fields:
     code: '32.5'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-32-32.5
+    name: BSIG-Teil-3-K2RM-32-32.5
     order: 5
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-32
+    - BSIG-Teil-3-K2RM-32
     title: § 32 Abs. 5
     description: Das Bundesamt stellt den zuständigen Aufsichtsbehörden des Bundes
       unverzüglich die bei ihm eingegangenen Meldungen zur Verfügung.
@@ -1028,12 +1028,12 @@
 - model: conformity.requirement
   fields:
     code: '32.6'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-32-32.6
+    name: BSIG-Teil-3-K2RM-32-32.6
     order: 6
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-32
+    - BSIG-Teil-3-K2RM-32
     title: § 32 Abs. 6
     description: Das Bundesamt kann meldenden Einrichtungen nach Maßgabe des § 36
       Absatz 1 Angebote zu deren Unterstützung bei der Behebung des Sicherheitsvorfalls
@@ -1045,12 +1045,12 @@
 - model: conformity.requirement
   fields:
     code: '33'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-33
+    name: BSIG-Teil-3-K2RM-33
     order: 4
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2
+    - BSIG-Teil-3-K2RM
     title: § 33 - Registrierungspflicht
     description: ''
     level: 3
@@ -1060,12 +1060,12 @@
 - model: conformity.requirement
   fields:
     code: '33.1'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-33-33.1
+    name: BSIG-Teil-3-K2RM-33-33.1
     order: 1
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-33
+    - BSIG-Teil-3-K2RM-33
     title: § 33 Abs. 1
     description: 'Besonders wichtige Einrichtungen und wichtige Einrichtungen sowie
       Domain-Name-Registry-Dienstleister sind verpflichtet, spätestens drei Monate,
@@ -1095,12 +1095,12 @@
 - model: conformity.requirement
   fields:
     code: '33.2'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-33-33.2
+    name: BSIG-Teil-3-K2RM-33-33.2
     order: 2
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-33
+    - BSIG-Teil-3-K2RM-33
     title: § 33 Abs. 2
     description: Die Registrierung von kritischen Anlagen erfolgt gemäß § 8 des KRITIS-Dachgesetzes.
     level: 4
@@ -1110,12 +1110,12 @@
 - model: conformity.requirement
   fields:
     code: '33.3'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-33-33.3
+    name: BSIG-Teil-3-K2RM-33-33.3
     order: 3
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-33
+    - BSIG-Teil-3-K2RM-33
     title: § 33 Abs. 3
     description: Die Registrierung von besonders wichtigen Einrichtungen und wichtigen
       Einrichtungen und Domain-Name-Registry-Diensteanbietern kann das Bundesamt im
@@ -1128,12 +1128,12 @@
 - model: conformity.requirement
   fields:
     code: '33.4'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-33-33.4
+    name: BSIG-Teil-3-K2RM-33-33.4
     order: 4
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-33
+    - BSIG-Teil-3-K2RM-33
     title: § 33 Abs. 4
     description: Rechtfertigen Tatsachen die Annahme, dass eine Einrichtung ihre Pflicht
       zur Registrierung nach Absatz 1 oder 2 nicht erfüllt, so hat diese Einrichtung
@@ -1148,12 +1148,12 @@
 - model: conformity.requirement
   fields:
     code: '33.5'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-33-33.5
+    name: BSIG-Teil-3-K2RM-33-33.5
     order: 5
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-33
+    - BSIG-Teil-3-K2RM-33
     title: § 33 Abs. 5
     description: Wenn sich nach Absatz 1 zu übermittelnde Angaben ändern, sind diese
       Änderungen dem Bundesamt unverzüglich, spätestens jedoch binnen zwei Wochen
@@ -1166,12 +1166,12 @@
 - model: conformity.requirement
   fields:
     code: '33.6'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-33-33.6
+    name: BSIG-Teil-3-K2RM-33-33.6
     order: 6
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-33
+    - BSIG-Teil-3-K2RM-33
     title: § 33 Abs. 6
     description: Das Bundesamt legt die Einzelheiten zur Ausgestaltung des Registrierungsverfahrens
       im Einvernehmen mit dem Bundesamt für Bevölkerungsschutz und Katastrophenhilfe
@@ -1184,12 +1184,12 @@
 - model: conformity.requirement
   fields:
     code: '34'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-34
+    name: BSIG-Teil-3-K2RM-34
     order: 5
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2
+    - BSIG-Teil-3-K2RM
     title: § 34 - Besondere Registrierungspflicht für bestimmte Einrichtungsarten
     description: ''
     level: 3
@@ -1199,12 +1199,12 @@
 - model: conformity.requirement
   fields:
     code: '34.1'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-34-34.1
+    name: BSIG-Teil-3-K2RM-34-34.1
     order: 1
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-34
+    - BSIG-Teil-3-K2RM-34
     title: § 34 Abs. 1
     description: 'Eine Einrichtung der in § 60 Absatz 1 Satz 1 genannten Einrichtungsart
       ist verpflichtet, spätestens drei Monate, nachdem sie als eine der vorgenannten
@@ -1234,12 +1234,12 @@
 - model: conformity.requirement
   fields:
     code: '34.2'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-34-34.2
+    name: BSIG-Teil-3-K2RM-34-34.2
     order: 2
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-34
+    - BSIG-Teil-3-K2RM-34
     title: § 34 Abs. 2
     description: Im Fall einer Änderung der gemäß Absatz 1 übermittelten Angaben unterrichten
       die Einrichtungen der in § 60 Absatz 1 Satz 1 genannten Einrichtungsart das
@@ -1252,12 +1252,12 @@
 - model: conformity.requirement
   fields:
     code: '34.3'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-34-34.3
+    name: BSIG-Teil-3-K2RM-34-34.3
     order: 3
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-34
+    - BSIG-Teil-3-K2RM-34
     title: § 34 Abs. 3
     description: Mit Ausnahme der in Absatz 1 Nummer 6 genannten Angaben leitet das
       Bundesamt die nach diesem Paragraphen übermittelten Angaben an die Agentur der
@@ -1269,12 +1269,12 @@
 - model: conformity.requirement
   fields:
     code: '34.4'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-34-34.4
+    name: BSIG-Teil-3-K2RM-34-34.4
     order: 4
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-34
+    - BSIG-Teil-3-K2RM-34
     title: § 34 Abs. 4
     description: Das Bundesamt kann für die Übermittlung der Angaben nach den Absätzen
       1 und 2 einen geeigneten Meldeweg vorsehen.
@@ -1285,12 +1285,12 @@
 - model: conformity.requirement
   fields:
     code: '35'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-35
+    name: BSIG-Teil-3-K2RM-35
     order: 6
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2
+    - BSIG-Teil-3-K2RM
     title: § 35 - Unterrichtungspflichten
     description: ''
     level: 3
@@ -1300,12 +1300,12 @@
 - model: conformity.requirement
   fields:
     code: '35.1'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-35-35.1
+    name: BSIG-Teil-3-K2RM-35-35.1
     order: 1
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-35
+    - BSIG-Teil-3-K2RM-35
     title: § 35 Abs. 1
     description: Im Fall eines erheblichen Sicherheitsvorfalls kann das Bundesamt
       besonders wichtigen Einrichtungen und wichtigen Einrichtungen anordnen, die
@@ -1322,12 +1322,12 @@
 - model: conformity.requirement
   fields:
     code: '35.2'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-35-35.2
+    name: BSIG-Teil-3-K2RM-35-35.2
     order: 2
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-35
+    - BSIG-Teil-3-K2RM-35
     title: § 35 Abs. 2
     description: Besonders wichtige Einrichtungen und wichtige Einrichtungen aus den
       Sektoren Finanzwesen, Leistungen der Sozialversicherung sowie Grundsicherung
@@ -1346,12 +1346,12 @@
 - model: conformity.requirement
   fields:
     code: '36'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-36
+    name: BSIG-Teil-3-K2RM-36
     order: 7
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2
+    - BSIG-Teil-3-K2RM
     title: § 36 - Rückmeldungen des Bundesamtes gegenüber meldenden Einrichtungen
     description: ''
     level: 3
@@ -1361,12 +1361,12 @@
 - model: conformity.requirement
   fields:
     code: '36.1'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-36-36.1
+    name: BSIG-Teil-3-K2RM-36-36.1
     order: 1
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-36
+    - BSIG-Teil-3-K2RM-36
     title: § 36 Abs. 1
     description: Im Fall einer Meldung einer Einrichtung gemäß § 32 übermittelt das
       Bundesamt dieser unverzüglich und nach Möglichkeit innerhalb von 24 Stunden
@@ -1381,12 +1381,12 @@
 - model: conformity.requirement
   fields:
     code: '36.2'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-36-36.2
+    name: BSIG-Teil-3-K2RM-36-36.2
     order: 2
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-36
+    - BSIG-Teil-3-K2RM-36
     title: § 36 Abs. 2
     description: Ist eine Sensibilisierung der Öffentlichkeit erforderlich, um einen
       erheblichen Sicherheitsvorfall zu verhindern oder zu bewältigen, oder liegt
@@ -1404,12 +1404,12 @@
 - model: conformity.requirement
   fields:
     code: '37'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-37
+    name: BSIG-Teil-3-K2RM-37
     order: 8
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2
+    - BSIG-Teil-3-K2RM
     title: § 37 - Ausnahmebescheid
     description: ''
     level: 3
@@ -1419,12 +1419,12 @@
 - model: conformity.requirement
   fields:
     code: '37.1'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-37-37.1
+    name: BSIG-Teil-3-K2RM-37-37.1
     order: 1
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-37
+    - BSIG-Teil-3-K2RM-37
     title: § 37 Abs. 1
     description: Das Bundesministerium des Innern kann auf Vorschlag des Bundeskanzleramtes,
       des Bundesministeriums der Justiz und für Verbraucherschutz, des Bundesministeriums
@@ -1444,12 +1444,12 @@
 - model: conformity.requirement
   fields:
     code: '37.2'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-37-37.2
+    name: BSIG-Teil-3-K2RM-37-37.2
     order: 2
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-37
+    - BSIG-Teil-3-K2RM-37
     title: § 37 Abs. 2
     description: 'Einrichtungen, die
 
@@ -1472,12 +1472,12 @@
 - model: conformity.requirement
   fields:
     code: '37.3'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-37-37.3
+    name: BSIG-Teil-3-K2RM-37-37.3
     order: 3
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-37
+    - BSIG-Teil-3-K2RM-37
     title: § 37 Abs. 3
     description: Einrichtungen, die ausschließlich in relevanten Bereichen tätig sind
       oder Dienste erbringen, können insgesamt von den in Absatz 2 genannten Pflichten
@@ -1490,12 +1490,12 @@
 - model: conformity.requirement
   fields:
     code: '37.4'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-37-37.4
+    name: BSIG-Teil-3-K2RM-37-37.4
     order: 4
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-37
+    - BSIG-Teil-3-K2RM-37
     title: § 37 Abs. 4
     description: Die Absätze 1 bis 3 gelten nicht, wenn die betreffende Einrichtung
       ein Vertrauensdiensteanbieter ist.
@@ -1506,12 +1506,12 @@
 - model: conformity.requirement
   fields:
     code: '37.5'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-37-37.5
+    name: BSIG-Teil-3-K2RM-37-37.5
     order: 5
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-37
+    - BSIG-Teil-3-K2RM-37
     title: § 37 Abs. 5
     description: Ein Ausnahmebescheid nach diesem Gesetz ist zu widerrufen, wenn nachträglich
       Tatsachen eintreten, die zur Ablehnung einer Erteilung einer Ausnahme hätten
@@ -1525,12 +1525,12 @@
 - model: conformity.requirement
   fields:
     code: '38'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-38
+    name: BSIG-Teil-3-K2RM-38
     order: 9
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2
+    - BSIG-Teil-3-K2RM
     title: § 38 - Umsetzungs-, Überwachungs- und Schulungspflicht für Geschäftsleitungen
       besonders wichtiger Einrichtungen und wichtiger Einrichtungen
     description: ''
@@ -1541,12 +1541,12 @@
 - model: conformity.requirement
   fields:
     code: '38.1'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-38-38.1
+    name: BSIG-Teil-3-K2RM-38-38.1
     order: 1
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-38
+    - BSIG-Teil-3-K2RM-38
     title: § 38 Abs. 1
     description: Geschäftsleitungen besonders wichtiger Einrichtungen und wichtiger
       Einrichtungen sind verpflichtet, die von diesen Einrichtungen nach § 30 zu ergreifenden
@@ -1558,12 +1558,12 @@
 - model: conformity.requirement
   fields:
     code: '38.2'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-38-38.2
+    name: BSIG-Teil-3-K2RM-38-38.2
     order: 2
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-38
+    - BSIG-Teil-3-K2RM-38
     title: § 38 Abs. 2
     description: Geschäftsleitungen, die ihre Pflichten nach Absatz 1 verletzen, haften
       ihrer Einrichtung für einen schuldhaft verursachten Schaden nach den auf die
@@ -1577,12 +1577,12 @@
 - model: conformity.requirement
   fields:
     code: '38.3'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-38-38.3
+    name: BSIG-Teil-3-K2RM-38-38.3
     order: 3
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-38
+    - BSIG-Teil-3-K2RM-38
     title: § 38 Abs. 3
     description: Die Geschäftsleitungen besonders wichtiger Einrichtungen und wichtiger
       Einrichtungen müssen regelmäßig an Schulungen teilnehmen, um ausreichende Kenntnisse
@@ -1597,12 +1597,12 @@
 - model: conformity.requirement
   fields:
     code: '39'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-39
+    name: BSIG-Teil-3-K2RM-39
     order: 10
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2
+    - BSIG-Teil-3-K2RM
     title: § 39 - Nachweispflichten für Betreiber kritischer Anlagen
     description: ''
     level: 3
@@ -1612,12 +1612,12 @@
 - model: conformity.requirement
   fields:
     code: '39.1'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-39-39.1
+    name: BSIG-Teil-3-K2RM-39-39.1
     order: 1
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-39
+    - BSIG-Teil-3-K2RM-39
     title: § 39 Abs. 1
     description: Betreiber kritischer Anlagen haben die Umsetzung der Maßnahmen in
       Bezug auf kritische Anlagen nach § 30 Absatz 1 Satz 1 in Verbindung mit § 31
@@ -1642,12 +1642,12 @@
 - model: conformity.requirement
   fields:
     code: '39.2'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-39-39.2
+    name: BSIG-Teil-3-K2RM-39-39.2
     order: 2
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-39
+    - BSIG-Teil-3-K2RM-39
     title: § 39 Abs. 2
     description: 'Das Bundesamt kann zur Ausgestaltung des Verfahrens der Prüfungen
       und Erbringung der Nachweise nach Absatz 1 folgende Anforderungen festlegen:
@@ -1669,12 +1669,12 @@
 - model: conformity.requirement
   fields:
     code: '39.3'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-39-39.3
+    name: BSIG-Teil-3-K2RM-39-39.3
     order: 3
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-39
+    - BSIG-Teil-3-K2RM-39
     title: § 39 Abs. 3
     description: Abweichend von Absatz 1 Satz 1 legt das Bundesamt für Betreiber kritischer
       Anlagen, die bis zum Inkrafttreten dieses Gesetzes Betreiber Kritischer Infrastrukturen
@@ -1697,12 +1697,12 @@
 - model: conformity.requirement
   fields:
     code: '39.4'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-39-39.4
+    name: BSIG-Teil-3-K2RM-39-39.4
     order: 4
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-39
+    - BSIG-Teil-3-K2RM-39
     title: § 39 Abs. 4
     description: Die Verpflichtung nach Absatz 1 Satz 1 gilt nicht für Betreiber kritischer
       Anlagen, die auf Grundlage von § 5 Absatz 7 des KRITIS-Dachgesetzes als solche
@@ -1714,12 +1714,12 @@
 - model: conformity.requirement
   fields:
     code: '40'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-40
+    name: BSIG-Teil-3-K2RM-40
     order: 11
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2
+    - BSIG-Teil-3-K2RM
     title: § 40 - Nationale Verbindungsstelle sowie zentrale Melde- und Anlaufstelle
       für besonders wichtige und wichtige Einrichtungen
     description: ''
@@ -1730,12 +1730,12 @@
 - model: conformity.requirement
   fields:
     code: '40.1'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-40-40.1
+    name: BSIG-Teil-3-K2RM-40-40.1
     order: 1
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-40
+    - BSIG-Teil-3-K2RM-40
     title: § 40 Abs. 1
     description: Das Bundesamt ist die nationale Verbindungsstelle sowie die zentrale
       Melde- und Anlaufstelle für die Aufsicht für besonders wichtige Einrichtungen
@@ -1747,12 +1747,12 @@
 - model: conformity.requirement
   fields:
     code: '40.2'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-40-40.2
+    name: BSIG-Teil-3-K2RM-40-40.2
     order: 2
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-40
+    - BSIG-Teil-3-K2RM-40
     title: § 40 Abs. 2
     description: 'Zur Wahrnehmung seiner Aufgabe als nationale Verbindungsstelle koordiniert
       das Bundesamt
@@ -1776,12 +1776,12 @@
 - model: conformity.requirement
   fields:
     code: '40.3'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-40-40.3
+    name: BSIG-Teil-3-K2RM-40-40.3
     order: 3
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-40
+    - BSIG-Teil-3-K2RM-40
     title: § 40 Abs. 3
     description: 'Zur Wahrnehmung seiner Aufgabe als zentrale Meldestelle hat das
       Bundesamt
@@ -1823,12 +1823,12 @@
 - model: conformity.requirement
   fields:
     code: '40.4'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-40-40.4
+    name: BSIG-Teil-3-K2RM-40-40.4
     order: 4
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-40
+    - BSIG-Teil-3-K2RM-40
     title: § 40 Abs. 4
     description: 'Zur Wahrnehmung seiner Aufgabe als zentrale Anlaufstelle hat das
       Bundesamt
@@ -1855,12 +1855,12 @@
 - model: conformity.requirement
   fields:
     code: '40.5'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-40-40.5
+    name: BSIG-Teil-3-K2RM-40-40.5
     order: 5
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-40
+    - BSIG-Teil-3-K2RM-40
     title: § 40 Abs. 5
     description: Während eines erheblichen Sicherheitsvorfalls gemäß § 32 Absatz 1
       kann das Bundesamt im Einvernehmen mit der jeweils zuständigen Aufsichtsbehörde
@@ -1877,12 +1877,12 @@
 - model: conformity.requirement
   fields:
     code: '40.6'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-40-40.6
+    name: BSIG-Teil-3-K2RM-40-40.6
     order: 6
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-40
+    - BSIG-Teil-3-K2RM-40
     title: § 40 Abs. 6
     description: Soweit im Rahmen dieser Vorschrift personenbezogene Daten verarbeitet
       werden, ist eine über die vorstehenden Absätze hinausgehende Verarbeitung zu
@@ -1894,12 +1894,12 @@
 - model: conformity.requirement
   fields:
     code: '41'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-41
+    name: BSIG-Teil-3-K2RM-41
     order: 12
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2
+    - BSIG-Teil-3-K2RM
     title: § 41 - Untersagung des Einsatzes kritischer Komponenten
     description: ''
     level: 3
@@ -1909,12 +1909,12 @@
 - model: conformity.requirement
   fields:
     code: '41.1'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-41-41.1
+    name: BSIG-Teil-3-K2RM-41-41.1
     order: 1
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-41
+    - BSIG-Teil-3-K2RM-41
     title: § 41 Abs. 1
     description: Das Bundesministerium des Innern kann gegenüber dem Betreiber kritischer
       Anlagen den Einsatz von kritischen Komponenten eines Herstellers im Benehmen
@@ -1939,12 +1939,12 @@
 - model: conformity.requirement
   fields:
     code: '41.2'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-41-41.2
+    name: BSIG-Teil-3-K2RM-41-41.2
     order: 2
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-41
+    - BSIG-Teil-3-K2RM-41
     title: § 41 Abs. 2
     description: 'Hat das Bundesministerium des Innern einem Betreiber kritischer
       Anlagen den Einsatz einer kritischen Komponente untersagt oder eine Anordnung
@@ -1964,12 +1964,12 @@
 - model: conformity.requirement
   fields:
     code: '41.3'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-41-41.3
+    name: BSIG-Teil-3-K2RM-41-41.3
     order: 3
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-41
+    - BSIG-Teil-3-K2RM-41
     title: § 41 Abs. 3
     description: Die Entscheidung nach Satz 1 Nummer 2 ergeht als Allgemeinverfügung.
       Widerspruch und Klage gegen eine Untersagung oder Anordnung nach den Absätzen
@@ -1981,12 +1981,12 @@
 - model: conformity.requirement
   fields:
     code: '41.4'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-41-41.4
+    name: BSIG-Teil-3-K2RM-41-41.4
     order: 4
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-41
+    - BSIG-Teil-3-K2RM-41
     title: § 41 Abs. 4
     description: 'Bei der Prüfung einer voraussichtlichen Beeinträchtigung der öffentlichen
       Ordnung oder Sicherheit nach Absatz 1 kann insbesondere berücksichtigt werden,
@@ -2017,12 +2017,12 @@
 - model: conformity.requirement
   fields:
     code: '41.5'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-41-41.5
+    name: BSIG-Teil-3-K2RM-41-41.5
     order: 5
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-41
+    - BSIG-Teil-3-K2RM-41
     title: § 41 Abs. 5
     description: Der Betreiber kritischer Anlagen ist zur Mitwirkung bei der Ermittlung
       des Sachverhalts verpflichtet. Dafür hat er auf Verlangen alle für das Verfahren
@@ -2035,12 +2035,12 @@
 - model: conformity.requirement
   fields:
     code: '42'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2-42
+    name: BSIG-Teil-3-K2RM-42
     order: 13
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-2
+    - BSIG-Teil-3-K2RM
     title: § 42 - Auskunftsverlangen
     description: Zugang zu den Informationen und Akten in Angelegenheiten nach Teil
       2 §§ 4 bis 10 und Teil 3 dieses Gesetzes wird nicht gewährt. Die Akteneinsichtsrechte
@@ -2051,13 +2051,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: Teil-3.Kapitel-3
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3
+    code: K3ID
+    name: BSIG-Teil-3-K3ID
     order: 3
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3
+    - BSIG-Teil-3
     title: Kapitel 3 - Informationssicherheit der Einrichtungen der Bundesverwaltung
     description: ''
     level: 2
@@ -2067,12 +2067,12 @@
 - model: conformity.requirement
   fields:
     code: '43'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-43
+    name: BSIG-Teil-3-K3ID-43
     order: 1
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3
+    - BSIG-Teil-3-K3ID
     title: § 43 - Informationssicherheitsmanagement
     description: ''
     level: 3
@@ -2082,12 +2082,12 @@
 - model: conformity.requirement
   fields:
     code: '43.1'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-43-43.1
+    name: BSIG-Teil-3-K3ID-43-43.1
     order: 1
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-43
+    - BSIG-Teil-3-K3ID-43
     title: § 43 Abs. 1
     description: Die Leitung der Einrichtung der Bundesverwaltung ist dafür verantwortlich,
       unter Berücksichtigung der Belange des IT-Betriebs die Voraussetzungen zur Gewährleistung
@@ -2102,12 +2102,12 @@
 - model: conformity.requirement
   fields:
     code: '43.2'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-43-43.2
+    name: BSIG-Teil-3-K3ID-43-43.2
     order: 2
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-43
+    - BSIG-Teil-3-K3ID-43
     title: § 43 Abs. 2
     description: Die Leitung der Einrichtung der Bundesverwaltung muss regelmäßig
       an Schulungen teilnehmen, um ausreichende Kenntnisse und Fähigkeiten zur Erkennung
@@ -2121,12 +2121,12 @@
 - model: conformity.requirement
   fields:
     code: '43.3'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-43-43.3
+    name: BSIG-Teil-3-K3ID-43-43.3
     order: 3
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-43
+    - BSIG-Teil-3-K3ID-43
     title: § 43 Abs. 3
     description: Soweit öffentlich-rechtlich oder privatrechtlich organisierte Stellen
       mit Leistungen für Informationstechnik des Bundes beauftragt werden, ist vertraglich
@@ -2141,12 +2141,12 @@
 - model: conformity.requirement
   fields:
     code: '43.4'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-43-43.4
+    name: BSIG-Teil-3-K3ID-43-43.4
     order: 4
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-43
+    - BSIG-Teil-3-K3ID-43
     title: § 43 Abs. 4
     description: Die Registrierung von Einrichtungen der Bundesverwaltung nach § 33
       obliegt der Leitung der Einrichtung der Bundesverwaltung.
@@ -2157,12 +2157,12 @@
 - model: conformity.requirement
   fields:
     code: '43.5'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-43-43.5
+    name: BSIG-Teil-3-K3ID-43-43.5
     order: 5
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-43
+    - BSIG-Teil-3-K3ID-43
     title: § 43 Abs. 5
     description: Werden, über die sich aus § 32 ergebenden Meldepflichten hinaus,
       Einrichtungen der Bundesverwaltung Informationen nach § 4 Absatz 2 Nummer 1
@@ -2186,12 +2186,12 @@
 - model: conformity.requirement
   fields:
     code: '43.6'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-43-43.6
+    name: BSIG-Teil-3-K3ID-43-43.6
     order: 6
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-43
+    - BSIG-Teil-3-K3ID-43
     title: § 43 Abs. 6
     description: Das Bundesministerium des Innern erlässt im Einvernehmen mit den
       Ressorts allgemeine Verwaltungsvorschriften zur Durchführung des Absatzes 5.
@@ -2202,12 +2202,12 @@
 - model: conformity.requirement
   fields:
     code: '44'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-44
+    name: BSIG-Teil-3-K3ID-44
     order: 2
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3
+    - BSIG-Teil-3-K3ID
     title: § 44 - Vorgaben des Bundesamtes
     description: ''
     level: 3
@@ -2217,12 +2217,12 @@
 - model: conformity.requirement
   fields:
     code: '44.1'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-44-44.1
+    name: BSIG-Teil-3-K3ID-44-44.1
     order: 1
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-44
+    - BSIG-Teil-3-K3ID-44
     title: § 44 Abs. 1
     description: Die Einrichtungen der Bundesverwaltung müssen Mindestanforderungen
       zum Schutz der in der Bundesverwaltung verarbeiteten Informationen erfüllen.
@@ -2245,12 +2245,12 @@
 - model: conformity.requirement
   fields:
     code: '44.2'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-44-44.2
+    name: BSIG-Teil-3-K3ID-44-44.2
     order: 2
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-44
+    - BSIG-Teil-3-K3ID-44
     title: § 44 Abs. 2
     description: Durch die Umsetzung der Mindestanforderungen nach Absatz 1 Satz 1
       ist die Erfüllung der Vorgaben nach § 30 gewährleistet, soweit nicht die Europäische
@@ -2267,12 +2267,12 @@
 - model: conformity.requirement
   fields:
     code: '44.3'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-44-44.3
+    name: BSIG-Teil-3-K3ID-44-44.3
     order: 3
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-44
+    - BSIG-Teil-3-K3ID-44
     title: § 44 Abs. 3
     description: Das Bundesamt berät die Einrichtungen der Bundesverwaltung auf Ersuchen
       bei der Umsetzung und Einhaltung der Mindestanforderungen nach Absatz 1 Satz
@@ -2285,12 +2285,12 @@
 - model: conformity.requirement
   fields:
     code: '44.4'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-44-44.4
+    name: BSIG-Teil-3-K3ID-44-44.4
     order: 4
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-44
+    - BSIG-Teil-3-K3ID-44
     title: § 44 Abs. 4
     description: Das Bundesamt stellt im Rahmen seiner Aufgaben nach § 3 Absatz 1
       Satz 2 Nummer 10 technische Richtlinien und Referenzarchitekturen bereit, die
@@ -2305,12 +2305,12 @@
 - model: conformity.requirement
   fields:
     code: '44.5'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-44-44.5
+    name: BSIG-Teil-3-K3ID-44-44.5
     order: 5
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-44
+    - BSIG-Teil-3-K3ID-44
     title: § 44 Abs. 5
     description: Für die Einrichtungen der Bundesverwaltung kann das Bundesministerium
       des Innern im Einvernehmen mit den anderen Ressorts festlegen, dass sie verpflichtet
@@ -2327,12 +2327,12 @@
 - model: conformity.requirement
   fields:
     code: '45'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-45
+    name: BSIG-Teil-3-K3ID-45
     order: 3
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3
+    - BSIG-Teil-3-K3ID
     title: § 45 - Informationssicherheitsbeauftragte der Einrichtungen der Bundesverwaltung
     description: ''
     level: 3
@@ -2342,12 +2342,12 @@
 - model: conformity.requirement
   fields:
     code: '45.1'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-45-45.1
+    name: BSIG-Teil-3-K3ID-45-45.1
     order: 1
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-45
+    - BSIG-Teil-3-K3ID-45
     title: § 45 Abs. 1
     description: Jede Leitung einer Einrichtung der Bundesverwaltung bestellt für
       ihre Einrichtung eine Informationssicherheitsbeauftragte oder einen Informationssicherheitsbeauftragten
@@ -2359,12 +2359,12 @@
 - model: conformity.requirement
   fields:
     code: '45.2'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-45-45.2
+    name: BSIG-Teil-3-K3ID-45-45.2
     order: 2
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-45
+    - BSIG-Teil-3-K3ID-45
     title: § 45 Abs. 2
     description: Für die Erfüllung ihrer Aufgaben ist eine zielgerichtete Befähigung
       der Informationssicherheitsbeauftragten der Einrichtungen der Bundesverwaltung
@@ -2379,12 +2379,12 @@
 - model: conformity.requirement
   fields:
     code: '45.3'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-45-45.3
+    name: BSIG-Teil-3-K3ID-45-45.3
     order: 3
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-45
+    - BSIG-Teil-3-K3ID-45
     title: § 45 Abs. 3
     description: Die Informationssicherheitsbeauftragten der Einrichtungen der Bundesverwaltung
       sind für den Aufbau und die Aufrechterhaltung des Informationssicherheitsprozesses
@@ -2407,12 +2407,12 @@
 - model: conformity.requirement
   fields:
     code: '45.4'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-45-45.4
+    name: BSIG-Teil-3-K3ID-45-45.4
     order: 4
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-45
+    - BSIG-Teil-3-K3ID-45
     title: § 45 Abs. 4
     description: Die Informationssicherheitsbeauftragten der Einrichtungen sind bei
       allen Maßnahmen zu beteiligen, die die Informationssicherheit der Einrichtung
@@ -2427,12 +2427,12 @@
 - model: conformity.requirement
   fields:
     code: '46'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-46
+    name: BSIG-Teil-3-K3ID-46
     order: 4
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3
+    - BSIG-Teil-3-K3ID
     title: § 46 - Informationssicherheitsbeauftragte der Ressorts
     description: ''
     level: 3
@@ -2442,12 +2442,12 @@
 - model: conformity.requirement
   fields:
     code: '46.1'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-46-46.1
+    name: BSIG-Teil-3-K3ID-46-46.1
     order: 1
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-46
+    - BSIG-Teil-3-K3ID-46
     title: § 46 Abs. 1
     description: Die Leitungen der einzelnen Ressorts sowie die Leitungen weiterer
       oberster Bundesbehörden bestellen jeweils eine Informationssicherheitsbeauftragte
@@ -2465,12 +2465,12 @@
 - model: conformity.requirement
   fields:
     code: '46.2'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-46-46.2
+    name: BSIG-Teil-3-K3ID-46-46.2
     order: 2
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-46
+    - BSIG-Teil-3-K3ID-46
     title: § 46 Abs. 2
     description: Für die Erfüllung ihrer Aufgaben ist eine zielgerichtete Befähigung
       der Informationssicherheitsbeauftragten der Ressorts notwendig. Der oder die
@@ -2483,12 +2483,12 @@
 - model: conformity.requirement
   fields:
     code: '46.3'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-46-46.3
+    name: BSIG-Teil-3-K3ID-46-46.3
     order: 3
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-46
+    - BSIG-Teil-3-K3ID-46
     title: § 46 Abs. 3
     description: Die Informationssicherheitsbeauftragten der Ressorts koordinieren
       jeweils die Fortschreibung von Informationssicherheitsleitlinien für ihr Ressort.
@@ -2503,12 +2503,12 @@
 - model: conformity.requirement
   fields:
     code: '46.4'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-46-46.4
+    name: BSIG-Teil-3-K3ID-46-46.4
     order: 4
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-46
+    - BSIG-Teil-3-K3ID-46
     title: § 46 Abs. 4
     description: In begründeten Einzelfällen kann der oder die Informationssicherheitsbeauftragte
       des Ressorts im Benehmen mit dem oder der jeweiligen IT-Beauftragten des Ressorts
@@ -2522,12 +2522,12 @@
 - model: conformity.requirement
   fields:
     code: '46.5'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-46-46.5
+    name: BSIG-Teil-3-K3ID-46-46.5
     order: 5
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-46
+    - BSIG-Teil-3-K3ID-46
     title: § 46 Abs. 5
     description: Der oder die Informationssicherheitsbeauftragte des Ressorts kann
       im Benehmen mit dem Bundesamt Einrichtungen der Bundesverwaltung innerhalb des
@@ -2545,12 +2545,12 @@
 - model: conformity.requirement
   fields:
     code: '46.6'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-46-46.6
+    name: BSIG-Teil-3-K3ID-46-46.6
     order: 6
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-46
+    - BSIG-Teil-3-K3ID-46
     title: § 46 Abs. 6
     description: Der oder die Informationssicherheitsbeauftragte des Ressorts ist
       bei allen Gesetzes-, Verordnungs- und sonstigen wichtigen Vorhaben innerhalb
@@ -2566,12 +2566,12 @@
 - model: conformity.requirement
   fields:
     code: '47'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-47
+    name: BSIG-Teil-3-K3ID-47
     order: 5
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3
+    - BSIG-Teil-3-K3ID
     title: § 47 - Wesentliche Digitalisierungsvorhaben und Kommunikationsinfrastrukturen
       des Bundes
     description: ''
@@ -2582,12 +2582,12 @@
 - model: conformity.requirement
   fields:
     code: '47.1'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-47-47.1
+    name: BSIG-Teil-3-K3ID-47-47.1
     order: 1
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-47
+    - BSIG-Teil-3-K3ID-47
     title: § 47 Abs. 1
     description: Für die Planung und Umsetzung von wesentlichen Digitalisierungsvorhaben
       und Kommunikationsinfrastrukturen des Bundes sind eigene Informationssicherheitsbeauftragte
@@ -2599,12 +2599,12 @@
 - model: conformity.requirement
   fields:
     code: '47.2'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-47-47.2
+    name: BSIG-Teil-3-K3ID-47-47.2
     order: 2
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-47
+    - BSIG-Teil-3-K3ID-47
     title: § 47 Abs. 2
     description: Digitalisierungsvorhaben oder Kommunikationsinfrastrukturen des Bundes
       sind insbesondere dann wesentlich, wenn dabei Kommunikationstechnik des Bundes
@@ -2617,12 +2617,12 @@
 - model: conformity.requirement
   fields:
     code: '47.3'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-47-47.3
+    name: BSIG-Teil-3-K3ID-47-47.3
     order: 3
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-47
+    - BSIG-Teil-3-K3ID-47
     title: § 47 Abs. 3
     description: In der Regel bestellt diejenige Einrichtung den Informationssicherheitsbeauftragten
       nach Satz 1, die für die Steuerung des Digitalisierungsvorhabens oder die Kommunikationsinfrastrukturen
@@ -2639,12 +2639,12 @@
 - model: conformity.requirement
   fields:
     code: '47.4'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-47-47.4
+    name: BSIG-Teil-3-K3ID-47-47.4
     order: 4
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-47
+    - BSIG-Teil-3-K3ID-47
     title: § 47 Abs. 4
     description: Die Informationssicherheitsbeauftragten nach Satz 1 unterstehen entweder
       der Leitung der Einrichtung oder dem oder der jeweils zuständigen Informationssicherheitsbeauftragten
@@ -2656,12 +2656,12 @@
 - model: conformity.requirement
   fields:
     code: '47.5'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-47-47.5
+    name: BSIG-Teil-3-K3ID-47-47.5
     order: 5
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-47
+    - BSIG-Teil-3-K3ID-47
     title: § 47 Abs. 5
     description: Zur Gewährleistung der Informationssicherheit bei der Planung und
       Umsetzung von wesentlichen Digitalisierungsvorhaben soll die jeweils verantwortliche
@@ -2674,12 +2674,12 @@
 - model: conformity.requirement
   fields:
     code: '48'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-48
+    name: BSIG-Teil-3-K3ID-48
     order: 6
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3
+    - BSIG-Teil-3-K3ID
     title: § 48 - Amt des Koordinators für Informationssicherheit
     description: ''
     level: 3
@@ -2689,12 +2689,12 @@
 - model: conformity.requirement
   fields:
     code: '48.1'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-48-48.1
+    name: BSIG-Teil-3-K3ID-48-48.1
     order: 1
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-48
+    - BSIG-Teil-3-K3ID-48
     title: § 48 Abs. 1
     description: Die Leitung des Bundesamtes für Sicherheit in der Informationstechnik
       nimmt die Aufgaben der Koordinatorin oder des Koordinators der Bundesregierung
@@ -2708,12 +2708,12 @@
 - model: conformity.requirement
   fields:
     code: '48.2'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-48-48.2
+    name: BSIG-Teil-3-K3ID-48-48.2
     order: 2
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-48
+    - BSIG-Teil-3-K3ID-48
     title: § 48 Abs. 2
     description: Die Koordinatorin oder der Koordinator koordiniert das operative
       Informationssicherheitsmanagement des Bundes. Im Benehmen mit den obersten Bundesbehörden
@@ -2726,12 +2726,12 @@
 - model: conformity.requirement
   fields:
     code: '48.3'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-48-48.3
+    name: BSIG-Teil-3-K3ID-48-48.3
     order: 3
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-48
+    - BSIG-Teil-3-K3ID-48
     title: § 48 Abs. 3
     description: Auf Basis der durch das Bundesamt erhaltenen Informationen wahrt
       die Koordinatorin oder der Koordinator den Überblick über den Stand der Informationssicherheit
@@ -2744,12 +2744,12 @@
 - model: conformity.requirement
   fields:
     code: '48.4'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-48-48.4
+    name: BSIG-Teil-3-K3ID-48-48.4
     order: 4
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-48
+    - BSIG-Teil-3-K3ID-48
     title: § 48 Abs. 4
     description: Die Koordinatorin oder der Koordinator unterstützt die Ressorts bei
       der Umsetzung der Vorgaben nach diesem Gesetz und wirkt gemeinsam mit dem Bundesministerium
@@ -2763,12 +2763,12 @@
 - model: conformity.requirement
   fields:
     code: '48.5'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-48-48.5
+    name: BSIG-Teil-3-K3ID-48-48.5
     order: 5
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-48
+    - BSIG-Teil-3-K3ID-48
     title: § 48 Abs. 5
     description: Zur Wahrnehmung ihrer oder seiner Aufgaben hat die Koordinatorin
       oder der Koordinator ein direktes halbjährliches Vortragsrecht vor den zuständigen
@@ -2781,12 +2781,12 @@
 - model: conformity.requirement
   fields:
     code: '48.6'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-48-48.6
+    name: BSIG-Teil-3-K3ID-48-48.6
     order: 6
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-3-Teil-3.Kapitel-3-48
+    - BSIG-Teil-3-K3ID-48
     title: § 48 Abs. 6
     description: Die Koordinatorin oder der Koordinator wird bei allen Gesetzes-,
       Verordnungs- und sonstigen wichtigen Vorhaben beteiligt, soweit sie Fragen der
@@ -2798,12 +2798,12 @@
 - model: conformity.requirement
   fields:
     code: Teil-4
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-4
+    name: BSIG-Teil-4
     order: 2
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0
+    - BSIG
     title: Teil 4 - Datenbanken der Domain-Name-Registrierungsdaten
     description: ''
     level: 1
@@ -2813,12 +2813,12 @@
 - model: conformity.requirement
   fields:
     code: '49'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-4-49
+    name: BSIG-Teil-4-49
     order: 1
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-4
+    - BSIG-Teil-4
     title: § 49 - Pflicht zum Führen einer Datenbank
     description: ''
     level: 2
@@ -2828,12 +2828,12 @@
 - model: conformity.requirement
   fields:
     code: '49.1'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-4-49-49.1
+    name: BSIG-Teil-4-49-49.1
     order: 1
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-4-49
+    - BSIG-Teil-4-49
     title: § 49 Abs. 1
     description: Um einen Beitrag zur Sicherheit, Stabilität und Resilienz des Domain
       Name Systems zu leisten, haben Top Level Domain Name Registries und Domain-Name-Registry-Dienstleister
@@ -2846,12 +2846,12 @@
 - model: conformity.requirement
   fields:
     code: '49.2'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-4-49-49.2
+    name: BSIG-Teil-4-49-49.2
     order: 2
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-4-49
+    - BSIG-Teil-4-49
     title: § 49 Abs. 2
     description: 'Die Datenbank hat die erforderlichen Angaben zu enthalten, anhand
       derer die Inhaber der Domain-Namen und die Kontaktstellen, die die Domain-Namen
@@ -2873,12 +2873,12 @@
 - model: conformity.requirement
   fields:
     code: '49.3'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-4-49-49.3
+    name: BSIG-Teil-4-49-49.3
     order: 3
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-4-49
+    - BSIG-Teil-4-49
     title: § 49 Abs. 3
     description: Top Level Domain Name Registries und Domain-Name-Registry-Dienstleister
       haben Vorgaben und Verfahren, einschließlich Überprüfungsverfahren, vorzuhalten,
@@ -2892,12 +2892,12 @@
 - model: conformity.requirement
   fields:
     code: '49.4'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-4-49-49.4
+    name: BSIG-Teil-4-49-49.4
     order: 4
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-4-49
+    - BSIG-Teil-4-49
     title: § 49 Abs. 4
     description: Top Level Domain Name Registries und Domain-Name-Registry-Dienstleister
       haben unverzüglich nach der Registrierung eines Domain-Namens die nicht personenbezogenen
@@ -2909,12 +2909,12 @@
 - model: conformity.requirement
   fields:
     code: '49.5'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-4-49-49.5
+    name: BSIG-Teil-4-49-49.5
     order: 5
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-4-49
+    - BSIG-Teil-4-49
     title: § 49 Abs. 5
     description: Das Bundesamt kann die Erfüllung der Vorgaben überprüfen.
     level: 3
@@ -2924,12 +2924,12 @@
 - model: conformity.requirement
   fields:
     code: '50'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-4-50
+    name: BSIG-Teil-4-50
     order: 2
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-4
+    - BSIG-Teil-4
     title: § 50 - Verpflichtung zur Zugangsgewährung
     description: ''
     level: 2
@@ -2939,12 +2939,12 @@
 - model: conformity.requirement
   fields:
     code: '50.1'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-4-50-50.1
+    name: BSIG-Teil-4-50-50.1
     order: 1
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-4-50
+    - BSIG-Teil-4-50
     title: § 50 Abs. 1
     description: Top Level Domain Name Registries und Domain-Name-Registry-Dienstleister
       haben einem berechtigten Zugangsnachfrager auf begründeten Antrag unter Darlegung
@@ -2960,12 +2960,12 @@
 - model: conformity.requirement
   fields:
     code: '50.2'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-4-50-50.2
+    name: BSIG-Teil-4-50-50.2
     order: 2
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-4-50
+    - BSIG-Teil-4-50
     title: § 50 Abs. 2
     description: Die Top Level Domain Name Registries und Domain-Name-Registry-Dienstleister
       haben die Vorgaben und Verfahren im Hinblick auf die Offenlegung der Domain-Namen-Registrierungsdaten
@@ -2977,12 +2977,12 @@
 - model: conformity.requirement
   fields:
     code: '50.3'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-4-50-50.3
+    name: BSIG-Teil-4-50-50.3
     order: 3
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-4-50
+    - BSIG-Teil-4-50
     title: § 50 Abs. 3
     description: Das Auskunftsverfahren bei Bestandsdaten gemäß § 22 des Telekommunikation-Digitale-Dienste-Datenschutz-Gesetzes
       bleibt unberührt.
@@ -2993,12 +2993,12 @@
 - model: conformity.requirement
   fields:
     code: '50.4'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-4-50-50.4
+    name: BSIG-Teil-4-50-50.4
     order: 4
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-4-50
+    - BSIG-Teil-4-50
     title: § 50 Abs. 4
     description: Das Bundesamt kann die Erfüllung der Vorgaben überprüfen.
     level: 3
@@ -3008,12 +3008,12 @@
 - model: conformity.requirement
   fields:
     code: '51'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-4-51
+    name: BSIG-Teil-4-51
     order: 3
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-4
+    - BSIG-Teil-4
     title: § 51 - Kooperationspflicht
     description: Top Level Domain Name Registries und Domain-Name-Registry-Dienstleister
       sind zur Kooperation verpflichtet, um die in den §§ 49 und 50 festgelegten Verpflichtungen
@@ -3026,12 +3026,12 @@
 - model: conformity.requirement
   fields:
     code: Teil-5
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5
+    name: BSIG-Teil-5
     order: 3
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0
+    - BSIG
     title: Teil 5 - Zertifizierung, Konformitätserklärung und Kennzeichen
     description: ''
     level: 1
@@ -3041,12 +3041,12 @@
 - model: conformity.requirement
   fields:
     code: '52'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-52
+    name: BSIG-Teil-5-52
     order: 1
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5
+    - BSIG-Teil-5
     title: § 52 - Zertifizierung
     description: ''
     level: 2
@@ -3056,12 +3056,12 @@
 - model: conformity.requirement
   fields:
     code: '52.1'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-52-52.1
+    name: BSIG-Teil-5-52-52.1
     order: 1
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-52
+    - BSIG-Teil-5-52
     title: § 52 Abs. 1
     description: Das Bundesamt ist nationale Zertifizierungsstelle der Bundesverwaltung
       für IT-Sicherheit.
@@ -3072,12 +3072,12 @@
 - model: conformity.requirement
   fields:
     code: '52.2'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-52-52.2
+    name: BSIG-Teil-5-52-52.2
     order: 2
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-52
+    - BSIG-Teil-5-52
     title: § 52 Abs. 2
     description: Für bestimmte Produkte oder Leistungen kann beim Bundesamt eine Sicherheits-
       oder Personenzertifizierung oder eine Zertifizierung als IT-Sicherheitsdienstleister
@@ -3099,12 +3099,12 @@
 - model: conformity.requirement
   fields:
     code: '52.3'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-52-52.3
+    name: BSIG-Teil-5-52-52.3
     order: 3
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-52
+    - BSIG-Teil-5-52
     title: § 52 Abs. 3
     description: Die Prüfung und die Bewertung können durch vom Bundesamt nach Absatz
       7 anerkannte sachverständige Stellen erfolgen.
@@ -3115,12 +3115,12 @@
 - model: conformity.requirement
   fields:
     code: '52.4'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-52-52.4
+    name: BSIG-Teil-5-52-52.4
     order: 4
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-52
+    - BSIG-Teil-5-52
     title: § 52 Abs. 4
     description: 'Das Sicherheitszertifikat wird erteilt, wenn
 
@@ -3139,12 +3139,12 @@
 - model: conformity.requirement
   fields:
     code: '52.5'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-52-52.5
+    name: BSIG-Teil-5-52-52.5
     order: 5
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-52
+    - BSIG-Teil-5-52
     title: § 52 Abs. 5
     description: Das Bundesministerium des Innern kann die Erteilung eines Zertifikats
       nach Absatz 4 im Einzelfall untersagen, wenn überwiegende öffentliche Interessen,
@@ -3157,12 +3157,12 @@
 - model: conformity.requirement
   fields:
     code: '52.6'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-52-52.6
+    name: BSIG-Teil-5-52-52.6
     order: 6
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-52
+    - BSIG-Teil-5-52
     title: § 52 Abs. 6
     description: Für die Zertifizierung von Personen und IT-Sicherheitsdienstleistern
       gilt Absatz 4 entsprechend.
@@ -3173,12 +3173,12 @@
 - model: conformity.requirement
   fields:
     code: '52.7'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-52-52.7
+    name: BSIG-Teil-5-52-52.7
     order: 7
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-52
+    - BSIG-Teil-5-52
     title: § 52 Abs. 7
     description: 'Eine Stelle wird als sachverständig im Sinne des Absatz 3 anerkannt,
       wenn
@@ -3200,12 +3200,12 @@
 - model: conformity.requirement
   fields:
     code: '52.8'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-52-52.8
+    name: BSIG-Teil-5-52-52.8
     order: 8
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-52
+    - BSIG-Teil-5-52
     title: § 52 Abs. 8
     description: Sicherheitszertifikate anderer anerkannter Zertifizierungsstellen
       aus dem Bereich der Europäischen Union werden vom Bundesamt anerkannt, sofern
@@ -3218,12 +3218,12 @@
 - model: conformity.requirement
   fields:
     code: '53'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-53
+    name: BSIG-Teil-5-53
     order: 2
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5
+    - BSIG-Teil-5
     title: § 53 - Konformitätsbewertung und Konformitätserklärung
     description: ''
     level: 2
@@ -3233,12 +3233,12 @@
 - model: conformity.requirement
   fields:
     code: '53.1'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-53-53.1
+    name: BSIG-Teil-5-53-53.1
     order: 1
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-53
+    - BSIG-Teil-5-53
     title: § 53 Abs. 1
     description: Das Bundesamt kann für die vom Bundesamt in einer Technischen Richtlinie
       festgelegten Anforderungen und Vorgaben zulassen, dass ein Hersteller oder Anbieter
@@ -3266,12 +3266,12 @@
 - model: conformity.requirement
   fields:
     code: '53.2'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-53-53.2
+    name: BSIG-Teil-5-53-53.2
     order: 2
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-53
+    - BSIG-Teil-5-53
     title: § 53 Abs. 2
     description: 'Die Technische Richtlinie nach Absatz 1 kann insbesondere Vorgaben
       enthalten über
@@ -3301,12 +3301,12 @@
 - model: conformity.requirement
   fields:
     code: '53.3'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-53-53.3
+    name: BSIG-Teil-5-53-53.3
     order: 3
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-53
+    - BSIG-Teil-5-53
     title: § 53 Abs. 3
     description: Wird in den Vorgaben nach Absatz 2 festgelegt, dass die Angaben der
       Konformitätserklärung nur durch eine akkreditierte Konformitätsbewertungsstelle
@@ -3323,12 +3323,12 @@
 - model: conformity.requirement
   fields:
     code: '53.4'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-53-53.4
+    name: BSIG-Teil-5-53-53.4
     order: 4
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-53
+    - BSIG-Teil-5-53
     title: § 53 Abs. 4
     description: Der Aussteller hält die Konformitätserklärung, die technische Dokumentation
       und alle weiteren einschlägigen Informationen in Bezug auf die Konformität der
@@ -3343,12 +3343,12 @@
 - model: conformity.requirement
   fields:
     code: '53.5'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-53-53.5
+    name: BSIG-Teil-5-53-53.5
     order: 5
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-53
+    - BSIG-Teil-5-53
     title: § 53 Abs. 5
     description: 'Das Bundesamt kann geeignete Maßnahmen ergreifen, um sicherzustellen,
       dass die Aussteller von Konformitätserklärungen den Anforderungen des Schemas
@@ -3370,12 +3370,12 @@
 - model: conformity.requirement
   fields:
     code: '53.6'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-53-53.6
+    name: BSIG-Teil-5-53-53.6
     order: 6
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-53
+    - BSIG-Teil-5-53
     title: § 53 Abs. 6
     description: Für Maßnahmen nach Absatz 4 kann das Bundesamt Gebühren erheben,
       sofern es aufgrund von Anhaltspunkten tätig geworden ist, die berechtigte Zweifel
@@ -3388,12 +3388,12 @@
 - model: conformity.requirement
   fields:
     code: '54'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-54
+    name: BSIG-Teil-5-54
     order: 3
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5
+    - BSIG-Teil-5
     title: § 54 - Nationale Behörde für die Cybersicherheitszertifizierung
     description: ''
     level: 2
@@ -3403,12 +3403,12 @@
 - model: conformity.requirement
   fields:
     code: '54.1'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-54-54.1
+    name: BSIG-Teil-5-54-54.1
     order: 1
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-54
+    - BSIG-Teil-5-54
     title: § 54 Abs. 1
     description: Das Bundesamt ist die nationale Behörde für die Cybersicherheitszertifizierung
       nach Artikel 58 Absatz 1 der Verordnung (EU) 2019/881.
@@ -3419,12 +3419,12 @@
 - model: conformity.requirement
   fields:
     code: '54.2'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-54-54.2
+    name: BSIG-Teil-5-54-54.2
     order: 2
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-54
+    - BSIG-Teil-5-54
     title: § 54 Abs. 2
     description: Das Bundesamt kann auf Antrag Konformitätsbewertungsstellen, die
       im Anwendungsbereich der Verordnung (EU) 2019/881 sowie des § 52 dieses Gesetzes
@@ -3440,12 +3440,12 @@
 - model: conformity.requirement
   fields:
     code: '54.3'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-54-54.3
+    name: BSIG-Teil-5-54-54.3
     order: 3
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-54
+    - BSIG-Teil-5-54
     title: § 54 Abs. 3
     description: Soweit dies zur Erfüllung seiner Aufgaben nach Artikel 58 Absatz
       7 der Verordnung (EU) 2019/881 und nach § 52 dieses Gesetzes erforderlich ist,
@@ -3462,12 +3462,12 @@
 - model: conformity.requirement
   fields:
     code: '54.4'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-54-54.4
+    name: BSIG-Teil-5-54-54.4
     order: 4
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-54
+    - BSIG-Teil-5-54
     title: § 54 Abs. 4
     description: Das Bundesamt kann Untersuchungen in Form von Auditierungen nach
       Artikel 58 Absatz 8 Buchstabe b der Verordnung (EU) 2019/881 bei Konformitätsbewertungsstellen,
@@ -3483,12 +3483,12 @@
 - model: conformity.requirement
   fields:
     code: '54.5'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-54-54.5
+    name: BSIG-Teil-5-54-54.5
     order: 5
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-54
+    - BSIG-Teil-5-54
     title: § 54 Abs. 5
     description: Das Bundesamt ist befugt, Betriebsstätten, Geschäfts- und Betriebsräume
       von Konformitätsbewertungsstellen, denen eine Befugnis nach Absatz 2 erteilt
@@ -3506,12 +3506,12 @@
 - model: conformity.requirement
   fields:
     code: '54.6'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-54-54.6
+    name: BSIG-Teil-5-54-54.6
     order: 6
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-54
+    - BSIG-Teil-5-54
     title: § 54 Abs. 6
     description: 'Das Bundesamt kann von ihm ausgestellte Cybersicherheitszertifikate
       oder durch eine Konformitätsbewertungsstelle, der eine Befugnis nach Absatz
@@ -3539,12 +3539,12 @@
 - model: conformity.requirement
   fields:
     code: '54.7'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-54-54.7
+    name: BSIG-Teil-5-54-54.7
     order: 7
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-54
+    - BSIG-Teil-5-54
     title: § 54 Abs. 7
     description: 'Das Bundesamt kann von ihm erteilte Befugnisse nach Absatz 2 widerrufen,
 
@@ -3563,12 +3563,12 @@
 - model: conformity.requirement
   fields:
     code: '55'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-55
+    name: BSIG-Teil-5-55
     order: 4
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5
+    - BSIG-Teil-5
     title: § 55 - Freiwilliges IT-Sicherheitskennzeichen
     description: ''
     level: 2
@@ -3578,12 +3578,12 @@
 - model: conformity.requirement
   fields:
     code: '55.1'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-55-55.1
+    name: BSIG-Teil-5-55-55.1
     order: 1
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-55
+    - BSIG-Teil-5-55
     title: § 55 Abs. 1
     description: Das Bundesamt führt zur Information von Verbrauchern über die IT-Sicherheit
       von Produkten bestimmter vom Bundesamt festgelegter Produktkategorien ein einheitliches
@@ -3596,12 +3596,12 @@
 - model: conformity.requirement
   fields:
     code: '55.2'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-55-55.2
+    name: BSIG-Teil-5-55-55.2
     order: 2
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-55
+    - BSIG-Teil-5-55
     title: § 55 Abs. 2
     description: 'Das IT-Sicherheitskennzeichen besteht aus
 
@@ -3618,12 +3618,12 @@
 - model: conformity.requirement
   fields:
     code: '55.3'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-55-55.3
+    name: BSIG-Teil-5-55-55.3
     order: 3
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-55
+    - BSIG-Teil-5-55
     title: § 55 Abs. 3
     description: Die IT-Sicherheitsanforderungen, auf die sich die Herstellererklärung
       bezieht, ergeben sich aus einer Norm oder einem Standard oder aus einer branchenabgestimmten
@@ -3647,12 +3647,12 @@
 - model: conformity.requirement
   fields:
     code: '55.4'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-55-55.4
+    name: BSIG-Teil-5-55-55.4
     order: 4
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-55
+    - BSIG-Teil-5-55
     title: § 55 Abs. 4
     description: Das IT-Sicherheitskennzeichen darf nur dann für ein Produkt verwendet
       werden, wenn das Bundesamt das IT-Sicherheitskennzeichen für dieses Produkt
@@ -3671,12 +3671,12 @@
 - model: conformity.requirement
   fields:
     code: '55.5'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-55-55.5
+    name: BSIG-Teil-5-55-55.5
     order: 5
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-55
+    - BSIG-Teil-5-55
     title: § 55 Abs. 5
     description: 'Das Bundesamt erteilt die Freigabe des IT-Sicherheitskennzeichens
       für das jeweilige Produkt, wenn
@@ -3700,12 +3700,12 @@
 - model: conformity.requirement
   fields:
     code: '55.6'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-55-55.6
+    name: BSIG-Teil-5-55-55.6
     order: 6
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-55
+    - BSIG-Teil-5-55
     title: § 55 Abs. 6
     description: Hat das Bundesamt die Freigabe erteilt, ist das Etikett des IT-Sicherheitskennzeichens
       auf dem jeweiligen Produkt oder auf dessen Umverpackung anzubringen, sofern
@@ -3723,12 +3723,12 @@
 - model: conformity.requirement
   fields:
     code: '55.7'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-55-55.7
+    name: BSIG-Teil-5-55-55.7
     order: 7
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-55
+    - BSIG-Teil-5-55
     title: § 55 Abs. 7
     description: Nach Ablauf der festgelegten Dauer, für die der Hersteller oder Diensteanbieter
       die Erfüllung der IT-Sicherheitsanforderungen zusichert, oder nach Rücknahmeerklärung
@@ -3742,12 +3742,12 @@
 - model: conformity.requirement
   fields:
     code: '55.8'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-55-55.8
+    name: BSIG-Teil-5-55-55.8
     order: 8
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-55
+    - BSIG-Teil-5-55
     title: § 55 Abs. 8
     description: 'Das Bundesamt kann prüfen, ob die Anforderungen an die Freigabe
       des IT-Sicherheitskennzeichens für ein Produkt eingehalten werden. Werden bei
@@ -3768,12 +3768,12 @@
 - model: conformity.requirement
   fields:
     code: '55.9'
-    name: CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-55-55.9
+    name: BSIG-Teil-5-55-55.9
     order: 9
     framework:
     - BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025
     parent:
-    - CISO-bsi-bsig-nis2-2025-9a2eaeb0-Teil-5-55
+    - BSIG-Teil-5-55
     title: § 55 Abs. 9
     description: Bevor das Bundesamt eine Maßnahme nach Absatz 8 trifft, räumt es
       dem Hersteller oder Diensteanbieter die Gelegenheit ein, die festgestellten

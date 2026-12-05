@@ -4,14 +4,14 @@
 - model: conformity.framework
   fields:
     name: ISO 9001:2015 — Quality management systems — Requirements outline
-    version: 1
+    version: 2015
     publish_by: ISO
-    type: OTHER
+    type: INT
     language: en
 - model: conformity.requirement
   fields:
-    code: CISO-iso9001-2015-ad3f88bd
-    name: CISO-iso9001-2015-ad3f88bd
+    code: ISO9
+    name: ISO9
     order: 1
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
@@ -25,12 +25,12 @@
 - model: conformity.requirement
   fields:
     code: '4'
-    name: CISO-iso9001-2015-ad3f88bd-4
+    name: ISO9-4
     order: 1
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd
+    - ISO9
     title: Context of the organization
     description: ''
     level: 1
@@ -40,12 +40,12 @@
 - model: conformity.requirement
   fields:
     code: '4.1'
-    name: CISO-iso9001-2015-ad3f88bd-4-4.1
+    name: ISO9-4-4.1
     order: 1
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-4
+    - ISO9-4
     title: Understanding the organization and its context
     description: Identify the internal and external issues relevant to the QMS purpose
       and strategic direction, and keep them under review. Since Amendment 1:2024,
@@ -57,12 +57,12 @@
 - model: conformity.requirement
   fields:
     code: '4.2'
-    name: CISO-iso9001-2015-ad3f88bd-4-4.2
+    name: ISO9-4-4.2
     order: 2
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-4
+    - ISO9-4
     title: Understanding the needs and expectations of interested parties
     description: Identify the relevant interested parties and their QMS-related requirements,
       and keep them under review.
@@ -73,12 +73,12 @@
 - model: conformity.requirement
   fields:
     code: '4.3'
-    name: CISO-iso9001-2015-ad3f88bd-4-4.3
+    name: ISO9-4-4.3
     order: 3
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-4
+    - ISO9-4
     title: Determining the scope of the QMS
     description: Set the boundaries and applicability of the QMS, considering context,
       requirements and products/services. Keep the scope documented.
@@ -89,12 +89,12 @@
 - model: conformity.requirement
   fields:
     code: '4.4'
-    name: CISO-iso9001-2015-ad3f88bd-4-4.4
+    name: ISO9-4-4.4
     order: 4
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-4
+    - ISO9-4
     title: Quality management system and its processes
     description: Set up, run, maintain and improve the QMS and the processes it needs,
       with their interactions (inputs/outputs, sequence, criteria, resources, responsibilities,
@@ -106,12 +106,12 @@
 - model: conformity.requirement
   fields:
     code: '5'
-    name: CISO-iso9001-2015-ad3f88bd-5
+    name: ISO9-5
     order: 2
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd
+    - ISO9
     title: Leadership
     description: ''
     level: 1
@@ -121,12 +121,12 @@
 - model: conformity.requirement
   fields:
     code: '5.1'
-    name: CISO-iso9001-2015-ad3f88bd-5-5.1
+    name: ISO9-5-5.1
     order: 1
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-5
+    - ISO9-5
     title: Leadership and commitment
     description: ''
     level: 2
@@ -136,12 +136,12 @@
 - model: conformity.requirement
   fields:
     code: 5.1.1
-    name: CISO-iso9001-2015-ad3f88bd-5-5.1-5.1.1
+    name: ISO9-5-5.1-5.1.1
     order: 1
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-5-5.1
+    - ISO9-5-5.1
     title: General
     description: Top management shows leadership and commitment to the QMS (accountability,
       integration into the business, process and risk-based thinking, resources, communication,
@@ -153,12 +153,12 @@
 - model: conformity.requirement
   fields:
     code: 5.1.2
-    name: CISO-iso9001-2015-ad3f88bd-5-5.1-5.1.2
+    name: ISO9-5-5.1-5.1.2
     order: 2
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-5-5.1
+    - ISO9-5-5.1
     title: Customer focus
     description: Top management ensures customer and legal requirements are identified,
       understood and met, and that risks and opportunities are addressed.
@@ -169,12 +169,12 @@
 - model: conformity.requirement
   fields:
     code: '5.2'
-    name: CISO-iso9001-2015-ad3f88bd-5-5.2
+    name: ISO9-5-5.2
     order: 2
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-5
+    - ISO9-5
     title: Policy
     description: ''
     level: 2
@@ -184,12 +184,12 @@
 - model: conformity.requirement
   fields:
     code: 5.2.1
-    name: CISO-iso9001-2015-ad3f88bd-5-5.2-5.2.1
+    name: ISO9-5-5.2-5.2.1
     order: 1
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-5-5.2
+    - ISO9-5-5.2
     title: Establishing the quality policy
     description: Top management sets up, applies and maintains a quality policy suited
       to the context, providing a framework for objectives and including commitments
@@ -201,12 +201,12 @@
 - model: conformity.requirement
   fields:
     code: 5.2.2
-    name: CISO-iso9001-2015-ad3f88bd-5-5.2-5.2.2
+    name: ISO9-5-5.2-5.2.2
     order: 2
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-5-5.2
+    - ISO9-5-5.2
     title: Communicating the quality policy
     description: The quality policy is available, communicated, understood and applied,
       and made available to relevant interested parties.
@@ -217,12 +217,12 @@
 - model: conformity.requirement
   fields:
     code: '5.3'
-    name: CISO-iso9001-2015-ad3f88bd-5-5.3
+    name: ISO9-5-5.3
     order: 3
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-5
+    - ISO9-5
     title: Organizational roles, responsibilities and authorities
     description: Assign, communicate and make understood the responsibilities and
       authorities for conformity, process results, reporting, customer focus and QMS
@@ -234,12 +234,12 @@
 - model: conformity.requirement
   fields:
     code: '6'
-    name: CISO-iso9001-2015-ad3f88bd-6
+    name: ISO9-6
     order: 3
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd
+    - ISO9
     title: Planning
     description: ''
     level: 1
@@ -249,12 +249,12 @@
 - model: conformity.requirement
   fields:
     code: '6.1'
-    name: CISO-iso9001-2015-ad3f88bd-6-6.1
+    name: ISO9-6-6.1
     order: 1
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-6
+    - ISO9-6
     title: Actions to address risks and opportunities
     description: Identify the risks and opportunities to address so that intended
       results are achieved, desirable effects increased, undesirable effects prevented
@@ -266,12 +266,12 @@
 - model: conformity.requirement
   fields:
     code: '6.2'
-    name: CISO-iso9001-2015-ad3f88bd-6-6.2
+    name: ISO9-6-6.2
     order: 2
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-6
+    - ISO9-6
     title: Quality objectives and planning to achieve them
     description: ''
     level: 2
@@ -281,12 +281,12 @@
 - model: conformity.requirement
   fields:
     code: 6.2.1
-    name: CISO-iso9001-2015-ad3f88bd-6-6.2-6.2.1
+    name: ISO9-6-6.2-6.2.1
     order: 1
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-6-6.2
+    - ISO9-6-6.2
     title: Establishing quality objectives
     description: Set quality objectives that are consistent with the policy, measurable,
       relevant, monitored, communicated and kept up to date. Keep documented information.
@@ -297,12 +297,12 @@
 - model: conformity.requirement
   fields:
     code: 6.2.2
-    name: CISO-iso9001-2015-ad3f88bd-6-6.2-6.2.2
+    name: ISO9-6-6.2-6.2.2
     order: 2
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-6-6.2
+    - ISO9-6-6.2
     title: Planning actions to achieve the objectives
     description: Decide what will be done, with which resources, by whom, by when,
       and how results will be evaluated.
@@ -313,12 +313,12 @@
 - model: conformity.requirement
   fields:
     code: '6.3'
-    name: CISO-iso9001-2015-ad3f88bd-6-6.3
+    name: ISO9-6-6.3
     order: 3
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-6
+    - ISO9-6
     title: Planning of changes
     description: Plan QMS changes in a controlled way, considering their purpose,
       system integrity, resources and responsibilities.
@@ -329,12 +329,12 @@
 - model: conformity.requirement
   fields:
     code: '7'
-    name: CISO-iso9001-2015-ad3f88bd-7
+    name: ISO9-7
     order: 4
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd
+    - ISO9
     title: Support
     description: ''
     level: 1
@@ -344,12 +344,12 @@
 - model: conformity.requirement
   fields:
     code: '7.1'
-    name: CISO-iso9001-2015-ad3f88bd-7-7.1
+    name: ISO9-7-7.1
     order: 1
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-7
+    - ISO9-7
     title: Resources
     description: ''
     level: 2
@@ -359,12 +359,12 @@
 - model: conformity.requirement
   fields:
     code: 7.1.1
-    name: CISO-iso9001-2015-ad3f88bd-7-7.1-7.1.1
+    name: ISO9-7-7.1-7.1.1
     order: 1
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-7-7.1
+    - ISO9-7-7.1
     title: General
     description: Identify and provide the resources the QMS needs, considering internal
       capabilities and what must come from external providers.
@@ -375,12 +375,12 @@
 - model: conformity.requirement
   fields:
     code: 7.1.2
-    name: CISO-iso9001-2015-ad3f88bd-7-7.1-7.1.2
+    name: ISO9-7-7.1-7.1.2
     order: 2
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-7-7.1
+    - ISO9-7-7.1
     title: People
     description: Identify and provide the people needed to run the QMS effectively
       and control its processes.
@@ -391,12 +391,12 @@
 - model: conformity.requirement
   fields:
     code: 7.1.3
-    name: CISO-iso9001-2015-ad3f88bd-7-7.1-7.1.3
+    name: ISO9-7-7.1-7.1.3
     order: 3
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-7-7.1
+    - ISO9-7-7.1
     title: Infrastructure
     description: Identify, provide and maintain the infrastructure needed (buildings,
       equipment, transport, ICT).
@@ -407,12 +407,12 @@
 - model: conformity.requirement
   fields:
     code: 7.1.4
-    name: CISO-iso9001-2015-ad3f88bd-7-7.1-7.1.4
+    name: ISO9-7-7.1-7.1.4
     order: 4
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-7-7.1
+    - ISO9-7-7.1
     title: Environment for the operation of processes
     description: Identify, provide and maintain the working environment needed (social,
       psychological and physical factors).
@@ -423,12 +423,12 @@
 - model: conformity.requirement
   fields:
     code: 7.1.5
-    name: CISO-iso9001-2015-ad3f88bd-7-7.1-7.1.5
+    name: ISO9-7-7.1-7.1.5
     order: 5
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-7-7.1
+    - ISO9-7-7.1
     title: Monitoring and measuring resources
     description: Identify and provide suitable, maintained monitoring and measuring
       resources, and keep evidence that they are fit for purpose. Where measurement
@@ -441,12 +441,12 @@
 - model: conformity.requirement
   fields:
     code: 7.1.6
-    name: CISO-iso9001-2015-ad3f88bd-7-7.1-7.1.6
+    name: ISO9-7-7.1-7.1.6
     order: 6
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-7-7.1
+    - ISO9-7-7.1
     title: Organizational knowledge
     description: Identify the knowledge needed for processes and conformity, keep
       it current and make it available. Acquire additional knowledge when needed.
@@ -457,12 +457,12 @@
 - model: conformity.requirement
   fields:
     code: '7.2'
-    name: CISO-iso9001-2015-ad3f88bd-7-7.2
+    name: ISO9-7-7.2
     order: 2
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-7
+    - ISO9-7
     title: Competence
     description: Identify the competence needed, make sure staff are competent, take
       action where needed and keep evidence.
@@ -473,12 +473,12 @@
 - model: conformity.requirement
   fields:
     code: '7.3'
-    name: CISO-iso9001-2015-ad3f88bd-7-7.3
+    name: ISO9-7-7.3
     order: 3
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-7
+    - ISO9-7
     title: Awareness
     description: Make staff aware of the policy, the objectives, their contribution
       and the consequences of not following QMS requirements.
@@ -489,12 +489,12 @@
 - model: conformity.requirement
   fields:
     code: '7.4'
-    name: CISO-iso9001-2015-ad3f88bd-7-7.4
+    name: ISO9-7-7.4
     order: 4
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-7
+    - ISO9-7
     title: Communication
     description: Identify the relevant internal and external communications (topics,
       timing, audience, channels, owners).
@@ -505,12 +505,12 @@
 - model: conformity.requirement
   fields:
     code: '7.5'
-    name: CISO-iso9001-2015-ad3f88bd-7-7.5
+    name: ISO9-7-7.5
     order: 5
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-7
+    - ISO9-7
     title: Documented information
     description: ''
     level: 2
@@ -520,12 +520,12 @@
 - model: conformity.requirement
   fields:
     code: 7.5.1
-    name: CISO-iso9001-2015-ad3f88bd-7-7.5-7.5.1
+    name: ISO9-7-7.5-7.5.1
     order: 1
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-7-7.5
+    - ISO9-7-7.5
     title: General
     description: The QMS includes the documented information required by the standard
       and any the organization deems necessary for its effectiveness.
@@ -536,12 +536,12 @@
 - model: conformity.requirement
   fields:
     code: 7.5.2
-    name: CISO-iso9001-2015-ad3f88bd-7-7.5-7.5.2
+    name: ISO9-7-7.5-7.5.2
     order: 2
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-7-7.5
+    - ISO9-7-7.5
     title: Creating and updating
     description: Ensure documented information is properly identified, formatted,
       held on suitable media, reviewed and approved.
@@ -552,12 +552,12 @@
 - model: conformity.requirement
   fields:
     code: 7.5.3
-    name: CISO-iso9001-2015-ad3f88bd-7-7.5-7.5.3
+    name: ISO9-7-7.5-7.5.3
     order: 3
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-7-7.5
+    - ISO9-7-7.5
     title: Control of documented information
     description: Control availability, protection, distribution, access, storage,
       changes, retention and disposal. Identify and control documents of external
@@ -569,12 +569,12 @@
 - model: conformity.requirement
   fields:
     code: '8'
-    name: CISO-iso9001-2015-ad3f88bd-8
+    name: ISO9-8
     order: 5
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd
+    - ISO9
     title: Operation
     description: ''
     level: 1
@@ -584,12 +584,12 @@
 - model: conformity.requirement
   fields:
     code: '8.1'
-    name: CISO-iso9001-2015-ad3f88bd-8-8.1
+    name: ISO9-8-8.1
     order: 1
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-8
+    - ISO9-8
     title: Operational planning and control
     description: Plan, run and control the processes needed to deliver products and
       services, including criteria, resources, change control and outsourced processes.
@@ -600,12 +600,12 @@
 - model: conformity.requirement
   fields:
     code: '8.2'
-    name: CISO-iso9001-2015-ad3f88bd-8-8.2
+    name: ISO9-8-8.2
     order: 2
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-8
+    - ISO9-8
     title: Requirements for products and services
     description: ''
     level: 2
@@ -615,12 +615,12 @@
 - model: conformity.requirement
   fields:
     code: 8.2.1
-    name: CISO-iso9001-2015-ad3f88bd-8-8.2-8.2.1
+    name: ISO9-8-8.2-8.2.1
     order: 1
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-8-8.2
+    - ISO9-8-8.2
     title: Customer communication
     description: Communication covers product/service information, handling of enquiries
       and contracts, customer feedback, customer property and contingency actions.
@@ -631,12 +631,12 @@
 - model: conformity.requirement
   fields:
     code: 8.2.2
-    name: CISO-iso9001-2015-ad3f88bd-8-8.2-8.2.2
+    name: ISO9-8-8.2-8.2.2
     order: 2
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-8-8.2
+    - ISO9-8-8.2
     title: Determining the requirements for products and services
     description: Define product/service requirements, including legal ones and those
       the organization considers necessary, and make sure the organization can meet
@@ -648,12 +648,12 @@
 - model: conformity.requirement
   fields:
     code: 8.2.3
-    name: CISO-iso9001-2015-ad3f88bd-8-8.2-8.2.3
+    name: ISO9-8-8.2-8.2.3
     order: 3
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-8-8.2
+    - ISO9-8-8.2
     title: Review of the requirements for products and services
     description: Before committing, review customer, implied, organizational and legal
       requirements and any differences. Confirm undocumented customer requirements.
@@ -665,12 +665,12 @@
 - model: conformity.requirement
   fields:
     code: 8.2.4
-    name: CISO-iso9001-2015-ad3f88bd-8-8.2-8.2.4
+    name: ISO9-8-8.2-8.2.4
     order: 4
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-8-8.2
+    - ISO9-8-8.2
     title: Changes to requirements for products and services
     description: When requirements change, update documented information and inform
       the people concerned.
@@ -681,12 +681,12 @@
 - model: conformity.requirement
   fields:
     code: '8.3'
-    name: CISO-iso9001-2015-ad3f88bd-8-8.3
+    name: ISO9-8-8.3
     order: 3
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-8
+    - ISO9-8
     title: Design and development of products and services
     description: ''
     level: 2
@@ -696,12 +696,12 @@
 - model: conformity.requirement
   fields:
     code: 8.3.1
-    name: CISO-iso9001-2015-ad3f88bd-8-8.3-8.3.1
+    name: ISO9-8-8.3-8.3.1
     order: 1
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-8-8.3
+    - ISO9-8-8.3
     title: General
     description: Set up, run and maintain a suitable design and development process.
     level: 3
@@ -711,12 +711,12 @@
 - model: conformity.requirement
   fields:
     code: 8.3.2
-    name: CISO-iso9001-2015-ad3f88bd-8-8.3-8.3.2
+    name: ISO9-8-8.3-8.3.2
     order: 2
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-8-8.3
+    - ISO9-8-8.3
     title: Design and development planning
     description: Consider nature, duration, complexity, stages, verification and validation,
       responsibilities, resources, interfaces, customer involvement, later requirements,
@@ -728,12 +728,12 @@
 - model: conformity.requirement
   fields:
     code: 8.3.3
-    name: CISO-iso9001-2015-ad3f88bd-8-8.3-8.3.3
+    name: ISO9-8-8.3-8.3.3
     order: 3
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-8-8.3
+    - ISO9-8-8.3
     title: Design and development inputs
     description: Identify functional and performance requirements, previous similar
       work, legal requirements, internal standards and consequences of failure. Resolve
@@ -745,12 +745,12 @@
 - model: conformity.requirement
   fields:
     code: 8.3.4
-    name: CISO-iso9001-2015-ad3f88bd-8-8.3-8.3.4
+    name: ISO9-8-8.3-8.3.4
     order: 4
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-8-8.3
+    - ISO9-8-8.3
     title: Design and development controls
     description: Control design through reviews, verification and validation, deal
       with issues found and keep evidence.
@@ -761,12 +761,12 @@
 - model: conformity.requirement
   fields:
     code: 8.3.5
-    name: CISO-iso9001-2015-ad3f88bd-8-8.3-8.3.5
+    name: ISO9-8-8.3-8.3.5
     order: 5
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-8-8.3
+    - ISO9-8-8.3
     title: Design and development outputs
     description: Make sure outputs meet the inputs, suit later processes, include
       monitoring and acceptance criteria and specify essential characteristics. Keep
@@ -778,12 +778,12 @@
 - model: conformity.requirement
   fields:
     code: 8.3.6
-    name: CISO-iso9001-2015-ad3f88bd-8-8.3-8.3.6
+    name: ISO9-8-8.3-8.3.6
     order: 6
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-8-8.3
+    - ISO9-8-8.3
     title: Design and development changes
     description: Identify, review and control design changes to avoid adverse impact.
       Keep evidence.
@@ -794,12 +794,12 @@
 - model: conformity.requirement
   fields:
     code: '8.4'
-    name: CISO-iso9001-2015-ad3f88bd-8-8.4
+    name: ISO9-8-8.4
     order: 4
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-8
+    - ISO9-8
     title: Control of externally provided processes, products and services
     description: ''
     level: 2
@@ -809,12 +809,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.1
-    name: CISO-iso9001-2015-ad3f88bd-8-8.4-8.4.1
+    name: ISO9-8-8.4-8.4.1
     order: 1
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-8-8.4
+    - ISO9-8-8.4
     title: General
     description: Make sure outsourced processes, products and services conform. Define
       and apply criteria to evaluate, select, monitor and re-evaluate providers.
@@ -825,12 +825,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.2
-    name: CISO-iso9001-2015-ad3f88bd-8-8.4-8.4.2
+    name: ISO9-8-8.4-8.4.2
     order: 2
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-8-8.4
+    - ISO9-8-8.4
     title: Type and extent of control
     description: Make sure outsourcing does not undermine conformity. Define the controls
       applied to the provider and to its outputs, considering impact and provider
@@ -842,12 +842,12 @@
 - model: conformity.requirement
   fields:
     code: 8.4.3
-    name: CISO-iso9001-2015-ad3f88bd-8-8.4-8.4.3
+    name: ISO9-8-8.4-8.4.3
     order: 3
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-8-8.4
+    - ISO9-8-8.4
     title: Information for external providers
     description: Communicate the requirements for processes/products/services, approvals,
       competence, interactions, monitoring and verification.
@@ -858,12 +858,12 @@
 - model: conformity.requirement
   fields:
     code: '8.5'
-    name: CISO-iso9001-2015-ad3f88bd-8-8.5
+    name: ISO9-8-8.5
     order: 5
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-8
+    - ISO9-8
     title: Production and service provision
     description: ''
     level: 2
@@ -873,12 +873,12 @@
 - model: conformity.requirement
   fields:
     code: 8.5.1
-    name: CISO-iso9001-2015-ad3f88bd-8-8.5-8.5.1
+    name: ISO9-8-8.5-8.5.1
     order: 1
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-8-8.5
+    - ISO9-8-8.5
     title: Control of production and service provision
     description: Deliver products and services under controlled conditions (documented
       information, resources, monitoring, infrastructure, competence, validation,
@@ -890,12 +890,12 @@
 - model: conformity.requirement
   fields:
     code: 8.5.2
-    name: CISO-iso9001-2015-ad3f88bd-8-8.5-8.5.2
+    name: ISO9-8-8.5-8.5.2
     order: 2
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-8-8.5
+    - ISO9-8-8.5
     title: Identification and traceability
     description: Identify outputs and their status against monitoring and measurement
       requirements, and control unique identification where traceability is required.
@@ -907,12 +907,12 @@
 - model: conformity.requirement
   fields:
     code: 8.5.3
-    name: CISO-iso9001-2015-ad3f88bd-8-8.5-8.5.3
+    name: ISO9-8-8.5-8.5.3
     order: 3
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-8-8.5
+    - ISO9-8-8.5
     title: Property belonging to customers or external providers
     description: Identify, verify, protect and safeguard property belonging to customers
       or providers. Report any loss or damage and keep evidence.
@@ -923,12 +923,12 @@
 - model: conformity.requirement
   fields:
     code: 8.5.4
-    name: CISO-iso9001-2015-ad3f88bd-8-8.5-8.5.4
+    name: ISO9-8-8.5-8.5.4
     order: 4
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-8-8.5
+    - ISO9-8-8.5
     title: Preservation
     description: Preserve outputs during production and service provision (identification,
       handling, contamination control, packaging, storage, transport, protection).
@@ -939,12 +939,12 @@
 - model: conformity.requirement
   fields:
     code: 8.5.5
-    name: CISO-iso9001-2015-ad3f88bd-8-8.5-8.5.5
+    name: ISO9-8-8.5-8.5.5
     order: 5
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-8-8.5
+    - ISO9-8-8.5
     title: Post-delivery activities
     description: Meet post-delivery requirements, considering legal requirements,
       potential undesired consequences, nature and lifetime, customer requirements
@@ -956,12 +956,12 @@
 - model: conformity.requirement
   fields:
     code: 8.5.6
-    name: CISO-iso9001-2015-ad3f88bd-8-8.5-8.5.6
+    name: ISO9-8-8.5-8.5.6
     order: 6
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-8-8.5
+    - ISO9-8-8.5
     title: Control of changes
     description: Review and control changes to production or service provision, and
       keep evidence (results, who authorised, actions).
@@ -972,12 +972,12 @@
 - model: conformity.requirement
   fields:
     code: '8.6'
-    name: CISO-iso9001-2015-ad3f88bd-8-8.6
+    name: ISO9-8-8.6
     order: 6
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-8
+    - ISO9-8
     title: Release of products and services
     description: Carry out the planned arrangements to verify conformity before release.
       Keep evidence of conformity and of who authorised release.
@@ -988,12 +988,12 @@
 - model: conformity.requirement
   fields:
     code: '8.7'
-    name: CISO-iso9001-2015-ad3f88bd-8-8.7
+    name: ISO9-8-8.7
     order: 7
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-8
+    - ISO9-8
     title: Control of nonconforming outputs
     description: Identify and control nonconforming outputs to prevent unintended
       use or delivery. Handle them (correction, segregation, informing the customer,
@@ -1005,12 +1005,12 @@
 - model: conformity.requirement
   fields:
     code: '9'
-    name: CISO-iso9001-2015-ad3f88bd-9
+    name: ISO9-9
     order: 6
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd
+    - ISO9
     title: Performance evaluation
     description: ''
     level: 1
@@ -1020,12 +1020,12 @@
 - model: conformity.requirement
   fields:
     code: '9.1'
-    name: CISO-iso9001-2015-ad3f88bd-9-9.1
+    name: ISO9-9-9.1
     order: 1
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-9
+    - ISO9-9
     title: Monitoring, measurement, analysis and evaluation
     description: ''
     level: 2
@@ -1035,12 +1035,12 @@
 - model: conformity.requirement
   fields:
     code: 9.1.1
-    name: CISO-iso9001-2015-ad3f88bd-9-9.1-9.1.1
+    name: ISO9-9-9.1-9.1.1
     order: 1
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-9-9.1
+    - ISO9-9-9.1
     title: General
     description: Decide what to monitor and measure, the methods, the timing and the
       analysis. Evaluate QMS performance and effectiveness and keep evidence.
@@ -1051,12 +1051,12 @@
 - model: conformity.requirement
   fields:
     code: 9.1.2
-    name: CISO-iso9001-2015-ad3f88bd-9-9.1-9.1.2
+    name: ISO9-9-9.1-9.1.2
     order: 2
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-9-9.1
+    - ISO9-9-9.1
     title: Customer satisfaction
     description: Monitor how customers perceive the fulfilment of their needs and
       expectations. Define how this information is collected, monitored and reviewed.
@@ -1067,12 +1067,12 @@
 - model: conformity.requirement
   fields:
     code: 9.1.3
-    name: CISO-iso9001-2015-ad3f88bd-9-9.1-9.1.3
+    name: ISO9-9-9.1-9.1.3
     order: 3
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-9-9.1
+    - ISO9-9-9.1
     title: Analysis and evaluation
     description: Analyse and evaluate data to assess conformity, satisfaction, QMS
       performance and effectiveness, planning, risks and opportunities, providers
@@ -1084,12 +1084,12 @@
 - model: conformity.requirement
   fields:
     code: '9.2'
-    name: CISO-iso9001-2015-ad3f88bd-9-9.2
+    name: ISO9-9-9.2
     order: 2
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-9
+    - ISO9-9
     title: Internal audit
     description: ''
     level: 2
@@ -1099,12 +1099,12 @@
 - model: conformity.requirement
   fields:
     code: 9.2.1
-    name: CISO-iso9001-2015-ad3f88bd-9-9.2-9.2.1
+    name: ISO9-9-9.2-9.2.1
     order: 1
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-9-9.2
+    - ISO9-9-9.2
     title: General
     description: Carry out internal audits at planned intervals to check conformity
       with the organization's own requirements and the standard, and QMS effectiveness.
@@ -1115,12 +1115,12 @@
 - model: conformity.requirement
   fields:
     code: 9.2.2
-    name: CISO-iso9001-2015-ad3f88bd-9-9.2-9.2.2
+    name: ISO9-9-9.2-9.2.2
     order: 2
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-9-9.2
+    - ISO9-9-9.2
     title: Audit programme
     description: Plan, set up, run and maintain an audit programme (frequency, methods,
       responsibilities, planning, reporting). Define criteria and scope, select auditors,
@@ -1132,12 +1132,12 @@
 - model: conformity.requirement
   fields:
     code: '9.3'
-    name: CISO-iso9001-2015-ad3f88bd-9-9.3
+    name: ISO9-9-9.3
     order: 3
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-9
+    - ISO9-9
     title: Management review
     description: ''
     level: 2
@@ -1147,12 +1147,12 @@
 - model: conformity.requirement
   fields:
     code: 9.3.1
-    name: CISO-iso9001-2015-ad3f88bd-9-9.3-9.3.1
+    name: ISO9-9-9.3-9.3.1
     order: 1
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-9-9.3
+    - ISO9-9-9.3
     title: General
     description: Top management reviews the QMS at planned intervals to make sure
       it remains suitable, adequate, effective and aligned with strategy.
@@ -1163,12 +1163,12 @@
 - model: conformity.requirement
   fields:
     code: 9.3.2
-    name: CISO-iso9001-2015-ad3f88bd-9-9.3-9.3.2
+    name: ISO9-9-9.3-9.3.2
     order: 2
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-9-9.3
+    - ISO9-9-9.3
     title: Management review inputs
     description: Consider action status, changes in context, performance (satisfaction,
       objectives, processes, nonconformities, monitoring, audits, providers), resources,
@@ -1180,12 +1180,12 @@
 - model: conformity.requirement
   fields:
     code: 9.3.3
-    name: CISO-iso9001-2015-ad3f88bd-9-9.3-9.3.3
+    name: ISO9-9-9.3-9.3.3
     order: 3
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-9-9.3
+    - ISO9-9-9.3
     title: Management review outputs
     description: Include decisions and actions on improvement opportunities, needed
       QMS changes and resource needs. Keep evidence.
@@ -1196,12 +1196,12 @@
 - model: conformity.requirement
   fields:
     code: '10'
-    name: CISO-iso9001-2015-ad3f88bd-10
+    name: ISO9-10
     order: 7
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd
+    - ISO9
     title: Improvement
     description: ''
     level: 1
@@ -1211,12 +1211,12 @@
 - model: conformity.requirement
   fields:
     code: '10.1'
-    name: CISO-iso9001-2015-ad3f88bd-10-10.1
+    name: ISO9-10-10.1
     order: 1
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-10
+    - ISO9-10
     title: General
     description: Identify and select improvement opportunities and take the necessary
       actions (improving products/services, correcting or preventing undesired effects,
@@ -1228,12 +1228,12 @@
 - model: conformity.requirement
   fields:
     code: '10.2'
-    name: CISO-iso9001-2015-ad3f88bd-10-10.2
+    name: ISO9-10-10.2
     order: 2
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-10
+    - ISO9-10
     title: Nonconformity and corrective action
     description: React to nonconformities, assess the need for corrective action,
       analyse causes, implement actions, review their effectiveness, update risks
@@ -1245,12 +1245,12 @@
 - model: conformity.requirement
   fields:
     code: '10.3'
-    name: CISO-iso9001-2015-ad3f88bd-10-10.3
+    name: ISO9-10-10.3
     order: 3
     framework:
     - ISO 9001:2015 — Quality management systems — Requirements outline
     parent:
-    - CISO-iso9001-2015-ad3f88bd-10
+    - ISO9-10
     title: Continual improvement
     description: Continually improve the suitability, adequacy and effectiveness of
       the QMS, using analysis and evaluation results and management review outputs.

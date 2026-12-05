@@ -4,14 +4,14 @@
 - model: conformity.framework
   fields:
     name: CER directive (Critical Entities Resilience)
-    version: 3
+    version: 2022
     publish_by: EU
-    type: OTHER
+    type: LAW
     language: en
 - model: conformity.requirement
   fields:
-    code: CISO-cer-directive-44f4e393
-    name: CISO-cer-directive-44f4e393
+    code: CERD
+    name: CERD
     order: 1
     framework:
     - CER directive (Critical Entities Resilience)
@@ -33,12 +33,12 @@
 - model: conformity.requirement
   fields:
     code: art12
-    name: CISO-cer-directive-44f4e393-art12
+    name: CERD-art12
     order: 1
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CISO-cer-directive-44f4e393
+    - CERD
     title: Article 12
     description: Risk assessment by critical entities
     level: 1
@@ -48,12 +48,12 @@
 - model: conformity.requirement
   fields:
     code: '12.1'
-    name: CISO-cer-directive-44f4e393-art12-12.1
+    name: CERD-art12-12.1
     order: 1
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CISO-cer-directive-44f4e393-art12
+    - CERD-art12
     title: '12.1'
     description: Notwithstanding the deadline set out in Article 6(3), second subparagraph,
       Member States shall ensure that critical entities carry out a risk assessment
@@ -69,12 +69,12 @@
 - model: conformity.requirement
   fields:
     code: '12.2'
-    name: CISO-cer-directive-44f4e393-art12-12.2
+    name: CERD-art12-12.2
     order: 2
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CISO-cer-directive-44f4e393-art12
+    - CERD-art12
     title: '12.2'
     description: Critical entity risk assessments shall account for all the relevant
       natural and man-made risks which could lead to an incident, including those
@@ -93,12 +93,12 @@
 - model: conformity.requirement
   fields:
     code: 12.2.sp2
-    name: CISO-cer-directive-44f4e393-art12-12.2-12.2.sp2
+    name: CERD-art12-12.2-12.2.sp2
     order: 1
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CISO-cer-directive-44f4e393-art12-12.2
+    - CERD-art12-12.2
     title: 12.2.sp2
     description: Where a critical entity has carried out other risk assessments or
       drawn up documents pursuant to obligations laid down in other legal acts that
@@ -115,12 +115,12 @@
 - model: conformity.requirement
   fields:
     code: art13
-    name: CISO-cer-directive-44f4e393-art13
+    name: CERD-art13
     order: 2
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CISO-cer-directive-44f4e393
+    - CERD
     title: Article 13
     description: Resilience measures of critical entities
     level: 1
@@ -130,12 +130,12 @@
 - model: conformity.requirement
   fields:
     code: '13.1'
-    name: CISO-cer-directive-44f4e393-art13-13.1
+    name: CERD-art13-13.1
     order: 1
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CISO-cer-directive-44f4e393-art13
+    - CERD-art13
     title: '13.1'
     description: 'Member States shall ensure that critical entities take appropriate
       and proportionate technical, security and organisational measures to ensure
@@ -149,12 +149,12 @@
 - model: conformity.requirement
   fields:
     code: 13.1.a
-    name: CISO-cer-directive-44f4e393-art13-13.1-13.1.a
+    name: CERD-art13-13.1-13.1.a
     order: 1
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CISO-cer-directive-44f4e393-art13-13.1
+    - CERD-art13-13.1
     title: 13.1.a
     description: prevent incidents from occurring, duly considering disaster risk
       reduction and climate adaptation measures;
@@ -165,12 +165,12 @@
 - model: conformity.requirement
   fields:
     code: 13.1.b
-    name: CISO-cer-directive-44f4e393-art13-13.1-13.1.b
+    name: CERD-art13-13.1-13.1.b
     order: 2
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CISO-cer-directive-44f4e393-art13-13.1
+    - CERD-art13-13.1
     title: 13.1.b
     description: ensure adequate physical protection of their premises and critical
       infrastructure, duly considering, for example, fencing, barriers, perimeter
@@ -182,12 +182,12 @@
 - model: conformity.requirement
   fields:
     code: 13.1.c
-    name: CISO-cer-directive-44f4e393-art13-13.1-13.1.c
+    name: CERD-art13-13.1-13.1.c
     order: 3
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CISO-cer-directive-44f4e393-art13-13.1
+    - CERD-art13-13.1
     title: 13.1.c
     description: respond to, resist and mitigate the consequences of incidents, duly
       considering the implementation of risk and crisis management procedures and
@@ -199,12 +199,12 @@
 - model: conformity.requirement
   fields:
     code: 13.1.d
-    name: CISO-cer-directive-44f4e393-art13-13.1-13.1.d
+    name: CERD-art13-13.1-13.1.d
     order: 4
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CISO-cer-directive-44f4e393-art13-13.1
+    - CERD-art13-13.1
     title: 13.1.d
     description: recover from incidents, duly considering business continuity measures
       and the identification of alternative supply chains, in order to resume the
@@ -216,12 +216,12 @@
 - model: conformity.requirement
   fields:
     code: 13.1.e
-    name: CISO-cer-directive-44f4e393-art13-13.1-13.1.e
+    name: CERD-art13-13.1-13.1.e
     order: 5
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CISO-cer-directive-44f4e393-art13-13.1
+    - CERD-art13-13.1
     title: 13.1.e
     description: ensure adequate employee security management, duly considering measures
       such as setting out categories of personnel who exercise critical functions,
@@ -237,12 +237,12 @@
 - model: conformity.requirement
   fields:
     code: 13.1.f
-    name: CISO-cer-directive-44f4e393-art13-13.1-13.1.f
+    name: CERD-art13-13.1-13.1.f
     order: 6
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CISO-cer-directive-44f4e393-art13-13.1
+    - CERD-art13-13.1
     title: 13.1.f
     description: raise awareness about the measures referred to in points (a) to (e)
       among relevant personnel, duly considering training courses, information materials
@@ -254,12 +254,12 @@
 - model: conformity.requirement
   fields:
     code: 13.1.sp2
-    name: CISO-cer-directive-44f4e393-art13-13.1-13.1.sp2
+    name: CERD-art13-13.1-13.1.sp2
     order: 7
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CISO-cer-directive-44f4e393-art13-13.1
+    - CERD-art13-13.1
     title: 13.1.sp2
     description: For the purposes of the first subparagraph, point (e), Member States
       shall ensure that critical entities take into account the personnel of external
@@ -272,12 +272,12 @@
 - model: conformity.requirement
   fields:
     code: '13.2'
-    name: CISO-cer-directive-44f4e393-art13-13.2
+    name: CERD-art13-13.2
     order: 2
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CISO-cer-directive-44f4e393-art13
+    - CERD-art13
     title: '13.2'
     description: Member States shall ensure that critical entities have in place and
       apply a resilience plan or equivalent document or documents which describe the
@@ -297,12 +297,12 @@
 - model: conformity.requirement
   fields:
     code: '13.3'
-    name: CISO-cer-directive-44f4e393-art13-13.3
+    name: CERD-art13-13.3
     order: 3
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CISO-cer-directive-44f4e393-art13
+    - CERD-art13
     title: '13.3'
     description: Member States shall ensure that each critical entity designates a
       liaison officer or equivalent as the point of contact with the competent authorities.
@@ -313,12 +313,12 @@
 - model: conformity.requirement
   fields:
     code: art14
-    name: CISO-cer-directive-44f4e393-art14
+    name: CERD-art14
     order: 3
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CISO-cer-directive-44f4e393
+    - CERD
     title: Article 14
     description: Background checks
     level: 1
@@ -328,12 +328,12 @@
 - model: conformity.requirement
   fields:
     code: '14.1'
-    name: CISO-cer-directive-44f4e393-art14-14.1
+    name: CERD-art14-14.1
     order: 1
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CISO-cer-directive-44f4e393-art14
+    - CERD-art14
     title: '14.1'
     description: 'Member States shall specify the conditions under which a critical
       entity is permitted, in duly reasoned cases and taking into account the Member
@@ -355,12 +355,12 @@
 - model: conformity.requirement
   fields:
     code: '14.2'
-    name: CISO-cer-directive-44f4e393-art14-14.2
+    name: CERD-art14-14.2
     order: 2
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CISO-cer-directive-44f4e393-art14
+    - CERD-art14
     title: '14.2'
     description: Requests as referred to in paragraph 1 of this Article shall be assessed
       within a reasonable timeframe and processed in accordance with national law
@@ -376,12 +376,12 @@
 - model: conformity.requirement
   fields:
     code: '14.3'
-    name: CISO-cer-directive-44f4e393-art14-14.3
+    name: CERD-art14-14.3
     order: 3
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CISO-cer-directive-44f4e393-art14
+    - CERD-art14
     title: '14.3'
     description: 'A background check as referred to in paragraph 1 shall, at least:
 
@@ -407,12 +407,12 @@
 - model: conformity.requirement
   fields:
     code: art15
-    name: CISO-cer-directive-44f4e393-art15
+    name: CERD-art15
     order: 4
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CISO-cer-directive-44f4e393
+    - CERD
     title: Article 15
     description: Incident notification
     level: 1
@@ -422,12 +422,12 @@
 - model: conformity.requirement
   fields:
     code: '15.1'
-    name: CISO-cer-directive-44f4e393-art15-15.1
+    name: CERD-art15-15.1
     order: 1
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CISO-cer-directive-44f4e393-art15
+    - CERD-art15
     title: '15.1'
     description: 'Member States shall ensure that critical entities notify the competent
       authority, without undue delay, of incidents that significantly disrupt or have
@@ -456,12 +456,12 @@
 - model: conformity.requirement
   fields:
     code: '15.2'
-    name: CISO-cer-directive-44f4e393-art15-15.2
+    name: CERD-art15-15.2
     order: 2
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CISO-cer-directive-44f4e393-art15
+    - CERD-art15
     title: '15.2'
     description: Notifications as referred to in paragraph 1, first subparagraph,
       shall include any available information necessary to enable the competent authority
@@ -476,12 +476,12 @@
 - model: conformity.requirement
   fields:
     code: '15.3'
-    name: CISO-cer-directive-44f4e393-art15-15.3
+    name: CERD-art15-15.3
     order: 3
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CISO-cer-directive-44f4e393-art15
+    - CERD-art15
     title: '15.3'
     description: On the basis of the information provided by a critical entity in
       a notification as referred to in paragraph 1, the relevant competent authority,
@@ -500,12 +500,12 @@
 - model: conformity.requirement
   fields:
     code: '15.4'
-    name: CISO-cer-directive-44f4e393-art15-15.4
+    name: CERD-art15-15.4
     order: 4
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CISO-cer-directive-44f4e393-art15
+    - CERD-art15
     title: '15.4'
     description: As soon as possible following a notification as referred to in paragraph
       1, the competent authority concerned shall provide the critical entity concerned
@@ -520,12 +520,12 @@
 - model: conformity.requirement
   fields:
     code: art16
-    name: CISO-cer-directive-44f4e393-art16
+    name: CERD-art16
     order: 5
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CISO-cer-directive-44f4e393
+    - CERD
     title: Article 16
     description: Standards
     level: 1
@@ -535,12 +535,12 @@
 - model: conformity.requirement
   fields:
     code: '16.1'
-    name: CISO-cer-directive-44f4e393-art16-16.1
+    name: CERD-art16-16.1
     order: 1
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CISO-cer-directive-44f4e393-art16
+    - CERD-art16
     title: '16.1'
     description: In order to promote the convergent implementation of this Directive,
       Member States shall, where useful and without imposing or discriminating in
@@ -554,12 +554,12 @@
 - model: conformity.requirement
   fields:
     code: art17
-    name: CISO-cer-directive-44f4e393-art17
+    name: CERD-art17
     order: 6
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CISO-cer-directive-44f4e393
+    - CERD
     title: Article 17
     description: Identification of critical entities of particular European significance
     level: 1
@@ -569,12 +569,12 @@
 - model: conformity.requirement
   fields:
     code: '17.1'
-    name: CISO-cer-directive-44f4e393-art17-17.1
+    name: CERD-art17-17.1
     order: 1
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CISO-cer-directive-44f4e393-art17
+    - CERD-art17
     title: '17.1'
     description: 'An entity shall be considered a critical entity of particular European
       significance where it:
@@ -592,12 +592,12 @@
 - model: conformity.requirement
   fields:
     code: '17.2'
-    name: CISO-cer-directive-44f4e393-art17-17.2
+    name: CERD-art17-17.2
     order: 2
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CISO-cer-directive-44f4e393-art17
+    - CERD-art17
     title: '17.2'
     description: Member States shall ensure that a critical entity, following the
       notification referred to in Article 6(3), informs its competent authority where
@@ -614,12 +614,12 @@
 - model: conformity.requirement
   fields:
     code: '17.3'
-    name: CISO-cer-directive-44f4e393-art17-17.3
+    name: CERD-art17-17.3
     order: 3
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CISO-cer-directive-44f4e393-art17
+    - CERD-art17
     title: '17.3'
     description: Where the Commission establishes, on the basis of the consultations
       referred to in paragraph 2 of this Article, that the critical entity concerned
@@ -638,12 +638,12 @@
 - model: conformity.requirement
   fields:
     code: '17.4'
-    name: CISO-cer-directive-44f4e393-art17-17.4
+    name: CERD-art17-17.4
     order: 4
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CISO-cer-directive-44f4e393-art17
+    - CERD-art17
     title: '17.4'
     description: This Chapter shall apply to the critical entity of particular European
       significance concerned from the date of receipt of the notification referred

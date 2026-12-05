@@ -4,14 +4,14 @@
 - model: conformity.framework
   fields:
     name: NIST CSF v1.1
-    version: 6
+    version: 1
     publish_by: NIST
-    type: OTHER
+    type: NAT
     language: en
 - model: conformity.requirement
   fields:
-    code: CISO-nist-csf-1-1-51d0601c
-    name: CISO-nist-csf-1-1-51d0601c
+    code: NISTDE
+    name: NISTDE
     order: 1
     framework:
     - NIST CSF v1.1
@@ -25,12 +25,12 @@
 - model: conformity.requirement
   fields:
     code: ID
-    name: CISO-nist-csf-1-1-51d0601c-ID
+    name: NISTDE-ID
     order: 1
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c
+    - NISTDE
     title: Identify
     description: ''
     level: 1
@@ -40,12 +40,12 @@
 - model: conformity.requirement
   fields:
     code: ID.AM
-    name: CISO-nist-csf-1-1-51d0601c-ID-ID.AM
+    name: NISTDE-ID-ID.AM
     order: 1
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-ID
+    - NISTDE-ID
     title: Asset Management
     description: ''
     level: 2
@@ -55,12 +55,12 @@
 - model: conformity.requirement
   fields:
     code: ID.AM-1
-    name: CISO-nist-csf-1-1-51d0601c-ID-ID.AM-ID.AM-1
+    name: NISTDE-ID-ID.AM-ID.AM-1
     order: 1
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-ID-ID.AM
+    - NISTDE-ID-ID.AM
     title: ID.AM-1
     description: Physical devices and systems within the organization are inventoried.
     level: 3
@@ -70,12 +70,12 @@
 - model: conformity.requirement
   fields:
     code: ID.AM-2
-    name: CISO-nist-csf-1-1-51d0601c-ID-ID.AM-ID.AM-2
+    name: NISTDE-ID-ID.AM-ID.AM-2
     order: 2
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-ID-ID.AM
+    - NISTDE-ID-ID.AM
     title: ID.AM-2
     description: Software platforms and applications within the organization are inventoried.
     level: 3
@@ -85,12 +85,12 @@
 - model: conformity.requirement
   fields:
     code: ID.AM-3
-    name: CISO-nist-csf-1-1-51d0601c-ID-ID.AM-ID.AM-3
+    name: NISTDE-ID-ID.AM-ID.AM-3
     order: 3
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-ID-ID.AM
+    - NISTDE-ID-ID.AM
     title: ID.AM-3
     description: Organizational communication and data flows are mapped.
     level: 3
@@ -100,12 +100,12 @@
 - model: conformity.requirement
   fields:
     code: ID.AM-4
-    name: CISO-nist-csf-1-1-51d0601c-ID-ID.AM-ID.AM-4
+    name: NISTDE-ID-ID.AM-ID.AM-4
     order: 4
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-ID-ID.AM
+    - NISTDE-ID-ID.AM
     title: ID.AM-4
     description: External information systems are catalogued.
     level: 3
@@ -115,12 +115,12 @@
 - model: conformity.requirement
   fields:
     code: ID.AM-5
-    name: CISO-nist-csf-1-1-51d0601c-ID-ID.AM-ID.AM-5
+    name: NISTDE-ID-ID.AM-ID.AM-5
     order: 5
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-ID-ID.AM
+    - NISTDE-ID-ID.AM
     title: ID.AM-5
     description: Resources (e.g., hardware, devices, data, time, personnel, and software)
       are prioritized based on their classification, criticality, and business value.
@@ -131,12 +131,12 @@
 - model: conformity.requirement
   fields:
     code: ID.AM-6
-    name: CISO-nist-csf-1-1-51d0601c-ID-ID.AM-ID.AM-6
+    name: NISTDE-ID-ID.AM-ID.AM-6
     order: 6
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-ID-ID.AM
+    - NISTDE-ID-ID.AM
     title: ID.AM-6
     description: Cybersecurity roles and responsibilities for the entire workforce
       and third-party stakeholders (e.g., suppliers, customers, partners) are established.
@@ -147,12 +147,12 @@
 - model: conformity.requirement
   fields:
     code: ID.BE
-    name: CISO-nist-csf-1-1-51d0601c-ID-ID.BE
+    name: NISTDE-ID-ID.BE
     order: 2
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-ID
+    - NISTDE-ID
     title: Business Environment
     description: ''
     level: 2
@@ -162,12 +162,12 @@
 - model: conformity.requirement
   fields:
     code: ID.BE-1
-    name: CISO-nist-csf-1-1-51d0601c-ID-ID.BE-ID.BE-1
+    name: NISTDE-ID-ID.BE-ID.BE-1
     order: 1
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-ID-ID.BE
+    - NISTDE-ID-ID.BE
     title: ID.BE-1
     description: The organization’s role in the supply chain is identified and communicated.
     level: 3
@@ -177,12 +177,12 @@
 - model: conformity.requirement
   fields:
     code: ID.BE-2
-    name: CISO-nist-csf-1-1-51d0601c-ID-ID.BE-ID.BE-2
+    name: NISTDE-ID-ID.BE-ID.BE-2
     order: 2
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-ID-ID.BE
+    - NISTDE-ID-ID.BE
     title: ID.BE-2
     description: The organization’s place in critical infrastructure and its industry
       sector is identified and communicated.
@@ -193,12 +193,12 @@
 - model: conformity.requirement
   fields:
     code: ID.BE-3
-    name: CISO-nist-csf-1-1-51d0601c-ID-ID.BE-ID.BE-3
+    name: NISTDE-ID-ID.BE-ID.BE-3
     order: 3
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-ID-ID.BE
+    - NISTDE-ID-ID.BE
     title: ID.BE-3
     description: Priorities for organizational mission, objectives, and activities
       are established and communicated.
@@ -209,12 +209,12 @@
 - model: conformity.requirement
   fields:
     code: ID.BE-4
-    name: CISO-nist-csf-1-1-51d0601c-ID-ID.BE-ID.BE-4
+    name: NISTDE-ID-ID.BE-ID.BE-4
     order: 4
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-ID-ID.BE
+    - NISTDE-ID-ID.BE
     title: ID.BE-4
     description: Dependencies and critical functions for delivery of critical services
       are established.
@@ -225,12 +225,12 @@
 - model: conformity.requirement
   fields:
     code: ID.BE-5
-    name: CISO-nist-csf-1-1-51d0601c-ID-ID.BE-ID.BE-5
+    name: NISTDE-ID-ID.BE-ID.BE-5
     order: 5
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-ID-ID.BE
+    - NISTDE-ID-ID.BE
     title: ID.BE-5
     description: Resilience requirements to support delivery of critical services
       are established for all operating states (e.g. under duress/attack, during recovery,
@@ -242,12 +242,12 @@
 - model: conformity.requirement
   fields:
     code: ID.GV
-    name: CISO-nist-csf-1-1-51d0601c-ID-ID.GV
+    name: NISTDE-ID-ID.GV
     order: 3
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-ID
+    - NISTDE-ID
     title: Governance
     description: ''
     level: 2
@@ -257,12 +257,12 @@
 - model: conformity.requirement
   fields:
     code: ID.GV-1
-    name: CISO-nist-csf-1-1-51d0601c-ID-ID.GV-ID.GV-1
+    name: NISTDE-ID-ID.GV-ID.GV-1
     order: 1
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-ID-ID.GV
+    - NISTDE-ID-ID.GV
     title: ID.GV-1
     description: Organizational cybersecurity policy is established and communicated.
     level: 3
@@ -272,12 +272,12 @@
 - model: conformity.requirement
   fields:
     code: ID.GV-2
-    name: CISO-nist-csf-1-1-51d0601c-ID-ID.GV-ID.GV-2
+    name: NISTDE-ID-ID.GV-ID.GV-2
     order: 2
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-ID-ID.GV
+    - NISTDE-ID-ID.GV
     title: ID.GV-2
     description: Cybersecurity roles and responsibilities are coordinated and aligned
       with internal roles and external partners.
@@ -288,12 +288,12 @@
 - model: conformity.requirement
   fields:
     code: ID.GV-3
-    name: CISO-nist-csf-1-1-51d0601c-ID-ID.GV-ID.GV-3
+    name: NISTDE-ID-ID.GV-ID.GV-3
     order: 3
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-ID-ID.GV
+    - NISTDE-ID-ID.GV
     title: ID.GV-3
     description: Legal and regulatory requirements regarding cybersecurity, including
       privacy and civil liberties obligations, are understood and managed.
@@ -304,12 +304,12 @@
 - model: conformity.requirement
   fields:
     code: ID.GV-4
-    name: CISO-nist-csf-1-1-51d0601c-ID-ID.GV-ID.GV-4
+    name: NISTDE-ID-ID.GV-ID.GV-4
     order: 4
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-ID-ID.GV
+    - NISTDE-ID-ID.GV
     title: ID.GV-4
     description: Governance and risk management processes address cybersecurity risks.
     level: 3
@@ -319,12 +319,12 @@
 - model: conformity.requirement
   fields:
     code: ID.RA
-    name: CISO-nist-csf-1-1-51d0601c-ID-ID.RA
+    name: NISTDE-ID-ID.RA
     order: 4
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-ID
+    - NISTDE-ID
     title: Risk Assessment
     description: ''
     level: 2
@@ -334,12 +334,12 @@
 - model: conformity.requirement
   fields:
     code: ID.RA-1
-    name: CISO-nist-csf-1-1-51d0601c-ID-ID.RA-ID.RA-1
+    name: NISTDE-ID-ID.RA-ID.RA-1
     order: 1
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-ID-ID.RA
+    - NISTDE-ID-ID.RA
     title: ID.RA-1
     description: Asset vulnerabilities are identified and documented.
     level: 3
@@ -349,12 +349,12 @@
 - model: conformity.requirement
   fields:
     code: ID.RA-2
-    name: CISO-nist-csf-1-1-51d0601c-ID-ID.RA-ID.RA-2
+    name: NISTDE-ID-ID.RA-ID.RA-2
     order: 2
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-ID-ID.RA
+    - NISTDE-ID-ID.RA
     title: ID.RA-2
     description: Cyber threat intelligence is received from information sharing forums
       and sources.
@@ -365,12 +365,12 @@
 - model: conformity.requirement
   fields:
     code: ID.RA-3
-    name: CISO-nist-csf-1-1-51d0601c-ID-ID.RA-ID.RA-3
+    name: NISTDE-ID-ID.RA-ID.RA-3
     order: 3
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-ID-ID.RA
+    - NISTDE-ID-ID.RA
     title: ID.RA-3
     description: Threats, both internal and external, are identified and documented.
     level: 3
@@ -380,12 +380,12 @@
 - model: conformity.requirement
   fields:
     code: ID.RA-4
-    name: CISO-nist-csf-1-1-51d0601c-ID-ID.RA-ID.RA-4
+    name: NISTDE-ID-ID.RA-ID.RA-4
     order: 4
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-ID-ID.RA
+    - NISTDE-ID-ID.RA
     title: ID.RA-4
     description: Potential business impacts and likelihoods are identified.
     level: 3
@@ -395,12 +395,12 @@
 - model: conformity.requirement
   fields:
     code: ID.RA-5
-    name: CISO-nist-csf-1-1-51d0601c-ID-ID.RA-ID.RA-5
+    name: NISTDE-ID-ID.RA-ID.RA-5
     order: 5
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-ID-ID.RA
+    - NISTDE-ID-ID.RA
     title: ID.RA-5
     description: Threats, vulnerabilities, likelihoods, and impacts are used to determine
       risk.
@@ -411,12 +411,12 @@
 - model: conformity.requirement
   fields:
     code: ID.RA-6
-    name: CISO-nist-csf-1-1-51d0601c-ID-ID.RA-ID.RA-6
+    name: NISTDE-ID-ID.RA-ID.RA-6
     order: 6
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-ID-ID.RA
+    - NISTDE-ID-ID.RA
     title: ID.RA-6
     description: Risk responses are identified and prioritized.
     level: 3
@@ -426,12 +426,12 @@
 - model: conformity.requirement
   fields:
     code: ID.RM
-    name: CISO-nist-csf-1-1-51d0601c-ID-ID.RM
+    name: NISTDE-ID-ID.RM
     order: 5
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-ID
+    - NISTDE-ID
     title: Risk Management Strategy
     description: ''
     level: 2
@@ -441,12 +441,12 @@
 - model: conformity.requirement
   fields:
     code: ID.RM-1
-    name: CISO-nist-csf-1-1-51d0601c-ID-ID.RM-ID.RM-1
+    name: NISTDE-ID-ID.RM-ID.RM-1
     order: 1
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-ID-ID.RM
+    - NISTDE-ID-ID.RM
     title: ID.RM-1
     description: Risk management processes are established, managed, and agreed to
       by organizational stakeholders.
@@ -457,12 +457,12 @@
 - model: conformity.requirement
   fields:
     code: ID.RM-2
-    name: CISO-nist-csf-1-1-51d0601c-ID-ID.RM-ID.RM-2
+    name: NISTDE-ID-ID.RM-ID.RM-2
     order: 2
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-ID-ID.RM
+    - NISTDE-ID-ID.RM
     title: ID.RM-2
     description: Organizational risk tolerance is determined and clearly expressed.
     level: 3
@@ -472,12 +472,12 @@
 - model: conformity.requirement
   fields:
     code: ID.RM-3
-    name: CISO-nist-csf-1-1-51d0601c-ID-ID.RM-ID.RM-3
+    name: NISTDE-ID-ID.RM-ID.RM-3
     order: 3
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-ID-ID.RM
+    - NISTDE-ID-ID.RM
     title: ID.RM-3
     description: The organization’s determination of risk tolerance is informed by
       its role in critical infrastructure and sector specific risk analysis.
@@ -488,12 +488,12 @@
 - model: conformity.requirement
   fields:
     code: ID.SC
-    name: CISO-nist-csf-1-1-51d0601c-ID-ID.SC
+    name: NISTDE-ID-ID.SC
     order: 6
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-ID
+    - NISTDE-ID
     title: Supply Chain Risk Management
     description: ''
     level: 2
@@ -503,12 +503,12 @@
 - model: conformity.requirement
   fields:
     code: ID.SC-1
-    name: CISO-nist-csf-1-1-51d0601c-ID-ID.SC-ID.SC-1
+    name: NISTDE-ID-ID.SC-ID.SC-1
     order: 1
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-ID-ID.SC
+    - NISTDE-ID-ID.SC
     title: ID.SC-1
     description: Cyber supply chain risk management processes are identified, established,
       assessed, managed, and agreed to by organizational stakeholders.
@@ -519,12 +519,12 @@
 - model: conformity.requirement
   fields:
     code: ID.SC-2
-    name: CISO-nist-csf-1-1-51d0601c-ID-ID.SC-ID.SC-2
+    name: NISTDE-ID-ID.SC-ID.SC-2
     order: 2
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-ID-ID.SC
+    - NISTDE-ID-ID.SC
     title: ID.SC-2
     description: Suppliers and third party partners of information systems, components,
       and services are identified, prioritized, and assessed using a cyber supply
@@ -536,12 +536,12 @@
 - model: conformity.requirement
   fields:
     code: ID.SC-3
-    name: CISO-nist-csf-1-1-51d0601c-ID-ID.SC-ID.SC-3
+    name: NISTDE-ID-ID.SC-ID.SC-3
     order: 3
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-ID-ID.SC
+    - NISTDE-ID-ID.SC
     title: ID.SC-3
     description: Contracts with suppliers and third-party partners are used to implement
       appropriate measures designed to meet the objectives of an organization’s cybersecurity
@@ -553,12 +553,12 @@
 - model: conformity.requirement
   fields:
     code: ID.SC-4
-    name: CISO-nist-csf-1-1-51d0601c-ID-ID.SC-ID.SC-4
+    name: NISTDE-ID-ID.SC-ID.SC-4
     order: 4
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-ID-ID.SC
+    - NISTDE-ID-ID.SC
     title: ID.SC-4
     description: Suppliers and third-party partners are routinely assessed using audits,
       test results, or other forms of evaluations to confirm they are meeting their
@@ -570,12 +570,12 @@
 - model: conformity.requirement
   fields:
     code: ID.SC-5
-    name: CISO-nist-csf-1-1-51d0601c-ID-ID.SC-ID.SC-5
+    name: NISTDE-ID-ID.SC-ID.SC-5
     order: 5
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-ID-ID.SC
+    - NISTDE-ID-ID.SC
     title: ID.SC-5
     description: Response and recovery planning and testing are conducted with suppliers
       and third-party providers.
@@ -586,12 +586,12 @@
 - model: conformity.requirement
   fields:
     code: PR
-    name: CISO-nist-csf-1-1-51d0601c-PR
+    name: NISTDE-PR
     order: 2
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c
+    - NISTDE
     title: Protect
     description: ''
     level: 1
@@ -601,12 +601,12 @@
 - model: conformity.requirement
   fields:
     code: PR.AC
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.AC
+    name: NISTDE-PR-PR.AC
     order: 1
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR
+    - NISTDE-PR
     title: Identity Management, Authentication and Access Control
     description: ''
     level: 2
@@ -616,12 +616,12 @@
 - model: conformity.requirement
   fields:
     code: PR.AC-1
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.AC-PR.AC-1
+    name: NISTDE-PR-PR.AC-PR.AC-1
     order: 1
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.AC
+    - NISTDE-PR-PR.AC
     title: PR.AC-1
     description: Identities and credentials are issued, managed, verified, revoked,
       and audited for authorized devices, users and processes.
@@ -632,12 +632,12 @@
 - model: conformity.requirement
   fields:
     code: PR.AC-2
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.AC-PR.AC-2
+    name: NISTDE-PR-PR.AC-PR.AC-2
     order: 2
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.AC
+    - NISTDE-PR-PR.AC
     title: PR.AC-2
     description: Physical access to assets is managed and protected.
     level: 3
@@ -647,12 +647,12 @@
 - model: conformity.requirement
   fields:
     code: PR.AC-3
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.AC-PR.AC-3
+    name: NISTDE-PR-PR.AC-PR.AC-3
     order: 3
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.AC
+    - NISTDE-PR-PR.AC
     title: PR.AC-3
     description: Remote access is managed.
     level: 3
@@ -662,12 +662,12 @@
 - model: conformity.requirement
   fields:
     code: PR.AC-4
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.AC-PR.AC-4
+    name: NISTDE-PR-PR.AC-PR.AC-4
     order: 4
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.AC
+    - NISTDE-PR-PR.AC
     title: PR.AC-4
     description: Access permissions and authorizations are managed, incorporating
       the principles of least privilege and separation of duties.
@@ -678,12 +678,12 @@
 - model: conformity.requirement
   fields:
     code: PR.AC-5
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.AC-PR.AC-5
+    name: NISTDE-PR-PR.AC-PR.AC-5
     order: 5
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.AC
+    - NISTDE-PR-PR.AC
     title: PR.AC-5
     description: Network integrity is protected (e.g., network segregation, network
       segmentation).
@@ -694,12 +694,12 @@
 - model: conformity.requirement
   fields:
     code: PR.AC-6
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.AC-PR.AC-6
+    name: NISTDE-PR-PR.AC-PR.AC-6
     order: 6
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.AC
+    - NISTDE-PR-PR.AC
     title: PR.AC-6
     description: Identities are proofed and bound to credentials and asserted in interactions.
     level: 3
@@ -709,12 +709,12 @@
 - model: conformity.requirement
   fields:
     code: PR.AC-7
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.AC-PR.AC-7
+    name: NISTDE-PR-PR.AC-PR.AC-7
     order: 7
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.AC
+    - NISTDE-PR-PR.AC
     title: PR.AC-7
     description: Users, devices, and other assets are authenticated (e.g., single-factor,
       multi-factor) commensurate with the risk of the transaction (e.g., individuals’
@@ -726,12 +726,12 @@
 - model: conformity.requirement
   fields:
     code: PR.AT
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.AT
+    name: NISTDE-PR-PR.AT
     order: 2
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR
+    - NISTDE-PR
     title: Awareness and Training
     description: ''
     level: 2
@@ -741,12 +741,12 @@
 - model: conformity.requirement
   fields:
     code: PR.AT-1
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.AT-PR.AT-1
+    name: NISTDE-PR-PR.AT-PR.AT-1
     order: 1
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.AT
+    - NISTDE-PR-PR.AT
     title: PR.AT-1
     description: All users are informed and trained.
     level: 3
@@ -756,12 +756,12 @@
 - model: conformity.requirement
   fields:
     code: PR.AT-2
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.AT-PR.AT-2
+    name: NISTDE-PR-PR.AT-PR.AT-2
     order: 2
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.AT
+    - NISTDE-PR-PR.AT
     title: PR.AT-2
     description: Privileged users understand their roles and responsibilities.
     level: 3
@@ -771,12 +771,12 @@
 - model: conformity.requirement
   fields:
     code: PR.AT-3
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.AT-PR.AT-3
+    name: NISTDE-PR-PR.AT-PR.AT-3
     order: 3
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.AT
+    - NISTDE-PR-PR.AT
     title: PR.AT-3
     description: Third-party stakeholders (e.g., suppliers, customers, partners) understand
       their roles and responsibilities.
@@ -787,12 +787,12 @@
 - model: conformity.requirement
   fields:
     code: PR.AT-4
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.AT-PR.AT-4
+    name: NISTDE-PR-PR.AT-PR.AT-4
     order: 4
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.AT
+    - NISTDE-PR-PR.AT
     title: PR.AT-4
     description: Senior executives understand their roles and responsibilities.
     level: 3
@@ -802,12 +802,12 @@
 - model: conformity.requirement
   fields:
     code: PR.AT-5
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.AT-PR.AT-5
+    name: NISTDE-PR-PR.AT-PR.AT-5
     order: 5
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.AT
+    - NISTDE-PR-PR.AT
     title: PR.AT-5
     description: Physical and cybersecurity personnel understand their roles and responsibilities.
     level: 3
@@ -817,12 +817,12 @@
 - model: conformity.requirement
   fields:
     code: PR.DS
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.DS
+    name: NISTDE-PR-PR.DS
     order: 3
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR
+    - NISTDE-PR
     title: Data Security
     description: ''
     level: 2
@@ -832,12 +832,12 @@
 - model: conformity.requirement
   fields:
     code: PR.DS-1
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.DS-PR.DS-1
+    name: NISTDE-PR-PR.DS-PR.DS-1
     order: 1
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.DS
+    - NISTDE-PR-PR.DS
     title: PR.DS-1
     description: Data-at-rest is protected.
     level: 3
@@ -847,12 +847,12 @@
 - model: conformity.requirement
   fields:
     code: PR.DS-2
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.DS-PR.DS-2
+    name: NISTDE-PR-PR.DS-PR.DS-2
     order: 2
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.DS
+    - NISTDE-PR-PR.DS
     title: PR.DS-2
     description: Data-in-transit is protected.
     level: 3
@@ -862,12 +862,12 @@
 - model: conformity.requirement
   fields:
     code: PR.DS-3
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.DS-PR.DS-3
+    name: NISTDE-PR-PR.DS-PR.DS-3
     order: 3
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.DS
+    - NISTDE-PR-PR.DS
     title: PR.DS-3
     description: Assets are formally managed throughout removal, transfers, and disposition.
     level: 3
@@ -877,12 +877,12 @@
 - model: conformity.requirement
   fields:
     code: PR.DS-4
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.DS-PR.DS-4
+    name: NISTDE-PR-PR.DS-PR.DS-4
     order: 4
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.DS
+    - NISTDE-PR-PR.DS
     title: PR.DS-4
     description: Adequate capacity to ensure availability is maintained.
     level: 3
@@ -892,12 +892,12 @@
 - model: conformity.requirement
   fields:
     code: PR.DS-5
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.DS-PR.DS-5
+    name: NISTDE-PR-PR.DS-PR.DS-5
     order: 5
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.DS
+    - NISTDE-PR-PR.DS
     title: PR.DS-5
     description: Protections against data leaks are implemented.
     level: 3
@@ -907,12 +907,12 @@
 - model: conformity.requirement
   fields:
     code: PR.DS-6
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.DS-PR.DS-6
+    name: NISTDE-PR-PR.DS-PR.DS-6
     order: 6
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.DS
+    - NISTDE-PR-PR.DS
     title: PR.DS-6
     description: Integrity checking mechanisms are used to verify software, firmware,
       and information integrity.
@@ -923,12 +923,12 @@
 - model: conformity.requirement
   fields:
     code: PR.DS-7
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.DS-PR.DS-7
+    name: NISTDE-PR-PR.DS-PR.DS-7
     order: 7
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.DS
+    - NISTDE-PR-PR.DS
     title: PR.DS-7
     description: The development and testing environment(s) are separate from the
       production environment.
@@ -939,12 +939,12 @@
 - model: conformity.requirement
   fields:
     code: PR.DS-8
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.DS-PR.DS-8
+    name: NISTDE-PR-PR.DS-PR.DS-8
     order: 8
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.DS
+    - NISTDE-PR-PR.DS
     title: PR.DS-8
     description: Integrity checking mechanisms are used to verify hardware integrity.
     level: 3
@@ -954,12 +954,12 @@
 - model: conformity.requirement
   fields:
     code: PR.IP
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.IP
+    name: NISTDE-PR-PR.IP
     order: 4
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR
+    - NISTDE-PR
     title: Information Protection Processes and Procedures
     description: ''
     level: 2
@@ -969,12 +969,12 @@
 - model: conformity.requirement
   fields:
     code: PR.IP-1
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.IP-PR.IP-1
+    name: NISTDE-PR-PR.IP-PR.IP-1
     order: 1
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.IP
+    - NISTDE-PR-PR.IP
     title: PR.IP-1
     description: A baseline configuration of information technology/industrial control
       systems is created and maintained incorporating security principles (e.g. concept
@@ -986,12 +986,12 @@
 - model: conformity.requirement
   fields:
     code: PR.IP-2
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.IP-PR.IP-2
+    name: NISTDE-PR-PR.IP-PR.IP-2
     order: 2
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.IP
+    - NISTDE-PR-PR.IP
     title: PR.IP-2
     description: A System Development Life Cycle to manage systems is implemented.
     level: 3
@@ -1001,12 +1001,12 @@
 - model: conformity.requirement
   fields:
     code: PR.IP-3
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.IP-PR.IP-3
+    name: NISTDE-PR-PR.IP-PR.IP-3
     order: 3
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.IP
+    - NISTDE-PR-PR.IP
     title: PR.IP-3
     description: Configuration change control processes are in place.
     level: 3
@@ -1016,12 +1016,12 @@
 - model: conformity.requirement
   fields:
     code: PR.IP-4
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.IP-PR.IP-4
+    name: NISTDE-PR-PR.IP-PR.IP-4
     order: 4
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.IP
+    - NISTDE-PR-PR.IP
     title: PR.IP-4
     description: Backups of information are conducted, maintained, and tested.
     level: 3
@@ -1031,12 +1031,12 @@
 - model: conformity.requirement
   fields:
     code: PR.IP-5
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.IP-PR.IP-5
+    name: NISTDE-PR-PR.IP-PR.IP-5
     order: 5
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.IP
+    - NISTDE-PR-PR.IP
     title: PR.IP-5
     description: Policy and regulations regarding the physical operating environment
       for organizational assets are met.
@@ -1047,12 +1047,12 @@
 - model: conformity.requirement
   fields:
     code: PR.IP-6
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.IP-PR.IP-6
+    name: NISTDE-PR-PR.IP-PR.IP-6
     order: 6
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.IP
+    - NISTDE-PR-PR.IP
     title: PR.IP-6
     description: Data is destroyed according to policy.
     level: 3
@@ -1062,12 +1062,12 @@
 - model: conformity.requirement
   fields:
     code: PR.IP-7
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.IP-PR.IP-7
+    name: NISTDE-PR-PR.IP-PR.IP-7
     order: 7
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.IP
+    - NISTDE-PR-PR.IP
     title: PR.IP-7
     description: Protection processes are improved.
     level: 3
@@ -1077,12 +1077,12 @@
 - model: conformity.requirement
   fields:
     code: PR.IP-8
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.IP-PR.IP-8
+    name: NISTDE-PR-PR.IP-PR.IP-8
     order: 8
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.IP
+    - NISTDE-PR-PR.IP
     title: PR.IP-8
     description: Effectiveness of protection technologies is shared.
     level: 3
@@ -1092,12 +1092,12 @@
 - model: conformity.requirement
   fields:
     code: PR.IP-9
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.IP-PR.IP-9
+    name: NISTDE-PR-PR.IP-PR.IP-9
     order: 9
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.IP
+    - NISTDE-PR-PR.IP
     title: PR.IP-9
     description: Response plans (Incident Response and Business Continuity) and recovery
       plans (Incident Recovery and Disaster Recovery) are in place and managed.
@@ -1108,12 +1108,12 @@
 - model: conformity.requirement
   fields:
     code: PR.IP-10
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.IP-PR.IP-10
+    name: NISTDE-PR-PR.IP-PR.IP-10
     order: 10
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.IP
+    - NISTDE-PR-PR.IP
     title: PR.IP-10
     description: Response and recovery plans are tested.
     level: 3
@@ -1123,12 +1123,12 @@
 - model: conformity.requirement
   fields:
     code: PR.IP-11
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.IP-PR.IP-11
+    name: NISTDE-PR-PR.IP-PR.IP-11
     order: 11
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.IP
+    - NISTDE-PR-PR.IP
     title: PR.IP-11
     description: Cybersecurity is included in human resources practices (e.g., deprovisioning,
       personnel screening).
@@ -1139,12 +1139,12 @@
 - model: conformity.requirement
   fields:
     code: PR.IP-12
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.IP-PR.IP-12
+    name: NISTDE-PR-PR.IP-PR.IP-12
     order: 12
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.IP
+    - NISTDE-PR-PR.IP
     title: PR.IP-12
     description: A vulnerability management plan is developed and implemented.
     level: 3
@@ -1154,12 +1154,12 @@
 - model: conformity.requirement
   fields:
     code: PR.MA
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.MA
+    name: NISTDE-PR-PR.MA
     order: 5
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR
+    - NISTDE-PR
     title: Maintenance
     description: ''
     level: 2
@@ -1169,12 +1169,12 @@
 - model: conformity.requirement
   fields:
     code: PR.MA-1
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.MA-PR.MA-1
+    name: NISTDE-PR-PR.MA-PR.MA-1
     order: 1
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.MA
+    - NISTDE-PR-PR.MA
     title: PR.MA-1
     description: Maintenance and repair of organizational assets are performed and
       logged, with approved and controlled tools.
@@ -1185,12 +1185,12 @@
 - model: conformity.requirement
   fields:
     code: PR.MA-2
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.MA-PR.MA-2
+    name: NISTDE-PR-PR.MA-PR.MA-2
     order: 2
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.MA
+    - NISTDE-PR-PR.MA
     title: PR.MA-2
     description: Remote maintenance of organizational assets is approved, logged,
       and performed in a manner that prevents unauthorized access.
@@ -1201,12 +1201,12 @@
 - model: conformity.requirement
   fields:
     code: PR.PT
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.PT
+    name: NISTDE-PR-PR.PT
     order: 6
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR
+    - NISTDE-PR
     title: Protective Technology
     description: ''
     level: 2
@@ -1216,12 +1216,12 @@
 - model: conformity.requirement
   fields:
     code: PR.PT-1
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.PT-PR.PT-1
+    name: NISTDE-PR-PR.PT-PR.PT-1
     order: 1
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.PT
+    - NISTDE-PR-PR.PT
     title: PR.PT-1
     description: Audit/log records are determined, documented, implemented, and reviewed
       in accordance with policy.
@@ -1232,12 +1232,12 @@
 - model: conformity.requirement
   fields:
     code: PR.PT-2
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.PT-PR.PT-2
+    name: NISTDE-PR-PR.PT-PR.PT-2
     order: 2
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.PT
+    - NISTDE-PR-PR.PT
     title: PR.PT-2
     description: Removable media is protected and its use restricted according to
       policy.
@@ -1248,12 +1248,12 @@
 - model: conformity.requirement
   fields:
     code: PR.PT-3
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.PT-PR.PT-3
+    name: NISTDE-PR-PR.PT-PR.PT-3
     order: 3
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.PT
+    - NISTDE-PR-PR.PT
     title: PR.PT-3
     description: The principle of least functionality is incorporated by configuring
       systems to provide only essential capabilities.
@@ -1264,12 +1264,12 @@
 - model: conformity.requirement
   fields:
     code: PR.PT-4
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.PT-PR.PT-4
+    name: NISTDE-PR-PR.PT-PR.PT-4
     order: 4
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.PT
+    - NISTDE-PR-PR.PT
     title: PR.PT-4
     description: Communications and control networks are protected.
     level: 3
@@ -1279,12 +1279,12 @@
 - model: conformity.requirement
   fields:
     code: PR.PT-5
-    name: CISO-nist-csf-1-1-51d0601c-PR-PR.PT-PR.PT-5
+    name: NISTDE-PR-PR.PT-PR.PT-5
     order: 5
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-PR-PR.PT
+    - NISTDE-PR-PR.PT
     title: PR.PT-5
     description: Mechanisms (e.g., failsafe, load balancing, hot swap) are implemented
       to achieve resilience requirements in normal and adverse situations.
@@ -1295,12 +1295,12 @@
 - model: conformity.requirement
   fields:
     code: DE
-    name: CISO-nist-csf-1-1-51d0601c-DE
+    name: NISTDE-DE
     order: 3
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c
+    - NISTDE
     title: Detect
     description: ''
     level: 1
@@ -1310,12 +1310,12 @@
 - model: conformity.requirement
   fields:
     code: DE.AE
-    name: CISO-nist-csf-1-1-51d0601c-DE-DE.AE
+    name: NISTDE-DE-DE.AE
     order: 1
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-DE
+    - NISTDE-DE
     title: Anomalies and Events
     description: ''
     level: 2
@@ -1325,12 +1325,12 @@
 - model: conformity.requirement
   fields:
     code: DE.AE-1
-    name: CISO-nist-csf-1-1-51d0601c-DE-DE.AE-DE.AE-1
+    name: NISTDE-DE-DE.AE-DE.AE-1
     order: 1
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-DE-DE.AE
+    - NISTDE-DE-DE.AE
     title: DE.AE-1
     description: A baseline of network operations and expected data flows for users
       and systems is established and managed.
@@ -1341,12 +1341,12 @@
 - model: conformity.requirement
   fields:
     code: DE.AE-2
-    name: CISO-nist-csf-1-1-51d0601c-DE-DE.AE-DE.AE-2
+    name: NISTDE-DE-DE.AE-DE.AE-2
     order: 2
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-DE-DE.AE
+    - NISTDE-DE-DE.AE
     title: DE.AE-2
     description: Detected events are analyzed to understand attack targets and methods.
     level: 3
@@ -1356,12 +1356,12 @@
 - model: conformity.requirement
   fields:
     code: DE.AE-3
-    name: CISO-nist-csf-1-1-51d0601c-DE-DE.AE-DE.AE-3
+    name: NISTDE-DE-DE.AE-DE.AE-3
     order: 3
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-DE-DE.AE
+    - NISTDE-DE-DE.AE
     title: DE.AE-3
     description: Event data are collected and correlated from multiple sources and
       sensors.
@@ -1372,12 +1372,12 @@
 - model: conformity.requirement
   fields:
     code: DE.AE-4
-    name: CISO-nist-csf-1-1-51d0601c-DE-DE.AE-DE.AE-4
+    name: NISTDE-DE-DE.AE-DE.AE-4
     order: 4
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-DE-DE.AE
+    - NISTDE-DE-DE.AE
     title: DE.AE-4
     description: Impact of events is determined.
     level: 3
@@ -1387,12 +1387,12 @@
 - model: conformity.requirement
   fields:
     code: DE.AE-5
-    name: CISO-nist-csf-1-1-51d0601c-DE-DE.AE-DE.AE-5
+    name: NISTDE-DE-DE.AE-DE.AE-5
     order: 5
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-DE-DE.AE
+    - NISTDE-DE-DE.AE
     title: DE.AE-5
     description: Incident alert thresholds are established.
     level: 3
@@ -1402,12 +1402,12 @@
 - model: conformity.requirement
   fields:
     code: DE.CM
-    name: CISO-nist-csf-1-1-51d0601c-DE-DE.CM
+    name: NISTDE-DE-DE.CM
     order: 2
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-DE
+    - NISTDE-DE
     title: Security Continuous Monitoring
     description: ''
     level: 2
@@ -1417,12 +1417,12 @@
 - model: conformity.requirement
   fields:
     code: DE.CM-1
-    name: CISO-nist-csf-1-1-51d0601c-DE-DE.CM-DE.CM-1
+    name: NISTDE-DE-DE.CM-DE.CM-1
     order: 1
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-DE-DE.CM
+    - NISTDE-DE-DE.CM
     title: DE.CM-1
     description: The network is monitored to detect potential cybersecurity events.
     level: 3
@@ -1432,12 +1432,12 @@
 - model: conformity.requirement
   fields:
     code: DE.CM-2
-    name: CISO-nist-csf-1-1-51d0601c-DE-DE.CM-DE.CM-2
+    name: NISTDE-DE-DE.CM-DE.CM-2
     order: 2
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-DE-DE.CM
+    - NISTDE-DE-DE.CM
     title: DE.CM-2
     description: The physical environment is monitored to detect potential cybersecurity
       events.
@@ -1448,12 +1448,12 @@
 - model: conformity.requirement
   fields:
     code: DE.CM-3
-    name: CISO-nist-csf-1-1-51d0601c-DE-DE.CM-DE.CM-3
+    name: NISTDE-DE-DE.CM-DE.CM-3
     order: 3
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-DE-DE.CM
+    - NISTDE-DE-DE.CM
     title: DE.CM-3
     description: Personnel activity is monitored to detect potential cybersecurity
       events.
@@ -1464,12 +1464,12 @@
 - model: conformity.requirement
   fields:
     code: DE.CM-4
-    name: CISO-nist-csf-1-1-51d0601c-DE-DE.CM-DE.CM-4
+    name: NISTDE-DE-DE.CM-DE.CM-4
     order: 4
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-DE-DE.CM
+    - NISTDE-DE-DE.CM
     title: DE.CM-4
     description: Malicious code is detected.
     level: 3
@@ -1479,12 +1479,12 @@
 - model: conformity.requirement
   fields:
     code: DE.CM-5
-    name: CISO-nist-csf-1-1-51d0601c-DE-DE.CM-DE.CM-5
+    name: NISTDE-DE-DE.CM-DE.CM-5
     order: 5
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-DE-DE.CM
+    - NISTDE-DE-DE.CM
     title: DE.CM-5
     description: Unauthorized mobile code is detected.
     level: 3
@@ -1494,12 +1494,12 @@
 - model: conformity.requirement
   fields:
     code: DE.CM-6
-    name: CISO-nist-csf-1-1-51d0601c-DE-DE.CM-DE.CM-6
+    name: NISTDE-DE-DE.CM-DE.CM-6
     order: 6
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-DE-DE.CM
+    - NISTDE-DE-DE.CM
     title: DE.CM-6
     description: External service provider activity is monitored to detect potential
       cybersecurity events.
@@ -1510,12 +1510,12 @@
 - model: conformity.requirement
   fields:
     code: DE.CM-7
-    name: CISO-nist-csf-1-1-51d0601c-DE-DE.CM-DE.CM-7
+    name: NISTDE-DE-DE.CM-DE.CM-7
     order: 7
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-DE-DE.CM
+    - NISTDE-DE-DE.CM
     title: DE.CM-7
     description: Monitoring for unauthorized personnel, connections, devices, and
       software is performed.
@@ -1526,12 +1526,12 @@
 - model: conformity.requirement
   fields:
     code: DE.CM-8
-    name: CISO-nist-csf-1-1-51d0601c-DE-DE.CM-DE.CM-8
+    name: NISTDE-DE-DE.CM-DE.CM-8
     order: 8
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-DE-DE.CM
+    - NISTDE-DE-DE.CM
     title: DE.CM-8
     description: Vulnerability scans are performed.
     level: 3
@@ -1541,12 +1541,12 @@
 - model: conformity.requirement
   fields:
     code: DE.DP
-    name: CISO-nist-csf-1-1-51d0601c-DE-DE.DP
+    name: NISTDE-DE-DE.DP
     order: 3
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-DE
+    - NISTDE-DE
     title: Detection Processes
     description: ''
     level: 2
@@ -1556,12 +1556,12 @@
 - model: conformity.requirement
   fields:
     code: DE.DP-1
-    name: CISO-nist-csf-1-1-51d0601c-DE-DE.DP-DE.DP-1
+    name: NISTDE-DE-DE.DP-DE.DP-1
     order: 1
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-DE-DE.DP
+    - NISTDE-DE-DE.DP
     title: DE.DP-1
     description: Roles and responsibilities for detection are well defined to ensure
       accountability.
@@ -1572,12 +1572,12 @@
 - model: conformity.requirement
   fields:
     code: DE.DP-2
-    name: CISO-nist-csf-1-1-51d0601c-DE-DE.DP-DE.DP-2
+    name: NISTDE-DE-DE.DP-DE.DP-2
     order: 2
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-DE-DE.DP
+    - NISTDE-DE-DE.DP
     title: DE.DP-2
     description: Detection activities comply with all applicable requirements.
     level: 3
@@ -1587,12 +1587,12 @@
 - model: conformity.requirement
   fields:
     code: DE.DP-3
-    name: CISO-nist-csf-1-1-51d0601c-DE-DE.DP-DE.DP-3
+    name: NISTDE-DE-DE.DP-DE.DP-3
     order: 3
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-DE-DE.DP
+    - NISTDE-DE-DE.DP
     title: DE.DP-3
     description: Detection processes are tested.
     level: 3
@@ -1602,12 +1602,12 @@
 - model: conformity.requirement
   fields:
     code: DE.DP-4
-    name: CISO-nist-csf-1-1-51d0601c-DE-DE.DP-DE.DP-4
+    name: NISTDE-DE-DE.DP-DE.DP-4
     order: 4
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-DE-DE.DP
+    - NISTDE-DE-DE.DP
     title: DE.DP-4
     description: Event detection information is communicated.
     level: 3
@@ -1617,12 +1617,12 @@
 - model: conformity.requirement
   fields:
     code: DE.DP-5
-    name: CISO-nist-csf-1-1-51d0601c-DE-DE.DP-DE.DP-5
+    name: NISTDE-DE-DE.DP-DE.DP-5
     order: 5
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-DE-DE.DP
+    - NISTDE-DE-DE.DP
     title: DE.DP-5
     description: Detection processes are continuously improved.
     level: 3
@@ -1632,12 +1632,12 @@
 - model: conformity.requirement
   fields:
     code: RS
-    name: CISO-nist-csf-1-1-51d0601c-RS
+    name: NISTDE-RS
     order: 4
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c
+    - NISTDE
     title: Respond
     description: ''
     level: 1
@@ -1647,12 +1647,12 @@
 - model: conformity.requirement
   fields:
     code: RS.RP
-    name: CISO-nist-csf-1-1-51d0601c-RS-RS.RP
+    name: NISTDE-RS-RS.RP
     order: 1
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-RS
+    - NISTDE-RS
     title: Response Planning
     description: ''
     level: 2
@@ -1662,12 +1662,12 @@
 - model: conformity.requirement
   fields:
     code: RS.RP-1
-    name: CISO-nist-csf-1-1-51d0601c-RS-RS.RP-RS.RP-1
+    name: NISTDE-RS-RS.RP-RS.RP-1
     order: 1
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-RS-RS.RP
+    - NISTDE-RS-RS.RP
     title: RS.RP-1
     description: Response plan is executed during or after an incident.
     level: 3
@@ -1677,12 +1677,12 @@
 - model: conformity.requirement
   fields:
     code: RS.CO
-    name: CISO-nist-csf-1-1-51d0601c-RS-RS.CO
+    name: NISTDE-RS-RS.CO
     order: 2
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-RS
+    - NISTDE-RS
     title: Communications
     description: ''
     level: 2
@@ -1692,12 +1692,12 @@
 - model: conformity.requirement
   fields:
     code: RS.CO-1
-    name: CISO-nist-csf-1-1-51d0601c-RS-RS.CO-RS.CO-1
+    name: NISTDE-RS-RS.CO-RS.CO-1
     order: 1
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-RS-RS.CO
+    - NISTDE-RS-RS.CO
     title: RS.CO-1
     description: Personnel know their roles and order of operations when a response
       is needed.
@@ -1708,12 +1708,12 @@
 - model: conformity.requirement
   fields:
     code: RS.CO-2
-    name: CISO-nist-csf-1-1-51d0601c-RS-RS.CO-RS.CO-2
+    name: NISTDE-RS-RS.CO-RS.CO-2
     order: 2
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-RS-RS.CO
+    - NISTDE-RS-RS.CO
     title: RS.CO-2
     description: Incidents are reported consistent with established criteria.
     level: 3
@@ -1723,12 +1723,12 @@
 - model: conformity.requirement
   fields:
     code: RS.CO-3
-    name: CISO-nist-csf-1-1-51d0601c-RS-RS.CO-RS.CO-3
+    name: NISTDE-RS-RS.CO-RS.CO-3
     order: 3
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-RS-RS.CO
+    - NISTDE-RS-RS.CO
     title: RS.CO-3
     description: Information is shared consistent with response plans.
     level: 3
@@ -1738,12 +1738,12 @@
 - model: conformity.requirement
   fields:
     code: RS.CO-4
-    name: CISO-nist-csf-1-1-51d0601c-RS-RS.CO-RS.CO-4
+    name: NISTDE-RS-RS.CO-RS.CO-4
     order: 4
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-RS-RS.CO
+    - NISTDE-RS-RS.CO
     title: RS.CO-4
     description: Coordination with stakeholders occurs consistent with response plans.
     level: 3
@@ -1753,12 +1753,12 @@
 - model: conformity.requirement
   fields:
     code: RS.CO-5
-    name: CISO-nist-csf-1-1-51d0601c-RS-RS.CO-RS.CO-5
+    name: NISTDE-RS-RS.CO-RS.CO-5
     order: 5
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-RS-RS.CO
+    - NISTDE-RS-RS.CO
     title: RS.CO-5
     description: Voluntary information sharing occurs with external stakeholders to
       achieve broader cybersecurity situational awareness.
@@ -1769,12 +1769,12 @@
 - model: conformity.requirement
   fields:
     code: RS.AN
-    name: CISO-nist-csf-1-1-51d0601c-RS-RS.AN
+    name: NISTDE-RS-RS.AN
     order: 3
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-RS
+    - NISTDE-RS
     title: Analysis
     description: ''
     level: 2
@@ -1784,12 +1784,12 @@
 - model: conformity.requirement
   fields:
     code: RS.AN-1
-    name: CISO-nist-csf-1-1-51d0601c-RS-RS.AN-RS.AN-1
+    name: NISTDE-RS-RS.AN-RS.AN-1
     order: 1
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-RS-RS.AN
+    - NISTDE-RS-RS.AN
     title: RS.AN-1
     description: Notifications from detection systems are investigated.
     level: 3
@@ -1799,12 +1799,12 @@
 - model: conformity.requirement
   fields:
     code: RS.AN-2
-    name: CISO-nist-csf-1-1-51d0601c-RS-RS.AN-RS.AN-2
+    name: NISTDE-RS-RS.AN-RS.AN-2
     order: 2
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-RS-RS.AN
+    - NISTDE-RS-RS.AN
     title: RS.AN-2
     description: The impact of the incident is understood.
     level: 3
@@ -1814,12 +1814,12 @@
 - model: conformity.requirement
   fields:
     code: RS.AN-3
-    name: CISO-nist-csf-1-1-51d0601c-RS-RS.AN-RS.AN-3
+    name: NISTDE-RS-RS.AN-RS.AN-3
     order: 3
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-RS-RS.AN
+    - NISTDE-RS-RS.AN
     title: RS.AN-3
     description: Forensics are performed.
     level: 3
@@ -1829,12 +1829,12 @@
 - model: conformity.requirement
   fields:
     code: RS.AN-4
-    name: CISO-nist-csf-1-1-51d0601c-RS-RS.AN-RS.AN-4
+    name: NISTDE-RS-RS.AN-RS.AN-4
     order: 4
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-RS-RS.AN
+    - NISTDE-RS-RS.AN
     title: RS.AN-4
     description: Incidents are categorized consistent with response plans.
     level: 3
@@ -1844,12 +1844,12 @@
 - model: conformity.requirement
   fields:
     code: RS.AN-5
-    name: CISO-nist-csf-1-1-51d0601c-RS-RS.AN-RS.AN-5
+    name: NISTDE-RS-RS.AN-RS.AN-5
     order: 5
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-RS-RS.AN
+    - NISTDE-RS-RS.AN
     title: RS.AN-5
     description: Processes are established to receive, analyze and respond to vulnerabilities
       disclosed to the organization from internal and external sources (e.g. internal
@@ -1861,12 +1861,12 @@
 - model: conformity.requirement
   fields:
     code: RS.MI
-    name: CISO-nist-csf-1-1-51d0601c-RS-RS.MI
+    name: NISTDE-RS-RS.MI
     order: 4
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-RS
+    - NISTDE-RS
     title: Mitigation
     description: ''
     level: 2
@@ -1876,12 +1876,12 @@
 - model: conformity.requirement
   fields:
     code: RS.MI-1
-    name: CISO-nist-csf-1-1-51d0601c-RS-RS.MI-RS.MI-1
+    name: NISTDE-RS-RS.MI-RS.MI-1
     order: 1
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-RS-RS.MI
+    - NISTDE-RS-RS.MI
     title: RS.MI-1
     description: Incidents are contained.
     level: 3
@@ -1891,12 +1891,12 @@
 - model: conformity.requirement
   fields:
     code: RS.MI-2
-    name: CISO-nist-csf-1-1-51d0601c-RS-RS.MI-RS.MI-2
+    name: NISTDE-RS-RS.MI-RS.MI-2
     order: 2
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-RS-RS.MI
+    - NISTDE-RS-RS.MI
     title: RS.MI-2
     description: Incidents are mitigated.
     level: 3
@@ -1906,12 +1906,12 @@
 - model: conformity.requirement
   fields:
     code: RS.MI-3
-    name: CISO-nist-csf-1-1-51d0601c-RS-RS.MI-RS.MI-3
+    name: NISTDE-RS-RS.MI-RS.MI-3
     order: 3
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-RS-RS.MI
+    - NISTDE-RS-RS.MI
     title: RS.MI-3
     description: Newly identified vulnerabilities are mitigated or documented as accepted
       risks.
@@ -1922,12 +1922,12 @@
 - model: conformity.requirement
   fields:
     code: RS.IM
-    name: CISO-nist-csf-1-1-51d0601c-RS-RS.IM
+    name: NISTDE-RS-RS.IM
     order: 5
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-RS
+    - NISTDE-RS
     title: Improvements
     description: ''
     level: 2
@@ -1937,12 +1937,12 @@
 - model: conformity.requirement
   fields:
     code: RS.IM-1
-    name: CISO-nist-csf-1-1-51d0601c-RS-RS.IM-RS.IM-1
+    name: NISTDE-RS-RS.IM-RS.IM-1
     order: 1
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-RS-RS.IM
+    - NISTDE-RS-RS.IM
     title: RS.IM-1
     description: Response plans incorporate lessons learned.
     level: 3
@@ -1952,12 +1952,12 @@
 - model: conformity.requirement
   fields:
     code: RS.IM-2
-    name: CISO-nist-csf-1-1-51d0601c-RS-RS.IM-RS.IM-2
+    name: NISTDE-RS-RS.IM-RS.IM-2
     order: 2
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-RS-RS.IM
+    - NISTDE-RS-RS.IM
     title: RS.IM-2
     description: Response strategies are updated.
     level: 3
@@ -1967,12 +1967,12 @@
 - model: conformity.requirement
   fields:
     code: RC
-    name: CISO-nist-csf-1-1-51d0601c-RC
+    name: NISTDE-RC
     order: 5
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c
+    - NISTDE
     title: Recover
     description: ''
     level: 1
@@ -1982,12 +1982,12 @@
 - model: conformity.requirement
   fields:
     code: RC.RP
-    name: CISO-nist-csf-1-1-51d0601c-RC-RC.RP
+    name: NISTDE-RC-RC.RP
     order: 1
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-RC
+    - NISTDE-RC
     title: Recovery Planning
     description: ''
     level: 2
@@ -1997,12 +1997,12 @@
 - model: conformity.requirement
   fields:
     code: RC.RP-1
-    name: CISO-nist-csf-1-1-51d0601c-RC-RC.RP-RC.RP-1
+    name: NISTDE-RC-RC.RP-RC.RP-1
     order: 1
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-RC-RC.RP
+    - NISTDE-RC-RC.RP
     title: RC.RP-1
     description: Recovery plan is executed during or after a cybersecurity incident.
     level: 3
@@ -2012,12 +2012,12 @@
 - model: conformity.requirement
   fields:
     code: RC.IM
-    name: CISO-nist-csf-1-1-51d0601c-RC-RC.IM
+    name: NISTDE-RC-RC.IM
     order: 2
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-RC
+    - NISTDE-RC
     title: Improvements
     description: ''
     level: 2
@@ -2027,12 +2027,12 @@
 - model: conformity.requirement
   fields:
     code: RC.IM-1
-    name: CISO-nist-csf-1-1-51d0601c-RC-RC.IM-RC.IM-1
+    name: NISTDE-RC-RC.IM-RC.IM-1
     order: 1
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-RC-RC.IM
+    - NISTDE-RC-RC.IM
     title: RC.IM-1
     description: Recovery plans incorporate lessons learned.
     level: 3
@@ -2042,12 +2042,12 @@
 - model: conformity.requirement
   fields:
     code: RC.IM-2
-    name: CISO-nist-csf-1-1-51d0601c-RC-RC.IM-RC.IM-2
+    name: NISTDE-RC-RC.IM-RC.IM-2
     order: 2
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-RC-RC.IM
+    - NISTDE-RC-RC.IM
     title: RC.IM-2
     description: Recovery strategies are updated.
     level: 3
@@ -2057,12 +2057,12 @@
 - model: conformity.requirement
   fields:
     code: RC.CO
-    name: CISO-nist-csf-1-1-51d0601c-RC-RC.CO
+    name: NISTDE-RC-RC.CO
     order: 3
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-RC
+    - NISTDE-RC
     title: Communications
     description: ''
     level: 2
@@ -2072,12 +2072,12 @@
 - model: conformity.requirement
   fields:
     code: RC.CO-1
-    name: CISO-nist-csf-1-1-51d0601c-RC-RC.CO-RC.CO-1
+    name: NISTDE-RC-RC.CO-RC.CO-1
     order: 1
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-RC-RC.CO
+    - NISTDE-RC-RC.CO
     title: RC.CO-1
     description: Public relations are managed.
     level: 3
@@ -2087,12 +2087,12 @@
 - model: conformity.requirement
   fields:
     code: RC.CO-2
-    name: CISO-nist-csf-1-1-51d0601c-RC-RC.CO-RC.CO-2
+    name: NISTDE-RC-RC.CO-RC.CO-2
     order: 2
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-RC-RC.CO
+    - NISTDE-RC-RC.CO
     title: RC.CO-2
     description: Reputation is repaired after an incident.
     level: 3
@@ -2102,12 +2102,12 @@
 - model: conformity.requirement
   fields:
     code: RC.CO-3
-    name: CISO-nist-csf-1-1-51d0601c-RC-RC.CO-RC.CO-3
+    name: NISTDE-RC-RC.CO-RC.CO-3
     order: 3
     framework:
     - NIST CSF v1.1
     parent:
-    - CISO-nist-csf-1-1-51d0601c-RC-RC.CO
+    - NISTDE-RC-RC.CO
     title: RC.CO-3
     description: Recovery activities are communicated to internal and external stakeholders
       as well as executive and management teams.
