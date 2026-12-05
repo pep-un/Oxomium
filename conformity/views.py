@@ -125,7 +125,9 @@ class HomeView(LoginRequiredMixin, TemplateView):
         limit = constance_config.HOME_ITEMS_LIMIT
         lists = {
             'organization_list': Organization.objects.order_by('name', 'pk'),
-            'framework_list': Framework.objects.order_by('name', 'pk'),
+            'framework_list': Framework.objects.annotate(
+                organization_count=Count('organization', distinct=True)
+            ).order_by('-organization_count', 'name', 'pk'),
             'conformity_list': Conformity.objects.with_related().roots(),
             'audit_list': Audit.objects.order_by('-report_date', '-start_date', 'pk'),
             'action_list': Action.objects.order_by('status', '-update_date', 'pk'),

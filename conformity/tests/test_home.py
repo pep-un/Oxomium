@@ -46,3 +46,22 @@ class HomeItemsLimitTests(TestCase):
             with self.subTest(key=key):
                 self.assertEqual(response.context[f"{key}_total"], 2)
                 self.assertContains(response, f">{2} {label}</a>")
+
+    @override_config(HOME_ITEMS_LIMIT=3)
+    def test_frameworks_are_ordered_by_assigned_organizations(self):
+        user = get_user_model().objects.create_user(username="framework-dashboard-user")
+        self.client.force_login(user)
+
+        first = Framework.objects.create(name="Z most used", publish_by="Test")
+        second = Framework.objects.create(name="B used", publish_by="Test")
+        third = Framework.objects.create(name="C used", publish_by="Test")
+        Framework.objects.create(name="A unused", publish_by="Test")
+        org1 = Organization.objects.create(name="First organization")
+        org2 = Organization.objects.create(name="Second organization")
+        org1.applicable_frameworks.add(first, second, third)
+        org2.applicable_frameworks.add(first)
+
+        response = self.client.get(reverse("conformity:home"))
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(list(response.context["framework_list"]), [first, second, third])
+        self.assertEqual(response.context["framework_list_total"], 4)
