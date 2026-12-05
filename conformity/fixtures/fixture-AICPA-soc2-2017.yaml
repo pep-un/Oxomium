@@ -1,0 +1,6386 @@
+# Generated from CISO Assistant library file: soc2-2017.yaml
+# Library URN: urn:intuitem:risk:library:soc2-2017
+# Source copyright: © 2023 Association of International Certified Professional Accountants®
+- model: conformity.framework
+  fields:
+    name: SOC2-2017 Trust Services Criteria
+    version: 2017
+    publish_by: AICPA
+    type: TECH
+    language: en
+- model: conformity.requirement
+  fields:
+    code: SOC2
+    name: SOC2
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent: null
+    title: SOC2-2017 Trust Services Criteria
+    description: a+B13
+    level: 0
+    lft: 1
+    rght: 744
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CE
+    name: SOC2-CE
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2
+    title: Control Environment
+    description: ''
+    level: 1
+    lft: 2
+    rght: 65
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC1.1
+    name: SOC2-CE-CC1.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CE
+    title: COSO Principle 1
+    description: The entity demonstrates a commitment to integrity and ethical values.
+    level: 2
+    lft: 3
+    rght: 14
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC1.1.1
+    name: SOC2-CE-CC1.1-CC1.1.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CE-CC1.1
+    title: CC1.1.1
+    description: Sets the Tone at the Top — The board of directors and management,
+      at all levels, demonstrate through their directives, actions, and behavior the
+      importance of integrity and ethical values to support the functioning of the
+      system of internal control.
+    level: 3
+    lft: 4
+    rght: 5
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC1.1.2
+    name: SOC2-CE-CC1.1-CC1.1.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CE-CC1.1
+    title: CC1.1.2
+    description: Establishes Standards of Conduct — The expectations of the board
+      of directors and senior management concerning integrity and ethical values are
+      defined in the entity’s standards of conduct and understood at all levels of
+      the entity and by outsourced service providers and business partners.
+    level: 3
+    lft: 6
+    rght: 7
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC1.1.3
+    name: SOC2-CE-CC1.1-CC1.1.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CE-CC1.1
+    title: CC1.1.3
+    description: Evaluates Adherence to Standards of Conduct — Processes are in place
+      to evaluate the performance of individuals and teams against the entity’s expected
+      standards of conduct.
+    level: 3
+    lft: 8
+    rght: 9
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC1.1.4
+    name: SOC2-CE-CC1.1-CC1.1.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CE-CC1.1
+    title: CC1.1.4
+    description: Addresses Deviations in a Timely Manner — Deviations from the entity’s
+      expected standards of conduct are identified and remedied in a timely and consistent
+      manner.
+    level: 3
+    lft: 10
+    rght: 11
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC1.1.5
+    name: SOC2-CE-CC1.1-CC1.1.5
+    order: 5
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CE-CC1.1
+    title: CC1.1.5
+    description: Considers Contractors and Vendor Employees in Demonstrating Its Commitment
+      — Management and the board of directors consider the use of contractors and
+      vendor employees in its processes for establishing standards of conduct, evaluating
+      adherence to those standards, and addressing deviations in a timely manner.
+    level: 3
+    lft: 12
+    rght: 13
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC1.2
+    name: SOC2-CE-CC1.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CE
+    title: COSO Principle 2
+    description: The board of directors demonstrates independence from management
+      and exercises oversight of the development and performance of internal control.
+    level: 2
+    lft: 15
+    rght: 24
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC1.2.1
+    name: SOC2-CE-CC1.2-CC1.2.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CE-CC1.2
+    title: CC1.2.1
+    description: Establishes Oversight Responsibilities — The board of directors identifies
+      and accepts its oversight responsibilities in relation to established requirements
+      and expectations.
+    level: 3
+    lft: 16
+    rght: 17
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC1.2.2
+    name: SOC2-CE-CC1.2-CC1.2.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CE-CC1.2
+    title: CC1.2.2
+    description: Applies Relevant Expertise — The board of directors defines, maintains,
+      and periodically evaluates the skills and expertise needed among its members
+      to enable them to ask probing questions of senior management and take commensurate
+      action.
+    level: 3
+    lft: 18
+    rght: 19
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC1.2.3
+    name: SOC2-CE-CC1.2-CC1.2.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CE-CC1.2
+    title: CC1.2.3
+    description: Operates Independently — The board of directors has sufficient members
+      who are independent from management and objective in evaluations and decision
+      making.
+    level: 3
+    lft: 20
+    rght: 21
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC1.2.4
+    name: SOC2-CE-CC1.2-CC1.2.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CE-CC1.2
+    title: CC1.2.4
+    description: Supplements Board Expertise — The board of directors supplements
+      its expertise relevant to security, availability, processing integrity, confidentiality,
+      and privacy, as needed, through the use of a subcommittee or consultants.
+    level: 3
+    lft: 22
+    rght: 23
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC1.3
+    name: SOC2-CE-CC1.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CE
+    title: COSO Principle 3
+    description: Management establishes, with board oversight, structures, reporting
+      lines, and appropriate authorities and responsibilities in the pursuit of objectives.
+    level: 2
+    lft: 25
+    rght: 36
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC1.3.1
+    name: SOC2-CE-CC1.3-CC1.3.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CE-CC1.3
+    title: CC1.3.1
+    description: Considers All Structures of the Entity — Management and the board
+      of directors consider the multiple structures used (including operating units,
+      legal entities, geographic distribution, and outsourced service providers) to
+      support the achievement of objectives.
+    level: 3
+    lft: 26
+    rght: 27
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC1.3.2
+    name: SOC2-CE-CC1.3-CC1.3.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CE-CC1.3
+    title: CC1.3.2
+    description: Establishes Reporting Lines — Management designs and evaluates lines
+      of reporting for each entity structure to enable execution of authorities and
+      responsibilities and flow of information to manage the activities of the entity.
+    level: 3
+    lft: 28
+    rght: 29
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC1.3.3
+    name: SOC2-CE-CC1.3-CC1.3.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CE-CC1.3
+    title: CC1.3.3
+    description: Defines, Assigns, and Limits Authorities and Responsibilities — Management
+      and the board of directors delegate authority, define responsibilities, and
+      use appropriate processes and technology to assign responsibility and segregate
+      duties as necessary at the various levels of the organization.
+    level: 3
+    lft: 30
+    rght: 31
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC1.3.4
+    name: SOC2-CE-CC1.3-CC1.3.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CE-CC1.3
+    title: CC1.3.4
+    description: Addresses Specific Requirements When Defining Authorities and Responsibilities
+      — Management and the board of directors consider requirements relevant to security,
+      availability, processing integrity, confidentiality, and privacy when defining
+      authorities and responsibilities.
+    level: 3
+    lft: 32
+    rght: 33
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC1.3.5
+    name: SOC2-CE-CC1.3-CC1.3.5
+    order: 5
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CE-CC1.3
+    title: CC1.3.5
+    description: Considers Interactions With External Parties When Establishing Structures,
+      Reporting Lines, Authorities, and Responsibilities — Management and the board
+      of directors consider the need for the entity to interact with and monitor the
+      activities of external parties when establishing structures, reporting lines,
+      authorities, and responsibilities.
+    level: 3
+    lft: 34
+    rght: 35
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC1.4
+    name: SOC2-CE-CC1.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CE
+    title: COSO Principle 4
+    description: The entity demonstrates a commitment to attract, develop, and retain
+      competent individuals in alignment with objectives.
+    level: 2
+    lft: 37
+    rght: 52
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC1.4.1
+    name: SOC2-CE-CC1.4-CC1.4.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CE-CC1.4
+    title: CC1.4.1
+    description: Establishes Policies and Practices — Policies and practices reflect
+      expectations of competence necessary to support the achievement of objectives.
+    level: 3
+    lft: 38
+    rght: 39
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC1.4.2
+    name: SOC2-CE-CC1.4-CC1.4.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CE-CC1.4
+    title: CC1.4.2
+    description: Evaluates Competence and Addresses Shortcomings — The board of directors
+      and management evaluate competence across the entity and in outsourced service
+      providers in relation to established policies and practices and act as necessary
+      to address shortcomings.
+    level: 3
+    lft: 40
+    rght: 41
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC1.4.3
+    name: SOC2-CE-CC1.4-CC1.4.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CE-CC1.4
+    title: CC1.4.3
+    description: Attracts, Develops, and Retains Individuals — The entity provides
+      the mentoring and training needed to attract, develop, and retain sufficient
+      and competent personnel and outsourced service providers to support the achievement
+      of objectives.
+    level: 3
+    lft: 42
+    rght: 43
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC1.4.4
+    name: SOC2-CE-CC1.4-CC1.4.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CE-CC1.4
+    title: CC1.4.4
+    description: Plans and Prepares for Succession — Senior management and the board
+      of directors develop contingency plans for assignments of responsibility important
+      for internal control.
+    level: 3
+    lft: 44
+    rght: 45
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC1.4.5
+    name: SOC2-CE-CC1.4-CC1.4.5
+    order: 5
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CE-CC1.4
+    title: CC1.4.5
+    description: Considers the Background of Individuals — The entity considers the
+      background of potential and existing personnel, contractors, and vendor employees
+      when determining whether to employ and retain the individuals.
+    level: 3
+    lft: 46
+    rght: 47
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC1.4.6
+    name: SOC2-CE-CC1.4-CC1.4.6
+    order: 6
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CE-CC1.4
+    title: CC1.4.6
+    description: Considers the Technical Competency of Individuals — The entity considers
+      the technical competency of potential and existing personnel, contractors, and
+      vendor employees when determining whether to employ and retain the individuals.
+    level: 3
+    lft: 48
+    rght: 49
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC1.4.7
+    name: SOC2-CE-CC1.4-CC1.4.7
+    order: 7
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CE-CC1.4
+    title: CC1.4.7
+    description: Provides Training to Maintain Technical Competencies — The entity
+      provides training programs, including continuing education and training, to
+      ensure skill sets and technical competency of existing personnel, contractors,
+      and vendor employees are developed and maintained.
+    level: 3
+    lft: 50
+    rght: 51
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC1.5
+    name: SOC2-CE-CC1.5
+    order: 5
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CE
+    title: COSO Principle 5
+    description: The entity holds individuals accountable for their internal control
+      responsibilities in the pursuit of objectives.
+    level: 2
+    lft: 53
+    rght: 64
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC1.5.1
+    name: SOC2-CE-CC1.5-CC1.5.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CE-CC1.5
+    title: CC1.5.1
+    description: Enforces Accountability Through Structures, Authorities, and Responsibilities
+      — Management and the board of directors establish the mechanisms to communicate
+      and hold individuals accountable for performance of internal control responsibilities
+      across the entity and implement corrective action as necessary.
+    level: 3
+    lft: 54
+    rght: 55
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC1.5.2
+    name: SOC2-CE-CC1.5-CC1.5.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CE-CC1.5
+    title: CC1.5.2
+    description: Establishes Performance Measures, Incentives, and Rewards — Management
+      and the board of directors establish performance measures, incentives, and other
+      rewards appropriate for responsibilities at all levels of the entity, reflecting
+      appropriate dimensions of performance and expected standards of conduct, and
+      considering the achievement of both short-term and longer-term objectives.
+    level: 3
+    lft: 56
+    rght: 57
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC1.5.3
+    name: SOC2-CE-CC1.5-CC1.5.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CE-CC1.5
+    title: CC1.5.3
+    description: Evaluates Performance Measures, Incentives, and Rewards for Ongoing
+      Relevance — Management and the board of directors align incentives and rewards
+      with the fulfillment of internal control responsibilities in the achievement
+      of objectives.
+    level: 3
+    lft: 58
+    rght: 59
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC1.5.4
+    name: SOC2-CE-CC1.5-CC1.5.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CE-CC1.5
+    title: CC1.5.4
+    description: Considers Excessive Pressures — Management and the board of directors
+      evaluate and adjust pressures associated with the achievement of objectives
+      as they assign responsibilities, develop performance measures, and evaluate
+      performance.
+    level: 3
+    lft: 60
+    rght: 61
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC1.5.5
+    name: SOC2-CE-CC1.5-CC1.5.5
+    order: 5
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CE-CC1.5
+    title: CC1.5.5
+    description: Evaluates Performance and Rewards or Disciplines Individuals — Management
+      and the board of directors evaluate performance of internal control responsibilities,
+      including adherence to standards of conduct and expected levels of competence,
+      and provide rewards or exercise disciplinary action, as appropriate.
+    level: 3
+    lft: 62
+    rght: 63
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC2
+    name: SOC2-CC2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2
+    title: Communication and Information
+    description: ''
+    level: 1
+    lft: 66
+    rght: 125
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC2.1
+    name: SOC2-CC2-CC2.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC2
+    title: COSO Principle 13
+    description: The entity obtains or generates and uses relevant, quality information
+      to support the functioning of internal control.
+    level: 2
+    lft: 67
+    rght: 76
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC2.1.1
+    name: SOC2-CC2-CC2.1-CC2.1.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC2-CC2.1
+    title: CC2.1.1
+    description: Identifies Information Requirements — A process is in place to identify
+      the information required and expected to support the functioning of the other
+      components of internal control and the achievement of the entity’s objectives.
+    level: 3
+    lft: 68
+    rght: 69
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC2.1.2
+    name: SOC2-CC2-CC2.1-CC2.1.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC2-CC2.1
+    title: CC2.1.2
+    description: Captures Internal and External Sources of Data — Information systems
+      capture internal and external sources of data.
+    level: 3
+    lft: 70
+    rght: 71
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC2.1.3
+    name: SOC2-CC2-CC2.1-CC2.1.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC2-CC2.1
+    title: CC2.1.3
+    description: Processes Relevant Data Into Information — Information systems process
+      and transform relevant data into information.
+    level: 3
+    lft: 72
+    rght: 73
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC2.1.4
+    name: SOC2-CC2-CC2.1-CC2.1.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC2-CC2.1
+    title: CC2.1.4
+    description: Maintains Quality Throughout Processing — Information systems produce
+      information that is timely, current, accurate, complete, accessible, protected,
+      verifiable, and retained. Information is reviewed to assess its relevance in
+      supporting the internal control components.
+    level: 3
+    lft: 74
+    rght: 75
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC2.2
+    name: SOC2-CC2-CC2.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC2
+    title: COSO Principle 14
+    description: The entity internally communicates information, including objectives
+      and responsibilities for internal control, necessary to support the functioning
+      of internal control.
+    level: 2
+    lft: 77
+    rght: 100
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC2.2.1
+    name: SOC2-CC2-CC2.2-CC2.2.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC2-CC2.2
+    title: CC2.2.1
+    description: Communicates Internal Control Information — A process is in place
+      to communicate required information to enable all personnel to understand and
+      carry out their internal control responsibilities.
+    level: 3
+    lft: 78
+    rght: 79
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC2.2.2
+    name: SOC2-CC2-CC2.2-CC2.2.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC2-CC2.2
+    title: CC2.2.2
+    description: Communicates With the Board of Directors — Communication exists between
+      management and the board of directors so that both have information needed to
+      fulfill their roles with respect to the entity’s objectives.
+    level: 3
+    lft: 80
+    rght: 81
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC2.2.3
+    name: SOC2-CC2-CC2.2-CC2.2.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC2-CC2.2
+    title: CC2.2.3
+    description: Provides Separate Communication Lines — Separate communication channels,
+      such as whistle-blower hotlines, are in place and serve as fail-safe mechanisms
+      to enable anonymous or confidential communication when normal channels are inoperative
+      or ineffective.
+    level: 3
+    lft: 82
+    rght: 83
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC2.2.4
+    name: SOC2-CC2-CC2.2-CC2.2.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC2-CC2.2
+    title: CC2.2.4
+    description: Selects Relevant Method of Communication — The method of communication
+      considers the timing, audience, and nature of the information.
+    level: 3
+    lft: 84
+    rght: 85
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC2.2.5
+    name: SOC2-CC2-CC2.2-CC2.2.5
+    order: 5
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC2-CC2.2
+    title: CC2.2.5
+    description: Communicates Responsibilities — Entity personnel with responsibility
+      for designing, developing, implementing, operating, maintaining, or monitoring
+      system controls receive communications about their responsibilities, including
+      changes in their responsibilities, and have the information necessary to carry
+      out those responsibilities.
+    level: 3
+    lft: 86
+    rght: 87
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC2.2.6
+    name: SOC2-CC2-CC2.2-CC2.2.6
+    order: 6
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC2-CC2.2
+    title: CC2.2.6
+    description: Communicates Information on Reporting Failures, Incidents, Concerns,
+      and Other Matters — Entity personnel are provided with information on how to
+      report systems failures, incidents, concerns, and other complaints to personnel.
+    level: 3
+    lft: 88
+    rght: 89
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC2.2.7
+    name: SOC2-CC2-CC2.2-CC2.2.7
+    order: 7
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC2-CC2.2
+    title: CC2.2.7
+    description: Communicates Objectives and Changes to Objectives — The entity communicates
+      its objectives and changes to those objectives to personnel in a timely manner.
+    level: 3
+    lft: 90
+    rght: 91
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC2.2.8
+    name: SOC2-CC2-CC2.2-CC2.2.8
+    order: 8
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC2-CC2.2
+    title: CC2.2.8
+    description: Communicates Information to Improve Security Knowledge and Awareness
+      — The entity communicates information to improve security knowledge and awareness
+      and to model appropriate security behaviors to personnel through a security
+      awareness training program.
+    level: 3
+    lft: 92
+    rght: 93
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC2.2.9
+    name: SOC2-CC2-CC2.2-CC2.2.9
+    order: 9
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC2-CC2.2
+    title: CC2.2.9
+    description: Communicates Information About System Operation and Boundaries —
+      The entity prepares and communicates information about the design and operation
+      of the system and its boundaries to authorized personnel to enable them to understand
+      their role in the system and the results of system operation.
+    level: 3
+    lft: 94
+    rght: 95
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC2.2.10
+    name: SOC2-CC2-CC2.2-CC2.2.10
+    order: 10
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC2-CC2.2
+    title: CC2.2.10
+    description: Communicates System Objectives — The entity communicates its objectives
+      to personnel to enable them to carry out their responsibilities.
+    level: 3
+    lft: 96
+    rght: 97
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC2.2.11
+    name: SOC2-CC2-CC2.2-CC2.2.11
+    order: 11
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC2-CC2.2
+    title: CC2.2.11
+    description: Communicates System Changes — System changes that affect responsibilities
+      or the achievement of the entity's objectives are communicated in a timely manner.
+    level: 3
+    lft: 98
+    rght: 99
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC2.3
+    name: SOC2-CC2-CC2.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC2
+    title: COSO Principle 15
+    description: The entity communicates with external parties regarding matters affecting
+      the functioning of internal control.
+    level: 2
+    lft: 101
+    rght: 124
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC2.3.1
+    name: SOC2-CC2-CC2.3-CC2.3.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC2-CC2.3
+    title: CC2.3.1
+    description: Communicates to External Parties — Processes are in place to communicate
+      relevant and timely information to external parties, including shareholders,
+      partners, owners, regulators, customers, financial analysts, and other external
+      parties.
+    level: 3
+    lft: 102
+    rght: 103
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC2.3.2
+    name: SOC2-CC2-CC2.3-CC2.3.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC2-CC2.3
+    title: CC2.3.2
+    description: Enables Inbound Communications — Open communication channels allow
+      input from customers, consumers, suppliers, external auditors, regulators, financial
+      analysts, and others, providing management and the board of directors with relevant
+      information.
+    level: 3
+    lft: 104
+    rght: 105
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC2.3.3
+    name: SOC2-CC2-CC2.3-CC2.3.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC2-CC2.3
+    title: CC2.3.3
+    description: Communicates With the Board of Directors — Relevant information resulting
+      from assessments conducted by external parties is communicated to the board
+      of directors.
+    level: 3
+    lft: 106
+    rght: 107
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC2.3.4
+    name: SOC2-CC2-CC2.3-CC2.3.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC2-CC2.3
+    title: CC2.3.4
+    description: Provides Separate Communication Lines — Separate communication channels,
+      such as whistle-blower hotlines, are in place and serve as fail-safe mechanisms
+      to enable anonymous or confidential communication when normal channels are inoperative
+      or ineffective.
+    level: 3
+    lft: 108
+    rght: 109
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC2.3.5
+    name: SOC2-CC2-CC2.3-CC2.3.5
+    order: 5
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC2-CC2.3
+    title: CC2.3.5
+    description: Selects Relevant Method of Communication — The method of communication
+      considers the timing, audience, and nature of the communication and legal, regulatory,
+      and fiduciary requirements and expectations.
+    level: 3
+    lft: 110
+    rght: 111
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC2.3.6
+    name: SOC2-CC2-CC2.3-CC2.3.6
+    order: 6
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC2-CC2.3
+    title: CC2.3.6
+    description: Communicates Objectives Related to Confidentiality and Changes to
+      Objectives — The entity communicates, to external users, vendors, business partners
+      and others whose products and services are part of the system, objectives and
+      changes to objectives related to confidentiality.
+    level: 3
+    lft: 112
+    rght: 113
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC2.3.7
+    name: SOC2-CC2-CC2.3-CC2.3.7
+    order: 7
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC2-CC2.3
+    title: CC2.3.7
+    description: Communicates Objectives Related to Privacy and Changes to Objectives
+      — The entity communicates, to external users, vendors, business partners and
+      others whose products and services are part of the system, objectives related
+      to privacy and changes to those objectives.
+    level: 3
+    lft: 114
+    rght: 115
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC2.3.8
+    name: SOC2-CC2-CC2.3-CC2.3.8
+    order: 8
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC2-CC2.3
+    title: CC2.3.8
+    description: Communicates Information About System Operation and Boundaries—The
+      entity prepares and communicates information about the design and operation
+      of the system and its boundaries to authorized external users to permit users
+      to understand their role in the system and the results of system operation.
+    level: 3
+    lft: 116
+    rght: 117
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC2.3.9
+    name: SOC2-CC2-CC2.3-CC2.3.9
+    order: 9
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC2-CC2.3
+    title: CC2.3.9
+    description: Communicates System Objectives — The entity communicates its system
+      objectives to appropriate external users.
+    level: 3
+    lft: 118
+    rght: 119
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC2.3.10
+    name: SOC2-CC2-CC2.3-CC2.3.10
+    order: 10
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC2-CC2.3
+    title: CC2.3.10
+    description: Communicates System Responsibilities — External users with responsibility
+      for designing, developing, implementing, operating, maintaining, and monitoring
+      system controls receive communications about their responsibilities and have
+      the information necessary to carry out those responsibilities.
+    level: 3
+    lft: 120
+    rght: 121
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC2.3.11
+    name: SOC2-CC2-CC2.3-CC2.3.11
+    order: 11
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC2-CC2.3
+    title: CC2.3.11
+    description: Communicates Information on Reporting System Failures, Incidents,
+      Concerns, and Other Matters — External users are provided with information on
+      how to report systems failures, incidents, concerns, and other complaints to
+      appropriate personnel.
+    level: 3
+    lft: 122
+    rght: 123
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3
+    name: SOC2-CC3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2
+    title: Risk Assessment
+    description: ''
+    level: 1
+    lft: 126
+    rght: 203
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3.1
+    name: SOC2-CC3-CC3.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC3
+    title: COSO Principle 6
+    description: The entity specifies objectives with sufficient clarity to enable
+      the identification and assessment of risks relating to objectives.
+    level: 2
+    lft: 127
+    rght: 160
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3.1.1
+    name: SOC2-CC3-CC3.1-CC3.1.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC3-CC3.1
+    title: CC3.1.1
+    description: Operations Objectives — Reflects Management's Choices — Operations
+      objectives reflect management's choices about structure, industry considerations,
+      and performance of the entity.
+    level: 3
+    lft: 128
+    rght: 129
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3.1.2
+    name: SOC2-CC3-CC3.1-CC3.1.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC3-CC3.1
+    title: CC3.1.2
+    description: Considers Tolerances for Risk — Management considers the acceptable
+      levels of variation relative to the achievement of operations objectives.
+    level: 3
+    lft: 130
+    rght: 131
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3.1.3
+    name: SOC2-CC3-CC3.1-CC3.1.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC3-CC3.1
+    title: CC3.1.3
+    description: Includes Operations and Financial Performance Goals — The organization
+      reflects the desired level of operations and financial performance for the entity
+      within operations objectives.
+    level: 3
+    lft: 132
+    rght: 133
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3.1.4
+    name: SOC2-CC3-CC3.1-CC3.1.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC3-CC3.1
+    title: CC3.1.4
+    description: Forms a Basis for Committing of Resources — Management uses operations
+      objectives as a basis for allocating resources needed to attain desired operations
+      and financial performance.
+    level: 3
+    lft: 134
+    rght: 135
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3.1.5
+    name: SOC2-CC3-CC3.1-CC3.1.5
+    order: 5
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC3-CC3.1
+    title: CC3.1.5
+    description: External Financial Reporting Objectives — Complies With Applicable
+      Accounting Standards — Financial reporting objectives are consistent with accounting
+      principles suitable and available for that entity. The accounting principles
+      selected are appropriate in the circumstances.
+    level: 3
+    lft: 136
+    rght: 137
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3.1.6
+    name: SOC2-CC3-CC3.1-CC3.1.6
+    order: 6
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC3-CC3.1
+    title: CC3.1.6
+    description: Considers Materiality — Management considers materiality in financial
+      statement presentation.
+    level: 3
+    lft: 138
+    rght: 139
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3.1.7
+    name: SOC2-CC3-CC3.1-CC3.1.7
+    order: 7
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC3-CC3.1
+    title: CC3.1.7
+    description: Reflects Entity Activities — External reporting reflects the underlying
+      transactions and events to show qualitative characteristics and assertions.
+    level: 3
+    lft: 140
+    rght: 141
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3.1.8
+    name: SOC2-CC3-CC3.1-CC3.1.8
+    order: 8
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC3-CC3.1
+    title: CC3.1.8
+    description: External Nonfinancial Reporting Objectives — Complies With Externally
+      Established Frameworks — Management establishes objectives consistent with laws
+      and regulations or standards and frameworks of recognized external organizations.
+    level: 3
+    lft: 142
+    rght: 143
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3.1.9
+    name: SOC2-CC3-CC3.1-CC3.1.9
+    order: 9
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC3-CC3.1
+    title: CC3.1.9
+    description: Considers the Required Level of Precision — Management reflects the
+      required level of precision and accuracy suitable for user needs and based on
+      criteria established by third parties in nonfinancial reporting.
+    level: 3
+    lft: 144
+    rght: 145
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3.1.10
+    name: SOC2-CC3-CC3.1-CC3.1.10
+    order: 10
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC3-CC3.1
+    title: CC3.1.10
+    description: Reflects Entity Activities — External reporting reflects the underlying
+      transactions and events within a range of acceptable limits.
+    level: 3
+    lft: 146
+    rght: 147
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3.1.11
+    name: SOC2-CC3-CC3.1-CC3.1.11
+    order: 11
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC3-CC3.1
+    title: CC3.1.11
+    description: Internal Reporting Objectives — Reflects Management's Choices — Internal
+      reporting provides management with accurate and complete information regarding
+      management's choices and information needed in managing the entity.
+    level: 3
+    lft: 148
+    rght: 149
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3.1.12
+    name: SOC2-CC3-CC3.1-CC3.1.12
+    order: 12
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC3-CC3.1
+    title: CC3.1.12
+    description: Considers the Required Level of Precision — Management reflects the
+      required level of precision and accuracy suitable for user needs in nonfinancial
+      reporting objectives and materiality within financial reporting objectives.
+    level: 3
+    lft: 150
+    rght: 151
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3.1.13
+    name: SOC2-CC3-CC3.1-CC3.1.13
+    order: 13
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC3-CC3.1
+    title: CC3.1.13
+    description: Reflects Entity Activities — Internal reporting reflects the underlying
+      transactions and events within a range of acceptable limits.
+    level: 3
+    lft: 152
+    rght: 153
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3.1.14
+    name: SOC2-CC3-CC3.1-CC3.1.14
+    order: 14
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC3-CC3.1
+    title: CC3.1.14
+    description: Compliance Objectives — Reflects External Laws and Regulations —
+      Laws and regulations establish minimum standards of conduct, which the entity
+      integrates into compliance objectives.
+    level: 3
+    lft: 154
+    rght: 155
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3.1.15
+    name: SOC2-CC3-CC3.1-CC3.1.15
+    order: 15
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC3-CC3.1
+    title: CC3.1.15
+    description: Considers Tolerances for Risk — Management considers the acceptable
+      levels of variation relative to the achievement of operations objectives.
+    level: 3
+    lft: 156
+    rght: 157
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3.1.16
+    name: SOC2-CC3-CC3.1-CC3.1.16
+    order: 16
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC3-CC3.1
+    title: CC3.1.16
+    description: Establishes Sub-objectives to Support Objectives — Management identifies
+      sub-objectives related to security, availability, processing integrity, confidentiality,
+      and privacy to support the achievement of the entity’s objectives related to
+      reporting, operations, and compliance.
+    level: 3
+    lft: 158
+    rght: 159
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3.2
+    name: SOC2-CC3-CC3.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC3
+    title: COSO Principle 7
+    description: The entity identifies risks to the achievement of its objectives
+      across the entity and analyzes risks as a basis for determining how the risks
+      should be managed.
+    level: 2
+    lft: 161
+    rght: 178
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3.2.1
+    name: SOC2-CC3-CC3.2-CC3.2.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC3-CC3.2
+    title: CC3.2.1
+    description: Includes Entity, Subsidiary, Division, Operating Unit, and Functional
+      Levels — The entity identifies and assesses risk at the entity, subsidiary,
+      division, operating unit, and functional levels relevant to the achievement
+      of objectives.
+    level: 3
+    lft: 162
+    rght: 163
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3.2.2
+    name: SOC2-CC3-CC3.2-CC3.2.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC3-CC3.2
+    title: CC3.2.2
+    description: Analyzes Internal and External Factors — Risk identification considers
+      both internal and external factors and their impact on the achievement of objectives.
+    level: 3
+    lft: 164
+    rght: 165
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3.2.3
+    name: SOC2-CC3-CC3.2-CC3.2.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC3-CC3.2
+    title: CC3.2.3
+    description: Involves Appropriate Levels of Management — The entity puts into
+      place effective risk assessment mechanisms that involve appropriate levels of
+      management.
+    level: 3
+    lft: 166
+    rght: 167
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3.2.4
+    name: SOC2-CC3-CC3.2-CC3.2.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC3-CC3.2
+    title: CC3.2.4
+    description: Estimates Significance of Risks Identified — Identified risks are
+      analyzed through a process that includes estimating the potential significance
+      of the risk.
+    level: 3
+    lft: 168
+    rght: 169
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3.2.5
+    name: SOC2-CC3-CC3.2-CC3.2.5
+    order: 5
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC3-CC3.2
+    title: CC3.2.5
+    description: Determines How to Respond to Risks — Risk assessment includes considering
+      how the risk should be managed and whether to accept, avoid, reduce, or share
+      the risk.
+    level: 3
+    lft: 170
+    rght: 171
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3.2.6
+    name: SOC2-CC3-CC3.2-CC3.2.6
+    order: 6
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC3-CC3.2
+    title: CC3.2.6
+    description: Identifies and Assesses Criticality of Information Assets and Identifies
+      Threats and Vulnerabilities — The entity's risk identification and assessment
+      process includes (1) identifying information assets, including physical devices
+      and systems, virtual devices, software, data and data flows, external information
+      systems, and organizational roles; (2) assessing the criticality of those information
+      assets; (3) identifying the threats to the assets from intentional (including
+      malicious) and unintentional acts and environmental events; and (4) identifying
+      the vulnerabilities of the identified assets.
+    level: 3
+    lft: 172
+    rght: 173
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3.2.7
+    name: SOC2-CC3-CC3.2-CC3.2.7
+    order: 7
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC3-CC3.2
+    title: CC3.2.7
+    description: Analyzes Threats and Vulnerabilities From Vendors, Business Partners,
+      and Other Parties — The entity's risk assessment process includes the analysis
+      of potential threats and vulnerabilities arising from vendors providing goods
+      and services, as well as threats and vulnerabilities arising from business partners,
+      customers, and others with access to the entity's information systems.
+    level: 3
+    lft: 174
+    rght: 175
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3.2.8
+    name: SOC2-CC3-CC3.2-CC3.2.8
+    order: 8
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC3-CC3.2
+    title: CC3.2.8
+    description: Considers the Significance of the Risk — The entity’s consideration
+      of the potential significance of the identified risks includes (1) determining
+      the criticality of identified assets in meeting objectives; (2) assessing the
+      impact of identified threats and vulnerabilities in meeting objectives; (3)
+      assessing the likelihood of identified threats; and (4) determining the risk
+      associated with assets based on asset criticality, threat impact, and likelihood.
+    level: 3
+    lft: 176
+    rght: 177
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3.3
+    name: SOC2-CC3-CC3.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC3
+    title: COSO Principle 8
+    description: The entity considers the potential for fraud in assessing risks to
+      the achievement of objectives.
+    level: 2
+    lft: 179
+    rght: 190
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3.3.1
+    name: SOC2-CC3-CC3.3-CC3.3.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC3-CC3.3
+    title: CC3.3.1
+    description: Considers Various Types of Fraud — The assessment of fraud considers
+      fraudulent reporting, possible loss of assets, and corruption resulting from
+      the various ways that fraud and misconduct can occur.
+    level: 3
+    lft: 180
+    rght: 181
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3.3.2
+    name: SOC2-CC3-CC3.3-CC3.3.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC3-CC3.3
+    title: CC3.3.2
+    description: Assesses Incentives and Pressures — The assessment of fraud risks
+      considers incentives and pressures.
+    level: 3
+    lft: 182
+    rght: 183
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3.3.3
+    name: SOC2-CC3-CC3.3-CC3.3.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC3-CC3.3
+    title: CC3.3.3
+    description: Assesses Opportunities — The assessment of fraud risk considers opportunities
+      for unauthorized acquisition, use, or disposal of assets, altering the entity’s
+      reporting records, or committing other inappropriate acts.
+    level: 3
+    lft: 184
+    rght: 185
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3.3.4
+    name: SOC2-CC3-CC3.3-CC3.3.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC3-CC3.3
+    title: CC3.3.4
+    description: Assesses Attitudes and Rationalizations — The assessment of fraud
+      risk considers how management and other personnel might engage in or justify
+      inappropriate actions.
+    level: 3
+    lft: 186
+    rght: 187
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3.3.5
+    name: SOC2-CC3-CC3.3-CC3.3.5
+    order: 5
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC3-CC3.3
+    title: CC3.3.5
+    description: Considers the Risks Related to the Use of IT and Access to Information
+      — The assessment of fraud risks includes consideration of threats and vulnerabilities
+      that arise specifically from the use of IT and access to information.
+    level: 3
+    lft: 188
+    rght: 189
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3.4
+    name: SOC2-CC3-CC3.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC3
+    title: COSO Principle 9
+    description: The entity identifies and assesses changes that could significantly
+      impact the system of internal control.
+    level: 2
+    lft: 191
+    rght: 202
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3.4.1
+    name: SOC2-CC3-CC3.4-CC3.4.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC3-CC3.4
+    title: CC3.4.1
+    description: Assesses Changes in the External Environment—The risk identification
+      process considers changes to the regulatory, economic, and physical environment
+      in which the entity operates.
+    level: 3
+    lft: 192
+    rght: 193
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3.4.2
+    name: SOC2-CC3-CC3.4-CC3.4.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC3-CC3.4
+    title: CC3.4.2
+    description: Assesses Changes in the Business Model—The entity considers the potential
+      impacts of new business lines, dramatically altered compositions of existing
+      business lines, acquired or divested business operations on the system of internal
+      control, rapid growth, changing reliance on foreign geographies, and new technologies.
+    level: 3
+    lft: 194
+    rght: 195
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3.4.3
+    name: SOC2-CC3-CC3.4-CC3.4.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC3-CC3.4
+    title: CC3.4.3
+    description: Assesses Changes in Leadership—The entity considers changes in management
+      and respective attitudes and philosophies on the system of internal control.
+    level: 3
+    lft: 196
+    rght: 197
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3.4.4
+    name: SOC2-CC3-CC3.4-CC3.4.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC3-CC3.4
+    title: CC3.4.4
+    description: Assess Changes in Systems and Technology—The risk identification
+      process considers changes arising from changes in the entity’s systems and changes
+      in the technology environment.
+    level: 3
+    lft: 198
+    rght: 199
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC3.4.5
+    name: SOC2-CC3-CC3.4-CC3.4.5
+    order: 5
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC3-CC3.4
+    title: CC3.4.5
+    description: Assess Changes in Vendor and Business Partner Relationships—The risk
+      identification process considers changes in vendor and business partner relationships.
+    level: 3
+    lft: 200
+    rght: 201
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC4
+    name: SOC2-CC4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2
+    title: Monitoring Activities
+    description: ''
+    level: 1
+    lft: 204
+    rght: 231
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC4.1
+    name: SOC2-CC4-CC4.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC4
+    title: COSO Principle 16
+    description: The entity selects, develops, and performs ongoing and/or separate
+      evaluations to ascertain whether the components of internal control are present
+      and functioning.
+    level: 2
+    lft: 205
+    rght: 222
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC4.1.1
+    name: SOC2-CC4-CC4.1-CC4.1.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC4-CC4.1
+    title: CC4.1.1
+    description: Considers a Mix of Ongoing and Separate Evaluations — Management
+      includes a balance of ongoing and separate evaluations.
+    level: 3
+    lft: 206
+    rght: 207
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC4.1.2
+    name: SOC2-CC4-CC4.1-CC4.1.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC4-CC4.1
+    title: CC4.1.2
+    description: Considers Rate of Change — Management considers the rate of change
+      in business and business processes when selecting and developing ongoing and
+      separate evaluations.
+    level: 3
+    lft: 208
+    rght: 209
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC4.1.3
+    name: SOC2-CC4-CC4.1-CC4.1.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC4-CC4.1
+    title: CC4.1.3
+    description: Establishes Baseline Understanding — The design and current state
+      of an internal control system are used to establish a baseline for ongoing and
+      separate evaluations.
+    level: 3
+    lft: 210
+    rght: 211
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC4.1.4
+    name: SOC2-CC4-CC4.1-CC4.1.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC4-CC4.1
+    title: CC4.1.4
+    description: Uses Knowledgeable Personnel — Evaluators performing ongoing and
+      separate evaluations have sufficient knowledge to understand what is being evaluated.
+    level: 3
+    lft: 212
+    rght: 213
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC4.1.5
+    name: SOC2-CC4-CC4.1-CC4.1.5
+    order: 5
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC4-CC4.1
+    title: CC4.1.5
+    description: Integrates With Business Processes — Ongoing evaluations are built
+      into the business processes and adjust to changing conditions.
+    level: 3
+    lft: 214
+    rght: 215
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC4.1.6
+    name: SOC2-CC4-CC4.1-CC4.1.6
+    order: 6
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC4-CC4.1
+    title: CC4.1.6
+    description: Adjusts Scope and Frequency — Management varies the scope and frequency
+      of separate evaluations depending on risk.
+    level: 3
+    lft: 216
+    rght: 217
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC4.1.7
+    name: SOC2-CC4-CC4.1-CC4.1.7
+    order: 7
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC4-CC4.1
+    title: CC4.1.7
+    description: Objectively Evaluates — Separate evaluations are performed periodically
+      to provide objective feedback.
+    level: 3
+    lft: 218
+    rght: 219
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC4.1.8
+    name: SOC2-CC4-CC4.1-CC4.1.8
+    order: 8
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC4-CC4.1
+    title: CC4.1.8
+    description: Considers Different Types of Ongoing and Separate Evaluations — Management
+      uses a variety of different types of ongoing and separate evaluations, including
+      penetration testing, independent certification made against established specifications
+      (for example, ISO certifications), and internal audit assessments.
+    level: 3
+    lft: 220
+    rght: 221
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC4.2
+    name: SOC2-CC4-CC4.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC4
+    title: COSO Principle 17
+    description: The entity evaluates and communicates internal control deficiencies
+      in a timely manner to those parties responsible for taking corrective action,
+      including senior management and the board of directors, as appropriate.
+    level: 2
+    lft: 223
+    rght: 230
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC4.2.1
+    name: SOC2-CC4-CC4.2-CC4.2.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC4-CC4.2
+    title: CC4.2.1
+    description: Assesses Results — Management and the board of directors, as appropriate,
+      assess results of ongoing and separate evaluations.
+    level: 3
+    lft: 224
+    rght: 225
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC4.2.2
+    name: SOC2-CC4-CC4.2-CC4.2.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC4-CC4.2
+    title: CC4.2.2
+    description: Communicates Deficiencies — Deficiencies are communicated to parties
+      responsible for taking corrective action and to senior management and the board
+      of directors, as appropriate.
+    level: 3
+    lft: 226
+    rght: 227
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC4.2.3
+    name: SOC2-CC4-CC4.2-CC4.2.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC4-CC4.2
+    title: CC4.2.3
+    description: Monitors Corrective Action — Management tracks whether deficiencies
+      are remedied on a timely basis.
+    level: 3
+    lft: 228
+    rght: 229
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC5
+    name: SOC2-CC5
+    order: 5
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2
+    title: Control Activities
+    description: ''
+    level: 1
+    lft: 232
+    rght: 271
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC5.1
+    name: SOC2-CC5-CC5.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC5
+    title: COSO Principle 10
+    description: The entity selects and develops control activities that contribute
+      to the mitigation of risks to the achievement of objectives to acceptable levels.
+    level: 2
+    lft: 233
+    rght: 246
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC5.1.1
+    name: SOC2-CC5-CC5.1-CC5.1.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC5-CC5.1
+    title: CC5.1.1
+    description: Integrates With Risk Assessment — Control activities help ensure
+      that risk responses that address and mitigate risks are carried out.
+    level: 3
+    lft: 234
+    rght: 235
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC5.1.2
+    name: SOC2-CC5-CC5.1-CC5.1.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC5-CC5.1
+    title: CC5.1.2
+    description: Considers Entity-Specific Factors — Management considers how the
+      environment, complexity, nature, and scope of its operations, as well as the
+      specific characteristics of its organization, affect the selection and development
+      of control activities.
+    level: 3
+    lft: 236
+    rght: 237
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC5.1.3
+    name: SOC2-CC5-CC5.1-CC5.1.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC5-CC5.1
+    title: CC5.1.3
+    description: Determines Relevant Business Processes — Management determines which
+      relevant business processes require control activities.
+    level: 3
+    lft: 238
+    rght: 239
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC5.1.4
+    name: SOC2-CC5-CC5.1-CC5.1.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC5-CC5.1
+    title: CC5.1.4
+    description: Evaluates a Mix of Control Activity Types — Control activities include
+      a range and variety of controls and may include a balance of approaches to mitigate
+      risks, considering both manual and automated controls, and preventive and detective
+      controls.
+    level: 3
+    lft: 240
+    rght: 241
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC5.1.5
+    name: SOC2-CC5-CC5.1-CC5.1.5
+    order: 5
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC5-CC5.1
+    title: CC5.1.5
+    description: Considers at What Level Activities Are Applied — Management considers
+      control activities at various levels in the entity.
+    level: 3
+    lft: 242
+    rght: 243
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC5.1.6
+    name: SOC2-CC5-CC5.1-CC5.1.6
+    order: 6
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC5-CC5.1
+    title: CC5.1.6
+    description: Addresses Segregation of Duties — Management segregates incompatible
+      duties, and where such segregation is not practical, management selects and
+      develops alternative control activities.
+    level: 3
+    lft: 244
+    rght: 245
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC5.2
+    name: SOC2-CC5-CC5.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC5
+    title: COSO Principle 11
+    description: The entity also selects and develops general control activities over
+      technology to support the achievement of objectives.
+    level: 2
+    lft: 247
+    rght: 256
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC5.2.1
+    name: SOC2-CC5-CC5.2-CC5.2.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC5-CC5.2
+    title: CC5.2.1
+    description: Determines Dependency Between the Use of Technology in Business Processes
+      and Technology General Controls — Management understands and determines the
+      dependency and linkage between business processes, automated control activities,
+      and technology general controls.
+    level: 3
+    lft: 248
+    rght: 249
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC5.2.2
+    name: SOC2-CC5-CC5.2-CC5.2.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC5-CC5.2
+    title: CC5.2.2
+    description: Establishes Relevant Technology Infrastructure Control Activities
+      — Management selects and develops control activities over the technology infrastructure,
+      which are designed and implemented to help ensure the completeness, accuracy,
+      and availability of technology processing.
+    level: 3
+    lft: 250
+    rght: 251
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC5.2.3
+    name: SOC2-CC5-CC5.2-CC5.2.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC5-CC5.2
+    title: CC5.2.3
+    description: Establishes Relevant Security Management Process Controls Activities
+      — Management selects and develops control activities that are designed and implemented
+      to restrict technology access rights to authorized users commensurate with their
+      job responsibilities and to protect the entity’s assets from external threats.
+    level: 3
+    lft: 252
+    rght: 253
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC5.2.4
+    name: SOC2-CC5-CC5.2-CC5.2.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC5-CC5.2
+    title: CC5.2.4
+    description: Establishes Relevant Technology Acquisition, Development, and Maintenance
+      Process Control Activities — Management selects and develops control activities
+      over the acquisition, development, and maintenance of technology and its infrastructure
+      to achieve management’s objectives.
+    level: 3
+    lft: 254
+    rght: 255
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC5.3
+    name: SOC2-CC5-CC5.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC5
+    title: COSO Principle 12
+    description: The entity deploys control activities through policies that establish
+      what is expected and in procedures that put policies into action.
+    level: 2
+    lft: 257
+    rght: 270
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC5.3.1
+    name: SOC2-CC5-CC5.3-CC5.3.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC5-CC5.3
+    title: CC5.3.1
+    description: Establishes Policies and Procedures to Support Deployment of Management
+      ‘s Directives—Management establishes control activities that are built into
+      business processes and employees’ day-to-day activities through policies establishing
+      what is expected and relevant procedures specifying actions.
+    level: 3
+    lft: 258
+    rght: 259
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC5.3.2
+    name: SOC2-CC5-CC5.3-CC5.3.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC5-CC5.3
+    title: CC5.3.2
+    description: Establishes Responsibility and Accountability for Executing Policies
+      and Procedures—Management establishes responsibility and accountability for
+      control activities with management (or other designated personnel) of the business
+      unit or function in which the relevant risks reside.
+    level: 3
+    lft: 260
+    rght: 261
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC5.3.3
+    name: SOC2-CC5-CC5.3-CC5.3.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC5-CC5.3
+    title: CC5.3.3
+    description: Performs in a Timely Manner—Responsible personnel perform control
+      activities in a timely manner as defined by the policies and procedures.
+    level: 3
+    lft: 262
+    rght: 263
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC5.3.4
+    name: SOC2-CC5-CC5.3-CC5.3.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC5-CC5.3
+    title: CC5.3.4
+    description: Takes Corrective Action—Responsible personnel investigate and act
+      on matters identified as a result of executing control activities.
+    level: 3
+    lft: 264
+    rght: 265
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC5.3.5
+    name: SOC2-CC5-CC5.3-CC5.3.5
+    order: 5
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC5-CC5.3
+    title: CC5.3.5
+    description: Performs Using Competent Personnel—Competent personnel with sufficient
+      authority perform control activities with diligence and continuing focus.
+    level: 3
+    lft: 266
+    rght: 267
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC5.3.6
+    name: SOC2-CC5-CC5.3-CC5.3.6
+    order: 6
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC5-CC5.3
+    title: CC5.3.6
+    description: Reassesses Policies and Procedures—Management periodically reviews
+      control activities to determine their continued relevance and refreshes them
+      when necessary.
+    level: 3
+    lft: 268
+    rght: 269
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6
+    name: SOC2-CC6
+    order: 6
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2
+    title: Logical and Physical Access Controls
+    description: ''
+    level: 1
+    lft: 272
+    rght: 357
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.1
+    name: SOC2-CC6-CC6.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6
+    title: CC6.1
+    description: The entity implements logical access security software, infrastructure,
+      and architectures over protected information assets to protect them from security
+      events to meet the entity's objectives.
+    level: 2
+    lft: 273
+    rght: 294
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.1.1
+    name: SOC2-CC6-CC6.1-CC6.1.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6-CC6.1
+    title: CC6.1.1
+    description: Identifies and Manages the Inventory of Information Assets — The
+      entity identifies, inventories, classifies, and manages information assets.
+    level: 3
+    lft: 274
+    rght: 275
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.1.2
+    name: SOC2-CC6-CC6.1-CC6.1.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6-CC6.1
+    title: CC6.1.2
+    description: Restricts Logical Access — Logical access to information assets,
+      including hardware, data (at-rest, during processing, or in transmission), software,
+      administrative authorities, mobile devices, output, and offline system components
+      is restricted through the use of access control software and rule sets.
+    level: 3
+    lft: 276
+    rght: 277
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.1.3
+    name: SOC2-CC6-CC6.1-CC6.1.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6-CC6.1
+    title: CC6.1.3
+    description: Identifies and Authenticates Users — Persons, infrastructure and
+      software are identified and authenticated prior to accessing information assets,
+      whether locally or remotely.
+    level: 3
+    lft: 278
+    rght: 279
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.1.4
+    name: SOC2-CC6-CC6.1-CC6.1.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6-CC6.1
+    title: CC6.1.4
+    description: Considers Network Segmentation — Network segmentation permits unrelated
+      portions of the entity's information system to be isolated from each other.
+    level: 3
+    lft: 280
+    rght: 281
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.1.5
+    name: SOC2-CC6-CC6.1-CC6.1.5
+    order: 5
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6-CC6.1
+    title: CC6.1.5
+    description: Manages Points of Access — Points of access by outside entities and
+      the types of data that flow through the points of access are identified, inventoried,
+      and managed. The types of individuals and systems using each point of access
+      are identified, documented, and managed.
+    level: 3
+    lft: 282
+    rght: 283
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.1.6
+    name: SOC2-CC6-CC6.1-CC6.1.6
+    order: 6
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6-CC6.1
+    title: CC6.1.6
+    description: Restricts Access to Information Assets — Combinations of data classification,
+      separate data structures, port restrictions, access protocol restrictions, user
+      identification, and digital certificates are used to establish access control
+      rules for information assets.
+    level: 3
+    lft: 284
+    rght: 285
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.1.7
+    name: SOC2-CC6-CC6.1-CC6.1.7
+    order: 7
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6-CC6.1
+    title: CC6.1.7
+    description: Manages Identification and Authentication — Identification and authentication
+      requirements are established, documented, and managed for individuals and systems
+      accessing entity information, infrastructure and software.
+    level: 3
+    lft: 286
+    rght: 287
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.1.8
+    name: SOC2-CC6-CC6.1-CC6.1.8
+    order: 8
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6-CC6.1
+    title: CC6.1.8
+    description: Manages Credentials for Infrastructure and Software — New internal
+      and external infrastructure and software are registered, authorized, and documented
+      prior to being granted access credentials and implemented on the network or
+      access point. Credentials are removed and access is disabled when access is
+      no longer required or the infrastructure and software are no longer in use.
+    level: 3
+    lft: 288
+    rght: 289
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.1.9
+    name: SOC2-CC6-CC6.1-CC6.1.9
+    order: 9
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6-CC6.1
+    title: CC6.1.9
+    description: Uses Encryption to Protect Data — The entity uses encryption to supplement
+      other measures used to protect data-at-rest, when such protections are deemed
+      appropriate based on assessed risk.
+    level: 3
+    lft: 290
+    rght: 291
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.1.10
+    name: SOC2-CC6-CC6.1-CC6.1.10
+    order: 10
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6-CC6.1
+    title: CC6.1.10
+    description: Protects Encryption Keys — Processes are in place to protect encryption
+      keys during generation, storage, use, and destruction.
+    level: 3
+    lft: 292
+    rght: 293
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.2
+    name: SOC2-CC6-CC6.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6
+    title: CC6.2
+    description: Prior to issuing system credentials and granting system access, the
+      entity registers and authorizes new internal and external users whose access
+      is administered by the entity. For those users whose access is administered
+      by the entity, user system credentials are removed when user access is no longer
+      authorized.
+    level: 2
+    lft: 295
+    rght: 302
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.2.1
+    name: SOC2-CC6-CC6.2-CC6.2.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6-CC6.2
+    title: CC6.2.1
+    description: Controls Access Credentials to Protected Assets — Information asset
+      access credentials are created based on an authorization from the system's asset
+      owner or authorized custodian.
+    level: 3
+    lft: 296
+    rght: 297
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.2.2
+    name: SOC2-CC6-CC6.2-CC6.2.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6-CC6.2
+    title: CC6.2.2
+    description: Removes Access to Protected Assets When Appropriate — Processes are
+      in place to remove credential access when an individual no longer requires such
+      access.
+    level: 3
+    lft: 298
+    rght: 299
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.2.3
+    name: SOC2-CC6-CC6.2-CC6.2.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6-CC6.2
+    title: CC6.2.3
+    description: Reviews Appropriateness of Access Credentials — The appropriateness
+      of access credentials is reviewed on a periodic basis for unnecessary and inappropriate
+      individuals with credentials.
+    level: 3
+    lft: 300
+    rght: 301
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.3
+    name: SOC2-CC6-CC6.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6
+    title: CC6.3
+    description: The entity authorizes, modifies, or removes access to data, software,
+      functions, and other protected information assets based on roles, responsibilities,
+      or the system design and changes, giving consideration to the concepts of least
+      privilege and segregation of duties, to meet the entity’s objectives.
+    level: 2
+    lft: 303
+    rght: 310
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.3.1
+    name: SOC2-CC6-CC6.3-CC6.3.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6-CC6.3
+    title: CC6.3.1
+    description: Creates or Modifies Access to Protected Information Assets — Processes
+      are in place to create or modify access to protected information assets based
+      on authorization from the asset’s owner.
+    level: 3
+    lft: 304
+    rght: 305
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.3.2
+    name: SOC2-CC6-CC6.3-CC6.3.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6-CC6.3
+    title: CC6.3.2
+    description: Removes Access to Protected Information Assets — Processes are in
+      place to remove access to protected information assets when an individual no
+      longer requires access.
+    level: 3
+    lft: 306
+    rght: 307
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.3.3
+    name: SOC2-CC6-CC6.3-CC6.3.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6-CC6.3
+    title: CC6.3.3
+    description: Uses Role-Based Access Controls — Role-based access control is utilized
+      to support segregation of incompatible functions.
+    level: 3
+    lft: 308
+    rght: 309
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.4
+    name: SOC2-CC6-CC6.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6
+    title: CC6.4
+    description: The entity restricts physical access to facilities and protected
+      information assets (for example, data center facilities, back-up media storage,
+      and other sensitive locations) to authorized personnel to meet the entity’s
+      objectives.
+    level: 2
+    lft: 311
+    rght: 318
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.4.1
+    name: SOC2-CC6-CC6.4-CC6.4.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6-CC6.4
+    title: CC6.4.1
+    description: Creates or Modifies Physical Access — Processes are in place to create
+      or modify physical access to facilities such as data centers, office spaces,
+      and work areas, based on authorization from the system's asset owner.
+    level: 3
+    lft: 312
+    rght: 313
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.4.2
+    name: SOC2-CC6-CC6.4-CC6.4.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6-CC6.4
+    title: CC6.4.2
+    description: Removes Physical Access — Processes are in place to remove access
+      to physical resources when an individual no longer requires access.
+    level: 3
+    lft: 314
+    rght: 315
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.4.3
+    name: SOC2-CC6-CC6.4-CC6.4.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6-CC6.4
+    title: CC6.4.3
+    description: Reviews Physical Access — Processes are in place to periodically
+      review physical access to ensure consistency with job responsibilities.
+    level: 3
+    lft: 316
+    rght: 317
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.5
+    name: SOC2-CC6-CC6.5
+    order: 5
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6
+    title: CC6.5
+    description: The entity discontinues logical and physical protections over physical
+      assets only after the ability to read or recover data and software from those
+      assets has been diminished and is no longer required to meet the entity’s objectives.
+    level: 2
+    lft: 319
+    rght: 324
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.5.1
+    name: SOC2-CC6-CC6.5-CC6.5.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6-CC6.5
+    title: CC6.5.1
+    description: Identifies Data and Software for Disposal — Procedures are in place
+      to identify data and software stored on equipment to be disposed and to render
+      such data and software unreadable.
+    level: 3
+    lft: 320
+    rght: 321
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.5.2
+    name: SOC2-CC6-CC6.5-CC6.5.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6-CC6.5
+    title: CC6.5.2
+    description: Removes Data and Software From Entity Control — Procedures are in
+      place to remove data and software stored on equipment to be removed from the
+      physical control of the entity and to render such data and software unreadable.
+    level: 3
+    lft: 322
+    rght: 323
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.6
+    name: SOC2-CC6-CC6.6
+    order: 6
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6
+    title: CC6.6
+    description: The entity implements logical access security measures to protect
+      against threats from sources outside its system boundaries.
+    level: 2
+    lft: 325
+    rght: 334
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.6.1
+    name: SOC2-CC6-CC6.6-CC6.6.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6-CC6.6
+    title: CC6.6.1
+    description: Restricts Access — The types of activities that can occur through
+      a communication channel (for example, FTP site, router port) are restricted.
+    level: 3
+    lft: 326
+    rght: 327
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.6.2
+    name: SOC2-CC6-CC6.6-CC6.6.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6-CC6.6
+    title: CC6.6.2
+    description: Protects Identification and Authentication Credentials — Identification
+      and authentication credentials are protected during transmission outside its
+      system boundaries.
+    level: 3
+    lft: 328
+    rght: 329
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.6.3
+    name: SOC2-CC6-CC6.6-CC6.6.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6-CC6.6
+    title: CC6.6.3
+    description: Requires Additional Authentication or Credentials — Additional authentication
+      information or credentials are required when accessing the system from outside
+      its boundaries.
+    level: 3
+    lft: 330
+    rght: 331
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.6.4
+    name: SOC2-CC6-CC6.6-CC6.6.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6-CC6.6
+    title: CC6.6.4
+    description: Implements Boundary Protection Systems — Boundary protection systems
+      (for example, firewalls, demilitarized zones, and intrusion detection systems)
+      are implemented to protect external access points from attempts and unauthorized
+      access and are monitored to detect such attempts.
+    level: 3
+    lft: 332
+    rght: 333
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.7
+    name: SOC2-CC6-CC6.7
+    order: 7
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6
+    title: CC6.7
+    description: The entity restricts the transmission, movement, and removal of information
+      to authorized internal and external users and processes, and protects it during
+      transmission, movement, or removal to meet the entity’s objectives.
+    level: 2
+    lft: 335
+    rght: 344
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.7.1
+    name: SOC2-CC6-CC6.7-CC6.7.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6-CC6.7
+    title: CC6.7.1
+    description: Restricts the Ability to Perform Transmission — Data loss prevention
+      processes and technologies are used to restrict ability to authorize and execute
+      transmission, movement and removal of information.
+    level: 3
+    lft: 336
+    rght: 337
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.7.2
+    name: SOC2-CC6-CC6.7-CC6.7.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6-CC6.7
+    title: CC6.7.2
+    description: Uses Encryption Technologies or Secure Communication Channels to
+      Protect Data — Encryption technologies or secured communication channels are
+      used to protect transmission of data and other communications beyond connectivity
+      access points.
+    level: 3
+    lft: 338
+    rght: 339
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.7.3
+    name: SOC2-CC6-CC6.7-CC6.7.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6-CC6.7
+    title: CC6.7.3
+    description: Protects Removal Media — Encryption technologies and physical asset
+      protections are used for removable media (such as USB drives and back-up tapes),
+      as appropriate.
+    level: 3
+    lft: 340
+    rght: 341
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.7.4
+    name: SOC2-CC6-CC6.7-CC6.7.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6-CC6.7
+    title: CC6.7.4
+    description: Protects Mobile Devices — Processes are in place to protect mobile
+      devices (such as laptops, smart phones and tablets) that serve as information
+      assets.
+    level: 3
+    lft: 342
+    rght: 343
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.8
+    name: SOC2-CC6-CC6.8
+    order: 8
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6
+    title: CC6.8
+    description: The entity implements controls to prevent or detect and act upon
+      the introduction of unauthorized or malicious software to meet the entity’s
+      objectives.
+    level: 2
+    lft: 345
+    rght: 356
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.8.1
+    name: SOC2-CC6-CC6.8-CC6.8.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6-CC6.8
+    title: CC6.8.1
+    description: Restricts Application and Software Installation — The ability to
+      install applications and software is restricted to authorized individuals.
+    level: 3
+    lft: 346
+    rght: 347
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.8.2
+    name: SOC2-CC6-CC6.8-CC6.8.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6-CC6.8
+    title: CC6.8.2
+    description: Detects Unauthorized Changes to Software and Configuration Parameters
+      — Processes are in place to detect changes to software and configuration parameters
+      that may be indicative of unauthorized or malicious software.
+    level: 3
+    lft: 348
+    rght: 349
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.8.3
+    name: SOC2-CC6-CC6.8-CC6.8.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6-CC6.8
+    title: CC6.8.3
+    description: Uses a Defined Change Control Process — A management-defined change
+      control process is used for the implementation of software.
+    level: 3
+    lft: 350
+    rght: 351
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.8.4
+    name: SOC2-CC6-CC6.8-CC6.8.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6-CC6.8
+    title: CC6.8.4
+    description: Uses Antivirus and Anti-Malware Software — Antivirus and anti-malware
+      software is implemented and maintained to provide for the interception or detection
+      and remediation of malware.
+    level: 3
+    lft: 352
+    rght: 353
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC6.8.5
+    name: SOC2-CC6-CC6.8-CC6.8.5
+    order: 5
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC6-CC6.8
+    title: CC6.8.5
+    description: Scans Information Assets from Outside the Entity for Malware and
+      Other Unauthorized Software — Procedures are in place to scan information assets
+      that have been transferred or returned to the entity’s custody for malware and
+      other unauthorized software and to remove any items detected prior to its implementation
+      on the network.
+    level: 3
+    lft: 354
+    rght: 355
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7
+    name: SOC2-CC7
+    order: 7
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2
+    title: System Operations
+    description: ''
+    level: 1
+    lft: 358
+    rght: 435
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7.1
+    name: SOC2-CC7-CC7.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC7
+    title: CC7.1
+    description: To meet its objectives, the entity uses detection and monitoring
+      procedures to identify (1) changes to configurations that result in the introduction
+      of new vulnerabilities, and (2) susceptibilities to newly discovered vulnerabilities.
+    level: 2
+    lft: 359
+    rght: 370
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7.1.1
+    name: SOC2-CC7-CC7.1-CC7.1.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC7-CC7.1
+    title: CC7.1.1
+    description: Uses Defined Configuration Standards — Management has defined configuration
+      standards.
+    level: 3
+    lft: 360
+    rght: 361
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7.1.2
+    name: SOC2-CC7-CC7.1-CC7.1.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC7-CC7.1
+    title: CC7.1.2
+    description: Monitors Infrastructure and Software — The entity monitors infrastructure
+      and software for noncompliance with the standards, which could threaten the
+      achievement of the entity's objectives.
+    level: 3
+    lft: 362
+    rght: 363
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7.1.3
+    name: SOC2-CC7-CC7.1-CC7.1.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC7-CC7.1
+    title: CC7.1.3
+    description: Implements Change-Detection Mechanisms — The IT system includes a
+      change-detection mechanism (for example, file integrity monitoring tools) to
+      alert personnel to unauthorized modifications of critical system files, configuration
+      files, or content files.
+    level: 3
+    lft: 364
+    rght: 365
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7.1.4
+    name: SOC2-CC7-CC7.1-CC7.1.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC7-CC7.1
+    title: CC7.1.4
+    description: Detects Unknown or Unauthorized Components — Procedures are in place
+      to detect the introduction of unknown or unauthorized components.
+    level: 3
+    lft: 366
+    rght: 367
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7.1.5
+    name: SOC2-CC7-CC7.1-CC7.1.5
+    order: 5
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC7-CC7.1
+    title: CC7.1.5
+    description: Conducts Vulnerability Scans — The entity conducts vulnerability
+      scans designed to identify potential vulnerabilities or misconfigurations on
+      a periodic basis and after any significant change in the environment and takes
+      action to remediate identified deficiencies on a timely basis.
+    level: 3
+    lft: 368
+    rght: 369
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7.2
+    name: SOC2-CC7-CC7.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC7
+    title: CC7.2
+    description: The entity monitors system components and the operation of those
+      components for anomalies that are indicative of malicious acts, natural disasters,
+      and errors affecting the entity's ability to meet its objectives; anomalies
+      are analyzed to determine whether they represent security events.
+    level: 2
+    lft: 371
+    rght: 380
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7.2.1
+    name: SOC2-CC7-CC7.2-CC7.2.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC7-CC7.2
+    title: CC7.2.1
+    description: Implements Detection Policies, Procedures, and Tools — Detection
+      policies and procedures are defined and implemented, and detection tools are
+      implemented on Infrastructure and software to identify anomalies in the operation
+      or unusual activity on systems. Procedures may include (1) a defined governance
+      process for security event detection and management that includes provision
+      of resources; (2) use of intelligence sources to identify newly discovered threats
+      and vulnerabilities; and (3) logging of unusual system activities.
+    level: 3
+    lft: 372
+    rght: 373
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7.2.2
+    name: SOC2-CC7-CC7.2-CC7.2.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC7-CC7.2
+    title: CC7.2.2
+    description: Designs Detection Measures — Detection measures are designed to identify
+      anomalies that could result from actual or attempted (1) compromise of physical
+      barriers; (2) unauthorized actions of authorized personnel; (3) use of compromised
+      identification and authentication credentials; (4) unauthorized access from
+      outside the system boundaries; (5) compromise of authorized external parties;
+      and (6) implementation or connection of unauthorized hardware and software.
+    level: 3
+    lft: 374
+    rght: 375
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7.2.3
+    name: SOC2-CC7-CC7.2-CC7.2.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC7-CC7.2
+    title: CC7.2.3
+    description: Implements Filters to Analyze Anomalies — Management has implemented
+      procedures to filter, summarize, and analyze anomalies to identify security
+      events.
+    level: 3
+    lft: 376
+    rght: 377
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7.2.4
+    name: SOC2-CC7-CC7.2-CC7.2.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC7-CC7.2
+    title: CC7.2.4
+    description: Monitors Detection Tools for Effective Operation — Management has
+      implemented processes to monitor the effectiveness of detection tools.
+    level: 3
+    lft: 378
+    rght: 379
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7.3
+    name: SOC2-CC7-CC7.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC7
+    title: CC7.3
+    description: The entity evaluates security events to determine whether they could
+      or have resulted in a failure of the entity to meet its objectives (security
+      incidents) and, if so, takes actions to prevent or address such failures.
+    level: 2
+    lft: 381
+    rght: 392
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7.3.1
+    name: SOC2-CC7-CC7.3-CC7.3.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC7-CC7.3
+    title: CC7.3.1
+    description: Responds to Security Incidents — Procedures are in place for responding
+      to security incidents and evaluating the effectiveness of those policies and
+      procedures on a periodic basis.
+    level: 3
+    lft: 382
+    rght: 383
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7.3.2
+    name: SOC2-CC7-CC7.3-CC7.3.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC7-CC7.3
+    title: CC7.3.2
+    description: Communicates and Reviews Detected Security Events — Detected security
+      events are communicated to and reviewed by the individuals responsible for the
+      management of the security program and actions are taken, if necessary.
+    level: 3
+    lft: 384
+    rght: 385
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7.3.3
+    name: SOC2-CC7-CC7.3-CC7.3.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC7-CC7.3
+    title: CC7.3.3
+    description: Develops and Implements Procedures to Analyze Security Incidents
+      — Procedures are in place to analyze security incidents and determine system
+      impact.
+    level: 3
+    lft: 386
+    rght: 387
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7.3.4
+    name: SOC2-CC7-CC7.3-CC7.3.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC7-CC7.3
+    title: CC7.3.4
+    description: Assesses the Impact on Personal Information — Detected security events
+      are evaluated to determine whether they could or did result in the unauthorized
+      disclosure or use of personal information and whether there has been a failure
+      to comply with applicable laws or regulations.
+    level: 3
+    lft: 388
+    rght: 389
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7.3.5
+    name: SOC2-CC7-CC7.3-CC7.3.5
+    order: 5
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC7-CC7.3
+    title: CC7.3.5
+    description: Determines Personal Information Used or Disclosed — When an unauthorized
+      use or disclosure of personal information has occurred, the affected information
+      is identified.
+    level: 3
+    lft: 390
+    rght: 391
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7.4
+    name: SOC2-CC7-CC7.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC7
+    title: CC7.4
+    description: The entity responds to identified security incidents by executing
+      a defined incident response program to understand, contain, remediate, and communicate
+      security incidents, as appropriate.
+    level: 2
+    lft: 393
+    rght: 420
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7.4.1
+    name: SOC2-CC7-CC7.4-CC7.4.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC7-CC7.4
+    title: CC7.4.1
+    description: Assigns Roles and Responsibilities — Roles and responsibilities for
+      the design, implementation, maintenance, and execution of the incident response
+      program are assigned, including the use of external resources when necessary.
+    level: 3
+    lft: 394
+    rght: 395
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7.4.2
+    name: SOC2-CC7-CC7.4-CC7.4.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC7-CC7.4
+    title: CC7.4.2
+    description: Contains Security Incidents — Procedures are in place to contain
+      security incidents that actively threaten entity objectives.
+    level: 3
+    lft: 396
+    rght: 397
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7.4.3
+    name: SOC2-CC7-CC7.4-CC7.4.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC7-CC7.4
+    title: CC7.4.3
+    description: Mitigates Ongoing Security Incidents — Procedures are in place to
+      mitigate the effects of ongoing security incidents.
+    level: 3
+    lft: 398
+    rght: 399
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7.4.4
+    name: SOC2-CC7-CC7.4-CC7.4.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC7-CC7.4
+    title: CC7.4.4
+    description: Ends Threats Posed by Security Incidents — Procedures are in place
+      to end the threats posed by security incidents through closure of the vulnerability,
+      removal of unauthorized access, and other remediation actions.
+    level: 3
+    lft: 400
+    rght: 401
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7.4.5
+    name: SOC2-CC7-CC7.4-CC7.4.5
+    order: 5
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC7-CC7.4
+    title: CC7.4.5
+    description: Restores Operations — Procedures are in place to restore data and
+      business operations to an interim state that permits the achievement of entity
+      objectives.
+    level: 3
+    lft: 402
+    rght: 403
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7.4.6
+    name: SOC2-CC7-CC7.4-CC7.4.6
+    order: 6
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC7-CC7.4
+    title: CC7.4.6
+    description: Develops and Implements Communication Protocols for Security Incidents
+      — Protocols for communicating security incidents and actions taken to affected
+      parties are developed and implemented to meet the entity's objectives.
+    level: 3
+    lft: 404
+    rght: 405
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7.4.7
+    name: SOC2-CC7-CC7.4-CC7.4.7
+    order: 7
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC7-CC7.4
+    title: CC7.4.7
+    description: Obtains Understanding of Nature of Incident and Determines Containment
+      Strategy — An understanding of the nature (for example, the method by which
+      the incident occurred and the affected system resources) and severity of the
+      security incident is obtained to determine the appropriate containment strategy,
+      including (1) a determination of the appropriate response time frame, and (2)
+      the determination and execution of the containment approach.
+    level: 3
+    lft: 406
+    rght: 407
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7.4.8
+    name: SOC2-CC7-CC7.4-CC7.4.8
+    order: 8
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC7-CC7.4
+    title: CC7.4.8
+    description: Remediates Identified Vulnerabilities — Identified vulnerabilities
+      are remediated through the development and execution of remediation activities.
+    level: 3
+    lft: 408
+    rght: 409
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7.4.9
+    name: SOC2-CC7-CC7.4-CC7.4.9
+    order: 9
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC7-CC7.4
+    title: CC7.4.9
+    description: Communicates Remediation Activities — Remediation activities are
+      documented and communicated in accordance with the incident response program.
+    level: 3
+    lft: 410
+    rght: 411
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7.4.10
+    name: SOC2-CC7-CC7.4-CC7.4.10
+    order: 10
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC7-CC7.4
+    title: CC7.4.10
+    description: Evaluates the Effectiveness of Incident Response — The design of
+      incident response activities is evaluated for effectiveness on a periodic basis.
+    level: 3
+    lft: 412
+    rght: 413
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7.4.11
+    name: SOC2-CC7-CC7.4-CC7.4.11
+    order: 11
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC7-CC7.4
+    title: CC7.4.11
+    description: Periodically Evaluates Incidents — Periodically, management reviews
+      incidents related to security, availability, processing integrity, confidentiality,
+      and privacy and identifies the need for system changes based on incident patterns
+      and root causes.
+    level: 3
+    lft: 414
+    rght: 415
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7.4.12
+    name: SOC2-CC7-CC7.4-CC7.4.12
+    order: 12
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC7-CC7.4
+    title: CC7.4.12
+    description: Communicates Unauthorized Use and Disclosure — Events that resulted
+      in unauthorized use or disclosure of personal information are communicated to
+      the data subjects, legal and regulatory authorities, and others as required.
+    level: 3
+    lft: 416
+    rght: 417
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7.4.13
+    name: SOC2-CC7-CC7.4-CC7.4.13
+    order: 13
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC7-CC7.4
+    title: CC7.4.13
+    description: Application of Sanctions — The conduct of individuals and organizations
+      operating under the authority of the entity and involved in the unauthorized
+      use or disclosure of personal information is evaluated and, if appropriate,
+      sanctioned in accordance with entity policies and legal and regulatory requirements.
+    level: 3
+    lft: 418
+    rght: 419
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7.5
+    name: SOC2-CC7-CC7.5
+    order: 5
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC7
+    title: CC7.5
+    description: The entity identifies, develops, and implements activities to recover
+      from identified security incidents.
+    level: 2
+    lft: 421
+    rght: 434
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7.5.1
+    name: SOC2-CC7-CC7.5-CC7.5.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC7-CC7.5
+    title: CC7.5.1
+    description: Restores the Affected Environment — The activities restore the affected
+      environment to functional operation by rebuilding systems, updating software,
+      installing patches, and changing configurations, as needed.
+    level: 3
+    lft: 422
+    rght: 423
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7.5.2
+    name: SOC2-CC7-CC7.5-CC7.5.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC7-CC7.5
+    title: CC7.5.2
+    description: Communicates Information About the Event — Communications about the
+      nature of the incident, recovery actions taken, and activities required for
+      the prevention of future security events are made to management and others as
+      appropriate (internal and external).
+    level: 3
+    lft: 424
+    rght: 425
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7.5.3
+    name: SOC2-CC7-CC7.5-CC7.5.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC7-CC7.5
+    title: CC7.5.3
+    description: Determines Root Cause of the Event — The root cause of the event
+      is determined.
+    level: 3
+    lft: 426
+    rght: 427
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7.5.4
+    name: SOC2-CC7-CC7.5-CC7.5.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC7-CC7.5
+    title: CC7.5.4
+    description: Implements Changes to Prevent and Detect Recurrences — Additional
+      architecture or changes to preventive and detective controls, or both, are implemented
+      to prevent and detect recurrences on a timely basis.
+    level: 3
+    lft: 428
+    rght: 429
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7.5.5
+    name: SOC2-CC7-CC7.5-CC7.5.5
+    order: 5
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC7-CC7.5
+    title: CC7.5.5
+    description: Improves Response and Recovery Procedures — Lessons learned are analyzed,
+      and the incident response plan and recovery procedures are improved.
+    level: 3
+    lft: 430
+    rght: 431
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC7.5.6
+    name: SOC2-CC7-CC7.5-CC7.5.6
+    order: 6
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC7-CC7.5
+    title: CC7.5.6
+    description: Implements Incident Recovery Plan Testing — Incident recovery plan
+      testing is performed on a periodic basis. The testing includes (1) development
+      of testing scenarios based on threat likelihood and magnitude; (2) consideration
+      of relevant system components from across the entity that can impair availability;
+      (3) scenarios that consider the potential for the lack of availability of key
+      personnel; and (4) revision of continuity plans and systems based on test results.
+    level: 3
+    lft: 432
+    rght: 433
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC8
+    name: SOC2-CC8
+    order: 8
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2
+    title: Change Management
+    description: ''
+    level: 1
+    lft: 436
+    rght: 469
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC8.1
+    name: SOC2-CC8-CC8.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC8
+    title: CC8.1
+    description: The entity authorizes, designs, develops or acquires, configures,
+      documents, tests, approves, and implements changes to infrastructure, data,
+      software, and procedures to meet its objectives.
+    level: 2
+    lft: 437
+    rght: 468
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC8.1.1
+    name: SOC2-CC8-CC8.1-CC8.1.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC8-CC8.1
+    title: CC8.1.1
+    description: Manages Changes Throughout the System Lifecycle — A process for managing
+      system changes throughout the lifecycle of the system and its components (infrastructure,
+      data, software and procedures) is used to support system availability and processing
+      integrity.
+    level: 3
+    lft: 438
+    rght: 439
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC8.1.2
+    name: SOC2-CC8-CC8.1-CC8.1.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC8-CC8.1
+    title: CC8.1.2
+    description: Authorizes Changes — A process is in place to authorize system changes
+      prior to development.
+    level: 3
+    lft: 440
+    rght: 441
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC8.1.3
+    name: SOC2-CC8-CC8.1-CC8.1.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC8-CC8.1
+    title: CC8.1.3
+    description: Designs and Develops Changes — A process is in place to design and
+      develop system changes.
+    level: 3
+    lft: 442
+    rght: 443
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC8.1.4
+    name: SOC2-CC8-CC8.1-CC8.1.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC8-CC8.1
+    title: CC8.1.4
+    description: Documents Changes — A process is in place to document system changes
+      to support ongoing maintenance of the system and to support system users in
+      performing their responsibilities.
+    level: 3
+    lft: 444
+    rght: 445
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC8.1.5
+    name: SOC2-CC8-CC8.1-CC8.1.5
+    order: 5
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC8-CC8.1
+    title: CC8.1.5
+    description: Tracks System Changes — A process is in place to track system changes
+      prior to implementation.
+    level: 3
+    lft: 446
+    rght: 447
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC8.1.6
+    name: SOC2-CC8-CC8.1-CC8.1.6
+    order: 6
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC8-CC8.1
+    title: CC8.1.6
+    description: Configures Software — A process is in place to select and implement
+      the configuration parameters used to control the functionality of software.
+    level: 3
+    lft: 448
+    rght: 449
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC8.1.7
+    name: SOC2-CC8-CC8.1-CC8.1.7
+    order: 7
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC8-CC8.1
+    title: CC8.1.7
+    description: Tests System Changes — A process is in place to test system changes
+      prior to implementation.
+    level: 3
+    lft: 450
+    rght: 451
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC8.1.8
+    name: SOC2-CC8-CC8.1-CC8.1.8
+    order: 8
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC8-CC8.1
+    title: CC8.1.8
+    description: Approves System Changes — A process is in place to approve system
+      changes prior to implementation.
+    level: 3
+    lft: 452
+    rght: 453
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC8.1.9
+    name: SOC2-CC8-CC8.1-CC8.1.9
+    order: 9
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC8-CC8.1
+    title: CC8.1.9
+    description: Deploys System Changes — A process is in place to implement system
+      changes.
+    level: 3
+    lft: 454
+    rght: 455
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC8.1.10
+    name: SOC2-CC8-CC8.1-CC8.1.10
+    order: 10
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC8-CC8.1
+    title: CC8.1.10
+    description: Identifies and Evaluates System Changes — Objectives affected by
+      system changes are identified, and the ability of the modified system to meet
+      the objectives is evaluated throughout the system development life cycle.
+    level: 3
+    lft: 456
+    rght: 457
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC8.1.11
+    name: SOC2-CC8-CC8.1-CC8.1.11
+    order: 11
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC8-CC8.1
+    title: CC8.1.11
+    description: Identifies Changes in Infrastructure, Data, Software, and Procedures
+      Required to Remediate Incidents — Changes in infrastructure, data, software,
+      and procedures required to remediate incidents to continue to meet objectives
+      are identified, and the change process is initiated upon identification.
+    level: 3
+    lft: 458
+    rght: 459
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC8.1.12
+    name: SOC2-CC8-CC8.1-CC8.1.12
+    order: 12
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC8-CC8.1
+    title: CC8.1.12
+    description: Creates Baseline Configuration of IT Technology — A baseline configuration
+      of IT and control systems is created and maintained.
+    level: 3
+    lft: 460
+    rght: 461
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC8.1.13
+    name: SOC2-CC8-CC8.1-CC8.1.13
+    order: 13
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC8-CC8.1
+    title: CC8.1.13
+    description: Provides for Changes Necessary in Emergency Situations — A process
+      is in place for authorizing, designing, testing, approving and implementing
+      changes necessary in emergency situations (that is, changes that need to be
+      implemented in an urgent timeframe).
+    level: 3
+    lft: 462
+    rght: 463
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC8.1.14
+    name: SOC2-CC8-CC8.1-CC8.1.14
+    order: 14
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC8-CC8.1
+    title: CC8.1.14
+    description: Protects Confidential Information — The entity protects confidential
+      information during system design, development, testing, implementation, and
+      change processes to meet the entity’s objectives related to confidentiality.
+    level: 3
+    lft: 464
+    rght: 465
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC8.1.15
+    name: SOC2-CC8-CC8.1-CC8.1.15
+    order: 15
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC8-CC8.1
+    title: CC8.1.15
+    description: Protects Personal Information — The entity protects personal information
+      during system design, development, testing, implementation, and change processes
+      to meet the entity’s objectives related to privacy.
+    level: 3
+    lft: 466
+    rght: 467
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC9
+    name: SOC2-CC9
+    order: 9
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2
+    title: Risk Mitigation
+    description: ''
+    level: 1
+    lft: 470
+    rght: 503
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC9.1
+    name: SOC2-CC9-CC9.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC9
+    title: CC9.1
+    description: The entity identifies, selects, and develops risk mitigation activities
+      for risks arising from potential business disruptions.
+    level: 2
+    lft: 471
+    rght: 476
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC9.1.1
+    name: SOC2-CC9-CC9.1-CC9.1.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC9-CC9.1
+    title: CC9.1.1
+    description: Considers Mitigation of Risks of Business Disruption — Risk mitigation
+      activities include the development of planned policies, procedures, communications,
+      and alternative processing solutions to respond to, mitigate, and recover from
+      security events that disrupt business operations. Those policies and procedures
+      include monitoring processes and information and communications to meet the
+      entity's objectives during response, mitigation, and recovery efforts.
+    level: 3
+    lft: 472
+    rght: 473
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC9.1.2
+    name: SOC2-CC9-CC9.1-CC9.1.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC9-CC9.1
+    title: CC9.1.2
+    description: Considers the Use of Insurance to Mitigate Financial Impact Risks
+      — The risk management activities consider the use of insurance to offset the
+      financial impact of loss events that would otherwise impair the ability of the
+      entity to meet its objectives.
+    level: 3
+    lft: 474
+    rght: 475
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC9.2
+    name: SOC2-CC9-CC9.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC9
+    title: CC9.2
+    description: The entity assesses and manages risks associated with vendors and
+      business partners.
+    level: 2
+    lft: 477
+    rght: 502
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC9.2.1
+    name: SOC2-CC9-CC9.2-CC9.2.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC9-CC9.2
+    title: CC9.2.1
+    description: Establishes Requirements for Vendor and Business Partner Engagements
+      — The entity establishes specific requirements for a vendor and business partner
+      engagement that includes (1) scope of services and product specifications, (2)
+      roles and responsibilities, (3) compliance requirements, and (4) service levels.
+    level: 3
+    lft: 478
+    rght: 479
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC9.2.2
+    name: SOC2-CC9-CC9.2-CC9.2.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC9-CC9.2
+    title: CC9.2.2
+    description: Assesses Vendor and Business Partner Risks — The entity assesses,
+      on a periodic basis, the risks that vendors and business partners (and those
+      entities’ vendors and business partners) represent to the achievement of the
+      entity's objectives.
+    level: 3
+    lft: 480
+    rght: 481
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC9.2.3
+    name: SOC2-CC9-CC9.2-CC9.2.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC9-CC9.2
+    title: CC9.2.3
+    description: Assigns Responsibility and Accountability for Managing Vendors and
+      Business Partners — The entity assigns responsibility and accountability for
+      the management of risks associated with vendors and business partners.
+    level: 3
+    lft: 482
+    rght: 483
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC9.2.4
+    name: SOC2-CC9-CC9.2-CC9.2.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC9-CC9.2
+    title: CC9.2.4
+    description: Establishes Communication Protocols for Vendors and Business Partners
+      — The entity establishes communication and resolution protocols for service
+      or product issues related to vendors and business partners.
+    level: 3
+    lft: 484
+    rght: 485
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC9.2.5
+    name: SOC2-CC9-CC9.2-CC9.2.5
+    order: 5
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC9-CC9.2
+    title: CC9.2.5
+    description: Establishes Exception Handling Procedures From Vendors and Business
+      Partners — The entity establishes exception handling procedures for service
+      or product issues related to vendors and business partners.
+    level: 3
+    lft: 486
+    rght: 487
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC9.2.6
+    name: SOC2-CC9-CC9.2-CC9.2.6
+    order: 6
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC9-CC9.2
+    title: CC9.2.6
+    description: Assesses Vendor and Business Partner Performance — The entity periodically
+      assesses the performance of vendors and business partners.
+    level: 3
+    lft: 488
+    rght: 489
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC9.2.7
+    name: SOC2-CC9-CC9.2-CC9.2.7
+    order: 7
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC9-CC9.2
+    title: CC9.2.7
+    description: Implements Procedures for Addressing Issues Identified During Vendor
+      and Business Partner Assessments — The entity implements procedures for addressing
+      issues identified with vendor and business partner relationships.
+    level: 3
+    lft: 490
+    rght: 491
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC9.2.8
+    name: SOC2-CC9-CC9.2-CC9.2.8
+    order: 8
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC9-CC9.2
+    title: CC9.2.8
+    description: Implements Procedures for Terminating Vendor and Business Partner
+      Relationships — The entity implements procedures for terminating vendor and
+      business partner relationships.
+    level: 3
+    lft: 492
+    rght: 493
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC9.2.9
+    name: SOC2-CC9-CC9.2-CC9.2.9
+    order: 9
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC9-CC9.2
+    title: CC9.2.9
+    description: Obtains Confidentiality Commitments from Vendors and Business Partners
+      — The entity obtains confidentiality commitments that are consistent with the
+      entity’s confidentiality commitments and requirements from vendors and business
+      partners who have access to confidential information.
+    level: 3
+    lft: 494
+    rght: 495
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC9.2.10
+    name: SOC2-CC9-CC9.2-CC9.2.10
+    order: 10
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC9-CC9.2
+    title: CC9.2.10
+    description: Assesses Compliance With Confidentiality Commitments of Vendors and
+      Business Partners — On a periodic and as-needed basis, the entity assesses compliance
+      by vendors and business partners with the entity’s confidentiality commitments
+      and requirements.
+    level: 3
+    lft: 496
+    rght: 497
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC9.2.11
+    name: SOC2-CC9-CC9.2-CC9.2.11
+    order: 11
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC9-CC9.2
+    title: CC9.2.11
+    description: Obtains Privacy Commitments from Vendors and Business Partners —
+      The entity obtains privacy commitments, consistent with the entity’s privacy
+      commitments and requirements, from vendors and business partners who have access
+      to personal information.
+    level: 3
+    lft: 498
+    rght: 499
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: CC9.2.12
+    name: SOC2-CC9-CC9.2-CC9.2.12
+    order: 12
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-CC9-CC9.2
+    title: CC9.2.12
+    description: Assesses Compliance with Privacy Commitments of Vendors and Business
+      Partners — On a periodic and as-needed basis, the entity assesses compliance
+      by vendors and business partners with the entity’s privacy commitments and requirements
+      and takes corrective action as necessary.
+    level: 3
+    lft: 500
+    rght: 501
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A
+    name: SOC2-A
+    order: 10
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2
+    title: Additional Criteria for Availability
+    description: ''
+    level: 1
+    lft: 504
+    rght: 541
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A1.1
+    name: SOC2-A-A1.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-A
+    title: A1.1
+    description: The entity maintains, monitors, and evaluates current processing
+      capacity and use of system components (infrastructure, data, and software) to
+      manage capacity demand and to enable the implementation of additional capacity
+      to help meet its objectives.
+    level: 2
+    lft: 505
+    rght: 512
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A1.1.1
+    name: SOC2-A-A1.1-A1.1.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-A-A1.1
+    title: A1.1.1
+    description: Measures Current Usage — The use of the system components is measured
+      to establish a baseline for capacity management and to use when evaluating the
+      risk of impaired availability due to capacity constraints.
+    level: 3
+    lft: 506
+    rght: 507
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A1.1.2
+    name: SOC2-A-A1.1-A1.1.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-A-A1.1
+    title: A1.1.2
+    description: Forecasts Capacity — The expected average and peak use of system
+      components is forecasted and compared to system capacity and associated tolerances.
+      Forecasting considers capacity in the event of the failure of system components
+      that constrain capacity.
+    level: 3
+    lft: 508
+    rght: 509
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A1.1.3
+    name: SOC2-A-A1.1-A1.1.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-A-A1.1
+    title: A1.1.3
+    description: Makes Changes Based on Forecasts — The system change management process
+      is initiated when forecasted usage exceeds capacity tolerances.
+    level: 3
+    lft: 510
+    rght: 511
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A1.2
+    name: SOC2-A-A1.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-A
+    title: A1.2
+    description: The entity authorizes, designs, develops or acquires, implements,
+      operates, approves, maintains, and monitors environmental protections, software,
+      data back-up processes, and recovery infrastructure to meet its objectives.
+    level: 2
+    lft: 513
+    rght: 534
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A1.2.1
+    name: SOC2-A-A1.2-A1.2.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-A-A1.2
+    title: A1.2.1
+    description: Identifies Environmental Threats — As part of the risk assessment
+      process, management identifies environmental threats that could impair the availability
+      of the system, including threats resulting from adverse weather, failure of
+      environmental control systems, electrical discharge, fire, and water.
+    level: 3
+    lft: 514
+    rght: 515
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A1.2.2
+    name: SOC2-A-A1.2-A1.2.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-A-A1.2
+    title: A1.2.2
+    description: Designs Detection Measures — Detection measures are implemented to
+      identify anomalies that could result from environmental threat events.
+    level: 3
+    lft: 516
+    rght: 517
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A1.2.3
+    name: SOC2-A-A1.2-A1.2.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-A-A1.2
+    title: A1.2.3
+    description: Implements and Maintains Environmental Protection Mechanisms — Management
+      implements and maintains environmental protection mechanisms to prevent and
+      mitigate against environmental events.
+    level: 3
+    lft: 518
+    rght: 519
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A1.2.4
+    name: SOC2-A-A1.2-A1.2.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-A-A1.2
+    title: A1.2.4
+    description: Implements Alerts to Analyze Anomalies — Management implements alerts
+      that are communicated to personnel for analysis to identify environmental threat
+      events.
+    level: 3
+    lft: 520
+    rght: 521
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A1.2.5
+    name: SOC2-A-A1.2-A1.2.5
+    order: 5
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-A-A1.2
+    title: A1.2.5
+    description: Responds to Environmental Threat Events — Procedures are in place
+      for responding to environmental threat events and for evaluating the effectiveness
+      of those policies and procedures on a periodic basis. This includes automatic
+      mitigation systems (for example, uninterruptable power system and generator
+      back-up subsystem).
+    level: 3
+    lft: 522
+    rght: 523
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A1.2.6
+    name: SOC2-A-A1.2-A1.2.6
+    order: 6
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-A-A1.2
+    title: A1.2.6
+    description: Communicates and Reviews Detected Environmental Threat Events — Detected
+      environmental threat events are communicated to and reviewed by the individuals
+      responsible for the management of the system, and actions are taken, if necessary.
+    level: 3
+    lft: 524
+    rght: 525
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A1.2.7
+    name: SOC2-A-A1.2-A1.2.7
+    order: 7
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-A-A1.2
+    title: A1.2.7
+    description: Determines Data Requiring Backup — Data is evaluated to determine
+      whether backup is required.
+    level: 3
+    lft: 526
+    rght: 527
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A1.2.8
+    name: SOC2-A-A1.2-A1.2.8
+    order: 8
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-A-A1.2
+    title: A1.2.8
+    description: Performs Data Backup — Procedures are in place for backing up data,
+      monitoring to detect back-up failures, and initiating corrective action when
+      such failures occur.
+    level: 3
+    lft: 528
+    rght: 529
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A1.2.9
+    name: SOC2-A-A1.2-A1.2.9
+    order: 9
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-A-A1.2
+    title: A1.2.9
+    description: Addresses Offsite Storage — Back-up data is stored in a location
+      at a distance from its principal storage location sufficient that the likelihood
+      of a security or environmental threat event affecting both sets of data is reduced
+      to an appropriate level.
+    level: 3
+    lft: 530
+    rght: 531
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A1.2.10
+    name: SOC2-A-A1.2-A1.2.10
+    order: 10
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-A-A1.2
+    title: A1.2.10
+    description: Implements Alternate Processing Infrastructure — Measures are implemented
+      for migrating processing to alternate infrastructure in the event normal processing
+      infrastructure becomes unavailable.
+    level: 3
+    lft: 532
+    rght: 533
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A1.3
+    name: SOC2-A-A1.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-A
+    title: A1.3
+    description: The entity tests recovery plan procedures supporting system recovery
+      to meet its objectives.
+    level: 2
+    lft: 535
+    rght: 540
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A1.3.1
+    name: SOC2-A-A1.3-A1.3.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-A-A1.3
+    title: A1.3.1
+    description: Implements Business Continuity Plan Testing — Business continuity
+      plan testing is performed on a periodic basis. The testing includes (1) development
+      of testing scenarios based on threat likelihood and magnitude; (2) consideration
+      of system components from across the entity that can impair the availability;
+      (3) scenarios that consider the potential for the lack of availability of key
+      personnel; and (4) revision of continuity plans and systems based on test results.
+    level: 3
+    lft: 536
+    rght: 537
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A1.3.2
+    name: SOC2-A-A1.3-A1.3.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-A-A1.3
+    title: A1.3.2
+    description: Tests Integrity and Completeness of Back-Up Data — The integrity
+      and completeness of back-up information is tested on a periodic basis.
+    level: 3
+    lft: 538
+    rght: 539
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: C
+    name: SOC2-C
+    order: 11
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2
+    title: Additional Criteria for Confidentiality
+    description: ''
+    level: 1
+    lft: 542
+    rght: 555
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: C1.1
+    name: SOC2-C-C1.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-C
+    title: C1.1
+    description: The entity identifies and maintains confidential information to meet
+      the entity’s objectives related to confidentiality.
+    level: 2
+    lft: 543
+    rght: 548
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: C1.1.1
+    name: SOC2-C-C1.1-C1.1.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-C-C1.1
+    title: C1.1.1
+    description: Identifies Confidential information — Procedures are in place to
+      identify and designate confidential information when it is received or created
+      and to determine the period over which the confidential information is to be
+      retained.
+    level: 3
+    lft: 544
+    rght: 545
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: C1.1.2
+    name: SOC2-C-C1.1-C1.1.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-C-C1.1
+    title: C1.1.2
+    description: Protects Confidential Information from Destruction — Procedures are
+      in place to protect confidential information from erasure or destruction during
+      the specified retention period of the information.
+    level: 3
+    lft: 546
+    rght: 547
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: C1.2
+    name: SOC2-C-C1.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-C
+    title: C1.2
+    description: The entity disposes of confidential information to meet the entity’s
+      objectives related to confidentiality.
+    level: 2
+    lft: 549
+    rght: 554
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: C1.2.1
+    name: SOC2-C-C1.2-C1.2.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-C-C1.2
+    title: C1.2.1
+    description: Identifies Confidential Information for Destruction — Procedures
+      are in place to identify confidential information requiring destruction when
+      the end of the retention period is reached.
+    level: 3
+    lft: 550
+    rght: 551
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: C1.2.2
+    name: SOC2-C-C1.2-C1.2.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-C-C1.2
+    title: C1.2.2
+    description: Destroys Confidential Information — Procedures are in place to erase
+      or otherwise destroy confidential information that has been identified for destruction.
+    level: 3
+    lft: 552
+    rght: 553
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PI1
+    name: SOC2-PI1
+    order: 12
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2
+    title: Additional Criteria for Processing Integrity
+    description: ''
+    level: 1
+    lft: 556
+    rght: 603
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PI1.1
+    name: SOC2-PI1-PI1.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-PI1
+    title: PI1.1
+    description: The entity obtains or generates, uses, and communicates relevant,
+      quality information regarding the objectives related to processing, including
+      definitions of data processed and product and service specifications, to support
+      the use of products and services.
+    level: 2
+    lft: 557
+    rght: 562
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PI1.1.1
+    name: SOC2-PI1-PI1.1-PI1.1.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-PI1-PI1.1
+    title: PI1.1.1
+    description: Identifies Information Specifications — The entity identifies information
+      specifications required to support the use of products and services.
+    level: 3
+    lft: 558
+    rght: 559
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PI1.1.2
+    name: SOC2-PI1-PI1.1-PI1.1.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-PI1-PI1.1
+    title: PI1.1.2
+    description: 'Defines Data Necessary to Support a Product or Service — When data
+      is provided as part of a service or product or as part of a reporting obligation
+      related to a product or service: —  1. The definition of the data is available
+      to the users of the data —  2. The definition of the data includes the following
+      information: —  a. The population of events or instances included in the data
+      —  b. The nature of each element (for example, field) of the data (that is,
+      the event or instance to which the data element relates, for example, transaction
+      price of a sale of XYZ Corporation stock for the last trade in that stock on
+      a given day) —  c. Source(s) of the data —  d. The unit(s) of measurement of
+      data elements (for example, fields) —  e. The accuracy/correctness/precision
+      of measurement —  f. The uncertainty or confidence interval inherent in each
+      data element and in the population of those elements —  g. The date the data
+      was observed or the period of time during which the events relevant to the data
+      occurred —  h. The factors in addition to the date and period of time used to
+      determine the inclusion and exclusion of items in the data elements and population
+      —  3. The definition is complete and accurate. —  4. The description of the
+      data identifies any information that is necessary to understand each data element
+      and the population in a manner consistent with its definition and intended purpose
+      (meta-data) that has not been included within the data.'
+    level: 3
+    lft: 560
+    rght: 561
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PI1.2
+    name: SOC2-PI1-PI1.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-PI1
+    title: PI1.2
+    description: The entity implements policies and procedures over system inputs,
+      including controls over completeness and accuracy, to result in products, services,
+      and reporting to meet the entity’s objectives.
+    level: 2
+    lft: 563
+    rght: 570
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PI1.2.1
+    name: SOC2-PI1-PI1.2-PI1.2.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-PI1-PI1.2
+    title: PI1.2.1
+    description: Defines Characteristics of Processing Inputs — The characteristics
+      of processing inputs that are necessary to meet requirements are defined.
+    level: 3
+    lft: 564
+    rght: 565
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PI1.2.2
+    name: SOC2-PI1-PI1.2-PI1.2.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-PI1-PI1.2
+    title: PI1.2.2
+    description: Evaluates Processing Inputs — Processing inputs are evaluated for
+      compliance with defined input requirements.
+    level: 3
+    lft: 566
+    rght: 567
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PI1.2.3
+    name: SOC2-PI1-PI1.2-PI1.2.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-PI1-PI1.2
+    title: PI1.2.3
+    description: Creates and Maintains Records of System Inputs — Records of system
+      input activities are created and maintained completely and accurately in a timely
+      manner.
+    level: 3
+    lft: 568
+    rght: 569
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PI1.3
+    name: SOC2-PI1-PI1.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-PI1
+    title: PI1.3
+    description: The entity implements policies and procedures over system processing
+      to result in products, services, and reporting to meet the entity’s objectives.
+    level: 2
+    lft: 571
+    rght: 582
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PI1.3.1
+    name: SOC2-PI1-PI1.3-PI1.3.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-PI1-PI1.3
+    title: PI1.3.1
+    description: Defines Processing Specifications — The processing specifications
+      that are necessary to meet product or service requirements are defined.
+    level: 3
+    lft: 572
+    rght: 573
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PI1.3.2
+    name: SOC2-PI1-PI1.3-PI1.3.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-PI1-PI1.3
+    title: PI1.3.2
+    description: Defines Processing Activities — Processing activities are defined
+      to result in products or services that meet specifications.
+    level: 3
+    lft: 574
+    rght: 575
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PI1.3.3
+    name: SOC2-PI1-PI1.3-PI1.3.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-PI1-PI1.3
+    title: PI1.3.3
+    description: Detects and Corrects Production Errors — Errors in the production
+      process are detected and corrected in a timely manner.
+    level: 3
+    lft: 576
+    rght: 577
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PI1.3.4
+    name: SOC2-PI1-PI1.3-PI1.3.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-PI1-PI1.3
+    title: PI1.3.4
+    description: Records System Processing Activities — System processing activities
+      are recorded completely and accurately in a timely manner.
+    level: 3
+    lft: 578
+    rght: 579
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PI1.3.5
+    name: SOC2-PI1-PI1.3-PI1.3.5
+    order: 5
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-PI1-PI1.3
+    title: PI1.3.5
+    description: Processes Inputs — Inputs are processed completely, accurately, and
+      timely as authorized in accordance with defined processing activities.
+    level: 3
+    lft: 580
+    rght: 581
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PI1.4
+    name: SOC2-PI1-PI1.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-PI1
+    title: PI1.4
+    description: The entity implements policies and procedures to make available or
+      deliver output completely, accurately, and timely in accordance with specifications
+      to meet the entity’s objectives.
+    level: 2
+    lft: 583
+    rght: 592
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PI1.4.1
+    name: SOC2-PI1-PI1.4-PI1.4.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-PI1-PI1.4
+    title: PI1.4.1
+    description: Protects Output — Output is protected when stored or delivered, or
+      both, to prevent theft, destruction, corruption, or deterioration that would
+      prevent output from meeting specifications.
+    level: 3
+    lft: 584
+    rght: 585
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PI1.4.2
+    name: SOC2-PI1-PI1.4-PI1.4.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-PI1-PI1.4
+    title: PI1.4.2
+    description: Distributes Output Only to Intended Parties — Output is distributed
+      or made available only to intended parties.
+    level: 3
+    lft: 586
+    rght: 587
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PI1.4.3
+    name: SOC2-PI1-PI1.4-PI1.4.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-PI1-PI1.4
+    title: PI1.4.3
+    description: Distributes Output Completely and Accurately — Procedures are in
+      place to provide for the completeness, accuracy, and timeliness of distributed
+      output.
+    level: 3
+    lft: 588
+    rght: 589
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PI1.4.4
+    name: SOC2-PI1-PI1.4-PI1.4.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-PI1-PI1.4
+    title: PI1.4.4
+    description: Creates and Maintains Records of System Output Activities — Records
+      of system output activities are created and maintained completely and accurately
+      in a timely manner.
+    level: 3
+    lft: 590
+    rght: 591
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PI1.5
+    name: SOC2-PI1-PI1.5
+    order: 5
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-PI1
+    title: PI1.5
+    description: The entity implements policies and procedures to store inputs, items
+      in processing, and outputs completely, accurately, and timely in accordance
+      with system specifications to meet the entity’s objectives.
+    level: 2
+    lft: 593
+    rght: 602
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PI1.5.1
+    name: SOC2-PI1-PI1.5-PI1.5.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-PI1-PI1.5
+    title: PI1.5.1
+    description: Protects Stored Items — Stored items are protected to prevent theft,
+      corruption, destruction, or deterioration that would prevent output from meeting
+      specifications.
+    level: 3
+    lft: 594
+    rght: 595
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PI1.5.2
+    name: SOC2-PI1-PI1.5-PI1.5.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-PI1-PI1.5
+    title: PI1.5.2
+    description: Archives and Protects System Records — System records are archived,
+      and archives are protected against theft, corruption, destruction, or deterioration
+      that would prevent them from being used.
+    level: 3
+    lft: 596
+    rght: 597
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PI1.5.3
+    name: SOC2-PI1-PI1.5-PI1.5.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-PI1-PI1.5
+    title: PI1.5.3
+    description: Stores Data Completely and Accurately — Procedures are in place to
+      provide for the complete, accurate, and timely storage of data.
+    level: 3
+    lft: 598
+    rght: 599
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PI1.5.4
+    name: SOC2-PI1-PI1.5-PI1.5.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-PI1-PI1.5
+    title: PI1.5.4
+    description: Creates and Maintains Records of System Storage Activities — Records
+      of system storage activities are created and maintained completely and accurately
+      in a timely manner.
+    level: 3
+    lft: 600
+    rght: 601
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P
+    name: SOC2-P
+    order: 13
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2
+    title: Additional Criteria for Privacy
+    description: ''
+    level: 1
+    lft: 604
+    rght: 743
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P1.1
+    name: SOC2-P-P1.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P
+    title: P1.1
+    description: The entity provides notice to data subjects about its privacy practices
+      to meet the entity’s objectives related to privacy. The notice is updated and
+      communicated to data subjects in a timely manner for changes to the entity’s
+      privacy practices, including changes in the use of personal information, to
+      meet the entity’s objectives related to privacy.
+    level: 2
+    lft: 605
+    rght: 614
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P1.1.1
+    name: SOC2-P-P1.1-P1.1.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P1.1
+    title: P1.1.1
+    description: 'Communicates to Data Subjects — Notice is provided to data subjects
+      regarding the following: — — Purpose for collecting personal information — —
+      Choice and consent — — Types of personal information collected — — Methods of
+      collection (for example, use of cookies or other tracking techniques) — — Use,
+      retention, and disposal — — Access — — Disclosure to third parties — — Security
+      for privacy — — Quality, including data subjects’ responsibilities for quality
+      — — Monitoring and enforcement — If personal information is collected from sources
+      other than the individual, such sources are described in the privacy notice.'
+    level: 3
+    lft: 606
+    rght: 607
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P1.1.2
+    name: SOC2-P-P1.1-P1.1.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P1.1
+    title: P1.1.2
+    description: Provides Notice to Data Subjects — Notice is provided to data subjects
+      (1) at or before the time personal information is collected or as soon as practical
+      thereafter, (2) at or before the entity changes its privacy notice or as soon
+      as practical thereafter, or (3) before personal information is used for new
+      purposes not previously identified.
+    level: 3
+    lft: 608
+    rght: 609
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P1.1.3
+    name: SOC2-P-P1.1-P1.1.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P1.1
+    title: P1.1.3
+    description: Covers Entities and Activities in Notice — An objective description
+      of the entities and activities covered is included in the entity’s privacy notice.
+    level: 3
+    lft: 610
+    rght: 611
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P1.1.4
+    name: SOC2-P-P1.1-P1.1.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P1.1
+    title: P1.1.4
+    description: Uses Clear and Conspicuous Language — The entity’s privacy notice
+      is conspicuous and uses clear language.
+    level: 3
+    lft: 612
+    rght: 613
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P2.1
+    name: SOC2-P-P2.1
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P
+    title: P2.1
+    description: The entity communicates choices available regarding the collection,
+      use, retention, disclosure, and disposal of personal information to the data
+      subjects and the consequences, if any, of each choice. Explicit consent for
+      the collection, use, retention, disclosure, and disposal of personal information
+      is obtained from data subjects or other authorized persons, if required. Such
+      consent is obtained only for the intended purpose of the information to meet
+      the entity’s objectives related to privacy. The entity’s basis for determining
+      implicit consent for the collection, use, retention, disclosure, and disposal
+      of personal information is documented.
+    level: 2
+    lft: 615
+    rght: 628
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P2.1.1
+    name: SOC2-P-P2.1-P2.1.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P2.1
+    title: P2.1.1
+    description: Communicates to Data Subjects — Data subjects are informed (a) about
+      the choices available to them with respect to the collection, use, and disclosure
+      of personal information and (b) that implicit or explicit consent is required
+      to collect, use, and disclose personal information, unless a law or regulation
+      specifically requires or allows otherwise.
+    level: 3
+    lft: 616
+    rght: 617
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P2.1.2
+    name: SOC2-P-P2.1-P2.1.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P2.1
+    title: P2.1.2
+    description: Communicates Consequences of Denying or Withdrawing Consent — When
+      personal information is collected, data subjects are informed of the consequences
+      of refusing to provide personal information or denying or withdrawing consent
+      to use personal information for purposes identified in the notice.
+    level: 3
+    lft: 618
+    rght: 619
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P2.1.3
+    name: SOC2-P-P2.1-P2.1.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P2.1
+    title: P2.1.3
+    description: Obtains Implicit or Explicit Consent — Implicit or explicit consent
+      is obtained from data subjects at or before the time personal information is
+      collected or soon thereafter. The individual’s preferences expressed in his
+      or her consent are confirmed and implemented.
+    level: 3
+    lft: 620
+    rght: 621
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P2.1.4
+    name: SOC2-P-P2.1-P2.1.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P2.1
+    title: P2.1.4
+    description: Documents and Obtains Consent for New Purposes and Uses — If information
+      that was previously collected is to be used for purposes not previously identified
+      in the privacy notice, the new purpose is documented, the data subject is notified,
+      and implicit or explicit consent is obtained prior to such new use or purpose.
+    level: 3
+    lft: 622
+    rght: 623
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P2.1.5
+    name: SOC2-P-P2.1-P2.1.5
+    order: 5
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P2.1
+    title: P2.1.5
+    description: Obtains Explicit Consent for Sensitive Information — Explicit consent
+      is obtained directly from the data subject when sensitive personal information
+      is collected, used, or disclosed, unless a law or regulation specifically requires
+      otherwise.
+    level: 3
+    lft: 624
+    rght: 625
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P2.1.6
+    name: SOC2-P-P2.1-P2.1.6
+    order: 6
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P2.1
+    title: P2.1.6
+    description: Obtains Consent for Data Transfers — Consent is obtained before personal
+      information is transferred to or from an individual’s computer or other similar
+      device.
+    level: 3
+    lft: 626
+    rght: 627
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P3.1
+    name: SOC2-P-P3.1
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P
+    title: P3.1
+    description: Personal information is collected consistent with the entity’s objectives
+      related to privacy.
+    level: 2
+    lft: 629
+    rght: 638
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P3.1.1
+    name: SOC2-P-P3.1-P3.1.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P3.1
+    title: P3.1.1
+    description: Limits the Collection of Personal Information — The collection of
+      personal information is limited to that necessary to meet the entity’s objectives.
+    level: 3
+    lft: 630
+    rght: 631
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P3.1.2
+    name: SOC2-P-P3.1-P3.1.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P3.1
+    title: P3.1.2
+    description: Collects Information by Fair and Lawful Means — Methods of collecting
+      personal information are reviewed by management before they are implemented
+      to confirm that personal information is obtained (a) fairly, without intimidation
+      or deception, and (b) lawfully, adhering to all relevant rules of law, whether
+      derived from statute or common law, relating to the collection of personal information.
+    level: 3
+    lft: 632
+    rght: 633
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P3.1.3
+    name: SOC2-P-P3.1-P3.1.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P3.1
+    title: P3.1.3
+    description: Collects Information From Reliable Sources — Management confirms
+      that third parties from whom personal information is collected (that is, sources
+      other than the individual) are reliable sources that collect information fairly
+      and lawfully.
+    level: 3
+    lft: 634
+    rght: 635
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P3.1.4
+    name: SOC2-P-P3.1-P3.1.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P3.1
+    title: P3.1.4
+    description: Informs Data Subjects When Additional Information Is Acquired — Data
+      subjects are informed if the entity develops or acquires additional information
+      about them for its use.
+    level: 3
+    lft: 636
+    rght: 637
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P3.2
+    name: SOC2-P-P3.2
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P
+    title: P3.2
+    description: For information requiring explicit consent, the entity communicates
+      the need for such consent, as well as the consequences of a failure to provide
+      consent for the request for personal information, and obtains the consent prior
+      to the collection of the information to meet the entity’s objectives related
+      to privacy.
+    level: 2
+    lft: 639
+    rght: 644
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P3.2.1
+    name: SOC2-P-P3.2-P3.2.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P3.2
+    title: P3.2.1
+    description: Obtains Explicit Consent for Sensitive Information — Explicit consent
+      is obtained directly from the data subject when sensitive personal information
+      is collected, used, or disclosed, unless a law or regulation specifically requires
+      otherwise.
+    level: 3
+    lft: 640
+    rght: 641
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P3.2.2
+    name: SOC2-P-P3.2-P3.2.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P3.2
+    title: P3.2.2
+    description: Documents Explicit Consent to Retain Information — Documentation
+      of explicit consent for the collection, use, or disclosure of sensitive personal
+      information is retained in accordance with objectives related to privacy.
+    level: 3
+    lft: 642
+    rght: 643
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P4.1
+    name: SOC2-P-P4.1
+    order: 5
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P
+    title: P4.1
+    description: The entity limits the use of personal information to the purposes
+      identified in the entity’s objectives related to privacy.
+    level: 2
+    lft: 645
+    rght: 648
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P4.1.1
+    name: SOC2-P-P4.1-P4.1.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P4.1
+    title: P4.1.1
+    description: Uses Personal Information for Intended Purposes — Personal information
+      is used only for the intended purposes for which it was collected and only when
+      implicit or explicit consent has been obtained unless a law or regulation specifically
+      requires otherwise.
+    level: 3
+    lft: 646
+    rght: 647
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P4.2
+    name: SOC2-P-P4.2
+    order: 6
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P
+    title: P4.2
+    description: The entity retains personal information consistent with the entity’s
+      objectives related to privacy.
+    level: 2
+    lft: 649
+    rght: 654
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P4.2.1
+    name: SOC2-P-P4.2-P4.2.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P4.2
+    title: P4.2.1
+    description: Retains Personal Information — Personal information is retained for
+      no longer than necessary to fulfill the stated purposes, unless a law or regulation
+      specifically requires otherwise.
+    level: 3
+    lft: 650
+    rght: 651
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P4.2.2
+    name: SOC2-P-P4.2-P4.2.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P4.2
+    title: P4.2.2
+    description: Protects Personal Information — Policies and procedures have been
+      implemented to protect personal information from erasure or destruction during
+      the specified retention period of the information.
+    level: 3
+    lft: 652
+    rght: 653
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P4.3
+    name: SOC2-P-P4.3
+    order: 7
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P
+    title: P4.3
+    description: The entity securely disposes of personal information to meet the
+      entity’s objectives related to privacy.
+    level: 2
+    lft: 655
+    rght: 662
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P4.3.1
+    name: SOC2-P-P4.3-P4.3.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P4.3
+    title: P4.3.1
+    description: Captures, Identifies, and Flags Requests for Deletion — Requests
+      for deletion of personal information are captured, and information related to
+      the requests is identified and flagged for destruction to meet the entity’s
+      objectives related to privacy.
+    level: 3
+    lft: 656
+    rght: 657
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P4.3.2
+    name: SOC2-P-P4.3-P4.3.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P4.3
+    title: P4.3.2
+    description: Disposes of, Destroys, and Redacts Personal Information — Personal
+      information no longer retained is anonymized, disposed of, or destroyed in a
+      manner that prevents loss, theft, misuse, or unauthorized access.
+    level: 3
+    lft: 658
+    rght: 659
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P4.3.3
+    name: SOC2-P-P4.3-P4.3.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P4.3
+    title: P4.3.3
+    description: Destroys Personal Information — Policies and procedures are implemented
+      to erase or otherwise destroy personal information that has been identified
+      for destruction.
+    level: 3
+    lft: 660
+    rght: 661
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P5.1
+    name: SOC2-P-P5.1
+    order: 8
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P
+    title: P5.1
+    description: The entity grants identified and authenticated data subjects the
+      ability to access their stored personal information for review and, upon request,
+      provides physical or electronic copies of that information to data subjects
+      to meet the entity’s objectives related to privacy. If access is denied, data
+      subjects are informed of the denial and reason for such denial, as required,
+      to meet the entity’s objectives related to privacy.
+    level: 2
+    lft: 663
+    rght: 672
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P5.1.1
+    name: SOC2-P-P5.1-P5.1.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P5.1
+    title: P5.1.1
+    description: Authenticates Data Subjects’ Identity — The identity of data subjects
+      who request access to their personal information is authenticated before they
+      are given access to that information.
+    level: 3
+    lft: 664
+    rght: 665
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P5.1.2
+    name: SOC2-P-P5.1-P5.1.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P5.1
+    title: P5.1.2
+    description: Permits Data Subjects Access to Their Personal Information — Data
+      subjects are able to determine whether the entity maintains personal information
+      about them and, upon request, may obtain access to their personal information.
+    level: 3
+    lft: 666
+    rght: 667
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P5.1.3
+    name: SOC2-P-P5.1-P5.1.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P5.1
+    title: P5.1.3
+    description: Provides Understandable Personal Information Within Reasonable Time
+      — Personal information is provided to data subjects in an understandable form,
+      in a reasonable time frame, and at a reasonable cost, if any.
+    level: 3
+    lft: 668
+    rght: 669
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P5.1.4
+    name: SOC2-P-P5.1-P5.1.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P5.1
+    title: P5.1.4
+    description: Informs Data Subjects If Access Is Denied — When data subjects are
+      denied access to their personal information, the entity informs them of the
+      denial and the reason for the denial in a timely manner, unless prohibited by
+      law or regulation.
+    level: 3
+    lft: 670
+    rght: 671
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P5.2
+    name: SOC2-P-P5.2
+    order: 9
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P
+    title: P5.2
+    description: The entity corrects, amends, or appends personal information based
+      on information provided by data subjects and communicates such information to
+      third parties, as committed or required, to meet the entity’s objectives related
+      to privacy. If a request for correction is denied, data subjects are informed
+      of the denial and reason for such denial to meet the entity’s objectives related
+      to privacy.
+    level: 2
+    lft: 673
+    rght: 694
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P5.2.1
+    name: SOC2-P-P5.2-P5.2.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P5.2
+    title: P5.2.1
+    description: Communicates Denial of Access Requests — Data subjects are informed,
+      in writing, of the reason a request for access to their personal information
+      was denied, the source of the entity’s legal right to deny such access, if applicable,
+      and the individual’s right, if any, to challenge such denial, as specifically
+      permitted or required by law or regulation.
+    level: 3
+    lft: 674
+    rght: 675
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P5.2.2
+    name: SOC2-P-P5.2-P5.2.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P5.2
+    title: P5.2.2
+    description: Permits Data Subjects to Update or Correct Personal Information —
+      Data subjects are able to update or correct personal information held by the
+      entity. The entity provides such updated or corrected information to third parties
+      that were previously provided with the data subject’s personal information consistent
+      with the entity’s objective related to privacy.
+    level: 3
+    lft: 676
+    rght: 677
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P5.2.3
+    name: SOC2-P-P5.2-P5.2.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P5.2
+    title: P5.2.3
+    description: Communicates Denial of Correction Requests — Data subjects are informed,
+      in writing, about the reason a request for correction of personal information
+      was denied and how they may appeal.
+    level: 3
+    lft: 678
+    rght: 679
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P6.1
+    name: SOC2-P-P5.2-P6.1
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P5.2
+    title: P6.1
+    description: The entity discloses personal information to third parties with the
+      explicit consent of data subjects, and such consent is obtained prior to disclosure
+      to meet the entity’s objectives related to privacy.
+    level: 3
+    lft: 680
+    rght: 681
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P6.1.1
+    name: SOC2-P-P5.2-P6.1.1
+    order: 5
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P5.2
+    title: P6.1.1
+    description: Communicates Privacy Policies to Third Parties — Privacy policies
+      or other specific instructions or requirements for handling personal information
+      are communicated to third parties to whom personal information is disclosed.
+    level: 3
+    lft: 682
+    rght: 683
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P6.1.2
+    name: SOC2-P-P5.2-P6.1.2
+    order: 6
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P5.2
+    title: P6.1.2
+    description: Discloses Personal Information Only When Appropriate — Personal information
+      is disclosed to third parties only for the purposes for which it was collected
+      or created and only when implicit or explicit consent has been obtained from
+      the data subject, unless a law or regulation specifically requires otherwise.
+    level: 3
+    lft: 684
+    rght: 685
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P6.1.3
+    name: SOC2-P-P5.2-P6.1.3
+    order: 7
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P5.2
+    title: P6.1.3
+    description: Discloses Personal Information Only to Appropriate Third Parties
+      — Personal information is disclosed only to third parties who have agreements
+      with the entity to protect personal information in a manner consistent with
+      the relevant aspects of the entity’s privacy notice or other specific instructions
+      or requirements. The entity has procedures in place to evaluate that the third
+      parties have effective controls to meet the terms of the agreement, instructions,
+      or requirements.
+    level: 3
+    lft: 686
+    rght: 687
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P6.1.4
+    name: SOC2-P-P5.2-P6.1.4
+    order: 8
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P5.2
+    title: P6.1.4
+    description: Discloses Information to Third Parties for New Purposes and Uses
+      — Personal information is disclosed to third parties for new purposes or uses
+      only with the prior implicit or explicit consent of data subjects.
+    level: 3
+    lft: 688
+    rght: 689
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P6.2
+    name: SOC2-P-P5.2-P6.2
+    order: 9
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P5.2
+    title: P6.2
+    description: The entity creates and retains a complete, accurate, and timely record
+      of authorized disclosures of personal information to meet the entity’s objectives
+      related to privacy.
+    level: 3
+    lft: 690
+    rght: 691
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P6.2.1
+    name: SOC2-P-P5.2-P6.2.1
+    order: 10
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P5.2
+    title: P6.2.1
+    description: Creates and Retains Record of Authorized Disclosures — The entity
+      creates and maintains a record of authorized disclosures of personal information
+      that is complete, accurate, and timely.
+    level: 3
+    lft: 692
+    rght: 693
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P6.3
+    name: SOC2-P-P6.3
+    order: 10
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P
+    title: P6.3
+    description: The entity creates and retains a complete, accurate, and timely record
+      of detected or reported unauthorized disclosures (including breaches) of personal
+      information to meet the entity’s objectives related to privacy.
+    level: 2
+    lft: 695
+    rght: 698
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P6.3.1
+    name: SOC2-P-P6.3-P6.3.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P6.3
+    title: P6.3.1
+    description: Creates and Retains Record of Detected or Reported Unauthorized Disclosures
+      — The entity creates and maintains a record of detected or reported unauthorized
+      disclosures of personal information that is complete, accurate, and timely.
+    level: 3
+    lft: 696
+    rght: 697
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P6.4
+    name: SOC2-P-P6.4
+    order: 11
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P
+    title: P6.4
+    description: The entity obtains privacy commitments from vendors and other third
+      parties who have access to personal information to meet the entity’s objectives
+      related to privacy. The entity assesses those parties’ compliance on a periodic
+      and as-needed basis and takes corrective action, if necessary.
+    level: 2
+    lft: 699
+    rght: 704
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P6.4.1
+    name: SOC2-P-P6.4-P6.4.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P6.4
+    title: P6.4.1
+    description: Discloses Personal Information Only to Appropriate Third Parties
+      — Personal information is disclosed only to third parties who have agreements
+      with the entity to protect personal information in a manner consistent with
+      the relevant aspects of the entity’s privacy notice or other specific instructions
+      or requirements. The entity has procedures in place to evaluate that the third
+      parties have effective controls to meet the terms of the agreement, instructions,
+      or requirements.
+    level: 3
+    lft: 700
+    rght: 701
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P6.4.2
+    name: SOC2-P-P6.4-P6.4.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P6.4
+    title: P6.4.2
+    description: Remediates Misuse of Personal Information by a Third Party — The
+      entity takes remedial action in response to misuse of personal information by
+      a third party to whom the entity has transferred such information.
+    level: 3
+    lft: 702
+    rght: 703
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P6.5
+    name: SOC2-P-P6.5
+    order: 12
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P
+    title: P6.5
+    description: The entity obtains commitments from vendors and other third parties
+      with access to personal information to notify the entity in the event of actual
+      or suspected unauthorized disclosures of personal information. Such notifications
+      are reported to appropriate personnel and acted on in accordance with established
+      incident response procedures to meet the entity’s objectives related to privacy.
+    level: 2
+    lft: 705
+    rght: 710
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P6.5.1
+    name: SOC2-P-P6.5-P6.5.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P6.5
+    title: P6.5.1
+    description: Remediates Misuse of Personal Information by a Third Party — The
+      entity takes remedial action in response to misuse of personal information by
+      a third party to whom the entity has transferred such information.
+    level: 3
+    lft: 706
+    rght: 707
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P6.5.2
+    name: SOC2-P-P6.5-P6.5.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P6.5
+    title: P6.5.2
+    description: Reports Actual or Suspected Unauthorized Disclosures — A process
+      exists for obtaining commitments from vendors and other third parties to report
+      to the entity actual or suspected unauthorized disclosures of personal information.
+    level: 3
+    lft: 708
+    rght: 709
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P6.6
+    name: SOC2-P-P6.6
+    order: 13
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P
+    title: P6.6
+    description: The entity provides notification of breaches and incidents to affected
+      data subjects, regulators, and others to meet the entity’s objectives related
+      to privacy.
+    level: 2
+    lft: 711
+    rght: 716
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P6.6.1
+    name: SOC2-P-P6.6-P6.6.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P6.6
+    title: P6.6.1
+    description: Remediates Misuse of Personal Information by a Third Party — The
+      entity takes remedial action in response to misuse of personal information by
+      a third party to whom the entity has transferred such information.
+    level: 3
+    lft: 712
+    rght: 713
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P6.6.2
+    name: SOC2-P-P6.6-P6.6.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P6.6
+    title: P6.6.2
+    description: Provides Notice of Breaches and Incidents — The entity has a process
+      for providing notice of breaches and incidents to affected data subjects, regulators,
+      and others to meet the entity’s objectives related to privacy.
+    level: 3
+    lft: 714
+    rght: 715
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P6.7
+    name: SOC2-P-P6.7
+    order: 14
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P
+    title: P6.7
+    description: The entity provides data subjects with an accounting of the personal
+      information held and disclosure of the data subjects’ personal information,
+      upon the data subjects’ request, to meet the entity’s objectives related to
+      privacy.
+    level: 2
+    lft: 717
+    rght: 722
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P6.7.1
+    name: SOC2-P-P6.7-P6.7.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P6.7
+    title: P6.7.1
+    description: Identifies Types of Personal Information and Handling Process — The
+      types of personal information and sensitive personal information and the related
+      processes, systems, and third parties involved in the handling of such information
+      are identified.
+    level: 3
+    lft: 718
+    rght: 719
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P6.7.2
+    name: SOC2-P-P6.7-P6.7.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P6.7
+    title: P6.7.2
+    description: Captures, Identifies, and Communicates Requests for Information —
+      Requests for an accounting of personal information held and disclosures of the
+      data subjects’ personal information are captured, and information related to
+      the requests is identified and communicated to data subjects to meet the entity’s
+      objectives related to privacy.
+    level: 3
+    lft: 720
+    rght: 721
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P7.1
+    name: SOC2-P-P7.1
+    order: 15
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P
+    title: P7.1
+    description: The entity collects and maintains accurate, up-to-date, complete,
+      and relevant personal information to meet the entity’s objectives related to
+      privacy.
+    level: 2
+    lft: 723
+    rght: 728
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P7.1.1
+    name: SOC2-P-P7.1-P7.1.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P7.1
+    title: P7.1.1
+    description: Ensures Accuracy and Completeness of Personal Information — Personal
+      information is accurate and complete for the purposes for which it is to be
+      used.
+    level: 3
+    lft: 724
+    rght: 725
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P7.1.2
+    name: SOC2-P-P7.1-P7.1.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P7.1
+    title: P7.1.2
+    description: Ensures Relevance of Personal Information — Personal information
+      is relevant to the purposes for which it is to be used.
+    level: 3
+    lft: 726
+    rght: 727
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P8.1
+    name: SOC2-P-P8.1
+    order: 16
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P
+    title: P8.1
+    description: The entity implements a process for receiving, addressing, resolving,
+      and communicating the resolution of inquiries, complaints, and disputes from
+      data subjects and others and periodically monitors compliance to meet the entity’s
+      objectives related to privacy. Corrections and other necessary actions related
+      to identified deficiencies are made or taken in a timely manner.
+    level: 2
+    lft: 729
+    rght: 742
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P8.1.1
+    name: SOC2-P-P8.1-P8.1.1
+    order: 1
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P8.1
+    title: P8.1.1
+    description: Communicates to Data Subjects — Data subjects are informed about
+      how to contact the entity with inquiries, complaints, and disputes.
+    level: 3
+    lft: 730
+    rght: 731
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P8.1.2
+    name: SOC2-P-P8.1-P8.1.2
+    order: 2
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P8.1
+    title: P8.1.2
+    description: Addresses Inquiries, Complaints, and Disputes — A process is in place
+      to address inquiries, complaints, and disputes.
+    level: 3
+    lft: 732
+    rght: 733
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P8.1.3
+    name: SOC2-P-P8.1-P8.1.3
+    order: 3
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P8.1
+    title: P8.1.3
+    description: Documents and Communicates Dispute Resolution and Recourse — Each
+      complaint is addressed, and the resolution is documented and communicated to
+      the individual.
+    level: 3
+    lft: 734
+    rght: 735
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P8.1.4
+    name: SOC2-P-P8.1-P8.1.4
+    order: 4
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P8.1
+    title: P8.1.4
+    description: Documents and Reports Compliance Review Results — Compliance with
+      objectives related to privacy are reviewed and documented, and the results of
+      such reviews are reported to management. If problems are identified, remediation
+      plans are developed and implemented.
+    level: 3
+    lft: 736
+    rght: 737
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P8.1.5
+    name: SOC2-P-P8.1-P8.1.5
+    order: 5
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P8.1
+    title: P8.1.5
+    description: Documents and Reports Instances of Noncompliance — Instances of noncompliance
+      with objectives related to privacy are documented and reported and, if needed,
+      corrective and disciplinary measures are taken on a timely basis.
+    level: 3
+    lft: 738
+    rght: 739
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: P8.1.6
+    name: SOC2-P-P8.1-P8.1.6
+    order: 6
+    framework:
+    - SOC2-2017 Trust Services Criteria
+    parent:
+    - SOC2-P-P8.1
+    title: P8.1.6
+    description: Performs Ongoing Monitoring — Ongoing procedures are performed for
+      monitoring the effectiveness of controls over personal information and for taking
+      timely corrective actions when necessary.
+    level: 3
+    lft: 740
+    rght: 741
+    tree_id: 1

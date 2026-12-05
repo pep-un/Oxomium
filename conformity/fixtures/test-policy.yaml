@@ -1,83 +1,96 @@
-- model: conformity.policy
+- model: conformity.framework
   fields:
     name: Test policy
     version: 1
     publish_by: Oxomium
-    type: OTHER
-- model: conformity.measure
+    type: POL
+    language: en
+- model: conformity.requirement
   fields:
     code: TEST
     name: TEST
-    level: 0
     order: 1
-    policy:
+    framework:
     - Test policy
     parent: null
     title: Test policy
     description: ''
-    is_parent: true
-- model: conformity.measure
+    level: 0
+    lft: 1
+    rght: 12
+    tree_id: 1
+- model: conformity.requirement
   fields:
     code: A
-    name: NIST-A
-    level: 1
+    name: TEST-A
     order: 1
-    policy:
+    framework:
     - Test policy
     parent:
     - TEST
     title: Titre A
     description: ''
-    is_parent: true
-- model: conformity.measure
+    level: 1
+    lft: 2
+    rght: 7
+    tree_id: 1
+- model: conformity.requirement
   fields:
-    code: 1
-    name: NIST-A-1
-    level: 2
+    code: '1'
+    name: TEST-A-1
     order: 1
-    policy:
+    framework:
     - Test policy
     parent:
     - TEST-A
     title: Measure A-1
     description: This is the measure 1 of section A of Test policy.
-    is_parent: false
-- model: conformity.measure
-  fields:
-    code: 2
-    name: NIST-A-2
     level: 2
+    lft: 3
+    rght: 4
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '2'
+    name: TEST-A-2
     order: 2
-    policy:
+    framework:
     - Test policy
     parent:
     - TEST-A
     title: Measure A-2
     description: This is the measure 2 of section A of Test policy.
-    is_parent: false
-- model: conformity.measure
+    level: 2
+    lft: 5
+    rght: 6
+    tree_id: 1
+- model: conformity.requirement
   fields:
     code: B
-    name: NIST-B
-    level: 1
+    name: TEST-B
     order: 2
-    policy:
+    framework:
     - Test policy
     parent:
     - TEST
     title: Measure B
     description: This is the measure B of Test policy.
-    is_parent: false
-- model: conformity.measure
+    level: 1
+    lft: 8
+    rght: 9
+    tree_id: 1
+- model: conformity.requirement
   fields:
     code: C
-    name: NIST-C
-    level: 1
+    name: TEST-C
     order: 3
-    policy:
+    framework:
     - Test policy
     parent:
     - TEST
     title: Measure C
     description: This is the measure C of Test policy.
-    is_parent: false
+    level: 1
+    lft: 10
+    rght: 11
+    tree_id: 1

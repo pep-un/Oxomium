@@ -6,6 +6,8 @@ from .models import Requirement, Control, ControlPoint, Action, Finding, Conform
 
 @receiver(post_save, sender=Control)
 def control_post_save_bootstrap(instance: Control, **kwargs):
+    if kwargs.get('raw'):
+        return
     Control.controlpoint_bootstrap(instance)
 
 @receiver(pre_save, sender=ControlPoint)
@@ -13,10 +15,34 @@ def controlpoint_pre_save_status(sender, instance: ControlPoint, **kwargs):
     ControlPoint.update_status(instance)
 
 @receiver(pre_save, sender=Requirement)
-def requirement_pre_save_naming(instance, **kwargs):
+def requirement_pre_save_naming(instance, raw=False, using='default', **kwargs):
     """This function keep hierarchy of the Requirement working on each Requirement instantiation"""
     from .services.requirements import compute_hierarchy_fields
     compute_hierarchy_fields(instance)
+    if not raw:
+        return
+
+    manager = Requirement._base_manager.using(using)
+    if instance.pk:
+        existing_tree = manager.filter(pk=instance.pk).values(
+            'level', 'lft', 'rght', 'tree_id',
+        ).first()
+        if existing_tree:
+            incoming_rght = instance.rght
+            for field, value in existing_tree.items():
+                setattr(instance, field, value)
+            instance.rght = max(instance.rght, incoming_rght)
+            return
+
+    if instance.parent_id:
+        parent = manager.get(pk=instance.parent_id)
+        instance.level = parent.level + 1
+        instance.tree_id = parent.tree_id
+    else:
+        instance.level = 0
+        instance.tree_id = (
+            manager.order_by('-tree_id').values_list('tree_id', flat=True).first() or 0
+        ) + 1
 
 @receiver(post_save, sender=Action)
 def action_post_save_sync_findings(instance: Action, **kwargs):
@@ -53,6 +79,8 @@ def controlpoint_post_save_sync(instance: ControlPoint, **kwargs):
       - NONCOMPLIANT (current period) -> conformity = 0 (CTRL)
       - COMPLIANT    (current period) -> try conformity = 100 (CTRL) if no negatives remain
     """
+    if kwargs.get('raw'):
+        return
     if instance.is_current_period() and instance.is_final_status():
         for conf in instance.control.conformity.all():
             if instance.status == ControlPoint.Status.NONCOMPLIANT:

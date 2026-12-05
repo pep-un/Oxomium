@@ -89,7 +89,7 @@ class ConformityModelFullTests(TestCase):
         self.assertIn(str(self.r_child1), s)
 
         nk = self.c1.natural_key()
-        self.assertEqual(nk, (self.org, self.r_child1))
+        self.assertEqual(nk, (self.org.name, self.r_child1.name))
 
         # get_absolute_url depends on project urls; skip cleanly if route missing
         try:
