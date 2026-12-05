@@ -1,5 +1,6 @@
 from django.db import migrations, models
 import django.db.models.deletion
+from conformity.migration_operations import CreateModelIfNotExists
 
 
 def migrate_existing_evidence(apps, schema_editor):
@@ -114,7 +115,7 @@ class Migration(migrations.Migration):
     ]
 
     operations = [
-        migrations.CreateModel(
+        CreateModelIfNotExists(
             name='Evidence',
             fields=[
                 ('id', models.BigAutoField(auto_created=True, primary_key=True, serialize=False, verbose_name='ID')),

@@ -153,3 +153,41 @@ class EvidenceMigrationTests(TransactionTestCase):
             list(document_evidence.attachment.values_list('pk', flat=True)),
             [self.attachment.pk],
         )
+
+    def test_existing_evidence_table_from_partial_attempt_is_reused(self):
+        executor = MigrationExecutor(connection)
+        target_apps = executor.loader.project_state([self.migrate_to]).apps
+        Evidence = target_apps.get_model('conformity', 'Evidence')
+        ContentType = target_apps.get_model('contenttypes', 'ContentType')
+
+        with connection.schema_editor() as schema_editor:
+            schema_editor.create_model(Evidence)
+            for field in Evidence._meta.local_many_to_many:
+                schema_editor.delete_model(field.remote_field.through)
+
+        controlpoint_type = ContentType.objects.get_for_model(
+            target_apps.get_model('conformity', 'ControlPoint'),
+            for_concrete_model=False,
+        )
+        preexisting = Evidence.objects.create(
+            title='Partially migrated control evidence',
+            type='CTRL',
+            status='NOK',
+            organization_id=self.organization.pk,
+            source_content_type_id=controlpoint_type.pk,
+            source_object_id=self.control_point.pk,
+        )
+
+        executor = MigrationExecutor(connection)
+        executor.migrate([self.migrate_to])
+        self.migrated_to_target = True
+        migrated_apps = executor.loader.project_state([self.migrate_to]).apps
+        MigratedEvidence = migrated_apps.get_model('conformity', 'Evidence')
+
+        self.assertEqual(MigratedEvidence.objects.count(), 5)
+        existing = MigratedEvidence.objects.get(pk=preexisting.pk)
+        self.assertEqual(existing.title, 'Partially migrated control evidence')
+        self.assertEqual(
+            list(existing.conformity.values_list('pk', flat=True)),
+            [self.conformity.pk],
+        )
