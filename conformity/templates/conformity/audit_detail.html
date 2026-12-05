@@ -72,7 +72,7 @@
             <br />
         </div>
         <div class="col-md-4">
-            <div class="card bg-warning text-white">
+            <div class="card text-bg-warning">
                 <div class="card-header position-relative"> Minor
                     <span class="badge bg-light text-black position-absolute top-50 end-0 translate-middle-y me-3"> {{ audit.get_minor_findings | length }} </span>
                 </div>
@@ -90,7 +90,7 @@
             <br />
         </div>
         <div class="col-md-4">
-            <div class="card bg-info text-white">
+            <div class="card text-bg-info">
                 <div class="card-header position-relative"> Opportunity for improvement
                     <span class="badge bg-light text-black position-absolute top-50 end-0 translate-middle-y me-3"> {{ audit.get_observation_findings | length }} </span>
                 </div>
@@ -110,7 +110,7 @@
         <div class="col-md-4">
             <div class="card bg-light text-dark border">
                 <div class="card-header position-relative"> Comment
-                    <span class="badge text-bg-dark position-absolute top-50 end-0 translate-middle-y me-3"> {{ audit.get_other_findings | length }} </span>
+                    <span class="badge text-bg-secondary position-absolute top-50 end-0 translate-middle-y me-3"> {{ audit.get_other_findings | length }} </span>
                 </div>
                 <ul class="list-group list-group-flush">
                     {% for finding in audit.get_other_findings %}
@@ -132,7 +132,7 @@
                 </div>
                 <ul class="list-group list-group-flush">
                     {% for finding in audit.get_positive_findings %}
-                        <a href="{% url 'conformity:finding_detail' finding.id %}" class="list-group-item list-group-item-positive">
+                        <a href="{% url 'conformity:finding_detail' finding.id %}" class="list-group-item list-group-item-success">
                             {% if finding.archived %}<i class="bi bi-archive"></i> {% endif%}
                             {{ finding.short_description }}
                         </a>

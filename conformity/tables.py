@@ -452,14 +452,14 @@ class AttachmentTable(BaseRichTable):
             <div class="d-flex flex-wrap gap-1 justify-content-center">
                 {% for org in record.organizations.all %}
                     <a href="{% url 'conformity:organization_detail' org.id %}">
-                        <span class="badge text-bg-dark px-3">
+                        <span class="badge text-bg-secondary px-3">
                             <i class="bi bi-building pe-2"></i>{{ org }}
                         </span>
                     </a>
                 {% endfor %}
                 {% for framework in record.frameworks.all %}
                     <a href="{% url 'conformity:framework_detail' framework.id %}#attachments">
-                        <span class="badge text-bg-primary px-3">
+                        <span class="badge text-bg-secondary px-3">
                             <i class="bi bi-card-checklist pe-2"></i>{{ framework }}
                         </span>
                     </a>
@@ -473,14 +473,14 @@ class AttachmentTable(BaseRichTable):
                 {% endfor %}
                 {% for audit in record.audits.all %}
                     <a href="{% url 'conformity:audit_detail' audit.id %}">
-                        <span class="badge text-bg-success px-3">
+                        <span class="badge text-bg-secondary px-3">
                             <i class="bi bi-ui-checks-grid pe-2"></i>{{ audit }}
                         </span>
                     </a>
                 {% endfor %}
                 {% for point in record.IndicatorPoint.all %}
                     <a href="{% url 'conformity:indicatorpoint_form' point.id %}">
-                        <span class="badge text-bg-info px-3">
+                        <span class="badge text-bg-secondary px-3">
                             <i class="bi bi-speedometer pe-2"></i>
                             {{ point.indicator.name }} · {{ point.period_start_date|date:"d-M-Y" }} – {{ point.period_end_date|date:"d-M-Y" }}
                         </span>
