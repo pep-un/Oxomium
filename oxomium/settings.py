@@ -214,7 +214,7 @@ CONSTANCE_CONFIG = {
         "Number of rows displayed per page in rich tables",
         int),
     'HOME_ITEMS_LIMIT': (
-        50,
+        10,
         "Maximum number of items displayed in each home dashboard list",
         int),
     'FEEDBACK_ALERT_LEVELS': (
