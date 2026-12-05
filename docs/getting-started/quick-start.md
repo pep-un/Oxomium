@@ -52,14 +52,16 @@ docker compose exec web python manage.py loaddata conformity/fixtures/iso-27001.
 
 The demo fixture is self-contained and can be loaded independently of the reference framework fixtures. It includes a small demonstration framework, three fictional organizations, conformity assessments, audits, findings, actions, controls, and control points.
 
+The importer assigns primary keys after those already in use, so loading the demo data does not replace existing database rows.
+
 ```shell
-python manage.py loaddata conformity/fixtures/demo-data.yaml
+python manage.py load_demo_data
 ```
 
 For Docker deployments:
 
 ```shell
-docker compose exec web python manage.py loaddata conformity/fixtures/demo-data.yaml
+docker compose exec web python manage.py load_demo_data
 ```
 
 Loading a fixture changes application data. Review the fixture and back up an existing production database before loading data into an established instance.
