@@ -492,6 +492,16 @@ class SharedUxComponentsTests(BaseDataMixin, TestCase):
         self.assertContains(response, reverse("conformity:audit_index"))
         self.assertNotContains(response, 'aria-label="Breadcrumb"')
 
+    def test_control_summary_uses_responsive_grid(self):
+        response = self.client.get(reverse("conformity:control_index"))
+        self.assertEqual(response.status_code, 200)
+        self.assertContains(response, 'class="col-12 col-xl-3"')
+        self.assertContains(response, 'class="row row-cols-2 row-cols-md-3 row-cols-xxl-6 g-3"')
+        self.assertContains(response, "Inventory")
+        self.assertContains(response, "Controls to evaluate")
+        for frequency in (1, 2, 4, 6, 12):
+            self.assertContains(response, f"status=TOBE&control__frequency={frequency}")
+
     def test_control_detail_uses_title_and_back_link(self):
         response = self.client.get(reverse("conformity:control_detail", args=[self.ctrl_q.pk]))
         self.assertEqual(response.status_code, 200)
