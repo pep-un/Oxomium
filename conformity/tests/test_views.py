@@ -508,3 +508,5 @@ class SharedUxComponentsTests(BaseDataMixin, TestCase):
         self.assertContains(response, self.ctrl_q.title)
         self.assertContains(response, 'class="header-back-link"')
         self.assertContains(response, reverse("conformity:control_index"))
+        self.assertContains(response, 'class="table-responsive"')
+        self.assertContains(response, reverse("conformity:controlpoint_form", args=[self.cp.pk]))

@@ -12,3 +12,7 @@ The existing form tests cover the shared toolbar and workflows, with additional 
 ## Detail pages
 
 Use `includes/detail_header.html` for the title, back link and optional primary Edit action. The button sits on the right and wraps below the title when space is limited. Keep contextual badges and row-level actions. Framework and conformity overview pages have no global edit form; archived Findings retain their existing read-only presentation. Avoid duplicate Edit buttons at the bottom of pages.
+
+## Responsive indicator and control views
+
+Indicator cards use one, two, three or four columns at the base, md, xl and xxl breakpoints. Control inventory stacks above the frequency cards below xl; frequency cards use two, three or six columns at the base, md and xxl breakpoints. Control history uses the full content width with Bootstrap's responsive table wrapper, preserving all columns and row actions.
