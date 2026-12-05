@@ -32,13 +32,7 @@
                 {% for conformity in my_conformity %}
                     <a class="list-group-item list-group-item-action position-relative" href="{% url 'conformity:conformity_form' conformity.id %}">
                         {{conformity}}
-                        {% if conformity.status is 100 %}
-                        <span class="badge rounded-pill text-bg-success position-absolute top-50 end-0 translate-middle-y me-3  col-1">
-                        {% else %}
-                        <span class="badge rounded-pill text-bg-warning position-absolute top-50 end-0 translate-middle-y me-3  col-1">
-                        {% endif %}
-                            {{conformity.status}} %
-                        </span>
+                        <span class="float-end ms-2">{% include "conformity/includes/conformity_status.html" %}</span>
                     </a>
                 {% endfor %}
             </ul>

@@ -43,3 +43,16 @@ def point_status_color(status):
         "CRIT": "danger",
         "MISS": "danger",
     }.get(status, "secondary")
+
+
+@register.filter
+def conformity_color(conformity):
+    if not conformity.applicable:
+        return "secondary"
+    if conformity.status is None:
+        return "light"
+    if conformity.status >= 80:
+        return "success"
+    if conformity.status >= 50:
+        return "warning"
+    return "danger"

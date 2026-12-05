@@ -1,7 +1,7 @@
 from django.template.loader import render_to_string
 from django.test import SimpleTestCase
 
-from conformity.models import Action, ControlPoint, IndicatorPoint
+from conformity.models import Action, Conformity, ControlPoint, IndicatorPoint
 
 
 class StatusSemanticsTests(SimpleTestCase):
@@ -30,3 +30,20 @@ class StatusSemanticsTests(SimpleTestCase):
                 html = render_to_string("conformity/includes/point_status.html", {"point": point})
                 self.assertIn(icon, html)
                 self.assertIn(point.get_status_display(), html)
+
+    def test_conformity_badge_colors_at_thresholds(self):
+        for applicable, status, color, label in (
+            (True, 100, "success", "100 %"),
+            (True, 80, "success", "80 %"),
+            (True, 79, "warning", "79 %"),
+            (True, 50, "warning", "50 %"),
+            (True, 49, "danger", "49 %"),
+            (True, 0, "danger", "0 %"),
+            (True, None, "light", "Not evaluated"),
+            (False, 100, "secondary", "Not applicable"),
+        ):
+            with self.subTest(applicable=applicable, status=status):
+                conformity = Conformity(applicable=applicable, status=status)
+                html = render_to_string("conformity/includes/conformity_status.html", {"conformity": conformity})
+                self.assertIn(f"text-bg-{color}", html)
+                self.assertIn(label, html)
