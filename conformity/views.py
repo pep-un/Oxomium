@@ -123,16 +123,22 @@ class HomeView(LoginRequiredMixin, TemplateView):
         context = super().get_context_data(**kwargs)
         user = self.request.user
         limit = constance_config.HOME_ITEMS_LIMIT
-        context['organization_list'] = Organization.objects.order_by('name', 'pk')[:limit]
-        context['framework_list'] = Framework.objects.order_by('name', 'pk')[:limit]
-        context['conformity_list'] = Conformity.objects.with_related().roots()[:limit]
-        context['audit_list'] = Audit.objects.order_by('-report_date', '-start_date', 'pk')[:limit]
-        context['action_list'] = Action.objects.order_by('status', '-update_date', 'pk')[:limit]
-        context['my_action'] = Action.objects.filter(owner=user, active=True).order_by('status', 'pk')[:limit]
-        context['my_conformity'] = Conformity.objects.with_related().filter(
-            responsible=user
-        ).order_by('status', 'pk')[:limit]
-        context['cp_list'] = ControlPoint.objects.filter(status='TOBE').order_by('period_end_date', 'pk')[:limit]
+        lists = {
+            'organization_list': Organization.objects.order_by('name', 'pk'),
+            'framework_list': Framework.objects.order_by('name', 'pk'),
+            'conformity_list': Conformity.objects.with_related().roots(),
+            'audit_list': Audit.objects.order_by('-report_date', '-start_date', 'pk'),
+            'action_list': Action.objects.order_by('status', '-update_date', 'pk'),
+            'my_action': Action.objects.filter(owner=user, active=True).order_by('status', 'pk'),
+            'my_conformity': Conformity.objects.with_related().filter(
+                responsible=user
+            ).order_by('status', 'pk'),
+            'cp_list': ControlPoint.objects.filter(status='TOBE').order_by('period_end_date', 'pk'),
+        }
+        for name, queryset in lists.items():
+            context[name] = queryset[:limit]
+            if name not in ('conformity_list', 'action_list'):
+                context[f'{name}_total'] = queryset.count()
 
         return context
 

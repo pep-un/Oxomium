@@ -34,3 +34,15 @@ class HomeItemsLimitTests(TestCase):
                     "action_list", "my_action", "my_conformity", "cp_list"):
             with self.subTest(key=key):
                 self.assertEqual(len(response.context[key]), 1)
+
+        for key, label in (
+            ("organization_list", "organizations"),
+            ("framework_list", "frameworks"),
+            ("audit_list", "audits"),
+            ("my_action", "actions"),
+            ("my_conformity", "conformities"),
+            ("cp_list", "controls"),
+        ):
+            with self.subTest(key=key):
+                self.assertEqual(response.context[f"{key}_total"], 2)
+                self.assertContains(response, f">{2} {label}</a>")
