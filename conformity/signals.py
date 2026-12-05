@@ -1,7 +1,7 @@
 from django.db.models.signals import m2m_changed, pre_save, post_save
 from django.dispatch import receiver
 from .models import Requirement, Control, ControlPoint, Action, Finding, Conformity, \
-    Indicator, IndicatorPoint
+    Indicator, IndicatorPoint, Evidence
 
 
 @receiver(post_save, sender=Control)
@@ -59,6 +59,19 @@ def controlpoint_post_save_sync(instance: ControlPoint, **kwargs):
                 conf.set_status_from(0, Conformity.StatusJustification.CONTROL)
             elif instance.status == ControlPoint.Status.COMPLIANT:
                 conf.set_status_from(100, Conformity.StatusJustification.CONTROL)
+    if instance.control_id:
+        status = Evidence.Status.COMPLIANT if instance.status == ControlPoint.Status.COMPLIANT else (
+            Evidence.Status.NONCOMPLIANT if instance.status == ControlPoint.Status.NONCOMPLIANT else Evidence.Status.PENDING
+        )
+        Evidence.sync_source(
+            instance,
+            evidence_type=Evidence.Type.CONTROL,
+            status=status,
+            title=str(instance.control),
+            organization=instance.control.organization,
+            conformity=list(instance.control.conformity.all()),
+            date=instance.control_date.date() if instance.control_date else instance.period_end_date,
+        )
 
 @receiver(post_save, sender=Action)
 def action_post_save_sync(instance: Action, **kwargs):
@@ -72,10 +85,90 @@ def action_post_save_sync(instance: Action, **kwargs):
             conf.set_status_from(0, Conformity.StatusJustification.ACTION)
         elif instance.is_completed():
             conf.set_status_from(100, Conformity.StatusJustification.ACTION)
+    status = Evidence.Status.NONCOMPLIANT if instance.is_in_progress() else (
+        Evidence.Status.COMPLIANT if instance.is_completed() else Evidence.Status.PENDING
+    )
+    Evidence.sync_source(
+        instance,
+        evidence_type=Evidence.Type.ACTION,
+        status=status,
+        title=instance.title,
+        organization=instance.organization,
+        conformity=list(instance.associated_conformity.all()),
+        date=instance.update_date,
+    )
+
+@receiver(post_save, sender=Finding)
+def finding_post_save_sync(instance: Finding, **kwargs):
+    conformities = []
+    for action in instance.actions.all():
+        conformities.extend(action.associated_conformity.all())
+    status = Evidence.Status.COMPLIANT if instance.severity == Finding.Severity.POSITIVE else (
+        Evidence.Status.NONCOMPLIANT if instance.severity in (
+            Finding.Severity.CRITICAL,
+            Finding.Severity.MAJOR,
+            Finding.Severity.MINOR,
+        ) else Evidence.Status.PENDING
+    )
+    Evidence.sync_source(
+        instance,
+        evidence_type=Evidence.Type.FINDING,
+        status=status,
+        title=instance.short_description,
+        organization=instance.audit.organization,
+        conformity=conformities,
+        date=instance.audit.end_date,
+    )
 
 @receiver(post_save, sender=Indicator)
 def indicator_post_save_bootstrap(instance: Indicator, **kwargs):
     instance.indicator_point_init()
+
+@receiver(post_save, sender=IndicatorPoint)
+def indicatorpoint_post_save_sync(instance: IndicatorPoint, **kwargs):
+    if instance.indicator_id:
+        status = Evidence.Status.COMPLIANT if instance.status == IndicatorPoint.Status.COMPLIANT else (
+            Evidence.Status.NONCOMPLIANT if instance.status in (
+                IndicatorPoint.Status.WARNING,
+                IndicatorPoint.Status.CRITICAL,
+                IndicatorPoint.Status.MISSED,
+            ) else Evidence.Status.PENDING
+        )
+        Evidence.sync_source(
+            instance,
+            evidence_type=Evidence.Type.INDICATOR,
+            status=status,
+            title=str(instance.indicator),
+            organization=instance.indicator.organization,
+            conformity=list(instance.indicator.conformity.all()),
+            date=instance.period_end_date,
+        )
+
+@receiver(post_save, sender=Evidence)
+def evidence_post_save_evaluate(instance: Evidence, **kwargs):
+    instance.evaluate()
+
+@receiver(m2m_changed, sender=Evidence.conformity.through)
+def evidence_conformity_changed(instance, action, reverse, pk_set, **kwargs):
+    if action == 'pre_clear':
+        if reverse:
+            instance._evidence_cleared_conformities = [instance]
+        else:
+            instance._evidence_cleared_conformities = list(instance.conformity.all())
+        return
+    if action not in {'post_add', 'post_remove', 'post_clear'}:
+        return
+    if action == 'post_clear':
+        conformities = getattr(instance, '_evidence_cleared_conformities', [instance] if reverse else [])
+        if hasattr(instance, '_evidence_cleared_conformities'):
+            del instance._evidence_cleared_conformities
+    elif reverse:
+        conformities = [instance]
+    else:
+        conformities = [instance] if isinstance(instance, Conformity) else instance.conformity.all()
+    for conformity in conformities:
+        from .services.conformities import evaluate_evidence_for_conformity
+        evaluate_evidence_for_conformity(conformity)
 
 @receiver(pre_save, sender=IndicatorPoint)
 def indicatorpoint_pre_save_ctrl(instance: IndicatorPoint, **kwargs):

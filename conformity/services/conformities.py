@@ -118,3 +118,16 @@ def propagate_applicable_and_comment(root, applicable, comment=None):
                 organization=root.organization,
                 requirement__in=root.requirement.get_ancestors(),
             ), applicable=True)
+
+
+def evaluate_evidence_for_conformity(conformity):
+    """Update a conformity from the strongest linked evidence state."""
+    from conformity.models import Conformity, Evidence
+
+    evidences = Evidence.objects.filter(conformity=conformity).exclude(
+        status=Evidence.Status.NOT_APPLICABLE
+    )
+    if evidences.filter(status=Evidence.Status.NONCOMPLIANT).exists():
+        conformity.set_status_from(0, Conformity.StatusJustification.CONTROL)
+    elif evidences.filter(status=Evidence.Status.COMPLIANT).exists():
+        conformity.set_status_from(100, Conformity.StatusJustification.CONTROL)

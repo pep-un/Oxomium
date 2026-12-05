@@ -11,7 +11,7 @@ from django.test import TestCase, override_settings
 
 from conformity.models import (
     Action, Attachment, Audit, Conformity, Control, ControlPoint, Finding,
-    Framework, Indicator, IndicatorPoint, Organization, Requirement,
+    Evidence, Framework, Indicator, IndicatorPoint, Organization, Requirement,
 )
 
 
@@ -37,6 +37,7 @@ class RelationAuditTests(TestCase):
         self.action = Action.objects.create(title='Action')
         self.indicator = Indicator.objects.create(name='Indicator', responsible=self.user)
         self.indicator_point = IndicatorPoint.objects.filter(indicator=self.indicator).first()
+        self.evidence = Evidence.objects.create(title='Evidence', organization=self.org)
         self.cases = [
             (self.frameworks[0], 'attachment', self.attachments),
             (self.org, 'attachment', self.attachments),
@@ -51,6 +52,8 @@ class RelationAuditTests(TestCase):
             (self.action, 'associated_controlPoints', self.points),
             (self.indicator, 'conformity', self.conformities),
             (self.indicator_point, 'attachment', self.attachments),
+            (self.evidence, 'attachment', self.attachments),
+            (self.evidence, 'conformity', self.conformities),
         ]
 
     def assert_event(self, owner, field, operation, targets):

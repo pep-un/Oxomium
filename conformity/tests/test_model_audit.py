@@ -11,7 +11,7 @@ from django.test import TestCase, override_settings
 
 from conformity.models import (
     Action, Attachment, Audit, Conformity, Control, ControlPoint, Finding,
-    Framework, Indicator, IndicatorPoint, Organization, Requirement,
+    Evidence, Framework, Indicator, IndicatorPoint, Organization, Requirement,
 )
 
 
@@ -102,6 +102,16 @@ class ModelAuditTests(TestCase):
 
     def test_attachment_crud(self):
         self.exercise_crud(Attachment, {'file': SimpleUploadedFile('audit.txt', b'audit content'), 'comment': 'Before'}, 'comment', 'Before', 'After')
+
+    def test_evidence_crud(self):
+        self.exercise_crud(
+            Evidence,
+            {'organization': self.org, 'title': 'Before'},
+            'title',
+            'Before',
+            'After',
+            {'organization': self.org.pk},
+        )
 
     def test_indicator_crud(self):
         self.exercise_crud(Indicator, {'name': 'Before', 'responsible': self.actor}, 'name', 'Before', 'After', {'responsible': self.actor.pk})

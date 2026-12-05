@@ -9,6 +9,8 @@ from typing import List, Literal, Tuple
 
 # Django (third-party)
 from django.conf import settings
+from django.contrib.contenttypes.fields import GenericForeignKey
+from django.contrib.contenttypes.models import ContentType
 from django.contrib.auth import get_user_model
 from django.core.exceptions import ValidationError
 from django.core.validators import MaxValueValidator, MinValueValidator
@@ -444,6 +446,10 @@ class Conformity(models.Model):
 
         if justification in [Conformity.StatusJustification.ACTION, Conformity.StatusJustification.CONTROL]:
             negatives_exist = bool(self.get_related(negative_only=True))
+            if justification == Conformity.StatusJustification.CONTROL:
+                negatives_exist = negatives_exist or self.evidences.filter(
+                    status=Evidence.Status.NONCOMPLIANT
+                ).exists()
             if value == 0 and not negatives_exist:
                 return False
             if value == 100 and negatives_exist:
@@ -926,6 +932,106 @@ class Action(models.Model):
             self.active = True
 
         return super(Action, self).save(*args, **kwargs)
+
+
+class Evidence(models.Model):
+    """Single API for evidence collected from controls, indicators, audits and documents."""
+
+    class Type(models.TextChoices):
+        CONTROL = 'CTRL', _('Control')
+        INDICATOR = 'IND', _('Indicator')
+        EXPERT = 'EXPT', _('Expert statement')
+        DOCUMENT = 'DOC', _('Documentary proof')
+        ACTION = 'ACT', _('Action')
+        FINDING = 'FIN', _('Audit finding')
+        OTHER = 'OTHER', _('Other')
+
+    class Status(models.TextChoices):
+        PENDING = 'PEND', _('To evaluate')
+        COMPLIANT = 'OK', _('Compliant')
+        NONCOMPLIANT = 'NOK', _('Non-compliant')
+        NOT_APPLICABLE = 'NA', _('Not applicable')
+
+    title = models.CharField(max_length=256, blank=True)
+    description = models.TextField(max_length=4096, blank=True)
+    type = models.CharField(max_length=6, choices=Type.choices, default=Type.OTHER)
+    status = models.CharField(max_length=4, choices=Status.choices, default=Status.PENDING)
+    organization = models.ForeignKey(Organization, on_delete=models.CASCADE, null=True, blank=True)
+    conformity = models.ManyToManyField(Conformity, blank=True, related_name='evidences')
+    attachment = models.ManyToManyField('Attachment', blank=True, related_name='evidences')
+    evidence_date = models.DateField(null=True, blank=True)
+    source_content_type = models.ForeignKey(
+        ContentType, on_delete=models.CASCADE, null=True, blank=True,
+    )
+    source_object_id = models.PositiveIntegerField(null=True, blank=True)
+    source_object = GenericForeignKey('source_content_type', 'source_object_id')
+
+    class Meta:
+        ordering = ['-evidence_date', '-pk']
+
+    def __str__(self):
+        return self.title or f'{self.get_type_display()} evidence'
+
+    @property
+    def name(self):
+        return self.title
+
+    @name.setter
+    def name(self, value):
+        self.title = value
+
+    @property
+    def kind(self):
+        return self.type
+
+    @kind.setter
+    def kind(self, value):
+        self.type = value
+
+    @property
+    def conformities(self):
+        return self.conformity
+
+    @classmethod
+    def sync_source(cls, source, *, evidence_type, status, title='', organization=None,
+                    conformity=None, date=None):
+        if source.pk is None:
+            return None
+        content_type = ContentType.objects.get_for_model(source, for_concrete_model=False)
+        evidence, created = cls.objects.get_or_create(
+            source_content_type=content_type,
+            source_object_id=source.pk,
+            defaults={
+                'title': title,
+                'type': evidence_type,
+                'status': status,
+                'organization': organization,
+                'evidence_date': date,
+            },
+        )
+        updates = {}
+        for field, value in (
+            ('title', title),
+            ('type', evidence_type),
+            ('status', status),
+            ('organization', organization),
+            ('evidence_date', date),
+        ):
+            if value is not None and getattr(evidence, field) != value:
+                setattr(evidence, field, value)
+                updates[field] = value
+        if updates:
+            evidence.save(update_fields=list(updates))
+        if conformity is not None:
+            evidence.conformity.set(conformity if isinstance(conformity, (list, tuple, set)) else [conformity])
+        elif created:
+            evidence.evaluate()
+        return evidence
+
+    def evaluate(self):
+        from .services.conformities import evaluate_evidence_for_conformity
+        for conformity in self.conformity.all():
+            evaluate_evidence_for_conformity(conformity)
 
 
 class Attachment(models.Model):
