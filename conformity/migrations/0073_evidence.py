@@ -28,7 +28,9 @@ def migrate_existing_evidence(apps, schema_editor):
             },
         )
         evidence.conformity.set(Conformity.objects.filter(pk__in=[
-            conformity.pk for conformity in conformities if conformity is not None
+            getattr(conformity, 'pk', conformity)
+            for conformity in conformities
+            if conformity is not None
         ]))
         return evidence
 
