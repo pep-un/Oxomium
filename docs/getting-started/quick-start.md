@@ -52,16 +52,22 @@ docker compose exec web python manage.py loaddata conformity/fixtures/iso-27001.
 
 The demo fixture is self-contained and can be loaded independently of the reference framework fixtures. It includes a small demonstration framework, three fictional organizations, conformity assessments, audits, findings, actions, controls, and control points.
 
-The importer assigns primary keys after those already in use, so loading the demo data does not replace existing database rows.
+Natural keys identify fixture objects and their relationships by stable model values rather than database-specific primary keys.
 
 ```shell
-python manage.py load_demo_data
+python manage.py loaddata conformity/fixtures/demo-data.yaml
+```
+
+To export Oxomium data with natural foreign and primary keys:
+
+```shell
+python manage.py dumpdata conformity --natural-foreign --natural-primary > conformity-export.json
 ```
 
 For Docker deployments:
 
 ```shell
-docker compose exec web python manage.py load_demo_data
+docker compose exec web python manage.py loaddata conformity/fixtures/demo-data.yaml
 ```
 
 Loading a fixture changes application data. Review the fixture and back up an existing production database before loading data into an established instance.

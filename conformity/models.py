@@ -72,7 +72,7 @@ class Framework(models.Model):
         return str(self.name)
 
     def natural_key(self):
-        return self.name
+        return (self.name,)
 
     def get_type(self):
         """return the readable version of the Framework Type"""
@@ -102,11 +102,17 @@ class Framework(models.Model):
         return Requirement.objects.filter(framework=self, parent__parent__isnull=True).order_by('order')
 
 
+class OrganizationManager(models.Manager):
+    def get_by_natural_key(self, name):
+        return self.get(name=name)
+
+
 class Organization(models.Model):
     """
     Organization class is a representation of a company, a division of company, an administration...
     The Organization may answer to one or several Framework.
     """
+    objects = OrganizationManager()
     name = models.CharField(max_length=256, unique=True)
     administrative_id = models.CharField(max_length=256, blank=True)
     description = models.TextField(max_length=4096, blank=True)
@@ -120,7 +126,7 @@ class Organization(models.Model):
         return str(self.name)
 
     def natural_key(self):
-        return self.name
+        return (self.name,)
 
     @staticmethod
     def get_absolute_url():
@@ -199,7 +205,7 @@ class Requirement(MPTTModel):
         return str(self.name) + ": " + str(self.title)
 
     def natural_key(self):
-        return self.name
+        return (self.name,)
 
     natural_key.dependencies = ['conformity.framework']
 
@@ -235,6 +241,14 @@ class ConformityQuerySet(models.QuerySet):
         return self.select_related('organization', 'requirement__framework')
 
 
+class ConformityManager(models.Manager.from_queryset(ConformityQuerySet)):
+    def get_by_natural_key(self, organization_name, requirement_name):
+        return self.get(
+            organization__name=organization_name,
+            requirement__name=requirement_name,
+        )
+
+
 class Conformity(models.Model):
     """
     Conformity represent the conformity of an Organization to a Requirement.
@@ -248,7 +262,7 @@ class Conformity(models.Model):
         FINDING = 'FIN', _('From an audit finding')
         CONFORMITY = 'CONF', _('From conformity aggregation')
 
-    objects = ConformityQuerySet.as_manager()
+    objects = ConformityManager()
     organization = models.ForeignKey(Organization, on_delete=models.CASCADE, null=True, related_name='conformities')
     requirement = models.ForeignKey(Requirement, on_delete=models.CASCADE, null=True, related_name='conformities')
     applicable = models.BooleanField(default=True)
@@ -279,7 +293,10 @@ class Conformity(models.Model):
         return "[" + str(self.organization) + "] " + str(self.requirement)
 
     def natural_key(self):
-        return self.organization, self.requirement
+        return (
+            self.organization.name if self.organization_id else None,
+            self.requirement.name if self.requirement_id else None,
+        )
 
     natural_key.dependencies = ['conformity.framework', 'conformity.requirement', 'conformity.organization']
 
@@ -457,6 +474,15 @@ class Conformity(models.Model):
         return True
 
 
+class AuditManager(models.Manager):
+    def get_by_natural_key(self, organization_name, name, start_date):
+        return self.get(
+            organization__name=organization_name,
+            name=name,
+            start_date=start_date,
+        )
+
+
 class Audit(models.Model):
     """
     Audit class represent the auditing event, on an Organization.
@@ -471,6 +497,7 @@ class Audit(models.Model):
         AUDITOR = 'AUD', _('3rd party auditor')
         OTHER = 'OTHER', _('Other')
 
+    objects = AuditManager()
     name = models.CharField(max_length=256, blank=True)
     organization = models.ForeignKey(Organization, on_delete=models.CASCADE)
     description = models.TextField(max_length=4096, blank=True)
@@ -507,6 +534,11 @@ class Audit(models.Model):
             return self.name
         else :
             return str(self.auditor) + "/" + str(self.organization) + " (" + display_date + ")"
+
+    def natural_key(self):
+        return (self.organization.name, self.name, self.start_date)
+
+    natural_key.dependencies = ['conformity.organization']
 
     @staticmethod
     def get_absolute_url():
@@ -559,6 +591,16 @@ class Audit(models.Model):
         return Finding.objects.filter(audit=self.id).filter(severity=Finding.Severity.OTHER)
 
 
+class FindingManager(models.Manager):
+    def get_by_natural_key(self, organization_name, audit_name, audit_start_date, reference):
+        return self.get(
+            audit__organization__name=organization_name,
+            audit__name=audit_name,
+            audit__start_date=audit_start_date,
+            reference=reference,
+        )
+
+
 class Finding(models.Model):
     """
     Finding class represent the element discover during and Audit.
@@ -573,6 +615,7 @@ class Finding(models.Model):
         POSITIVE = 'POS', _('Positive finding')
         OTHER = 'OTHER', _('Other comment')
 
+    objects = FindingManager()
     name = models.CharField(max_length=256, blank=True)
     short_description = models.CharField(max_length=256)
     description = models.TextField(max_length=4096, blank=True)
@@ -599,6 +642,16 @@ class Finding(models.Model):
 
     def __str__(self):
         return str(self.short_description)
+
+    def natural_key(self):
+        return (
+            self.audit.organization.name,
+            self.audit.name,
+            self.audit.start_date,
+            self.reference,
+        )
+
+    natural_key.dependencies = ['conformity.audit']
 
     def get_severity(self):
         """return the readable version of the Findings Severity"""
@@ -640,6 +693,11 @@ class Finding(models.Model):
             self.save(update_fields=["archived"])
 
 
+class ControlManager(models.Manager):
+    def get_by_natural_key(self, organization_name, title):
+        return self.get(organization__name=organization_name, title=title)
+
+
 class Control(models.Model):
     """
     Control class represent the periodic control needed to verify the security and the effectiveness of the security requirement.
@@ -658,6 +716,7 @@ class Control(models.Model):
         FIRST = 1, _('1st level')
         SECOND = 2, _('2nd level')
 
+    objects = ControlManager()
     title = models.CharField(max_length=256)
     description = models.TextField(max_length=4096, blank=True)
     organization = models.ForeignKey(Organization, on_delete=models.CASCADE, blank=True, null=True)
@@ -678,6 +737,11 @@ class Control(models.Model):
     def __str__(self):
         return "[" + str(self.organization) + "] " + str(self.title)
 
+    def natural_key(self):
+        return (self.organization.name if self.organization_id else None, self.title)
+
+    natural_key.dependencies = ['conformity.organization']
+
     @staticmethod
     def get_absolute_url():
         """return the absolute URL for Forms, could probably do better"""
@@ -694,6 +758,16 @@ class Control(models.Model):
         return ControlPoint.objects.filter(control=self).order_by('period_start_date')
 
 
+class ControlPointManager(models.Manager):
+    def get_by_natural_key(self, organization_name, control_title, start_date, end_date):
+        return self.get(
+            control__organization__name=organization_name,
+            control__title=control_title,
+            period_start_date=start_date,
+            period_end_date=end_date,
+        )
+
+
 class ControlPoint(models.Model):
     """
     A control point is a specific point of verification of a periodic Control.
@@ -707,6 +781,7 @@ class ControlPoint(models.Model):
         NONCOMPLIANT = 'NOK', _('Non-Compliant')
         MISSED = 'MISS', _('Missed')
 
+    objects = ControlPointManager()
     control = models.ForeignKey(Control, on_delete=models.CASCADE, null=True, blank=True)
     control_date = models.DateTimeField(blank=True, null=True)
     control_user = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE, null=True, blank=True)
@@ -718,6 +793,18 @@ class ControlPoint(models.Model):
 
     class Meta:
         ordering = ['period_end_date']
+
+    def natural_key(self):
+        if self.control_id is None:
+            return (None, None, self.period_start_date, self.period_end_date)
+        return (
+            self.control.organization.name,
+            self.control.title,
+            self.period_start_date,
+            self.period_end_date,
+        )
+
+    natural_key.dependencies = ['conformity.control']
 
     @staticmethod
     def get_absolute_url():
@@ -752,6 +839,11 @@ class ControlPoint(models.Model):
         return self.status in (ControlPoint.Status.COMPLIANT, ControlPoint.Status.NONCOMPLIANT)
 
 
+class ActionManager(models.Manager):
+    def get_by_natural_key(self, organization_name, title):
+        return self.get(organization__name=organization_name, title=title)
+
+
 class Action(models.Model):
     """
     Action class represent the actions taken by the Organization to improve security.
@@ -783,6 +875,7 @@ class Action(models.Model):
     })
 
     ' Generic'
+    objects = ActionManager()
     title = models.CharField(max_length=256)
     create_date = models.DateField(default=timezone.now)
     update_date = models.DateField(default=timezone.now)
@@ -826,6 +919,11 @@ class Action(models.Model):
 
     def __str__(self):
         return "[" + str(self.organization) + "] " + str(self.title)
+
+    def natural_key(self):
+        return (self.organization.name if self.organization_id else None, self.title)
+
+    natural_key.dependencies = ['conformity.organization']
 
     @staticmethod
     def get_absolute_url():
