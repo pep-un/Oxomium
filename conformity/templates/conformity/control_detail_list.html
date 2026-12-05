@@ -3,17 +3,16 @@
 {% load render_table from django_tables2 %}
 
 {% block header %}
-    <h1 class="h1 d-flex align-items-center gap-2 position-relative col-7">
-        <a href="{% url 'conformity:control_index' %}" class="header-back-link" aria-label="Back to controls" title="Back to controls">
-            <i class="bi bi-chevron-left" aria-hidden="true"></i>
-        </a>
-        {{ control.title }}
-    </h1>
-    <h2 class="col-5 text-center">
-        <span class="badge mx-2 text-bg-secondary">{{ control.get_level_display }}</span>
-        <span class="badge mx-2 text-bg-secondary"> <i class="bi bi-clock-history"></i> {{ control.get_frequency_display }}</span>
-        <span class="badge mx-2 text-bg-secondary"> <i class="bi bi-building"></i> {{ control.organization }}</span>
-    </h2>
+<div class="w-100">
+    {% url 'conformity:control_index' as back_url %}
+    {% url 'conformity:control_form' control.pk as edit_url %}
+    {% include "includes/detail_header.html" with back_url=back_url back_label="Back to controls" detail_title=control.title %}
+    <div class="d-flex flex-wrap gap-2 mt-2">
+        <span class="badge text-bg-secondary">{{ control.get_level_display }}</span>
+        <span class="badge text-bg-secondary"><i class="bi bi-clock-history"></i> {{ control.get_frequency_display }}</span>
+        <span class="badge text-bg-secondary"><i class="bi bi-building"></i> {{ control.organization }}</span>
+    </div>
+</div>
 {% endblock %}
 
 {% block content %}

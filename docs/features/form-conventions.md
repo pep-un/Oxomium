@@ -8,3 +8,7 @@
 - Preserve model-specific fields, associations, attachment management and business validation. Do not introduce a separate form framework.
 
 The existing form tests cover the shared toolbar and workflows, with additional tests for create/edit titles, responsive grid classes and visibility of the invalid Action section. Verify layout and navigation in a desktop and narrow mobile browser before merging.
+
+## Detail pages
+
+Use `includes/detail_header.html` for the title, back link and optional primary Edit action. The button sits on the right and wraps below the title when space is limited. Keep contextual badges and row-level actions. Framework and conformity overview pages have no global edit form; archived Findings retain their existing read-only presentation. Avoid duplicate Edit buttons at the bottom of pages.

@@ -281,6 +281,35 @@ class SharedUxComponentsTests(BaseDataMixin, TestCase):
                 self.assertContains(response, 'name="action" value="save_stay"')
                 self.assertContains(response, "btn btn-outline-danger w-100")
 
+    def test_editable_detail_pages_have_one_edit_link(self):
+        indicator = Indicator.objects.create(name="Detail indicator", responsible=self.user)
+        for kind, obj in (
+            ("audit", self.audit), ("finding", self.find_obs),
+            ("organization", self.org), ("control", self.ctrl_q), ("indicator", indicator),
+        ):
+            with self.subTest(kind=kind):
+                response = self.client.get(reverse(f"conformity:{kind}_detail", args=[obj.pk]))
+                self.assertEqual(response.status_code, 200)
+                edit_url = reverse(f"conformity:{kind}_form", args=[obj.pk])
+                self.assertContains(response, f'href="{edit_url}" class="btn btn-primary flex-shrink-0 detail-edit-link"', count=1)
+                self.assertContains(response, 'class="header-back-link"')
+
+    def test_read_only_detail_pages_have_no_global_edit_link(self):
+        for url in (
+            reverse("conformity:framework_detail", args=[self.fw.pk]),
+            reverse("conformity:conformity_detail_index", args=[self.org.pk, self.fw.pk]),
+        ):
+            with self.subTest(url=url):
+                response = self.client.get(url)
+                self.assertEqual(response.status_code, 200)
+                self.assertNotContains(response, "detail-edit-link")
+
+    def test_archived_finding_has_no_edit_link(self):
+        Finding.objects.filter(pk=self.find_obs.pk).update(archived=True)
+        response = self.client.get(reverse("conformity:finding_detail", args=[self.find_obs.pk]))
+        self.assertEqual(response.status_code, 200)
+        self.assertNotContains(response, "detail-edit-link")
+
     def test_create_form_headers(self):
         for kind in ("action", "audit", "control", "finding", "indicator", "organization"):
             with self.subTest(kind=kind):

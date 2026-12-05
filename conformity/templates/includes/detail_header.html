@@ -1,0 +1,13 @@
+<div class="d-flex flex-wrap align-items-center justify-content-between gap-2 w-100">
+    <h1 class="h1 d-flex align-items-center gap-2 mb-0">
+        <a href="{{ back_url }}" class="header-back-link" aria-label="{{ back_label }}" title="{{ back_label }}">
+            <i class="bi bi-chevron-left" aria-hidden="true"></i>
+        </a>
+        <span class="text-break">{{ detail_title }}</span>
+    </h1>
+    {% if edit_url %}
+        <a href="{{ edit_url }}" class="btn btn-primary flex-shrink-0 detail-edit-link">
+            <i class="bi bi-pencil-square me-1" aria-hidden="true"></i> Edit
+        </a>
+    {% endif %}
+</div>
