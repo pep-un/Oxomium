@@ -11,12 +11,12 @@
             <div class="card-header d-flex justify-content-between align-items-start bg-gradient">
                 <h5 class="my-0"><i class="bi bi-clipboard2-check"></i> Controls to be done</h5>
                 <a class="btn btn-outline-info btn-sm"
-                   href="{%url 'conformity:controlpoint_index'%}?status=TOBE" >{{cp_list|length}} controls</a>
+                   href="{%url 'conformity:controlpoint_index'%}?status=TOBE" >{{cp_list_total}} controls</a>
             </div>
             <ul class="list-group list-group-flush">
                 {% for cp in cp_list %}
                     <a class="list-group-item list-group-item-action position-relative" href="{% url 'conformity:controlpoint_form' cp.id %}">
-                        {{cp}}
+                        {{cp}} <span class="float-end ms-2">{% include "conformity/includes/controlpoint_status.html" with controlpoint=cp %}</span>
                     </a>
                 {% endfor %}
             </ul>
@@ -26,19 +26,13 @@
             <div class="card-header d-flex justify-content-between align-items-start bg-gradient">
                 <h5 class="my-0"><i class="bi bi-shield-shaded"></i> My Conformities</h5>
                 <a class="btn btn-outline-info btn-sm"
-                   href="{%url 'conformity:action_index'%}" >{{my_conformity|length}} actions</a>
+                   href="{%url 'conformity:action_index'%}" >{{my_conformity_total}} conformities</a>
             </div>
             <ul class="list-group list-group-flush">
                 {% for conformity in my_conformity %}
                     <a class="list-group-item list-group-item-action position-relative" href="{% url 'conformity:conformity_form' conformity.id %}">
                         {{conformity}}
-                        {% if conformity.status is 100 %}
-                        <span class="badge rounded-pill text-bg-success position-absolute top-50 end-0 translate-middle-y me-3  col-1">
-                        {% else %}
-                        <span class="badge rounded-pill text-bg-warning position-absolute top-50 end-0 translate-middle-y me-3  col-1">
-                        {% endif %}
-                            {{conformity.status}} %
-                        </span>
+                        <span class="float-end ms-2">{% include "conformity/includes/conformity_status.html" %}</span>
                     </a>
                 {% endfor %}
             </ul>
@@ -48,26 +42,13 @@
             <div class="card-header d-flex justify-content-between align-items-start bg-gradient">
                 <h5 class="my-0"><i class="bi bi-arrow-repeat"></i> My actives actions</h5>
                 <a class="btn btn-outline-info btn-sm"
-                   href="{%url 'conformity:action_index'%}" >{{my_action|length}} actions</a>
+                   href="{%url 'conformity:action_index'%}" >{{my_action_total}} actions</a>
             </div>
             <ul class="list-group list-group-flush">
                 {% for action in my_action %}
                     <a class="list-group-item list-group-item-action" href="{% url 'conformity:action_form' action.id %}">
                         {{action}}
-                            {% if action.status == "1" %}
-                                <span class="badge rounded-pill text-bg-info position-absolute top-50 end-0 translate-middle-y me-3 col-2">
-                            {% endif %}
-                            {% if action.status == "2" %}
-                                <span class="badge rounded-pill text-bg-primary position-absolute top-50 end-0 translate-middle-y me-3 col-2">
-                            {% endif %}
-                            {% if action.status == "3" %}
-                                <span class="badge rounded-pill text-bg-warning position-absolute top-50 end-0 translate-middle-y me-3 col-2">
-                            {% endif %}
-                            {% if action.status == "4" %}
-                                <span class="badge rounded-pill text-bg-success position-absolute top-50 end-0 translate-middle-y me-3 col-2">
-                            {% endif %}
-                            {{action.get_status_display}}
-                        </span>
+                        <span class="float-end ms-2">{% include "conformity/includes/action_status.html" with action=action %}</span>
                     </a>
                 {% endfor %}
             </ul>
@@ -80,7 +61,7 @@
             <div class="card-header d-flex justify-content-between align-items-start bg-gradient">
                 <h5 class="my-0"><i class="bi bi-card-checklist"></i> Frameworks</h5>
                 <a class="btn btn-outline-info btn-sm"
-                   href="{%url 'conformity:framework_index'%}">{{framework_list|length}} frameworks</a>
+                   href="{%url 'conformity:framework_index'%}">{{framework_list_total}} frameworks</a>
             </div>
             <ul class="list-group list-group-flush">
                 {% for framework in framework_list %}
@@ -94,7 +75,7 @@
             <div class="card-header d-flex justify-content-between align-items-start bg-gradient">
                 <h5 class="my-0"><i class="bi bi-building"></i> Organization</h5>
                 <a class="btn btn-outline-info btn-sm"
-                    href="{%url 'conformity:organization_index'%}" >{{organization_list|length}} organizations</a>
+                    href="{%url 'conformity:organization_index'%}" >{{organization_list_total}} organizations</a>
             </div>
             <ul class="list-group list-group-flush">
                 {% for organization in organization_list %}
@@ -108,7 +89,7 @@
             <div class="card-header d-flex justify-content-between align-items-start bg-gradient">
                 <h5 class="my-0"><i class="bi bi-ui-checks-grid"></i> Audit</h5>
                 <a class="btn btn-outline-info btn-sm"
-                   href="{%url 'conformity:audit_index'%}" >{{audit_list|length}} audits</a>
+                   href="{%url 'conformity:audit_index'%}" >{{audit_list_total}} audits</a>
             </div>
             <ul class="list-group list-group-flush">
                 {% for audit in audit_list %}

@@ -10,9 +10,7 @@
         {{ control.title }}
     </h1>
     <h2 class="col-5 text-center">
-        {% if control.level == 1 %} <span class="badge mx-2 text-bg-primary">
-        {% elif control.level == 2 %} <span class="badge mx-2 text-bg-success">
-        {%endif %} {{ control.get_level_display }} </span>
+        <span class="badge mx-2 text-bg-secondary">{{ control.get_level_display }}</span>
         <span class="badge mx-2 text-bg-secondary"> <i class="bi bi-clock-history"></i> {{ control.get_frequency_display }}</span>
         <span class="badge mx-2 text-bg-secondary"> <i class="bi bi-building"></i> {{ control.organization }}</span>
     </h2>

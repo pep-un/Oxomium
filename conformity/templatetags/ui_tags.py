@@ -30,3 +30,29 @@ def active_filter_count(context):
 @register.simple_tag
 def route_url(route_name, *args):
     return reverse(route_name, args=args)
+
+
+@register.filter
+def point_status_color(status):
+    return {
+        "SCHD": "secondary",
+        "TOBE": "info",
+        "OK": "success",
+        "NOK": "danger",
+        "WARN": "warning",
+        "CRIT": "danger",
+        "MISS": "danger",
+    }.get(status, "secondary")
+
+
+@register.filter
+def conformity_color(conformity):
+    if not conformity.applicable:
+        return "secondary"
+    if conformity.status is None:
+        return "light"
+    if conformity.status >= 80:
+        return "success"
+    if conformity.status >= 50:
+        return "warning"
+    return "danger"

@@ -1,0 +1,1 @@
+{% load ui_tags %}<span class="badge rounded-pill text-bg-{{ conformity|conformity_color }}{% if conformity.applicable and conformity.status is None %} border{% endif %}">{% if not conformity.applicable %}Not applicable{% elif conformity.status is None %}Not evaluated{% else %}{{ conformity.status }} %{% endif %}</span>
