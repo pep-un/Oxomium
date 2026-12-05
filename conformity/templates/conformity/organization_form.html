@@ -2,26 +2,21 @@
 {% load django_bootstrap5 %}
 
 {% block header %}
-<h1 class="h1 d-flex align-items-center gap-2">
-    {% if object %}
-        <a href="{% url 'conformity:organization_detail' object.pk %}" class="header-back-link" aria-label="Back to organization" title="Back to organization">
-            <i class="bi bi-chevron-left" aria-hidden="true"></i>
-        </a>
-        {{ object.name }}
-    {% else %}
-        <a href="{% url 'conformity:organization_index' %}" class="header-back-link" aria-label="Back to organizations" title="Back to organizations">
-            <i class="bi bi-chevron-left" aria-hidden="true"></i>
-        </a>
-        Create organization
-    {% endif %}
-</h1>
+{% if object %}
+    {% url 'conformity:organization_detail' object.pk as back_url %}
+    {% include "includes/form_header.html" with back_url=back_url back_label="Back to organization" editing=True object_name=object.name %}
+{% else %}
+    {% url 'conformity:organization_index' as back_url %}
+    {% include "includes/form_header.html" with back_url=back_url back_label="Back to organizations" object_type="organization" %}
+{% endif %}
 {% endblock %}
 
 {% block content %}
     <form id="object-form" class="form" method="post" action="" enctype="multipart/form-data">
         {% csrf_token %}
         <div class="row justify-content-center">
-            <div class="col col-6">
+            <div class="col-12 col-lg-8 col-xl-6">
+                {% bootstrap_form_errors form type='non_fields' %}
                 {% for field in form %}
                     {% if field.name != "attachments" %}
                         {% bootstrap_field field %}
@@ -32,7 +27,7 @@
     </form>
 
     <div class="row justify-content-center">
-        <div class="col col-6">
+        <div class="col-12 col-lg-8 col-xl-6">
             {% if object %}
                 {% include "includes/attachment_panel.html" with attachments=object.attachment.all owner=object owner_type="organization" editable=True attachment_field=form.attachments %}
                 {% url 'conformity:organization_detail' object.pk as cancel_url %}

@@ -270,10 +270,76 @@ class SharedUxComponentsTests(BaseDataMixin, TestCase):
             with self.subTest(url=url):
                 response = self.client.get(url)
                 self.assertEqual(response.status_code, 200)
+                if url == reverse("conformity:conformity_form", args=[self.c_a.pk]):
+                    self.assertContains(response, 'class="col-12 col-lg-6"', count=2)
+                    self.assertContains(response, "Associated action")
+                    self.assertContains(response, "Associated control")
+                else:
+                    self.assertContains(response, 'class="col-12 col-lg-8 col-xl-6"')
                 self.assertContains(response, "form-toolbar")
                 self.assertContains(response, 'name="action" value="save"')
                 self.assertContains(response, 'name="action" value="save_stay"')
                 self.assertContains(response, "btn btn-outline-danger w-100")
+
+    def test_editable_detail_pages_have_one_edit_link(self):
+        indicator = Indicator.objects.create(name="Detail indicator", responsible=self.user)
+        for kind, obj in (
+            ("audit", self.audit), ("finding", self.find_obs),
+            ("organization", self.org), ("control", self.ctrl_q), ("indicator", indicator),
+        ):
+            with self.subTest(kind=kind):
+                response = self.client.get(reverse(f"conformity:{kind}_detail", args=[obj.pk]))
+                self.assertEqual(response.status_code, 200)
+                edit_url = reverse(f"conformity:{kind}_form", args=[obj.pk])
+                self.assertContains(response, f'href="{edit_url}" class="btn btn-primary flex-shrink-0 detail-edit-link"', count=1)
+                self.assertContains(response, 'class="header-back-link"')
+
+    def test_read_only_detail_pages_have_no_global_edit_link(self):
+        for url in (
+            reverse("conformity:framework_detail", args=[self.fw.pk]),
+            reverse("conformity:conformity_detail_index", args=[self.org.pk, self.fw.pk]),
+        ):
+            with self.subTest(url=url):
+                response = self.client.get(url)
+                self.assertEqual(response.status_code, 200)
+                self.assertNotContains(response, "detail-edit-link")
+
+    def test_archived_finding_has_no_edit_link(self):
+        Finding.objects.filter(pk=self.find_obs.pk).update(archived=True)
+        response = self.client.get(reverse("conformity:finding_detail", args=[self.find_obs.pk]))
+        self.assertEqual(response.status_code, 200)
+        self.assertNotContains(response, "detail-edit-link")
+
+    def test_create_form_headers(self):
+        for kind in ("action", "audit", "control", "finding", "indicator", "organization"):
+            with self.subTest(kind=kind):
+                response = self.client.get(reverse(f"conformity:{kind}_create"))
+                self.assertEqual(response.status_code, 200)
+                self.assertContains(response, f'<span class="text-break">Create {kind}</span>', html=True)
+                self.assertContains(response, reverse(f"conformity:{kind}_index"))
+
+    def test_edit_form_headers_use_object_names(self):
+        indicator = Indicator.objects.create(name="Header indicator", responsible=self.user)
+        point = IndicatorPoint.objects.create(
+            indicator=indicator, period_start_date=timezone.localdate(),
+            period_end_date=timezone.localdate(),
+        )
+        for kind, obj, name in (
+            ("action", self.act1, self.act1.title),
+            ("audit", self.audit, self.audit.name or "Audit"),
+            ("control", self.ctrl_q, self.ctrl_q.title),
+            ("finding", self.find_obs, self.find_obs.short_description),
+            ("organization", self.org, self.org.name),
+            ("indicator", indicator, indicator.name),
+            ("controlpoint", self.cp, self.cp.control.title),
+            ("indicatorpoint", point, indicator.name),
+            ("conformity", self.c_a, f"{self.c_a.requirement.full_path} — {self.org.name}"),
+        ):
+            with self.subTest(kind=kind):
+                response = self.client.get(reverse(f"conformity:{kind}_form", args=[obj.pk]))
+                self.assertEqual(response.status_code, 200)
+                self.assertContains(response, "header-back-link")
+                self.assertContains(response, f"Edit {name}")
 
     def test_save_next_only_appears_on_conformity_form(self):
         conformity_response = self.client.get(
@@ -426,9 +492,21 @@ class SharedUxComponentsTests(BaseDataMixin, TestCase):
         self.assertContains(response, reverse("conformity:audit_index"))
         self.assertNotContains(response, 'aria-label="Breadcrumb"')
 
+    def test_control_summary_uses_responsive_grid(self):
+        response = self.client.get(reverse("conformity:control_index"))
+        self.assertEqual(response.status_code, 200)
+        self.assertContains(response, 'class="col-12 col-xl-3"')
+        self.assertContains(response, 'class="row row-cols-2 row-cols-md-3 row-cols-xxl-6 g-3"')
+        self.assertContains(response, "Inventory")
+        self.assertContains(response, "Controls to evaluate")
+        for frequency in (1, 2, 4, 6, 12):
+            self.assertContains(response, f"status=TOBE&control__frequency={frequency}")
+
     def test_control_detail_uses_title_and_back_link(self):
         response = self.client.get(reverse("conformity:control_detail", args=[self.ctrl_q.pk]))
         self.assertEqual(response.status_code, 200)
         self.assertContains(response, self.ctrl_q.title)
         self.assertContains(response, 'class="header-back-link"')
         self.assertContains(response, reverse("conformity:control_index"))
+        self.assertContains(response, 'class="table-responsive"')
+        self.assertContains(response, reverse("conformity:controlpoint_form", args=[self.cp.pk]))

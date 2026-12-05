@@ -1,0 +1,6 @@
+<h1 class="h1 d-flex align-items-center gap-2">
+    <a href="{{ back_url }}" class="header-back-link" aria-label="{{ back_label }}" title="{{ back_label }}">
+        <i class="bi bi-chevron-left" aria-hidden="true"></i>
+    </a>
+    <span class="text-break">{% if editing %}Edit {{ object_name }}{% else %}Create {{ object_type }}{% endif %}</span>
+</h1>

@@ -2,12 +2,11 @@
 {% load ui_tags %}
 
 {% block header %}
-    <h1 class="h2 d-flex align-items-center gap-2">
-        <a href="{% url 'conformity:audit_index' %}" class="header-back-link" aria-label="Back to audits" title="Back to audits">
-            <i class="bi bi-chevron-left" aria-hidden="true"></i>
-        </a>
-        {{ audit.name|default:"Audit" }}
-    </h1>
+<div class="w-100">
+    {% url 'conformity:audit_index' as back_url %}
+    {% url 'conformity:audit_form' audit.pk as edit_url %}
+    {% include "includes/detail_header.html" with back_url=back_url back_label="Back to audits" detail_title=audit.name|default:"Audit" %}
+</div>
 {% endblock %}
 
 {% block content %}
@@ -150,10 +149,6 @@
     {% include "includes/attachment_panel.html" with attachments=audit.attachment.all %}
 
     <br />
-
-    <a href="{% url 'conformity:audit_form' audit.id %}">
-        <button type="button" class="btn btn-primary bi bi-pencil-square"> Edit the audit</button>
-    </a>
 
     <a href="{% url 'conformity:finding_create' %}?audit={{ audit.id }}">
         <button type="button" class="btn btn-success bi bi-plus-circle"> Register a new finding</button>

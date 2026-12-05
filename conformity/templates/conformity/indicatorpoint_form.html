@@ -3,12 +3,8 @@
 {% load django_bootstrap5 %}
 
 {% block header %}
-<h1 class="h1 d-flex align-items-center gap-2">
-    <a href="{% url 'conformity:indicator_detail' indicatorpoint.indicator.pk %}" class="header-back-link" aria-label="Back to indicator" title="Back to indicator">
-        <i class="bi bi-chevron-left" aria-hidden="true"></i>
-    </a>
-    {{ indicatorpoint.indicator.name }}
-</h1>
+{% url 'conformity:indicator_detail' indicatorpoint.indicator.pk as back_url %}
+{% include "includes/form_header.html" with back_url=back_url back_label="Back to indicator" editing=True object_name=indicatorpoint.indicator.name %}
 {% endblock %}
 
 {% block content %}
@@ -16,7 +12,8 @@
     <form id="object-form" class="form" method="post" action="" enctype="multipart/form-data">
         {% csrf_token %}
         <div class="row justify-content-center">
-            <div class="col col-6">
+            <div class="col-12 col-lg-8 col-xl-6">
+                {% bootstrap_form_errors form type='non_fields' %}
                 {% for field in form %}
                     {% if field.name != "attachments" %}
                         {% bootstrap_field field %}
@@ -27,7 +24,7 @@
     </form>
 
     <div class="row justify-content-center">
-        <div class="col col-6">
+        <div class="col-12 col-lg-8 col-xl-6">
             {% include "includes/attachment_panel.html" with attachments=indicatorpoint.attachment.all owner=indicatorpoint owner_type="indicatorpoint" editable=True attachment_field=form.attachments %}
             {% url 'conformity:indicator_detail' indicatorpoint.indicator.pk as cancel_url %}
             {% include "includes/form_toolbar.html" with cancel_url=cancel_url form_id="object-form" %}

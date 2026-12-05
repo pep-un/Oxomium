@@ -13,13 +13,13 @@
 {% route_url 'conformity:indicator_export' as export_url %}
 {% include "includes/list_toolbar.html" with create_url=create_url export_url=export_url filter=filter total_count=result_total_count visible_count=result_visible_count is_paginated=result_is_paginated %}
 
-<div class="row">
+<div class="row g-3">
     {% for indicator in indicator_list %}
-    <div class="col-3 my-2">
-        <div class="card">
-            <div class="card-header h4">
-                {{indicator.name}}
-                <div class="btn-group float-end">
+    <div class="col-12 col-md-6 col-xl-4 col-xxl-3">
+        <div class="card h-100">
+            <div class="card-header d-flex flex-wrap align-items-start justify-content-between gap-2">
+                <h2 class="h4 text-break mb-0">{{ indicator.name }}</h2>
+                <div class="btn-group flex-shrink-0 ms-auto">
                     <a class="btn btn-sm btn-primary bi bi-eye"
                        href="{% url 'conformity:indicator_detail' indicator.pk %}">
                         <span class="visually-hidden">View indicator</span>
@@ -61,7 +61,7 @@
             {% endif %}
             </div>
             <div class="card-body">
-                <p class="card-subtitle text-body-secondary">
+                <p class="card-subtitle text-body-secondary text-break">
                     {{indicator.goal }}
                 </p>
             </div>

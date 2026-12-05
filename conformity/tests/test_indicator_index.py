@@ -85,3 +85,11 @@ class IndicatorIndexTests(TestCase):
         self.assertEqual(previous.value, 90)
         self.assertIsNone(current.value)
         self.assertEqual(current.status, IndicatorPoint.Status.TOBEEVALUATED)
+
+    def test_indicator_cards_use_responsive_grid_and_keep_actions(self):
+        response = self.client.get(reverse('conformity:indicator_index'))
+        self.assertEqual(response.status_code, 200)
+        self.assertContains(response, 'class="col-12 col-md-6 col-xl-4 col-xxl-3"')
+        self.assertContains(response, 'class="card h-100"')
+        self.assertContains(response, reverse('conformity:indicator_detail', args=[self.indicator.pk]))
+        self.assertContains(response, reverse('conformity:indicator_form', args=[self.indicator.pk]))
