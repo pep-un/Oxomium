@@ -1,11 +1,12 @@
 from datetime import date
 import hashlib
+from tempfile import TemporaryDirectory
 from unittest.mock import MagicMock, patch
 
 from django.core.exceptions import ValidationError
 from django.db import models
 from django.core.files.uploadedfile import SimpleUploadedFile
-from django.test import TestCase
+from django.test import TestCase, override_settings
 from django.urls import reverse
 from django.utils.datastructures import MultiValueDict
 from constance.test import override_config
@@ -18,7 +19,6 @@ from conformity.validators import (
     inspect_attachment,
     mime_category_details,
     validate_attachment,
-    validate_attachment_once,
 )
 
 
@@ -158,7 +158,7 @@ class AttachmentValidationTests(TestCase):
                 str(field.help_text),
             )
 
-    @patch("conformity.forms.validate_attachment_once")
+    @patch("conformity.forms.validate_attachment")
     def test_multiple_upload_field_validates_every_selected_file(self, validate):
         first = self.upload(name="first.pdf")
         second = self.upload(name="second.pdf")
@@ -175,16 +175,55 @@ class AttachmentValidationTests(TestCase):
         self.assertEqual(len(form.cleaned_data["attachments"]), 2)
         self.assertEqual(validate.call_count, 2)
 
-    @patch("conformity.validators.validate_attachment", return_value=("application/pdf", "f" * 64))
-    def test_validate_attachment_once_reuses_cached_result(self, validate):
+    @patch("conformity.validators.inspect_attachment", return_value=("application/pdf", "f" * 64))
+    def test_validation_reuses_inspection_but_rechecks_policy(self, inspect):
         upload = self.upload()
+        self.assertEqual(validate_attachment(upload), ("application/pdf", "f" * 64))
+        self.assertEqual(validate_attachment(upload), ("application/pdf", "f" * 64))
+        with override_config(ATTACHMENT_DENIED_MIME_TYPES="application/pdf"):
+            with self.assertRaisesMessage(ValidationError, "Unsupported file type"):
+                validate_attachment(upload)
+        upload.name = "report.exe"
+        with self.assertRaisesMessage(ValidationError, "does not match detected type"):
+            validate_attachment(upload)
+        inspect.assert_called_once_with(upload)
 
-        first = validate_attachment_once(upload)
-        second = validate_attachment_once(upload)
+    def test_direct_creation_ignores_supplied_checksum(self):
+        content = b"%PDF-1.4 test"
+        attachment = Attachment.objects.create(
+            file=self.upload(content=content), sha256="0" * 64, mime_type="image/png",
+        )
+        self.assertEqual(attachment.sha256, hashlib.sha256(content).hexdigest())
+        self.assertEqual(attachment.mime_type, "application/pdf")
 
-        self.assertEqual(first, ("application/pdf", "f" * 64))
-        self.assertEqual(second, first)
-        validate.assert_called_once_with(upload)
+    def test_direct_creation_rejects_invalid_file_with_supplied_checksum(self):
+        with self.assertRaises(ValidationError):
+            Attachment.objects.create(file=self.upload(name="report.exe"), sha256="0" * 64)
+
+    def test_replacement_updates_checksum_even_with_update_fields(self):
+        attachment = Attachment.objects.create(file=self.upload())
+        content = b"%PDF-1.4 replacement"
+        attachment.file = self.upload(name="replacement.pdf", content=content)
+        attachment.save(update_fields=["file"])
+        attachment.refresh_from_db()
+        self.assertEqual(attachment.sha256, hashlib.sha256(content).hexdigest())
+        self.assertEqual(attachment.mime_type, "application/pdf")
+
+    def test_invalid_replacement_is_rejected(self):
+        attachment = Attachment.objects.create(file=self.upload())
+        old_checksum = attachment.sha256
+        attachment.file = self.upload(name="replacement.exe")
+        with self.assertRaises(ValidationError):
+            attachment.save()
+        attachment.refresh_from_db()
+        self.assertEqual(attachment.sha256, old_checksum)
+
+    def test_comment_update_does_not_inspect_existing_file(self):
+        attachment = Attachment.objects.create(file=self.upload())
+        attachment.comment = "Updated comment"
+        with patch("conformity.validators.inspect_attachment") as inspect:
+            attachment.save()
+            inspect.assert_not_called()
 
     def test_accept_hint_comes_from_configured_mime_types(self):
         with override_config(
@@ -294,6 +333,52 @@ class AttachmentValidationTests(TestCase):
 
 
 
+class AttachmentUploadInspectionTests(TestCase):
+    def setUp(self):
+        from django.contrib.auth import get_user_model
+        media = TemporaryDirectory()
+        self.addCleanup(media.cleanup)
+        settings = override_settings(MEDIA_ROOT=media.name)
+        settings.enable()
+        self.addCleanup(settings.disable)
+        self.client.force_login(get_user_model().objects.create_user(username="upload-inspection"))
+
+    def test_post_inspects_each_upload_once(self):
+        for threshold in (0, 2621440):
+            with self.subTest(memory_threshold=threshold):
+                first = b"%PDF-1.4 first " + str(threshold).encode()
+                second = b"%PDF-1.4 second " + str(threshold).encode()
+                with override_settings(FILE_UPLOAD_MAX_MEMORY_SIZE=threshold):
+                    with patch("conformity.validators.inspect_attachment", wraps=inspect_attachment) as inspect:
+                        response = self.client.post(
+                            reverse("conformity:organization_create"),
+                            {"name": f"Upload {threshold}", "attachments": [
+                                SimpleUploadedFile("first.pdf", first),
+                                SimpleUploadedFile("second.pdf", second),
+                            ]},
+                        )
+                self.assertEqual(response.status_code, 302)
+                self.assertEqual(inspect.call_count, 2)
+                owner = Organization.objects.get(name=f"Upload {threshold}")
+                self.assertEqual(
+                    set(owner.attachment.values_list("sha256", flat=True)),
+                    {hashlib.sha256(first).hexdigest(), hashlib.sha256(second).hexdigest()},
+                )
+
+    def test_invalid_upload_prevents_parent_and_relations(self):
+        response = self.client.post(
+            reverse("conformity:organization_create"),
+            {"name": "Invalid upload", "attachments": [
+                SimpleUploadedFile("valid.pdf", b"%PDF-1.4 valid"),
+                SimpleUploadedFile("invalid.exe", b"%PDF-1.4 invalid"),
+            ]},
+        )
+        self.assertEqual(response.status_code, 200)
+        self.assertContains(response, "Attachment upload failed:")
+        self.assertFalse(Organization.objects.filter(name="Invalid upload").exists())
+        self.assertFalse(Attachment.objects.exists())
+
+
 class AttachmentChecksumViewTests(TestCase):
     def setUp(self):
         from django.contrib.auth import get_user_model
@@ -324,12 +409,8 @@ class AttachmentChecksumViewTests(TestCase):
         calculate.assert_called_once_with()
 
     def test_attachment_library_renders_split_checksum_control(self):
-        checksum = "1" * 64
-        attachment = Attachment.objects.create(
-            file=self.upload(),
-            mime_type="application/pdf",
-            sha256=checksum,
-        )
+        attachment = Attachment.objects.create(file=self.upload())
+        checksum = attachment.sha256
 
         response = self.client.get(reverse("conformity:attachment_index"))
 
