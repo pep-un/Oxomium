@@ -8,7 +8,7 @@ from django.db.models import Q
 from django import forms
 from django_filters import FilterSet, CharFilter, DateFilter, ModelChoiceFilter, ChoiceFilter
 from .models import Action, Attachment, Control, ControlPoint, Conformity, Finding, Requirement, Framework, Organization, Audit, \
-    Indicator, IndicatorPoint
+    Evidence, Indicator, IndicatorPoint
 
 
 def audit_actor_choices():
@@ -163,6 +163,39 @@ class AttachmentFilter(FilterSet):
         fields = [
             'file', 'mime_type', 'sha256', 'organization', 'framework', 'audit',
             'control_point', 'indicator_point', 'create_date_after', 'create_date_before',
+        ]
+
+
+class EvidenceFilter(FilterSet):
+    title = CharFilter(lookup_expr='icontains', label='Title')
+    type = ChoiceFilter(choices=Evidence.Type.choices, label='Type')
+    status = ChoiceFilter(choices=Evidence.Status.choices, label='Status')
+    organization = ModelChoiceFilter(queryset=Organization.objects.all(), label='Organization')
+    conformity = ModelChoiceFilter(
+        queryset=Conformity.objects.select_related('organization', 'requirement'),
+        label='Conformity',
+        distinct=True,
+    )
+    evidence_date_after = DateFilter(
+        field_name='evidence_date',
+        lookup_expr='gte',
+        label='Evidence from',
+        input_formats=['%Y-%m-%d'],
+        widget=forms.DateInput(attrs={'type': 'date'}),
+    )
+    evidence_date_before = DateFilter(
+        field_name='evidence_date',
+        lookup_expr='lte',
+        label='Evidence to',
+        input_formats=['%Y-%m-%d'],
+        widget=forms.DateInput(attrs={'type': 'date'}),
+    )
+
+    class Meta:
+        model = Evidence
+        fields = [
+            'title', 'type', 'status', 'organization', 'conformity',
+            'evidence_date_after', 'evidence_date_before',
         ]
 
 

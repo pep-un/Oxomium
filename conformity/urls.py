@@ -69,6 +69,10 @@ urlpatterns = [
     path('attachment/<str:owner_type>/<int:owner_pk>/<int:attachment_pk>/unlink/',
          views.AttachmentUnlinkView.as_view(), name='attachment_unlink'),
 
+    path('evidence/', views.EvidenceIndexView.as_view(), name='evidence_index'),
+    path('evidence/create', views.EvidenceCreateView.as_view(), name='evidence_create'),
+    path('evidence/update/<int:pk>', views.EvidenceUpdateView.as_view(), name='evidence_form'),
+
     path('help/', TemplateView.as_view(template_name='help.html'), name='help'),
     path('auditlog/', views.AuditLogDetailView.as_view(), name='auditlog_index'),
     path('auditlog/export', views.AuditLogExportView.as_view(), name='auditlog_export'),

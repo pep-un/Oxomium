@@ -373,6 +373,7 @@ class SharedUxComponentsTests(BaseDataMixin, TestCase):
             views.ControlIndexView,
             views.ControlPointIndexView,
             views.AttachmentIndexView,
+            views.EvidenceIndexView,
             views.AuditLogDetailView,
         )
 

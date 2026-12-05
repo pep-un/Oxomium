@@ -2,10 +2,14 @@
 Forms for front-end editing of Models instance
 """
 
+from django import forms
 from django.forms import ModelForm, FileField, ClearableFileInput, BooleanField, ModelChoiceField
 from django.utils import timezone
 from django.utils.translation import gettext_lazy as _
-from .models import Conformity, Organization, Audit, Finding, Action, Control, ControlPoint, Indicator, IndicatorPoint
+from .models import (
+    Action, Audit, Conformity, Control, ControlPoint, Evidence, Finding,
+    Indicator, IndicatorPoint, Organization,
+)
 from .validators import attachment_accept, attachment_max_size_help, validate_attachment_once
 
 
@@ -251,3 +255,17 @@ class IndicatorPointForm(AttachmentUploadFormMixin, ModelForm):
             self.fields['value'].help_text = _(
                 'Enter an integer between %(lower)s and %(upper)s (inclusive).'
             ) % {'lower': lower, 'upper': upper}
+
+
+class EvidenceForm(ModelForm):
+    class Meta:
+        model = Evidence
+        fields = [
+            'title', 'description', 'type', 'status', 'organization',
+            'conformity', 'attachment', 'evidence_date',
+        ]
+        widgets = {
+            'evidence_date': forms.DateInput(attrs={'type': 'date'}),
+            'conformity': forms.SelectMultiple(attrs={'size': 8}),
+            'attachment': forms.SelectMultiple(attrs={'size': 8}),
+        }

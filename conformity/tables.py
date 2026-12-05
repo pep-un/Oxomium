@@ -3,7 +3,10 @@ from auditlog.models import LogEntry
 from django.utils.html import format_html
 from django_tables2.utils import A, OrderByTuple
 
-from .models import Action, Attachment, Audit, Conformity, Control, ControlPoint, Finding, Framework, Organization
+from .models import (
+    Action, Attachment, Audit, Conformity, Control, ControlPoint, Evidence,
+    Finding, Framework, Organization,
+)
 
 
 CENTER = {"cell": {"class": "text-center"}}
@@ -496,6 +499,33 @@ class AttachmentTable(BaseRichTable):
         model = Attachment
         fields = ("sha256", "create_date")
         sequence = ("attachment", "sha256", "create_date", "references")
+
+
+class EvidenceTable(BaseRichTable):
+    title = tables.Column(
+        verbose_name="Title",
+        linkify=("conformity:evidence_form", [A("pk")]),
+        attrs=PRIMARY_COLUMN,
+    )
+    type = tables.Column(accessor="get_type_display", order_by=("type",))
+    status = tables.Column(accessor="get_status_display", order_by=("status",))
+    evidence_date = tables.DateColumn(verbose_name="Date", format="d-M-Y")
+    source = tables.TemplateColumn(
+        verbose_name="Source",
+        template_code="""
+            {% if record.source_object %}
+                {{ record.source_object }}
+            {% else %}
+                Manual
+            {% endif %}
+        """,
+        orderable=False,
+    )
+    actions = EditColumn("conformity:evidence_form", "evidence")
+
+    class Meta(BaseRichTable.Meta):
+        model = Evidence
+        fields = ("title", "type", "status", "organization", "evidence_date", "source")
 
 
 class AuditLogTable(BaseRichTable):

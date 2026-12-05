@@ -1,0 +1,28 @@
+{% extends "conformity/main.html" %}
+{% load django_bootstrap5 %}
+
+{% block header %}
+    <h1 class="h1 d-flex align-items-center gap-2">
+        <a href="{% url 'conformity:evidence_index' %}" class="header-back-link" aria-label="Back to evidence" title="Back to evidence">
+            <i class="bi bi-chevron-left" aria-hidden="true"></i>
+        </a>
+        {% if object %}{{ object.title|default:"Edit evidence" }}{% else %}Create evidence{% endif %}
+    </h1>
+{% endblock %}
+
+{% block content %}
+    <form id="object-form" class="form" method="post" action="">
+        {% csrf_token %}
+        <div class="row justify-content-center">
+            <div class="col col-8">
+                {% bootstrap_form form %}
+                {% if object.source_object %}
+                    <p class="form-text">Source: {{ object.source_object }}</p>
+                    <p class="form-text">This evidence is synchronized from its source record.</p>
+                {% endif %}
+                {% url 'conformity:evidence_index' as cancel_url %}
+                {% include "includes/form_toolbar.html" with cancel_url=cancel_url form_id="object-form" %}
+            </div>
+        </div>
+    </form>
+{% endblock %}

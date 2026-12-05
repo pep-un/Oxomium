@@ -6,6 +6,7 @@ from django.contrib import messages
 from django.contrib.auth.mixins import LoginRequiredMixin
 from django.db import transaction
 from django.db.models import Count, F, Prefetch
+from django.urls import reverse_lazy
 from django.views.generic import DetailView, ListView, TemplateView
 from django.views.generic.edit import UpdateView, CreateView
 from django_filters import FilterSet
@@ -19,13 +20,13 @@ from import_export.resources import ModelResource
 from mptt.templatetags.mptt_tags import cache_tree_children
 
 from .filterset import ActionFilter, ControlFilter, ControlPointFilter, FrameworkFilter, OrganizationFilter, \
-    ConformityFilter, AuditFilter, FindingFilter, IndicatorFilter, AttachmentFilter, AuditLogFilter
+    ConformityFilter, AuditFilter, FindingFilter, IndicatorFilter, AttachmentFilter, AuditLogFilter, EvidenceFilter
 from .forms import ConformityForm, AuditForm, FindingForm, ActionForm, OrganizationForm, ControlForm, ControlPointForm, \
-    IndicatorForm, IndicatorPointForm
+    IndicatorForm, IndicatorPointForm, EvidenceForm
 from .models import Organization, Framework, Conformity, Audit, Action, Finding, Control, ControlPoint, Attachment, \
-    Requirement, Indicator, IndicatorPoint
+    Requirement, Indicator, IndicatorPoint, Evidence
 from .resources import ActionResource, AttachmentResource, AuditLogResource, AuditResource, ConformityResource, ControlPointResource, ControlResource, FindingResource, FrameworkResource, IndicatorResource, OrganizationResource
-from .tables import ActionTable, AttachmentTable, AuditLogTable, AuditTable, ConformityTable, ControlTable, ControlPointTable, FindingTable, FrameworkTable, OrganizationTable
+from .tables import ActionTable, AttachmentTable, AuditLogTable, AuditTable, ConformityTable, ControlTable, ControlPointTable, EvidenceTable, FindingTable, FrameworkTable, OrganizationTable
 from .services.attachments import unlink_attachment
 
 from django.views import View
@@ -743,6 +744,36 @@ class AttachmentIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
                 queryset=IndicatorPoint.objects.select_related("indicator"),
             ),
         ).order_by("-create_date", "file", "pk")
+
+
+class EvidenceIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
+    model = Evidence
+    table_class = EvidenceTable
+    filterset_class = EvidenceFilter
+    template_name = "conformity/evidence_list.html"
+
+    def get_queryset(self):
+        return Evidence.objects.select_related(
+            "organization",
+            "source_content_type",
+        ).prefetch_related(
+            "conformity",
+            "attachment",
+        ).order_by("-evidence_date", "-pk")
+
+
+class EvidenceCreateView(LoginRequiredMixin, SaveStayMixin, CreateView):
+    stay_url_name = "conformity:evidence_form"
+    model = Evidence
+    form_class = EvidenceForm
+    success_url = reverse_lazy("conformity:evidence_index")
+
+
+class EvidenceUpdateView(LoginRequiredMixin, SaveStayMixin, UpdateView):
+    stay_url_name = "conformity:evidence_form"
+    model = Evidence
+    form_class = EvidenceForm
+    success_url = reverse_lazy("conformity:evidence_index")
 
 
 class AttachmentDownloadView(LoginRequiredMixin, View):

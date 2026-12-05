@@ -25,6 +25,7 @@ from mptt.models import MPTTModel, TreeForeignKey
 from pycountry import languages
 
 User = get_user_model()
+TO_EVALUATE_LABEL = _('To evaluate')
 
 
 def language_choices():
@@ -708,7 +709,7 @@ class ControlPoint(models.Model):
     class Status(models.TextChoices):
         """ List of status possible for a ControlPoint"""
         SCHEDULED = 'SCHD', _('Scheduled')
-        TOBEEVALUATED = 'TOBE', _('To evaluate')
+        TOBEEVALUATED = 'TOBE', TO_EVALUATE_LABEL
         COMPLIANT = 'OK', _('Compliant')
         NONCOMPLIANT = 'NOK', _('Non-Compliant')
         MISSED = 'MISS', _('Missed')
@@ -947,7 +948,7 @@ class Evidence(models.Model):
         OTHER = 'OTHER', _('Other')
 
     class Status(models.TextChoices):
-        PENDING = 'PEND', _('To evaluate')
+        PENDING = 'PEND', TO_EVALUATE_LABEL
         COMPLIANT = 'OK', _('Compliant')
         NONCOMPLIANT = 'NOK', _('Non-compliant')
         NOT_APPLICABLE = 'NA', _('Not applicable')
@@ -1264,7 +1265,7 @@ class IndicatorPoint(models.Model):
     class Status(models.TextChoices):
         """ List of status possible for a IndicatorPoint"""
         SCHEDULED = 'SCHD', _('Scheduled')
-        TOBEEVALUATED = 'TOBE', _('To evaluate')
+        TOBEEVALUATED = 'TOBE', TO_EVALUATE_LABEL
         COMPLIANT = 'OK', _('Compliant')
         WARNING = 'WARN', _('Warning')
         CRITICAL = 'CRIT', _('Critical')

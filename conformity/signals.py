@@ -4,6 +4,45 @@ from .models import Requirement, Control, ControlPoint, Action, Finding, Conform
     Indicator, IndicatorPoint, Evidence
 
 
+def _controlpoint_evidence_status(instance):
+    return {
+        ControlPoint.Status.COMPLIANT: Evidence.Status.COMPLIANT,
+        ControlPoint.Status.NONCOMPLIANT: Evidence.Status.NONCOMPLIANT,
+    }.get(instance.status, Evidence.Status.PENDING)
+
+
+def _action_evidence_status(instance):
+    if instance.is_in_progress():
+        return Evidence.Status.NONCOMPLIANT
+    if instance.is_completed():
+        return Evidence.Status.COMPLIANT
+    return Evidence.Status.PENDING
+
+
+def _finding_evidence_status(instance):
+    if instance.severity == Finding.Severity.POSITIVE:
+        return Evidence.Status.COMPLIANT
+    if instance.severity in (
+        Finding.Severity.CRITICAL,
+        Finding.Severity.MAJOR,
+        Finding.Severity.MINOR,
+    ):
+        return Evidence.Status.NONCOMPLIANT
+    return Evidence.Status.PENDING
+
+
+def _indicatorpoint_evidence_status(instance):
+    if instance.status == IndicatorPoint.Status.COMPLIANT:
+        return Evidence.Status.COMPLIANT
+    if instance.status in (
+        IndicatorPoint.Status.WARNING,
+        IndicatorPoint.Status.CRITICAL,
+        IndicatorPoint.Status.MISSED,
+    ):
+        return Evidence.Status.NONCOMPLIANT
+    return Evidence.Status.PENDING
+
+
 @receiver(post_save, sender=Control)
 def control_post_save_bootstrap(instance: Control, **kwargs):
     Control.controlpoint_bootstrap(instance)
@@ -60,13 +99,10 @@ def controlpoint_post_save_sync(instance: ControlPoint, **kwargs):
             elif instance.status == ControlPoint.Status.COMPLIANT:
                 conf.set_status_from(100, Conformity.StatusJustification.CONTROL)
     if instance.control_id:
-        status = Evidence.Status.COMPLIANT if instance.status == ControlPoint.Status.COMPLIANT else (
-            Evidence.Status.NONCOMPLIANT if instance.status == ControlPoint.Status.NONCOMPLIANT else Evidence.Status.PENDING
-        )
         Evidence.sync_source(
             instance,
             evidence_type=Evidence.Type.CONTROL,
-            status=status,
+            status=_controlpoint_evidence_status(instance),
             title=str(instance.control),
             organization=instance.control.organization,
             conformity=list(instance.control.conformity.all()),
@@ -85,13 +121,10 @@ def action_post_save_sync(instance: Action, **kwargs):
             conf.set_status_from(0, Conformity.StatusJustification.ACTION)
         elif instance.is_completed():
             conf.set_status_from(100, Conformity.StatusJustification.ACTION)
-    status = Evidence.Status.NONCOMPLIANT if instance.is_in_progress() else (
-        Evidence.Status.COMPLIANT if instance.is_completed() else Evidence.Status.PENDING
-    )
     Evidence.sync_source(
         instance,
         evidence_type=Evidence.Type.ACTION,
-        status=status,
+        status=_action_evidence_status(instance),
         title=instance.title,
         organization=instance.organization,
         conformity=list(instance.associated_conformity.all()),
@@ -103,17 +136,10 @@ def finding_post_save_sync(instance: Finding, **kwargs):
     conformities = []
     for action in instance.actions.all():
         conformities.extend(action.associated_conformity.all())
-    status = Evidence.Status.COMPLIANT if instance.severity == Finding.Severity.POSITIVE else (
-        Evidence.Status.NONCOMPLIANT if instance.severity in (
-            Finding.Severity.CRITICAL,
-            Finding.Severity.MAJOR,
-            Finding.Severity.MINOR,
-        ) else Evidence.Status.PENDING
-    )
     Evidence.sync_source(
         instance,
         evidence_type=Evidence.Type.FINDING,
-        status=status,
+        status=_finding_evidence_status(instance),
         title=instance.short_description,
         organization=instance.audit.organization,
         conformity=conformities,
@@ -127,17 +153,10 @@ def indicator_post_save_bootstrap(instance: Indicator, **kwargs):
 @receiver(post_save, sender=IndicatorPoint)
 def indicatorpoint_post_save_sync(instance: IndicatorPoint, **kwargs):
     if instance.indicator_id:
-        status = Evidence.Status.COMPLIANT if instance.status == IndicatorPoint.Status.COMPLIANT else (
-            Evidence.Status.NONCOMPLIANT if instance.status in (
-                IndicatorPoint.Status.WARNING,
-                IndicatorPoint.Status.CRITICAL,
-                IndicatorPoint.Status.MISSED,
-            ) else Evidence.Status.PENDING
-        )
         Evidence.sync_source(
             instance,
             evidence_type=Evidence.Type.INDICATOR,
-            status=status,
+            status=_indicatorpoint_evidence_status(instance),
             title=str(instance.indicator),
             organization=instance.indicator.organization,
             conformity=list(instance.indicator.conformity.all()),
