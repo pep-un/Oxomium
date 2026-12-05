@@ -28,24 +28,64 @@ There are two common ways to start with a framework.
 
 ### Load a framework shipped with Oxomium
 
-The repository contains Django fixtures for example/reference frameworks.
+The framework fixtures use natural keys, so they can be loaded without relying on database-specific primary keys.
 
-To load ISO 27001:
+To load all bundled reference frameworks at once, without the sample/demo data:
 
 ```shell
-python manage.py loaddata conformity/fixtures/iso-27001.yaml
+python manage.py loadframeworks
+```
+
+Load the ISO/IEC 27001:2022 clauses:
+
+```shell
+python manage.py loaddata conformity/fixtures/fixture-ISO-27001-2022-clauses.yaml
+```
+
+Annex A controls are in a separate fixture. Both fixtures create or reuse the same ISO 27001 framework and can be loaded in either order:
+
+```shell
+python manage.py loaddata conformity/fixtures/fixture-ISO-27001-2022-annex-a.yaml
 ```
 
 To load the NIST Cybersecurity Framework fixture:
 
 ```shell
-python manage.py loaddata conformity/fixtures/nist-csf.yaml
+python manage.py loaddata conformity/fixtures/fixture-NIST-cybersecurity-framework.yaml
 ```
 
-For Docker deployments, run the same command inside the application container:
+To load the ANSSI Guide for a Healthy Information System:
 
 ```shell
-docker compose exec web python manage.py loaddata conformity/fixtures/iso-27001.yaml
+python manage.py loaddata conformity/fixtures/fixture-ANSSI-ghis.yaml
+```
+
+`conformity/fixtures/frameworks.yaml` lists the reference fixtures; `loadframeworks` imports them without duplicating their contents. Framework filenames follow `fixture-<editor>-<name>.yaml` (for example, `fixture-EU-ai-act.yaml` and `fixture-ISO-9001-2015.yaml`). The manifest excludes `demo-data.yaml` and `test-policy.yaml`. To load all frameworks in Docker:
+
+```shell
+docker compose exec web python manage.py loadframeworks
+```
+
+### Load fictional demonstration data independently
+
+The demo fixture is self-contained and can be loaded independently of the reference framework fixtures. It includes a small demonstration framework, three fictional organizations, conformity assessments, audits, findings, actions, controls, and control points.
+
+Natural keys identify fixture objects and their relationships by stable model values rather than database-specific primary keys.
+
+```shell
+python manage.py loaddata conformity/fixtures/demo-data.yaml
+```
+
+To export Oxomium data with natural foreign and primary keys:
+
+```shell
+python manage.py dumpdata conformity --natural-foreign --natural-primary > conformity-export.json
+```
+
+For Docker deployments:
+
+```shell
+docker compose exec web python manage.py loaddata conformity/fixtures/demo-data.yaml
 ```
 
 Loading a fixture changes application data. Review the fixture and back up an existing production database before loading data into an established instance.

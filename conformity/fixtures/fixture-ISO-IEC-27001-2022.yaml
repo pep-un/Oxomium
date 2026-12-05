@@ -1,0 +1,3893 @@
+# Generated from CISO Assistant library file: iso27001-2022.yaml
+# Library URN: urn:intuitem:risk:library:iso27001-2022
+# Source copyright: This is the outline of the ISO27001-2022 standard. You can purchase the full standard from https://www.iso.org/standard/27001
+- model: conformity.framework
+  fields:
+    name: International standard ISO/IEC 27001:2022
+    version: 2022
+    publish_by: ISO/IEC
+    type: INT
+    language: en
+- model: conformity.requirement
+  fields:
+    code: ISIS5B
+    name: ISIS5B
+    order: 1
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent: null
+    title: International standard ISO/IEC 27001:2022
+    description: Information security, cybersecurity and privacy protection — Information
+      security management systems — Requirements
+    level: 0
+    lft: 1
+    rght: 468
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.1
+    name: ISIS5B-A.5.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Policies for information security
+    description: This control establishes and maintains information security policies
+      aligned with organizational objectives. Measures include defining scope, setting
+      goals, and ensuring alignment with compliance requirements.
+    level: 1
+    lft: 2
+    rght: 3
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.2
+    name: ISIS5B-A.5.2
+    order: 2
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Information security roles and responsibilities
+    description: This control defines and assigns roles and responsibilities for information
+      security to ensure accountability. Measures include clear documentation of responsibilities,
+      periodic reviews, and enforcement mechanisms.
+    level: 1
+    lft: 4
+    rght: 5
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.3
+    name: ISIS5B-A.5.3
+    order: 3
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Segregation of duties
+    description: This control ensures segregation of duties to reduce the risk of
+      errors, fraud, and unauthorized access. Measures include role separation, access
+      restrictions, and regular audits.
+    level: 1
+    lft: 6
+    rght: 7
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.4
+    name: ISIS5B-A.5.4
+    order: 4
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Management responsibilities
+    description: This control ensures management responsibilities for information
+      security are clearly defined and implemented. Measures include setting objectives,
+      allocating resources, and overseeing compliance.
+    level: 1
+    lft: 8
+    rght: 9
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.5
+    name: ISIS5B-A.5.5
+    order: 5
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Contact with authorities
+    description: This control ensures timely communication with relevant authorities
+      during information security incidents. Measures include establishing contact
+      protocols, maintaining updated contact lists, and assigning responsibilities.
+    level: 1
+    lft: 10
+    rght: 11
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.6
+    name: ISIS5B-A.5.6
+    order: 6
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Contact with special interest groups
+    description: This control facilitates contact with special interest groups to
+      stay informed about security trends and practices. Measures include participation
+      in forums, memberships, and collaborative initiatives.
+    level: 1
+    lft: 12
+    rght: 13
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.7
+    name: ISIS5B-A.5.7
+    order: 7
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Threat intelligence
+    description: This control ensures threat intelligence is developed and maintained
+      to identify and mitigate security risks. Measures include monitoring threat
+      feeds, analyzing trends, and sharing actionable insights.
+    level: 1
+    lft: 14
+    rght: 15
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.8
+    name: ISIS5B-A.5.8
+    order: 8
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Information security in project management
+    description: This control incorporates information security into project management
+      practices. Measures include risk assessments, compliance reviews, and security
+      checkpoints during project lifecycles.
+    level: 1
+    lft: 16
+    rght: 17
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.9
+    name: ISIS5B-A.5.9
+    order: 9
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Inventory of information and other associated assets
+    description: This control ensures an accurate inventory of information and associated
+      assets is maintained. Measures include asset tracking, periodic audits, and
+      classification by sensitivity.
+    level: 1
+    lft: 18
+    rght: 19
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.10
+    name: ISIS5B-A.5.10
+    order: 10
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Acceptable use of information and other associated assets
+    description: This control defines acceptable use of information and associated
+      assets to ensure proper handling. Measures include documented policies, user
+      training, and enforcement mechanisms.
+    level: 1
+    lft: 20
+    rght: 21
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.11
+    name: ISIS5B-A.5.11
+    order: 11
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Return of assets
+    description: This control ensures the secure return of assets when employees or
+      contractors leave or change roles. Measures include checklists, asset tracking,
+      and decommissioning protocols.
+    level: 1
+    lft: 22
+    rght: 23
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.12
+    name: ISIS5B-A.5.12
+    order: 12
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Classification of information
+    description: This control ensures information is classified based on its sensitivity
+      and value to ensure appropriate protection. Measures include classification
+      schemes, access restrictions, and labeling guidelines.
+    level: 1
+    lft: 24
+    rght: 25
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.13
+    name: ISIS5B-A.5.13
+    order: 13
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Labelling of information
+    description: This control ensures consistent labeling of information to reflect
+      its classification and handling requirements. Measures include standardized
+      templates, training, and audits.
+    level: 1
+    lft: 26
+    rght: 27
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.14
+    name: ISIS5B-A.5.14
+    order: 14
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Information transfer
+    description: This control establishes secure processes for transferring information
+      between systems or organizations. Measures include encryption, access controls,
+      and secure transfer protocols.
+    level: 1
+    lft: 28
+    rght: 29
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.15
+    name: ISIS5B-A.5.15
+    order: 15
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Access control
+    description: This control implements and maintains access control mechanisms to
+      restrict access to authorized individuals. Measures include role-based access,
+      multi-factor authentication, and periodic reviews.
+    level: 1
+    lft: 30
+    rght: 31
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.16
+    name: ISIS5B-A.5.16
+    order: 16
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Identity management
+    description: This control ensures identities are managed securely to guarantee
+      accurate and reliable access to systems. Measures include identity verification,
+      lifecycle management, and access provisioning.
+    level: 1
+    lft: 32
+    rght: 33
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.17
+    name: ISIS5B-A.5.17
+    order: 17
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Authentication information
+    description: This control protects authentication information, such as passwords,
+      to prevent unauthorized access. Measures include encryption, secure storage,
+      and periodic password updates.
+    level: 1
+    lft: 34
+    rght: 35
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.18
+    name: ISIS5B-A.5.18
+    order: 18
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Access rights
+    description: This control ensures access rights are regularly reviewed and managed
+      to align with roles and responsibilities. Measures include periodic audits,
+      access revocation, and automated access management.
+    level: 1
+    lft: 36
+    rght: 37
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.19
+    name: ISIS5B-A.5.19
+    order: 19
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Information security in supplier relationships
+    description: This control ensures information security is embedded in supplier
+      relationships and processes. Measures include due diligence, security reviews,
+      and ongoing monitoring.
+    level: 1
+    lft: 38
+    rght: 39
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.20
+    name: ISIS5B-A.5.20
+    order: 20
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Addressing information security within supplier agreements
+    description: This control addresses information security requirements within supplier
+      agreements. Measures include explicit contract clauses, compliance audits, and
+      defined penalties for violations.
+    level: 1
+    lft: 40
+    rght: 41
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.21
+    name: ISIS5B-A.5.21
+    order: 21
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Managing information security in the ICT supply chain
+    description: This control manages information security risks in the ICT supply
+      chain to ensure security of services and components. Measures include risk assessments,
+      supplier evaluations, and incident response protocols.
+    level: 1
+    lft: 42
+    rght: 43
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.22
+    name: ISIS5B-A.5.22
+    order: 22
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Monitoring, review and change management of supplier services
+    description: This control ensures supplier services are monitored, reviewed, and
+      adjusted to maintain information security. Measures include service level agreements,
+      periodic reviews, and contract updates.
+    level: 1
+    lft: 44
+    rght: 45
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.23
+    name: ISIS5B-A.5.23
+    order: 23
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Information security for use of cloud services
+    description: This control ensures the secure use of cloud services by addressing
+      associated risks. Measures include data encryption, access controls, and provider
+      compliance reviews.
+    level: 1
+    lft: 46
+    rght: 47
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.24
+    name: ISIS5B-A.5.24
+    order: 24
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Information security incident management planning and preparation
+    description: This control ensures proper planning and preparation for managing
+      information security incidents. Measures include incident response plans, training
+      exercises, and communication protocols.
+    level: 1
+    lft: 48
+    rght: 49
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.25
+    name: ISIS5B-A.5.25
+    order: 25
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Assessment and decision on information security events
+    description: This control establishes processes for assessing and deciding on
+      actions related to information security events. Measures include root cause
+      analysis, risk evaluation, and mitigation plans.
+    level: 1
+    lft: 50
+    rght: 51
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.26
+    name: ISIS5B-A.5.26
+    order: 26
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Response to information security incidents
+    description: This control ensures effective response to information security incidents
+      to minimize impact and recover quickly. Measures include incident reporting,
+      escalation protocols, and containment strategies.
+    level: 1
+    lft: 52
+    rght: 53
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.27
+    name: ISIS5B-A.5.27
+    order: 27
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Learning from information security incidents
+    description: This control ensures lessons learned from information security incidents
+      are documented and implemented to improve processes. Measures include post-incident
+      reviews, action plans, and policy updates.
+    level: 1
+    lft: 54
+    rght: 55
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.28
+    name: ISIS5B-A.5.28
+    order: 28
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Collection of evidence
+    description: This control ensures evidence is collected and preserved during security
+      incidents to support investigations. Measures include chain-of-custody procedures,
+      secure storage, and access controls.
+    level: 1
+    lft: 56
+    rght: 57
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.29
+    name: ISIS5B-A.5.29
+    order: 29
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Information security during disruption
+    description: This control ensures information security is maintained during disruptions
+      to guarantee continuity of operations. Measures include contingency plans, backup
+      systems, and failover mechanisms.
+    level: 1
+    lft: 58
+    rght: 59
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.30
+    name: ISIS5B-A.5.30
+    order: 30
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: ICT readiness for business continuity
+    description: This control ensures ICT readiness for business continuity to minimize
+      downtime during disruptions. Measures include testing recovery plans, redundant
+      systems, and disaster recovery sites.
+    level: 1
+    lft: 60
+    rght: 61
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.31
+    name: ISIS5B-A.5.31
+    order: 31
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Legal, statutory, regulatory and contractual requirements
+    description: This control ensures compliance with legal, statutory, regulatory,
+      and contractual information security requirements. Measures include policy reviews,
+      audits, and evidence documentation.
+    level: 1
+    lft: 62
+    rght: 63
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.32
+    name: ISIS5B-A.5.32
+    order: 32
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Intellectual property rights
+    description: This control ensures intellectual property rights are protected through
+      appropriate information security measures. Measures include access restrictions,
+      encryption, and legal agreements.
+    level: 1
+    lft: 64
+    rght: 65
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.33
+    name: ISIS5B-A.5.33
+    order: 33
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Protection of records
+    description: This control ensures records are securely stored and protected to
+      prevent loss or unauthorized access. Measures include retention policies, secure
+      storage, and access controls.
+    level: 1
+    lft: 66
+    rght: 67
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.34
+    name: ISIS5B-A.5.34
+    order: 34
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Privacy and protection of PII
+    description: This control protects privacy and ensures the secure handling of
+      personally identifiable information (PII). Measures include anonymization, encryption,
+      and compliance with privacy laws.
+    level: 1
+    lft: 68
+    rght: 69
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.35
+    name: ISIS5B-A.5.35
+    order: 35
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Independent review of information security
+    description: This control ensures independent reviews of information security
+      to evaluate effectiveness and compliance. Measures include external audits,
+      risk assessments, and follow-up actions.
+    level: 1
+    lft: 70
+    rght: 71
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.36
+    name: ISIS5B-A.5.36
+    order: 36
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Compliance with policies, rules and standards for information security
+    description: This control ensures compliance with all policies, rules, and standards
+      for information security. Measures include regular training, policy reviews,
+      and enforcement mechanisms.
+    level: 1
+    lft: 72
+    rght: 73
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.37
+    name: ISIS5B-A.5.37
+    order: 37
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Documented operating procedures
+    description: This control develops and maintains documented operating procedures
+      to ensure consistency in security practices. Measures include process documentation,
+      version control, and accessibility.
+    level: 1
+    lft: 74
+    rght: 75
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.6.1
+    name: ISIS5B-A.6.1
+    order: 38
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Screening
+    description: This control ensures the implementation of screening processes to
+      verify the suitability of candidates before employment. Measures include background
+      checks, identity verification, and assessment of qualifications to reduce security
+      risks.
+    level: 1
+    lft: 76
+    rght: 77
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.6.2
+    name: ISIS5B-A.6.2
+    order: 39
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Terms and conditions of employment
+    description: This control ensures that terms and conditions of employment include
+      information security responsibilities. Measures include explicit clauses about
+      confidentiality, compliance with policies, and consequences for breaches.
+    level: 1
+    lft: 78
+    rght: 79
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.6.3
+    name: ISIS5B-A.6.3
+    order: 40
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Information security awareness, education and training
+    description: This control ensures that employees receive regular information security
+      awareness, education, and training. Measures include scheduled training sessions,
+      e-learning programs, and simulated phishing exercises.
+    level: 1
+    lft: 80
+    rght: 81
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.6.4
+    name: ISIS5B-A.6.4
+    order: 41
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Disciplinary process
+    description: This control establishes a disciplinary process to address breaches
+      of information security policies. Measures include clear guidelines, escalation
+      procedures, and consistent enforcement to maintain accountability.
+    level: 1
+    lft: 82
+    rght: 83
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.6.5
+    name: ISIS5B-A.6.5
+    order: 42
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Responsibilities after termination or change of employment
+    description: This control ensures that responsibilities related to information
+      security are defined and enforced after termination or role changes. Measures
+      include revoking access rights, collecting organizational assets, and conducting
+      exit interviews.
+    level: 1
+    lft: 84
+    rght: 85
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.6.6
+    name: ISIS5B-A.6.6
+    order: 43
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Confidentiality or non-disclosure agreements
+    description: This control implements confidentiality or non-disclosure agreements
+      to protect sensitive information. Measures include signed agreements at the
+      start of employment, periodic reminders, and enforcement of legal actions in
+      case of violations.
+    level: 1
+    lft: 86
+    rght: 87
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.6.7
+    name: ISIS5B-A.6.7
+    order: 44
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Remote working
+    description: This control ensures the secure management of information security
+      risks during remote working. Measures include secure access to corporate systems,
+      mandatory use of VPNs, and policies for handling sensitive data remotely.
+    level: 1
+    lft: 88
+    rght: 89
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.6.8
+    name: ISIS5B-A.6.8
+    order: 45
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Information security event reporting
+    description: This control ensures employees can promptly report information security
+      events. Measures include incident reporting channels, awareness campaigns, and
+      follow-up procedures to investigate and address reported events.
+    level: 1
+    lft: 90
+    rght: 91
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.7.1
+    name: ISIS5B-A.7.1
+    order: 46
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Physical security perimeters
+    description: This control establishes physical security perimeters to protect
+      critical areas from unauthorized access. Measures include barriers, access controls,
+      and monitoring systems to ensure only authorized individuals can enter.
+    level: 1
+    lft: 92
+    rght: 93
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.7.2
+    name: ISIS5B-A.7.2
+    order: 47
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Physical entry
+    description: This control ensures physical entry points are controlled and monitored
+      to prevent unauthorized access. Measures include badge systems, security personnel,
+      and visitor logs.
+    level: 1
+    lft: 94
+    rght: 95
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.7.3
+    name: ISIS5B-A.7.3
+    order: 48
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Securing offices, rooms and facilities
+    description: This control ensures that offices, rooms, and facilities are secured
+      to protect information and resources. Measures include locked doors, restricted
+      areas, and surveillance systems.
+    level: 1
+    lft: 96
+    rght: 97
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.7.4
+    name: ISIS5B-A.7.4
+    order: 49
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Physical security monitoring
+    description: This control implements physical security monitoring to detect and
+      respond promptly to threats. Measures include CCTV systems, motion detectors,
+      and real-time alerts.
+    level: 1
+    lft: 98
+    rght: 99
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.7.5
+    name: ISIS5B-A.7.5
+    order: 50
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Protecting against physical and environmental threats
+    description: This control protects systems and resources from physical and environmental
+      threats. Measures include fire suppression systems, temperature controls, and
+      flood prevention barriers.
+    level: 1
+    lft: 100
+    rght: 101
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.7.6
+    name: ISIS5B-A.7.6
+    order: 51
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Working In secure areas
+    description: This control ensures that secure areas are managed to allow authorized
+      access only. Measures include access control systems, visitor escorts, and activity
+      monitoring.
+    level: 1
+    lft: 102
+    rght: 103
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.7.7
+    name: ISIS5B-A.7.7
+    order: 52
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Clear desk and clear screen
+    description: This control ensures sensitive information is not left exposed by
+      adopting clear desk and clear screen policies. Measures include locking sensitive
+      documents away and auto-locking screens when not in use.
+    level: 1
+    lft: 104
+    rght: 105
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.7.8
+    name: ISIS5B-A.7.8
+    order: 53
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Equipment siting and protection
+    description: This control ensures that equipment is positioned and protected to
+      prevent unauthorized access or damage. Measures include secure mounting, locked
+      cabinets, and restricted access areas.
+    level: 1
+    lft: 106
+    rght: 107
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.7.9
+    name: ISIS5B-A.7.9
+    order: 54
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Security of assets off-premises
+    description: This control ensures assets used or stored off-premises are secured
+      to maintain confidentiality and integrity. Measures include encryption, secure
+      transport, and access tracking.
+    level: 1
+    lft: 108
+    rght: 109
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.7.10
+    name: ISIS5B-A.7.10
+    order: 55
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Storage media
+    description: This control safeguards storage media to prevent unauthorized access
+      or tampering. Measures include secure storage, encryption, and access restrictions.
+    level: 1
+    lft: 110
+    rght: 111
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.7.11
+    name: ISIS5B-A.7.11
+    order: 56
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Supporting utilities
+    description: This control ensures that supporting utilities, such as power and
+      cooling systems, are reliable and protected from disruptions. Measures include
+      redundant systems and physical security.
+    level: 1
+    lft: 112
+    rght: 113
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.7.12
+    name: ISIS5B-A.7.12
+    order: 57
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Cabling security
+    description: This control ensures that cables are secured to prevent unauthorized
+      interception or damage. Measures include protective conduits, proper labeling,
+      and secure routing.
+    level: 1
+    lft: 114
+    rght: 115
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.7.13
+    name: ISIS5B-A.7.13
+    order: 58
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Equipment maintenance
+    description: This control ensures that equipment is maintained to guarantee proper
+      functioning and prevent failures. Measures include regular servicing, secure
+      maintenance practices, and authorized personnel access.
+    level: 1
+    lft: 116
+    rght: 117
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.7.14
+    name: ISIS5B-A.7.14
+    order: 59
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Secure disposal or re-use of equipment
+    description: This control ensures the secure disposal or reuse of equipment to
+      protect sensitive information. Measures include data sanitization, physical
+      destruction, and certified disposal processes.
+    level: 1
+    lft: 118
+    rght: 119
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.1
+    name: ISIS5B-A.8.1
+    order: 60
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: User end point devices
+    description: This control ensures the protection of endpoint devices such as laptops,
+      desktops, and mobile devices by implementing security measures like endpoint
+      detection, encryption, and secure configurations to minimize risks.
+    level: 1
+    lft: 120
+    rght: 121
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.2
+    name: ISIS5B-A.8.2
+    order: 61
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Privileged access rights
+    description: This control ensures that privileged access rights are granted, managed,
+      and monitored carefully to prevent misuse and enhance security. Measures include
+      role-based access controls, periodic reviews, and strict account management.
+    level: 1
+    lft: 122
+    rght: 123
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.3
+    name: ISIS5B-A.8.3
+    order: 62
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Information access restriction
+    description: This control restricts access to sensitive information based on need-to-know
+      principles. Measures include user authentication, role-based permissions, and
+      regular access reviews.
+    level: 1
+    lft: 124
+    rght: 125
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.4
+    name: ISIS5B-A.8.4
+    order: 63
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Access to source code
+    description: This control secures access to source code by preventing unauthorized
+      viewing, modification, or exposure. Measures include version control, secure
+      repositories, and restricted developer access.
+    level: 1
+    lft: 126
+    rght: 127
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.5
+    name: ISIS5B-A.8.5
+    order: 64
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Secure authentication
+    description: This control implements strong authentication mechanisms, such as
+      multi-factor authentication, to verify user identities and prevent unauthorized
+      access.
+    level: 1
+    lft: 128
+    rght: 129
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.6
+    name: ISIS5B-A.8.6
+    order: 65
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Capacity management
+    description: This control ensures system capacity is managed to provide adequate
+      performance and prevent disruptions. Measures include monitoring resource usage
+      and planning for future needs.
+    level: 1
+    lft: 130
+    rght: 131
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.7
+    name: ISIS5B-A.8.7
+    order: 66
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Protection against malware
+    description: This control deploys measures like antivirus software, threat detection
+      tools, and regular updates to protect systems from malware and malicious attacks.
+    level: 1
+    lft: 132
+    rght: 133
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.8
+    name: ISIS5B-A.8.8
+    order: 67
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Management of technical vulnerabilities
+    description: This control identifies, evaluates, and remediates technical vulnerabilities
+      promptly to minimize security risks. Measures include vulnerability scanning
+      and patch management.
+    level: 1
+    lft: 134
+    rght: 135
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.9
+    name: ISIS5B-A.8.9
+    order: 68
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Configuration management
+    description: This control ensures consistent management of system configurations
+      to maintain security settings and prevent unauthorized changes.
+    level: 1
+    lft: 136
+    rght: 137
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.10
+    name: ISIS5B-A.8.10
+    order: 69
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Information deletion
+    description: This control ensures sensitive information is securely deleted when
+      no longer required to prevent unauthorized recovery or exposure.
+    level: 1
+    lft: 138
+    rght: 139
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.11
+    name: ISIS5B-A.8.11
+    order: 70
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Data masking
+    description: This control protects sensitive information during processing or
+      display by using data masking techniques to obscure data from unauthorized users.
+    level: 1
+    lft: 140
+    rght: 141
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.12
+    name: ISIS5B-A.8.12
+    order: 71
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Data leakage prevention
+    description: This control implements mechanisms to prevent the accidental exposure
+      of sensitive data through email, removable media, or other channels.
+    level: 1
+    lft: 142
+    rght: 143
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.13
+    name: ISIS5B-A.8.13
+    order: 72
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Information backup
+    description: This control ensures critical information is backed up regularly
+      and securely to ensure its availability in case of incidents or disasters.
+    level: 1
+    lft: 144
+    rght: 145
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.14
+    name: ISIS5B-A.8.14
+    order: 73
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Redundancy of information processing facilities
+    description: This control ensures redundancy is built into processing facilities
+      to maintain availability and operations during system failures or emergencies.
+    level: 1
+    lft: 146
+    rght: 147
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.15
+    name: ISIS5B-A.8.15
+    order: 74
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Logging
+    description: This control enables logging of activities within systems to support
+      monitoring, incident detection, and forensic investigations.
+    level: 1
+    lft: 148
+    rght: 149
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.16
+    name: ISIS5B-A.8.16
+    order: 75
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Monitoring activities
+    description: This control ensures the ongoing monitoring of system activities
+      to detect, respond to, and mitigate security threats.
+    level: 1
+    lft: 150
+    rght: 151
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.17
+    name: ISIS5B-A.8.17
+    order: 76
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Clock synchronization
+    description: This control ensures system clocks are synchronized to maintain accurate
+      and consistent timestamps for logs and other critical processes.
+    level: 1
+    lft: 152
+    rght: 153
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.18
+    name: ISIS5B-A.8.18
+    order: 77
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Use of privileged utility programs
+    description: This control restricts and monitors the use of privileged utility
+      programs to prevent misuse and unauthorized actions.
+    level: 1
+    lft: 154
+    rght: 155
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.19
+    name: ISIS5B-A.8.19
+    order: 78
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Installation of software on operational systems
+    description: This control ensures software installation on operational systems
+      is managed securely to prevent vulnerabilities or unauthorized changes.
+    level: 1
+    lft: 156
+    rght: 157
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.20
+    name: ISIS5B-A.8.20
+    order: 79
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Networks security
+    description: This control ensures network security through firewalls, intrusion
+      detection systems, and access controls to protect against unauthorized access
+      and attacks.
+    level: 1
+    lft: 158
+    rght: 159
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.21
+    name: ISIS5B-A.8.21
+    order: 80
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Security of network services
+    description: This control ensures network services are protected to maintain confidentiality,
+      integrity, and availability during use.
+    level: 1
+    lft: 160
+    rght: 161
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.22
+    name: ISIS5B-A.8.22
+    order: 81
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Segregation of networks
+    description: This control implements network segregation to limit the spread of
+      threats and minimize the impact of potential breaches.
+    level: 1
+    lft: 162
+    rght: 163
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.23
+    name: ISIS5B-A.8.23
+    order: 82
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Web filtering
+    description: This control uses web filtering tools to block unauthorized or harmful
+      content from being accessed over the internet.
+    level: 1
+    lft: 164
+    rght: 165
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.24
+    name: ISIS5B-A.8.24
+    order: 83
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Use of cryptography
+    description: This control ensures cryptographic techniques are applied to protect
+      data confidentiality, integrity, and authenticity.
+    level: 1
+    lft: 166
+    rght: 167
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.25
+    name: ISIS5B-A.8.25
+    order: 84
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Secure development life cycle
+    description: This control integrates security into all stages of the development
+      life cycle to ensure systems and applications are built securely.
+    level: 1
+    lft: 168
+    rght: 169
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.26
+    name: ISIS5B-A.8.26
+    order: 85
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Application security requirements
+    description: This control defines and enforces security requirements for applications
+      to safeguard against vulnerabilities.
+    level: 1
+    lft: 170
+    rght: 171
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.27
+    name: ISIS5B-A.8.27
+    order: 86
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Secure system architecture and engineering principles
+    description: This control ensures secure design principles are adopted during
+      the development of system architectures.
+    level: 1
+    lft: 172
+    rght: 173
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.28
+    name: ISIS5B-A.8.28
+    order: 87
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Secure coding
+    description: This control implements secure coding practices to minimize vulnerabilities
+      in developed software.
+    level: 1
+    lft: 174
+    rght: 175
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.29
+    name: ISIS5B-A.8.29
+    order: 88
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Security testing in development and acceptance
+    description: This control ensures security testing is conducted during development
+      and acceptance phases to identify weaknesses.
+    level: 1
+    lft: 176
+    rght: 177
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.30
+    name: ISIS5B-A.8.30
+    order: 89
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Outsourced development
+    description: This control ensures security risks are managed effectively when
+      development is outsourced to third-party vendors.
+    level: 1
+    lft: 178
+    rght: 179
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.31
+    name: ISIS5B-A.8.31
+    order: 90
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Separation of development, test and production environments
+    description: This control ensures development, test, and production environments
+      are segregated to prevent unintended interactions and unauthorized access.
+    level: 1
+    lft: 180
+    rght: 181
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.32
+    name: ISIS5B-A.8.32
+    order: 91
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Change management
+    description: This control ensures changes to systems are managed securely to minimize
+      risks and maintain operational stability.
+    level: 1
+    lft: 182
+    rght: 183
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.33
+    name: ISIS5B-A.8.33
+    order: 92
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Test information
+    description: This control protects test data to prevent the exposure of sensitive
+      or confidential information during testing processes.
+    level: 1
+    lft: 184
+    rght: 185
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.34
+    name: ISIS5B-A.8.34
+    order: 93
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Protection of information systems during audit testing
+    description: This control ensures that systems and data are safeguarded during
+      audits by preventing unauthorized access, data leakage, or disruptions. Measures
+      include using non-production environments, access restrictions, and confidentiality
+      agreements to maintain system security and integrity.
+    level: 1
+    lft: 186
+    rght: 187
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: core
+    name: ISIS5B-core
+    order: 94
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Clauses
+    description: ''
+    level: 1
+    lft: 188
+    rght: 271
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '4'
+    name: ISIS5B-core-4
+    order: 1
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core
+    title: Context of the organization
+    description: ''
+    level: 2
+    lft: 189
+    rght: 198
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '4.1'
+    name: ISIS5B-core-4-4.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core-4
+    title: Understanding the organization and its context
+    description: Identify internal and external factors that influence the organization’s
+      ability to achieve information security objectives, ensuring the ISMS is aligned
+      with its context.
+    level: 3
+    lft: 190
+    rght: 191
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '4.2'
+    name: ISIS5B-core-4-4.2
+    order: 2
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core-4
+    title: Understanding the needs and expectations of interested parties
+    description: Analyze the needs and expectations of interested parties to incorporate
+      them into the ISMS and address relevant information security requirements.
+    level: 3
+    lft: 192
+    rght: 193
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '4.3'
+    name: ISIS5B-core-4-4.3
+    order: 3
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core-4
+    title: Determining the scope of the information security management system
+    description: Define the scope of the ISMS by considering internal and external
+      factors, stakeholder needs, and dependencies within the operational environment.
+    level: 3
+    lft: 194
+    rght: 195
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '4.4'
+    name: ISIS5B-core-4-4.4
+    order: 4
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core-4
+    title: Information security management system
+    description: Build, run, and continually improve an ISMS to effectively manage
+      information security risks and meet organizational goals.
+    level: 3
+    lft: 196
+    rght: 197
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '5'
+    name: ISIS5B-core-5
+    order: 2
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core
+    title: Leadership
+    description: ''
+    level: 2
+    lft: 199
+    rght: 206
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '5.1'
+    name: ISIS5B-core-5-5.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core-5
+    title: Leadership and commitment
+    description: Demonstrate leadership and commitment by supporting the ISMS, aligning
+      it with organizational objectives, allocating resources, promoting a security
+      culture, and driving continual improvement.
+    level: 3
+    lft: 200
+    rght: 201
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '5.2'
+    name: ISIS5B-core-5-5.2
+    order: 2
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core-5
+    title: Policy
+    description: Establish an information security policy aligned with the organization's
+      objectives and strategic direction, outlining commitments to compliance, continual
+      improvement, and the promotion of information security.
+    level: 3
+    lft: 202
+    rght: 203
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '5.3'
+    name: ISIS5B-core-5-5.3
+    order: 3
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core-5
+    title: Organizational roles, responsibilities and authorities
+    description: Define, assign, and communicate roles, responsibilities, and authorities
+      to ensure the effective implementation and operation of the ISMS, with accountability
+      aligned to organizational objectives.
+    level: 3
+    lft: 204
+    rght: 205
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '6'
+    name: ISIS5B-core-6
+    order: 3
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core
+    title: Planning
+    description: ''
+    level: 2
+    lft: 207
+    rght: 220
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '6.1'
+    name: ISIS5B-core-6-6.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core-6
+    title: Actions to address risks and opportunities
+    description: ''
+    level: 3
+    lft: 208
+    rght: 215
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 6.1.1
+    name: ISIS5B-core-6-6.1-6.1.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core-6-6.1
+    title: General
+    description: Establish a process to identify information security risks and opportunities,
+      considering internal and external factors, stakeholder needs, and applicable
+      requirements to ensure the ISMS achieves its objectives.
+    level: 4
+    lft: 209
+    rght: 210
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 6.1.2
+    name: ISIS5B-core-6-6.1-6.1.2
+    order: 2
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core-6-6.1
+    title: Information security risk assessment requirement
+    description: Establish a process to assess information security risks at planned
+      intervals, using defined criteria to evaluate threats to confidentiality, integrity,
+      and availability, ensuring consistent and reliable results.
+    level: 4
+    lft: 211
+    rght: 212
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 6.1.3
+    name: ISIS5B-core-6-6.1-6.1.3
+    order: 3
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core-6-6.1
+    title: Information security risk treatment
+    description: Define a process to address identified information security risks
+      by selecting appropriate controls, ensuring alignment with risk acceptance criteria,
+      and documenting them in a risk treatment plan.
+    level: 4
+    lft: 213
+    rght: 214
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '6.2'
+    name: ISIS5B-core-6-6.2
+    order: 2
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core-6
+    title: Information security objectives and planning to achieve them
+    description: Set measurable information security objectives aligned with the ISMS
+      and strategic goals, and plan actions detailing responsibilities, resources,
+      timelines, and evaluation methods to achieve them.
+    level: 3
+    lft: 216
+    rght: 217
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '6.3'
+    name: ISIS5B-core-6-6.3
+    order: 3
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core-6
+    title: Planning for changes
+    description: Plan changes to the ISMS systematically to ensure alignment with
+      information security requirements, seamless integration into existing processes,
+      and effective risk management.
+    level: 3
+    lft: 218
+    rght: 219
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7'
+    name: ISIS5B-core-7
+    order: 4
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core
+    title: Support
+    description: ''
+    level: 2
+    lft: 221
+    rght: 238
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7.1'
+    name: ISIS5B-core-7-7.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core-7
+    title: Resources
+    description: Provide the necessary resources to build, run, and continually improve
+      the ISMS, ensuring its effective operation and alignment with organizational
+      goals.
+    level: 3
+    lft: 222
+    rght: 223
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7.2'
+    name: ISIS5B-core-7-7.2
+    order: 2
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core-7
+    title: Competence
+    description: Ensure personnel involved in the ISMS possess the necessary competence
+      through appropriate education, training, or experience to fulfill their responsibilities
+      effectively.
+    level: 3
+    lft: 224
+    rght: 225
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7.3'
+    name: ISIS5B-core-7-7.3
+    order: 3
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core-7
+    title: Awareness
+    description: Promote awareness among relevant personnel about the ISMS, their
+      role in information security, and the importance of compliance with security
+      policies and requirements.
+    level: 3
+    lft: 226
+    rght: 227
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7.4'
+    name: ISIS5B-core-7-7.4
+    order: 4
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core-7
+    title: Communication
+    description: Establish effective internal and external communication processes,
+      ensuring the timely and appropriate exchange of information relevant to the
+      ISMS and its objectives.
+    level: 3
+    lft: 228
+    rght: 229
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7.5'
+    name: ISIS5B-core-7-7.5
+    order: 5
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core-7
+    title: Documented Information
+    description: ''
+    level: 3
+    lft: 230
+    rght: 237
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 7.5.1
+    name: ISIS5B-core-7-7.5-7.5.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core-7-7.5
+    title: General
+    description: Document the ISMS as needed to ensure effective planning, operation,
+      control of processes, and alignment with organizational requirements.
+    level: 4
+    lft: 231
+    rght: 232
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 7.5.2
+    name: ISIS5B-core-7-7.5-7.5.2
+    order: 2
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core-7-7.5
+    title: Creating and Updating documented information
+    description: Ensure ISMS documentation is appropriately created, updated, and
+      controlled, including proper approval and version management.
+    level: 4
+    lft: 233
+    rght: 234
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 7.5.3
+    name: ISIS5B-core-7-7.5-7.5.3
+    order: 3
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core-7-7.5
+    title: Control of documented information
+    description: Make ISMS documentation accessible and usable for those who need
+      it, while protecting it from unauthorized access or loss.
+    level: 4
+    lft: 235
+    rght: 236
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '8'
+    name: ISIS5B-core-8
+    order: 5
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core
+    title: Operations
+    description: ''
+    level: 2
+    lft: 239
+    rght: 246
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '8.1'
+    name: ISIS5B-core-8-8.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core-8
+    title: Operational planning and control
+    description: Plan and control ISMS processes, ensuring consistency with requirements
+      and making necessary adjustments to address risks and opportunities.
+    level: 3
+    lft: 240
+    rght: 241
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '8.2'
+    name: ISIS5B-core-8-8.2
+    order: 2
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core-8
+    title: Information security risk assessment
+    description: Implement the risk assessment process to identify, evaluate, and
+      prioritize information security risks as defined in the ISMS framework.
+    level: 3
+    lft: 242
+    rght: 243
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '8.3'
+    name: ISIS5B-core-8-8.3
+    order: 3
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core-8
+    title: Information security risk treatment
+    description: Apply the risk treatment process by selecting and implementing appropriate
+      controls to address identified risks, ensuring alignment with the organization’s
+      risk acceptance criteria.
+    level: 3
+    lft: 244
+    rght: 245
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '9'
+    name: ISIS5B-core-9
+    order: 6
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core
+    title: Performance evaluation
+    description: ''
+    level: 2
+    lft: 247
+    rght: 264
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '9.1'
+    name: ISIS5B-core-9-9.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core-9
+    title: Monitoring, measurement, analysis and evaluation
+    description: Monitor, measure, analyze, and evaluate the ISMS’s performance and
+      effectiveness using appropriate methods aligned with the organization’s objectives.
+    level: 3
+    lft: 248
+    rght: 249
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '9.2'
+    name: ISIS5B-core-9-9.2
+    order: 2
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core-9
+    title: Internal audit
+    description: ''
+    level: 3
+    lft: 250
+    rght: 255
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 9.2.1
+    name: ISIS5B-core-9-9.2-9.2.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core-9-9.2
+    title: General
+    description: Conduct internal audits at planned intervals to ensure the ISMS complies
+      with ISO/IEC 27001 requirements and is effectively implemented and maintained.
+    level: 4
+    lft: 251
+    rght: 252
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 9.2.2
+    name: ISIS5B-core-9-9.2-9.2.2
+    order: 2
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core-9-9.2
+    title: Internal audit programme
+    description: Plan and perform internal audits, including defining criteria, scope,
+      methods, and responsibilities, and report the results to relevant management.
+    level: 4
+    lft: 253
+    rght: 254
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '9.3'
+    name: ISIS5B-core-9-9.3
+    order: 3
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core-9
+    title: Management review
+    description: ''
+    level: 3
+    lft: 256
+    rght: 263
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 9.3.1
+    name: ISIS5B-core-9-9.3-9.3.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core-9-9.3
+    title: General
+    description: Review the ISMS periodically to ensure its suitability, adequacy,
+      and effectiveness in achieving organizational objectives.
+    level: 4
+    lft: 257
+    rght: 258
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 9.3.2
+    name: ISIS5B-core-9-9.3-9.3.2
+    order: 2
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core-9-9.3
+    title: Management review inputs
+    description: Include inputs such as audit results, ISMS performance, risk status,
+      improvement opportunities, and required changes in the management review.
+    level: 4
+    lft: 259
+    rght: 260
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 9.3.3
+    name: ISIS5B-core-9-9.3-9.3.3
+    order: 3
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core-9-9.3
+    title: Management review results
+    description: Document the results of the management reviews, including decisions
+      on improvements, ISMS changes, and resource requirements.
+    level: 4
+    lft: 261
+    rght: 262
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '10'
+    name: ISIS5B-core-10
+    order: 7
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core
+    title: Improvement
+    description: ''
+    level: 2
+    lft: 265
+    rght: 270
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '10.1'
+    name: ISIS5B-core-10-10.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core-10
+    title: Continual improvement
+    description: Identify and act on opportunities for continual improvement to enhance
+      the ISMS's effectiveness and alignment with organizational goals.
+    level: 3
+    lft: 266
+    rght: 267
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '10.2'
+    name: ISIS5B-core-10-10.2
+    order: 2
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-core-10
+    title: Nonconformity and corrective action
+    description: Address nonconformities by taking corrective actions, identifying
+      root causes, and implementing measures to prevent recurrence while documenting
+      the process.
+    level: 3
+    lft: 268
+    rght: 269
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: annex-a
+    name: ISIS5B-annex-a
+    order: 95
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B
+    title: Statement of Applicability
+    description: ''
+    level: 1
+    lft: 272
+    rght: 467
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5
+    name: ISIS5B-annex-a-A.5
+    order: 1
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a
+    title: Organisational controls
+    description: ''
+    level: 2
+    lft: 273
+    rght: 348
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.1
+    name: ISIS5B-annex-a-A.5-A.5.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.5
+    title: Policies for information security
+    description: This control establishes and maintains information security policies
+      aligned with organizational objectives. Measures include defining scope, setting
+      goals, and ensuring alignment with compliance requirements.
+    level: 3
+    lft: 274
+    rght: 275
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.2
+    name: ISIS5B-annex-a-A.5-A.5.2
+    order: 2
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.5
+    title: Information security roles and responsibilities
+    description: This control defines and assigns roles and responsibilities for information
+      security to ensure accountability. Measures include clear documentation of responsibilities,
+      periodic reviews, and enforcement mechanisms.
+    level: 3
+    lft: 276
+    rght: 277
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.3
+    name: ISIS5B-annex-a-A.5-A.5.3
+    order: 3
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.5
+    title: Segregation of duties
+    description: This control ensures segregation of duties to reduce the risk of
+      errors, fraud, and unauthorized access. Measures include role separation, access
+      restrictions, and regular audits.
+    level: 3
+    lft: 278
+    rght: 279
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.4
+    name: ISIS5B-annex-a-A.5-A.5.4
+    order: 4
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.5
+    title: Management responsibilities
+    description: This control ensures management responsibilities for information
+      security are clearly defined and implemented. Measures include setting objectives,
+      allocating resources, and overseeing compliance.
+    level: 3
+    lft: 280
+    rght: 281
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.5
+    name: ISIS5B-annex-a-A.5-A.5.5
+    order: 5
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.5
+    title: Contact with authorities
+    description: This control ensures timely communication with relevant authorities
+      during information security incidents. Measures include establishing contact
+      protocols, maintaining updated contact lists, and assigning responsibilities.
+    level: 3
+    lft: 282
+    rght: 283
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.6
+    name: ISIS5B-annex-a-A.5-A.5.6
+    order: 6
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.5
+    title: Contact with special interest groups
+    description: This control facilitates contact with special interest groups to
+      stay informed about security trends and practices. Measures include participation
+      in forums, memberships, and collaborative initiatives.
+    level: 3
+    lft: 284
+    rght: 285
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.7
+    name: ISIS5B-annex-a-A.5-A.5.7
+    order: 7
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.5
+    title: Threat intelligence
+    description: This control ensures threat intelligence is developed and maintained
+      to identify and mitigate security risks. Measures include monitoring threat
+      feeds, analyzing trends, and sharing actionable insights.
+    level: 3
+    lft: 286
+    rght: 287
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.8
+    name: ISIS5B-annex-a-A.5-A.5.8
+    order: 8
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.5
+    title: Information security in project management
+    description: This control incorporates information security into project management
+      practices. Measures include risk assessments, compliance reviews, and security
+      checkpoints during project lifecycles.
+    level: 3
+    lft: 288
+    rght: 289
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.9
+    name: ISIS5B-annex-a-A.5-A.5.9
+    order: 9
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.5
+    title: Inventory of information and other associated assets
+    description: This control ensures an accurate inventory of information and associated
+      assets is maintained. Measures include asset tracking, periodic audits, and
+      classification by sensitivity.
+    level: 3
+    lft: 290
+    rght: 291
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.10
+    name: ISIS5B-annex-a-A.5-A.5.10
+    order: 10
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.5
+    title: Acceptable use of information and other associated assets
+    description: This control defines acceptable use of information and associated
+      assets to ensure proper handling. Measures include documented policies, user
+      training, and enforcement mechanisms.
+    level: 3
+    lft: 292
+    rght: 293
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.11
+    name: ISIS5B-annex-a-A.5-A.5.11
+    order: 11
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.5
+    title: Return of assets
+    description: This control ensures the secure return of assets when employees or
+      contractors leave or change roles. Measures include checklists, asset tracking,
+      and decommissioning protocols.
+    level: 3
+    lft: 294
+    rght: 295
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.12
+    name: ISIS5B-annex-a-A.5-A.5.12
+    order: 12
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.5
+    title: Classification of information
+    description: This control ensures information is classified based on its sensitivity
+      and value to ensure appropriate protection. Measures include classification
+      schemes, access restrictions, and labeling guidelines.
+    level: 3
+    lft: 296
+    rght: 297
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.13
+    name: ISIS5B-annex-a-A.5-A.5.13
+    order: 13
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.5
+    title: Labelling of information
+    description: This control ensures consistent labeling of information to reflect
+      its classification and handling requirements. Measures include standardized
+      templates, training, and audits.
+    level: 3
+    lft: 298
+    rght: 299
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.14
+    name: ISIS5B-annex-a-A.5-A.5.14
+    order: 14
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.5
+    title: Information transfer
+    description: This control establishes secure processes for transferring information
+      between systems or organizations. Measures include encryption, access controls,
+      and secure transfer protocols.
+    level: 3
+    lft: 300
+    rght: 301
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.15
+    name: ISIS5B-annex-a-A.5-A.5.15
+    order: 15
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.5
+    title: Access control
+    description: This control implements and maintains access control mechanisms to
+      restrict access to authorized individuals. Measures include role-based access,
+      multi-factor authentication, and periodic reviews.
+    level: 3
+    lft: 302
+    rght: 303
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.16
+    name: ISIS5B-annex-a-A.5-A.5.16
+    order: 16
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.5
+    title: Identity management
+    description: This control ensures identities are managed securely to guarantee
+      accurate and reliable access to systems. Measures include identity verification,
+      lifecycle management, and access provisioning.
+    level: 3
+    lft: 304
+    rght: 305
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.17
+    name: ISIS5B-annex-a-A.5-A.5.17
+    order: 17
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.5
+    title: Authentication information
+    description: This control protects authentication information, such as passwords,
+      to prevent unauthorized access. Measures include encryption, secure storage,
+      and periodic password updates.
+    level: 3
+    lft: 306
+    rght: 307
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.18
+    name: ISIS5B-annex-a-A.5-A.5.18
+    order: 18
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.5
+    title: Access rights
+    description: This control ensures access rights are regularly reviewed and managed
+      to align with roles and responsibilities. Measures include periodic audits,
+      access revocation, and automated access management.
+    level: 3
+    lft: 308
+    rght: 309
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.19
+    name: ISIS5B-annex-a-A.5-A.5.19
+    order: 19
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.5
+    title: Information security in supplier relationships
+    description: This control ensures information security is embedded in supplier
+      relationships and processes. Measures include due diligence, security reviews,
+      and ongoing monitoring.
+    level: 3
+    lft: 310
+    rght: 311
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.20
+    name: ISIS5B-annex-a-A.5-A.5.20
+    order: 20
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.5
+    title: Addressing information security within supplier agreements
+    description: This control addresses information security requirements within supplier
+      agreements. Measures include explicit contract clauses, compliance audits, and
+      defined penalties for violations.
+    level: 3
+    lft: 312
+    rght: 313
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.21
+    name: ISIS5B-annex-a-A.5-A.5.21
+    order: 21
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.5
+    title: Managing information security in the ICT supply chain
+    description: This control manages information security risks in the ICT supply
+      chain to ensure security of services and components. Measures include risk assessments,
+      supplier evaluations, and incident response protocols.
+    level: 3
+    lft: 314
+    rght: 315
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.22
+    name: ISIS5B-annex-a-A.5-A.5.22
+    order: 22
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.5
+    title: Monitoring, review and change management of supplier services
+    description: This control ensures supplier services are monitored, reviewed, and
+      adjusted to maintain information security. Measures include service level agreements,
+      periodic reviews, and contract updates.
+    level: 3
+    lft: 316
+    rght: 317
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.23
+    name: ISIS5B-annex-a-A.5-A.5.23
+    order: 23
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.5
+    title: Information security for use of cloud services
+    description: This control ensures the secure use of cloud services by addressing
+      associated risks. Measures include data encryption, access controls, and provider
+      compliance reviews.
+    level: 3
+    lft: 318
+    rght: 319
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.24
+    name: ISIS5B-annex-a-A.5-A.5.24
+    order: 24
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.5
+    title: Information security incident management planning and preparation
+    description: This control ensures proper planning and preparation for managing
+      information security incidents. Measures include incident response plans, training
+      exercises, and communication protocols.
+    level: 3
+    lft: 320
+    rght: 321
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.25
+    name: ISIS5B-annex-a-A.5-A.5.25
+    order: 25
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.5
+    title: Assessment and decision on information security events
+    description: This control establishes processes for assessing and deciding on
+      actions related to information security events. Measures include root cause
+      analysis, risk evaluation, and mitigation plans.
+    level: 3
+    lft: 322
+    rght: 323
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.26
+    name: ISIS5B-annex-a-A.5-A.5.26
+    order: 26
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.5
+    title: Response to information security incidents
+    description: This control ensures effective response to information security incidents
+      to minimize impact and recover quickly. Measures include incident reporting,
+      escalation protocols, and containment strategies.
+    level: 3
+    lft: 324
+    rght: 325
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.27
+    name: ISIS5B-annex-a-A.5-A.5.27
+    order: 27
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.5
+    title: Learning from information security incidents
+    description: This control ensures lessons learned from information security incidents
+      are documented and implemented to improve processes. Measures include post-incident
+      reviews, action plans, and policy updates.
+    level: 3
+    lft: 326
+    rght: 327
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.28
+    name: ISIS5B-annex-a-A.5-A.5.28
+    order: 28
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.5
+    title: Collection of evidence
+    description: This control ensures evidence is collected and preserved during security
+      incidents to support investigations. Measures include chain-of-custody procedures,
+      secure storage, and access controls.
+    level: 3
+    lft: 328
+    rght: 329
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.29
+    name: ISIS5B-annex-a-A.5-A.5.29
+    order: 29
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.5
+    title: Information security during disruption
+    description: This control ensures information security is maintained during disruptions
+      to guarantee continuity of operations. Measures include contingency plans, backup
+      systems, and failover mechanisms.
+    level: 3
+    lft: 330
+    rght: 331
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.30
+    name: ISIS5B-annex-a-A.5-A.5.30
+    order: 30
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.5
+    title: ICT readiness for business continuity
+    description: This control ensures ICT readiness for business continuity to minimize
+      downtime during disruptions. Measures include testing recovery plans, redundant
+      systems, and disaster recovery sites.
+    level: 3
+    lft: 332
+    rght: 333
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.31
+    name: ISIS5B-annex-a-A.5-A.5.31
+    order: 31
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.5
+    title: Legal, statutory, regulatory and contractual requirements
+    description: This control ensures compliance with legal, statutory, regulatory,
+      and contractual information security requirements. Measures include policy reviews,
+      audits, and evidence documentation.
+    level: 3
+    lft: 334
+    rght: 335
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.32
+    name: ISIS5B-annex-a-A.5-A.5.32
+    order: 32
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.5
+    title: Intellectual property rights
+    description: This control ensures intellectual property rights are protected through
+      appropriate information security measures. Measures include access restrictions,
+      encryption, and legal agreements.
+    level: 3
+    lft: 336
+    rght: 337
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.33
+    name: ISIS5B-annex-a-A.5-A.5.33
+    order: 33
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.5
+    title: Protection of records
+    description: This control ensures records are securely stored and protected to
+      prevent loss or unauthorized access. Measures include retention policies, secure
+      storage, and access controls.
+    level: 3
+    lft: 338
+    rght: 339
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.34
+    name: ISIS5B-annex-a-A.5-A.5.34
+    order: 34
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.5
+    title: Privacy and protection of PII
+    description: This control protects privacy and ensures the secure handling of
+      personally identifiable information (PII). Measures include anonymization, encryption,
+      and compliance with privacy laws.
+    level: 3
+    lft: 340
+    rght: 341
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.35
+    name: ISIS5B-annex-a-A.5-A.5.35
+    order: 35
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.5
+    title: Independent review of information security
+    description: This control ensures independent reviews of information security
+      to evaluate effectiveness and compliance. Measures include external audits,
+      risk assessments, and follow-up actions.
+    level: 3
+    lft: 342
+    rght: 343
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.36
+    name: ISIS5B-annex-a-A.5-A.5.36
+    order: 36
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.5
+    title: Compliance with policies, rules and standards for information security
+    description: This control ensures compliance with all policies, rules, and standards
+      for information security. Measures include regular training, policy reviews,
+      and enforcement mechanisms.
+    level: 3
+    lft: 344
+    rght: 345
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.37
+    name: ISIS5B-annex-a-A.5-A.5.37
+    order: 37
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.5
+    title: Documented operating procedures
+    description: This control develops and maintains documented operating procedures
+      to ensure consistency in security practices. Measures include process documentation,
+      version control, and accessibility.
+    level: 3
+    lft: 346
+    rght: 347
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.6
+    name: ISIS5B-annex-a-A.6
+    order: 2
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a
+    title: People controls
+    description: ''
+    level: 2
+    lft: 349
+    rght: 366
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.6.1
+    name: ISIS5B-annex-a-A.6-A.6.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.6
+    title: Screening
+    description: This control ensures the implementation of screening processes to
+      verify the suitability of candidates before employment. Measures include background
+      checks, identity verification, and assessment of qualifications to reduce security
+      risks.
+    level: 3
+    lft: 350
+    rght: 351
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.6.2
+    name: ISIS5B-annex-a-A.6-A.6.2
+    order: 2
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.6
+    title: Terms and conditions of employment
+    description: This control ensures that terms and conditions of employment include
+      information security responsibilities. Measures include explicit clauses about
+      confidentiality, compliance with policies, and consequences for breaches.
+    level: 3
+    lft: 352
+    rght: 353
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.6.3
+    name: ISIS5B-annex-a-A.6-A.6.3
+    order: 3
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.6
+    title: Information security awareness, education and training
+    description: This control ensures that employees receive regular information security
+      awareness, education, and training. Measures include scheduled training sessions,
+      e-learning programs, and simulated phishing exercises.
+    level: 3
+    lft: 354
+    rght: 355
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.6.4
+    name: ISIS5B-annex-a-A.6-A.6.4
+    order: 4
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.6
+    title: Disciplinary process
+    description: This control establishes a disciplinary process to address breaches
+      of information security policies. Measures include clear guidelines, escalation
+      procedures, and consistent enforcement to maintain accountability.
+    level: 3
+    lft: 356
+    rght: 357
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.6.5
+    name: ISIS5B-annex-a-A.6-A.6.5
+    order: 5
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.6
+    title: Responsibilities after termination or change of employment
+    description: This control ensures that responsibilities related to information
+      security are defined and enforced after termination or role changes. Measures
+      include revoking access rights, collecting organizational assets, and conducting
+      exit interviews.
+    level: 3
+    lft: 358
+    rght: 359
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.6.6
+    name: ISIS5B-annex-a-A.6-A.6.6
+    order: 6
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.6
+    title: Confidentiality or non-disclosure agreements
+    description: This control implements confidentiality or non-disclosure agreements
+      to protect sensitive information. Measures include signed agreements at the
+      start of employment, periodic reminders, and enforcement of legal actions in
+      case of violations.
+    level: 3
+    lft: 360
+    rght: 361
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.6.7
+    name: ISIS5B-annex-a-A.6-A.6.7
+    order: 7
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.6
+    title: Remote working
+    description: This control ensures the secure management of information security
+      risks during remote working. Measures include secure access to corporate systems,
+      mandatory use of VPNs, and policies for handling sensitive data remotely.
+    level: 3
+    lft: 362
+    rght: 363
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.6.8
+    name: ISIS5B-annex-a-A.6-A.6.8
+    order: 8
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.6
+    title: Information security event reporting
+    description: This control ensures employees can promptly report information security
+      events. Measures include incident reporting channels, awareness campaigns, and
+      follow-up procedures to investigate and address reported events.
+    level: 3
+    lft: 364
+    rght: 365
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.7
+    name: ISIS5B-annex-a-A.7
+    order: 3
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a
+    title: Physical controls
+    description: ''
+    level: 2
+    lft: 367
+    rght: 396
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.7.1
+    name: ISIS5B-annex-a-A.7-A.7.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.7
+    title: Physical security perimeters
+    description: This control establishes physical security perimeters to protect
+      critical areas from unauthorized access. Measures include barriers, access controls,
+      and monitoring systems to ensure only authorized individuals can enter.
+    level: 3
+    lft: 368
+    rght: 369
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.7.2
+    name: ISIS5B-annex-a-A.7-A.7.2
+    order: 2
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.7
+    title: Physical entry
+    description: This control ensures physical entry points are controlled and monitored
+      to prevent unauthorized access. Measures include badge systems, security personnel,
+      and visitor logs.
+    level: 3
+    lft: 370
+    rght: 371
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.7.3
+    name: ISIS5B-annex-a-A.7-A.7.3
+    order: 3
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.7
+    title: Securing offices, rooms and facilities
+    description: This control ensures that offices, rooms, and facilities are secured
+      to protect information and resources. Measures include locked doors, restricted
+      areas, and surveillance systems.
+    level: 3
+    lft: 372
+    rght: 373
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.7.4
+    name: ISIS5B-annex-a-A.7-A.7.4
+    order: 4
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.7
+    title: Physical security monitoring
+    description: This control implements physical security monitoring to detect and
+      respond promptly to threats. Measures include CCTV systems, motion detectors,
+      and real-time alerts.
+    level: 3
+    lft: 374
+    rght: 375
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.7.5
+    name: ISIS5B-annex-a-A.7-A.7.5
+    order: 5
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.7
+    title: Protecting against physical and environmental threats
+    description: This control protects systems and resources from physical and environmental
+      threats. Measures include fire suppression systems, temperature controls, and
+      flood prevention barriers.
+    level: 3
+    lft: 376
+    rght: 377
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.7.6
+    name: ISIS5B-annex-a-A.7-A.7.6
+    order: 6
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.7
+    title: Working In secure areas
+    description: This control ensures that secure areas are managed to allow authorized
+      access only. Measures include access control systems, visitor escorts, and activity
+      monitoring.
+    level: 3
+    lft: 378
+    rght: 379
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.7.7
+    name: ISIS5B-annex-a-A.7-A.7.7
+    order: 7
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.7
+    title: Clear desk and clear screen
+    description: This control ensures sensitive information is not left exposed by
+      adopting clear desk and clear screen policies. Measures include locking sensitive
+      documents away and auto-locking screens when not in use.
+    level: 3
+    lft: 380
+    rght: 381
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.7.8
+    name: ISIS5B-annex-a-A.7-A.7.8
+    order: 8
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.7
+    title: Equipment siting and protection
+    description: This control ensures that equipment is positioned and protected to
+      prevent unauthorized access or damage. Measures include secure mounting, locked
+      cabinets, and restricted access areas.
+    level: 3
+    lft: 382
+    rght: 383
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.7.9
+    name: ISIS5B-annex-a-A.7-A.7.9
+    order: 9
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.7
+    title: Security of assets off-premises
+    description: This control ensures assets used or stored off-premises are secured
+      to maintain confidentiality and integrity. Measures include encryption, secure
+      transport, and access tracking.
+    level: 3
+    lft: 384
+    rght: 385
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.7.10
+    name: ISIS5B-annex-a-A.7-A.7.10
+    order: 10
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.7
+    title: Storage media
+    description: This control safeguards storage media to prevent unauthorized access
+      or tampering. Measures include secure storage, encryption, and access restrictions.
+    level: 3
+    lft: 386
+    rght: 387
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.7.11
+    name: ISIS5B-annex-a-A.7-A.7.11
+    order: 11
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.7
+    title: Supporting utilities
+    description: This control ensures that supporting utilities, such as power and
+      cooling systems, are reliable and protected from disruptions. Measures include
+      redundant systems and physical security.
+    level: 3
+    lft: 388
+    rght: 389
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.7.12
+    name: ISIS5B-annex-a-A.7-A.7.12
+    order: 12
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.7
+    title: Cabling security
+    description: This control ensures that cables are secured to prevent unauthorized
+      interception or damage. Measures include protective conduits, proper labeling,
+      and secure routing.
+    level: 3
+    lft: 390
+    rght: 391
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.7.13
+    name: ISIS5B-annex-a-A.7-A.7.13
+    order: 13
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.7
+    title: Equipment maintenance
+    description: This control ensures that equipment is maintained to guarantee proper
+      functioning and prevent failures. Measures include regular servicing, secure
+      maintenance practices, and authorized personnel access.
+    level: 3
+    lft: 392
+    rght: 393
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.7.14
+    name: ISIS5B-annex-a-A.7-A.7.14
+    order: 14
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.7
+    title: Secure disposal or re-use of equipment
+    description: This control ensures the secure disposal or reuse of equipment to
+      protect sensitive information. Measures include data sanitization, physical
+      destruction, and certified disposal processes.
+    level: 3
+    lft: 394
+    rght: 395
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8
+    name: ISIS5B-annex-a-A.8
+    order: 4
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a
+    title: Technological controls
+    description: ''
+    level: 2
+    lft: 397
+    rght: 466
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.1
+    name: ISIS5B-annex-a-A.8-A.8.1
+    order: 1
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.8
+    title: User end point devices
+    description: This control ensures the protection of endpoint devices such as laptops,
+      desktops, and mobile devices by implementing security measures like endpoint
+      detection, encryption, and secure configurations to minimize risks.
+    level: 3
+    lft: 398
+    rght: 399
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.2
+    name: ISIS5B-annex-a-A.8-A.8.2
+    order: 2
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.8
+    title: Privileged access rights
+    description: This control ensures that privileged access rights are granted, managed,
+      and monitored carefully to prevent misuse and enhance security. Measures include
+      role-based access controls, periodic reviews, and strict account management.
+    level: 3
+    lft: 400
+    rght: 401
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.3
+    name: ISIS5B-annex-a-A.8-A.8.3
+    order: 3
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.8
+    title: Information access restriction
+    description: This control restricts access to sensitive information based on need-to-know
+      principles. Measures include user authentication, role-based permissions, and
+      regular access reviews.
+    level: 3
+    lft: 402
+    rght: 403
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.4
+    name: ISIS5B-annex-a-A.8-A.8.4
+    order: 4
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.8
+    title: Access to source code
+    description: This control secures access to source code by preventing unauthorized
+      viewing, modification, or exposure. Measures include version control, secure
+      repositories, and restricted developer access.
+    level: 3
+    lft: 404
+    rght: 405
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.5
+    name: ISIS5B-annex-a-A.8-A.8.5
+    order: 5
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.8
+    title: Secure authentication
+    description: This control implements strong authentication mechanisms, such as
+      multi-factor authentication, to verify user identities and prevent unauthorized
+      access.
+    level: 3
+    lft: 406
+    rght: 407
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.6
+    name: ISIS5B-annex-a-A.8-A.8.6
+    order: 6
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.8
+    title: Capacity management
+    description: This control ensures system capacity is managed to provide adequate
+      performance and prevent disruptions. Measures include monitoring resource usage
+      and planning for future needs.
+    level: 3
+    lft: 408
+    rght: 409
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.7
+    name: ISIS5B-annex-a-A.8-A.8.7
+    order: 7
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.8
+    title: Protection against malware
+    description: This control deploys measures like antivirus software, threat detection
+      tools, and regular updates to protect systems from malware and malicious attacks.
+    level: 3
+    lft: 410
+    rght: 411
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.8
+    name: ISIS5B-annex-a-A.8-A.8.8
+    order: 8
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.8
+    title: Management of technical vulnerabilities
+    description: This control identifies, evaluates, and remediates technical vulnerabilities
+      promptly to minimize security risks. Measures include vulnerability scanning
+      and patch management.
+    level: 3
+    lft: 412
+    rght: 413
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.9
+    name: ISIS5B-annex-a-A.8-A.8.9
+    order: 9
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.8
+    title: Configuration management
+    description: This control ensures consistent management of system configurations
+      to maintain security settings and prevent unauthorized changes.
+    level: 3
+    lft: 414
+    rght: 415
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.10
+    name: ISIS5B-annex-a-A.8-A.8.10
+    order: 10
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.8
+    title: Information deletion
+    description: This control ensures sensitive information is securely deleted when
+      no longer required to prevent unauthorized recovery or exposure.
+    level: 3
+    lft: 416
+    rght: 417
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.11
+    name: ISIS5B-annex-a-A.8-A.8.11
+    order: 11
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.8
+    title: Data masking
+    description: This control protects sensitive information during processing or
+      display by using data masking techniques to obscure data from unauthorized users.
+    level: 3
+    lft: 418
+    rght: 419
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.12
+    name: ISIS5B-annex-a-A.8-A.8.12
+    order: 12
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.8
+    title: Data leakage prevention
+    description: This control implements mechanisms to prevent the accidental exposure
+      of sensitive data through email, removable media, or other channels.
+    level: 3
+    lft: 420
+    rght: 421
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.13
+    name: ISIS5B-annex-a-A.8-A.8.13
+    order: 13
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.8
+    title: Information backup
+    description: This control ensures critical information is backed up regularly
+      and securely to ensure its availability in case of incidents or disasters.
+    level: 3
+    lft: 422
+    rght: 423
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.14
+    name: ISIS5B-annex-a-A.8-A.8.14
+    order: 14
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.8
+    title: Redundancy of information processing facilities
+    description: This control ensures redundancy is built into processing facilities
+      to maintain availability and operations during system failures or emergencies.
+    level: 3
+    lft: 424
+    rght: 425
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.15
+    name: ISIS5B-annex-a-A.8-A.8.15
+    order: 15
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.8
+    title: Logging
+    description: This control enables logging of activities within systems to support
+      monitoring, incident detection, and forensic investigations.
+    level: 3
+    lft: 426
+    rght: 427
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.16
+    name: ISIS5B-annex-a-A.8-A.8.16
+    order: 16
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.8
+    title: Monitoring activities
+    description: This control ensures the ongoing monitoring of system activities
+      to detect, respond to, and mitigate security threats.
+    level: 3
+    lft: 428
+    rght: 429
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.17
+    name: ISIS5B-annex-a-A.8-A.8.17
+    order: 17
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.8
+    title: Clock synchronization
+    description: This control ensures system clocks are synchronized to maintain accurate
+      and consistent timestamps for logs and other critical processes.
+    level: 3
+    lft: 430
+    rght: 431
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.18
+    name: ISIS5B-annex-a-A.8-A.8.18
+    order: 18
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.8
+    title: Use of privileged utility programs
+    description: This control restricts and monitors the use of privileged utility
+      programs to prevent misuse and unauthorized actions.
+    level: 3
+    lft: 432
+    rght: 433
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.19
+    name: ISIS5B-annex-a-A.8-A.8.19
+    order: 19
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.8
+    title: Installation of software on operational systems
+    description: This control ensures software installation on operational systems
+      is managed securely to prevent vulnerabilities or unauthorized changes.
+    level: 3
+    lft: 434
+    rght: 435
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.20
+    name: ISIS5B-annex-a-A.8-A.8.20
+    order: 20
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.8
+    title: Networks security
+    description: This control ensures network security through firewalls, intrusion
+      detection systems, and access controls to protect against unauthorized access
+      and attacks.
+    level: 3
+    lft: 436
+    rght: 437
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.21
+    name: ISIS5B-annex-a-A.8-A.8.21
+    order: 21
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.8
+    title: Security of network services
+    description: This control ensures network services are protected to maintain confidentiality,
+      integrity, and availability during use.
+    level: 3
+    lft: 438
+    rght: 439
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.22
+    name: ISIS5B-annex-a-A.8-A.8.22
+    order: 22
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.8
+    title: Segregation of networks
+    description: This control implements network segregation to limit the spread of
+      threats and minimize the impact of potential breaches.
+    level: 3
+    lft: 440
+    rght: 441
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.23
+    name: ISIS5B-annex-a-A.8-A.8.23
+    order: 23
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.8
+    title: Web filtering
+    description: This control uses web filtering tools to block unauthorized or harmful
+      content from being accessed over the internet.
+    level: 3
+    lft: 442
+    rght: 443
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.24
+    name: ISIS5B-annex-a-A.8-A.8.24
+    order: 24
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.8
+    title: Use of cryptography
+    description: This control ensures cryptographic techniques are applied to protect
+      data confidentiality, integrity, and authenticity.
+    level: 3
+    lft: 444
+    rght: 445
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.25
+    name: ISIS5B-annex-a-A.8-A.8.25
+    order: 25
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.8
+    title: Secure development life cycle
+    description: This control integrates security into all stages of the development
+      life cycle to ensure systems and applications are built securely.
+    level: 3
+    lft: 446
+    rght: 447
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.26
+    name: ISIS5B-annex-a-A.8-A.8.26
+    order: 26
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.8
+    title: Application security requirements
+    description: This control defines and enforces security requirements for applications
+      to safeguard against vulnerabilities.
+    level: 3
+    lft: 448
+    rght: 449
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.27
+    name: ISIS5B-annex-a-A.8-A.8.27
+    order: 27
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.8
+    title: Secure system architecture and engineering principles
+    description: This control ensures secure design principles are adopted during
+      the development of system architectures.
+    level: 3
+    lft: 450
+    rght: 451
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.28
+    name: ISIS5B-annex-a-A.8-A.8.28
+    order: 28
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.8
+    title: Secure coding
+    description: This control implements secure coding practices to minimize vulnerabilities
+      in developed software.
+    level: 3
+    lft: 452
+    rght: 453
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.29
+    name: ISIS5B-annex-a-A.8-A.8.29
+    order: 29
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.8
+    title: Security testing in development and acceptance
+    description: This control ensures security testing is conducted during development
+      and acceptance phases to identify weaknesses.
+    level: 3
+    lft: 454
+    rght: 455
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.30
+    name: ISIS5B-annex-a-A.8-A.8.30
+    order: 30
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.8
+    title: Outsourced development
+    description: This control ensures security risks are managed effectively when
+      development is outsourced to third-party vendors.
+    level: 3
+    lft: 456
+    rght: 457
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.31
+    name: ISIS5B-annex-a-A.8-A.8.31
+    order: 31
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.8
+    title: Separation of development, test and production environments
+    description: This control ensures development, test, and production environments
+      are segregated to prevent unintended interactions and unauthorized access.
+    level: 3
+    lft: 458
+    rght: 459
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.32
+    name: ISIS5B-annex-a-A.8-A.8.32
+    order: 32
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.8
+    title: Change management
+    description: This control ensures changes to systems are managed securely to minimize
+      risks and maintain operational stability.
+    level: 3
+    lft: 460
+    rght: 461
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.33
+    name: ISIS5B-annex-a-A.8-A.8.33
+    order: 33
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.8
+    title: Test information
+    description: This control protects test data to prevent the exposure of sensitive
+      or confidential information during testing processes.
+    level: 3
+    lft: 462
+    rght: 463
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.34
+    name: ISIS5B-annex-a-A.8-A.8.34
+    order: 34
+    framework:
+    - International standard ISO/IEC 27001:2022
+    parent:
+    - ISIS5B-annex-a-A.8
+    title: Protection of information systems during audit testing
+    description: This control ensures that systems and data are safeguarded during
+      audits by preventing unauthorized access, data leakage, or disruptions. Measures
+      include using non-production environments, access restrictions, and confidentiality
+      agreements to maintain system security and integrity.
+    level: 3
+    lft: 464
+    rght: 465
+    tree_id: 1

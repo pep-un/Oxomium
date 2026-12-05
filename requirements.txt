@@ -9,6 +9,7 @@ python-magic
 python-decouple
 gunicorn
 python-dateutil
+PyYAML
 django-mptt
 django-constance
 pycountry

@@ -1,0 +1,3920 @@
+# Generated from CISO Assistant library file: lt-nis2-kibernetinio-saugumo-istatymas.yaml
+# Library URN: urn:ovidijusbalkauskas:risk:library:kibernetinio-saugumo-istatymas
+# Source copyright: Lietuvos Respublikos Vyriausybė
+- model: conformity.framework
+  fields:
+    name: Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    version: 2
+    publish_by: Lietuvos Respublikos Vyriausybė
+    type: LAW
+    language: lt
+- model: conformity.requirement
+  fields:
+    code: LRKS
+    name: LRKS
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent: null
+    title: Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    description: Kibernetinio saugumo reikalavimai, dalis Lietuvos Respublikos kibernetinio
+      saugumo įstatymo, įgaliančio TIS2 (NIS2) Lietuvos įstatymų bazėje
+    level: 0
+    lft: 1
+    rght: 432
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: sec1
+    name: LRKS-sec1
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS
+    title: 1 skyrius
+    description: Bendrosios nuostatos
+    level: 1
+    lft: 2
+    rght: 9
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '1'
+    name: LRKS-sec1-1
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec1
+    title: Reikalavimų aprašas
+    description: Kibernetinio saugumo reikalavimų apraše (toliau – Aprašas) nustatomi
+      kibernetinio saugumo subjektams taikomi kibernetinio saugumo reikalavimai.
+    level: 2
+    lft: 3
+    rght: 4
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '2'
+    name: LRKS-sec1-2
+    order: 2
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec1
+    title: Naudojami terminai
+    description: Apraše vartojamos sąvokos apibrėžtos Lietuvos Respublikos elektroninių
+      ryšių įstatyme, Lietuvos Respublikos informacinės visuomenės paslaugų įstatyme,
+      Lietuvos Respublikos kibernetinio saugumo įstatyme, Lietuvos Respublikos valstybės
+      informacinių išteklių valdymo įstatyme, Lietuvos Respublikos viešųjų pirkimų
+      įstatyme ir Lietuvos standarte LST EN ISO/IEC 27002.
+    level: 2
+    lft: 5
+    rght: 6
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '3'
+    name: LRKS-sec1-3
+    order: 3
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec1
+    title: Subjektas turi teisę dėstyti nuostatas viename arba atskiruose dokumentuose
+    description: Kibernetinio saugumo subjektas, įgyvendindamas Aprašo reikalavimus,
+      susijusius su dokumentų tvirtinimu, turi teisę pasirinkti nurodytus reikalavimus
+      įgyvendinančias nuostatas dėstyti viename dokumente arba išdėstyti jas atskiruose
+      dokumentuose.
+    level: 2
+    lft: 7
+    rght: 8
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: sec2
+    name: LRKS-sec2
+    order: 2
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS
+    title: 2 skyrius
+    description: Kibernetinio saugumo reikalavimai
+    level: 1
+    lft: 10
+    rght: 423
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 1S
+    name: LRKS-sec2-1S
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2
+    title: 1 skirsnis
+    description: Tinklų ir informacinių sistemų saugumo politika
+    level: 2
+    lft: 11
+    rght: 18
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '4'
+    name: LRKS-sec2-1S-4
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-1S
+    title: Tinklų ir informacinių sistemų kibernetinio saugumo politika
+    description: 'Kibernetinio saugumo subjekto vadovas arba jo įgaliotas asmuo turi
+      patvirtinti tinklų ir informacinių sistemų kibernetinio saugumo politikos dokumentą,
+      kuriame turi būti nustatyta:
+
+      4.1. veiklos užtikrinant kibernetinį saugumą tikslai, suformuluoti pagal Kibernetinio
+      saugumo įstatyme nustatytus kibernetinio saugumo principus;
+
+      4.2. kibernetinį saugumą reglamentuojančių teisės aktų, kuriais vadovaujamasi,
+      sąrašas;
+
+      4.3. kiti kibernetinio saugumo politikos dokumentai, kuriais vadovaujamasi įgyvendinant
+      tinklų ir informacinių sistemų saugumo politiką;
+
+      4.4. kibernetinio saugumo politikos įpareigojimai, kurių turi laikytis darbuotojai
+      ir trečiosios šalys;
+
+      4.5. įsipareigojimai reguliariai, ne rečiau kaip kartą per metus arba pasikeitus
+      aplinkybėms, peržiūrėti ir atnaujinti kibernetinio saugumo politikos dokumentus.'
+    level: 3
+    lft: 12
+    rght: 13
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '5'
+    name: LRKS-sec2-1S-5
+    order: 2
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-1S
+    title: Tinklų ir informacinių sistemų kibernetinio saugumo politikos pateikimas
+      NKSC
+    description: Kibernetinio saugumo subjektai turi pateikti ir (ar) atnaujinti kibernetinio
+      saugumo politikos dokumento (-ų) patvirtinimo duomenis, nurodydami dokumento
+      pavadinimą, patvirtinimo datą ir registracijos numerį, Nacionaliniam kibernetinio
+      saugumo centrui prie Krašto apsaugos ministerijos (toliau – NKSC) į Kibernetinio
+      saugumo informacinę sistemą (toliau – KSIS) ne vėliau kaip per 5 darbo dienas
+      nuo šio dokumento (-ų) patvirtinimo ir (ar) pakeitimo dienos.
+    level: 3
+    lft: 14
+    rght: 15
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '6'
+    name: LRKS-sec2-1S-6
+    order: 3
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-1S
+    title: NKSC gali pareikalauti dokumentų
+    description: NKSC, atlikdamas kibernetinio saugumo subjekto patikrinimą, turi
+      teisę pareikalauti pateikti Aprašo 3 punkte nurodytų dokumentų kopijas į KSIS
+      ne vėliau kaip per 5 darbo dienas nuo NKSC prašymo gavimo dienos.
+    level: 3
+    lft: 16
+    rght: 17
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 2S
+    name: LRKS-sec2-2S
+    order: 2
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2
+    title: 2 skirsnis
+    description: Kibernetinio saugumo rizikos analizė
+    level: 2
+    lft: 19
+    rght: 38
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7'
+    name: LRKS-sec2-2S-7
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-2S
+    title: Rizikos vertinimo ir valdymo politika
+    description: 'Kibernetinio saugumo subjekto vadovas arba jo įgaliotas asmuo turi
+      nustatyti kibernetinio saugumo subjekto tinklų ir informacinių sistemų rizikos
+      vertinimo ir valdymo tvarką, apimančią:
+
+      7.1. už rizikos vertinimą, rizikos vertinimo proceso priežiūrą bei nuolatinį
+      tobulinimą atsakingo asmens arba asmenų paskyrimą;
+
+      7.2. vertinimo ir valdymo procesą;
+
+      7.3. priimtiną kibernetinio saugumo subjektui rizikos lygį;
+
+      7.4. rizikos vertinimo periodiškumo reikalavimus.'
+    level: 3
+    lft: 20
+    rght: 21
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '8'
+    name: LRKS-sec2-2S-8
+    order: 2
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-2S
+    title: Rizikos vertinimo ir valdymo procesas
+    description: 'Rizikos vertinimo ir valdymo procesas turi apimti bent šiuos elementus:
+
+      8.1. tinklų ir informacinių sistemų identifikavimą ir klasifikavimą;
+
+      8.2. rizikos analizę, apimančią grėsmių ir spragų analizę ir vertinimą, galimą
+      poveikį, rizikos apskaičiavimą;
+
+      8.3. rizikos valdymo priemonių pasirinkimą.'
+    level: 3
+    lft: 22
+    rght: 23
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '9'
+    name: LRKS-sec2-2S-9
+    order: 3
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-2S
+    title: Rizikos vertinimo dažnumas
+    description: Rizikos vertinimas turi būti atliekamas ne rečiau kaip kartą per
+      metus, įvykus esminiams kibernetinio saugumo subjekto organizaciniams ar kitiems
+      reikšmingiems pokyčiams, taip pat įvykus dideliam kibernetiniam incidentui.
+    level: 3
+    lft: 24
+    rght: 25
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '10'
+    name: LRKS-sec2-2S-10
+    order: 4
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-2S
+    title: Rizikos vertinimo ataskaita
+    description: Atlikus rizikos vertinimą, kibernetinio saugumo subjektai turi parengti
+      rizikos vertinimo ataskaitą ir, jei rizikos vertinimo metu yra nustatoma šalinamų
+      trūkumų, rizikos valdymo planą, kuriuos patvirtina kibernetinio saugumo subjekto
+      vadovas arba jo įgaliotas asmuo.
+    level: 3
+    lft: 26
+    rght: 27
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '11'
+    name: LRKS-sec2-2S-11
+    order: 5
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-2S
+    title: Rizikos vertinimo ataskaitos turinys
+    description: Rizikos vertinimo ataskaita turi apimti bent tinklų ir informacinių
+      sistemų turto identifikavimą, poveikio vertinimą, grėsmių ir spragų vertinimo
+      informaciją bei rizikos apskaičiavimo rezultatus pagal kibernetinio saugumo
+      subjekto nustatytus kriterijus, taip pat rizikos valdymą.
+    level: 3
+    lft: 28
+    rght: 29
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '12'
+    name: LRKS-sec2-2S-12
+    order: 6
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-2S
+    title: Rizikos valdymo plano turinys
+    description: Rizikos valdymo planas turi apimti bent priemonių nepriimtinoms rizikoms
+      valdyti nustatymą ir reikalingus išteklius, už priemonių įgyvendinimą atsakingus
+      asmenis bei priemonių įgyvendinimo terminus.
+    level: 3
+    lft: 30
+    rght: 31
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '13'
+    name: LRKS-sec2-2S-13
+    order: 7
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-2S
+    title: Rizikos vertinimo ir valdymo ataskaitos
+    description: 'Kibernetinio saugumo subjektas teikia rizikos vertinimo ataskaitos
+      ir rizikos valdymo plano patvirtinimo duomenis, nurodydamas patvirtinimo datą
+      ir registracijos numerį bei rizikos vertinimo metu nustatytus apibendrintus
+      rezultatus: identifikuotas grėsmes, jų tikimybę ir poveikį veiklai, rizikos
+      lygius ir valdymo priemones, į KSIS ne vėliau kaip per 5 darbo dienas nuo šių
+      dokumentų patvirtinimo.'
+    level: 3
+    lft: 32
+    rght: 33
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '14'
+    name: LRKS-sec2-2S-14
+    order: 8
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-2S
+    title: Rizikos vertinimo ir valdymo ataskaitų saugojimas
+    description: Kibernetinio saugumo subjekto vadovo arba jo įgalioto asmens patvirtintos
+      rizikos vertinimo ataskaitos ir rizikos valdymo planai turi būti saugomi ne
+      mažiau kaip 3 metus.
+    level: 3
+    lft: 34
+    rght: 35
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '15'
+    name: LRKS-sec2-2S-15
+    order: 9
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-2S
+    title: NKSC gali pareikalauti ataskaitų
+    description: NKSC, atlikdamas kibernetinio saugumo subjekto patikrinimą, turi
+      teisę pareikalauti kibernetinio saugumo subjekto pateikti rizikos vertinimo
+      ataskaitos kopiją ir rizikos valdymo priemonių plano kopiją. Kibernetinio saugumo
+      subjektas šiuos dokumentus turi pateikti į KSIS ne vėliau kaip per 5 darbo dienas
+      nuo NKSC prašymo gavimo dienos.
+    level: 3
+    lft: 36
+    rght: 37
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 3S
+    name: LRKS-sec2-3S
+    order: 3
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2
+    title: 3 skirsnis
+    description: Už kibernetinį saugumą atsakingų asmenų ir kibernetinio saugumo subjekto
+      vadovo ar j įgalioto asmens pareigos
+    level: 2
+    lft: 39
+    rght: 52
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '16'
+    name: LRKS-sec2-3S-16
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-3S
+    title: Asmenų atsakingų už kibernetinį saugumą paskyrimas
+    description: Kibernetinio saugumo subjekto vadovas ar jo įgaliotas asmuo turi
+      paskirti už kibernetinį saugumą atsakingus asmenis, nurodytus Kibernetinio saugumo
+      įstatymo 15 straipsnyje, ir kitus už Aprašo reikalavimų įgyvendinimą atsakingus
+      asmenis.
+    level: 3
+    lft: 40
+    rght: 41
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '17'
+    name: LRKS-sec2-3S-17
+    order: 2
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-3S
+    title: Asmenų paskyrimo informavimas NKSC
+    description: Kibernetinio saugumo subjekto vadovas arba jo įgaliotas asmuo turi
+      užtikrinti, kad NKSC būtų informuotas apie paskirtus už kibernetinį saugumą
+      atsakingus asmenis per KSIS ir būtų pateikta KSIS nuostatuose nurodyto turinio
+      kontaktinė informacija.
+    level: 3
+    lft: 42
+    rght: 43
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '18'
+    name: LRKS-sec2-3S-18
+    order: 3
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-3S
+    title: Asmenų paskyrimo informavimas darbuotojus
+    description: Kibernetinio saugumo subjekto darbuotojai turi būti informuoti apie
+      paskirtus už kibernetinį saugumą atsakingus asmenis.
+    level: 3
+    lft: 44
+    rght: 45
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '19'
+    name: LRKS-sec2-3S-19
+    order: 4
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-3S
+    title: Paskirti asmenys negali vykdyti IT administracijos
+    description: Kibernetinio saugumo vadovas ir (ar) saugos įgaliotinis negali vykdyti
+      funkcijų, susijusių su tinklų ar informacinių sistemų administravimu ar kitomis
+      pareigybėmis, susijusiomis su techninės kompiuterinės įrangos ar programinės
+      įrangos priežiūra ir valdymu.
+    level: 3
+    lft: 46
+    rght: 47
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '20'
+    name: LRKS-sec2-3S-20
+    order: 5
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-3S
+    title: Atsakingų asmenų funkcijos
+    description: 'Kibernetinio saugumo vadovas ir (ar) saugos įgaliotinis, koordinuodami
+      ir prižiūrėdami kibernetinio saugumo politikos dokumentuose nustatytų reikalavimų
+      įgyvendinimą, turi atlikti šias funkcijas:
+
+      20.1.    organizuoti kibernetinio saugumo subjekto atitikties šio Aprašo reikalavimams
+      vertinimą NKSC patvirtintos Kibernetinio saugumo auditų atlikimo metodikos nustatyta
+      tvarka;
+
+      20.2.    užtikrinti, kad kibernetinio saugumo politikos dokumentai būtų parengti
+      ir periodiškai atnaujinami remiantis Kibernetinio saugumo įstatymo ir jį įgyvendinančių
+      teisės aktų reikalavimais;
+
+      20.3.    koordinuoti tinklų ir informacinių sistemų kibernetinių incidentų tyrimus
+      ir bendradarbiauti su kompetentingomis institucijoms, tiriančiomis kibernetinius
+      incidentus bei neteisėtas veikas, susijusias su kibernetiniais incidentais;
+
+      20.4.    teikti tinklų ir informacinių sistemų administratoriui (-iams) ir (ar)
+      naudotojams privalomus vykdyti nurodymus ir pavedimus, susijusius su kibernetinio
+      saugumo politikos dokumentuose nustatytų reikalavimų įgyvendinimu;
+
+      20.5.    organizuoti rizikos vertinimą ir dalyvauti rizikos vertinimo procese,
+      rengti ir teikti tvirtinti kibernetinio saugumo subjekto vadovui ar jo įgaliotam
+      asmeniui rizikos vertinimo ataskaitas ir rizikos valdymo planus;
+
+      20.6.    organizuoti darbuotojų mokymus kibernetinio saugumo klausimais;
+
+      20.7.    atlikti kitas kibernetinio saugumo politikos dokumentuose ir kituose
+      teisės aktuose, reglamentuojančiuose kibernetinį saugumą, nustatytas ir jam
+      priskirtas funkcijas.'
+    level: 3
+    lft: 48
+    rght: 49
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '21'
+    name: LRKS-sec2-3S-21
+    order: 6
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-3S
+    title: Asmenų atsakingų už sistemų priežiūrą paskyrimas
+    description: Kibernetinio saugumo subjekto vadovas arba jo įgaliotas asmuo turi
+      paskirti atsakingą asmenį (administratorių) tinklams ir (ar) informacinėms sistemoms
+      prižiūrėti, jų veikimui užtikrinti. Šio asmens funkcijos turi apimti tinklų
+      ir informacinių sistemų naudotojų prieigos teisių valdymą, tinklų ir informacinių
+      sistemų komponentų (kompiuterių, operacinių sistemų, duomenų bazių, taikomųjų
+      programų, saugasienių, įsibrovimo aptikimo sistemų) priežiūrą, šių informacinės
+      sistemos komponentų sąranką, informacinių sistemų pažeidžiamų vietų nustatymą,
+      saugumo reikalavimų atitikties nustatymą ir stebėseną, reagavimą į kibernetinius
+      incidentus.
+    level: 3
+    lft: 50
+    rght: 51
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 4S
+    name: LRKS-sec2-4S
+    order: 4
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2
+    title: 4 skirsnis
+    description: Kibernetinių incidentų valdymas
+    level: 2
+    lft: 53
+    rght: 130
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '22'
+    name: LRKS-sec2-4S-22
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-4S
+    title: Kibernetinių incidentų valdymo planas
+    description: Kibernetinio saugumo subjekto vadovas arba jo įgaliotas asmuo turi
+      patvirtinti kibernetinių incidentų valdymo planą, kuris turi atitikti Lietuvos
+      Respublikos Vyriausybės patvirtinto Nacionalinio kibernetinių incidentų valdymo
+      plano nuostatas.
+    level: 3
+    lft: 54
+    rght: 55
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '23'
+    name: LRKS-sec2-4S-23
+    order: 2
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-4S
+    title: Incidentų valdymo suderinimas su paslaugų tiekėjais
+    description: Tais atvejais, kai kibernetinio saugumo subjektui tinklų ir informacinių
+      sistemų paslaugas, susijusias su kibernetinių incidentų valdymu, teikia paslaugų
+      teikėjai, kibernetinio saugumo subjekto kibernetinių incidentų valdymo planas
+      turi būti suderintas su paslaugų teikėju.
+    level: 3
+    lft: 56
+    rght: 57
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '24'
+    name: LRKS-sec2-4S-24
+    order: 3
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-4S
+    title: Incidentų valdymo plano turinys
+    description: 'Kibernetinių incidentų valdymo plane turi būti nurodyta:
+
+      24.1.    kibernetinių incidentų nustatymo būdai;
+
+      24.2.    kibernetinių incidentų vertinimas;
+
+      24.3.    kibernetinių incidentų valdymo organizavimas;
+
+      24.4.    kibernetinių incidentų komunikavimo su suinteresuotomis šalimis nuostatos;
+
+      24.5.    darbuotojų, kurie yra atsakingi už kibernetinių incidentų valdymą,
+      atsakomybė;
+
+      24.6.    kibernetinių incidentų įrodymų nustatymo, rinkimo, gavimo, pranešimo
+      ir išsaugojimo nuostatos;
+
+      24.7.    įgytos kibernetinių incidentų valdymo patirties vertinimas;
+
+      24.8.    kibernetinių incidentų valdymo plano veiksmingumo išbandymo ir išbandymo
+      rezultatų ataskaitų rengimo nuostatos.'
+    level: 3
+    lft: 58
+    rght: 59
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '25'
+    name: LRKS-sec2-4S-25
+    order: 4
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-4S
+    title: Žurnalinių įrašų reikalavimai
+    description: 'Kibernetinio saugumo subjektas turi nustatyti žurnalinių įrašų (angl.
+      log) administravimo ir saugojimo, įsibrovimų aptikimo ir prevencijos reikalavimus,
+      kuriuose turi būti nustatyta:
+
+      25.1. operacinių sistemų, tinklų ir informacinių sistemų, techninės įrangos
+      žurnalinių įrašų saugojimo, fiksavimo ir analizės periodiškumo reikalavimai;
+
+      25.2. įeinančio ir išeinančio tinklo duomenų srauto, antivirusinės programinės
+      įrangos, įsibrovimų aptikimo ir prevencijos sistemos ar saugasienės žurnalinių
+      įrašų saugojimo fiksavimo ir analizės periodiškumo reikalavimai;
+
+      25.3. tinklų ir informacinių sistemų konfigūracinių ir atsarginių kopijų failų
+      prieigos ar pakeitimo veiksmų rinkimo reikalavimai.'
+    level: 3
+    lft: 60
+    rght: 61
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '26'
+    name: LRKS-sec2-4S-26
+    order: 5
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-4S
+    title: Techniniai reikalavimai
+    description: Kibernetinio saugumo subjektams taikomi techniniai reikalavimai nurodyti
+      1 lentelėje.
+    level: 3
+    lft: 62
+    rght: 129
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 26.t1
+    name: LRKS-sec2-4S-26-26.t1
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-4S-26
+    title: 1 lentelė
+    description: ''
+    level: 4
+    lft: 63
+    rght: 128
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 26.t1.1
+    name: LRKS-sec2-4S-26-26.t1-26.t1.1
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-4S-26-26.t1
+    title: Žurnalinių įrašų fiksavimas
+    description: Turi būti fiksuojami bent jau šie žurnaliniai įrašai (jei tinklų
+      ir informacinės sistemos dalys palaiko tokį funkcionalumą)
+    level: 5
+    lft: 64
+    rght: 91
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 26.t1.1.1
+    name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.1
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-4S-26-26.t1-26.t1.1
+    title: Komponentų įjungimo įrašai
+    description: 'Fiksuojami žurnaliniai įrašai: tinklų ir informacinės sistemos komponentų
+      (serverių, virtualių serverių, saugasienių, maršrutizatorių, komutatorių ir
+      kitų subjekto identifikuotų svarbių komponentų) įjungimas, išjungimas ar perkrovimas;'
+    level: 6
+    lft: 65
+    rght: 66
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 26.t1.1.2
+    name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.2
+    order: 2
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-4S-26-26.t1-26.t1.1
+    title: Autentifikavimo įvykių įrašai
+    description: 'Fiksuojami žurnaliniai įrašai: naudotojų ir administratorių autentifikavimo
+      įvykiai;'
+    level: 6
+    lft: 67
+    rght: 68
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 26.t1.1.3
+    name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.3
+    order: 3
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-4S-26-26.t1-26.t1.1
+    title: Paskyrų ir prieigų įrašai
+    description: 'Fiksuojami žurnaliniai įrašai: naudotojų, administratorių paskyrų
+      sukūrimas, prieigų prie tinklų ir informacinių sistemų pakeitimai;'
+    level: 6
+    lft: 69
+    rght: 70
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 26.t1.1.4
+    name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.4
+    order: 4
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-4S-26-26.t1-26.t1.1
+    title: Administratorių veiksmų įrašai
+    description: 'Fiksuojami žurnaliniai įrašai: administratorių atliekami veiksmai;'
+    level: 6
+    lft: 71
+    rght: 72
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 26.t1.1.5
+    name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.5
+    order: 5
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-4S-26-26.t1-26.t1.1
+    title: Uždavynių įvykių įrašai
+    description: 'Fiksuojami žurnaliniai įrašai: operacinėse sistemose sukurti ir
+      atlikti sisteminiai uždavinių įvykiai (angl. Scheduled task);'
+    level: 6
+    lft: 73
+    rght: 74
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 26.t1.1.6
+    name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.6
+    order: 6
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-4S-26-26.t1-26.t1.1
+    title: Grupinių politikų įrašai
+    description: 'Fiksuojami žurnaliniai įrašai: grupinių politikų pakeitimai;'
+    level: 6
+    lft: 75
+    rght: 76
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 26.t1.1.7
+    name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.7
+    order: 7
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-4S-26-26.t1-26.t1.1
+    title: Saugasienių įrašai
+    description: 'Fiksuojami žurnaliniai įrašai: saugasienių taisyklių pakeitimai;'
+    level: 6
+    lft: 77
+    rght: 78
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 26.t1.1.8
+    name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.8
+    order: 8
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-4S-26-26.t1-26.t1.1
+    title: Įrašų sistemos įrašai
+    description: 'Fiksuojami žurnaliniai įrašai: žurnalinių įrašų rinkimo funkcijos
+      įjungimas, išjungimas;'
+    level: 6
+    lft: 79
+    rght: 80
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 26.t1.1.9
+    name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.9
+    order: 9
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-4S-26-26.t1-26.t1.1
+    title: Laiko ir datos įrašai
+    description: 'Fiksuojami žurnaliniai įrašai: operacinių sistemų laiko ir datos
+      pakeitimai;'
+    level: 6
+    lft: 81
+    rght: 82
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 26.t1.1.10
+    name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.10
+    order: 10
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-4S-26-26.t1-26.t1.1
+    title: Saugumo sistemų įjungimo įrašai
+    description: 'Fiksuojami žurnaliniai įrašai: saugumo sistemų (antivirusinių, įsibrovimo
+      aptikimo sistemų) įjungimas ir išjungimas;'
+    level: 6
+    lft: 83
+    rght: 84
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 26.t1.1.11
+    name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.11
+    order: 11
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-4S-26-26.t1-26.t1.1
+    title: Servisų įrašai
+    description: 'Fiksuojami žurnaliniai įrašai: operacinėse sistemose vykstančių
+      procesų ar servisų įvykiai;'
+    level: 6
+    lft: 85
+    rght: 86
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 26.t1.1.12
+    name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.12
+    order: 12
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-4S-26-26.t1-26.t1.1
+    title: Tinklų ir prietaisų autentifikavimo įvykiai
+    description: 'Fiksuojami žurnaliniai įrašai: tinklų ir informacinių sistemų galinių
+      įrenginių autentifikavimo įvykiai;'
+    level: 6
+    lft: 87
+    rght: 88
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 26.t1.1.13
+    name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.13
+    order: 13
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-4S-26-26.t1-26.t1.1
+    title: Įrašių preigos įrašai
+    description: 'Fiksuojami žurnaliniai įrašai: žurnalinių įrašų peržiūrėjimas, trynimas,
+      kūrimas ar keitimas.'
+    level: 6
+    lft: 89
+    rght: 90
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 26.t1.2
+    name: LRKS-sec2-4S-26-26.t1-26.t1.2
+    order: 2
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-4S-26-26.t1
+    title: Laiko šaltiniai
+    description: Tinklai ir informacinės sistemos turi turėti ne mažiau kaip 2 laiko
+      šaltinius.
+    level: 5
+    lft: 92
+    rght: 93
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 26.t1.3
+    name: LRKS-sec2-4S-26-26.t1-26.t1.3
+    order: 3
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-4S-26-26.t1
+    title: Žurnalinių įrašų metaduomenys
+    description: 'Žurnaliniuose įrašuose turi būti fiksuojami bent jau šie duomenys
+      (jei tinklų ir informacinės sistemos dalys palaiko tokį funkcionalumą):'
+    level: 5
+    lft: 94
+    rght: 103
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 26.t1.3.1
+    name: LRKS-sec2-4S-26-26.t1-26.t1.3-26.t1.3.1
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-4S-26-26.t1-26.t1.3
+    title: Įrašų laikas
+    description: 'Fiksuojami žurnalinų įrašų: įvykio data ir tikslus laikas;'
+    level: 6
+    lft: 95
+    rght: 96
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 26.t1.3.2
+    name: LRKS-sec2-4S-26-26.t1-26.t1.3-26.t1.3.2
+    order: 2
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-4S-26-26.t1-26.t1.3
+    title: Įrašų rūšis
+    description: 'Fiksuojami žurnalinų įrašų: įvykio rūšis (informacija, klaida, saugumo
+      pranešimas, sisteminis pranešimas, perspėjimas (angl. warning));'
+    level: 6
+    lft: 97
+    rght: 98
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 26.t1.3.3
+    name: LRKS-sec2-4S-26-26.t1-26.t1.3-26.t1.3.3
+    order: 3
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-4S-26-26.t1-26.t1.3
+    title: Identifikavimo duomenys
+    description: 'Fiksuojami žurnalinų įrašų: naudotojo / administratoriaus ir (arba)
+      tinklų ir informacinės sistemos įrenginio, susijusio su įvykiu, identifikavimo
+      duomenys;'
+    level: 6
+    lft: 99
+    rght: 100
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 26.t1.3.4
+    name: LRKS-sec2-4S-26-26.t1-26.t1.3-26.t1.3.4
+    order: 4
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-4S-26-26.t1-26.t1.3
+    title: Įvykio aprašymas
+    description: 'Fiksuojami žurnalinų įrašų: įvykio aprašymas.'
+    level: 6
+    lft: 101
+    rght: 102
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 26.t1.4
+    name: LRKS-sec2-4S-26-26.t1-26.t1.4
+    order: 4
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-4S-26-26.t1
+    title: Duomenų srautų įrašai
+    description: Priemonės, naudojamos vidinės tinklų ir informacinės sistemos sąsajoje
+      su viešųjų elektroninių ryšių tinklu, turi būti nustatytos taip, kad žurnaliniuose
+      įrašuose fiksuotų visus įvykius, susijusius su įeinančiais ir išeinančiais duomenų
+      srautais.
+    level: 5
+    lft: 104
+    rght: 105
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 26.t1.5
+    name: LRKS-sec2-4S-26-26.t1-26.t1.5
+    order: 5
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-4S-26-26.t1
+    title: Įrašų saugojimo įranga
+    description: Tinklų ir informacinės sistemos fiksuojami žurnaliniai įrašai turi
+      būti saugomi specializuotoje tam pritaikytoje techninėje ar programinėje įrangoje.
+    level: 5
+    lft: 106
+    rght: 107
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 26.t1.6
+    name: LRKS-sec2-4S-26-26.t1-26.t1.6
+    order: 6
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-4S-26-26.t1
+    title: Audito sutrikimo pranešimai
+    description: Dėl įvairių trikdžių nustojus fiksuoti auditui skirtus duomenis,
+      apie tai nedelsiant (automatiniu pranešimu angl. alert), bet ne vėliau kaip
+      per vieną darbo dieną turi būti informuojamas kibernetinio saugumo vadovas ir
+      (ar) saugos įgaliotinis.
+    level: 5
+    lft: 108
+    rght: 109
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 26.t1.7
+    name: LRKS-sec2-4S-26-26.t1-26.t1.7
+    order: 7
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-4S-26-26.t1
+    title: Įrašų saugojimo trukmė
+    description: Žurnaliniai įrašai turi būti saugomi ne trumpiau kaip 90 kalendorinių
+      dienų.
+    level: 5
+    lft: 110
+    rght: 111
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 26.t1.8
+    name: LRKS-sec2-4S-26-26.t1-26.t1.8
+    order: 8
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-4S-26-26.t1
+    title: Įrašų trinimas
+    description: Draudžiama žurnalinius įrašus trinti, keisti, kol nesibaigęs žurnalinių
+      įrašų saugojimo terminas.
+    level: 5
+    lft: 112
+    rght: 113
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 26.t1.9
+    name: LRKS-sec2-4S-26-26.t1-26.t1.9
+    order: 9
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-4S-26-26.t1
+    title: Įrašų kopijos
+    description: Žurnalinių įrašų kopijos turi būti apsaugotos nuo pažeidimo, praradimo,
+      nesankcionuoto pakeitimo ar sunaikinimo.
+    level: 5
+    lft: 114
+    rght: 115
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 26.t1.10
+    name: LRKS-sec2-4S-26-26.t1-26.t1.10
+    order: 10
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-4S-26-26.t1
+    title: Įrašų naudojimo kontrolė
+    description: Naudojimasis žurnaliniais įrašais turi būti kontroliuojamas ir fiksuojamas,
+      žurnaliniai įrašai turi būti pasiekiami tik kibernetinio saugumo subjekto įgaliotiems
+      asmenims ir kibernetinio saugumo vadovui (peržiūros teisėmis).
+    level: 5
+    lft: 116
+    rght: 117
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 26.t1.11
+    name: LRKS-sec2-4S-26-26.t1-26.t1.11
+    order: 11
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-4S-26-26.t1
+    title: Įrašų analizė
+    description: Žurnalinių įrašų duomenys turi būti analizuojami įgalioto asmens
+      ne rečiau kaip kartą per mėnesį ir apie analizės rezultatų nuokrypius informuojamas
+      kibernetinio saugumo vadovas ir (ar) saugos įgaliotinis.
+    level: 5
+    lft: 118
+    rght: 119
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 26.t1.12
+    name: LRKS-sec2-4S-26-26.t1-26.t1.12
+    order: 12
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-4S-26-26.t1
+    title: Įsybrovimo aptikimo sistemos
+    description: Turi būti įdiegtos ir veikti įsibrovimo aptikimo sistemos, kurios
+      stebėtų į tinklų ir informacinę sistemą įeinantį ir iš jos išeinantį duomenų
+      srautą.
+    level: 5
+    lft: 120
+    rght: 121
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 26.t1.13
+    name: LRKS-sec2-4S-26-26.t1-26.t1.13
+    order: 13
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-4S-26-26.t1
+    title: Neįprasta veikla
+    description: Neįprasta veikla turi būti užfiksuojama žurnaliniuose įrašuose ir,
+      jei įmanoma, automatizuotomis priemonėmis sukuriamas automatinis pranešimas,
+      kurį matytų kibernetinio saugumo vadovas ir (ar) saugos įgaliotinis.
+    level: 5
+    lft: 122
+    rght: 123
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 26.t1.14
+    name: LRKS-sec2-4S-26-26.t1-26.t1.14
+    order: 14
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-4S-26-26.t1
+    title: Tinklų atskyrimas
+    description: Kibernetinio saugumo subjekto vidinės tinklų ir informacinės sistemos
+      turi būti atskirtos nuo viešųjų ryšių tinklų naudojant saugasienę.
+    level: 5
+    lft: 124
+    rght: 125
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 26.t1.15
+    name: LRKS-sec2-4S-26-26.t1-26.t1.15
+    order: 15
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-4S-26-26.t1
+    title: Saugasienių peržiūra
+    description: Saugasienės saugumo taisyklės turi būti nuolat peržiūrimos ir prireikus
+      atnaujinamos. Būtina atlikti detalią taisyklių analizę ne rečiau kaip kartą
+      per 6 mėn.
+    level: 5
+    lft: 126
+    rght: 127
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 5S
+    name: LRKS-sec2-5S
+    order: 5
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2
+    title: 5 skirsnis
+    description: Veiklos tęstinumas
+    level: 2
+    lft: 131
+    rght: 158
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '27'
+    name: LRKS-sec2-5S-27
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-5S
+    title: Veiklos tęstinumo planas
+    description: 'Kibernetinio saugumo subjekto vadovas arba jo įgaliotas asmuo turi
+      patvirtinti tinklų ir informacinių sistemų veiklos tęstinumo valdymo planą,
+      kuriame turi būti nurodyta:
+
+      27.1. sąlygos, kada pradedamas taikyti tinklų ir informacinių sistemų veiklos
+      tęstinumo planas;
+
+      27.2. tinklų ir informacinių sistemų veiklos kriterijai, pagal kuriuos galima
+      nustatyti, ar tinklų ir informacinės sistemos veikla atkurta;
+
+      27.3. asmenys, atsakingi už tinklų ir informacinių sistemų veiklos tęstinumo
+      plano vykdymą, jų pareigos ir funkcijos;
+
+      27.4. nuostatos, kuriose turi būti nurodyti tinklų ir informacinių sistemų veiklos
+      tęstinumo valdymo grupės sudėties ir jos funkcijų reikalavimai, įtraukiant reikalavimą,
+      kad veiklos tęstinumo valdymo grupės sudėtyje būtų kibernetinio saugumo vadovas
+      ir (ar) saugos įgaliotinis;
+
+      27.5. nuostatos, kuriose turi būti nurodyti tinklų ir informacinių sistemų veiklos
+      atkūrimo grupės sudėties ir jos funkcijų reikalavimai;
+
+      27.6. detalus tinklų ir informacinių sistemų veiklos atkūrimo planas;
+
+      27.7. tinklų ir informacinių sistemų veiklos tęstinumo valdymo plano veiksmingumo
+      išbandymo reikalavimai;
+
+      27.8. tinklų ir informacinių sistemų veiklos tęstinumo valdymo plano veiksmingumo
+      išbandymo rezultatų ataskaitų rengimo reikalavimai;
+
+      27.9. atsarginių duomenų kopijų atkūrimo parametrai pagal kibernetinio saugumo
+      subjekto nustatytą tinklų ir informacinių sistemų ar jų dalies atkūrimo laikotarpį
+      (angl. Recovery time objective, RTO) ir šių parametrų išbandymo reikalavimai;
+
+      27.10.    tinklų ir informacinių sistemų ar jų dalies duomenų praradimo laikas
+      (angl. Recovery point objective, RPO) ir jo išbandymo reikalavimai.'
+    level: 3
+    lft: 132
+    rght: 133
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '28'
+    name: LRKS-sec2-5S-28
+    order: 2
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-5S
+    title: Atsarginių kopijų reikalavimai
+    description: Kibernetinio saugumo subjektas turi nustatyti atsarginių duomenų
+      kopijų kūrimo, saugojimo ir duomenų atkūrimo iš jų reikalavimus, apibrėžti atsarginio
+      kopijavimo mastą ir dažnį, atsižvelgdamas į veiklos tęstinumo valdymo plane
+      nustatytus tinklų ir informacinių sistemų nustatytus atkūrimo reikalavimus (RTO,
+      RPO).
+    level: 3
+    lft: 134
+    rght: 135
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '29'
+    name: LRKS-sec2-5S-29
+    order: 3
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-5S
+    title: Veiklos tęstinumo plano išbandymo ataskaitos pateikimas
+    description: Kibernetinio saugumo subjektas teikia tinklų ir informacinių sistemų
+      veiklos tęstinumo valdymo plano išbandymo ataskaitos patvirtinimo duomenis,
+      nurodydamas patvirtinimo datą ir registracijos numerį, į KSIS ne vėliau kaip
+      per 5 darbo dienas nuo šių dokumentų patvirtinimo.
+    level: 3
+    lft: 136
+    rght: 137
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '30'
+    name: LRKS-sec2-5S-30
+    order: 4
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-5S
+    title: NKSC gali pareikalauti ataskaitų
+    description: NKSC, atlikdamas kibernetinio saugumo subjekto patikrinimą, turi
+      teisę pareikalauti kibernetinio saugumo subjekto pateikti veiklos tęstinumo
+      valdymo plano išbandymo ataskaitos kopiją. Kibernetinio saugumo subjektas šiuos
+      dokumentus turi pateikti į KSIS ne vėliau kaip per 5 darbo dienas nuo NKSC prašymo
+      gavimo dienos.
+    level: 3
+    lft: 138
+    rght: 139
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '31'
+    name: LRKS-sec2-5S-31
+    order: 5
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-5S
+    title: Techniniai reikalavimai
+    description: Kibernetinio saugumo subjektams taikomi techniniai reikalavimai nurodyti
+      2 lentelėje.
+    level: 3
+    lft: 140
+    rght: 157
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 31.t2
+    name: LRKS-sec2-5S-31-31.t2
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-5S-31
+    title: 2 lentelė
+    description: ''
+    level: 4
+    lft: 141
+    rght: 156
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 31.t2.16
+    name: LRKS-sec2-5S-31-31.t2-31.t2.16
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-5S-31-31.t2
+    title: Sistemų prieinamumas
+    description: Turi būti užtikrintas kibernetinio saugumo subjekto įvertintų kaip
+      kritinių veiklos tęstinumui būtinų tinklų ir informacinių sistemų prieinamumas
+    level: 5
+    lft: 142
+    rght: 147
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 31.t2.16.1
+    name: LRKS-sec2-5S-31-31.t2-31.t2.16-31.t2.16.1
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-5S-31-31.t2-31.t2.16
+    title: 'Sistemų prieinamumas: 96 proc'
+    description: 'Kritinių veiklos tęstinumui būtinų tinklų ir informacinių sistemų
+      prieinamumas: ne mažiau kaip 96 proc. laiko;'
+    level: 6
+    lft: 143
+    rght: 144
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 31.t2.16.2
+    name: LRKS-sec2-5S-31-31.t2-31.t2.16-31.t2.16.2
+    order: 2
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-5S-31-31.t2-31.t2.16
+    title: 'Sistemų prieinamumas: 99 proc'
+    description: 'Kritinių veiklos tęstinumui būtinų tinklų ir informacinių sistemų
+      prieinamumas: ne mažiau kaip 99 proc. laiko.'
+    level: 6
+    lft: 145
+    rght: 146
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 31.t2.17
+    name: LRKS-sec2-5S-31-31.t2-31.t2.17
+    order: 2
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-5S-31-31.t2
+    title: Atsarginių kopijų vieta
+    description: Kibernetinio saugumo subjekto nustatyta tvarka ir nustatytu reguliarumu
+      turi būti daromos atsarginės duomenų kopijos (toliau – kopijos) ir turi būti
+      laikomos geografiškai nutolusioje vietoje.
+    level: 5
+    lft: 148
+    rght: 149
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 31.t2.18
+    name: LRKS-sec2-5S-31-31.t2-31.t2.18
+    order: 3
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-5S-31-31.t2
+    title: Atsarginių kopijų testavimas
+    description: Kopijos turi būti reguliariai testuojamos įgalioto asmens arba turi
+      būti naudojama speciali programinė įranga, kuri automatiškai patikrina, ar iš
+      duomenų kopijos galima atkurti duomenis, kurie būtų visiškai funkcionalūs.
+    level: 5
+    lft: 150
+    rght: 151
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 31.t2.19
+    name: LRKS-sec2-5S-31-31.t2-31.t2.19
+    order: 4
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-5S-31-31.t2
+    title: Atsarginės patalpos
+    description: Turi būti numatytos atsarginės patalpos, į kurias galima būtų laikinai
+      perkelti tinklų ir informacinių sistemų įrangą, nesant galimybių tęsti veiklos
+      pagrindinėse patalpose, ir jos turi atitikti pagrindinėms patalpoms keliamus
+      reikalavimus.
+    level: 5
+    lft: 152
+    rght: 153
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 31.t2.20
+    name: LRKS-sec2-5S-31-31.t2-31.t2.20
+    order: 5
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-5S-31-31.t2
+    title: Įrangos dubliavimas
+    description: Svarbiausia tinklų ir informacinių sistemų įranga, duomenų perdavimo
+      tinklo mazgai ir ryšio linijos turi būti dubliuoti ir jų techninė būklė nuolat
+      stebima.
+    level: 5
+    lft: 154
+    rght: 155
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 6S
+    name: LRKS-sec2-6S
+    order: 6
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2
+    title: 6 skirsnis
+    description: Tiekimo grandinės saugumas
+    level: 2
+    lft: 159
+    rght: 176
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '32'
+    name: LRKS-sec2-6S-32
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-6S
+    title: Tiekimo grandinės saugumo valdymo planas
+    description: Kibernetinio saugumo subjekto vadovas arba jo įgaliotas asmuo turi
+      nustatyti tiekimo grandinės saugumo valdymo tvarką, taikomą paslaugų, darbų
+      ar įrangos pirkimams, susijusiems su tinklų ir informacinių sistemų projektavimu,
+      kūrimu, diegimu, naudojimu, priežiūra, modernizavimu ir (ar) kibernetinio saugumo
+      užtikrinimu, siekiant mažinti galimas kilti rizikas tinklų ir informacinėms
+      sistemoms.
+    level: 3
+    lft: 160
+    rght: 161
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '33'
+    name: LRKS-sec2-6S-33
+    order: 2
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-6S
+    title: Tiekėjų atrankos kriterijai
+    description: 'Kibernetinio saugumo subjektas, nustatydamas tiekimo grandinės saugumo
+      valdymo tvarką, turi numatyti tinklų ir informacinių sistemų tiekėjų atrankos
+      kriterijus, apimančius:
+
+      33.1. tiekėjo atitiktį Apraše nustatytiems kibernetinio saugumo reikalavimams;
+
+      33.2. kokybės reikalavimus tinklų ir informacinių sistemų produktams, paslaugoms;
+
+      33.3. prieigų valdymą, įskaitant prieigų laikotarpio ribojimą.'
+    level: 3
+    lft: 162
+    rght: 163
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '34'
+    name: LRKS-sec2-6S-34
+    order: 3
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-6S
+    title: Sutarčių su tiekėjais reikalavimai
+    description: 'Kibernetinio saugumo subjektas sutartyse su tiekėjais (įskaitant
+      subtiekėjus), kiek tai susiję su teikiamomis paslaugomis, turi numatyti:
+
+      34.1. tiekėjo atitikties šiam Aprašui reikalavimus;
+
+      34.2. tiekėjo personalui reikalingus įgūdžius ir (ar) mokymus, ir (ar) sertifikatus,
+      ir (ar) kvalifikaciją;
+
+      34.3. tiekėjo pareigą pranešti kibernetinio saugumo subjektui apie visus didelius
+      ir (ar) kitus incidentus, susijusius su kibernetinio saugumo subjekto tinklų
+      ir informacinėmis sistemomis, kai tik tiekėjas sužino apie incidentą, ir pateikti
+      kibernetinio saugumo subjektui kibernetinio incidento tyrimo ataskaitą;
+
+      34.4. teisę kibernetinio saugumo subjektui arba jo įgaliotiems paslaugų teikėjams
+      atlikti tiekėjo atitikties Aprašui auditą (įskaitant neplaninį) ir tiekėjo pareigą
+      sudaryti sąlygas tokiam auditui atlikti sutarties vykdymo laikotarpiu ar įvykus
+      dideliam incidentui;
+
+      34.5. pareigą užtikrinti spragų, keliančių riziką kibernetinio saugumo subjekto
+      tinklams ir informacinėms sistemoms, valdymą;
+
+      34.6. konfidencialumo ir duomenų neatskleidimo įsipareigojimus;
+
+      34.7. paslaugų teikimo lygmenis (angl. Service Level Agreement, SLA);
+
+      34.8. apibrėžti tiekėjų prieigos (loginės ir fizinės) prie tinklų ir informacinės
+      sistemos lygius ir sąlygas;
+
+      34.9. numatyti reikalavimus, keliamus tiekėjo patalpoms, įrangai, tinklų ir
+      informacinių sistemų priežiūrai, informacijos perdavimui tinklais;
+
+      34.10.    numatyti tiekėjo ir kibernetinio saugumo subjekto teises ir pareigas.'
+    level: 3
+    lft: 164
+    rght: 165
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '35'
+    name: LRKS-sec2-6S-35
+    order: 4
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-6S
+    title: Tiekėjų rizikos vertinimo reikalavimai
+    description: Kibernetinio saugumo subjektas, tvirtindamas tiekimo grandinės saugumo
+      valdymo tvarką, turi numatyti tinklų ir informacinių sistemų paslaugų teikėjų
+      rizikos vertinimo reikalavimus.
+    level: 3
+    lft: 166
+    rght: 167
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '36'
+    name: LRKS-sec2-6S-36
+    order: 5
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-6S
+    title: Esminio subjekto interneto paslaugų sutartis
+    description: 'Esminis kibernetinio saugumo subjektas su interneto paslaugos, jei
+      duomenų perdavimo paslauga yra esminė paslaugai teikti, teikėju turi būti sudaręs
+      sutartį (-is), kurioje (-iose) būtų numatyta:
+
+      36.1. reagavimas į kibernetinius incidentus įprastomis darbo valandomis;
+
+      36.2. reagavimas į kibernetinius incidentus po darbo valandų;
+
+      36.3. nepertraukiamas interneto paslaugos teikimas: 24 valandas per parą, 7
+      dienas per savaitę;
+
+      36.4. paslaugos sutrikimų registravimas: 24 valandas per parą, 7 dienas per
+      savaitę;
+
+      36.5. apsaugos nuo tinklų ir informacinės sistemos trikdymo taikymas (angl.
+      Denial of Service, DoS).'
+    level: 3
+    lft: 168
+    rght: 169
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '37'
+    name: LRKS-sec2-6S-37
+    order: 6
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-6S
+    title: Svarbaus subjekto interneto paslaugų sutartis
+    description: 'Svarbus kibernetinio saugumo subjektas su interneto paslaugos, jei
+      duomenų perdavimo paslauga yra esminė paslaugai teikti, teikėju turi būti sudaręs
+      sutartį (-is), kurioje (-iose) turi būti numatyta:
+
+      37.1. reagavimas į kibernetinius incidentus įprastomis darbo valandomis;
+
+      37.2. nepertraukiamas paslaugos teikimas įprastomis darbo valandomis;
+
+      37.3. paslaugos sutrikimų registravimas įprastomis darbo valandomis;
+
+      37.4. apsaugos nuo tinklų ir informacinės sistemos trikdymo taikymas (DoS).'
+    level: 3
+    lft: 170
+    rght: 171
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '38'
+    name: LRKS-sec2-6S-38
+    order: 7
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-6S
+    title: Sutartyje nurodytų reikalavimų kontrolė
+    description: Kibernetinio saugumo subjektas turi vykdyti sutartyje su tiekėju
+      nurodytų kibernetinio saugumo reikalavimų įgyvendinimo kontrolę.
+    level: 3
+    lft: 172
+    rght: 173
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '39'
+    name: LRKS-sec2-6S-39
+    order: 8
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-6S
+    title: Tiekėjų sąrašas
+    description: Kibernetinio saugumo subjektas turi būti sudaręs tiekėjų sąrašą,
+      jį tvarkyti ir pasikeitus sutartims peržiūrėti ir atnaujinti numatytu periodiškumu
+      ir kai įvyksta reikšmingi pokyčiai arba reikšmingi incidentai, susiję su tiekėjais.
+    level: 3
+    lft: 174
+    rght: 175
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 7S
+    name: LRKS-sec2-7S
+    order: 7
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2
+    title: 7 skirsnis
+    description: Tinklų ir informacinių sistemų įsigijimas, plėtojimas ir priežiūros
+      saugumas, įskaitant spragų valdymą ir atskleidimą
+    level: 2
+    lft: 177
+    rght: 242
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '40'
+    name: LRKS-sec2-7S-40
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-7S
+    title: Įsigijimo, plėtojimo ir priežiūros saugumo užtikrinimo tvarka
+    description: 'Kibernetinio saugumo subjekto vadovas arba jo įgaliotas asmuo turi
+      nustatyti tinklų ir informacinių sistemų įsigijimo, plėtojimo ir priežiūros
+      saugumo užtikrinimo tvarką, kuri apimtų:
+
+      40.1. tinklų ir informacinių sistemų įsigijimo ir diegimo reikalavimus;
+
+      40.2. saugumo sistemų, skirtų tinklams ir informacinėms sistemoms nuo kenkimo
+      programinės įrangos (virusų, šnipinėjimo programinės įrangos, nepageidaujamo
+      elektroninio pašto ir pan.) apsaugoti, naudojimo nuostatas ir atnaujinimo reikalavimus;
+
+      40.3. kompiuterių tinklo filtravimo įrangos (saugasienių, turinio kontrolės
+      sistemų, įgaliotųjų serverių (angl. proxy) ir kita) pagrindines naudojimo nuostatas;
+
+      40.4. duomenų perdavimo tinklo saugumo užtikrinimo priemones;
+
+      40.5. elektroninio pašto saugaus naudojimo nuostatas;
+
+      40.6. leistinos programinės įrangos sąrašo tvirtinimo, peržiūrėjimo reguliarumo
+      ne rečiau kaip kartą per metus ir atnaujinimo nuostatas;
+
+      40.7. kitas priemones, naudojamas kibernetiniam saugumui užtikrinti.'
+    level: 3
+    lft: 178
+    rght: 179
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '41'
+    name: LRKS-sec2-7S-41
+    order: 2
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-7S
+    title: Įrangos diegimas
+    description: Programinę įrangą diegia tik kibernetinio saugumo subjekto įgalioti
+      asmenys. Sistemų naudotojai negali būti įgaliojami diegti programinę įrangą
+      savarankiškai.
+    level: 3
+    lft: 180
+    rght: 181
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '42'
+    name: LRKS-sec2-7S-42
+    order: 3
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-7S
+    title: Pokyčių valdymo tvarka
+    description: Kibernetinio saugumo subjektas turi nustatyti tinklų ir informacinių
+      sistemų pokyčių (toliau – pokyčiai) valdymo tvarką, apimančią planavimą, pokyčių
+      identifikavimą, skirstymą į kategorijas pagal pokyčio tipą, įtakos vertinimą
+      ir pokyčių prioritetų nustatymą.
+    level: 3
+    lft: 182
+    rght: 183
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '43'
+    name: LRKS-sec2-7S-43
+    order: 4
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-7S
+    title: Pokyčių patvirtinimas
+    description: Visi pokyčiai, galintys sutrikdyti ar sustabdyti kibernetinio saugumo
+      subjekto veiklą, turi būti suderinti su kibernetinio saugumo subjekto vadovu
+      ar jo įgaliotu asmeniu ir turi būti patikrinti bandomojoje aplinkoje.
+    level: 3
+    lft: 184
+    rght: 185
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '44'
+    name: LRKS-sec2-7S-44
+    order: 5
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-7S
+    title: Pataisų valdymo politika
+    description: Kibernetinio saugumo subjektas turi nustatyti pataisų valdymo tvarką.
+      Saugos pataisos turi būti testuojamos prieš jas diegiant produkcinėje aplinkoje.
+      Turi būti diegiamos oficialių gamintojų saugos pataisos, prieš pataisų diegimą
+      turi būti atliekamas jų vientisumo tikrinimas. Saugos pataisos nediegiamos,
+      jei jose aptinkama spragų, kurios gali daryti didesnę žalą, nei jų diegimo nauda.
+    level: 3
+    lft: 186
+    rght: 187
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '45'
+    name: LRKS-sec2-7S-45
+    order: 6
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-7S
+    title: Spragų valdymo ir atskleidimo nuostatos
+    description: 'Kibernetinio saugumo subjekto vadovas arba jo įgaliotas asmuo turi
+      patvirtinti spragų valdymo ir atskleidimo nuostatas, kuriose turi būti nustatyta:
+
+      45.1. spragų, galinčių turėti įtakos kibernetiniam saugumui, nustatymas ir vertinimas;
+
+      45.2. už spragų nustatymą atsakingų asmenų teisės ir pareigos;
+
+      45.3. spragų nustatymo plano rengimas;
+
+      45.4. spragų nustatymo programinės įrangos naudojimas;
+
+      45.5. spragų nustatymo rezultatų klasifikavimas;
+
+      45.6. spragų nustatymo ataskaitų rengimas ir nustatytų trūkumų šalinimas;
+
+      45.7. reikalavimas nedelsiant pašalinti spragą, įvertintą kaip itin reikšmingą
+      tinklų ir informacinių sistemų veiklai;
+
+      45.8. reikalavimas reguliariai vertinti spragas, o visą tinklų informacinės
+      sistemos spragų skenavimą atlikti ne rečiau kaip kas 6 mėnesius;
+
+      45.9. spragų, apie kurias informacija gauta pagal Kibernetinio saugumo įstatymo
+      25 straipsnį, tyrimas ir informacijos teikimas.'
+    level: 3
+    lft: 188
+    rght: 189
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '46'
+    name: LRKS-sec2-7S-46
+    order: 7
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-7S
+    title: Spragų tvarkymo patvirtinimas
+    description: Spragų tvarkymas turi būti suderintas su kibernetinio saugumo subjekto
+      pokyčių ir incidentų valdymo nuostatomis.
+    level: 3
+    lft: 190
+    rght: 191
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '47'
+    name: LRKS-sec2-7S-47
+    order: 8
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-7S
+    title: Techniniai reikalavimai
+    description: Kibernetinio saugumo subjektams taikomi techniniai reikalavimai nurodyti
+      3 lentelėje.
+    level: 3
+    lft: 192
+    rght: 241
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 47.t3
+    name: LRKS-sec2-7S-47-47.t3
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-7S-47
+    title: 3 lentelė
+    description: ''
+    level: 4
+    lft: 193
+    rght: 240
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 47.t3.21
+    name: LRKS-sec2-7S-47-47.t3-47.t3.21
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-7S-47-47.t3
+    title: Infrastruktūros schemos
+    description: Kibernetinio saugumo subjektas turi turėti aktualią tinklų ir informacinių
+      sistemų infrastruktūros loginę schemą ir visų tinklų ir informacinių sistemų
+      schemas (atnaujinti joms pasikeitus).
+    level: 5
+    lft: 194
+    rght: 195
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 47.t3.22
+    name: LRKS-sec2-7S-47-47.t3-47.t3.22
+    order: 2
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-7S-47-47.t3
+    title: Įsilaužimo atakų pėdsakai
+    description: Įsilaužimo atakų pėdsakai (angl. attack signature) turi būti atnaujinami
+      naudojant patikimus aktualią informaciją teikiančius šaltinius. Naujausi įsilaužimo
+      atakų pėdsakai turi būti įdiegiami ne vėliau kaip per 24 valandas nuo gamintojo
+      paskelbimo apie naujausius įsilaužimo atakų pėdsakus datos arba ne vėliau kaip
+      per 72 valandas nuo gamintojo paskelbimo apie naujausius įsilaužimo atakų pėdsakus
+      datos, jeigu kibernetinio saugumo subjekto sprendimu atliekamas įsilaužimo atakų
+      pėdsakų įdiegimo ir galimo jų poveikio kibernetinio saugumo subjekto veiklai
+      vertinimas (testavimas).
+    level: 5
+    lft: 196
+    rght: 197
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 47.t3.23
+    name: LRKS-sec2-7S-47-47.t3-47.t3.23
+    order: 3
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-7S-47-47.t3
+    title: Saugasienės
+    description: Serveriuose (įskaitant ir virtualias mašinas) ir darbo stotyse turi
+      būti įjungtos ir sukonfigūruotos saugasienės, kurios kontroliuoja visą įeinantį
+      ir išeinantį srautą.
+    level: 5
+    lft: 198
+    rght: 199
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 47.t3.24
+    name: LRKS-sec2-7S-47-47.t3-47.t3.24
+    order: 4
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-7S-47-47.t3
+    title: El laiškų filtravimas
+    description: Iš išorės gaunami elektroniniai laiškai turi būti filtruojami, siekiant
+      aptikti ir blokuoti kenksmingą turinį.
+    level: 5
+    lft: 200
+    rght: 201
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 47.t3.25
+    name: LRKS-sec2-7S-47-47.t3-47.t3.25
+    order: 5
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-7S-47-47.t3
+    title: Konfigūracjų saugojimas
+    description: Techninės ir programinės įrangos, kuri skirta kibernetiniams incidentams
+      aptikti, konfigūracijos taisyklės turi būti saugomos elektronine forma atskirai
+      nuo tinklų ir informacinių sistemų techninės įrangos (kartu nurodant atitinkamas
+      datas (įgyvendinimo, atnaujinimo), atsakingus asmenis, taikymo periodus).
+    level: 5
+    lft: 202
+    rght: 203
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 47.t3.26
+    name: LRKS-sec2-7S-47-47.t3-47.t3.26
+    order: 6
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-7S-47-47.t3
+    title: Belaidžiai tinklai
+    description: Prisijungiant prie belaidžio tinklo (jeigu jungiamasi prie tinklų
+      ir informacinės sistemos vidinio tinklo), turi būti taikomas tinklų ir informacinių
+      sistemų naudotojų tapatumo patvirtinimo EAP (angl. Extensible Authentication
+      Protocol) / TLS (angl. Transport Layer Security) protokolas arba naujesnis protokolas,
+      visuotinai pripažįstamas saugiu.
+    level: 5
+    lft: 204
+    rght: 205
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 47.t3.27
+    name: LRKS-sec2-7S-47-47.t3-47.t3.27
+    order: 7
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-7S-47-47.t3
+    title: Tinklo valdymas
+    description: Tinklui valdyti turi būti naudojami saugūs tinklo protokolai.
+    level: 5
+    lft: 206
+    rght: 207
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 47.t3.28
+    name: LRKS-sec2-7S-47-47.t3-47.t3.28
+    order: 8
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-7S-47-47.t3
+    title: Pirevadų uždarymas
+    description: Turi būti uždrausti / išjungti visi nebūtini protokolai ir atviri
+      prievadai (angl. port).
+    level: 5
+    lft: 208
+    rght: 209
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 47.t3.29
+    name: LRKS-sec2-7S-47-47.t3-47.t3.29
+    order: 9
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-7S-47-47.t3
+    title: P2P funcionalumai
+    description: Kompiuteriuose, mobiliuosiuose įrenginiuose turi būti išjungtas lygiarangis
+      (angl. peer to peer) funkcionalumas, jei tai nėra reikalinga darbo funkcijoms
+      atlikti.
+    level: 5
+    lft: 210
+    rght: 211
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 47.t3.30
+    name: LRKS-sec2-7S-47-47.t3-47.t3.30
+    order: 10
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-7S-47-47.t3
+    title: Atnaujinimų diegimai
+    description: Turi būti diegiami naudojamos programinės įrangos gamintojų ir operacinių
+      sistemų rekomenduojami atnaujinimai.
+    level: 5
+    lft: 212
+    rght: 213
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 47.t3.31
+    name: LRKS-sec2-7S-47-47.t3-47.t3.31
+    order: 11
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-7S-47-47.t3
+    title: Nepalaikomų versijų įrangos atskyrimas
+    description: Tinklų ir informacinės sistemos, dėl objektyvių priežasčių naudojančios
+      nepalaikomas operacinių sistemų ir kitos programinės įrangos versijas, turi
+      veikti atskirame tinklo segmente, atskirtame nuo pagrindinių kibernetinio saugumo
+      subjekto veiklos funkcijų.
+    level: 5
+    lft: 214
+    rght: 215
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 47.t3.32
+    name: LRKS-sec2-7S-47-47.t3-47.t3.32
+    order: 12
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-7S-47-47.t3
+    title: Tinklo segmentavimas
+    description: 'Vidinis kibernetinio saugumo subjekto kompiuterių tinklas turėtų
+      būti segmentuotas, jame atskiriant bent:
+
+      32.1. tinklų ir informacinių sistemų valdymo ir administravimo potinklį;
+
+      32.2. atskirą potinklį kiekvienai trečiajai šaliai arba kitais būdais užtikrinant
+      trečiųjų šalių prieigą tik prie tai šaliai reikalingų resursų, kur įmanoma taikant
+      kelių veiksnių prisijungimo autentifikaciją. Prisijungimas turi būti atliekamas
+      naudojant saugų virtualųjį privatų tinklą (angl. Virtual private network, VPN).
+      Prisijungimas registruojamas įvykių registravimo žurnaluose;
+
+      32.3. tinklinių daugiafunkcių įrenginių bei spausdintuvų ir skenerių potinklį;
+
+      32.4. IP telefonijos potinklį;
+
+      32.5. darbo vietų potinklį;
+
+      32.6. testavimo potinklį.'
+    level: 5
+    lft: 216
+    rght: 217
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 47.t3.33
+    name: LRKS-sec2-7S-47-47.t3-47.t3.33
+    order: 13
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-7S-47-47.t3
+    title: Vykdomojo kodo kontrolės priemonės
+    description: Mobiliuosiuose įrenginiuose ir kompiuterinėse darbo vietose turi
+      būti naudojamos vykdomojo kodo (angl. Executable code) kontrolės priemonės,
+      kuriomis apribojamas neleistino vykdomojo kodo naudojimas ar informuojamas administratorius
+      apie neleistino vykdomojo kodo naudojimą.
+    level: 5
+    lft: 218
+    rght: 219
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 47.t3.34
+    name: LRKS-sec2-7S-47-47.t3-47.t3.34
+    order: 14
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-7S-47-47.t3
+    title: Darbo vietų sistemų atvaizdai ir nustatymai
+    description: Turi būti parengti ir įdiegti kompiuterinių darbo vietų (įskaitant
+      nešiojamuosius įrenginius) operacinių sistemų atvaizdai ir (arba) kitos priemonės
+      su integruotomis saugumo nuostatomis. Atvaizde turi būti nustatyti tik veiklai
+      būtini operacinių sistemų komponentai (administravimo paskyros, paslaugos (angl.
+      Services), taikomosios programos, tinklo prievadai, atnaujinimai, sisteminės
+      priemonės). Atvaizdai turi būti reguliariai peržiūrimi ir atnaujinami, iškart
+      atnaujinami nustačius naujų spragų ar atakų. Pagal parengtus atvaizdus į kompiuterines
+      darbo vietas (įskaitant nešiojamuosius įrenginius) turi būti įdiegiama operacinė
+      sistema su saugumo nuostatomis.
+    level: 5
+    lft: 220
+    rght: 221
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 47.t3.35
+    name: LRKS-sec2-7S-47-47.t3-47.t3.35
+    order: 15
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-7S-47-47.t3
+    title: Sesijos duomenų saugojimas
+    description: Draudžiama svetainės serveriuose saugoti sesijos duomenis (identifikatorių)
+      prisijungimo tikslams, pasibaigus susijungimo sesijai.
+    level: 5
+    lft: 222
+    rght: 223
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 47.t3.36
+    name: LRKS-sec2-7S-47-47.t3-47.t3.36
+    order: 16
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-7S-47-47.t3
+    title: WAF
+    description: Internetu prieinamoms svetainėms, tinklų ir informacinėms sistemoms
+      turi būti naudojama svetainės saugasienė (angl. Web Application Firewall).
+    level: 5
+    lft: 224
+    rght: 225
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 47.t3.37
+    name: LRKS-sec2-7S-47-47.t3-47.t3.37
+    order: 17
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-7S-47-47.t3
+    title: OWASP
+    description: Internetu prieinamoms svetainėms, tinklų ir informacinėms sistemoms
+      turi būti naudojamos apsaugos nuo pagrindinių per tinklą vykdomų atakų remiantis
+      OWASP (angl. The Open Web Application Security Project) Top 10 geriausiomis
+      praktikomis (www.owasp.org).
+    level: 5
+    lft: 226
+    rght: 227
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 47.t3.38
+    name: LRKS-sec2-7S-47-47.t3-47.t3.38
+    order: 18
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-7S-47-47.t3
+    title: Web formų kontrolė
+    description: Žiniatinklio (angl. Web) formose turi būti naudojama svetainės naudotojo
+      įvedamų duomenų kontrolė (angl. Input validation).
+    level: 5
+    lft: 228
+    rght: 229
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 47.t3.39
+    name: LRKS-sec2-7S-47-47.t3-47.t3.39
+    order: 19
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-7S-47-47.t3
+    title: Klaidų pranešimai naudotojams
+    description: Internetu prieinamos tinklų ir informacinės sistemos neturi rodyti
+      naudotojui klaidų pranešimų apie tinklų ir informacinės sistemos ir programinį
+      kodą ar serverį.
+    level: 5
+    lft: 230
+    rght: 231
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 47.t3.40
+    name: LRKS-sec2-7S-47-47.t3-47.t3.40
+    order: 20
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-7S-47-47.t3
+    title: HTTPS metodai
+    description: Internetu naudojant HTTPS protokolą (angl. HyperText Transfer Protocol
+      Secure, HTTPS) prieinamos tinklų ir informacinės sistemos saugumo priemonės
+      turi leisti tik jų funkcionalumui užtikrinti reikalingus protokolo metodus.
+    level: 5
+    lft: 232
+    rght: 233
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 47.t3.41
+    name: LRKS-sec2-7S-47-47.t3-47.t3.41
+    order: 21
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-7S-47-47.t3
+    title: Kenkimo įrangos aptikimo priemonės
+    description: Kibernetinio saugumo subjekto serveriuose ir kompiuterinėse darbo
+      vietose turi būti naudojamos (jei įmanoma, centralizuotai) valdomos ir atnaujinamos
+      kenkimo programinės įrangos aptikimo, stebėjimo realiu laiku priemonės.
+    level: 5
+    lft: 234
+    rght: 235
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 47.t3.42
+    name: LRKS-sec2-7S-47-47.t3-47.t3.42
+    order: 22
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-7S-47-47.t3
+    title: Legali įranga
+    description: Naudojama tik legali ir leistina (pagal kibernetinio saugumo subjekto
+      patvirtintą sąrašą) programinė įranga.
+    level: 5
+    lft: 236
+    rght: 237
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 47.t3.43
+    name: LRKS-sec2-7S-47-47.t3-47.t3.43
+    order: 23
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-7S-47-47.t3
+    title: Diskų vietos stebėjimas
+    description: Nuolatos turi būti stebimas tinklų ir informacinių sistemų įrangos
+      laisvos atminties ar vietos diske kiekis, stebima apkrova, resursų naudojimas.
+      Pasiekus nustatytas ribines reikšmes, apie tai turi būti informuojami atsakingi
+      asmenys.
+    level: 5
+    lft: 238
+    rght: 239
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 8S
+    name: LRKS-sec2-8S
+    order: 8
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2
+    title: 8 skirsnis
+    description: Kibernetinio saugumo reikalavimų veiksmingumo tvirtinimas
+    level: 2
+    lft: 243
+    rght: 252
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '48'
+    name: LRKS-sec2-8S-48
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-8S
+    title: Kibernetinio saugumo reikalavimų veiksmingumo vertinimo tvarka
+    description: 'Kibernetinio saugumo subjekto vadovas arba jo įgaliotas asmuo turi
+      nustatyti kibernetinio saugumo reikalavimų veiksmingumo vertinimo tvarką, apimančią:
+
+      48.1. reikalavimą reguliariai, ne rečiau kaip kartą per metus, įvertinti kibernetinio
+      saugumo subjekto atitiktį Kibernetinio saugumo įstatymui, šio Aprašo ir kibernetinio
+      saugumo subjekto patvirtintiems kibernetinio saugumo politikos dokumentuose
+      nustatytiems reikalavimams (toliau – Atitikties vertinimas).
+
+      48.2.  kibernetinio saugumo subjektui atlikus Atitikties vertinimą, rengiami
+      ir kibernetinio saugumo subjekto vadovo ar jo įgalioto asmens tvirtinami:
+
+      48.2.1. atitikties vertinimo ataskaita;
+
+      48.2.2. identifikuotų neatitikčių (jei nustatyta) šalinimo planas, kuriame paskirti
+      atsakingi vykdytojai, reikalingi ištekliai ir nustatyti įgyvendinimo terminai.
+
+      48.3.    reikalavimą reguliariai, ne rečiau kaip kartą per 3 metus, atlikti
+      kibernetinio saugumo auditą, vadovaujantis Kibernetinio saugumo įstatymo 14
+      straipsnio 8 punkto nuostatomis;'
+    level: 3
+    lft: 244
+    rght: 245
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '49'
+    name: LRKS-sec2-8S-49
+    order: 2
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-8S
+    title: Kibernetinio saugumo priemonių veiksmingumo vertinimo reikalavimus
+    description: "Kibernetinio saugumo subjektas, atsižvelgdamas į rizikų vertinimo\
+      \ rezultatus, įvykusius kibernetinio saugumo incidentus ir jų valdymo rezultatus,\
+      \ nustato kibernetinio saugumo taikomų priemonių veiksmingumo vertinimo reikalavimus:\n\
+      49.1.    kokias kibernetinio saugumo reikalavimų valdymo priemones reikia stebėti\
+      \ ir vertinti;\n49.2.    kokius stebėsenos, matavimo, analizės ir vertinimo\
+      \ metodus kibernetinio saugumo subjektas taiko; \n49.3.    kokiu periodiškumu\
+      \ turi būti atliekama nustatytų metodų stebėsena ir matavimai; \n49.4.    už\
+      \ veiksmingumo vertinimo stebėjimą ir matavimą atsakingus asmenis; \n49.5. \
+      \   veiksmingumo vertinimo rezultatų analizės periodiškumą;\n49.6.    taikomų\
+      \ kibernetinių saugumo priemonių gerinimą, atsižvelgiant į vertinimo rezultatus."
+    level: 3
+    lft: 246
+    rght: 247
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '50'
+    name: LRKS-sec2-8S-50
+    order: 3
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-8S
+    title: NKSC gali pareikalauti ataskaitų
+    description: NKSC, atlikdamas kibernetinio saugumo subjekto patikrinimą, turi
+      teisę pareikalauti kibernetinio saugumo subjekto pateikti atliktų kibernetinio
+      saugumo audito, atitikties vertinimo ataskaitos, atitikties vertinimo metu nustatytų
+      neatitikčių šalinimo plano, rizikų vertinimo ataskaitos ir rizikų valdymo plano
+      kopijas. Kibernetinio saugumo subjektas šiuos dokumentus turi pateikti į KSIS
+      ne vėliau kaip per 5 darbo dienas nuo NKSC prašymo gavimo dienos.
+    level: 3
+    lft: 248
+    rght: 249
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '51'
+    name: LRKS-sec2-8S-51
+    order: 4
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-8S
+    title: Atitikimo vertinimo siuntimas NKSC
+    description: Esminis kibernetinio saugumo subjektas ne rečiau kaip kartą per metus
+      teikia atitikties kibernetinio saugumo reikalavimams vertinimą, užpildydamas
+      NKSC klausimyną KSIS.
+    level: 3
+    lft: 250
+    rght: 251
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 9S
+    name: LRKS-sec2-9S
+    order: 9
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2
+    title: 9 skirsnis
+    description: Kibernetinės higienos praktika ir kibernetinio saugumo mokymai
+    level: 2
+    lft: 253
+    rght: 260
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '52'
+    name: LRKS-sec2-9S-52
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-9S
+    title: Kibernetinės higienos mokymų organizavimo ir vykdymo tvarka
+    description: Kibernetinio saugumo subjekto vadovas arba jo įgaliotas asmuo turi
+      nustatyti kibernetinės higienos praktikos organizavimo ir kibernetinio saugumo
+      mokymų organizavimo ir vykdymo tvarką. Kibernetinio saugumo vadovas turi užtikrinti,
+      kad ne rečiau kaip kartą per metus visi kibernetinio saugumo subjekto darbuotojai
+      išklausytų kibernetinės higienos praktikos mokymus.
+    level: 3
+    lft: 254
+    rght: 255
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '53'
+    name: LRKS-sec2-9S-53
+    order: 2
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-9S
+    title: Kibernetinio saugumo aktualijos
+    description: Kibernetinio saugumo subjektas turi užtikrinti darbuotojų informavimą
+      apie kibernetinio saugumo aktualijas (mokymo ir informavimo būdai pasirenkami
+      atsižvelgiant į tinklų ir informacinės sistemos specifiką).
+    level: 3
+    lft: 256
+    rght: 257
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '54'
+    name: LRKS-sec2-9S-54
+    order: 3
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-9S
+    title: Mokymų ataskaitos
+    description: Per tris mėnesius po kibernetinio saugumo klausimais organizuotų
+      mokymų turi būti parengta mokymų ataskaita, kurioje turi būti nurodyta mokymų
+      tema, dalyvių skaičius. Mokymus nurodytomis temomis kibernetinio saugumo subjektas
+      turi teisę įsigyti iš trečiųjų šalių arba organizuoti pats. Kibernetinio saugumo
+      subjektas parengtą mokymų ataskaitą turi saugoti ne mažiau kaip trejus metus
+      nuo ataskaitos patvirtinimo datos.
+    level: 3
+    lft: 258
+    rght: 259
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 10S
+    name: LRKS-sec2-10S
+    order: 10
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2
+    title: 10 skirsnis
+    description: Kriptografijos ir šifravimo naudojimo pilitika ir procedūros
+    level: 2
+    lft: 261
+    rght: 296
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '55'
+    name: LRKS-sec2-10S-55
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-10S
+    title: Kriptografijos ir šifravimo naudojimo tvarka
+    description: 'Kibernetinio saugumo subjekto vadovas arba jo įgaliotas asmuo turi
+      nustatyti kriptografijos ir šifravimo naudojimo tvarką, apimančią:
+
+      55.1.    kibernetinio saugumo subjekto kriptografijos ir šifravimo priemonių
+      naudojimo nuostatas, atsižvelgiant į kibernetinio saugumo subjekto nustatytus
+      informacijos klasifikavimo ir tvarkymo reikalavimus;
+
+      55.2.    raktų valdymą (generavimas, sunaikinimas, archyvavimas ir kt.).'
+    level: 3
+    lft: 262
+    rght: 263
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '56'
+    name: LRKS-sec2-10S-56
+    order: 2
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-10S
+    title: Raktų praradimo informavimas
+    description: Praradus kriptografinį raktą turi būti informuojamas atsakingas asmuo.
+    level: 3
+    lft: 264
+    rght: 265
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '57'
+    name: LRKS-sec2-10S-57
+    order: 3
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-10S
+    title: Techniniai reikalavimai
+    description: Kibernetinio saugumo subjektams taikomi techniniai reikalavimai nurodyti
+      4 lentelėje.
+    level: 3
+    lft: 266
+    rght: 295
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 57.t4
+    name: LRKS-sec2-10S-57-57.t4
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-10S-57
+    title: 4 lentelė
+    description: ''
+    level: 4
+    lft: 267
+    rght: 294
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 57.t4.44
+    name: LRKS-sec2-10S-57-57.t4-57.t4.44
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-10S-57-57.t4
+    title: VPN
+    description: Viešaisiais elektroninių ryšių tinklais perduodamos kibernetinio
+      saugumo subjektui jautrios informacijos konfidencialumas turi būti užtikrintas
+      naudojant šifravimą ar virtualųjį privatų tinklą (angl. Virtual private network,
+      VPN).
+    level: 5
+    lft: 268
+    rght: 269
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 57.t4.45
+    name: LRKS-sec2-10S-57-57.t4-57.t4.45
+    order: 2
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-10S-57-57.t4
+    title: Belaidžio ryšio šifravimas
+    description: Belaidis ryšys turi būti šifruojamas pagal gerąją saugumo praktiką
+      rekomenduojamu šifravimo ilgio raktu. Naudoti visuotinai saugiais pripažįstamus
+      raktus ir protokolų versijas. Belaidės prieigos stotelėje turi būti pakeisti
+      standartiniai gamintojo raktai.
+    level: 5
+    lft: 270
+    rght: 271
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 57.t4.46
+    name: LRKS-sec2-10S-57-57.t4-57.t4.46
+    order: 3
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-10S-57-57.t4
+    title: Duomenų perdavimo šifravimas
+    description: Duomenys, perduodami tarp mobiliojo įrenginio ir tinklų ir informacinės
+      sistemos, turi būti šifruojami taikant virtualaus privataus tinklo (VPN) technologiją
+      su TLS / SSL sertifikatu arba naudojama privataus prieigos taško (angl. Access
+      Point Name, APN) per mobiliojo ryšio operatorių technologija, taikant perduodamų
+      duomenų šifravimą sraute su TLS / SSL sertifikatu, kai VPN technologija nėra
+      palaikoma mobiliųjų įrenginių.
+    level: 5
+    lft: 272
+    rght: 273
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 57.t4.47
+    name: LRKS-sec2-10S-57-57.t4-57.t4.47
+    order: 4
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-10S-57-57.t4
+    title: Laikmenų šifravimas
+    description: Mobiliųjų įrenginių laikmenose ir išorinėse kompiuterinėse laikmenose
+      laikomi tinklų ir informacinių sistemų duomenys turi būti šifruojami.
+    level: 5
+    lft: 274
+    rght: 275
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 57.t4.48
+    name: LRKS-sec2-10S-57-57.t4-57.t4.48
+    order: 5
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-10S-57-57.t4
+    title: Kriptografijos reikalavimai
+    description: Turi būti įgyvendinti svetainės kriptografijos reikalavimai
+    level: 5
+    lft: 276
+    rght: 289
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 57.t4.48.1
+    name: LRKS-sec2-10S-57-57.t4-57.t4.48-57.t4.48.1
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-10S-57-57.t4-57.t4.48
+    title: Raktų ilgis
+    description: turi būti naudojami oficialiai pripažinti saugus ilgio raktai;
+    level: 6
+    lft: 277
+    rght: 278
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 57.t4.48.2
+    name: LRKS-sec2-10S-57-57.t4-57.t4.48-57.t4.48.2
+    order: 2
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-10S-57-57.t4-57.t4.48
+    title: Administravimo ryšio šifravimas
+    description: atliekant svetainės administravimo darbus, ryšys turi būti šifruojamas;
+    level: 6
+    lft: 279
+    rght: 280
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 57.t4.48.3
+    name: LRKS-sec2-10S-57-57.t4-57.t4.48-57.t4.48.3
+    order: 3
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-10S-57-57.t4-57.t4.48
+    title: Sertifikatų išdavimo tarnybos
+    description: šifruojant naudojami skaitmeniniai sertifikatai privalo būti išduoti
+      patikimų sertifikavimo tarnybų;
+    level: 6
+    lft: 281
+    rght: 282
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 57.t4.48.4
+    name: LRKS-sec2-10S-57-57.t4-57.t4.48-57.t4.48.4
+    order: 4
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-10S-57-57.t4-57.t4.48
+    title: TLS versijos
+    description: turi būti naudojamas TLS standartas (1.3 versija arba naujesnė);
+    level: 6
+    lft: 283
+    rght: 284
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 57.t4.48.5
+    name: LRKS-sec2-10S-57-57.t4-57.t4.48-57.t4.48.5
+    order: 5
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-10S-57-57.t4-57.t4.48
+    title: Kriptografinės funkcijos
+    description: svetainės kriptografinės funkcijos turi būti įdiegtos serverio, kuriame
+      yra svetainė, dalyje arba kriptografiniame saugumo modulyje (angl. Hardware
+      security module);
+    level: 6
+    lft: 285
+    rght: 286
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 57.t4.48.6
+    name: LRKS-sec2-10S-57-57.t4-57.t4.48-57.t4.48.6
+    order: 6
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-10S-57-57.t4-57.t4.48
+    title: Kriptografinių modulių trikimas
+    description: visi kriptografiniai moduliai turi gebėti saugiai sutrikti (angl.
+      fail securely).
+    level: 6
+    lft: 287
+    rght: 288
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 57.t4.49
+    name: LRKS-sec2-10S-57-57.t4-57.t4.49
+    order: 6
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-10S-57-57.t4
+    title: Atsarginių kopijų šifravimas
+    description: Duomenys atsarginėse kopijose turi būti užšifruoti (šifravimo raktai
+      turi būti saugomi atskirai nuo kopijų) arba turi būti imtasi kitų priemonių,
+      neleidžiančių panaudoti kopijų informacijai neteisėtai atkurti.
+    level: 5
+    lft: 290
+    rght: 291
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 57.t4.50
+    name: LRKS-sec2-10S-57-57.t4-57.t4.50
+    order: 7
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-10S-57-57.t4
+    title: Audito įrašai
+    description: Turi būti saugomi ir stebimi audito įrašai, susiję su kriptografinių
+      raktų valdymo veikla (generavimas, sunaikinimas, archyvavimas, naudotojų veiksmai).
+    level: 5
+    lft: 292
+    rght: 293
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 11S
+    name: LRKS-sec2-11S
+    order: 11
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2
+    title: 11 skirsnis
+    description: Žmogiškųjų išteklių saugumas, fizinės prieigos pilitika ir turto
+      valdymas
+    level: 2
+    lft: 297
+    rght: 344
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '58'
+    name: LRKS-sec2-11S-58
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-11S
+    title: Žmogiškųjų išteklių saugumo reikalavimai
+    description: "Kibernetinio saugumo subjekto vadovas arba jo įgaliotas asmuo turi\
+      \ nustatyti žmogiškųjų išteklių saugumo reikalavimus, kurie apimtų: \n58.1.\
+      \    reikalavimą, kad prieiga prie kibernetinio saugumo subjekto tinklų ir informacinės\
+      \ sistemos kibernetinio saugumo subjekto darbuotojams ir (arba) paslaugų teikėjams\
+      \ būtų suteikiama tik susipažinus su kibernetinio saugumo politikos dokumentais\
+      \ ir sutikus jų laikytis;\n58.2.    kibernetinio saugumo subjekto darbuotojų\
+      \ ir (arba) paslaugų teikėjų konfidencialumo arba informacijos neatskleidimo\
+      \ reikalavimus."
+    level: 3
+    lft: 298
+    rght: 299
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '59'
+    name: LRKS-sec2-11S-59
+    order: 2
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-11S
+    title: Tinklų ir sistemų fizinės priegos reikalavimai
+    description: "Kibernetinio saugumo subjekto vadovas arba jo įgaliotas asmuo turi\
+      \ patvirtinti tinklų ir informacinių sistemų fizinės prieigos reikalavimus,\
+      \ apimančius: \n59.1.    patalpų, kurios turi būti apsaugotos (patalpos, kuriose\
+      \ laikoma kibernetinio saugumo subjekto tinklų ir informacinių sistemų įranga,\
+      \ serveriai, naudotojų ir administratorių darbo vietos), sąrašą; \n59.2.   \
+      \ saugomoms patalpoms taikomos fizinės aplinkos apsaugos ir prieigos kontrolės\
+      \ priemones; \n59.3.    reikalavimą, kad į kibernetinio saugumo subjekto saugomas\
+      \ patalpas gali patekti tik įgalioti asmenys; \n59.4.    už fizinės apsaugos\
+      \ priemonių įgyvendinimą atsakingų asmenų paskyrimą."
+    level: 3
+    lft: 300
+    rght: 301
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '60'
+    name: LRKS-sec2-11S-60
+    order: 3
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-11S
+    title: Techniniai reikalavimai
+    description: Kibernetinio saugumo subjektams taikomi techniniai reikalavimai nurodyti
+      5 lentelėje
+    level: 3
+    lft: 302
+    rght: 309
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 60.t5
+    name: LRKS-sec2-11S-60-60.t5
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-11S-60
+    title: 5 lentelė
+    description: ''
+    level: 4
+    lft: 303
+    rght: 308
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 60.t5.51
+    name: LRKS-sec2-11S-60-60.t5-60.t5.51
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-11S-60-60.t5
+    title: Patalpų apsauga
+    description: Tinklų ir informacinės sistemos serverių patalpos ir patalpos, kuriose
+      saugomos atsarginės duomenų kopijos, turi būti apsaugotos nuo neteisėto asmenų
+      patekimo į jas, taikant fizines ar elektronines apsaugos priemones.
+    level: 5
+    lft: 304
+    rght: 305
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 60.t5.52
+    name: LRKS-sec2-11S-60-60.t5-60.t5.52
+    order: 2
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-11S-60-60.t5
+    title: Atsarginių kopijų patalpų apsauga
+    description: Kibernetinio saugumo subjekto nustatyta tvarka turi būti kontroliuojamas
+      patekimas į tinklų ir informacinės sistemos serverių patalpas ir patalpas, kuriose
+      saugomos atsarginės duomenų kopijos.
+    level: 5
+    lft: 306
+    rght: 307
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '61'
+    name: LRKS-sec2-11S-61
+    order: 4
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-11S
+    title: Turto valdymo tvarka
+    description: "Kibernetinio saugumo subjekto vadovas arba jo įgaliotas asmuo turi\
+      \ nustatyti kibernetinio saugumo subjekto turto valdymo tvarką, apimančią: \n\
+      61.1.    reikalavimą parengti ir nuolat atnaujinti tinklų ir informacinių sistemų\
+      \ turto (kibernetinio saugumo subjekto valdoma techninė ir programinė įranga,\
+      \ duomenys), kuriuo grindžiamos kibernetinio saugumo subjekto veiklos funkcijos,\
+      \ sąrašą (toliau – turto sąrašas);\n61.2.    turto klasifikavimo reikalavimus\
+      \ pagal jų svarbą, konfidencialumo, vientisumo ir prieinamumo atžvilgiu; \n\
+      61.3.    turto perkėlimo už kibernetinio saugumo subjekto ribų reikalavimus;\n\
+      61.4.    nešiojamųjų, keičiamųjų duomenų laikmenų naudojimo reikalavimus; \n\
+      61.5.    mobiliųjų įrenginių, kurie gali veikti savarankiškai ir turėti ryšį\
+      \ su tinklu ar internetu keičiantis jų buvimo vietai (pavyzdžiui, nešiojamasis\
+      \ kompiuteris, delninukas, išmanusis telefonas) ir naudojamų prisijungti prie\
+      \ kibernetinio saugumo subjektų tinklų ir informacinių sistemų, saugaus naudojimo\
+      \ ir kontrolės reikalavimus."
+    level: 3
+    lft: 310
+    rght: 311
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '62'
+    name: LRKS-sec2-11S-62
+    order: 5
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-11S
+    title: Kvalifikuoti įrangos specialistai
+    description: Tinklų ir informacinės sistemos įrangos priežiūrą ir gedimų šalinimą
+      turi atlikti kvalifikuoti specialistai.
+    level: 3
+    lft: 312
+    rght: 313
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '63'
+    name: LRKS-sec2-11S-63
+    order: 6
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-11S
+    title: Gedimų registracija
+    description: Tinklų ir informacinių sistemų techninės įrangos gedimai turi būti
+      registruojami.
+    level: 3
+    lft: 314
+    rght: 315
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '64'
+    name: LRKS-sec2-11S-64
+    order: 7
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-11S
+    title: Techniniai reikalavimai
+    description: Kibernetinio saugumo subjektams taikomi techniniai reikalavimai nurodyti
+      6 lentelėje.
+    level: 3
+    lft: 316
+    rght: 343
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 64.t6
+    name: LRKS-sec2-11S-64-64.t6
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-11S-64
+    title: 6 lentelė
+    description: ''
+    level: 4
+    lft: 317
+    rght: 342
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 64.t6.53
+    name: LRKS-sec2-11S-64-64.t6-64.t6.53
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-11S-64-64.t6
+    title: Įrangos naudojimo kontrolė
+    description: Naudojamos techninės priemonės, kurios apribotų neleistinų (turto
+      sąraše nesančių) įrenginių prijungimą prie kibernetinio saugumo subjekto tinklų
+      ir informacinių sistemų, apribotų neleistinos techninės įrangos naudojimą ir
+      informuotų kibernetinio saugumo subjekto įgaliotą asmenį.
+    level: 5
+    lft: 318
+    rght: 319
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 64.t6.54
+    name: LRKS-sec2-11S-64-64.t6-64.t6.54
+    order: 2
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-11S-64-64.t6
+    title: Mobiliųjų įrenginių valdymas
+    description: Kibernetinio saugumo subjektas turi centralizuotai valdyti mobiliuosius
+      įrenginius, kurie turi prieigą prie tinklų ir informacinių sistemų, ir juose
+      įdiegtą programinę įrangą.
+    level: 5
+    lft: 320
+    rght: 321
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 64.t6.55
+    name: LRKS-sec2-11S-64-64.t6-64.t6.55
+    order: 3
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-11S-64-64.t6
+    title: Mobiliųjų įrenginių grėsmės
+    description: Mobilieji įrenginiai, kuriais naršoma internete, turi būti apsaugoti
+      nuo judriųjų programų (angl. mobile code) keliamų grėsmių.
+    level: 5
+    lft: 322
+    rght: 323
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 64.t6.56
+    name: LRKS-sec2-11S-64-64.t6-64.t6.56
+    order: 4
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-11S-64-64.t6
+    title: Mobiliųjų įrenginių duomenų valdymas
+    description: Mobiliuosiuose įrenginiuose privalo būti įdiegtos priemonės, leisiančios
+      nuotoliniu būdu neatkuriamai ištrinti mobiliuosiuose įrenginiuose esančius duomenis.
+    level: 5
+    lft: 324
+    rght: 325
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 64.t6.57
+    name: LRKS-sec2-11S-64-64.t6-64.t6.57
+    order: 5
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-11S-64-64.t6
+    title: Įrangos ir patalpų reikalavimai
+    description: Reikalavimai tinklų ir informacinės sistemos techninei ir programinei
+      įrangai ir patalpoms
+    level: 5
+    lft: 326
+    rght: 341
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 64.t6.57.1
+    name: LRKS-sec2-11S-64-64.t6-64.t6.57-64.t6.57.1
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-11S-64-64.t6-64.t6.57
+    title: Svarbios įrangos matinimo šaltiniai
+    description: tinklų ir informacinių sistemų kompiuterinė įranga, kurią kibernetinio
+      saugumo subjektas įvertino kaip svarbią, turi turėti įtampos filtrą ir nepertraukiamo
+      maitinimo šaltinį, užtikrinantį techninės įrangos veikimą;
+    level: 6
+    lft: 327
+    rght: 328
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 64.t6.57.2
+    name: LRKS-sec2-11S-64-64.t6-64.t6.57-64.t6.57.2
+    order: 2
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-11S-64-64.t6-64.t6.57
+    title: Oro kondicionavimo įranga
+    description: jei tinklų ir informacinių sistemų serverių patalpose esančios įrangos
+      bendras galingumas yra daugiau nei 10 kilovatų, turi būti įrengta oro kondicionavimo
+      įranga;
+    level: 6
+    lft: 329
+    rght: 330
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 64.t6.57.3
+    name: LRKS-sec2-11S-64-64.t6-64.t6.57-64.t6.57.3
+    order: 3
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-11S-64-64.t6-64.t6.57
+    title: Oro kondicionavimo ir drėgmės kontrolė
+    description: serverių patalpose turi būti oro kondicionavimo ir drėgmės kontrolės
+      įranga;
+    level: 6
+    lft: 331
+    rght: 332
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 64.t6.57.4
+    name: LRKS-sec2-11S-64-64.t6-64.t6.57-64.t6.57.4
+    order: 4
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-11S-64-64.t6-64.t6.57
+    title: Gamintojo rekomendacijos
+    description: tinklų ir informacinės sistemos techninė ir programinė įranga turi
+      būti prižiūrima laikantis gamintojo rekomendacijų;
+    level: 6
+    lft: 333
+    rght: 334
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 64.t6.57.5
+    name: LRKS-sec2-11S-64-64.t6-64.t6.57-64.t6.57.5
+    order: 5
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-11S-64-64.t6-64.t6.57
+    title: Gaisro ir įsilaužimo jutikliai
+    description: tinklų ir informacinės sistemos serverių patalpose turi būti įrengti
+      gaisro ir įsilaužimo jutikliai, prijungti prie pastato signalizacijos ir (arba)
+      apsaugos tarnybos stebėjimo pulto;
+    level: 6
+    lft: 335
+    rght: 336
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 64.t6.57.6
+    name: LRKS-sec2-11S-64-64.t6-64.t6.57-64.t6.57.6
+    order: 6
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-11S-64-64.t6-64.t6.57
+    title: Gaisro ir įsilaužimo jutikliai visose patalpose
+    description: visose patalpose, kuriose yra kibernetinio saugumo subjekto techninė
+      įranga, turi būti įrengti gaisro jutikliai ir (ar) kitos fizinės apsaugos priemonės;
+    level: 6
+    lft: 337
+    rght: 338
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 64.t6.57.7
+    name: LRKS-sec2-11S-64-64.t6-64.t6.57-64.t6.57.7
+    order: 7
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-11S-64-64.t6-64.t6.57
+    title: Kritinių elementų dublikavimas
+    description: kritiniai elementai (oro kondicionavimo įranga, vėdinimas ir drėgmės
+      kontrolė, el. energijos tiekimas) turi būti dubliuojami, siekiant užtikrinti
+      aukštą patalpoms eksploatuoti būtinų įrenginių patikimumą.
+    level: 6
+    lft: 339
+    rght: 340
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 12S
+    name: LRKS-sec2-12S
+    order: 12
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2
+    title: 12 skirsnis
+    description: Prieigos valdymas ir kelių veiksnių tapatumo nustatymo priemonės
+    level: 2
+    lft: 345
+    rght: 422
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '65'
+    name: LRKS-sec2-12S-65
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-12S
+    title: Prieigos valdymo tvarka
+    description: "Kibernetinio saugumo subjekto vadovas arba jo įgaliotas asmuo turi\
+      \ nustatyti prieigos valdymo tvarką, apimančią: \n65.1.    kibernetinio saugumo\
+      \ subjekto naudotojų, administratorių, paslaugų teikėjų grupių sudarymą, teisių\
+      \ ir prieigos prie kibernetinio saugumo subjekto tinklų ir informacinių sistemų\
+      \ suteikimą ir valdymą; \n65.2.    administratoriaus (administratorių) prieigos\
+      \ prie tinklų ir informacinės sistemos lygius ir juose taikomus kibernetinio\
+      \ saugumo reikalavimus (duomenų skaitymas, kūrimas, atnaujinimas, naikinimas,\
+      \ tinklų ir informacinės sistemos naudotojų informacijos, prieigos teisių redagavimas\
+      \ ir panašiai); \n65.3.    tinklų ir informacinių sistemų naudotojų registravimo\
+      \ ir išregistravimo reikalavimus ir už šių veiksmų atlikimą atsakingo asmens\
+      \ paskyrimą; \n65.4.    priemones tinklų ir informacinių sistemų naudotojų tapatybei\
+      \ nustatyti; \n65.5.    tinklų ir informacinės sistemos naudotojų ir administratorių\
+      \ slaptažodžių sudarymo, galiojimo trukmės ir keitimo reikalavimus: \n65.5.1.\
+      \   reikalavimą, kad slaptažodžiams sudaryti neturi būti naudojama asmeninio\
+      \ pobūdžio informacija (pavyzdžiui, gimimo data, šeimos narių vardai ir panašiai);\
+      \ \n65.5.2.   reikalavimą, kad slaptažodis negali būti sudarytas iš pasikartojančių\
+      \ arba nuoseklių simbolių (pvz., „aaaaaaaaaaaa“ arba „0123456789“) ar įprastos\
+      \ klaviatūros sekos (pvz., „Qwerty“);\n65.5.3.   draudimą techninėje ir programinėje\
+      \ įrangoje naudoti gamintojo nustatytus slaptažodžius, jie turi būti pakeisti\
+      \ vadovaujantis šiame skyriuje nustatytais reikalavimais;\n65.6.    draudimą\
+      \ slaptažodžius atskleisti kitiems asmenims;\n65.7.    sąlygas ir atvejus, kada\
+      \ panaikinama tinklų ir informacinės sistemos naudotojų ir administratorių teisė\
+      \ dirbti su konkrečia informacija; \n65.8.    leistinus nuotolinio naudotojų\
+      \ ir administratorių prisijungimo prie tinklų ir informacinės sistemos būdus;\n\
+      65.9.    kelių veiksnių tapatumo priemonių naudojimo būdus."
+    level: 3
+    lft: 346
+    rght: 347
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '66'
+    name: LRKS-sec2-12S-66
+    order: 2
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-12S
+    title: Administratorių sąrašas
+    description: Kibernetinio saugumo subjektas turi patvirtinti asmenų, kuriems suteiktos
+      administratoriaus teisės prisijungti prie tinklų ir informacinių sistemų, sąrašą,
+      kuris periodiškai turi būti peržiūrimas už kibernetinį saugumą atsakingo asmens.
+      Sąrašas turi būti peržiūrėtas, kai administratorius nušalinamas arba pasibaigia
+      jo darbo (tarnybos) santykiai.
+    level: 3
+    lft: 348
+    rght: 349
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '67'
+    name: LRKS-sec2-12S-67
+    order: 3
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-12S
+    title: Slaptažodžių šifravimas
+    description: Slaptažodžiai negali būti saugomi ar perduodami atviru tekstu. Tik
+      laikinas slaptažodis gali būti perduodamas atviru tekstu, tačiau atskirai nuo
+      prisijungimo vardo, jeigu naudotojas neturi galimybių iššifruoti gauto užšifruoto
+      slaptažodžio ar nėra techninių galimybių naudotojui perduoti slaptažodį šifruotu
+      kanalu ar saugiu elektroninių ryšių tinklu.
+    level: 3
+    lft: 350
+    rght: 351
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '68'
+    name: LRKS-sec2-12S-68
+    order: 4
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-12S
+    title: MFA
+    description: Kibernetinio saugumo subjekto vadovas arba jo įgaliotas asmuo turi
+      patvirtinti kelių veiksnių tapatumo nustatymo ar nuolatinio tapatumo nustatymo
+      sprendimų, saugių balso, vaizdo ir teksto ryšių bei saugių avarinių ryšių sistemų
+      subjekto viduje naudojimo nuostatas.
+    level: 3
+    lft: 352
+    rght: 353
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '69'
+    name: LRKS-sec2-12S-69
+    order: 5
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-12S
+    title: Techniniai reikalavimai
+    description: Kibernetinio saugumo subjektams taikomi techniniai reikalavimai nurodyti
+      7 lentelėje.
+    level: 3
+    lft: 354
+    rght: 421
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 69.t7
+    name: LRKS-sec2-12S-69-69.t7
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-12S-69
+    title: 7 lentelė
+    description: ''
+    level: 4
+    lft: 355
+    rght: 420
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 69.t7.58
+    name: LRKS-sec2-12S-69-69.t7-69.t7.58
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-12S-69-69.t7
+    title: Atskira administrtoriaus paskyra
+    description: Administratoriaus funkcijos turi būti atliekamos naudojant atskirą
+      tam skirtą paskyrą, kuri negali būti naudojama kasdienėms naudotojo funkcijoms
+      atlikti.
+    level: 5
+    lft: 356
+    rght: 357
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 69.t7.59
+    name: LRKS-sec2-12S-69-69.t7-69.t7.59
+    order: 2
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-12S-69-69.t7
+    title: Administratoriaus teisės
+    description: Naudotojams negali būti suteikiamos administratoriaus teisės.
+    level: 5
+    lft: 358
+    rght: 359
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 69.t7.60
+    name: LRKS-sec2-12S-69-69.t7-69.t7.60
+    order: 3
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-12S-69-69.t7
+    title: Unikalūs naudotojai
+    description: Kiekvienas naudotojas turi būti unikaliai atpažįstamas.
+    level: 5
+    lft: 360
+    rght: 361
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 69.t7.61
+    name: LRKS-sec2-12S-69-69.t7-69.t7.61
+    order: 4
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-12S-69-69.t7
+    title: Kelių veiksnių tapatumo nustatymas
+    description: Naudotojas ir administratorius turi patvirtinti savo tapatybę slaptažodžiu
+      ir papildoma tapatumo nustatymo priemone (kelių veiksnių tapatumo nustatymo
+      priemonės).
+    level: 5
+    lft: 362
+    rght: 363
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 69.t7.62
+    name: LRKS-sec2-12S-69-69.t7-69.t7.62
+    order: 5
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-12S-69-69.t7
+    title: Naudotojo galiojimas 3 mėn.
+    description: Naudotojo teisė dirbti su konkrečia tinklų ir informacine sistema
+      turi būti sustabdoma, kai naudotojas nesinaudoja tinklų ir informacine sistema
+      ilgiau kaip 3 mėnesius.
+    level: 5
+    lft: 364
+    rght: 365
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 69.t7.63
+    name: LRKS-sec2-12S-69-69.t7-69.t7.63
+    order: 6
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-12S-69-69.t7
+    title: Administratoriaus galiojimas 2 mėn.
+    description: Administratoriaus teisė dirbti su tinklų ir informacine sistema turi
+      būti sustabdoma, kai administratorius nesinaudoja tinklų ir informacine sistema
+      ilgiau kaip 2 mėnesius.
+    level: 5
+    lft: 366
+    rght: 367
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 69.t7.64
+    name: LRKS-sec2-12S-69-69.t7-69.t7.64
+    order: 7
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-12S-69-69.t7
+    title: Vartotojo nušalinimas
+    description: Kai naudotojas ar administratorius nušalinamas nuo darbo (pareigų),
+      neatitinka kituose teisės aktuose nustatytų naudotojo ar administratoriaus kvalifikacinių
+      reikalavimų, taip pat pasibaigia jo darbo (tarnybos) santykiai, jis praranda
+      patikimumą, jo teisė naudotis tinklų ir informacine sistema turi būti panaikinta
+      nedelsiant, bet ne vėliau kaip per kibernetinio saugumo subjekto nustatytą terminą.
+    level: 5
+    lft: 368
+    rght: 369
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 69.t7.65
+    name: LRKS-sec2-12S-69-69.t7-69.t7.65
+    order: 8
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-12S-69-69.t7
+    title: Paskyrų blokavimas
+    description: Nereikalingos ar nenaudojamos tinklų ir informacinių sistemų paskyros
+      turi būti blokuojamos nedelsiant, bet ne vėliau kaip per kibernetinio saugumo
+      subjekto nustatytą terminą ir ištrinamos praėjus žurnalinių įrašų saugojimo
+      terminui (ne trumpiau kaip 90 kalendorinių dienų).
+    level: 5
+    lft: 370
+    rght: 371
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 69.t7.66
+    name: LRKS-sec2-12S-69-69.t7-69.t7.66
+    order: 9
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-12S-69-69.t7
+    title: Darbo vietos apsauga
+    description: Baigus darbą arba pasitraukiant iš darbo vietos, turi būti atsijungiama
+      nuo tinklų ir informacinių sistemų, įjungiama ekrano užsklanda su slaptažodžiu.
+    level: 5
+    lft: 372
+    rght: 373
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 69.t7.67
+    name: LRKS-sec2-12S-69-69.t7-69.t7.67
+    order: 10
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-12S-69-69.t7
+    title: Neaktyvumo režimas
+    description: Tinkluose ir informacinėse sistemose neatliekant jokių veiksmų, darbo
+      stotis turi užsirakinti (ne ilgiau nei po 15 minučių), kad toliau naudotis tinklų
+      ir informacine sistema būtų galima tik pakartotinai patvirtinus savo tapatybę.
+    level: 5
+    lft: 374
+    rght: 375
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 69.t7.68
+    name: LRKS-sec2-12S-69-69.t7-69.t7.68
+    order: 11
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-12S-69-69.t7
+    title: Slaptažodžių tvarkyklės
+    description: Tinklų ir informacinės sistemos dalys, tarp jų ir svetainės ir naršyklės,
+      patvirtinančios naudotojo tapatumą, turi drausti išsaugoti slaptažodžius, išskyrus
+      specializuotą slaptažodžių tvarkymo programinę įrangą.
+    level: 5
+    lft: 376
+    rght: 377
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 69.t7.69
+    name: LRKS-sec2-12S-69-69.t7-69.t7.69
+    order: 12
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-12S-69-69.t7
+    title: Slaptažodžių sudėtingumas
+    description: Slaptažodis turi būti sudarytas iš didžiųjų ir mažųjų raidžių, skaičių
+      ir specialiųjų simbolių.
+    level: 5
+    lft: 378
+    rght: 379
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 69.t7.70
+    name: LRKS-sec2-12S-69-69.t7-69.t7.70
+    order: 13
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-12S-69-69.t7
+    title: Bandymai prisijungti
+    description: Turi būti nustatytas maksimalus leistinas naudotojų mėginimų prisijungti
+      prie tinklų ir informacinių sistemų skaičius – ne daugiau negu 5 kartai iš eilės.
+      Po numatyto bandymų skaičiaus prisijungti prie tinklų ir informacinių sistemų
+      paskyra turi užsiblokuoti. Atblokuoti gali tik įgalioti asmenys.
+    level: 5
+    lft: 380
+    rght: 381
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 69.t7.71
+    name: LRKS-sec2-12S-69-69.t7-69.t7.71
+    order: 14
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-12S-69-69.t7
+    title: Naudotojų slaptažodžių reikalavimai
+    description: Papildomi naudotojo slaptažodžių reikalavimai
+    level: 5
+    lft: 382
+    rght: 393
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 69.t7.71.1
+    name: LRKS-sec2-12S-69-69.t7-69.t7.71-69.t7.71.1
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-12S-69-69.t7-69.t7.71
+    title: Slaptažodžiai keičiami kas 6 mėn
+    description: naudotojo slaptažodis turi būti keičiamas ne rečiau kaip kas 6 mėnesius;
+    level: 6
+    lft: 383
+    rght: 384
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 69.t7.71.2
+    name: LRKS-sec2-12S-69-69.t7-69.t7.71-69.t7.71.2
+    order: 2
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-12S-69-69.t7-69.t7.71
+    title: 10 simbolių
+    description: naudotojo slaptažodį turi sudaryti ne mažiau kaip 10 simbolių;
+    level: 6
+    lft: 385
+    rght: 386
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 69.t7.71.3
+    name: LRKS-sec2-12S-69-69.t7-69.t7.71-69.t7.71.3
+    order: 3
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-12S-69-69.t7-69.t7.71
+    title: Ne paskutiniai 6 slaptažodžiai
+    description: naudotojo keičiamo slaptažodžio neturi būti leidžiama sudaryti iš
+      buvusių 6 paskutinių slaptažodžių;
+    level: 6
+    lft: 387
+    rght: 388
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 69.t7.71.4
+    name: LRKS-sec2-12S-69-69.t7-69.t7.71-69.t7.71.4
+    order: 4
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-12S-69-69.t7-69.t7.71
+    title: Slaptažodžio keitimas pirmą kartą
+    description: pirmąkart jungiantis prie tinklų ir informacinių sistemų, turi būti
+      reikalaujama, kad naudotojas pakeistų slaptažodį;
+    level: 6
+    lft: 389
+    rght: 390
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 69.t7.71.5
+    name: LRKS-sec2-12S-69-69.t7-69.t7.71-69.t7.71.5
+    order: 5
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-12S-69-69.t7-69.t7.71
+    title: Slaptažodžio keitimas pirmą kartą
+    description: naudotojas turi turėti galimybę bet kuriuo metu pasikeisti slaptažodį.
+    level: 6
+    lft: 391
+    rght: 392
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 69.t7.72
+    name: LRKS-sec2-12S-69-69.t7-69.t7.72
+    order: 15
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-12S-69-69.t7
+    title: Administratorių slaptažodžių reikalavimai
+    description: Papildomi administratorių slaptažodžių reikalavimai
+    level: 5
+    lft: 394
+    rght: 401
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 69.t7.72.1
+    name: LRKS-sec2-12S-69-69.t7-69.t7.72-69.t7.72.1
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-12S-69-69.t7-69.t7.72
+    title: Slaptažodžiai keičiami kas 6 mėn
+    description: administratorių slaptažodis turi būti keičiamas ne rečiau kaip kas
+      6 mėnesius;
+    level: 6
+    lft: 395
+    rght: 396
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 69.t7.72.2
+    name: LRKS-sec2-12S-69-69.t7-69.t7.72-69.t7.72.2
+    order: 2
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-12S-69-69.t7-69.t7.72
+    title: 15 simbolių
+    description: administratorių slaptažodį turi sudaryti ne mažiau kaip 15 simbolių;
+    level: 6
+    lft: 397
+    rght: 398
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 69.t7.72.3
+    name: LRKS-sec2-12S-69-69.t7-69.t7.72-69.t7.72.3
+    order: 3
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-12S-69-69.t7-69.t7.72
+    title: Ne paskutiniai 8 slaptažodžiai
+    description: administratoriui keičiant slaptažodį, neturi būti leidžiama naudoti
+      slaptažodžio iš buvusių 8 paskutinių slaptažodžių.
+    level: 6
+    lft: 399
+    rght: 400
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 69.t7.73
+    name: LRKS-sec2-12S-69-69.t7-69.t7.73
+    order: 16
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-12S-69-69.t7
+    title: Administratorių paskyrų kontrolė
+    description: Turi būti vykdoma administratorių paskyrų kontrolė
+    level: 5
+    lft: 402
+    rght: 407
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 69.t7.73.1
+    name: LRKS-sec2-12S-69-69.t7-69.t7.73-69.t7.73.1
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-12S-69-69.t7-69.t7.73
+    title: Paskyrų tikrinimas
+    description: reguliariai, ne rečiau kaip kartą per metus, tikrinama, ar administratoriaus
+      paskyros atitinka šiame skyriuje nustatytus reikalavimus, ir pranešama įgaliotam
+      atsakingam asmeniui apie administratorių paskyras, kurios neatitinka šiame skirsnyje
+      nustatytų reikalavimų;
+    level: 6
+    lft: 403
+    rght: 404
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 69.t7.73.2
+    name: LRKS-sec2-12S-69-69.t7-69.t7.73-69.t7.73.2
+    order: 2
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-12S-69-69.t7-69.t7.73
+    title: Paskyrų kontrolės priemonės
+    description: naudojamos administratorių paskyrų kontrolės priemonės, kurios periodiškai
+      tikrina administratoriaus paskyras. Apie administratoriaus paskyras, kurios
+      neatitinka šiame skirsnyje nustatytų reikalavimų, turi būti pranešama įgaliotam
+      asmeniui.
+    level: 6
+    lft: 405
+    rght: 406
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 69.t7.74
+    name: LRKS-sec2-12S-69-69.t7-69.t7.74
+    order: 17
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-12S-69-69.t7
+    title: Naudotojų paskyrų kontrolė
+    description: Vykdoma naudotojų paskyrų kontrolė
+    level: 5
+    lft: 408
+    rght: 413
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 69.t7.74.1
+    name: LRKS-sec2-12S-69-69.t7-69.t7.74-69.t7.74.1
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-12S-69-69.t7-69.t7.74
+    title: Paskyrų tikrinimas
+    description: reguliariai tikrinama, ar naudotojų paskyros atitinka šiame skirsnyje
+      nustatytus reikalavimus. Apie naudotojų paskyras, kurios neatitinka šiame skirsnyje
+      nustatytų reikalavimų, turi būti pranešama įgaliotam asmeniui;
+    level: 6
+    lft: 409
+    rght: 410
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 69.t7.74.2
+    name: LRKS-sec2-12S-69-69.t7-69.t7.74-69.t7.74.2
+    order: 2
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-12S-69-69.t7-69.t7.74
+    title: Paskyrų kontrolės priemonės
+    description: naudojamos naudotojų paskyrų kontrolės priemonės, kurios periodiškai
+      tikrina naudotojų paskyras. Apie naudotojų paskyras, kurios neatitinka šiame
+      skirsnyje nustatytų reikalavimų, turi būti pranešama įgaliotam asmeniui.
+    level: 6
+    lft: 411
+    rght: 412
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 69.t7.75
+    name: LRKS-sec2-12S-69-69.t7-69.t7.75
+    order: 18
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-12S-69-69.t7
+    title: Lokalios paskyros
+    description: Lokalios naudotojų ir administratorių paskyros turi atitikti reikalavimus,
+      nurodytus šiame skirsnyje.
+    level: 5
+    lft: 414
+    rght: 415
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 69.t7.76
+    name: LRKS-sec2-12S-69-69.t7-69.t7.76
+    order: 19
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-12S-69-69.t7
+    title: Papildomi reikalavimai
+    description: Papildomi atpažinties, tapatumo patvirtinimo ir naudojimosi kontrolės
+      reikalavimai (kibernetinio saugumo subjekto svetainėms, pasiekiamoms iš viešųjų
+      elektroninių ryšių tinklų)
+    level: 5
+    lft: 416
+    rght: 419
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 69.t7.76.1
+    name: LRKS-sec2-12S-69-69.t7-69.t7.76-69.t7.76.1
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec2-12S-69-69.t7-69.t7.76
+    title: Nesaugoti prisijungimo duomenų programiniame kode
+    description: programiniame kode draudžiama išsaugoti duomenis (vardą, slaptažodį,
+      aplikacijų programavimo sąsajas (angl. Application programming interface) raktus
+      / ženklus (angl. Token) ir kt.), kuriuos atskleidus gali būti pasinaudota prieiga
+      prie įrenginių, resursų, paskyrų ar valdiklių.
+    level: 6
+    lft: 417
+    rght: 418
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: sec3
+    name: LRKS-sec3
+    order: 3
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS
+    title: 3 skyrius
+    description: Baigiamosios nuostatos
+    level: 1
+    lft: 424
+    rght: 431
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '70'
+    name: LRKS-sec3-70
+    order: 1
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec3
+    title: Kiti teisės aktai
+    description: Aprašo reikalavimų įgyvendinimas kibernetinio saugumo subjektų neatleidžia
+      nuo pareigos įgyvendinti ir kituose teisės aktuose nustatytų reikalavimų, kuriais
+      siekiama užtikrinti tinklų ir informacinių sistemų saugumą, išskyrus Kibernetinio
+      saugumo įstatymo 1 straipsnio 3 dalyje numatytus atvejus.
+    level: 2
+    lft: 425
+    rght: 426
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '71'
+    name: LRKS-sec3-71
+    order: 2
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec3
+    title: Organizacinių reikalavimų terminas
+    description: Kibernetinio saugumo subjektai kibernetinio saugumo reikalavimus
+      privalo įgyvendinti ne vėliau kaip per 12 mėnesių nuo jų įregistravimo Kibernetinio
+      saugumo informacinėje sistemoje dienos, išskyrus Aprašo 72 punkte numatytus
+      atvejus.
+    level: 2
+    lft: 427
+    rght: 428
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '72'
+    name: LRKS-sec3-72
+    order: 3
+    framework:
+    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    parent:
+    - LRKS-sec3
+    title: Techninių reikalavimų terminas
+    description: Kibernetinio saugumo subjektai techninius kibernetinio saugumo reikalavimus,
+      nustatytus Aprašo 26, 31, 47, 57, 60, 64, 69 punktuose, privalo įgyvendinti
+      ne vėliau kaip per 24 mėnesius nuo jų įregistravimo Kibernetinio saugumo informacinėje
+      sistemoje dienos.
+    level: 2
+    lft: 429
+    rght: 430
+    tree_id: 1

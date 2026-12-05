@@ -23,6 +23,15 @@ class OrganizationAdminFrameworkTests(TestCase):
         self.organization = Organization.objects.create(name='Admin organization')
         self.url = reverse('admin:conformity_organization_change', args=[self.organization.pk])
 
+    def test_framework_and_organization_admin_changelists_load(self):
+        for route in (
+            'admin:conformity_framework_changelist',
+            'admin:conformity_organization_changelist',
+        ):
+            with self.subTest(route=route):
+                response = self.client.get(reverse(route))
+                self.assertEqual(response.status_code, 200)
+
     def save_frameworks(self, ids):
         return self.client.post(
             self.url,

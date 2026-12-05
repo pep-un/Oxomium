@@ -22,7 +22,7 @@ class FrameworkModelTest(TestCase):
 
     def test_natural_key(self):
         """Test the natural key of the Framework model"""
-        self.assertEqual(self.framework.natural_key(), 'Test Framework')
+        self.assertEqual(self.framework.natural_key(), ('Test Framework',))
 
     def test_get_by_natural_key_does_not_exist(self):
         with self.assertRaises(Framework.DoesNotExist):
@@ -98,7 +98,7 @@ class OrganizationModelTest(TestCase):
         self.assertEqual(str(self.organization), "Organization 1")
 
     def test_natural_key(self):
-        self.assertEqual(self.organization.natural_key(), "Organization 1")
+        self.assertEqual(self.organization.natural_key(), ("Organization 1",))
 
     def test_get_absolute_url(self):
         self.assertEqual(self.organization.get_absolute_url(), '/organization/')
@@ -226,7 +226,7 @@ class RequirementModelTest(TestCase):
         self.assertEqual(str(self.requirement1), 'm1: Requirement 1 Title')
 
     def test_get_by_natural_key(self):
-        self.assertEqual(self.requirement1.natural_key(), 'm1')
+        self.assertEqual(self.requirement1.natural_key(), ('m1',))
 
     def test_get_descendants(self):
         children = self.requirement1.get_descendants()

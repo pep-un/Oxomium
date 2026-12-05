@@ -90,7 +90,12 @@ class ModelSafetyTests(TestCase):
         Requirement.objects.filter(pk=self.leaf.pk).update(name='legacy-leaf')
         self.leaf.refresh_from_db()
         self.assertEqual(self.leaf.full_path, 'A-B-C')
-        self.assertEqual(self.leaf.natural_key(), 'legacy-leaf')
+        self.assertEqual(self.leaf.natural_key(), ('legacy-leaf',))
+
+    def test_display_path_omits_requirements_without_codes(self):
+        Requirement.objects.filter(pk=self.child.pk).update(code='')
+        self.leaf.refresh_from_db()
+        self.assertEqual(self.leaf.full_path, 'A-C')
 
     def test_navigation_and_queryset(self):
         self.assertEqual(self.leaf.full_path, 'A-B-C')
