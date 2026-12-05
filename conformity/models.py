@@ -72,7 +72,7 @@ class Framework(models.Model):
         return str(self.name)
 
     def natural_key(self):
-        return self.name
+        return (self.name,)
 
     def get_type(self):
         """return the readable version of the Framework Type"""
@@ -120,7 +120,7 @@ class Organization(models.Model):
         return str(self.name)
 
     def natural_key(self):
-        return self.name
+        return (self.name,)
 
     @staticmethod
     def get_absolute_url():
@@ -170,7 +170,7 @@ class Requirement(MPTTModel):
     A Requirement is not representing the conformity level, see Conformity class.
     """
     objects = RequirementManager()
-    code = models.CharField(max_length=5, blank=True)
+    code = models.CharField(max_length=10, blank=True)
     name = models.CharField(max_length=50, blank=True, unique=True)
     order = models.IntegerField(default=1)
     framework = models.ForeignKey(Framework, on_delete=models.CASCADE, related_name='requirements')
@@ -199,9 +199,9 @@ class Requirement(MPTTModel):
         return str(self.name) + ": " + str(self.title)
 
     def natural_key(self):
-        return self.name
+        return (self.name,)
 
-    natural_key.dependencies = ['conformity.framework']
+    natural_key.dependencies = ['conformity.framework', 'conformity.requirement']
 
     def get_parent(self):
         return self.get_ancestors().last()

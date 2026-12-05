@@ -30,7 +30,7 @@ There are two common ways to start with a framework.
 
 The repository contains Django fixtures for example/reference frameworks.
 
-To load ISO 27001:
+To load the ISO/IEC 27001:2022 framework and its Annex A controls:
 
 ```shell
 python manage.py loaddata conformity/fixtures/iso-27001.yaml
