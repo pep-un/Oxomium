@@ -1,3 +1,5 @@
+from datetime import timedelta
+
 from django.contrib.auth import get_user_model
 from django.test import TestCase
 from django.urls import reverse
@@ -41,3 +43,45 @@ class IndicatorIndexTests(TestCase):
         self.assertContains(
             response, reverse('conformity:indicatorpoint_form', args=[point.pk])
         )
+
+    def test_detail_edit_links_target_each_measurement_point(self):
+        IndicatorPoint.objects.filter(indicator=self.indicator).delete()
+        today = timezone.now().date()
+        previous = IndicatorPoint.objects.create(
+            indicator=self.indicator,
+            period_start_date=today - timedelta(days=2),
+            period_end_date=today - timedelta(days=1),
+            status=IndicatorPoint.Status.TOBEEVALUATED,
+        )
+        current = IndicatorPoint.objects.create(
+            indicator=self.indicator, period_start_date=today, period_end_date=today,
+            status=IndicatorPoint.Status.TOBEEVALUATED,
+        )
+        self.assertEqual(self.indicator.get_current_point(), current)
+
+        response = self.client.get(
+            reverse('conformity:indicator_detail', args=[self.indicator.pk])
+        )
+        self.assertEqual(response.status_code, 200)
+        for point in (previous, current):
+            with self.subTest(point=point.pk):
+                url = reverse('conformity:indicatorpoint_form', args=[point.pk])
+                self.assertContains(response, f'href="{url}"', count=1)
+                edit_response = self.client.get(url)
+                self.assertEqual(edit_response.status_code, 200)
+                self.assertEqual(edit_response.context['form'].instance.pk, point.pk)
+
+        index_response = self.client.get(reverse('conformity:indicator_index'))
+        self.assertContains(index_response, reverse('conformity:indicatorpoint_form', args=[current.pk]))
+        self.assertNotContains(index_response, reverse('conformity:indicatorpoint_form', args=[previous.pk]))
+
+        response = self.client.post(
+            reverse('conformity:indicatorpoint_form', args=[previous.pk]),
+            {'value': 90, 'comment': 'Previous period measurement'},
+        )
+        self.assertEqual(response.status_code, 302)
+        previous.refresh_from_db()
+        current.refresh_from_db()
+        self.assertEqual(previous.value, 90)
+        self.assertIsNone(current.value)
+        self.assertEqual(current.status, IndicatorPoint.Status.TOBEEVALUATED)
