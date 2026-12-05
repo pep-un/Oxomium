@@ -1,0 +1,606 @@
+# Generated from CISO Assistant library file: Itil_v4.yaml
+# Library URN: urn:intuitem:risk:library:itil4
+# Source copyright: © AXELOS Limited 2019. ITIL® est une marque déposée d'AXELOS Limited.
+- model: conformity.framework
+  fields:
+    name: ITIL 4 Management Practices
+    version: 4
+    publish_by: AXELOS Limited
+    type: TECH
+    language: fr
+- model: conformity.requirement
+  fields:
+    code: ITIL
+    name: ITIL
+    order: 1
+    framework:
+    - ITIL 4 Management Practices
+    parent: null
+    title: ITIL 4 Management Practices
+    description: Référentiel complet des 34 pratiques de gestion d'ITIL 4 pour le
+      management des services
+    level: 0
+    lft: 1
+    rght: 78
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ITIL4-ROOT
+    name: ITIL-ITIL4-ROOT
+    order: 1
+    framework:
+    - ITIL 4 Management Practices
+    parent:
+    - ITIL
+    title: ITIL 4 Management Practices
+    description: Les 34 pratiques de gestion ITIL 4 réparties en trois catégories
+    level: 1
+    lft: 2
+    rght: 77
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ITIL4-GEN
+    name: ITIL-ITIL4-ROOT-ITIL4-GEN
+    order: 1
+    framework:
+    - ITIL 4 Management Practices
+    parent:
+    - ITIL-ITIL4-ROOT
+    title: Pratiques de gestion générale
+    description: Pratiques adaptées des domaines de gestion d'entreprise générale
+    level: 2
+    lft: 3
+    rght: 32
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ITIL4GEN01
+    name: ITIL-ITIL4-ROOT-ITIL4-GEN-ITIL4GEN01
+    order: 1
+    framework:
+    - ITIL 4 Management Practices
+    parent:
+    - ITIL-ITIL4-ROOT-ITIL4-GEN
+    title: Gestion de l’architecture
+    description: Détailler l’ensemble des éléments constituant une organisation et
+      les interactions entre ces éléments
+    level: 3
+    lft: 4
+    rght: 5
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ITIL4GEN02
+    name: ITIL-ITIL4-ROOT-ITIL4-GEN-ITIL4GEN02
+    order: 2
+    framework:
+    - ITIL 4 Management Practices
+    parent:
+    - ITIL-ITIL4-ROOT-ITIL4-GEN
+    title: Amélioration continue
+    description: Aligner les pratiques et les services de l’organisation sur les besoins
+      changeants du business
+    level: 3
+    lft: 6
+    rght: 7
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ITIL4GEN03
+    name: ITIL-ITIL4-ROOT-ITIL4-GEN-ITIL4GEN03
+    order: 3
+    framework:
+    - ITIL 4 Management Practices
+    parent:
+    - ITIL-ITIL4-ROOT-ITIL4-GEN
+    title: Gestion de la sécurité de l’information
+    description: Protéger les informations dont l’organisation a besoin pour mener
+      ses activités
+    level: 3
+    lft: 8
+    rght: 9
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ITIL4GEN04
+    name: ITIL-ITIL4-ROOT-ITIL4-GEN-ITIL4GEN04
+    order: 4
+    framework:
+    - ITIL 4 Management Practices
+    parent:
+    - ITIL-ITIL4-ROOT-ITIL4-GEN
+    title: Gestion des connaissances
+    description: Maintenir et améliorer l'utilisation efficace des informations et
+      connaissances dans l'organisation
+    level: 3
+    lft: 10
+    rght: 11
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ITIL4GEN05
+    name: ITIL-ITIL4-ROOT-ITIL4-GEN-ITIL4GEN05
+    order: 5
+    framework:
+    - ITIL 4 Management Practices
+    parent:
+    - ITIL-ITIL4-ROOT-ITIL4-GEN
+    title: Mesure et rapports
+    description: Supporter une prise de décision éclairée et une amélioration continue
+    level: 3
+    lft: 12
+    rght: 13
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ITIL4GEN06
+    name: ITIL-ITIL4-ROOT-ITIL4-GEN-ITIL4GEN06
+    order: 6
+    framework:
+    - ITIL 4 Management Practices
+    parent:
+    - ITIL-ITIL4-ROOT-ITIL4-GEN
+    title: Gestion du changement organisationnel
+    description: S'assurer que les changements organisationnels sont implémentés avec
+      succès
+    level: 3
+    lft: 14
+    rght: 15
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ITIL4GEN07
+    name: ITIL-ITIL4-ROOT-ITIL4-GEN-ITIL4GEN07
+    order: 7
+    framework:
+    - ITIL 4 Management Practices
+    parent:
+    - ITIL-ITIL4-ROOT-ITIL4-GEN
+    title: Gestion de portefeuille
+    description: Gérer la combinaison optimale de programmes, projets et services
+    level: 3
+    lft: 16
+    rght: 17
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ITIL4GEN08
+    name: ITIL-ITIL4-ROOT-ITIL4-GEN-ITIL4GEN08
+    order: 8
+    framework:
+    - ITIL 4 Management Practices
+    parent:
+    - ITIL-ITIL4-ROOT-ITIL4-GEN
+    title: Gestion des projets
+    description: Assurer la livraison réussie de l'ensemble des projets
+    level: 3
+    lft: 18
+    rght: 19
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ITIL4GEN09
+    name: ITIL-ITIL4-ROOT-ITIL4-GEN-ITIL4GEN09
+    order: 9
+    framework:
+    - ITIL 4 Management Practices
+    parent:
+    - ITIL-ITIL4-ROOT-ITIL4-GEN
+    title: Gestion des relations
+    description: Établir et entretenir des liens avec les parties prenantes
+    level: 3
+    lft: 20
+    rght: 21
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ITIL4GEN10
+    name: ITIL-ITIL4-ROOT-ITIL4-GEN-ITIL4GEN10
+    order: 10
+    framework:
+    - ITIL 4 Management Practices
+    parent:
+    - ITIL-ITIL4-ROOT-ITIL4-GEN
+    title: Gestion des risques
+    description: Identifier, évaluer et gérer les risques
+    level: 3
+    lft: 22
+    rght: 23
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ITIL4GEN11
+    name: ITIL-ITIL4-ROOT-ITIL4-GEN-ITIL4GEN11
+    order: 11
+    framework:
+    - ITIL 4 Management Practices
+    parent:
+    - ITIL-ITIL4-ROOT-ITIL4-GEN
+    title: Gestion financière des services
+    description: Gérer efficacement les ressources et investissements financiers
+    level: 3
+    lft: 24
+    rght: 25
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ITIL4GEN12
+    name: ITIL-ITIL4-ROOT-ITIL4-GEN-ITIL4GEN12
+    order: 12
+    framework:
+    - ITIL 4 Management Practices
+    parent:
+    - ITIL-ITIL4-ROOT-ITIL4-GEN
+    title: Gestion de la stratégie
+    description: Formuler les objectifs et allouer les ressources nécessaires
+    level: 3
+    lft: 26
+    rght: 27
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ITIL4GEN13
+    name: ITIL-ITIL4-ROOT-ITIL4-GEN-ITIL4GEN13
+    order: 13
+    framework:
+    - ITIL 4 Management Practices
+    parent:
+    - ITIL-ITIL4-ROOT-ITIL4-GEN
+    title: Gestion des fournisseurs
+    description: Gérer les performances et relations avec les fournisseurs
+    level: 3
+    lft: 28
+    rght: 29
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ITIL4GEN14
+    name: ITIL-ITIL4-ROOT-ITIL4-GEN-ITIL4GEN14
+    order: 14
+    framework:
+    - ITIL 4 Management Practices
+    parent:
+    - ITIL-ITIL4-ROOT-ITIL4-GEN
+    title: Gestion des effectifs et des talents
+    description: Disposer des bonnes personnes avec les compétences appropriées
+    level: 3
+    lft: 30
+    rght: 31
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ITIL4-SVC
+    name: ITIL-ITIL4-ROOT-ITIL4-SVC
+    order: 2
+    framework:
+    - ITIL 4 Management Practices
+    parent:
+    - ITIL-ITIL4-ROOT
+    title: Pratiques de gestion de services
+    description: Pratiques développées dans les secteurs de la gestion des services
+      et de l'ITSM
+    level: 2
+    lft: 33
+    rght: 68
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ITIL4SVC01
+    name: ITIL-ITIL4-ROOT-ITIL4-SVC-ITIL4SVC01
+    order: 1
+    framework:
+    - ITIL 4 Management Practices
+    parent:
+    - ITIL-ITIL4-ROOT-ITIL4-SVC
+    title: Gestion de la disponibilité
+    description: Garantir que les services délivrent les niveaux de disponibilité
+      convenus
+    level: 3
+    lft: 34
+    rght: 35
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ITIL4SVC02
+    name: ITIL-ITIL4-ROOT-ITIL4-SVC-ITIL4SVC02
+    order: 2
+    framework:
+    - ITIL 4 Management Practices
+    parent:
+    - ITIL-ITIL4-ROOT-ITIL4-SVC
+    title: Business analysis
+    description: Analyser les besoins métier et recommander des solutions
+    level: 3
+    lft: 36
+    rght: 37
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ITIL4SVC03
+    name: ITIL-ITIL4-ROOT-ITIL4-SVC-ITIL4SVC03
+    order: 3
+    framework:
+    - ITIL 4 Management Practices
+    parent:
+    - ITIL-ITIL4-ROOT-ITIL4-SVC
+    title: Gestion de la capacité et de la performance
+    description: S'assurer que les services atteignent les niveaux de performance
+      attendus
+    level: 3
+    lft: 38
+    rght: 39
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ITIL4SVC04
+    name: ITIL-ITIL4-ROOT-ITIL4-SVC-ITIL4SVC04
+    order: 4
+    framework:
+    - ITIL 4 Management Practices
+    parent:
+    - ITIL-ITIL4-ROOT-ITIL4-SVC
+    title: Contrôle des changements
+    description: Maximiser le nombre de changements réussis en évaluant les risques
+    level: 3
+    lft: 40
+    rght: 41
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ITIL4SVC05
+    name: ITIL-ITIL4-ROOT-ITIL4-SVC-ITIL4SVC05
+    order: 5
+    framework:
+    - ITIL 4 Management Practices
+    parent:
+    - ITIL-ITIL4-ROOT-ITIL4-SVC
+    title: Gestion des incidents
+    description: Réduire l'impact des incidents en restaurant le service rapidement
+    level: 3
+    lft: 42
+    rght: 43
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ITIL4SVC06
+    name: ITIL-ITIL4-ROOT-ITIL4-SVC-ITIL4SVC06
+    order: 6
+    framework:
+    - ITIL 4 Management Practices
+    parent:
+    - ITIL-ITIL4-ROOT-ITIL4-SVC
+    title: Gestion des actifs informatiques
+    description: Planifier et gérer le cycle de vie des actifs informatiques
+    level: 3
+    lft: 44
+    rght: 45
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ITIL4SVC07
+    name: ITIL-ITIL4-ROOT-ITIL4-SVC-ITIL4SVC07
+    order: 7
+    framework:
+    - ITIL 4 Management Practices
+    parent:
+    - ITIL-ITIL4-ROOT-ITIL4-SVC
+    title: Surveillance et gestion des événements
+    description: Observer les services et enregistrer les changements d'état
+    level: 3
+    lft: 46
+    rght: 47
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ITIL4SVC08
+    name: ITIL-ITIL4-ROOT-ITIL4-SVC-ITIL4SVC08
+    order: 8
+    framework:
+    - ITIL 4 Management Practices
+    parent:
+    - ITIL-ITIL4-ROOT-ITIL4-SVC
+    title: Gestion des problèmes
+    description: Identifier les causes des incidents et gérer les solutions de contournement
+    level: 3
+    lft: 48
+    rght: 49
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ITIL4SVC09
+    name: ITIL-ITIL4-ROOT-ITIL4-SVC-ITIL4SVC09
+    order: 9
+    framework:
+    - ITIL 4 Management Practices
+    parent:
+    - ITIL-ITIL4-ROOT-ITIL4-SVC
+    title: Gestion des mises en production
+    description: Mettre à disposition des services et fonctionnalités nouveaux ou
+      modifiés
+    level: 3
+    lft: 50
+    rght: 51
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ITIL4SVC10
+    name: ITIL-ITIL4-ROOT-ITIL4-SVC-ITIL4SVC10
+    order: 10
+    framework:
+    - ITIL 4 Management Practices
+    parent:
+    - ITIL-ITIL4-ROOT-ITIL4-SVC
+    title: Gestion du catalogue des services
+    description: Fournir une source unique d'informations sur les services
+    level: 3
+    lft: 52
+    rght: 53
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ITIL4SVC11
+    name: ITIL-ITIL4-ROOT-ITIL4-SVC-ITIL4SVC11
+    order: 11
+    framework:
+    - ITIL 4 Management Practices
+    parent:
+    - ITIL-ITIL4-ROOT-ITIL4-SVC
+    title: Gestion de la configuration des services
+    description: Assurer la disponibilité d'informations fiables sur la configuration
+    level: 3
+    lft: 54
+    rght: 55
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ITIL4SVC12
+    name: ITIL-ITIL4-ROOT-ITIL4-SVC-ITIL4SVC12
+    order: 12
+    framework:
+    - ITIL 4 Management Practices
+    parent:
+    - ITIL-ITIL4-ROOT-ITIL4-SVC
+    title: Gestion de la continuité des services
+    description: Maintenir les services en cas de désastre
+    level: 3
+    lft: 56
+    rght: 57
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ITIL4SVC13
+    name: ITIL-ITIL4-ROOT-ITIL4-SVC-ITIL4SVC13
+    order: 13
+    framework:
+    - ITIL 4 Management Practices
+    parent:
+    - ITIL-ITIL4-ROOT-ITIL4-SVC
+    title: Conception des services
+    description: Concevoir des produits et services adaptés au besoin et à l'utilisation
+    level: 3
+    lft: 58
+    rght: 59
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ITIL4SVC14
+    name: ITIL-ITIL4-ROOT-ITIL4-SVC-ITIL4SVC14
+    order: 14
+    framework:
+    - ITIL 4 Management Practices
+    parent:
+    - ITIL-ITIL4-ROOT-ITIL4-SVC
+    title: Centre de services
+    description: Point de contact unique pour les utilisateurs
+    level: 3
+    lft: 60
+    rght: 61
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ITIL4SVC15
+    name: ITIL-ITIL4-ROOT-ITIL4-SVC-ITIL4SVC15
+    order: 15
+    framework:
+    - ITIL 4 Management Practices
+    parent:
+    - ITIL-ITIL4-ROOT-ITIL4-SVC
+    title: Gestion des niveaux de service
+    description: Définir et gérer les niveaux de service cibles
+    level: 3
+    lft: 62
+    rght: 63
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ITIL4SVC16
+    name: ITIL-ITIL4-ROOT-ITIL4-SVC-ITIL4SVC16
+    order: 16
+    framework:
+    - ITIL 4 Management Practices
+    parent:
+    - ITIL-ITIL4-ROOT-ITIL4-SVC
+    title: Gestion des demandes de service
+    description: Traiter efficacement les demandes de service des utilisateurs
+    level: 3
+    lft: 64
+    rght: 65
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ITIL4SVC17
+    name: ITIL-ITIL4-ROOT-ITIL4-SVC-ITIL4SVC17
+    order: 17
+    framework:
+    - ITIL 4 Management Practices
+    parent:
+    - ITIL-ITIL4-ROOT-ITIL4-SVC
+    title: Validation et test des services
+    description: S'assurer que les services répondent aux exigences définies
+    level: 3
+    lft: 66
+    rght: 67
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ITIL4-TECH
+    name: ITIL-ITIL4-ROOT-ITIL4-TECH
+    order: 3
+    framework:
+    - ITIL 4 Management Practices
+    parent:
+    - ITIL-ITIL4-ROOT
+    title: Pratiques de gestion technique
+    description: Pratiques adaptées des domaines de gestion technologique pour les
+      services informatiques
+    level: 2
+    lft: 69
+    rght: 76
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GDDP
+    name: ITIL-ITIL4-ROOT-ITIL4-TECH-GDDP
+    order: 1
+    framework:
+    - ITIL 4 Management Practices
+    parent:
+    - ITIL-ITIL4-ROOT-ITIL4-TECH
+    title: Gestion des déploiements
+    description: Déplacer des composants vers les environnements de production
+    level: 3
+    lft: 70
+    rght: 71
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GDLI
+    name: ITIL-ITIL4-ROOT-ITIL4-TECH-GDLI
+    order: 2
+    framework:
+    - ITIL 4 Management Practices
+    parent:
+    - ITIL-ITIL4-ROOT-ITIL4-TECH
+    title: Gestion de l’infrastructure et des plates-formes
+    description: Superviser l'infrastructure et les plates-formes utilisées
+    level: 3
+    lft: 72
+    rght: 73
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: DVEG
+    name: ITIL-ITIL4-ROOT-ITIL4-TECH-DVEG
+    order: 3
+    framework:
+    - ITIL 4 Management Practices
+    parent:
+    - ITIL-ITIL4-ROOT-ITIL4-TECH
+    title: Développement et gestion des logiciels
+    description: S'assurer que les applications répondent aux besoins des parties
+      prenantes
+    level: 3
+    lft: 74
+    rght: 75
+    tree_id: 1

@@ -1,0 +1,333 @@
+# Generated from CISO Assistant library file: nis2-directive.yaml
+# Library URN: urn:intuitem:risk:library:nis2-directive
+# Source copyright: European law
+- model: conformity.framework
+  fields:
+    name: NIS 2 directive requirements
+    version: 2
+    publish_by: EU
+    type: LAW
+    language: en
+- model: conformity.requirement
+  fields:
+    code: NIS2
+    name: NIS2
+    order: 1
+    framework:
+    - NIS 2 directive requirements
+    parent: null
+    title: NIS 2 directive requirements
+    description: Requirements from article 21 of directive 2022/2555 of the european
+      parliament and of the council of 14 December 2022 on measures for a high common
+      level of cybersecurity across the Union.
+    level: 0
+    lft: 1
+    rght: 36
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: node2
+    name: NIS2-node2
+    order: 1
+    framework:
+    - NIS 2 directive requirements
+    parent:
+    - NIS2
+    title: Article 21
+    description: Cybersecurity risk-management measures
+    level: 1
+    lft: 2
+    rght: 35
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '21.1'
+    name: NIS2-node2-21.1
+    order: 1
+    framework:
+    - NIS 2 directive requirements
+    parent:
+    - NIS2-node2
+    title: '21.1'
+    description: Member States shall ensure that essential and important entities
+      take appropriate and proportionate technical, operational and organisational
+      measures to manage the risks posed to the security of network and information
+      systems which those entities use for their operations or for the provision of
+      their services, and to prevent or minimise the impact of incidents on recipients
+      of their services and on other services.
+    level: 2
+    lft: 3
+    rght: 6
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 21.1.sp2
+    name: NIS2-node2-21.1-21.1.sp2
+    order: 1
+    framework:
+    - NIS 2 directive requirements
+    parent:
+    - NIS2-node2-21.1
+    title: 21.1.sp2
+    description: Taking into account the state-of-the-art and, where applicable, relevant
+      European and international standards, as well as the cost of implementation,
+      the measures referred to in the first subparagraph shall ensure a level of security
+      of network and information systems appropriate to the risks posed.
+    level: 3
+    lft: 4
+    rght: 5
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '21.2'
+    name: NIS2-node2-21.2
+    order: 2
+    framework:
+    - NIS 2 directive requirements
+    parent:
+    - NIS2-node2
+    title: '21.2'
+    description: 'The measures referred to in paragraph 1 shall be based on an all-hazards
+      approach that aims to protect network and information systems and the physical
+      environment of those systems from incidents, and shall include at least the
+      following:'
+    level: 2
+    lft: 7
+    rght: 28
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 21.2.a
+    name: NIS2-node2-21.2-21.2.a
+    order: 1
+    framework:
+    - NIS 2 directive requirements
+    parent:
+    - NIS2-node2-21.2
+    title: 21.2.a
+    description: policies on risk analysis and information system security;
+    level: 3
+    lft: 8
+    rght: 9
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 21.2.b
+    name: NIS2-node2-21.2-21.2.b
+    order: 2
+    framework:
+    - NIS 2 directive requirements
+    parent:
+    - NIS2-node2-21.2
+    title: 21.2.b
+    description: incident handling;
+    level: 3
+    lft: 10
+    rght: 11
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 21.2.c
+    name: NIS2-node2-21.2-21.2.c
+    order: 3
+    framework:
+    - NIS 2 directive requirements
+    parent:
+    - NIS2-node2-21.2
+    title: 21.2.c
+    description: business continuity, such as backup management and disaster recovery,
+      and crisis management;
+    level: 3
+    lft: 12
+    rght: 13
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 21.2.d
+    name: NIS2-node2-21.2-21.2.d
+    order: 4
+    framework:
+    - NIS 2 directive requirements
+    parent:
+    - NIS2-node2-21.2
+    title: 21.2.d
+    description: supply chain security, including security-related aspects concerning
+      the relationships between each entity and its direct suppliers or service providers;
+    level: 3
+    lft: 14
+    rght: 15
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 21.2.e
+    name: NIS2-node2-21.2-21.2.e
+    order: 5
+    framework:
+    - NIS 2 directive requirements
+    parent:
+    - NIS2-node2-21.2
+    title: 21.2.e
+    description: security in network and information systems acquisition, development
+      and maintenance, including vulnerability handling and disclosure;
+    level: 3
+    lft: 16
+    rght: 17
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 21.2.f
+    name: NIS2-node2-21.2-21.2.f
+    order: 6
+    framework:
+    - NIS 2 directive requirements
+    parent:
+    - NIS2-node2-21.2
+    title: 21.2.f
+    description: policies and procedures to assess the effectiveness of cybersecurity
+      risk-management measures;
+    level: 3
+    lft: 18
+    rght: 19
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 21.2.g
+    name: NIS2-node2-21.2-21.2.g
+    order: 7
+    framework:
+    - NIS 2 directive requirements
+    parent:
+    - NIS2-node2-21.2
+    title: 21.2.g
+    description: basic cyber hygiene practices and cybersecurity training;
+    level: 3
+    lft: 20
+    rght: 21
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 21.2.h
+    name: NIS2-node2-21.2-21.2.h
+    order: 8
+    framework:
+    - NIS 2 directive requirements
+    parent:
+    - NIS2-node2-21.2
+    title: 21.2.h
+    description: policies and procedures regarding the use of cryptography and, where
+      appropriate, encryption;
+    level: 3
+    lft: 22
+    rght: 23
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 21.2.i
+    name: NIS2-node2-21.2-21.2.i
+    order: 9
+    framework:
+    - NIS 2 directive requirements
+    parent:
+    - NIS2-node2-21.2
+    title: 21.2.i
+    description: human resources security, access control policies and asset management;
+    level: 3
+    lft: 24
+    rght: 25
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 21.2.j
+    name: NIS2-node2-21.2-21.2.j
+    order: 10
+    framework:
+    - NIS 2 directive requirements
+    parent:
+    - NIS2-node2-21.2
+    title: 21.2.j
+    description: the use of multi-factor authentication or continuous authentication
+      solutions, secured voice, video and text communications and secured emergency
+      communication systems within the entity, where appropriate.
+    level: 3
+    lft: 26
+    rght: 27
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '21.3'
+    name: NIS2-node2-21.3
+    order: 3
+    framework:
+    - NIS 2 directive requirements
+    parent:
+    - NIS2-node2
+    title: '21.3'
+    description: Member States shall ensure that, when considering which measures
+      referred to in paragraph 2, point (d), of this Article are appropriate, entities
+      take into account the vulnerabilities specific to each direct supplier and service
+      provider and the overall quality of products and cybersecurity practices of
+      their suppliers and service providers, including their secure development procedures.
+      Member States shall also ensure that, when considering which measures referred
+      to in that point are appropriate, entities are required to take into account
+      the results of the coordinated security risk assessments of critical supply
+      chains carried out in accordance with Article 22(1).
+    level: 2
+    lft: 29
+    rght: 30
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '21.4'
+    name: NIS2-node2-21.4
+    order: 4
+    framework:
+    - NIS 2 directive requirements
+    parent:
+    - NIS2-node2
+    title: '21.4'
+    description: Member States shall ensure that an entity that finds that it does
+      not comply with the measures provided for in paragraph 2 takes, without undue
+      delay, all necessary, appropriate and proportionate corrective measures.
+    level: 2
+    lft: 31
+    rght: 32
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '21.5'
+    name: NIS2-node2-21.5
+    order: 5
+    framework:
+    - NIS 2 directive requirements
+    parent:
+    - NIS2-node2
+    title: '21.5'
+    description: 'By 17 October 2024, the Commission shall adopt implementing acts
+      laying down the technical and the methodological requirements of the measures
+      referred to in paragraph 2 with regard to DNS service providers, TLD name registries,
+      cloud computing service providers, data centre service providers, content delivery
+      network providers, managed service providers, managed security service providers,
+      providers of online market places, of online search engines and of social networking
+      services platforms, and trust service providers.
+
+
+      The Commission may adopt implementing acts laying down the technical and the
+      methodological requirements, as well as sectoral requirements, as necessary,
+      of the measures referred to in paragraph 2 with regard to essential and important
+      entities other than those referred to in the first subparagraph of this paragraph.
+
+
+      When preparing the implementing acts referred to in the first and second subparagraphs
+      of this paragraph, the Commission shall, to the extent possible, follow European
+      and international standards, as well as relevant technical specifications. The
+      Commission shall exchange advice and cooperate with the Cooperation Group and
+      ENISA on the draft implementing acts in accordance with Article 14(4), point
+      (e).
+
+
+      Those implementing acts shall be adopted in accordance with the examination
+      procedure referred to in Article 39(2).'
+    level: 2
+    lft: 33
+    rght: 34
+    tree_id: 1

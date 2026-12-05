@@ -1,0 +1,1351 @@
+# Generated from CISO Assistant library file: iso42001-2023.yaml
+# Library URN: urn:intuitem:risk:library:iso42001-2023
+# Source copyright: ISO - You can purchase the standard for full details.
+- model: conformity.framework
+  fields:
+    name: ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    version: 2023
+    publish_by: ISO
+    type: INT
+    language: en
+- model: conformity.requirement
+  fields:
+    code: ISO4
+    name: ISO4
+    order: 1
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent: null
+    title: ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    description: 'Outline of ISO 42001-2023 -  Artificial intelligence Management
+      system with Appendix A for reference controls.
+
+      You can purchase the standard for full details.'
+    level: 0
+    lft: 1
+    rght: 178
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '4'
+    name: ISO4-4
+    order: 1
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4
+    title: Context of the organization
+    description: Requirements for establishing the organizational context for AI management.
+    level: 1
+    lft: 2
+    rght: 11
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '4.1'
+    name: ISO4-4-4.1
+    order: 1
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-4
+    title: Understanding the organization and its context
+    description: Identify internal and external factors relevant to AI system development
+      and use.
+    level: 2
+    lft: 3
+    rght: 4
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '4.2'
+    name: ISO4-4-4.2
+    order: 2
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-4
+    title: Understanding the needs and expectations of interested parties
+    description: Determine stakeholder requirements and expectations for AI systems.
+    level: 2
+    lft: 5
+    rght: 6
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '4.3'
+    name: ISO4-4-4.3
+    order: 3
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-4
+    title: Determining the scope of the AI management system
+    description: Define boundaries and applicability of the AI management system.
+    level: 2
+    lft: 7
+    rght: 8
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '4.4'
+    name: ISO4-4-4.4
+    order: 4
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-4
+    title: AI management system
+    description: Establish, implement, maintain and improve the AI management system.
+    level: 2
+    lft: 9
+    rght: 10
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '5'
+    name: ISO4-5
+    order: 2
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4
+    title: Leadership
+    description: Requirements for leadership commitment and organizational direction.
+    level: 1
+    lft: 12
+    rght: 19
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '5.1'
+    name: ISO4-5-5.1
+    order: 1
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-5
+    title: Leadership and commitment
+    description: Demonstrate commitment to AI governance through active leadership
+      involvement.
+    level: 2
+    lft: 13
+    rght: 14
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '5.2'
+    name: ISO4-5-5.2
+    order: 2
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-5
+    title: AI policy
+    description: Establish an AI policy appropriate to organizational purpose and
+      objectives.
+    level: 2
+    lft: 15
+    rght: 16
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '5.3'
+    name: ISO4-5-5.3
+    order: 3
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-5
+    title: Roles, responsibilities and authorities
+    description: Assign and communicate AI-related roles, responsibilities and authorities.
+    level: 2
+    lft: 17
+    rght: 18
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '6'
+    name: ISO4-6
+    order: 3
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4
+    title: Planning
+    description: Requirements for planning AI management activities.
+    level: 1
+    lft: 20
+    rght: 27
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '6.1'
+    name: ISO4-6-6.1
+    order: 1
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-6
+    title: Actions to address risks and opportunities
+    description: Identify and address AI-related risks and opportunities.
+    level: 2
+    lft: 21
+    rght: 22
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '6.2'
+    name: ISO4-6-6.2
+    order: 2
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-6
+    title: AI objectives and planning to achieve them
+    description: Establish measurable AI objectives and plans to achieve them.
+    level: 2
+    lft: 23
+    rght: 24
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '6.3'
+    name: ISO4-6-6.3
+    order: 3
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-6
+    title: Planning of changes
+    description: Plan and manage changes to the AI management system.
+    level: 2
+    lft: 25
+    rght: 26
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7'
+    name: ISO4-7
+    order: 4
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4
+    title: Support
+    description: Requirements for supporting resources and capabilities.
+    level: 1
+    lft: 28
+    rght: 45
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7.1'
+    name: ISO4-7-7.1
+    order: 1
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-7
+    title: Resources
+    description: Determine and provide resources needed for AI management.
+    level: 2
+    lft: 29
+    rght: 30
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7.2'
+    name: ISO4-7-7.2
+    order: 2
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-7
+    title: Competence
+    description: Ensure personnel have necessary competence for AI-related activities.
+    level: 2
+    lft: 31
+    rght: 32
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7.3'
+    name: ISO4-7-7.3
+    order: 3
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-7
+    title: Awareness
+    description: Ensure awareness of AI policy, roles and system implications.
+    level: 2
+    lft: 33
+    rght: 34
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7.4'
+    name: ISO4-7-7.4
+    order: 4
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-7
+    title: Communication
+    description: Determine internal and external communication requirements for AI.
+    level: 2
+    lft: 35
+    rght: 36
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7.5'
+    name: ISO4-7-7.5
+    order: 5
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-7
+    title: Documented information
+    description: Requirements for managing documented information.
+    level: 2
+    lft: 37
+    rght: 44
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 7.5.1
+    name: ISO4-7-7.5-7.5.1
+    order: 1
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-7-7.5
+    title: General
+    description: Include required documented information in the AI management system.
+    level: 3
+    lft: 38
+    rght: 39
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 7.5.2
+    name: ISO4-7-7.5-7.5.2
+    order: 2
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-7-7.5
+    title: Creating and updating documented information
+    description: Ensure proper identification, format and review of documentation.
+    level: 3
+    lft: 40
+    rght: 41
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 7.5.3
+    name: ISO4-7-7.5-7.5.3
+    order: 3
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-7-7.5
+    title: Control of documented information
+    description: Control availability, distribution and protection of documentation.
+    level: 3
+    lft: 42
+    rght: 43
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '8'
+    name: ISO4-8
+    order: 5
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4
+    title: Operation
+    description: Requirements for operational implementation of AI management.
+    level: 1
+    lft: 46
+    rght: 55
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '8.1'
+    name: ISO4-8-8.1
+    order: 1
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-8
+    title: Operational planning and control
+    description: Plan, implement and control processes for AI system operations.
+    level: 2
+    lft: 47
+    rght: 48
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '8.2'
+    name: ISO4-8-8.2
+    order: 2
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-8
+    title: AI risk assessment
+    description: Conduct risk assessments for AI systems considering impacts and likelihood.
+    level: 2
+    lft: 49
+    rght: 50
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '8.3'
+    name: ISO4-8-8.3
+    order: 3
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-8
+    title: AI risk treatment
+    description: Select and implement appropriate AI risk treatment options.
+    level: 2
+    lft: 51
+    rght: 52
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '8.4'
+    name: ISO4-8-8.4
+    order: 4
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-8
+    title: AI system impact assessment
+    description: Assess potential impacts of AI systems on individuals and society.
+    level: 2
+    lft: 53
+    rght: 54
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '9'
+    name: ISO4-9
+    order: 6
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4
+    title: Performance evaluation
+    description: Requirements for evaluating AI management performance.
+    level: 1
+    lft: 56
+    rght: 73
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '9.1'
+    name: ISO4-9-9.1
+    order: 1
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-9
+    title: Monitoring, measurement, analysis and evaluation
+    description: Monitor, measure, analyze and evaluate AI system performance.
+    level: 2
+    lft: 57
+    rght: 58
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '9.2'
+    name: ISO4-9-9.2
+    order: 2
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-9
+    title: Internal audit
+    description: Requirements for conducting internal audits.
+    level: 2
+    lft: 59
+    rght: 64
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 9.2.1
+    name: ISO4-9-9.2-9.2.1
+    order: 1
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-9-9.2
+    title: General
+    description: Conduct internal audits at planned intervals.
+    level: 3
+    lft: 60
+    rght: 61
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 9.2.2
+    name: ISO4-9-9.2-9.2.2
+    order: 2
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-9-9.2
+    title: Internal audit programme
+    description: Plan, establish and maintain an internal audit programme.
+    level: 3
+    lft: 62
+    rght: 63
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '9.3'
+    name: ISO4-9-9.3
+    order: 3
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-9
+    title: Management review
+    description: Requirements for management review of the AI management system.
+    level: 2
+    lft: 65
+    rght: 72
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 9.3.1
+    name: ISO4-9-9.3-9.3.1
+    order: 1
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-9-9.3
+    title: General
+    description: Review the AI management system at planned intervals.
+    level: 3
+    lft: 66
+    rght: 67
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 9.3.2
+    name: ISO4-9-9.3-9.3.2
+    order: 2
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-9-9.3
+    title: Management review inputs
+    description: Include specified inputs in management reviews.
+    level: 3
+    lft: 68
+    rght: 69
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 9.3.3
+    name: ISO4-9-9.3-9.3.3
+    order: 3
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-9-9.3
+    title: Management review results
+    description: Document decisions and actions from management reviews.
+    level: 3
+    lft: 70
+    rght: 71
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '10'
+    name: ISO4-10
+    order: 7
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4
+    title: Improvement
+    description: Requirements for continual improvement of AI management.
+    level: 1
+    lft: 74
+    rght: 79
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '10.1'
+    name: ISO4-10-10.1
+    order: 1
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-10
+    title: Continual improvement
+    description: Continually improve suitability, adequacy and effectiveness of AI
+      management.
+    level: 2
+    lft: 75
+    rght: 76
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '10.2'
+    name: ISO4-10-10.2
+    order: 2
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-10
+    title: Nonconformity and corrective action
+    description: React to nonconformities and take corrective action.
+    level: 2
+    lft: 77
+    rght: 78
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.2
+    name: ISO4-A.2
+    order: 8
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4
+    title: Policies related to AI
+    description: Controls for establishing AI-related policies.
+    level: 1
+    lft: 80
+    rght: 87
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.2.2
+    name: ISO4-A.2-A.2.2
+    order: 1
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.2
+    title: AI policy
+    description: Define and communicate the organization's AI policy.
+    level: 2
+    lft: 81
+    rght: 82
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.2.3
+    name: ISO4-A.2-A.2.3
+    order: 2
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.2
+    title: Alignment with other organizational policies
+    description: Ensure AI policy aligns with other organizational policies.
+    level: 2
+    lft: 83
+    rght: 84
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.2.4
+    name: ISO4-A.2-A.2.4
+    order: 3
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.2
+    title: Review of the AI policy
+    description: Review AI policy at defined intervals or upon significant changes.
+    level: 2
+    lft: 85
+    rght: 86
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.3
+    name: ISO4-A.3
+    order: 9
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4
+    title: Internal organization
+    description: Controls for internal AI governance structure.
+    level: 1
+    lft: 88
+    rght: 93
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.3.2
+    name: ISO4-A.3-A.3.2
+    order: 1
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.3
+    title: AI roles and responsibilities
+    description: Define roles and responsibilities for AI system activities.
+    level: 2
+    lft: 89
+    rght: 90
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.3.3
+    name: ISO4-A.3-A.3.3
+    order: 2
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.3
+    title: Reporting of concerns
+    description: Establish processes for reporting AI-related concerns.
+    level: 2
+    lft: 91
+    rght: 92
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.4
+    name: ISO4-A.4
+    order: 10
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4
+    title: Resources for AI systems
+    description: Controls for AI system resource management.
+    level: 1
+    lft: 94
+    rght: 105
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.4.2
+    name: ISO4-A.4-A.4.2
+    order: 1
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.4
+    title: Resource documentation
+    description: Document resources required for AI system development and operation.
+    level: 2
+    lft: 95
+    rght: 96
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.4.3
+    name: ISO4-A.4-A.4.3
+    order: 2
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.4
+    title: Data resources
+    description: Manage data resources used in AI systems.
+    level: 2
+    lft: 97
+    rght: 98
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.4.4
+    name: ISO4-A.4-A.4.4
+    order: 3
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.4
+    title: Tooling resources
+    description: Manage tools used for AI system development and operation.
+    level: 2
+    lft: 99
+    rght: 100
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.4.5
+    name: ISO4-A.4-A.4.5
+    order: 4
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.4
+    title: System and computing resources
+    description: Manage computing infrastructure for AI systems.
+    level: 2
+    lft: 101
+    rght: 102
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.4.6
+    name: ISO4-A.4-A.4.6
+    order: 5
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.4
+    title: Human resources
+    description: Manage human resources involved in AI activities.
+    level: 2
+    lft: 103
+    rght: 104
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5
+    name: ISO4-A.5
+    order: 11
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4
+    title: Assessing impacts of AI systems
+    description: Controls for AI impact assessment.
+    level: 1
+    lft: 106
+    rght: 115
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.2
+    name: ISO4-A.5-A.5.2
+    order: 1
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.5
+    title: AI system impact assessment process
+    description: Establish processes for assessing AI system impacts.
+    level: 2
+    lft: 107
+    rght: 108
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.3
+    name: ISO4-A.5-A.5.3
+    order: 2
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.5
+    title: Documentation of AI system impact assessments
+    description: Document AI system impact assessments.
+    level: 2
+    lft: 109
+    rght: 110
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.4
+    name: ISO4-A.5-A.5.4
+    order: 3
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.5
+    title: Assessing AI system impact on individuals or groups of individuals
+    description: Assess impacts on individuals or groups affected by AI systems.
+    level: 2
+    lft: 111
+    rght: 112
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.5.5
+    name: ISO4-A.5-A.5.5
+    order: 4
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.5
+    title: Assessing societal impacts of AI systems
+    description: Assess broader societal impacts of AI systems.
+    level: 2
+    lft: 113
+    rght: 114
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.6
+    name: ISO4-A.6
+    order: 12
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4
+    title: AI system life cycle
+    description: Controls for AI system development and operation lifecycle.
+    level: 1
+    lft: 116
+    rght: 139
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.6.1
+    name: ISO4-A.6-A.6.1
+    order: 1
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.6
+    title: Management guidance for AI system development
+    description: Management guidance for responsible AI development.
+    level: 2
+    lft: 117
+    rght: 122
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.6.1.2
+    name: ISO4-A.6-A.6.1-A.6.1.2
+    order: 1
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.6-A.6.1
+    title: Objectives for responsible development of AI system
+    description: Define objectives for responsible AI system development.
+    level: 3
+    lft: 118
+    rght: 119
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.6.1.3
+    name: ISO4-A.6-A.6.1-A.6.1.3
+    order: 2
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.6-A.6.1
+    title: Processes for responsible AI system design and development
+    description: Establish processes for responsible AI design and development.
+    level: 3
+    lft: 120
+    rght: 121
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.6.2
+    name: ISO4-A.6-A.6.2
+    order: 2
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.6
+    title: AI system life cycle
+    description: Controls across AI system lifecycle stages.
+    level: 2
+    lft: 123
+    rght: 138
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.6.2.2
+    name: ISO4-A.6-A.6.2-A.6.2.2
+    order: 1
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.6-A.6.2
+    title: AI system requirements and specification
+    description: Define and document AI system requirements and specifications.
+    level: 3
+    lft: 124
+    rght: 125
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.6.2.3
+    name: ISO4-A.6-A.6.2-A.6.2.3
+    order: 2
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.6-A.6.2
+    title: Documentation of AI system design and development
+    description: Document AI system design and development activities.
+    level: 3
+    lft: 126
+    rght: 127
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.6.2.4
+    name: ISO4-A.6-A.6.2-A.6.2.4
+    order: 3
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.6-A.6.2
+    title: AI system verification and validation
+    description: Verify and validate AI systems against requirements.
+    level: 3
+    lft: 128
+    rght: 129
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.6.2.5
+    name: ISO4-A.6-A.6.2-A.6.2.5
+    order: 4
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.6-A.6.2
+    title: AI system deployment
+    description: Control deployment of AI systems into production.
+    level: 3
+    lft: 130
+    rght: 131
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.6.2.6
+    name: ISO4-A.6-A.6.2-A.6.2.6
+    order: 5
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.6-A.6.2
+    title: AI system operation and monitoring
+    description: Monitor AI system operation and performance.
+    level: 3
+    lft: 132
+    rght: 133
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.6.2.7
+    name: ISO4-A.6-A.6.2-A.6.2.7
+    order: 6
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.6-A.6.2
+    title: AI system technical documentation
+    description: Maintain technical documentation for AI systems.
+    level: 3
+    lft: 134
+    rght: 135
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.6.2.8
+    name: ISO4-A.6-A.6.2-A.6.2.8
+    order: 7
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.6-A.6.2
+    title: AI system recording of event logs
+    description: Record event logs for AI system activities.
+    level: 3
+    lft: 136
+    rght: 137
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.7
+    name: ISO4-A.7
+    order: 13
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4
+    title: Data for AI systems
+    description: Controls for data management in AI systems.
+    level: 1
+    lft: 140
+    rght: 151
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.7.2
+    name: ISO4-A.7-A.7.2
+    order: 1
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.7
+    title: Data for development and enhancement of AI system
+    description: Manage data used for AI system development and enhancement.
+    level: 2
+    lft: 141
+    rght: 142
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.7.3
+    name: ISO4-A.7-A.7.3
+    order: 2
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.7
+    title: Acquisition of data
+    description: Control acquisition of data for AI systems.
+    level: 2
+    lft: 143
+    rght: 144
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.7.4
+    name: ISO4-A.7-A.7.4
+    order: 3
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.7
+    title: Quality of data for AI systems
+    description: Ensure data quality meets AI system requirements.
+    level: 2
+    lft: 145
+    rght: 146
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.7.5
+    name: ISO4-A.7-A.7.5
+    order: 4
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.7
+    title: Data provenance
+    description: Track and document data origin and lineage.
+    level: 2
+    lft: 147
+    rght: 148
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.7.6
+    name: ISO4-A.7-A.7.6
+    order: 5
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.7
+    title: Data preparation
+    description: Control data preparation processes for AI systems.
+    level: 2
+    lft: 149
+    rght: 150
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8
+    name: ISO4-A.8
+    order: 14
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4
+    title: Information for interested parties of AI systems
+    description: Controls for stakeholder information and communication.
+    level: 1
+    lft: 152
+    rght: 161
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.2
+    name: ISO4-A.8-A.8.2
+    order: 1
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.8
+    title: System documentation and information for users
+    description: Provide system documentation and user information.
+    level: 2
+    lft: 153
+    rght: 154
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.3
+    name: ISO4-A.8-A.8.3
+    order: 2
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.8
+    title: External reporting
+    description: Enable relevant parties to report negative effects.
+    level: 2
+    lft: 155
+    rght: 156
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.4
+    name: ISO4-A.8-A.8.4
+    order: 3
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.8
+    title: Communication of incidents
+    description: Communicate AI-related incidents to relevant parties.
+    level: 2
+    lft: 157
+    rght: 158
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.8.5
+    name: ISO4-A.8-A.8.5
+    order: 4
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.8
+    title: Information for interested parties
+    description: Provide information to interested parties about AI systems.
+    level: 2
+    lft: 159
+    rght: 160
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.9
+    name: ISO4-A.9
+    order: 15
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4
+    title: Use of AI systems
+    description: Controls for responsible use of AI systems.
+    level: 1
+    lft: 162
+    rght: 169
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.9.2
+    name: ISO4-A.9-A.9.2
+    order: 1
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.9
+    title: Processes for responsible use of AI systems
+    description: Establish processes for responsible AI system use.
+    level: 2
+    lft: 163
+    rght: 164
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.9.3
+    name: ISO4-A.9-A.9.3
+    order: 2
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.9
+    title: Objectives for responsible use of AI system
+    description: Define objectives for responsible use of AI systems.
+    level: 2
+    lft: 165
+    rght: 166
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.9.4
+    name: ISO4-A.9-A.9.4
+    order: 3
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.9
+    title: Intended use of the AI system
+    description: Document and communicate intended use of AI systems.
+    level: 2
+    lft: 167
+    rght: 168
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.10
+    name: ISO4-A.10
+    order: 16
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4
+    title: Third-party and customer relationships
+    description: Controls for third-party and customer relationships.
+    level: 1
+    lft: 170
+    rght: 177
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.10.2
+    name: ISO4-A.10-A.10.2
+    order: 1
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.10
+    title: Allocating responsibilities
+    description: Allocate AI-related responsibilities between parties.
+    level: 2
+    lft: 171
+    rght: 172
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.10.3
+    name: ISO4-A.10-A.10.3
+    order: 2
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.10
+    title: Suppliers
+    description: Manage suppliers involved in AI system activities.
+    level: 2
+    lft: 173
+    rght: 174
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.10.4
+    name: ISO4-A.10-A.10.4
+    order: 3
+    framework:
+    - ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
+    parent:
+    - ISO4-A.10
+    title: Customers
+    description: Manage customer relationships for AI systems.
+    level: 2
+    lft: 175
+    rght: 176
+    tree_id: 1

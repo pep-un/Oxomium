@@ -1,0 +1,654 @@
+# Generated from CISO Assistant library file: cer-directive.yaml
+# Library URN: urn:intuitem:risk:library:cer-directive
+# Source copyright: European Union law
+- model: conformity.framework
+  fields:
+    name: CER directive (Critical Entities Resilience)
+    version: 2022
+    publish_by: EU
+    type: LAW
+    language: en
+- model: conformity.requirement
+  fields:
+    code: CERD
+    name: CERD
+    order: 1
+    framework:
+    - CER directive (Critical Entities Resilience)
+    parent: null
+    title: CER directive (Critical Entities Resilience)
+    description: 'Entity-facing obligations from Chapter III of Directive (EU) 2022/2557
+      on the resilience of critical entities. Core scope: risk assessment (Article
+      12), resilience measures (Article 13) and incident notification (Article 15);
+      Article 14 (background checks) is included with only its substantive content
+      requirements (14.3) assessable. Articles 16 (standards) and 17 (critical entities
+      of particular European significance), umbrella and permissive paragraphs (12.2.sp2,
+      13.1, 14.1, 14.2), and competent-authority follow-up duties (15.3, 15.4) are
+      included as non-assessable context. Member-State-level duties from Chapters
+      I, II, IV and V are out of scope and not modelled here.'
+    level: 0
+    lft: 1
+    rght: 64
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: art12
+    name: CERD-art12
+    order: 1
+    framework:
+    - CER directive (Critical Entities Resilience)
+    parent:
+    - CERD
+    title: Article 12
+    description: Risk assessment by critical entities
+    level: 1
+    lft: 2
+    rght: 9
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '12.1'
+    name: CERD-art12-12.1
+    order: 1
+    framework:
+    - CER directive (Critical Entities Resilience)
+    parent:
+    - CERD-art12
+    title: '12.1'
+    description: Notwithstanding the deadline set out in Article 6(3), second subparagraph,
+      Member States shall ensure that critical entities carry out a risk assessment
+      within nine months of receiving the notification referred to in Article 6(3),
+      whenever necessary subsequently, and at least every four years, on the basis
+      of Member State risk assessments and other relevant sources of information,
+      in order to assess all relevant risks that could disrupt the provision of their
+      essential services ("critical entity risk assessment").
+    level: 2
+    lft: 3
+    rght: 4
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '12.2'
+    name: CERD-art12-12.2
+    order: 2
+    framework:
+    - CER directive (Critical Entities Resilience)
+    parent:
+    - CERD-art12
+    title: '12.2'
+    description: Critical entity risk assessments shall account for all the relevant
+      natural and man-made risks which could lead to an incident, including those
+      of a cross-sectoral or cross-border nature, accidents, natural disasters, public
+      health emergencies and hybrid threats and other antagonistic threats, including
+      terrorist offences as provided for in Directive (EU) 2017/541. A critical entity
+      risk assessment shall take into account the extent to which other sectors as
+      set out in the Annex depend on the essential service provided by the critical
+      entity and the extent to which that critical entity depends on essential services
+      provided by other entities in such other sectors, including, where relevant,
+      in neighbouring Member States and third countries.
+    level: 2
+    lft: 5
+    rght: 8
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 12.2.sp2
+    name: CERD-art12-12.2-12.2.sp2
+    order: 1
+    framework:
+    - CER directive (Critical Entities Resilience)
+    parent:
+    - CERD-art12-12.2
+    title: 12.2.sp2
+    description: Where a critical entity has carried out other risk assessments or
+      drawn up documents pursuant to obligations laid down in other legal acts that
+      are relevant for its critical entity risk assessment, it may use those assessments
+      and documents to meet the requirements set out in this Article. When exercising
+      its supervisory functions, the competent authority may declare an existing risk
+      assessment carried out by a critical entity that addresses the risks and extent
+      of dependence referred to in the first subparagraph of this paragraph as compliant,
+      in whole or in part, with the obligations under this Article.
+    level: 3
+    lft: 6
+    rght: 7
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: art13
+    name: CERD-art13
+    order: 2
+    framework:
+    - CER directive (Critical Entities Resilience)
+    parent:
+    - CERD
+    title: Article 13
+    description: Resilience measures of critical entities
+    level: 1
+    lft: 10
+    rght: 31
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '13.1'
+    name: CERD-art13-13.1
+    order: 1
+    framework:
+    - CER directive (Critical Entities Resilience)
+    parent:
+    - CERD-art13
+    title: '13.1'
+    description: 'Member States shall ensure that critical entities take appropriate
+      and proportionate technical, security and organisational measures to ensure
+      their resilience, based on the relevant information provided by Member States
+      on the Member State risk assessment and on the outcomes of the critical entity
+      risk assessment, including measures necessary to:'
+    level: 2
+    lft: 11
+    rght: 26
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 13.1.a
+    name: CERD-art13-13.1-13.1.a
+    order: 1
+    framework:
+    - CER directive (Critical Entities Resilience)
+    parent:
+    - CERD-art13-13.1
+    title: 13.1.a
+    description: prevent incidents from occurring, duly considering disaster risk
+      reduction and climate adaptation measures;
+    level: 3
+    lft: 12
+    rght: 13
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 13.1.b
+    name: CERD-art13-13.1-13.1.b
+    order: 2
+    framework:
+    - CER directive (Critical Entities Resilience)
+    parent:
+    - CERD-art13-13.1
+    title: 13.1.b
+    description: ensure adequate physical protection of their premises and critical
+      infrastructure, duly considering, for example, fencing, barriers, perimeter
+      monitoring tools and routines, detection equipment and access controls;
+    level: 3
+    lft: 14
+    rght: 15
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 13.1.c
+    name: CERD-art13-13.1-13.1.c
+    order: 3
+    framework:
+    - CER directive (Critical Entities Resilience)
+    parent:
+    - CERD-art13-13.1
+    title: 13.1.c
+    description: respond to, resist and mitigate the consequences of incidents, duly
+      considering the implementation of risk and crisis management procedures and
+      protocols and alert routines;
+    level: 3
+    lft: 16
+    rght: 17
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 13.1.d
+    name: CERD-art13-13.1-13.1.d
+    order: 4
+    framework:
+    - CER directive (Critical Entities Resilience)
+    parent:
+    - CERD-art13-13.1
+    title: 13.1.d
+    description: recover from incidents, duly considering business continuity measures
+      and the identification of alternative supply chains, in order to resume the
+      provision of the essential service;
+    level: 3
+    lft: 18
+    rght: 19
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 13.1.e
+    name: CERD-art13-13.1-13.1.e
+    order: 5
+    framework:
+    - CER directive (Critical Entities Resilience)
+    parent:
+    - CERD-art13-13.1
+    title: 13.1.e
+    description: ensure adequate employee security management, duly considering measures
+      such as setting out categories of personnel who exercise critical functions,
+      establishing access rights to premises, critical infrastructure and sensitive
+      information, setting up procedures for background checks in accordance with
+      Article 14 and designating the categories of persons who are required to undergo
+      such background checks, and laying down appropriate training requirements and
+      qualifications;
+    level: 3
+    lft: 20
+    rght: 21
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 13.1.f
+    name: CERD-art13-13.1-13.1.f
+    order: 6
+    framework:
+    - CER directive (Critical Entities Resilience)
+    parent:
+    - CERD-art13-13.1
+    title: 13.1.f
+    description: raise awareness about the measures referred to in points (a) to (e)
+      among relevant personnel, duly considering training courses, information materials
+      and exercises.
+    level: 3
+    lft: 22
+    rght: 23
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 13.1.sp2
+    name: CERD-art13-13.1-13.1.sp2
+    order: 7
+    framework:
+    - CER directive (Critical Entities Resilience)
+    parent:
+    - CERD-art13-13.1
+    title: 13.1.sp2
+    description: For the purposes of the first subparagraph, point (e), Member States
+      shall ensure that critical entities take into account the personnel of external
+      service providers when setting out categories of personnel who exercise critical
+      functions.
+    level: 3
+    lft: 24
+    rght: 25
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '13.2'
+    name: CERD-art13-13.2
+    order: 2
+    framework:
+    - CER directive (Critical Entities Resilience)
+    parent:
+    - CERD-art13
+    title: '13.2'
+    description: Member States shall ensure that critical entities have in place and
+      apply a resilience plan or equivalent document or documents which describe the
+      measures taken pursuant to paragraph 1. Where critical entities have drawn up
+      documents or taken measures pursuant to obligations laid down in other legal
+      acts that are relevant for the measures referred to in paragraph 1, they may
+      use those documents and measures to meet the requirements set out in this Article.
+      When exercising its supervisory functions, the competent authority may declare
+      existing resilience-enhancing measures taken by a critical entity that address,
+      in an appropriate and proportionate manner, the technical, security and organisational
+      measures referred to in paragraph 1 as compliant, in whole or in part, with
+      the obligations under this Article.
+    level: 2
+    lft: 27
+    rght: 28
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '13.3'
+    name: CERD-art13-13.3
+    order: 3
+    framework:
+    - CER directive (Critical Entities Resilience)
+    parent:
+    - CERD-art13
+    title: '13.3'
+    description: Member States shall ensure that each critical entity designates a
+      liaison officer or equivalent as the point of contact with the competent authorities.
+    level: 2
+    lft: 29
+    rght: 30
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: art14
+    name: CERD-art14
+    order: 3
+    framework:
+    - CER directive (Critical Entities Resilience)
+    parent:
+    - CERD
+    title: Article 14
+    description: Background checks
+    level: 1
+    lft: 32
+    rght: 39
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '14.1'
+    name: CERD-art14-14.1
+    order: 1
+    framework:
+    - CER directive (Critical Entities Resilience)
+    parent:
+    - CERD-art14
+    title: '14.1'
+    description: 'Member States shall specify the conditions under which a critical
+      entity is permitted, in duly reasoned cases and taking into account the Member
+      State risk assessment, to submit requests for background checks on persons who:
+
+      (a) hold sensitive roles in or for the benefit of the critical entity, in particular
+      in relation to the resilience of the critical entity;
+
+      (b) are authorised to directly or remotely access its premises, information
+      or control systems, including in connection with the security of the critical
+      entity;
+
+      (c) are under consideration for recruitment to positions that fall under the
+      criteria set out in point (a) or (b).'
+    level: 2
+    lft: 33
+    rght: 34
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '14.2'
+    name: CERD-art14-14.2
+    order: 2
+    framework:
+    - CER directive (Critical Entities Resilience)
+    parent:
+    - CERD-art14
+    title: '14.2'
+    description: Requests as referred to in paragraph 1 of this Article shall be assessed
+      within a reasonable timeframe and processed in accordance with national law
+      and procedures and relevant and applicable Union law, including Regulation (EU)
+      2016/679 and Directive (EU) 2016/680 of the European Parliament and of the Council.
+      Background checks shall be proportionate and strictly limited to what is necessary.
+      They shall be carried out for the sole purpose of evaluating a potential security
+      risk to the critical entity concerned.
+    level: 2
+    lft: 35
+    rght: 36
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '14.3'
+    name: CERD-art14-14.3
+    order: 3
+    framework:
+    - CER directive (Critical Entities Resilience)
+    parent:
+    - CERD-art14
+    title: '14.3'
+    description: 'A background check as referred to in paragraph 1 shall, at least:
+
+      (a) corroborate the identity of the person who is the subject of the background
+      check;
+
+      (b) check the criminal records of that person with regards to offences which
+      would be relevant for a specific position.
+
+      When carrying out background checks, Member States shall use the European Criminal
+      Records Information System in accordance with the procedures set out in Framework
+      Decision 2009/315/JHA and, where relevant and applicable, Regulation (EU) 2019/816
+      for the purpose of obtaining information from criminal records held by other
+      Member States. The central authorities referred to in Article 3(1) of Framework
+      Decision 2009/315/JHA and in Article 3, point (5), of Regulation (EU) 2019/816
+      shall provide replies to requests for such information within 10 working days
+      from the date on which the request was received in accordance with Article 8(1)
+      of Framework Decision 2009/315/JHA.'
+    level: 2
+    lft: 37
+    rght: 38
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: art15
+    name: CERD-art15
+    order: 4
+    framework:
+    - CER directive (Critical Entities Resilience)
+    parent:
+    - CERD
+    title: Article 15
+    description: Incident notification
+    level: 1
+    lft: 40
+    rght: 49
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '15.1'
+    name: CERD-art15-15.1
+    order: 1
+    framework:
+    - CER directive (Critical Entities Resilience)
+    parent:
+    - CERD-art15
+    title: '15.1'
+    description: 'Member States shall ensure that critical entities notify the competent
+      authority, without undue delay, of incidents that significantly disrupt or have
+      the potential to significantly disrupt the provision of essential services.
+      Member States shall ensure that, unless operationally unable to do so, critical
+      entities submit an initial notification no later than 24 hours after becoming
+      aware of an incident, followed, where relevant, by a detailed report no later
+      than one month thereafter. In order to determine the significance of a disruption,
+      the following parameters shall, in particular, be taken into account:
+
+      (a) the number and proportion of users affected by the disruption;
+
+      (b) the duration of the disruption;
+
+      (c) the geographical area affected by the disruption, taking into account whether
+      the area is geographically isolated.
+
+      Where an incident has or might have a significant impact on the continuity of
+      the provision of essential services to or in six or more Member States, the
+      competent authorities of the Member States affected by the incident shall notify
+      the Commission of that incident.'
+    level: 2
+    lft: 41
+    rght: 42
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '15.2'
+    name: CERD-art15-15.2
+    order: 2
+    framework:
+    - CER directive (Critical Entities Resilience)
+    parent:
+    - CERD-art15
+    title: '15.2'
+    description: Notifications as referred to in paragraph 1, first subparagraph,
+      shall include any available information necessary to enable the competent authority
+      to understand the nature, cause and possible consequences of the incident, including
+      any available information necessary to determine any cross-border impact of
+      the incident. Such notifications shall not subject critical entities to increased
+      liability.
+    level: 2
+    lft: 43
+    rght: 44
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '15.3'
+    name: CERD-art15-15.3
+    order: 3
+    framework:
+    - CER directive (Critical Entities Resilience)
+    parent:
+    - CERD-art15
+    title: '15.3'
+    description: On the basis of the information provided by a critical entity in
+      a notification as referred to in paragraph 1, the relevant competent authority,
+      via the single point of contact, shall inform the single point of contact of
+      other affected Member States where the incident has or might have a significant
+      impact on critical entities and the continuity of the provision of essential
+      services to or in one or more other Member States. Single points of contact
+      sending and receiving information pursuant to the first subparagraph shall,
+      in accordance with Union or national law, treat that information in a way that
+      respects its confidentiality and protects the security and commercial interest
+      of the critical entity concerned.
+    level: 2
+    lft: 45
+    rght: 46
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '15.4'
+    name: CERD-art15-15.4
+    order: 4
+    framework:
+    - CER directive (Critical Entities Resilience)
+    parent:
+    - CERD-art15
+    title: '15.4'
+    description: As soon as possible following a notification as referred to in paragraph
+      1, the competent authority concerned shall provide the critical entity concerned
+      with relevant follow-up information, including information that could support
+      that critical entity's effective response to the incident in question. Member
+      States shall inform the public where they determine that it would be in the
+      public interest to do so.
+    level: 2
+    lft: 47
+    rght: 48
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: art16
+    name: CERD-art16
+    order: 5
+    framework:
+    - CER directive (Critical Entities Resilience)
+    parent:
+    - CERD
+    title: Article 16
+    description: Standards
+    level: 1
+    lft: 50
+    rght: 53
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '16.1'
+    name: CERD-art16-16.1
+    order: 1
+    framework:
+    - CER directive (Critical Entities Resilience)
+    parent:
+    - CERD-art16
+    title: '16.1'
+    description: In order to promote the convergent implementation of this Directive,
+      Member States shall, where useful and without imposing or discriminating in
+      favour of the use of a particular type of technology, encourage the use of European
+      and international standards and technical specifications relevant to the security
+      and resilience measures applicable to critical entities.
+    level: 2
+    lft: 51
+    rght: 52
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: art17
+    name: CERD-art17
+    order: 6
+    framework:
+    - CER directive (Critical Entities Resilience)
+    parent:
+    - CERD
+    title: Article 17
+    description: Identification of critical entities of particular European significance
+    level: 1
+    lft: 54
+    rght: 63
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '17.1'
+    name: CERD-art17-17.1
+    order: 1
+    framework:
+    - CER directive (Critical Entities Resilience)
+    parent:
+    - CERD-art17
+    title: '17.1'
+    description: 'An entity shall be considered a critical entity of particular European
+      significance where it:
+
+      (a) has been identified as a critical entity pursuant to Article 6(1);
+
+      (b) provides the same or similar essential services to or in six or more Member
+      States; and
+
+      (c) has been notified pursuant to paragraph 3 of this Article.'
+    level: 2
+    lft: 55
+    rght: 56
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '17.2'
+    name: CERD-art17-17.2
+    order: 2
+    framework:
+    - CER directive (Critical Entities Resilience)
+    parent:
+    - CERD-art17
+    title: '17.2'
+    description: Member States shall ensure that a critical entity, following the
+      notification referred to in Article 6(3), informs its competent authority where
+      it provides essential services to or in six or more Member States. In such a
+      case, Member States shall ensure that the critical entity informs its competent
+      authority of the essential services it provides to or in those Member States
+      and of the Member States to which or in which it provides such essential services.
+      Member States shall notify the Commission, without undue delay, of the identity
+      of such critical entities and of the information they provide under this paragraph.
+    level: 2
+    lft: 57
+    rght: 58
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '17.3'
+    name: CERD-art17-17.3
+    order: 3
+    framework:
+    - CER directive (Critical Entities Resilience)
+    parent:
+    - CERD-art17
+    title: '17.3'
+    description: Where the Commission establishes, on the basis of the consultations
+      referred to in paragraph 2 of this Article, that the critical entity concerned
+      provides essential services to or in six or more Member States, the Commission
+      shall notify that critical entity, through its competent authority, that it
+      is considered a critical entity of particular European significance and inform
+      that critical entity of its obligations under this Chapter and the date from
+      which those obligations apply to it. Once the Commission informs the competent
+      authority of its decision to consider a critical entity as a critical entity
+      of particular European significance, the competent authority shall forward that
+      notification to that critical entity without undue delay.
+    level: 2
+    lft: 59
+    rght: 60
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '17.4'
+    name: CERD-art17-17.4
+    order: 4
+    framework:
+    - CER directive (Critical Entities Resilience)
+    parent:
+    - CERD-art17
+    title: '17.4'
+    description: This Chapter shall apply to the critical entity of particular European
+      significance concerned from the date of receipt of the notification referred
+      to in paragraph 3 of this Article.
+    level: 2
+    lft: 61
+    rght: 62
+    tree_id: 1

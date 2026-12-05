@@ -32,17 +32,33 @@ docker compose ps
 
 The Oxomium image entrypoint runs migrations and `collectstatic`. Nginx waits for the application health check and serves the shared static volume.
 
-## 3. Create an administrator
+## 3. Import optional data
+
+Load the reference frameworks into the application database:
+
+```shell
+docker compose exec web python manage.py loadframeworks
+```
+
+For a demo or test instance only, load the fictional organizations and assessment data separately:
+
+```shell
+docker compose exec web python manage.py loaddata conformity/fixtures/demo-data.yaml
+```
+
+Do not load the demo fixture into a production database.
+
+## 4. Create an administrator
 
 ```shell
 docker compose exec web python manage.py createsuperuser
 ```
 
-## 4. HTTPS
+## 5. HTTPS
 
 The supplied container Nginx template listens on HTTP. For a public production deployment, terminate TLS in front of the stack or adapt the Nginx container configuration and mount the certificate and private key read-only.
 
-## 5. Upgrade
+## 6. Upgrade
 
 Use the common [Upgrade Oxomium](../operations/upgrade.md) procedure. It includes backup, image update, validation, and rollback guidance.
 

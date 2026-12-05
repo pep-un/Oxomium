@@ -1,0 +1,439 @@
+- model: conformity.framework
+  fields:
+    name: Oxomium Demonstration Security Framework
+    version: 1
+    publish_by: Oxomium
+    type: OTHER
+    language: en
+- model: conformity.requirement
+  fields:
+    code: DEMO
+    name: DEMO
+    order: 1
+    framework:
+    - Oxomium Demonstration Security Framework
+    parent: null
+    title: Demonstration security baseline
+    description: A small fictional framework for exploring Oxomium features.
+    level: 0
+    lft: 1
+    rght: 12
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: GOV
+    name: DEMO-GOV
+    order: 1
+    framework:
+    - Oxomium Demonstration Security Framework
+    parent:
+    - DEMO
+    title: Security governance
+    description: Security responsibilities and policies are defined and reviewed.
+    level: 1
+    lft: 2
+    rght: 3
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: IAM
+    name: DEMO-IAM
+    order: 2
+    framework:
+    - Oxomium Demonstration Security Framework
+    parent:
+    - DEMO
+    title: Identity and access management
+    description: Access is authorized, reviewed, and removed when no longer needed.
+    level: 1
+    lft: 4
+    rght: 5
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AST
+    name: DEMO-AST
+    order: 3
+    framework:
+    - Oxomium Demonstration Security Framework
+    parent:
+    - DEMO
+    title: Asset management
+    description: Information assets are inventoried and assigned an owner.
+    level: 1
+    lft: 6
+    rght: 7
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: IR
+    name: DEMO-IR
+    order: 4
+    framework:
+    - Oxomium Demonstration Security Framework
+    parent:
+    - DEMO
+    title: Incident response
+    description: Security incidents are recorded, assessed, and handled.
+    level: 1
+    lft: 8
+    rght: 9
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: BCP
+    name: DEMO-BCP
+    order: 5
+    framework:
+    - Oxomium Demonstration Security Framework
+    parent:
+    - DEMO
+    title: Backup and continuity
+    description: Backups are protected and recovery procedures are tested.
+    level: 1
+    lft: 10
+    rght: 11
+    tree_id: 1
+- model: conformity.organization
+  fields:
+    name: Northstar Analytics (Demo)
+    administrative_id: DEMO-001
+    description: Fictional data analytics company used to demonstrate assessments and audit follow-up.
+    applicable_frameworks:
+    - - Oxomium Demonstration Security Framework
+- model: conformity.organization
+  fields:
+    name: Cedar Grove Health (Demo)
+    administrative_id: DEMO-002
+    description: Fictional healthcare provider used to demonstrate regulated-data controls.
+    applicable_frameworks:
+    - - Oxomium Demonstration Security Framework
+- model: conformity.organization
+  fields:
+    name: Meridian Retail (Demo)
+    administrative_id: DEMO-003
+    description: Fictional retailer used to demonstrate a second organization and audit history.
+    applicable_frameworks:
+    - - Oxomium Demonstration Security Framework
+- model: conformity.conformity
+  fields:
+    organization:
+    - Northstar Analytics (Demo)
+    requirement:
+    - DEMO-GOV
+    applicable: true
+    comment: Security roles and policy ownership are documented.
+    status: 90
+    status_justification: EXPT
+- model: conformity.conformity
+  fields:
+    organization:
+    - Northstar Analytics (Demo)
+    requirement:
+    - DEMO-IAM
+    applicable: true
+    comment: Quarterly access review is in progress.
+    status: 60
+    status_justification: FIN
+- model: conformity.conformity
+  fields:
+    organization:
+    - Northstar Analytics (Demo)
+    requirement:
+    - DEMO-AST
+    applicable: true
+    comment: Cloud asset inventory has several ownership gaps.
+    status: 45
+    status_justification: FIN
+- model: conformity.conformity
+  fields:
+    organization:
+    - Northstar Analytics (Demo)
+    requirement:
+    - DEMO-IR
+    applicable: true
+    comment: Incident escalation was tested this year.
+    status: 80
+    status_justification: CTRL
+- model: conformity.conformity
+  fields:
+    organization:
+    - Northstar Analytics (Demo)
+    requirement:
+    - DEMO-BCP
+    applicable: true
+    comment: Recovery test evidence is being collected.
+    status: 55
+    status_justification: ACT
+- model: conformity.conformity
+  fields:
+    organization:
+    - Cedar Grove Health (Demo)
+    requirement:
+    - DEMO-GOV
+    applicable: true
+    comment: Governance review completed for the current year.
+    status: 85
+    status_justification: EXPT
+- model: conformity.conformity
+  fields:
+    organization:
+    - Cedar Grove Health (Demo)
+    requirement:
+    - DEMO-IAM
+    applicable: true
+    comment: Privileged account recertification needs improvement.
+    status: 50
+    status_justification: FIN
+- model: conformity.conformity
+  fields:
+    organization:
+    - Cedar Grove Health (Demo)
+    requirement:
+    - DEMO-AST
+    applicable: true
+    comment: Clinical system assets are inventoried.
+    status: 75
+    status_justification: CTRL
+- model: conformity.conformity
+  fields:
+    organization:
+    - Cedar Grove Health (Demo)
+    requirement:
+    - DEMO-IR
+    applicable: true
+    comment: A tabletop exercise is planned.
+    status: 65
+    status_justification: ACT
+- model: conformity.conformity
+  fields:
+    organization:
+    - Cedar Grove Health (Demo)
+    requirement:
+    - DEMO-BCP
+    applicable: true
+    comment: Restore testing is performed twice yearly.
+    status: 90
+    status_justification: CTRL
+- model: conformity.conformity
+  fields:
+    organization:
+    - Meridian Retail (Demo)
+    requirement:
+    - DEMO-GOV
+    applicable: true
+    comment: Policy owner and review cadence are assigned.
+    status: 80
+    status_justification: EXPT
+- model: conformity.conformity
+  fields:
+    organization:
+    - Meridian Retail (Demo)
+    requirement:
+    - DEMO-IAM
+    applicable: true
+    comment: Joiner and leaver workflows are documented.
+    status: 75
+    status_justification: CTRL
+- model: conformity.conformity
+  fields:
+    organization:
+    - Meridian Retail (Demo)
+    requirement:
+    - DEMO-AST
+    applicable: true
+    comment: Store and payment assets are included in the inventory.
+    status: 85
+    status_justification: EXPT
+- model: conformity.conformity
+  fields:
+    organization:
+    - Meridian Retail (Demo)
+    requirement:
+    - DEMO-IR
+    applicable: true
+    comment: Incident response contacts need an out-of-hours update.
+    status: 55
+    status_justification: FIN
+- model: conformity.conformity
+  fields:
+    organization:
+    - Meridian Retail (Demo)
+    requirement:
+    - DEMO-BCP
+    applicable: true
+    comment: Backup restore evidence is available for core systems.
+    status: 70
+    status_justification: CTRL
+- model: conformity.audit
+  fields:
+    name: Northstar annual security audit (Demo)
+    organization:
+    - Northstar Analytics (Demo)
+    description: Sample internal audit covering access reviews, asset ownership, and recovery testing.
+    conclusion: Controls are generally established; access review and asset ownership actions remain open.
+    auditor: Oxomium Demo Auditor
+    audited_frameworks:
+    - - Oxomium Demonstration Security Framework
+    start_date: 2026-10-05
+    end_date: 2026-10-09
+    report_date: 2026-10-16
+    type: INT
+- model: conformity.audit
+  fields:
+    name: Cedar Grove incident response review (Demo)
+    organization:
+    - Cedar Grove Health (Demo)
+    description: Sample follow-up review of incident handling and privileged access.
+    conclusion: Incident-response procedures are defined, with an exercise and access-review improvements scheduled.
+    auditor: Oxomium Demo Auditor
+    audited_frameworks:
+    - - Oxomium Demonstration Security Framework
+    start_date: 2026-11-02
+    end_date: 2026-11-03
+    report_date: 2026-11-10
+    type: INT
+- model: conformity.finding
+  fields:
+    name: Incomplete access recertification
+    short_description: Privileged access reviews are not consistently evidenced
+    description: The audit sample found privileged accounts without evidence of timely owner recertification.
+    observation: Two sampled service accounts had no recorded review in the latest quarter.
+    recommendation: Assign an accountable reviewer and retain dated approval evidence for each review cycle.
+    reference: DEMO-IAM-01
+    audit:
+    - Northstar Analytics (Demo)
+    - Northstar annual security audit (Demo)
+    - '2026-10-05'
+    severity: MAJ
+    archived: false
+- model: conformity.finding
+  fields:
+    name: Cloud asset ownership gaps
+    short_description: Several cloud assets have no assigned business owner
+    description: The asset register does not consistently identify a business owner for cloud resources.
+    observation: Ownership gaps can delay risk decisions and incident response.
+    recommendation: Reconcile the cloud inventory with the platform account list and assign owners.
+    reference: DEMO-AST-02
+    audit:
+    - Northstar Analytics (Demo)
+    - Northstar annual security audit (Demo)
+    - '2026-10-05'
+    severity: MIN
+    archived: false
+- model: conformity.finding
+  fields:
+    name: Incident contact list update
+    short_description: Out-of-hours escalation contacts need review
+    description: The incident contact list contains one outdated out-of-hours escalation entry.
+    observation: The primary escalation path was available during the audit.
+    recommendation: Confirm the backup contact and record the next review date.
+    reference: DEMO-IR-01
+    audit:
+    - Cedar Grove Health (Demo)
+    - Cedar Grove incident response review (Demo)
+    - '2026-11-02'
+    severity: OBS
+    archived: false
+- model: conformity.action
+  fields:
+    title: Complete quarterly privileged-access recertification
+    create_date: 2026-10-16
+    update_date: 2026-11-20
+    status: '3'
+    status_comment: Review campaign is underway; remaining service-account owners have been contacted.
+    active: true
+    priority: 1
+    description: Establish an auditable quarterly review for privileged accounts and service identities.
+    organization:
+    - Northstar Analytics (Demo)
+    associated_conformity:
+    - - Northstar Analytics (Demo)
+      - DEMO-IAM
+    associated_findings:
+    - - Northstar Analytics (Demo)
+      - Northstar annual security audit (Demo)
+      - '2026-10-05'
+      - DEMO-IAM-01
+    plan_start_date: 2026-10-20
+    plan_end_date: 2026-12-20
+    plan_comment: Confirm ownership, collect approvals, then verify sampled accounts.
+    implement_start_date: 2026-11-01
+    implement_end_date: 2026-12-20
+    implement_status: 60
+    implement_comment: Most account owners have completed their review.
+- model: conformity.action
+  fields:
+    title: Reconcile cloud assets and assign owners
+    create_date: 2026-10-16
+    update_date: 2026-11-12
+    status: '2'
+    status_comment: Data sources and asset owners are being agreed.
+    active: true
+    priority: 2
+    description: Reconcile cloud resources with the asset register and document accountable owners.
+    organization:
+    - Northstar Analytics (Demo)
+    associated_conformity:
+    - - Northstar Analytics (Demo)
+      - DEMO-AST
+    associated_findings:
+    - - Northstar Analytics (Demo)
+      - Northstar annual security audit (Demo)
+      - '2026-10-05'
+      - DEMO-AST-02
+    plan_start_date: 2026-11-01
+    plan_end_date: 2027-01-31
+    plan_comment: Compare cloud inventory exports, resolve duplicates, and obtain owner sign-off.
+- model: conformity.control
+  fields:
+    title: Quarterly privileged-access review
+    description: Verify privileged access is approved, appropriate, and periodically recertified.
+    organization:
+    - Northstar Analytics (Demo)
+    conformity:
+    - - Northstar Analytics (Demo)
+      - DEMO-IAM
+    frequency: 4
+    level: 2
+- model: conformity.control
+  fields:
+    title: Scheduled backup restore test
+    description: Restore a protected backup and record recovery time and data integrity evidence.
+    organization:
+    - Cedar Grove Health (Demo)
+    conformity:
+    - - Cedar Grove Health (Demo)
+      - DEMO-BCP
+    frequency: 2
+    level: 1
+- model: conformity.controlpoint
+  fields:
+    control:
+    - Northstar Analytics (Demo)
+    - Quarterly privileged-access review
+    control_date: null
+    period_start_date: 2026-10-01
+    period_end_date: 2026-12-31
+    status: TOBE
+    comment: Q4 review is in progress.
+- model: conformity.controlpoint
+  fields:
+    control:
+    - Cedar Grove Health (Demo)
+    - Scheduled backup restore test
+    control_date: 2026-06-15 12:00:00+00:00
+    period_start_date: 2026-04-01
+    period_end_date: 2026-06-30
+    status: OK
+    comment: Restore completed and evidence reviewed.
+- model: conformity.controlpoint
+  fields:
+    control:
+    - Cedar Grove Health (Demo)
+    - Scheduled backup restore test
+    control_date: null
+    period_start_date: 2026-10-01
+    period_end_date: 2026-12-31
+    status: SCHD
+    comment: Planned restore test for Q4.

@@ -1,0 +1,620 @@
+- model: conformity.framework
+  fields:
+    name: Guideline for a healthy IS
+    version: 0
+    publish_by: ANSSI
+    type: RECO
+    language: en
+- model: conformity.requirement
+  fields:
+    code: GHIS
+    name: GHIS
+    order: 1
+    framework:
+    - Guideline for a healthy IS
+    parent: null
+    title: Guideline for a healthy information system
+    description: ''
+    level: 0
+    lft: 1
+    rght: 74
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: TRAIN
+    name: GHIS-TRAIN
+    order: 1
+    framework:
+    - Guideline for a healthy IS
+    parent:
+    - GHIS
+    title: RAISE AWARENESS AND TRAIN
+    description: ''
+    level: 1
+    lft: 2
+    rght: 9
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: OPS
+    name: GHIS-TRAIN-OPS
+    order: 1
+    framework:
+    - Guideline for a healthy IS
+    parent:
+    - GHIS-TRAIN
+    title: Train the operational teams in information system security
+    description: The operational teams (network, security and system administrators, project managers, developers, <abbr title="chief
+      information security officer" >CISO</abbr>) have special access to the information system. They can, inadvertently or
+      through not understanding the consequences of certain practices, carry out operations creating vulnerabilities.
+    level: 2
+    lft: 3
+    rght: 4
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: USER
+    name: GHIS-TRAIN-USER
+    order: 2
+    framework:
+    - Guideline for a healthy IS
+    parent:
+    - GHIS-TRAIN
+    title: Raise users’ awareness about basic information security
+    description: Each user is a part of the information system chain. To this end, as he enters the organization, he must
+      be informed of the security stakes, the rules to respect and the proper behaviour to adopt in terms of information system
+      security by awareness raising and training actions.
+    level: 2
+    lft: 5
+    rght: 6
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: OUT
+    name: GHIS-TRAIN-OUT
+    order: 3
+    framework:
+    - Guideline for a healthy IS
+    parent:
+    - GHIS-TRAIN
+    title: Control outsourced services
+    description: When an organization wants to outsource its information system or data, it must assess, in advance, the risks
+      specific to outsourced services (controlling the information system, remote actions, shared hosting, etc.) in order
+      to take into account the needs ans suitable security measures when creating the requirements applicable to the future
+      service provider. The information security system risks inherent in this type of approach may be linked to the context
+      of the outsourcing operation, but also deficient or incomplete contractual specifications.
+    level: 2
+    lft: 7
+    rght: 8
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: KNOW
+    name: GHIS-KNOW
+    order: 2
+    framework:
+    - Guideline for a healthy IS
+    parent:
+    - GHIS
+    title: KNOW THE INFORMATION SYSTEM
+    description: ''
+    level: 1
+    lft: 10
+    rght: 19
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SEN
+    name: GHIS-KNOW-SEN
+    order: 1
+    framework:
+    - Guideline for a healthy IS
+    parent:
+    - GHIS-KNOW
+    title: Identify the most sensitive information and servers and maintain a network diagram
+    description: Each organization has sensitive data. This data can be on its own activity (intellectual property, expertise,
+      etc.) or its customers, individuals or users (personal data, contracts, etc.). In order to effectively protect your
+      data, identifying it is essential.
+    level: 2
+    lft: 11
+    rght: 12
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PUSER
+    name: GHIS-KNOW-PUSER
+    order: 2
+    framework:
+    - Guideline for a healthy IS
+    parent:
+    - GHIS-KNOW
+    title: Have an exhaustive inventory of privileged accounts and keep it updated
+    description: Accounts benefiting from specific permissions are preferred targets for the attackers who want to obtain
+      as wide an access as possible to the information system. They must therefore be subject to very specific attention.
+    level: 2
+    lft: 13
+    rght: 14
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: HR
+    name: GHIS-KNOW-HR
+    order: 3
+    framework:
+    - Guideline for a healthy IS
+    parent:
+    - GHIS-KNOW
+    title: Organise the procedures relating to users joining, departing and changing positions
+    description: 'The staff of an organization, whether public or private, is constantly changing : arrivals, departures,
+      internal mobility. Therefore it is necessary to update the rights and accesses to the information system in accordance
+      with these developments. It is essential that all of the rights granted to an individual are revoked when he or she
+      leaves or changes position. The arrival and departure procedures must therefore be defined, in accordance with the human
+      resources department.'
+    level: 2
+    lft: 15
+    rght: 16
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: DEV
+    name: GHIS-KNOW-DEV
+    order: 4
+    framework:
+    - Guideline for a healthy IS
+    parent:
+    - GHIS-KNOW
+    title: Only allow controlled devices to connect to the network of the organization
+    description: To guarantee the security of the information system, the organization must control the devices which connect
+      to it, each one being a potentially vulnerable entry point. Personal devices (laptops, tablets, smartphones, etc.) are,
+      by definition, difficult to control since it is the users who decide on their level of security. In the same way, the
+      security of visitors’ devices is completely out of the organization’s control.
+    level: 2
+    lft: 17
+    rght: 18
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: AUTH
+    name: GHIS-AUTH
+    order: 3
+    framework:
+    - Guideline for a healthy IS
+    parent:
+    - GHIS
+    title: AUTHENTICATE AND CONTROL ACCESSES
+    description: Trucs liés à l'authentification
+    level: 1
+    lft: 20
+    rght: 33
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ID
+    name: GHIS-AUTH-ID
+    order: 1
+    framework:
+    - Guideline for a healthy IS
+    parent:
+    - GHIS-AUTH
+    title: Identify each individual accessing the system by name and distinguish the user/administrator roles
+    description: In the event of an incident, in order to facilitate the attribution of an action within the information system
+      or the identification of possible compromised accounts easier, access accounts must be nominative.
+    level: 2
+    lft: 21
+    rght: 22
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: RIGHT
+    name: GHIS-AUTH-RIGHT
+    order: 2
+    framework:
+    - Guideline for a healthy IS
+    parent:
+    - GHIS-AUTH
+    title: Allocate the appropriate rights to the information system’s sensitive resources
+    description: 'Some of the system’s resources can be a source of invaluable information from the hacker’s point of view
+      (folders containing sensitive data, databases, mailboxes, etc.). It is therefore essential to establish an accurate
+      list of these resources and for each of them: >> define which group can have access to them; >> strictly control access,
+      by ensuring that users are authenticated and are part of the target group; >> avoid their circulation and duplication
+      to uncontrolled areas or areas subject to a less strict access control.'
+    level: 2
+    lft: 23
+    rght: 24
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PWD
+    name: GHIS-AUTH-PWD
+    order: 3
+    framework:
+    - Guideline for a healthy IS
+    parent:
+    - GHIS-AUTH
+    title: Set and verify rules for the choice and size of passwords
+    description: ANSSI sets out a collection of rules and best practices in terms of the choice and size of passwords. The
+      most critical one is to make users aware of the risks involved in choosing a password that is too easy to guess, and
+      even the risks of reusing the same password from one application to another, especially for personal and professional
+      mailboxes.
+    level: 2
+    lft: 25
+    rght: 26
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: PSTOR
+    name: GHIS-AUTH-PSTOR
+    order: 4
+    framework:
+    - Guideline for a healthy IS
+    parent:
+    - GHIS-AUTH
+    title: Protect passwords stored on systems
+    description: The complexity, the diversity and even the infrequent use of some passwords may encourage their storage on
+      a physical (memo or post-it) or digital (password files, sending an email to yourself, recourse to "Remember password"
+      buttons) medium in the event a password is lost or forgotten.
+    level: 2
+    lft: 27
+    rght: 28
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: DEF
+    name: GHIS-AUTH-DEF
+    order: 5
+    framework:
+    - Guideline for a healthy IS
+    parent:
+    - GHIS-AUTH
+    title: Change the default authentication settings on devices and services
+    description: It is essential to consider that the default settings of the information systems are known by the hackers,
+      even if these are not known to the general public. These settings are (too) often trivial (password the same as the
+      username, not long enough or common to all the devices and services for example) and are often easy to obtain by hackers
+      capable of pretending to be a legitimate user.
+    level: 2
+    lft: 29
+    rght: 30
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 2FA
+    name: GHIS-AUTH-2FA
+    order: 6
+    framework:
+    - Guideline for a healthy IS
+    parent:
+    - GHIS-AUTH
+    title: Prefer a two-factor authentication when possible
+    description: 'The implementation of a two-factor authentication is strongly recommended, requiring the use of two different
+      authentication factors from among the following: >> something I know (password, unlock pattern, signature); >> something
+      I have (smart card, USB token, magnetic card, RFID, a phone to receive an SMS); >> something I am (a digital fingerprint).'
+    level: 2
+    lft: 31
+    rght: 32
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: EP
+    name: GHIS-EP
+    order: 4
+    framework:
+    - Guideline for a healthy IS
+    parent:
+    - GHIS
+    title: SECURE THE DEVICES
+    description: ''
+    level: 1
+    lft: 34
+    rght: 45
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MIN
+    name: GHIS-EP-MIN
+    order: 1
+    framework:
+    - Guideline for a healthy IS
+    parent:
+    - GHIS-EP
+    title: Implement a minimum level of security across the whole IT stock
+    description: 'Depending on his level of IT security practices, the user, a great deal of the time, is the first port of
+      call for hackers trying to enter the system. It is therefore fundamental to implement a minimum level of security across
+      the entire IT stock of the organization (user devices, servers, printers, phones, USB peripherals, etc.) by implementing
+      the following measures: >> limit the applications installed and optional modules in web browsers to just what is required;
+      >> equip users’ devices with an anti-virus and activate a local firewall (these are often included in the operating
+      system); >> encrypt the partitions where user data is stored; >> deactivate automatic executions (autorun).'
+    level: 2
+    lft: 35
+    rght: 36
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ENC
+    name: GHIS-EP-ENC
+    order: 1
+    framework:
+    - Guideline for a healthy IS
+    parent:
+    - GHIS-EP
+    title: Encrypt sensitive data sent through the Internet
+    description: The Internet is a network from which it is almost impossible to obtain guarantees as to the way that data
+      will take when you send it through this medium. It is, therefore, entirely possible that a hacker will be on the pathway
+      of data travelling between two correspondents.
+    level: 2
+    lft: 37
+    rght: 38
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: USB
+    name: GHIS-EP-USB
+    order: 2
+    framework:
+    - Guideline for a healthy IS
+    parent:
+    - GHIS-EP
+    title: Protect against threats relating to the use of removable media
+    description: Removable media can be used to spread viruses, steal sensitive and strategic information or even compromise
+      the organization’s network. Such attacks can have disastrous consequences for the activity of the organisation targeted.
+    level: 2
+    lft: 39
+    rght: 40
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MGMT
+    name: GHIS-EP-MGMT
+    order: 3
+    framework:
+    - Guideline for a healthy IS
+    parent:
+    - GHIS-EP
+    title: Use a centralised management tool to standardise security policies
+    description: The information system’s security relies on the security of the weakest link. It is therefore necessary to
+      standardise the management of security policies applying across the entire IT stock of the organization.
+    level: 2
+    lft: 41
+    rght: 42
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: FW
+    name: GHIS-EP-FW
+    order: 4
+    framework:
+    - Guideline for a healthy IS
+    parent:
+    - GHIS-EP
+    title: Activate and configure the firewall on workstations
+    description: After having succeeded in taking control of a workstation (due, for example, to a vulnerability of the web
+      browser), a hacker will often seek to spread his intrusion to other workstations and, ultimately, access users’ documents.
+    level: 2
+    lft: 43
+    rght: 44
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: NET
+    name: GHIS-NET
+    order: 4
+    framework:
+    - Guideline for a healthy IS
+    parent:
+    - GHIS
+    title: SECURE THE NETWORK
+    description: ''
+    level: 1
+    lft: 46
+    rght: 63
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SEG
+    name: GHIS-NET-SEG
+    order: 1
+    framework:
+    - Guideline for a healthy IS
+    parent:
+    - GHIS-NET
+    title: Segment the network and implement a partitioning between these areas
+    description: When the network is "flat", without any partitioning mechanism, each device in the network can access any
+      other device. If one is compromised all of the connected devices are therefore in jeopardy. A hacker can therefore compromise
+      a user’s device and then, moving around from device to device, find a way to critical servers.
+    level: 2
+    lft: 47
+    rght: 48
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: WIFI
+    name: GHIS-NET-WIFI
+    order: 2
+    framework:
+    - Guideline for a healthy IS
+    parent:
+    - GHIS-NET
+    title: Ensure the security of Wi-Fi access networks and that uses are separated
+    description: 'The use of Wi-Fi in a professional environment is now widespread, yet it still presents very specific security
+      risks: poor guarantees in terms of availability, no control over the coverage area which can lead to an attack out of
+      the geographical scope of the organization, default configuration of access points that are not secure by design, etc.'
+    level: 2
+    lft: 49
+    rght: 50
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SEC
+    name: GHIS-NET-SEC
+    order: 3
+    framework:
+    - Guideline for a healthy IS
+    parent:
+    - GHIS-NET
+    title: Use secure network protocols when they exist
+    description: Although security is no longer optional today, this has not always been the case. This is why numerous network
+      protocols had to evolve to integrate this component and respond to the confidentiality and integrity requirements that
+      exchanging data requires. Secure network protocols must be used as soon as possible, whether on public networks (the
+      Internet for example) or on the organization’s internal network.
+    level: 2
+    lft: 51
+    rght: 52
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: DMZ
+    name: GHIS-NET-DMZ
+    order: 4
+    framework:
+    - Guideline for a healthy IS
+    parent:
+    - GHIS-NET
+    title: Implement a secure access gateway to the Internet
+    description: '/Standard Implement a secure access gateway to the Internet : websites hosting malware, the downloading
+      of "infected" files and, consequently, the possibility of devices being compromised, leaking of sensitive data, etc.
+      To secure this use, it is therefore essential that the users’ devices do not have direct network access to the Internet.'
+    level: 2
+    lft: 53
+    rght: 54
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: DMZIN
+    name: GHIS-NET-DMZIN
+    order: 6
+    framework:
+    - Guideline for a healthy IS
+    parent:
+    - GHIS-NET
+    title: Segregate the services visible from the Internet from the rest of the information system
+    description: An organization can choose to host internally services visible on the Internet (website, email server, etc.).
+      In light of the development and improvement of cyberattacks online, it is essential to guarantee a high level of protection
+      for this service with the competent administrators, available and continuously trained (up to date in terms of technology).
+      Otherwise, recourse to outsourced hosting with professionals is to be favoured.
+    level: 2
+    lft: 55
+    rght: 56
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: EMAIL
+    name: GHIS-NET-EMAIL
+    order: 6
+    framework:
+    - Guideline for a healthy IS
+    parent:
+    - GHIS-NET
+    title: Protect your professional email
+    description: Email is the main infection vector for a workstation, whether it is opening attachments containing malware
+      or a misguided click on a link redirecting towards a site that is, itself, malicious.
+    level: 2
+    lft: 57
+    rght: 58
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: VPN
+    name: GHIS-NET-VPN
+    order: 7
+    framework:
+    - Guideline for a healthy IS
+    parent:
+    - GHIS-NET
+    title: Secure the dedicated network interconnections with partners
+    description: 'For operational needs, an organization can be required to establish a dedicated network interconnection
+      with a supplier or customer (e.g.: managed services, electronic data interchange, financial flows, etc.)'
+    level: 2
+    lft: 59
+    rght: 60
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: DC
+    name: GHIS-NET-DC
+    order: 8
+    framework:
+    - Guideline for a healthy IS
+    parent:
+    - GHIS-NET
+    title: Control and protect access to the server rooms and technical areas
+    description: Physical security mechanisms must be a key part of information systems security and be up to date to ensure
+      that they cannot be bypassed easily by a hacker. It is, therefore, advisable to identify the suitable physical security
+      measures and to raise users’ awareness continuously of the risks caused by bypassing these rules.
+    level: 2
+    lft: 61
+    rght: 62
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: ADMIN
+    name: GHIS-ADMIN
+    order: 6
+    framework:
+    - Guideline for a healthy IS
+    parent:
+    - GHIS
+    title: Guideline for a healthy information system
+    description: ''
+    level: 1
+    lft: 64
+    rght: 65
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MOB
+    name: GHIS-MOB
+    order: 7
+    framework:
+    - Guideline for a healthy IS
+    parent:
+    - GHIS
+    title: Manage mobile working
+    description: ''
+    level: 1
+    lft: 66
+    rght: 67
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: UP
+    name: GHIS-UP
+    order: 8
+    framework:
+    - Guideline for a healthy IS
+    parent:
+    - GHIS
+    title: Keep the information system up to date
+    description: ''
+    level: 1
+    lft: 68
+    rght: 69
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: SAR
+    name: GHIS-SAR
+    order: 9
+    framework:
+    - Guideline for a healthy IS
+    parent:
+    - GHIS
+    title: Supervise, Audit, React
+    description: ''
+    level: 1
+    lft: 70
+    rght: 71
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: MORE
+    name: GHIS-MORE
+    order: 10
+    framework:
+    - Guideline for a healthy IS
+    parent:
+    - GHIS
+    title: To go even futher
+    description: ''
+    level: 1
+    lft: 72
+    rght: 73
+    tree_id: 1

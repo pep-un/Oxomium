@@ -1,0 +1,471 @@
+- model: conformity.framework
+  fields:
+    name: ISO 27001
+    version: 2022
+    publish_by: ISO/IEC
+    type: INT
+    language: en
+- model: conformity.requirement
+  fields:
+    code: 27K1
+    name: 27K1
+    order: 1
+    framework:
+    - ISO 27001
+    parent: null
+    title: ISO/IEC 27001:2022
+    description: Information security management systems — Requirements
+    level: 0
+    lft: 1
+    rght: 258
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '4'
+    name: 27K1-4
+    order: 2
+    framework:
+    - ISO 27001
+    parent:
+    - 27K1
+    title: Context of the organization
+    description: ''
+    level: 1
+    lft: 2
+    rght: 11
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '4.1'
+    name: 27K1-4-4.1
+    order: 1
+    framework:
+    - ISO 27001
+    parent:
+    - 27K1-4
+    title: Understanding the organization and its context
+    description: ''
+    level: 2
+    lft: 3
+    rght: 4
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '4.2'
+    name: 27K1-4-4.2
+    order: 2
+    framework:
+    - ISO 27001
+    parent:
+    - 27K1-4
+    title: Understanding the needs and expectations of interested parties
+    description: ''
+    level: 2
+    lft: 5
+    rght: 6
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '4.3'
+    name: 27K1-4-4.3
+    order: 3
+    framework:
+    - ISO 27001
+    parent:
+    - 27K1-4
+    title: Determining the scope of the information security management system
+    description: ''
+    level: 2
+    lft: 7
+    rght: 8
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '4.4'
+    name: 27K1-4-4.4
+    order: 4
+    framework:
+    - ISO 27001
+    parent:
+    - 27K1-4
+    title: Information security management system
+    description: ''
+    level: 2
+    lft: 9
+    rght: 10
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '5'
+    name: 27K1-5
+    order: 3
+    framework:
+    - ISO 27001
+    parent:
+    - 27K1
+    title: Leadership
+    description: ''
+    level: 1
+    lft: 12
+    rght: 19
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '5.1'
+    name: 27K1-5-5.1
+    order: 1
+    framework:
+    - ISO 27001
+    parent:
+    - 27K1-5
+    title: Leadership and commitment
+    description: ''
+    level: 2
+    lft: 13
+    rght: 14
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '5.2'
+    name: 27K1-5-5.2
+    order: 2
+    framework:
+    - ISO 27001
+    parent:
+    - 27K1-5
+    title: Policy
+    description: ''
+    level: 2
+    lft: 15
+    rght: 16
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '5.3'
+    name: 27K1-5-5.3
+    order: 3
+    framework:
+    - ISO 27001
+    parent:
+    - 27K1-5
+    title: Organizational roles, responsibilities and authorities
+    description: ''
+    level: 2
+    lft: 17
+    rght: 18
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '6'
+    name: 27K1-6
+    order: 4
+    framework:
+    - ISO 27001
+    parent:
+    - 27K1
+    title: Planning
+    description: ''
+    level: 1
+    lft: 20
+    rght: 27
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '6.1'
+    name: 27K1-6-6.1
+    order: 1
+    framework:
+    - ISO 27001
+    parent:
+    - 27K1-6
+    title: Actions to address risks and opportunities
+    description: ''
+    level: 2
+    lft: 21
+    rght: 22
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '6.2'
+    name: 27K1-6-6.2
+    order: 2
+    framework:
+    - ISO 27001
+    parent:
+    - 27K1-6
+    title: Information security objectives and planning to achieve them
+    description: ''
+    level: 2
+    lft: 23
+    rght: 24
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '6.3'
+    name: 27K1-6-6.3
+    order: 3
+    framework:
+    - ISO 27001
+    parent:
+    - 27K1-6
+    title: Planning of changes
+    description: ''
+    level: 2
+    lft: 25
+    rght: 26
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7'
+    name: 27K1-7
+    order: 5
+    framework:
+    - ISO 27001
+    parent:
+    - 27K1
+    title: Support
+    description: ''
+    level: 1
+    lft: 28
+    rght: 39
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7.1'
+    name: 27K1-7-7.1
+    order: 1
+    framework:
+    - ISO 27001
+    parent:
+    - 27K1-7
+    title: Resources
+    description: ''
+    level: 2
+    lft: 29
+    rght: 30
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7.2'
+    name: 27K1-7-7.2
+    order: 2
+    framework:
+    - ISO 27001
+    parent:
+    - 27K1-7
+    title: Competence
+    description: ''
+    level: 2
+    lft: 31
+    rght: 32
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7.3'
+    name: 27K1-7-7.3
+    order: 3
+    framework:
+    - ISO 27001
+    parent:
+    - 27K1-7
+    title: Awareness
+    description: ''
+    level: 2
+    lft: 33
+    rght: 34
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7.4'
+    name: 27K1-7-7.4
+    order: 4
+    framework:
+    - ISO 27001
+    parent:
+    - 27K1-7
+    title: Communication
+    description: ''
+    level: 2
+    lft: 35
+    rght: 36
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7.5'
+    name: 27K1-7-7.5
+    order: 5
+    framework:
+    - ISO 27001
+    parent:
+    - 27K1-7
+    title: Documented information
+    description: ''
+    level: 2
+    lft: 37
+    rght: 38
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '8'
+    name: 27K1-8
+    order: 6
+    framework:
+    - ISO 27001
+    parent:
+    - 27K1
+    title: Operation
+    description: ''
+    level: 1
+    lft: 40
+    rght: 47
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '8.1'
+    name: 27K1-8-8.1
+    order: 1
+    framework:
+    - ISO 27001
+    parent:
+    - 27K1-8
+    title: Operational planning and control
+    description: ''
+    level: 2
+    lft: 41
+    rght: 42
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '8.2'
+    name: 27K1-8-8.2
+    order: 2
+    framework:
+    - ISO 27001
+    parent:
+    - 27K1-8
+    title: Information security risk assessment
+    description: ''
+    level: 2
+    lft: 43
+    rght: 44
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '8.3'
+    name: 27K1-8-8.3
+    order: 3
+    framework:
+    - ISO 27001
+    parent:
+    - 27K1-8
+    title: Information security risk treatment
+    description: ''
+    level: 2
+    lft: 45
+    rght: 46
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '9'
+    name: 27K1-9
+    order: 7
+    framework:
+    - ISO 27001
+    parent:
+    - 27K1
+    title: Performance evaluation
+    description: ''
+    level: 1
+    lft: 48
+    rght: 55
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '9.1'
+    name: 27K1-9-9.1
+    order: 1
+    framework:
+    - ISO 27001
+    parent:
+    - 27K1-9
+    title: Monitoring, measurement, analysis and evaluation
+    description: ''
+    level: 2
+    lft: 49
+    rght: 50
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '9.2'
+    name: 27K1-9-9.2
+    order: 2
+    framework:
+    - ISO 27001
+    parent:
+    - 27K1-9
+    title: Internal audit
+    description: ''
+    level: 2
+    lft: 51
+    rght: 52
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '9.3'
+    name: 27K1-9-9.3
+    order: 3
+    framework:
+    - ISO 27001
+    parent:
+    - 27K1-9
+    title: Management review
+    description: ''
+    level: 2
+    lft: 53
+    rght: 54
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '10'
+    name: 27K1-10
+    order: 8
+    framework:
+    - ISO 27001
+    parent:
+    - 27K1
+    title: Improvement
+    description: ''
+    level: 1
+    lft: 56
+    rght: 61
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '10.1'
+    name: 27K1-10-10.1
+    order: 1
+    framework:
+    - ISO 27001
+    parent:
+    - 27K1-10
+    title: Continual improvement
+    description: ''
+    level: 2
+    lft: 57
+    rght: 58
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '10.2'
+    name: 27K1-10-10.2
+    order: 2
+    framework:
+    - ISO 27001
+    parent:
+    - 27K1-10
+    title: Nonconformity and corrective action
+    description: ''
+    level: 2
+    lft: 59
+    rght: 60
+    tree_id: 1

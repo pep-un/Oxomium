@@ -1,0 +1,2166 @@
+# Generated from CISO Assistant library file: iso27701-2025.yaml
+# Library URN: urn:intuitem:risk:library:iso27701-2025
+# Source copyright: ISO - You can purchase the standard for full details.
+- model: conformity.framework
+  fields:
+    name: ISO 27701-2025 — Privacy information management systems — Requirements and
+      Controls outline
+    version: 2025
+    publish_by: ISO
+    type: INT
+    language: en
+- model: conformity.requirement
+  fields:
+    code: ISO221
+    name: ISO221
+    order: 1
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent: null
+    title: ISO 27701-2025 — Privacy information management systems — Requirements
+      and Controls outline
+    description: 'Outline of ISO/IEC 27701:2025 — Privacy information management system
+      (PIMS), with Annex A reference controls for PII controllers (A.1), PII processors
+      (A.2) and the information security controls shared by both (A.3).
+
+      You can purchase the standard for full details.'
+    level: 0
+    lft: 1
+    rght: 262
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '4'
+    name: ISO221-4
+    order: 1
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221
+    title: Context of the organization
+    description: Requirements for establishing the organizational context of the PIMS.
+    level: 1
+    lft: 2
+    rght: 11
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '4.1'
+    name: ISO221-4-4.1
+    order: 1
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-4
+    title: Understanding the organization and its context
+    description: Determine internal and external issues relevant to privacy, including
+      applicable privacy legislation, and whether climate change is a relevant issue.
+    level: 2
+    lft: 3
+    rght: 4
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '4.2'
+    name: ISO221-4-4.2
+    order: 2
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-4
+    title: Understanding the needs and expectations of interested parties
+    description: Identify interested parties and their privacy-related requirements,
+      including PII principals and regulators; these can include requirements related
+      to climate change.
+    level: 2
+    lft: 5
+    rght: 6
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '4.3'
+    name: ISO221-4-4.3
+    order: 3
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-4
+    title: Determining the scope of the privacy information management system
+    description: Define the boundaries and applicability of the PIMS, including the
+      roles of PII controller and PII processor.
+    level: 2
+    lft: 7
+    rght: 8
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '4.4'
+    name: ISO221-4-4.4
+    order: 4
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-4
+    title: Privacy information management system
+    description: Establish, implement, maintain and continually improve the PIMS.
+    level: 2
+    lft: 9
+    rght: 10
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '5'
+    name: ISO221-5
+    order: 2
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221
+    title: Leadership
+    description: Requirements for top management commitment and direction of the PIMS.
+    level: 1
+    lft: 12
+    rght: 19
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '5.1'
+    name: ISO221-5-5.1
+    order: 1
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-5
+    title: Leadership and commitment
+    description: Demonstrate top management commitment to the PIMS and the protection
+      of PII.
+    level: 2
+    lft: 13
+    rght: 14
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '5.2'
+    name: ISO221-5-5.2
+    order: 2
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-5
+    title: Privacy policy
+    description: Establish, communicate and make available a privacy policy appropriate
+      to the organization.
+    level: 2
+    lft: 15
+    rght: 16
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '5.3'
+    name: ISO221-5-5.3
+    order: 3
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-5
+    title: Roles, responsibilities and authorities
+    description: Assign and communicate privacy roles, responsibilities and authorities.
+    level: 2
+    lft: 17
+    rght: 18
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '6'
+    name: ISO221-6
+    order: 3
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221
+    title: Planning
+    description: Requirements for planning the PIMS.
+    level: 1
+    lft: 20
+    rght: 33
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '6.1'
+    name: ISO221-6-6.1
+    order: 1
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-6
+    title: Actions to address risks and opportunities
+    description: Requirements for addressing privacy risks and opportunities.
+    level: 2
+    lft: 21
+    rght: 28
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 6.1.1
+    name: ISO221-6-6.1-6.1.1
+    order: 1
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-6-6.1
+    title: General
+    description: Consider issues and requirements when planning actions to address
+      risks and opportunities.
+    level: 3
+    lft: 22
+    rght: 23
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 6.1.2
+    name: ISO221-6-6.1-6.1.2
+    order: 2
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-6-6.1
+    title: Privacy risk assessment
+    description: Define and apply a privacy risk assessment process, including risks
+      to PII principals.
+    level: 3
+    lft: 24
+    rght: 25
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 6.1.3
+    name: ISO221-6-6.1-6.1.3
+    order: 3
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-6-6.1
+    title: Privacy risk treatment
+    description: Define and apply a privacy risk treatment process, select controls
+      and produce a Statement of Applicability against Annex A.
+    level: 3
+    lft: 26
+    rght: 27
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '6.2'
+    name: ISO221-6-6.2
+    order: 2
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-6
+    title: Privacy objectives and planning to achieve them
+    description: Establish measurable privacy objectives and plan how to achieve them.
+    level: 2
+    lft: 29
+    rght: 30
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '6.3'
+    name: ISO221-6-6.3
+    order: 3
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-6
+    title: Planning of changes
+    description: Plan changes to the PIMS in a controlled manner.
+    level: 2
+    lft: 31
+    rght: 32
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7'
+    name: ISO221-7
+    order: 4
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221
+    title: Support
+    description: Requirements for the resources and support of the PIMS.
+    level: 1
+    lft: 34
+    rght: 51
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7.1'
+    name: ISO221-7-7.1
+    order: 1
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-7
+    title: Resources
+    description: Determine and provide the resources needed for the PIMS.
+    level: 2
+    lft: 35
+    rght: 36
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7.2'
+    name: ISO221-7-7.2
+    order: 2
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-7
+    title: Competence
+    description: Ensure the competence of persons performing privacy-related work.
+    level: 2
+    lft: 37
+    rght: 38
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7.3'
+    name: ISO221-7-7.3
+    order: 3
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-7
+    title: Awareness
+    description: Ensure awareness of the privacy policy, individual contributions
+      and consequences of nonconformity.
+    level: 2
+    lft: 39
+    rght: 40
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7.4'
+    name: ISO221-7-7.4
+    order: 4
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-7
+    title: Communication
+    description: Determine internal and external communications relevant to the PIMS.
+    level: 2
+    lft: 41
+    rght: 42
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '7.5'
+    name: ISO221-7-7.5
+    order: 5
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-7
+    title: Documented information
+    description: Requirements for documented information of the PIMS.
+    level: 2
+    lft: 43
+    rght: 50
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 7.5.1
+    name: ISO221-7-7.5-7.5.1
+    order: 1
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-7-7.5
+    title: General
+    description: Maintain the documented information required by the standard and
+      by the organization.
+    level: 3
+    lft: 44
+    rght: 45
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 7.5.2
+    name: ISO221-7-7.5-7.5.2
+    order: 2
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-7-7.5
+    title: Creating and updating documented information
+    description: Ensure appropriate identification, format and review of documented
+      information.
+    level: 3
+    lft: 46
+    rght: 47
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 7.5.3
+    name: ISO221-7-7.5-7.5.3
+    order: 3
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-7-7.5
+    title: Control of documented information
+    description: Control documented information for availability, protection, distribution
+      and retention.
+    level: 3
+    lft: 48
+    rght: 49
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '8'
+    name: ISO221-8
+    order: 5
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221
+    title: Operation
+    description: Requirements for operating the PIMS.
+    level: 1
+    lft: 52
+    rght: 59
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '8.1'
+    name: ISO221-8-8.1
+    order: 1
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-8
+    title: Operational planning and control
+    description: Plan, implement and control the processes needed to meet PIMS requirements,
+      including outsourced processes.
+    level: 2
+    lft: 53
+    rght: 54
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '8.2'
+    name: ISO221-8-8.2
+    order: 2
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-8
+    title: Privacy risk assessment
+    description: Perform privacy risk assessments at planned intervals and upon significant
+      change, and retain the results.
+    level: 2
+    lft: 55
+    rght: 56
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '8.3'
+    name: ISO221-8-8.3
+    order: 3
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-8
+    title: Privacy risk treatment
+    description: Implement the privacy risk treatment plan and retain the results.
+    level: 2
+    lft: 57
+    rght: 58
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '9'
+    name: ISO221-9
+    order: 6
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221
+    title: Performance evaluation
+    description: Requirements for evaluating PIMS performance.
+    level: 1
+    lft: 60
+    rght: 77
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '9.1'
+    name: ISO221-9-9.1
+    order: 1
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-9
+    title: Monitoring, measurement, analysis and evaluation
+    description: Determine what to monitor and measure, and evaluate the performance
+      and effectiveness of the PIMS.
+    level: 2
+    lft: 61
+    rght: 62
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '9.2'
+    name: ISO221-9-9.2
+    order: 2
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-9
+    title: Internal audit
+    description: Requirements for internal audits of the PIMS.
+    level: 2
+    lft: 63
+    rght: 68
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 9.2.1
+    name: ISO221-9-9.2-9.2.1
+    order: 1
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-9-9.2
+    title: General
+    description: Conduct internal audits at planned intervals to verify conformity
+      and effective implementation.
+    level: 3
+    lft: 64
+    rght: 65
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 9.2.2
+    name: ISO221-9-9.2-9.2.2
+    order: 2
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-9-9.2
+    title: Internal audit programme
+    description: Plan, establish, implement and maintain an internal audit programme.
+    level: 3
+    lft: 66
+    rght: 67
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '9.3'
+    name: ISO221-9-9.3
+    order: 3
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-9
+    title: Management review
+    description: Requirements for management review of the PIMS.
+    level: 2
+    lft: 69
+    rght: 76
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 9.3.1
+    name: ISO221-9-9.3-9.3.1
+    order: 1
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-9-9.3
+    title: General
+    description: Review the PIMS at planned intervals to ensure continuing suitability,
+      adequacy and effectiveness.
+    level: 3
+    lft: 70
+    rght: 71
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 9.3.2
+    name: ISO221-9-9.3-9.3.2
+    order: 2
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-9-9.3
+    title: Management review inputs
+    description: Include the specified inputs in the management review.
+    level: 3
+    lft: 72
+    rght: 73
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: 9.3.3
+    name: ISO221-9-9.3-9.3.3
+    order: 3
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-9-9.3
+    title: Management review results
+    description: Record decisions and actions arising from the management review.
+    level: 3
+    lft: 74
+    rght: 75
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '10'
+    name: ISO221-10
+    order: 7
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221
+    title: Improvement
+    description: Requirements for continual improvement of the PIMS.
+    level: 1
+    lft: 78
+    rght: 83
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '10.1'
+    name: ISO221-10-10.1
+    order: 1
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-10
+    title: Continual improvement
+    description: Continually improve the suitability, adequacy and effectiveness of
+      the PIMS.
+    level: 2
+    lft: 79
+    rght: 80
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: '10.2'
+    name: ISO221-10-10.2
+    order: 2
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-10
+    title: Nonconformity and corrective action
+    description: React to nonconformities, evaluate causes and take corrective action.
+    level: 2
+    lft: 81
+    rght: 82
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.1
+    name: ISO221-A.1
+    order: 8
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221
+    title: PIMS reference control objectives and controls for PII controllers
+    description: Annex A, Table A.1 — controls applicable to organizations acting
+      as PII controllers.
+    level: 1
+    lft: 84
+    rght: 155
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.1.2
+    name: ISO221-A.1-A.1.2
+    order: 1
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.1
+    title: Conditions for collection and processing
+    description: Controls on the lawfulness and documentation of PII processing.
+    level: 2
+    lft: 85
+    rght: 102
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.1.2.2
+    name: ISO221-A.1-A.1.2-A.1.2.2
+    order: 1
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.1-A.1.2
+    title: Identify and document purpose
+    description: Identify and document the specific purposes for which PII is processed.
+    level: 3
+    lft: 86
+    rght: 87
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.1.2.3
+    name: ISO221-A.1-A.1.2-A.1.2.3
+    order: 2
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.1-A.1.2
+    title: Identify lawful basis
+    description: Determine, document and comply with the lawful basis for each processing
+      purpose.
+    level: 3
+    lft: 88
+    rght: 89
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.1.2.4
+    name: ISO221-A.1-A.1.2-A.1.2.4
+    order: 3
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.1-A.1.2
+    title: Determine when and how consent is to be obtained
+    description: Define the process for obtaining and recording consent from PII principals.
+    level: 3
+    lft: 90
+    rght: 91
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.1.2.5
+    name: ISO221-A.1-A.1.2-A.1.2.5
+    order: 4
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.1-A.1.2
+    title: Obtain and record consent
+    description: Obtain and retain verifiable records of consent.
+    level: 3
+    lft: 92
+    rght: 93
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.1.2.6
+    name: ISO221-A.1-A.1.2-A.1.2.6
+    order: 5
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.1-A.1.2
+    title: Privacy impact assessment
+    description: Assess the privacy impact of processing and act on the outcome.
+    level: 3
+    lft: 94
+    rght: 95
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.1.2.7
+    name: ISO221-A.1-A.1.2-A.1.2.7
+    order: 6
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.1-A.1.2
+    title: Contracts with PII processors
+    description: Ensure contracts with PII processors address the controller's obligations.
+    level: 3
+    lft: 96
+    rght: 97
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.1.2.8
+    name: ISO221-A.1-A.1.2-A.1.2.8
+    order: 7
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.1-A.1.2
+    title: Joint PII controller
+    description: Determine and document respective roles and responsibilities with
+      joint controllers.
+    level: 3
+    lft: 98
+    rght: 99
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.1.2.9
+    name: ISO221-A.1-A.1.2-A.1.2.9
+    order: 8
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.1-A.1.2
+    title: Records related to processing PII
+    description: Maintain records of PII processing activities.
+    level: 3
+    lft: 100
+    rght: 101
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.1.3
+    name: ISO221-A.1-A.1.3
+    order: 2
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.1
+    title: Obligations to PII principals
+    description: Controls on informing PII principals and handling their requests.
+    level: 2
+    lft: 103
+    rght: 124
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.1.3.2
+    name: ISO221-A.1-A.1.3-A.1.3.2
+    order: 1
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.1-A.1.3
+    title: Determining and fulfilling obligations to PII principals
+    description: Determine and document the obligations owed to PII principals and
+      how they are met.
+    level: 3
+    lft: 104
+    rght: 105
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.1.3.3
+    name: ISO221-A.1-A.1.3-A.1.3.3
+    order: 2
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.1-A.1.3
+    title: Determining information for PII principals
+    description: Determine the information to be provided to PII principals and when.
+    level: 3
+    lft: 106
+    rght: 107
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.1.3.4
+    name: ISO221-A.1-A.1.3-A.1.3.4
+    order: 3
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.1-A.1.3
+    title: Providing information to PII principals
+    description: Provide PII principals with clear and accessible privacy information.
+    level: 3
+    lft: 108
+    rght: 109
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.1.3.5
+    name: ISO221-A.1-A.1.3-A.1.3.5
+    order: 4
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.1-A.1.3
+    title: Providing mechanism to modify or withdraw consent
+    description: Offer a means for PII principals to modify or withdraw consent.
+    level: 3
+    lft: 110
+    rght: 111
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.1.3.6
+    name: ISO221-A.1-A.1.3-A.1.3.6
+    order: 5
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.1-A.1.3
+    title: Providing mechanism to object to PII processing
+    description: Offer a means for PII principals to object to processing.
+    level: 3
+    lft: 112
+    rght: 113
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.1.3.7
+    name: ISO221-A.1-A.1.3-A.1.3.7
+    order: 6
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.1-A.1.3
+    title: Access, correction or erasure
+    description: Enable access to, correction of and erasure of PII on request.
+    level: 3
+    lft: 114
+    rght: 115
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.1.3.8
+    name: ISO221-A.1-A.1.3-A.1.3.8
+    order: 7
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.1-A.1.3
+    title: PII controllers' obligations to inform third parties
+    description: Inform third parties of corrections, erasures or processing restrictions.
+    level: 3
+    lft: 116
+    rght: 117
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.1.3.9
+    name: ISO221-A.1-A.1.3-A.1.3.9
+    order: 8
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.1-A.1.3
+    title: Providing copy of PII processed
+    description: Provide a copy of the PII processed when requested.
+    level: 3
+    lft: 118
+    rght: 119
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.1.3.10
+    name: ISO221-A.1-A.1.3-A.1.3.10
+    order: 9
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.1-A.1.3
+    title: Handling requests
+    description: Define and operate a process for handling requests from PII principals.
+    level: 3
+    lft: 120
+    rght: 121
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.1.3.11
+    name: ISO221-A.1-A.1.3-A.1.3.11
+    order: 10
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.1-A.1.3
+    title: Automated decision making
+    description: Identify and address obligations relating to automated decision making.
+    level: 3
+    lft: 122
+    rght: 123
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.1.4
+    name: ISO221-A.1-A.1.4
+    order: 3
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.1
+    title: Privacy by design and privacy by default
+    description: Controls limiting collection, processing, retention and disposal
+      of PII.
+    level: 2
+    lft: 125
+    rght: 144
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.1.4.2
+    name: ISO221-A.1-A.1.4-A.1.4.2
+    order: 1
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.1-A.1.4
+    title: Limit collection
+    description: Limit PII collection to what is relevant and necessary for the identified
+      purposes.
+    level: 3
+    lft: 126
+    rght: 127
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.1.4.3
+    name: ISO221-A.1-A.1.4-A.1.4.3
+    order: 2
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.1-A.1.4
+    title: Limit processing
+    description: Limit PII processing to what is adequate and necessary for the identified
+      purposes.
+    level: 3
+    lft: 128
+    rght: 129
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.1.4.4
+    name: ISO221-A.1-A.1.4-A.1.4.4
+    order: 3
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.1-A.1.4
+    title: Accuracy and quality
+    description: Ensure PII is accurate, complete and up to date for its purpose.
+    level: 3
+    lft: 130
+    rght: 131
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.1.4.5
+    name: ISO221-A.1-A.1.4-A.1.4.5
+    order: 4
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.1-A.1.4
+    title: PII minimization objectives
+    description: Define and document PII minimization objectives and the mechanisms
+      used.
+    level: 3
+    lft: 132
+    rght: 133
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.1.4.6
+    name: ISO221-A.1-A.1.4-A.1.4.6
+    order: 5
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.1-A.1.4
+    title: PII de-identification and deletion at the end of processing
+    description: De-identify or delete PII once the processing purpose is fulfilled.
+    level: 3
+    lft: 134
+    rght: 135
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.1.4.7
+    name: ISO221-A.1-A.1.4-A.1.4.7
+    order: 6
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.1-A.1.4
+    title: Temporary files
+    description: Manage and erase temporary files containing PII within defined periods.
+    level: 3
+    lft: 136
+    rght: 137
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.1.4.8
+    name: ISO221-A.1-A.1.4-A.1.4.8
+    order: 7
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.1-A.1.4
+    title: Retention
+    description: Retain PII no longer than necessary for the identified purposes.
+    level: 3
+    lft: 138
+    rght: 139
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.1.4.9
+    name: ISO221-A.1-A.1.4-A.1.4.9
+    order: 8
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.1-A.1.4
+    title: Disposal
+    description: Dispose of PII securely using documented policies and procedures.
+    level: 3
+    lft: 140
+    rght: 141
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.1.4.10
+    name: ISO221-A.1-A.1.4-A.1.4.10
+    order: 9
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.1-A.1.4
+    title: PII transmission controls
+    description: Protect PII transmitted over data transmission networks.
+    level: 3
+    lft: 142
+    rght: 143
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.1.5
+    name: ISO221-A.1-A.1.5
+    order: 4
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.1
+    title: PII sharing, transfer and disclosure
+    description: Controls on cross-border transfers and disclosures of PII.
+    level: 2
+    lft: 145
+    rght: 154
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.1.5.2
+    name: ISO221-A.1-A.1.5-A.1.5.2
+    order: 1
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.1-A.1.5
+    title: Identify basis for PII transfer between jurisdictions
+    description: Identify and document the basis for transferring PII between jurisdictions.
+    level: 3
+    lft: 146
+    rght: 147
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.1.5.3
+    name: ISO221-A.1-A.1.5-A.1.5.3
+    order: 2
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.1-A.1.5
+    title: Countries and international organizations to which PII can be transferred
+    description: Document and make available the countries and international organizations
+      to which PII can be transferred.
+    level: 3
+    lft: 148
+    rght: 149
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.1.5.4
+    name: ISO221-A.1-A.1.5-A.1.5.4
+    order: 3
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.1-A.1.5
+    title: Records of transfer of PII
+    description: Record transfers of PII to or from third parties.
+    level: 3
+    lft: 150
+    rght: 151
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.1.5.5
+    name: ISO221-A.1-A.1.5-A.1.5.5
+    order: 4
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.1-A.1.5
+    title: Records of PII disclosure to third parties
+    description: Record disclosures of PII to third parties, including what was disclosed
+      and to whom.
+    level: 3
+    lft: 152
+    rght: 153
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.2
+    name: ISO221-A.2
+    order: 9
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221
+    title: PIMS reference control objectives and controls for PII processors
+    description: Annex A, Table A.2 — controls applicable to organizations acting
+      as PII processors.
+    level: 1
+    lft: 156
+    rght: 201
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.2.2
+    name: ISO221-A.2-A.2.2
+    order: 1
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.2
+    title: Conditions for collection and processing
+    description: Controls on processing PII strictly under customer instructions.
+    level: 2
+    lft: 157
+    rght: 170
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.2.2.2
+    name: ISO221-A.2-A.2.2-A.2.2.2
+    order: 1
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.2-A.2.2
+    title: Customer agreement
+    description: Agree with the customer the roles and obligations relating to PII
+      processing.
+    level: 3
+    lft: 158
+    rght: 159
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.2.2.3
+    name: ISO221-A.2-A.2.2-A.2.2.3
+    order: 2
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.2-A.2.2
+    title: Organization's purposes
+    description: Process PII only for the customer's documented purposes.
+    level: 3
+    lft: 160
+    rght: 161
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.2.2.4
+    name: ISO221-A.2-A.2.2-A.2.2.4
+    order: 3
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.2-A.2.2
+    title: Marketing and advertising use
+    description: Do not use PII for marketing or advertising without demonstrable
+      consent.
+    level: 3
+    lft: 162
+    rght: 163
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.2.2.5
+    name: ISO221-A.2-A.2.2-A.2.2.5
+    order: 4
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.2-A.2.2
+    title: Infringing instruction
+    description: Inform the customer when an instruction is considered to infringe
+      applicable legislation.
+    level: 3
+    lft: 164
+    rght: 165
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.2.2.6
+    name: ISO221-A.2-A.2.2-A.2.2.6
+    order: 5
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.2-A.2.2
+    title: Customer obligations
+    description: Provide the customer with the information needed to demonstrate its
+      own compliance.
+    level: 3
+    lft: 166
+    rght: 167
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.2.2.7
+    name: ISO221-A.2-A.2.2-A.2.2.7
+    order: 6
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.2-A.2.2
+    title: Records related to processing PII
+    description: Maintain records of PII processing carried out on behalf of customers.
+    level: 3
+    lft: 168
+    rght: 169
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.2.3
+    name: ISO221-A.2-A.2.3
+    order: 2
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.2
+    title: Obligations to PII principals
+    description: Controls supporting the customer's obligations to PII principals.
+    level: 2
+    lft: 171
+    rght: 174
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.2.3.2
+    name: ISO221-A.2-A.2.3-A.2.3.2
+    order: 1
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.2-A.2.3
+    title: Obligations to PII principals
+    description: Provide the customer with the means to fulfil its obligations to
+      PII principals.
+    level: 3
+    lft: 172
+    rght: 173
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.2.4
+    name: ISO221-A.2-A.2.4
+    order: 3
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.2
+    title: Privacy by design and privacy by default
+    description: Controls on temporary files, return and disposal, and transmission
+      of PII.
+    level: 2
+    lft: 175
+    rght: 182
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.2.4.2
+    name: ISO221-A.2-A.2.4-A.2.4.2
+    order: 1
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.2-A.2.4
+    title: Temporary files
+    description: Manage and erase temporary files containing PII within defined periods.
+    level: 3
+    lft: 176
+    rght: 177
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.2.4.3
+    name: ISO221-A.2-A.2.4-A.2.4.3
+    order: 2
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.2-A.2.4
+    title: Return, transfer or disposal of PII
+    description: Define and document the return, transfer or disposal of PII at the
+      end of processing.
+    level: 3
+    lft: 178
+    rght: 179
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.2.4.4
+    name: ISO221-A.2-A.2.4-A.2.4.4
+    order: 3
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.2-A.2.4
+    title: PII transmission controls
+    description: Protect PII transmitted over data transmission networks.
+    level: 3
+    lft: 180
+    rght: 181
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.2.5
+    name: ISO221-A.2-A.2.5
+    order: 4
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.2
+    title: PII sharing, transfer and disclosure
+    description: Controls on transfers, disclosures and use of subcontractors.
+    level: 2
+    lft: 183
+    rght: 200
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.2.5.2
+    name: ISO221-A.2-A.2.5-A.2.5.2
+    order: 1
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.2-A.2.5
+    title: Basis for PII transfer between jurisdictions
+    description: Inform the customer of the basis for transferring PII between jurisdictions.
+    level: 3
+    lft: 184
+    rght: 185
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.2.5.3
+    name: ISO221-A.2-A.2.5-A.2.5.3
+    order: 2
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.2-A.2.5
+    title: Countries and international organizations to which PII can be transferred
+    description: Disclose the countries and international organizations in which PII
+      may be processed.
+    level: 3
+    lft: 186
+    rght: 187
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.2.5.4
+    name: ISO221-A.2-A.2.5-A.2.5.4
+    order: 3
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.2-A.2.5
+    title: Records of PII disclosure to third parties
+    description: Record disclosures of PII to third parties.
+    level: 3
+    lft: 188
+    rght: 189
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.2.5.5
+    name: ISO221-A.2-A.2.5-A.2.5.5
+    order: 4
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.2-A.2.5
+    title: Notification of PII disclosure requests
+    description: Notify the customer of legally binding requests for disclosure of
+      PII.
+    level: 3
+    lft: 190
+    rght: 191
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.2.5.6
+    name: ISO221-A.2-A.2.5-A.2.5.6
+    order: 5
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.2-A.2.5
+    title: Legally binding PII disclosures
+    description: Reject non-legally binding disclosure requests and consult the customer
+      where permitted.
+    level: 3
+    lft: 192
+    rght: 193
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.2.5.7
+    name: ISO221-A.2-A.2.5-A.2.5.7
+    order: 6
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.2-A.2.5
+    title: Disclosure of subcontractors used to process PII
+    description: Disclose the use of subcontractors to process PII before use.
+    level: 3
+    lft: 194
+    rght: 195
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.2.5.8
+    name: ISO221-A.2-A.2.5-A.2.5.8
+    order: 7
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.2-A.2.5
+    title: Engagement of a subcontractor to process PII
+    description: Engage subcontractors only under a written contract imposing equivalent
+      obligations.
+    level: 3
+    lft: 196
+    rght: 197
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.2.5.9
+    name: ISO221-A.2-A.2.5-A.2.5.9
+    order: 8
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.2-A.2.5
+    title: Change of subcontractor to process PII
+    description: Inform the customer of changes of subcontractor in time for it to
+      object.
+    level: 3
+    lft: 198
+    rght: 199
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.3
+    name: ISO221-A.3
+    order: 10
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221
+    title: Information security controls for PII controllers and PII processors
+    description: Annex A, Table A.3 — information security controls applicable to
+      both PII controllers and PII processors.
+    level: 1
+    lft: 202
+    rght: 261
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.3.3
+    name: ISO221-A.3-A.3.3
+    order: 1
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.3
+    title: Policies for information security
+    description: Define, approve, publish and review information security policies.
+    level: 2
+    lft: 203
+    rght: 204
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.3.4
+    name: ISO221-A.3-A.3.4
+    order: 2
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.3
+    title: Information security roles and responsibilities
+    description: Define and allocate information security roles and responsibilities.
+    level: 2
+    lft: 205
+    rght: 206
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.3.5
+    name: ISO221-A.3-A.3.5
+    order: 3
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.3
+    title: Classification of information
+    description: Classify information according to its protection needs.
+    level: 2
+    lft: 207
+    rght: 208
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.3.6
+    name: ISO221-A.3-A.3.6
+    order: 4
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.3
+    title: Labelling of information
+    description: Label information in accordance with the classification scheme.
+    level: 2
+    lft: 209
+    rght: 210
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.3.7
+    name: ISO221-A.3-A.3.7
+    order: 5
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.3
+    title: Information transfer
+    description: Protect information transferred within the organization and with
+      external parties.
+    level: 2
+    lft: 211
+    rght: 212
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.3.8
+    name: ISO221-A.3-A.3.8
+    order: 6
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.3
+    title: Identity management
+    description: Manage the full life cycle of identities.
+    level: 2
+    lft: 213
+    rght: 214
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.3.9
+    name: ISO221-A.3-A.3.9
+    order: 7
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.3
+    title: Access rights
+    description: Provision, review, modify and remove access rights to information
+      and assets.
+    level: 2
+    lft: 215
+    rght: 216
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.3.10
+    name: ISO221-A.3-A.3.10
+    order: 8
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.3
+    title: Addressing information security within supplier agreements
+    description: Establish and agree information security requirements with suppliers.
+    level: 2
+    lft: 217
+    rght: 218
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.3.11
+    name: ISO221-A.3-A.3.11
+    order: 9
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.3
+    title: Information security incident management planning and preparation
+    description: Plan and prepare the management of information security incidents.
+    level: 2
+    lft: 219
+    rght: 220
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.3.12
+    name: ISO221-A.3-A.3.12
+    order: 10
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.3
+    title: Response to information security incidents
+    description: Respond to information security incidents according to documented
+      procedures.
+    level: 2
+    lft: 221
+    rght: 222
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.3.13
+    name: ISO221-A.3-A.3.13
+    order: 11
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.3
+    title: Legal, statutory, regulatory and contractual requirements
+    description: Identify, document and keep up to date applicable legal and contractual
+      requirements.
+    level: 2
+    lft: 223
+    rght: 224
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.3.14
+    name: ISO221-A.3-A.3.14
+    order: 12
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.3
+    title: Protection of records
+    description: Protect records against loss, destruction, falsification and unauthorized
+      access.
+    level: 2
+    lft: 225
+    rght: 226
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.3.15
+    name: ISO221-A.3-A.3.15
+    order: 13
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.3
+    title: Independent review of information security
+    description: Review the approach to managing information security independently
+      at planned intervals.
+    level: 2
+    lft: 227
+    rght: 228
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.3.16
+    name: ISO221-A.3-A.3.16
+    order: 14
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.3
+    title: Compliance with policies, rules and standards for information security
+    description: Review compliance with information security policies, rules and standards.
+    level: 2
+    lft: 229
+    rght: 230
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.3.17
+    name: ISO221-A.3-A.3.17
+    order: 15
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.3
+    title: Information security awareness, education and training
+    description: Provide awareness, education and training relevant to job roles.
+    level: 2
+    lft: 231
+    rght: 232
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.3.18
+    name: ISO221-A.3-A.3.18
+    order: 16
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.3
+    title: Confidentiality or non-disclosure agreements
+    description: Identify, document and review confidentiality or non-disclosure agreements.
+    level: 2
+    lft: 233
+    rght: 234
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.3.19
+    name: ISO221-A.3-A.3.19
+    order: 17
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.3
+    title: Clear desk and clear screen
+    description: Define and enforce clear desk and clear screen rules.
+    level: 2
+    lft: 235
+    rght: 236
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.3.20
+    name: ISO221-A.3-A.3.20
+    order: 18
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.3
+    title: Storage media
+    description: Manage storage media through their life cycle of acquisition, use,
+      transport and disposal.
+    level: 2
+    lft: 237
+    rght: 238
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.3.21
+    name: ISO221-A.3-A.3.21
+    order: 19
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.3
+    title: Secure disposal or re-use of equipment
+    description: Verify removal of information before disposal or re-use of equipment.
+    level: 2
+    lft: 239
+    rght: 240
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.3.22
+    name: ISO221-A.3-A.3.22
+    order: 20
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.3
+    title: User endpoint devices
+    description: Protect information stored on, processed by or accessible via user
+      endpoint devices.
+    level: 2
+    lft: 241
+    rght: 242
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.3.23
+    name: ISO221-A.3-A.3.23
+    order: 21
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.3
+    title: Secure authentication
+    description: Implement secure authentication technologies and procedures.
+    level: 2
+    lft: 243
+    rght: 244
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.3.24
+    name: ISO221-A.3-A.3.24
+    order: 22
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.3
+    title: Information backup
+    description: Maintain and test backups in line with the agreed backup policy.
+    level: 2
+    lft: 245
+    rght: 246
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.3.25
+    name: ISO221-A.3-A.3.25
+    order: 23
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.3
+    title: Logging
+    description: Produce, store, protect and analyse logs of activities, exceptions
+      and events.
+    level: 2
+    lft: 247
+    rght: 248
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.3.26
+    name: ISO221-A.3-A.3.26
+    order: 24
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.3
+    title: Use of cryptography
+    description: Define and implement rules for the effective use of cryptography
+      and key management.
+    level: 2
+    lft: 249
+    rght: 250
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.3.27
+    name: ISO221-A.3-A.3.27
+    order: 25
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.3
+    title: Secure development life cycle
+    description: Establish and apply rules for the secure development of software
+      and systems.
+    level: 2
+    lft: 251
+    rght: 252
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.3.28
+    name: ISO221-A.3-A.3.28
+    order: 26
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.3
+    title: Application security requirements
+    description: Identify, specify and approve information security requirements for
+      applications.
+    level: 2
+    lft: 253
+    rght: 254
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.3.29
+    name: ISO221-A.3-A.3.29
+    order: 27
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.3
+    title: Secure system architecture and engineering principles
+    description: Establish and apply principles for engineering secure systems.
+    level: 2
+    lft: 255
+    rght: 256
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.3.30
+    name: ISO221-A.3-A.3.30
+    order: 28
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.3
+    title: Outsourced development
+    description: Direct, monitor and review outsourced system development activities.
+    level: 2
+    lft: 257
+    rght: 258
+    tree_id: 1
+- model: conformity.requirement
+  fields:
+    code: A.3.31
+    name: ISO221-A.3-A.3.31
+    order: 29
+    framework:
+    - ISO 27701-2025 — Privacy information management systems — Requirements and Controls
+      outline
+    parent:
+    - ISO221-A.3
+    title: Test information
+    description: Select, protect and manage test information appropriately.
+    level: 2
+    lft: 259
+    rght: 260
+    tree_id: 1
