@@ -1,7 +1,7 @@
 {% if action.priority == 1 %}
     <span class="badge rounded-pill w-75 text-bg-danger">{{ action.get_priority_display }}</span>
 {% elif action.priority == 2 %}
-    <span class="badge rounded-pill w-75 text-bg-warning">{{ action.get_priority_display }}</span>
+    <span class="badge rounded-pill w-75 text-dark" style="background-color: var(--bs-orange)">{{ action.get_priority_display }}</span>
 {% elif action.priority == 3 %}
     <span class="badge rounded-pill w-75 text-bg-warning">{{ action.get_priority_display }}</span>
 {% elif action.priority == 4 %}

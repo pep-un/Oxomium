@@ -270,7 +270,7 @@ class ActionPriorityRenderingTests(TestCase):
     def test_priority_badge_mapping(self):
         expected = {
             Action.Priority.PRIORITY_1: ("text-bg-danger", "Priority 1"),
-            Action.Priority.PRIORITY_2: ("text-bg-warning", "Priority 2"),
+            Action.Priority.PRIORITY_2: ("background-color: var(--bs-orange)", "Priority 2"),
             Action.Priority.PRIORITY_3: ("text-bg-warning", "Priority 3"),
             Action.Priority.PRIORITY_4: ("text-bg-secondary", "Priority 4"),
             Action.Priority.PRIORITY_5: ("text-bg-info", "Priority 5"),

@@ -10,7 +10,7 @@ Workflow state, result, severity and priority are distinct concepts; do not infe
 | Action workflow | Analysing: info; Planning: primary; Implementing: warning; Controlling: success; Closed: secondary; Frozen: info outline; Canceled: danger outline |
 | ControlPoint | Scheduled: secondary outline; To evaluate: info; Compliant: success; Non-compliant: danger; Missed: danger outline |
 | IndicatorPoint | Scheduled: secondary outline; To evaluate: info; Compliant: success; Warning: warning; Critical: danger; Missed: danger outline |
-| Action priority | 1: danger; 2–3: warning; 4: secondary; 5: info; undefined: light with border. Numeric labels distinguish priorities that share a color. |
+| Action priority | 1: danger; 2: orange (Bootstrap orange); 3: warning; 4: secondary; 5: info; undefined: light with border. Each priority has a distinct color. |
 | Conformity | 80–100%: success; 50–79%: warning; 0–49%: danger; not evaluated: light; not applicable: secondary |
 | Finding severity / CVSS | Critical: dark; Major: danger; Minor: warning; Opportunity: info; Other: light with border; Positive: success. Existing labels, thresholds and score formatting remain unchanged. |
 | Audit log operations | Create: success; Update: primary; Delete: danger; Access: secondary |
