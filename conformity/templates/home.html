@@ -54,20 +54,7 @@
                 {% for action in my_action %}
                     <a class="list-group-item list-group-item-action" href="{% url 'conformity:action_form' action.id %}">
                         {{action}}
-                            {% if action.status == "1" %}
-                                <span class="badge rounded-pill text-bg-info position-absolute top-50 end-0 translate-middle-y me-3 col-2">
-                            {% endif %}
-                            {% if action.status == "2" %}
-                                <span class="badge rounded-pill text-bg-primary position-absolute top-50 end-0 translate-middle-y me-3 col-2">
-                            {% endif %}
-                            {% if action.status == "3" %}
-                                <span class="badge rounded-pill text-bg-warning position-absolute top-50 end-0 translate-middle-y me-3 col-2">
-                            {% endif %}
-                            {% if action.status == "4" %}
-                                <span class="badge rounded-pill text-bg-success position-absolute top-50 end-0 translate-middle-y me-3 col-2">
-                            {% endif %}
-                            {{action.get_status_display}}
-                        </span>
+                        <span class="float-end ms-2">{% include "conformity/includes/action_status.html" with action=action %}</span>
                     </a>
                 {% endfor %}
             </ul>
