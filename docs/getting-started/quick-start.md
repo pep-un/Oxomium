@@ -42,10 +42,24 @@ To load the NIST Cybersecurity Framework fixture:
 python manage.py loaddata conformity/fixtures/nist-csf.yaml
 ```
 
-For Docker deployments, run the same command inside the application container:
+For Docker deployments, run the ISO fixture command inside the application container:
 
 ```shell
 docker compose exec web python manage.py loaddata conformity/fixtures/iso-27001.yaml
+```
+
+### Load fictional demonstration data independently
+
+The demo fixture is self-contained and can be loaded independently of the reference framework fixtures. It includes a small demonstration framework, three fictional organizations, conformity assessments, audits, findings, actions, controls, and control points.
+
+```shell
+python manage.py loaddata conformity/fixtures/demo-data.yaml
+```
+
+For Docker deployments:
+
+```shell
+docker compose exec web python manage.py loaddata conformity/fixtures/demo-data.yaml
 ```
 
 Loading a fixture changes application data. Review the fixture and back up an existing production database before loading data into an established instance.

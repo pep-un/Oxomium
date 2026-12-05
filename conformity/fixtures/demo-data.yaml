@@ -1,0 +1,404 @@
+- model: conformity.framework
+  pk: 7000
+  fields:
+    name: Oxomium Demonstration Security Framework
+    version: 1
+    publish_by: Oxomium
+    type: POL
+    language: en
+- model: conformity.requirement
+  pk: 7010
+  fields:
+    code: DEMO
+    name: demo-framework-root
+    order: 1
+    framework: 7000
+    parent: null
+    title: Demonstration security baseline
+    description: A small fictional framework for exploring Oxomium features.
+    level: 0
+    lft: 1
+    rght: 12
+    tree_id: 1
+- model: conformity.requirement
+  pk: 7011
+  fields:
+    code: GOV
+    name: demo-governance
+    order: 1
+    framework: 7000
+    parent: 7010
+    title: Security governance
+    description: Security responsibilities and policies are defined and reviewed.
+    level: 1
+    lft: 2
+    rght: 3
+    tree_id: 1
+- model: conformity.requirement
+  pk: 7012
+  fields:
+    code: IAM
+    name: demo-access
+    order: 2
+    framework: 7000
+    parent: 7010
+    title: Identity and access management
+    description: Access is authorized, reviewed, and removed when no longer needed.
+    level: 1
+    lft: 4
+    rght: 5
+    tree_id: 1
+- model: conformity.requirement
+  pk: 7013
+  fields:
+    code: AST
+    name: demo-assets
+    order: 3
+    framework: 7000
+    parent: 7010
+    title: Asset management
+    description: Information assets are inventoried and assigned an owner.
+    level: 1
+    lft: 6
+    rght: 7
+    tree_id: 1
+- model: conformity.requirement
+  pk: 7014
+  fields:
+    code: IR
+    name: demo-incident-response
+    order: 4
+    framework: 7000
+    parent: 7010
+    title: Incident response
+    description: Security incidents are recorded, assessed, and handled.
+    level: 1
+    lft: 8
+    rght: 9
+    tree_id: 1
+- model: conformity.requirement
+  pk: 7015
+  fields:
+    code: BCP
+    name: demo-continuity
+    order: 5
+    framework: 7000
+    parent: 7010
+    title: Backup and continuity
+    description: Backups are protected and recovery procedures are tested.
+    level: 1
+    lft: 10
+    rght: 11
+    tree_id: 1
+- model: conformity.organization
+  pk: 7001
+  fields:
+    name: Northstar Analytics (Demo)
+    administrative_id: DEMO-001
+    description: Fictional data analytics company used to demonstrate assessments and audit follow-up.
+    applicable_frameworks:
+    - 7000
+- model: conformity.organization
+  pk: 7002
+  fields:
+    name: Cedar Grove Health (Demo)
+    administrative_id: DEMO-002
+    description: Fictional healthcare provider used to demonstrate regulated-data controls.
+    applicable_frameworks:
+    - 7000
+- model: conformity.organization
+  pk: 7003
+  fields:
+    name: Meridian Retail (Demo)
+    administrative_id: DEMO-003
+    description: Fictional retailer used to demonstrate a second organization and audit history.
+    applicable_frameworks:
+    - 7000
+- model: conformity.conformity
+  pk: 7021
+  fields:
+    organization: 7001
+    requirement: 7011
+    applicable: true
+    comment: Security roles and policy ownership are documented.
+    status: 90
+    status_justification: EXPT
+- model: conformity.conformity
+  pk: 7022
+  fields:
+    organization: 7001
+    requirement: 7012
+    applicable: true
+    comment: Quarterly access review is in progress.
+    status: 60
+    status_justification: FIN
+- model: conformity.conformity
+  pk: 7023
+  fields:
+    organization: 7001
+    requirement: 7013
+    applicable: true
+    comment: Cloud asset inventory has several ownership gaps.
+    status: 45
+    status_justification: FIN
+- model: conformity.conformity
+  pk: 7024
+  fields:
+    organization: 7001
+    requirement: 7014
+    applicable: true
+    comment: Incident escalation was tested this year.
+    status: 80
+    status_justification: CTRL
+- model: conformity.conformity
+  pk: 7025
+  fields:
+    organization: 7001
+    requirement: 7015
+    applicable: true
+    comment: Recovery test evidence is being collected.
+    status: 55
+    status_justification: ACT
+- model: conformity.conformity
+  pk: 7026
+  fields:
+    organization: 7002
+    requirement: 7011
+    applicable: true
+    comment: Governance review completed for the current year.
+    status: 85
+    status_justification: EXPT
+- model: conformity.conformity
+  pk: 7027
+  fields:
+    organization: 7002
+    requirement: 7012
+    applicable: true
+    comment: Privileged account recertification needs improvement.
+    status: 50
+    status_justification: FIN
+- model: conformity.conformity
+  pk: 7028
+  fields:
+    organization: 7002
+    requirement: 7013
+    applicable: true
+    comment: Clinical system assets are inventoried.
+    status: 75
+    status_justification: CTRL
+- model: conformity.conformity
+  pk: 7029
+  fields:
+    organization: 7002
+    requirement: 7014
+    applicable: true
+    comment: A tabletop exercise is planned.
+    status: 65
+    status_justification: ACT
+- model: conformity.conformity
+  pk: 7030
+  fields:
+    organization: 7002
+    requirement: 7015
+    applicable: true
+    comment: Restore testing is performed twice yearly.
+    status: 90
+    status_justification: CTRL
+- model: conformity.conformity
+  pk: 7031
+  fields:
+    organization: 7003
+    requirement: 7011
+    applicable: true
+    comment: Policy owner and review cadence are assigned.
+    status: 80
+    status_justification: EXPT
+- model: conformity.conformity
+  pk: 7032
+  fields:
+    organization: 7003
+    requirement: 7012
+    applicable: true
+    comment: Joiner and leaver workflows are documented.
+    status: 75
+    status_justification: CTRL
+- model: conformity.conformity
+  pk: 7033
+  fields:
+    organization: 7003
+    requirement: 7013
+    applicable: true
+    comment: Store and payment assets are included in the inventory.
+    status: 85
+    status_justification: EXPT
+- model: conformity.conformity
+  pk: 7034
+  fields:
+    organization: 7003
+    requirement: 7014
+    applicable: true
+    comment: Incident response contacts need an out-of-hours update.
+    status: 55
+    status_justification: FIN
+- model: conformity.conformity
+  pk: 7035
+  fields:
+    organization: 7003
+    requirement: 7015
+    applicable: true
+    comment: Backup restore evidence is available for core systems.
+    status: 70
+    status_justification: CTRL
+- model: conformity.audit
+  pk: 7040
+  fields:
+    name: Northstar annual security audit (Demo)
+    organization: 7001
+    description: Sample internal audit covering access reviews, asset ownership, and recovery testing.
+    conclusion: Controls are generally established; access review and asset ownership actions remain open.
+    auditor: Oxomium Demo Auditor
+    audited_frameworks:
+    - 7000
+    start_date: 2026-10-05
+    end_date: 2026-10-09
+    report_date: 2026-10-16
+    type: INT
+- model: conformity.audit
+  pk: 7041
+  fields:
+    name: Cedar Grove incident response review (Demo)
+    organization: 7002
+    description: Sample follow-up review of incident handling and privileged access.
+    conclusion: Incident-response procedures are defined, with an exercise and access-review improvements scheduled.
+    auditor: Oxomium Demo Auditor
+    audited_frameworks:
+    - 7000
+    start_date: 2026-11-02
+    end_date: 2026-11-03
+    report_date: 2026-11-10
+    type: INT
+- model: conformity.finding
+  pk: 7050
+  fields:
+    name: Incomplete access recertification
+    short_description: Privileged access reviews are not consistently evidenced
+    description: The audit sample found privileged accounts without evidence of timely owner recertification.
+    observation: Two sampled service accounts had no recorded review in the latest quarter.
+    recommendation: Assign an accountable reviewer and retain dated approval evidence for each review cycle.
+    reference: DEMO-IAM-01
+    audit: 7040
+    severity: MAJ
+    archived: false
+- model: conformity.finding
+  pk: 7051
+  fields:
+    name: Cloud asset ownership gaps
+    short_description: Several cloud assets have no assigned business owner
+    description: The asset register does not consistently identify a business owner for cloud resources.
+    observation: Ownership gaps can delay risk decisions and incident response.
+    recommendation: Reconcile the cloud inventory with the platform account list and assign owners.
+    reference: DEMO-AST-02
+    audit: 7040
+    severity: MIN
+    archived: false
+- model: conformity.finding
+  pk: 7052
+  fields:
+    name: Incident contact list update
+    short_description: Out-of-hours escalation contacts need review
+    description: The incident contact list contains one outdated out-of-hours escalation entry.
+    observation: The primary escalation path was available during the audit.
+    recommendation: Confirm the backup contact and record the next review date.
+    reference: DEMO-IR-01
+    audit: 7041
+    severity: OBS
+    archived: false
+- model: conformity.action
+  pk: 7060
+  fields:
+    title: Complete quarterly privileged-access recertification
+    create_date: 2026-10-16
+    update_date: 2026-11-20
+    status: '3'
+    status_comment: Review campaign is underway; remaining service-account owners have been contacted.
+    active: true
+    priority: 1
+    description: Establish an auditable quarterly review for privileged accounts and service identities.
+    organization: 7001
+    associated_conformity:
+    - 7022
+    associated_findings:
+    - 7050
+    plan_start_date: 2026-10-20
+    plan_end_date: 2026-12-20
+    plan_comment: Confirm ownership, collect approvals, then verify sampled accounts.
+    implement_start_date: 2026-11-01
+    implement_end_date: 2026-12-20
+    implement_status: 60
+    implement_comment: Most account owners have completed their review.
+- model: conformity.action
+  pk: 7061
+  fields:
+    title: Reconcile cloud assets and assign owners
+    create_date: 2026-10-16
+    update_date: 2026-11-12
+    status: '2'
+    status_comment: Data sources and asset owners are being agreed.
+    active: true
+    priority: 2
+    description: Reconcile cloud resources with the asset register and document accountable owners.
+    organization: 7001
+    associated_conformity:
+    - 7023
+    associated_findings:
+    - 7051
+    plan_start_date: 2026-11-01
+    plan_end_date: 2027-01-31
+    plan_comment: Compare cloud inventory exports, resolve duplicates, and obtain owner sign-off.
+- model: conformity.control
+  pk: 7070
+  fields:
+    title: Quarterly privileged-access review
+    description: Verify privileged access is approved, appropriate, and periodically recertified.
+    organization: 7001
+    conformity:
+    - 7022
+    frequency: 4
+    level: 2
+- model: conformity.control
+  pk: 7071
+  fields:
+    title: Scheduled backup restore test
+    description: Restore a protected backup and record recovery time and data integrity evidence.
+    organization: 7002
+    conformity:
+    - 7030
+    frequency: 2
+    level: 1
+- model: conformity.controlpoint
+  pk: 7080
+  fields:
+    control: 7070
+    control_date: null
+    period_start_date: 2026-10-01
+    period_end_date: 2026-12-31
+    status: TOBE
+    comment: Q4 review is in progress.
+- model: conformity.controlpoint
+  pk: 7081
+  fields:
+    control: 7071
+    control_date: 2026-06-15T12:00:00Z
+    period_start_date: 2026-04-01
+    period_end_date: 2026-06-30
+    status: OK
+    comment: Restore completed and evidence reviewed.
+- model: conformity.controlpoint
+  pk: 7082
+  fields:
+    control: 7071
+    control_date: null
+    period_start_date: 2026-10-01
+    period_end_date: 2026-12-31
+    status: SCHD
+    comment: Planned restore test for Q4.

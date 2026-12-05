@@ -72,7 +72,7 @@ class Framework(models.Model):
         return str(self.name)
 
     def natural_key(self):
-        return (self.name,)
+        return self.name
 
     def get_type(self):
         """return the readable version of the Framework Type"""
@@ -120,7 +120,7 @@ class Organization(models.Model):
         return str(self.name)
 
     def natural_key(self):
-        return (self.name,)
+        return self.name
 
     @staticmethod
     def get_absolute_url():
@@ -199,9 +199,9 @@ class Requirement(MPTTModel):
         return str(self.name) + ": " + str(self.title)
 
     def natural_key(self):
-        return (self.name,)
+        return self.name
 
-    natural_key.dependencies = ['conformity.framework', 'conformity.requirement']
+    natural_key.dependencies = ['conformity.framework']
 
     def get_parent(self):
         return self.get_ancestors().last()
