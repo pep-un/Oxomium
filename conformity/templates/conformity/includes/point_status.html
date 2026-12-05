@@ -1,0 +1,1 @@
+{% load ui_tags %}<i class="bi bi-hexagon{% if point.status != 'SCHD' and point.status != 'MISS' %}-fill{% endif %} text-{{ point.status|point_status_color }}" aria-hidden="true"></i> {{ point.get_status_display }}

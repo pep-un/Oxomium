@@ -16,7 +16,7 @@
             <ul class="list-group list-group-flush">
                 {% for cp in cp_list %}
                     <a class="list-group-item list-group-item-action position-relative" href="{% url 'conformity:controlpoint_form' cp.id %}">
-                        {{cp}}
+                        {{cp}} <span class="float-end ms-2">{% include "conformity/includes/controlpoint_status.html" with controlpoint=cp %}</span>
                     </a>
                 {% endfor %}
             </ul>

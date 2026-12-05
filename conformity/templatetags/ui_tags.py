@@ -30,3 +30,16 @@ def active_filter_count(context):
 @register.simple_tag
 def route_url(route_name, *args):
     return reverse(route_name, args=args)
+
+
+@register.filter
+def point_status_color(status):
+    return {
+        "SCHD": "secondary",
+        "TOBE": "info",
+        "OK": "success",
+        "NOK": "danger",
+        "WARN": "warning",
+        "CRIT": "danger",
+        "MISS": "danger",
+    }.get(status, "secondary")

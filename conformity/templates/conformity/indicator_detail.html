@@ -70,13 +70,10 @@
             <td class="text-center">{{ point.period_end_date }}</td>
             <td class="text-center">{{ point.value|default_if_none:"–" }}</td>
             <td class="text-center">
+                {% include "conformity/includes/point_status.html" with point=point %}
                 {% if point.status == "TOBE" %}
-                    <a class="btn btn-sm btn-primary bi bi-pencil-square"
-                       href="{% url 'conformity:indicatorpoint_form' indicator.get_current_point.pk %}">
-                        {{ point.get_status_display }}
-                    </a>
-                {% else %}
-                    {{ point.get_status_display }}
+                    <a class="btn btn-sm btn-outline-secondary bi bi-pencil-square"
+                       href="{% url 'conformity:indicatorpoint_form' point.pk %}" aria-label="Edit measurement"></a>
                 {% endif %}
             </td>
             <td>{{ point.comment}}</td>

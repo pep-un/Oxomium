@@ -39,17 +39,11 @@
                 <a href="{% url 'conformity:indicator_form' indicator.pk %}">
                     Update the indicator to generate its periods
                 </a>
-            {% elif point.status == "CRIT" %}
-                <h5 class="card-title fs-1 text-danger">
-                    {{ point.value }}
-            {% elif point.status == "WARN" %}
-                <h5 class="card-title fs-1 text-warning">
-                    {{ point.value }}
-            {% elif point.status == "OK" %}
-                <h5 class="card-title fs-1 text-success">
+            {% elif point.value != None %}
+                <h5 class="card-title fs-1 text-{{ point.status|point_status_color }}">
                     {{ point.value }}
             {% else %}
-                <h5 class="card-title fs-1 text-primary">
+                <h5 class="card-title fs-1">
                     <a class="btn btn-outline-primary bi bi-pencil-square"
                        href="{% url 'conformity:indicatorpoint_form' point.pk %}">
                     Add a value
@@ -63,6 +57,7 @@
             {% endif %}
             {% if point %}
                 </h5>
+                <p class="mb-0">{% include "conformity/includes/point_status.html" with point=point %}</p>
             {% endif %}
             </div>
             <div class="card-body">
