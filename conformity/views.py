@@ -29,7 +29,7 @@ from .tables import ActionTable, AttachmentTable, AuditLogTable, AuditTable, Con
 from .services.attachments import unlink_attachment
 
 from django.views import View
-from django.http import HttpResponse, Http404, HttpResponseRedirect
+from django.http import FileResponse, HttpResponse, Http404, HttpResponseRedirect
 from django.shortcuts import get_object_or_404, redirect
 import os
 
@@ -726,15 +726,13 @@ class AttachmentIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
 
 
 class AttachmentDownloadView(LoginRequiredMixin, View):
-    def get(self, pk):
+    def get(self, request, pk):
         attachment = get_object_or_404(Attachment, id=pk)
-
-        file_path = attachment.file.path
-        file_name = os.path.basename(file_path)
-
-        response = HttpResponse(open(file_path, 'rb'), content_type='application/octet-stream')
-        response['Content-Disposition'] = f'attachment; filename="{file_name}"'
-        return response
+        try:
+            file = attachment.file.open('rb')
+        except FileNotFoundError as error:
+            raise Http404("Attachment file not found") from error
+        return FileResponse(file, as_attachment=True, filename=os.path.basename(attachment.file.name))
 
 
 class AttachmentChecksumView(LoginRequiredMixin, View):
