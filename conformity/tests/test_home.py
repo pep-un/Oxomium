@@ -1,0 +1,36 @@
+from datetime import date
+
+from constance.test import override_config
+from django.contrib.auth import get_user_model
+from django.test import TestCase
+from django.urls import reverse
+
+from conformity.models import Action, Audit, Conformity, Control, ControlPoint, Framework, Organization, Requirement
+
+
+class HomeItemsLimitTests(TestCase):
+    @override_config(HOME_ITEMS_LIMIT=1)
+    def test_all_home_cards_respect_configured_limit(self):
+        user = get_user_model().objects.create_user(username="dashboard-user")
+        self.client.force_login(user)
+
+        for index in range(2):
+            organization = Organization.objects.create(name=f"Organization {index}")
+            framework = Framework.objects.create(name=f"Framework {index}", publish_by="Test")
+            requirement = Requirement.objects.create(framework=framework, code=f"R{index}", title=f"Requirement {index}")
+            Conformity.objects.create(organization=organization, requirement=requirement, responsible=user)
+            Audit.objects.create(organization=organization, auditor="Test")
+            Action.objects.create(organization=organization, title=f"Action {index}", owner=user)
+            control = Control.objects.create(organization=organization, title=f"Control {index}")
+            ControlPoint.objects.filter(control=control).delete()
+            ControlPoint.objects.create(
+                control=control, period_start_date=date.today(), period_end_date=date.today(),
+                status=ControlPoint.Status.TOBEEVALUATED,
+            )
+
+        response = self.client.get(reverse("conformity:home"))
+        self.assertEqual(response.status_code, 200)
+        for key in ("organization_list", "framework_list", "conformity_list", "audit_list",
+                    "action_list", "my_action", "my_conformity", "cp_list"):
+            with self.subTest(key=key):
+                self.assertEqual(len(response.context[key]), 1)

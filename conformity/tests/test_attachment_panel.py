@@ -89,6 +89,29 @@ class AttachmentPanelTests(TestCase):
             )
         )
 
+    def test_attachment_download_returns_file(self):
+        response = self.client.get(reverse("conformity:attachment_download", args=[self.attachment.pk]))
+        try:
+            self.assertEqual(response.status_code, 200)
+            self.assertEqual(response["Content-Disposition"], 'attachment; filename="panel.txt"')
+            self.assertEqual(b"".join(response.streaming_content), b"attachment panel")
+        finally:
+            response.close()
+
+    def test_attachment_download_requires_login(self):
+        self.client.logout()
+        url = reverse("conformity:attachment_download", args=[self.attachment.pk])
+        self.assertRedirects(self.client.get(url), f"{reverse('login')}?next={url}")
+
+    def test_attachment_download_missing_attachment_returns_404(self):
+        url = reverse("conformity:attachment_download", args=[self.attachment.pk + 1])
+        self.assertEqual(self.client.get(url).status_code, 404)
+
+    def test_attachment_download_missing_file_returns_404(self):
+        self.attachment.file.storage.delete(self.attachment.file.name)
+        url = reverse("conformity:attachment_download", args=[self.attachment.pk])
+        self.assertEqual(self.client.get(url).status_code, 404)
+
     def test_detail_pages_use_read_only_shared_panel(self):
         self.framework.attachment.add(self.attachment)
         self.organization.attachment.add(self.attachment)

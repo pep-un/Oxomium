@@ -5,7 +5,6 @@ from unittest.mock import Mock, patch
 from django.contrib.auth import get_user_model
 from django.core.management import call_command
 from django.core.management.base import CommandError
-from django.core.files.uploadedfile import SimpleUploadedFile
 from django.test import RequestFactory, TestCase
 from django.urls import reverse
 from django_filters.views import FilterView
@@ -40,7 +39,6 @@ from conformity.resources import (
 )
 from conformity.views import (
     ActionExportView,
-    AttachmentDownloadView,
     AttachmentExportView,
     AuditExportView,
     AuditLogExportView,
@@ -298,14 +296,6 @@ class RemainingCoverageTests(TestCase):
         view.kwargs = {"pk": self.indicator.pk}
         context = view.get_context_data(object=self.indicator)
         self.assertIn(point, list(context["indicator_point_list"]))
-
-    def test_attachment_download(self):
-        attachment = self.control_point.attachment.create(
-            file=SimpleUploadedFile("coverage.txt", b"coverage")
-        )
-        response = AttachmentDownloadView().get(attachment.pk)
-        self.assertEqual(response.status_code, 200)
-        self.assertIn("coverage", response["Content-Disposition"])
 
     def test_requirement_code_audit_reports_duplicates(self):
         Requirement.objects.create(

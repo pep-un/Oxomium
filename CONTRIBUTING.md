@@ -20,6 +20,8 @@ python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
+Set a local `SECRET_KEY` before running Django (for example, in an untracked `.env` file). Generate a unique value with `python scripts/generate_django_secret_key.py`. The application has no default secret key.
+
 On Windows, activate the virtual environment with the appropriate command for your shell.
 
 ## Making changes
