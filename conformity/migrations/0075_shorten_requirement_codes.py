@@ -162,6 +162,7 @@ class Migration(migrations.Migration):
 
     dependencies = [
         ('conformity', '0074_alter_requirement_code_and_name_max_length'),
+        ('conformity', '0073_evidence'),
     ]
 
     operations = [
