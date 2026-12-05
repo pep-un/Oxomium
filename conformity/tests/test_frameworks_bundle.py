@@ -1,3 +1,6 @@
+from pathlib import Path
+
+import yaml
 from django.core.management import call_command
 from django.test import TestCase
 
@@ -6,7 +9,14 @@ from conformity.models import Conformity, Framework, Organization, Requirement
 
 class FrameworksBundleFixtureTests(TestCase):
     def test_bundle_loads_reference_frameworks_on_an_empty_database(self):
-        call_command('loaddata', 'misc/frameworks.yaml', verbosity=0)
+        fixture_dir = Path(__file__).resolve().parents[1] / 'fixtures'
+        manifest = yaml.safe_load((fixture_dir / 'frameworks.yaml').read_text(encoding='utf-8'))
+        self.assertCountEqual(
+            manifest['frameworks'],
+            [path.name for path in fixture_dir.glob('fixture-*.yaml')],
+        )
+
+        call_command('loadframeworks', verbosity=0)
 
         self.assertEqual(Framework.objects.count(), 39)
         self.assertEqual(Requirement.objects.count(), 8507)
@@ -26,7 +36,11 @@ class FrameworksBundleFixtureTests(TestCase):
         self.assertTrue(Requirement.objects.get_by_natural_key('27K1-ANXA-A.5-A.5.1'))
 
     def test_bundle_preserves_existing_database_rows_and_merges_iso_trees(self):
-        call_command('loaddata', 'conformity/fixtures/iso-27001.yaml', verbosity=0)
+        call_command(
+            'loaddata',
+            'conformity/fixtures/fixture-ISO-27001-2022-clauses.yaml',
+            verbosity=0,
+        )
         existing_clause = Requirement.objects.get_by_natural_key('27K1-4-4.1')
         original_clause_tree = (
             existing_clause.pk,
@@ -52,7 +66,7 @@ class FrameworksBundleFixtureTests(TestCase):
         )
         original_existing_tree_id = existing_requirement.tree_id
 
-        call_command('loaddata', 'misc/frameworks.yaml', verbosity=0)
+        call_command('loadframeworks', verbosity=0)
 
         existing_framework.refresh_from_db()
         existing_requirement.refresh_from_db()

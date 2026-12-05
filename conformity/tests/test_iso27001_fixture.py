@@ -6,7 +6,7 @@ from conformity.models import Framework, Requirement
 
 class ISO27001FixtureTests(TestCase):
     def test_clause_fixture_loads_without_annex_a(self):
-        call_command('loaddata', 'conformity/fixtures/iso-27001.yaml')
+        call_command('loaddata', 'conformity/fixtures/fixture-ISO-27001-2022-clauses.yaml')
 
         framework = Framework.objects.get(name='ISO 27001')
         self.assertEqual(framework.version, 2022)
@@ -15,7 +15,7 @@ class ISO27001FixtureTests(TestCase):
         self.assertFalse(Requirement.objects.filter(code='A.5.1').exists())
 
     def test_annex_fixture_loads_separately_and_merges_with_clauses(self):
-        call_command('loaddata', 'conformity/fixtures/iso-27001-annex-a.yaml')
+        call_command('loaddata', 'conformity/fixtures/fixture-ISO-27001-2022-annex-a.yaml')
 
         framework = Framework.objects.get(name='ISO 27001')
         self.assertEqual(framework.version, 2022)
@@ -24,7 +24,7 @@ class ISO27001FixtureTests(TestCase):
             93,
         )
 
-        call_command('loaddata', 'conformity/fixtures/iso-27001.yaml')
+        call_command('loaddata', 'conformity/fixtures/fixture-ISO-27001-2022-clauses.yaml')
 
         root = Requirement.objects.get(framework=framework, code='27K1')
         self.assertEqual(Framework.objects.filter(name='ISO 27001').count(), 1)
@@ -59,8 +59,8 @@ class ISO27001FixtureTests(TestCase):
         )
         original_tree_id = existing_requirement.tree_id
 
-        call_command('loaddata', 'conformity/fixtures/iso-27001.yaml')
-        call_command('loaddata', 'conformity/fixtures/iso-27001-annex-a.yaml')
+        call_command('loaddata', 'conformity/fixtures/fixture-ISO-27001-2022-clauses.yaml')
+        call_command('loaddata', 'conformity/fixtures/fixture-ISO-27001-2022-annex-a.yaml')
 
         framework.refresh_from_db()
         root.refresh_from_db()

@@ -33,37 +33,37 @@ The framework fixtures use natural keys, so they can be loaded without relying o
 To load all bundled reference frameworks at once, without the sample/demo data:
 
 ```shell
-python manage.py loaddata misc/frameworks.yaml
+python manage.py loadframeworks
 ```
 
 Load the ISO/IEC 27001:2022 clauses:
 
 ```shell
-python manage.py loaddata conformity/fixtures/iso-27001.yaml
+python manage.py loaddata conformity/fixtures/fixture-ISO-27001-2022-clauses.yaml
 ```
 
 Annex A controls are in a separate fixture. Both fixtures create or reuse the same ISO 27001 framework and can be loaded in either order:
 
 ```shell
-python manage.py loaddata conformity/fixtures/iso-27001-annex-a.yaml
+python manage.py loaddata conformity/fixtures/fixture-ISO-27001-2022-annex-a.yaml
 ```
 
 To load the NIST Cybersecurity Framework fixture:
 
 ```shell
-python manage.py loaddata conformity/fixtures/nist-csf.yaml
+python manage.py loaddata conformity/fixtures/fixture-NIST-cybersecurity-framework.yaml
 ```
 
 To load the ANSSI Guide for a Healthy Information System:
 
 ```shell
-python manage.py loaddata conformity/fixtures/anssi-ghis.yaml
+python manage.py loaddata conformity/fixtures/fixture-ANSSI-ghis.yaml
 ```
 
-`misc/frameworks.yaml` combines the bundled framework fixtures and excludes `demo-data.yaml` and `test-policy.yaml`. To load it in Docker:
+`conformity/fixtures/frameworks.yaml` lists the reference fixtures; `loadframeworks` imports them without duplicating their contents. Framework filenames follow `fixture-<editor>-<name>.yaml` (for example, `fixture-EU-ai-act.yaml` and `fixture-ISO-9001-2015.yaml`). The manifest excludes `demo-data.yaml` and `test-policy.yaml`. To load all frameworks in Docker:
 
 ```shell
-docker compose exec web python manage.py loaddata misc/frameworks.yaml
+docker compose exec web python manage.py loadframeworks
 ```
 
 ### Load fictional demonstration data independently

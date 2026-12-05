@@ -6,7 +6,11 @@ from conformity.models import Framework, Requirement
 
 class ReferenceFixtureTests(TestCase):
     def test_legacy_reference_fixtures_load_with_current_models(self):
-        for fixture in ('anssi-ghis.yaml', 'nist-csf.yaml', 'test-policy.yaml'):
+        for fixture in (
+            'fixture-ANSSI-ghis.yaml',
+            'fixture-NIST-cybersecurity-framework.yaml',
+            'test-policy.yaml',
+        ):
             call_command('loaddata', f'conformity/fixtures/{fixture}')
 
         self.assertEqual(Framework.objects.count(), 3)
