@@ -211,6 +211,7 @@ class ActionPriorityFormTests(TestCase):
 
         self.assertEqual(response.status_code, 200)
         self.assertIn("priority", response.context["form"].errors)
+        self.assertContains(response, 'id="collapseAnalyse" class="accordion-collapse collapse show"')
         action.refresh_from_db()
         self.assertEqual(action.status, Action.Status.ANALYSING)
 

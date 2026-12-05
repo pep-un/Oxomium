@@ -16,6 +16,7 @@
         {% csrf_token %}
         <div class="row justify-content-center">
             <div class="col-12 col-lg-8 col-xl-6">
+                {% bootstrap_form_errors form type='non_fields' %}
                 {% for field in form %}
                     {% if field.name != "attachments" %}
                         {% bootstrap_field field %}

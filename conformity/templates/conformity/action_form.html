@@ -13,6 +13,7 @@
         {% csrf_token %}
         <div class="row justify-content-center">
             <div class="col-12 col-lg-8 col-xl-6">
+                {% bootstrap_form_errors form type='non_fields' %}
                 {% bootstrap_field form.title layout='floating' %}
                 {% bootstrap_field form.owner layout='floating' %}
                 {% bootstrap_field form.status layout='floating' %}
@@ -22,12 +23,12 @@
                 <div class="accordion" id="accordion">
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="headingAnalyse">
-                            <button class="accordion-button text-bg-info collapsed" type="button" id="buttonAnalyse" data-bs-toggle="collapse"
-                                    data-bs-target="#collapseAnalyse" aria-expanded="false" aria-controls="collapseAnalyse">
+                            <button class="accordion-button text-bg-info{% if form.priority.errors or form.description.errors or form.organization.errors or form.associated_conformity.errors or form.associated_findings.errors or form.associated_controlPoints.errors %}{% else %} collapsed{% endif %}" type="button" id="buttonAnalyse" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseAnalyse" aria-expanded="{% if form.priority.errors or form.description.errors or form.organization.errors or form.associated_conformity.errors or form.associated_findings.errors or form.associated_controlPoints.errors %}true{% else %}false{% endif %}" aria-controls="collapseAnalyse">
                                 Analyse
                             </button>
                         </h2>
-                        <div id="collapseAnalyse" class="accordion-collapse collapse" aria-labelledby="headingAnalyse"
+                        <div id="collapseAnalyse" class="accordion-collapse collapse{% if form.priority.errors or form.description.errors or form.organization.errors or form.associated_conformity.errors or form.associated_findings.errors or form.associated_controlPoints.errors %} show{% endif %}" aria-labelledby="headingAnalyse"
                              data-bs-parent="#accordion">
                             <div class="accordion-body text-bg-light">
                                 {% bootstrap_field form.priority layout='floating' %}
@@ -41,12 +42,12 @@
                     </div>
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="headingPlan">
-                            <button class="accordion-button text-bg-primary collapsed" type="button" id="buttonPlan" data-bs-toggle="collapse"
-                                    data-bs-target="#collapsePlan" aria-expanded="false" aria-controls="collapsePlan">
+                            <button class="accordion-button text-bg-primary{% if form.plan_start_date.errors or form.plan_end_date.errors or form.plan_comment.errors %}{% else %} collapsed{% endif %}" type="button" id="buttonPlan" data-bs-toggle="collapse"
+                                    data-bs-target="#collapsePlan" aria-expanded="{% if form.plan_start_date.errors or form.plan_end_date.errors or form.plan_comment.errors %}true{% else %}false{% endif %}" aria-controls="collapsePlan">
                                 Plan
                             </button>
                         </h2>
-                        <div id="collapsePlan" class="accordion-collapse collapse" aria-labelledby="headingPlan"
+                        <div id="collapsePlan" class="accordion-collapse collapse{% if form.plan_start_date.errors or form.plan_end_date.errors or form.plan_comment.errors %} show{% endif %}" aria-labelledby="headingPlan"
                              data-bs-parent="#accordion">
                             <div class="accordion-body text-bg-light">
                                 {% bootstrap_field form.plan_start_date layout='floating' %}
@@ -57,12 +58,12 @@
                     </div>
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="headingImplement">
-                            <button class="accordion-button text-bg-warning collapsed" type="button" id="buttonImplement" data-bs-toggle="collapse"
-                                    data-bs-target="#collapseImplement" aria-expanded="false" aria-controls="collapseImplement">
+                            <button class="accordion-button text-bg-warning{% if form.implement_start_date.errors or form.implement_end_date.errors or form.implement_status.errors or form.implement_comment.errors %}{% else %} collapsed{% endif %}" type="button" id="buttonImplement" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseImplement" aria-expanded="{% if form.implement_start_date.errors or form.implement_end_date.errors or form.implement_status.errors or form.implement_comment.errors %}true{% else %}false{% endif %}" aria-controls="collapseImplement">
                                 Implement
                             </button>
                         </h2>
-                        <div id="collapseImplement" class="accordion-collapse collapse" aria-labelledby="headingImplement"
+                        <div id="collapseImplement" class="accordion-collapse collapse{% if form.implement_start_date.errors or form.implement_end_date.errors or form.implement_status.errors or form.implement_comment.errors %} show{% endif %}" aria-labelledby="headingImplement"
                              data-bs-parent="#accordion">
                             <div class="accordion-body text-bg-light">
                                 {% bootstrap_field form.implement_start_date layout='floating' %}
@@ -74,12 +75,12 @@
                     </div>
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="headingControl">
-                            <button class="accordion-button text-bg-success collapsed" type="button" id="buttonControl" data-bs-toggle="collapse"
-                                    data-bs-target="#collapseControl" aria-expanded="false" aria-controls="collapseControl">
+                            <button class="accordion-button text-bg-success{% if form.control_date.errors or form.control_comment.errors or form.control_user.errors %}{% else %} collapsed{% endif %}" type="button" id="buttonControl" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseControl" aria-expanded="{% if form.control_date.errors or form.control_comment.errors or form.control_user.errors %}true{% else %}false{% endif %}" aria-controls="collapseControl">
                                 Control
                             </button>
                         </h2>
-                        <div id="collapseControl" class="accordion-collapse collapse" aria-labelledby="headingControl"
+                        <div id="collapseControl" class="accordion-collapse collapse{% if form.control_date.errors or form.control_comment.errors or form.control_user.errors %} show{% endif %}" aria-labelledby="headingControl"
                              data-bs-parent="#accordion">
                             <div class="accordion-body text-bg-light">
                                 {% bootstrap_field form.control_date layout='floating' %}
