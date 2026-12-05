@@ -270,6 +270,12 @@ class SharedUxComponentsTests(BaseDataMixin, TestCase):
             with self.subTest(url=url):
                 response = self.client.get(url)
                 self.assertEqual(response.status_code, 200)
+                if url == reverse("conformity:conformity_form", args=[self.c_a.pk]):
+                    self.assertContains(response, 'class="col-12 col-lg-6"', count=2)
+                    self.assertContains(response, "Associated action")
+                    self.assertContains(response, "Associated control")
+                else:
+                    self.assertContains(response, 'class="col-12 col-lg-8 col-xl-6"')
                 self.assertContains(response, "form-toolbar")
                 self.assertContains(response, 'name="action" value="save"')
                 self.assertContains(response, 'name="action" value="save_stay"')
