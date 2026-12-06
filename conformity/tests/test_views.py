@@ -318,6 +318,17 @@ class SharedUxComponentsTests(BaseDataMixin, TestCase):
         self.assertContains(response, "Export formats")
         self.assertNotContains(response, '<a type="button"')
 
+    def test_audit_detail_displays_framework_scope(self):
+        self.audit.audited_frameworks.add(self.fw)
+        response = self.client.get(reverse("conformity:audit_detail", args=[self.audit.pk]))
+        self.assertContains(response, "The following frameworks were within the audit scope")
+        self.assertContains(response, f"<li>{self.fw}</li>", html=True)
+
+    def test_control_detail_does_not_repeat_title(self):
+        response = self.client.get(reverse("conformity:control_detail", args=[self.ctrl_q.pk]))
+        self.assertNotContains(response, "<strong>Titre : </strong>", html=True)
+        self.assertContains(response, '<h2 class="h4">Control history</h2>', html=True)
+
     def test_control_history_has_one_final_actions_column(self):
         other = self.ctrl_q.get_controlpoint().exclude(pk=self.cp.pk).first()
         self.assertIsNotNone(other)

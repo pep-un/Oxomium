@@ -21,13 +21,13 @@
         <a class="btn btn-sm btn-outline-secondary" href="{% url 'conformity:audit_detail' finding.audit.id %}"> See audit </a>
     </p>
 
-    <h2>Description</h2>
+    <h2 class="h4">Description</h2>
     <p> {{ finding.description | default:"No detail provided" | linebreaksbr }} </p>
 
-    <h2>Observation</h2>
+    <h2 class="h4">Observation</h2>
     <p> {{ finding.observation | default:"No detail provided" | linebreaksbr }} </p>
 
-    <h2>Scoring</h2>
+    <h2 class="h4">Scoring</h2>
     <p>
         CVSS Score: {{finding.cvss}}
         <br />
@@ -41,7 +41,7 @@
         {%endif%}
     </p>
 
-    <h2>Recommendation</h2>
+    <h2 class="h4">Recommendation</h2>
     <p> {{ finding.recommendation | linebreaksbr }} </p>
 
     <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
@@ -64,7 +64,7 @@
     </div>
 
     {% if finding.reference %}
-        <h2>External Reference</h2>
+        <h2 class="h4">External Reference</h2>
         <p> {{ finding.reference }} </p>
     {% endif %}
 

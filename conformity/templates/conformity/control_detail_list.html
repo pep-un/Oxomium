@@ -19,9 +19,9 @@
         <span class="badge text-bg-secondary text-wrap"><i class="bi bi-building"></i> {{ control.organization }}</span>
     </div>
 
-<p><strong>Titre : </strong> {{ control.title }} </p>
-<p><strong>Description : </strong> {{ control.description }} </p>
-<p><strong>Control history : </strong> </p>
+<h2 class="h4">Description</h2>
+<p>{{ control.description|linebreaksbr }}</p>
+<h2 class="h4">Control history</h2>
 
 <div class="table-responsive">
 <table class="table table-striped align-middle">
