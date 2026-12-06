@@ -1,4 +1,4 @@
-from datetime import date
+from datetime import date, timedelta
 
 from constance.test import override_config
 from django.contrib.auth import get_user_model
@@ -54,6 +54,8 @@ class HomeItemsLimitTests(TestCase):
             with self.subTest(key=key):
                 self.assertEqual(response.context[f"{key}_total"], 2)
                 self.assertContains(response, f">{2} {label}</a>")
+        self.assertContains(response, 'class="home-status-width"', count=4)
+        self.assertContains(response, 'class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-2" href="' + reverse("conformity:conformity_form", args=[response.context["my_conformity"][0].pk]) + '"')
 
     @override_config(HOME_ITEMS_LIMIT=3)
     def test_frameworks_are_ordered_by_assigned_organizations(self):
@@ -81,8 +83,13 @@ class HomeItemsLimitTests(TestCase):
         other = Indicator.objects.create(name="Scheduled indicator", responsible=user)
         IndicatorPoint.objects.filter(indicator__in=[indicator, other]).delete()
         pending = IndicatorPoint.objects.create(
-            indicator=indicator, period_start_date=date.today(), period_end_date=date.today(),
+            indicator=indicator, period_start_date=date.today() - timedelta(days=2),
+            period_end_date=date.today() - timedelta(days=1),
             status=IndicatorPoint.Status.TOBEEVALUATED,
+        )
+        current = IndicatorPoint.objects.create(
+            indicator=indicator, period_start_date=date.today(), period_end_date=date.today(),
+            value=90,
         )
         IndicatorPoint.objects.create(
             indicator=other, period_start_date=date.today(), period_end_date=date.today(),
@@ -95,3 +102,6 @@ class HomeItemsLimitTests(TestCase):
         self.assertContains(response, 'class="home-status-width"')
         response = self.client.get(reverse("conformity:indicator_index"), {"measurement_status": "TOBE"})
         self.assertEqual(list(response.context["indicator_list"]), [indicator])
+        self.assertContains(response, reverse("conformity:indicatorpoint_form", args=[pending.pk]))
+        self.assertNotContains(response, reverse("conformity:indicatorpoint_form", args=[current.pk]))
+        self.assertContains(response, "To evaluate")

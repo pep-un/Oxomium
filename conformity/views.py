@@ -682,6 +682,17 @@ class IndicatorIndexView(LoginRequiredMixin, FilterView):
     filterset_class = IndicatorFilter
     template_name = 'conformity/indicator_list.html'
 
+    def get_queryset(self):
+        queryset = super().get_queryset()
+        status = self.request.GET.get('measurement_status')
+        if status in IndicatorPoint.Status.values:
+            queryset = queryset.prefetch_related(Prefetch(
+                'indicatorpoint_set',
+                queryset=IndicatorPoint.objects.filter(status=status).order_by('period_end_date', 'pk'),
+                to_attr='filtered_measurements',
+            ))
+        return queryset
+
 
 class IndicatorUpdateView(LoginRequiredMixin, SaveStayMixin, UpdateView):
     stay_url_name = "conformity:indicator_form"
