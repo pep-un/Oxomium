@@ -353,7 +353,7 @@ class SharedUxComponentsTests(BaseDataMixin, TestCase):
                 response = self.client.get(reverse(f"conformity:{kind}_detail", args=[obj.pk]))
                 url = f"{reverse('conformity:' + route)}?{parameter}={obj.pk}"
                 self.assertContains(response, f'href="{url}"', count=1)
-                self.assertContains(response, f'<h2 class="h4 mb-0">{heading}</h2>')
+                self.assertContains(response, f'>{heading}</h2>')
                 self.assertContains(response, f'href="{url}" class="btn btn-success bi bi-plus-circle"')
         response = self.client.get(reverse("conformity:finding_detail", args=[self.find_maj_arch.pk]))
         self.assertNotContains(response, "Register a corrective action")
@@ -399,7 +399,11 @@ class SharedUxComponentsTests(BaseDataMixin, TestCase):
                 self.assertEqual(response.status_code, 200)
                 self.assertContains(response, 'class="table-responsive"')
         response = self.client.get(reverse("conformity:finding_detail", args=[self.find_obs.pk]))
-        self.assertContains(response, 'class="col-12 col-lg-8 col-xl-6 list-group mb-3"')
+        self.assertContains(response, '<section class="col-12 col-lg-8 col-xl-6 mb-3" aria-labelledby="associated-actions-title">')
+        section = response.content.decode().split('aria-labelledby="associated-actions-title">', 1)[1].split("</section>", 1)[0]
+        self.assertIn("Register a corrective action", section)
+        self.assertIn('class="list-group"', section)
+        self.assertIn('id="associated-actions-title"', section)
 
     def test_pagination_current_page_is_not_a_link(self):
         from django.core.paginator import Paginator

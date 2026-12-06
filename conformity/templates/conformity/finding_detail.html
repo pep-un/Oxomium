@@ -44,24 +44,26 @@
     <h2 class="h4">Recommendation</h2>
     <p> {{ finding.recommendation | linebreaksbr }} </p>
 
-    <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
-        <h2 class="h4 mb-0">Associated actions</h2>
-        {% if not finding.archived %}
-            <a href="{% url 'conformity:action_create' %}?finding={{ finding.id }}" class="btn btn-success bi bi-plus-circle"> Register a corrective action</a>
-        {% endif %}
-    </div>
-    <div class="col-12 col-lg-8 col-xl-6 list-group mb-3">
-        {% for action in finding.get_action %}
-            <a class="list-group-item list-group-item-action d-flex justify-content-between align-items-start" href="{% url 'conformity:action_form' action.id %}">
-                <span>{{ action }}</span>
-                <span class="badge rounded-pill text-bg-light text-dark border text-center text-wrap ms-2">
-                    {% include 'conformity/includes/action_status.html' with action=action %}
-                </span>
-            </a>
-        {% empty %}
-            <p class="list-group-item list-group-item-warning text-center my-0">No action associated</p>
-        {% endfor %}
-    </div>
+    <section class="col-12 col-lg-8 col-xl-6 mb-3" aria-labelledby="associated-actions-title">
+        <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
+            <h2 class="h4 mb-0" id="associated-actions-title">Associated actions</h2>
+            {% if not finding.archived %}
+                <a href="{% url 'conformity:action_create' %}?finding={{ finding.id }}" class="btn btn-success bi bi-plus-circle"> Register a corrective action</a>
+            {% endif %}
+        </div>
+        <div class="list-group">
+            {% for action in finding.get_action %}
+                <a class="list-group-item list-group-item-action d-flex justify-content-between align-items-start" href="{% url 'conformity:action_form' action.id %}">
+                    <span>{{ action }}</span>
+                    <span class="badge rounded-pill text-bg-light text-dark border text-center text-wrap ms-2">
+                        {% include 'conformity/includes/action_status.html' with action=action %}
+                    </span>
+                </a>
+            {% empty %}
+                <p class="list-group-item list-group-item-warning text-center my-0">No action associated</p>
+            {% endfor %}
+        </div>
+    </section>
 
     {% if finding.reference %}
         <h2 class="h4">External Reference</h2>

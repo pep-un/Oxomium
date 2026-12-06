@@ -43,3 +43,5 @@ Check at 375, 768 and 1024 pixels and at normal desktop width. Verify that only 
 - Preserve the existing indicator card eye/pencil button group: its title is not a navigation link. Preserve existing point workflow restrictions and archived Finding restrictions. Do not invent a read-only IndicatorPoint route or expose new historical editing actions.
 - Keep icon-only controls accessible with a descriptive label. Navigation uses styled anchors, not nested buttons. Retain the existing Requirement hierarchy controls.
 - Use h2 with h4 visual styling for detail sections; retain the semantic hierarchy of Requirement headings. Keep metadata badges in the body, not in the page header.
+
+- A section heading, its contextual actions and its content share the same responsive container width; align creation buttons with the right edge of that section, not necessarily the page.
