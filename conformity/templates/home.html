@@ -46,9 +46,9 @@
             </div>
             <ul class="list-group list-group-flush">
                 {% for action in my_action %}
-                    <a class="list-group-item list-group-item-action" href="{% url 'conformity:action_form' action.id %}">
-                        {{action}}
-                        <span class="float-end ms-2">{% include "conformity/includes/action_status.html" with action=action %}</span>
+                    <a class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-2" href="{% url 'conformity:action_form' action.id %}">
+                        <span class="text-break">{{action}}</span>
+                        <span>{% include "conformity/includes/action_status.html" with action=action %}</span>
                     </a>
                 {% endfor %}
             </ul>

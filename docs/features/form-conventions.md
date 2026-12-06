@@ -32,7 +32,7 @@ Check at 375, 768 and 1024 pixels and at normal desktop width. Verify that only 
 
 - Detail headers contain the back link, object title, optional compact classification pill (CVSS or Action priority) beside, not inside, the title heading, and primary Edit action only.
 - Place metadata and summary badges below the header divider in the page body. Use plain Bootstrap badges, compact equal-width groups, gap-2 spacing and wrapping text. Keep summary colors and labels. Do not stretch badge groups to fill the page.
-- Reserve rounded pills for emphasized table classifications and inline title classifications. Table classification widths are consistent within each column, not across unrelated columns.
+- Reserve rounded pills for emphasized table classifications, inline title classifications and Action workflow status (neutral bordered pill with colored hexagon). Table classification widths are consistent within each column, not across unrelated columns.
 - Use small outline-secondary buttons for associated object navigation, including attachment references. Keep primary actions, Requirement navigation and disabled Requirement codes, and existing hexagon status conventions unchanged.
 
 ## Contextual actions and row navigation

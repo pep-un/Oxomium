@@ -1,16 +1,18 @@
-{% if action.status == "1" %}
-    <i class="bi bi-hexagon-fill text-info"></i>
-{% elif action.status == "2" %}
-    <i class="bi bi-hexagon-fill text-primary"></i>
-{% elif action.status == "3" %}
-    <i class="bi bi-hexagon-fill text-warning"></i>
-{% elif action.status == "4" %}
-    <i class="bi bi-hexagon-fill text-success"></i>
-{% elif action.status == "5" %}
-    <i class="bi bi-hexagon-fill text-secondary"></i>
-{% elif action.status == "7" %}
-    <i class="bi bi-hexagon text-info"></i>
-{% elif action.status == "9" %}
-    <i class="bi bi-hexagon text-danger"></i>
-{% endif %}
-{{ action.get_status_display }}
+<span class="badge rounded-pill text-bg-light text-dark border text-center text-wrap action-status-badge">
+    {% if action.status == "1" %}
+        <i class="bi bi-hexagon-fill text-info" aria-hidden="true"></i>
+    {% elif action.status == "2" %}
+        <i class="bi bi-hexagon-fill text-primary" aria-hidden="true"></i>
+    {% elif action.status == "3" %}
+        <i class="bi bi-hexagon-fill text-warning" aria-hidden="true"></i>
+    {% elif action.status == "4" %}
+        <i class="bi bi-hexagon-fill text-success" aria-hidden="true"></i>
+    {% elif action.status == "5" %}
+        <i class="bi bi-hexagon-fill text-secondary" aria-hidden="true"></i>
+    {% elif action.status == "7" %}
+        <i class="bi bi-hexagon text-info" aria-hidden="true"></i>
+    {% elif action.status == "9" %}
+        <i class="bi bi-hexagon text-danger" aria-hidden="true"></i>
+    {% endif %}
+    {{ action.get_status_display }}
+</span>

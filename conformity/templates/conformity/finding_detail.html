@@ -55,7 +55,7 @@
             {% for action in finding.get_action %}
                 <a class="list-group-item list-group-item-action d-flex justify-content-between align-items-start" href="{% url 'conformity:action_form' action.id %}">
                     <span>{{ action }}</span>
-                    <span class="badge rounded-pill text-bg-light text-dark border text-center text-wrap ms-2">
+                    <span class="ms-2">
                         {% include 'conformity/includes/action_status.html' with action=action %}
                     </span>
                 </a>

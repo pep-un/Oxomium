@@ -19,7 +19,7 @@ Dark denotes the highest severity or priority where appropriate (critical Findin
 
 ## Presentation and inventory
 
-- Actions: rich tables, home dashboard, Finding detail and associated actions in Conformity and ControlPoint forms use the existing action status include. Action priorities use the priority pill.
+- Actions: rich tables, home dashboard, Finding detail and associated actions in Conformity and ControlPoint forms use the shared action status include, which renders a neutral bordered rounded pill containing the existing colored hexagon and visible workflow label. Action priorities use the separate priority pill.
 - Control and Indicator points: rich tables, Control detail, home dashboard, Indicator cards and detail use the shared point status include. Indicator measurement values use the same color mapping as their status.
 - Conformity: dashboard and detail summary use a compact badge; requirement rows retain progress bars with the same thresholds and visible values. Non-applicable and unevaluated results are explicitly labeled.
 - Findings: rich tables and Finding detail keep the existing CVSS/severity include. Audit detail retains its corresponding severity groups.

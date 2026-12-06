@@ -94,6 +94,7 @@ class ActionStatusComponentTests(TestCase):
 
         self.assertIn("bi-hexagon-fill text-primary", html)
         self.assertIn("Planning", html)
+        self.assertIn("action-status-badge", html)
 
     def test_frozen_uses_info_outline_hexagon(self):
         action = Action(status=Action.Status.FROZEN)
@@ -147,7 +148,7 @@ class FindingActionStatusTests(TestCase):
     def setUp(self):
         self.client.force_login(self.user)
 
-    def test_finding_detail_wraps_shared_action_status_in_neutral_pill(self):
+    def test_finding_detail_uses_shared_action_status_pill(self):
         response = self.client.get(
             reverse("conformity:finding_detail", args=[self.finding.pk]),
         )
@@ -155,7 +156,7 @@ class FindingActionStatusTests(TestCase):
         self.assertEqual(response.status_code, 200)
         self.assertContains(
             response,
-            'badge rounded-pill text-bg-light text-dark border text-center text-wrap ms-2',
+            'badge rounded-pill text-bg-light text-dark border text-center text-wrap action-status-badge',
         )
         self.assertContains(response, "bi-hexagon-fill text-primary")
         self.assertContains(response, "Planning")

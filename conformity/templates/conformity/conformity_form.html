@@ -69,7 +69,7 @@
                     <div class="list-group">
                     {% for action in conformity.get_action %}
                         <a class="list-group-item list-group-item-action d-flex justify-content-between align-items-start" href="{% url 'conformity:action_form' action.id %}">
-                            {{action}} <span class="ms-2 text-nowrap">{% include "conformity/includes/action_status.html" with action=action %}</span>
+                            <span class="text-break">{{action}}</span> <span class="ms-2">{% include "conformity/includes/action_status.html" with action=action %}</span>
                         </a>
                     {% empty %}
                         <p class="list-group-item list-group-item-warning text-center my-0">No action associated</p>
