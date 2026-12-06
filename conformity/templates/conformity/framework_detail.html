@@ -5,16 +5,18 @@
 <div class="w-100">
     {% url 'conformity:framework_index' as back_url %}
     {% include "includes/detail_header.html" with back_url=back_url back_label="Back to frameworks" detail_title=framework.name edit_url="" %}
-<div class="d-flex flex-wrap gap-2 mt-2">
-    <span class="badge text-bg-secondary"> Version : {{ framework.version | default:'-' }} </span>
-    <span class="badge text-bg-secondary"> Language : {{ framework.get_language_display | default:'-' }} </span>
-    <span class="badge text-bg-secondary"> Published by : {{ framework.publish_by | default:'-' }} </span>
-    <span class="badge text-bg-secondary"> Type : {{ framework.get_type | default:'-' }} </span>
-</div>
+
 </div>
 {% endblock %}
 
 {% block content %}
+
+<div class="d-inline-grid gap-2 mw-100 mb-3 detail-metadata" style="grid-template-columns: repeat(4, minmax(0, 1fr));">
+    <span class="badge text-bg-secondary text-wrap"> Version: {{ framework.version | default:'-' }} </span>
+    <span class="badge text-bg-secondary text-wrap"> Language: {{ framework.get_language_display | default:'-' }} </span>
+    <span class="badge text-bg-secondary text-wrap"> Published by: {{ framework.publish_by | default:'-' }} </span>
+    <span class="badge text-bg-secondary text-wrap"> Type: {{ framework.get_type | default:'-' }} </span>
+</div>
 
     {% for requirement in framework.get_requirements %}
             {% if requirement.level == 1 %}

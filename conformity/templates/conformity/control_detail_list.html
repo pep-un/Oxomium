@@ -7,15 +7,17 @@
     {% url 'conformity:control_index' as back_url %}
     {% url 'conformity:control_form' control.pk as edit_url %}
     {% include "includes/detail_header.html" with back_url=back_url back_label="Back to controls" detail_title=control.title %}
-    <div class="d-flex flex-wrap gap-2 mt-2">
-        <span class="badge text-bg-secondary">{{ control.get_level_display }}</span>
-        <span class="badge text-bg-secondary"><i class="bi bi-clock-history"></i> {{ control.get_frequency_display }}</span>
-        <span class="badge text-bg-secondary"><i class="bi bi-building"></i> {{ control.organization }}</span>
-    </div>
+    
 </div>
 {% endblock %}
 
 {% block content %}
+
+<div class="d-inline-grid gap-2 mw-100 mb-3 detail-metadata" style="grid-template-columns: repeat(3, minmax(0, 1fr));">
+        <span class="badge text-bg-secondary text-wrap">{{ control.get_level_display }}</span>
+        <span class="badge text-bg-secondary text-wrap"><i class="bi bi-clock-history"></i> {{ control.get_frequency_display }}</span>
+        <span class="badge text-bg-secondary text-wrap"><i class="bi bi-building"></i> {{ control.organization }}</span>
+    </div>
 
 <p><strong>Titre : </strong> {{ control.title }} </p>
 <p><strong>Description : </strong> {{ control.description }} </p>
