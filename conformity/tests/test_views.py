@@ -328,6 +328,8 @@ class SharedUxComponentsTests(BaseDataMixin, TestCase):
             r'<span class="badge rounded-pill text-bg-[^"]+">Conformity: [^<]+</span>',
         )
         self.assertContains(response, "Conformity:", count=1)
+        self.assertContains(response, 'class="row row-cols-1 row-cols-sm-3 g-2 mx-0 flex-grow-1"')
+        self.assertEqual(len(re.findall(r\'class="badge rounded-pill [^"]*w-100 text-wrap"\', response.content.decode())), 3)
 
     def test_detail_tables_and_associated_actions_are_responsive(self):
         indicator = Indicator.objects.create(name="Responsive indicator", responsible=self.user)
