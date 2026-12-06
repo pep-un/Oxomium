@@ -107,7 +107,9 @@ class IndicatorBoundsTests(TestCase):
         for value in (-1, 0, 60, 101, '1.5', '', 'abc'):
             with self.subTest(value=value):
                 response = self.client.post(self.url, {'value': value, 'comment': 'Invalid'})
-                self.assertEqual(response.status_code, 403)
+                self.assertContains(response, 'This measurement has already been recorded and cannot be updated.', status_code=403)
+                self.assertContains(response, 'Your changes were not saved.', status_code=403)
+                self.assertContains(response, 'Read-only measurement.', status_code=403)
                 self.point.refresh_from_db()
                 self.assertEqual(self.point.value, 50)
                 self.assertEqual(self.point.status, 'WARN')

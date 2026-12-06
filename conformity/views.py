@@ -717,7 +717,16 @@ class IndicatorPointUpdateView(AttachmentUploadViewMixin, LoginRequiredMixin, Sa
     def post(self, request, *args, **kwargs):
         point = get_object_or_404(IndicatorPoint.objects.select_for_update(), pk=kwargs['pk'])
         if not point.can_evaluate:
-            raise PermissionDenied("This measurement is read-only.")
+            self.object = point
+            form = self.form_class(instance=point)
+            message = (
+                "This measurement has already been recorded and cannot be updated. "
+                "Your changes were not saved." if point.value is not None else
+                "This measurement is read-only. Your changes were not saved."
+            )
+            return self.render_to_response(
+                self.get_context_data(form=form, measurement_conflict=message), status=403,
+            )
         return super().post(request, *args, **kwargs)
 
     def form_valid(self, form):
