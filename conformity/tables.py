@@ -82,9 +82,10 @@ class ActionTable(BaseRichTable):
     )
     status = tables.TemplateColumn(
         template_code="""
-            {% include 'conformity/includes/action_status.html' with action=record %}
+            {% include 'conformity/includes/action_status.html' with action=record table_badge=True %}
         """,
         order_by=("status",),
+        attrs=CENTER,
     )
     update_date = tables.DateColumn(verbose_name="Last update", format="d-M-Y")
     associations = tables.TemplateColumn(

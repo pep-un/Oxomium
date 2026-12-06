@@ -84,6 +84,18 @@ class RichTableConfigurationTests(TestCase):
 
 
 class ActionStatusComponentTests(TestCase):
+    def test_action_status_width_matches_table_context(self):
+        for status in Action.Status.values:
+            for table_badge in (True, False):
+                with self.subTest(status=status, table_badge=table_badge):
+                    html = render_to_string(
+                        "conformity/includes/action_status.html",
+                        {"action": Action(status=status), "table_badge": table_badge},
+                    )
+                    self.assertIn("action-status-badge", html)
+                    self.assertEqual("w-100" in html, table_badge)
+
+
     def test_planning_uses_primary_filled_hexagon(self):
         action = Action(status=Action.Status.PLANNING)
 

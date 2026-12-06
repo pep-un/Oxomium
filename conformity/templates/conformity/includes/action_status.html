@@ -1,4 +1,4 @@
-<span class="badge rounded-pill text-bg-light text-dark border text-center text-wrap action-status-badge">
+<span class="badge rounded-pill text-bg-light text-dark border text-center text-wrap action-status-badge{% if table_badge %} w-100{% endif %}">
     {% if action.status == "1" %}
         <i class="bi bi-hexagon-fill text-info" aria-hidden="true"></i>
     {% elif action.status == "2" %}
