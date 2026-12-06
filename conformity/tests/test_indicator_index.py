@@ -96,3 +96,21 @@ class IndicatorIndexTests(TestCase):
         self.assertContains(response, 'class="card h-100"')
         self.assertContains(response, reverse('conformity:indicator_detail', args=[self.indicator.pk]))
         self.assertContains(response, reverse('conformity:indicator_form', args=[self.indicator.pk]))
+
+    def test_status_pill_is_outside_measurement_heading(self):
+        IndicatorPoint.objects.filter(indicator=self.indicator).delete()
+        today = timezone.localdate()
+        point = IndicatorPoint.objects.create(
+            indicator=self.indicator, period_start_date=today, period_end_date=today,
+            status=IndicatorPoint.Status.TOBEEVALUATED,
+        )
+        for value in (None, 90):
+            with self.subTest(value=value):
+                point.value = value
+                point.save()
+                response = self.client.get(reverse('conformity:indicator_index'))
+                self.assertEqual(response.status_code, 200)
+                self.assertRegex(
+                    response.content.decode(),
+                    r'</h5>\s*<p class="mb-0"><span class="indicator-status-width"><span class="badge rounded-pill text-bg-light text-dark border text-center text-wrap point-status-badge w-100">',
+                )
