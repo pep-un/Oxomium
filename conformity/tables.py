@@ -449,42 +449,42 @@ class AttachmentTable(BaseRichTable):
         accessor="pk",
         verbose_name="References",
         template_code="""
-            <div class="row row-cols-1 row-cols-xl-2 g-1 mx-0">
+            <div class="d-flex flex-wrap gap-1 justify-content-center">
                 {% for org in record.organizations.all %}
-                    <div class="col"><a href="{% url 'conformity:organization_detail' org.id %}" class="d-block">
-                        <span class="badge text-bg-secondary px-3 w-100 text-wrap">
+                    <a href="{% url 'conformity:organization_detail' org.id %}">
+                        <span class="badge text-bg-secondary px-3">
                             <i class="bi bi-building pe-2"></i>{{ org }}
                         </span>
-                    </a></div>
+                    </a>
                 {% endfor %}
                 {% for framework in record.frameworks.all %}
-                    <div class="col"><a href="{% url 'conformity:framework_detail' framework.id %}#attachments" class="d-block">
-                        <span class="badge text-bg-secondary px-3 w-100 text-wrap">
+                    <a href="{% url 'conformity:framework_detail' framework.id %}#attachments">
+                        <span class="badge text-bg-secondary px-3">
                             <i class="bi bi-card-checklist pe-2"></i>{{ framework }}
                         </span>
-                    </a></div>
+                    </a>
                 {% endfor %}
                 {% for cp in record.ControlPoint.all %}
-                    <div class="col"><a href="{% url 'conformity:controlpoint_form' cp.id %}" class="d-block">
-                        <span class="badge text-bg-secondary px-3 w-100 text-wrap">
+                    <a href="{% url 'conformity:controlpoint_form' cp.id %}">
+                        <span class="badge text-bg-secondary px-3">
                             <i class="bi bi-clipboard2-check pe-2"></i>{{ cp }}
                         </span>
-                    </a></div>
+                    </a>
                 {% endfor %}
                 {% for audit in record.audits.all %}
-                    <div class="col"><a href="{% url 'conformity:audit_detail' audit.id %}" class="d-block">
-                        <span class="badge text-bg-secondary px-3 w-100 text-wrap">
+                    <a href="{% url 'conformity:audit_detail' audit.id %}">
+                        <span class="badge text-bg-secondary px-3">
                             <i class="bi bi-ui-checks-grid pe-2"></i>{{ audit }}
                         </span>
-                    </a></div>
+                    </a>
                 {% endfor %}
                 {% for point in record.IndicatorPoint.all %}
-                    <div class="col"><a href="{% url 'conformity:indicatorpoint_form' point.id %}" class="d-block">
-                        <span class="badge text-bg-secondary px-3 w-100 text-wrap">
+                    <a href="{% url 'conformity:indicatorpoint_form' point.id %}">
+                        <span class="badge text-bg-secondary px-3">
                             <i class="bi bi-speedometer pe-2"></i>
                             {{ point.indicator.name }} · {{ point.period_start_date|date:"d-M-Y" }} – {{ point.period_end_date|date:"d-M-Y" }}
                         </span>
-                    </a></div>
+                    </a>
                 {% endfor %}
             </div>
         """,
@@ -562,10 +562,12 @@ class AuditLogTable(BaseRichTable):
                     {% elif record.action is 1 %}
                         <li class="text-wrap">
                             {{ key }}:
-                            <span class="d-inline-grid align-middle" style="grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: .25rem; align-items: center;">
-                                <span class="badge rounded-pill text-bg-secondary text-wrap" title="{{ value.0 }}">{{ value.0|truncatechars:20 }}</span>
-                                <span>⇒</span>
-                                <span class="badge rounded-pill text-bg-primary text-wrap" title="{{ value.1 }}">{{ value.1|truncatechars:20 }}</span>
+                            <span class="badge rounded-pill text-bg-secondary" title="{{ value.0 }}">
+                                {{ value.0|truncatechars:20 }}
+                            </span>
+                            ⇒
+                            <span class="badge rounded-pill text-bg-primary" title="{{ value.1 }}">
+                                {{ value.1|truncatechars:20 }}
                             </span>
                         </li>
                     {% elif record.action is 2 %}
