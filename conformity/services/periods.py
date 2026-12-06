@@ -33,7 +33,7 @@ def _uncovered_periods(desired, retained, first_day):
         yield from gaps
 
 
-def reconcile_periods(points, desired, today, can_remove, create):
+def reconcile_periods(points, desired, today, can_remove, create, *, resize_current=True):
     """Resize the current period in place, then reconcile future periods."""
     from .audit import update_with_audit
 
@@ -42,7 +42,7 @@ def reconcile_periods(points, desired, today, can_remove, create):
     current = next((p for p in protected if p.period_start_date <= today <= p.period_end_date), None)
     target = next(((start, end) for start, end in desired if start <= today <= end), None)
 
-    if current is not None and target is not None:
+    if resize_current and current is not None and target is not None:
         # Keep the elapsed portion of this period, and never overlap history.
         start = min(current.period_start_date, target[0])
         earlier = [p.period_end_date for p in protected if p.period_end_date < today]
@@ -57,7 +57,8 @@ def reconcile_periods(points, desired, today, can_remove, create):
             update_with_audit(type(current).objects.filter(pk=current.pk),
                               period_start_date=start, period_end_date=end)
             current.period_start_date, current.period_end_date = start, end
-        first_day = end + timedelta(days=1)
+    if current is not None and target is not None:
+        first_day = current.period_end_date + timedelta(days=1)
     elif points and target is not None:
         # Existing schedules are not backfilled with new historical points.
         first_day = target[0]
@@ -70,9 +71,6 @@ def reconcile_periods(points, desired, today, can_remove, create):
         pair = (point.period_start_date, point.period_end_date)
         if pair in needed:
             needed.remove(pair)
-        elif pair in desired and pair[1] < first_day:
-            # Relevant only when the current date is outside the requested year.
-            continue
         else:
             point.delete()
 

@@ -4,11 +4,24 @@ from .models import Requirement, Control, ControlPoint, Action, Finding, Conform
     Indicator
 
 
+@receiver(pre_save, sender=Control)
+@receiver(pre_save, sender=Indicator)
+def remember_frequency(sender, instance, raw=False, using='default', update_fields=None, **kwargs):
+    if raw or instance._state.adding:
+        instance._frequency_changed = False
+        return
+    if update_fields is not None and 'frequency' not in update_fields:
+        instance._frequency_changed = False
+        return
+    previous = sender.objects.using(using).filter(pk=instance.pk).values_list('frequency', flat=True).first()
+    instance._frequency_changed = previous != instance.frequency
+
+
 @receiver(post_save, sender=Control)
 def control_post_save_bootstrap(instance: Control, **kwargs):
     if kwargs.get('raw'):
         return
-    Control.controlpoint_bootstrap(instance)
+    Control.controlpoint_bootstrap(instance, resize_current=getattr(instance, '_frequency_changed', False))
 
 @receiver(pre_save, sender=ControlPoint)
 def controlpoint_pre_save_status(sender, instance: ControlPoint, **kwargs):
@@ -105,4 +118,4 @@ def action_post_save_sync(instance: Action, **kwargs):
 def indicator_post_save_bootstrap(instance: Indicator, **kwargs):
     if kwargs.get('raw'):
         return
-    instance.indicator_point_init()
+    instance.indicator_point_init(resize_current=getattr(instance, '_frequency_changed', False))

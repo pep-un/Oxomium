@@ -11,7 +11,7 @@ from django.conf import settings
 from django.contrib.auth import get_user_model
 from django.core.exceptions import ValidationError
 from django.core.validators import MaxValueValidator, MinValueValidator
-from django.db import models
+from django.db import models, transaction
 from django.db.models import Count, Q
 from django.urls import reverse
 from django.utils import timezone
@@ -747,10 +747,14 @@ class Control(models.Model):
         """return the absolute URL for Forms, could probably do better"""
         return reverse('conformity:control_index')
 
+    def save(self, *args, **kwargs):
+        with transaction.atomic(using=kwargs.get('using') or self._state.db):
+            return super().save(*args, **kwargs)
+
     @staticmethod
-    def controlpoint_bootstrap(instance):
+    def controlpoint_bootstrap(instance, *, resize_current=True):
         from .services.controls import generate_controlpoints
-        generate_controlpoints(instance, today=date.today())
+        generate_controlpoints(instance, today=date.today(), resize_current=resize_current)
 
 
     def get_controlpoint(self):
@@ -1221,12 +1225,13 @@ class Indicator (models.Model):
     def save(self, *args, **kwargs):
         # ModelForm/admin call clean(); direct model writes need the same guard.
         self.validate_thresholds()
-        return super().save(*args, **kwargs)
+        with transaction.atomic(using=kwargs.get('using') or self._state.db):
+            return super().save(*args, **kwargs)
 
-    def indicator_point_init(self):
+    def indicator_point_init(self, *, resize_current=True):
         from .services.indicators import generate_indicatorpoints
 
-        generate_indicatorpoints(self)
+        generate_indicatorpoints(self, resize_current=resize_current)
 
     def get_current_point(self):
         today = timezone.localdate()
