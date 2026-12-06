@@ -5,7 +5,7 @@ View of the Conformity Module
 from django.contrib import messages
 from django.contrib.auth.mixins import LoginRequiredMixin
 from django.db import transaction
-from django.db.models import Count, F, Prefetch
+from django.db.models import Count, F, Prefetch, Exists, OuterRef
 from django.views.generic import DetailView, ListView, TemplateView
 from django.views.generic.edit import UpdateView, CreateView
 from django_filters import FilterSet
@@ -673,7 +673,9 @@ class IndicatorDetailView(LoginRequiredMixin, DetailView):
         context = super().get_context_data(**kwargs)
         indicator = self.get_object()
 
-        context['indicator_point_list'] = IndicatorPoint.objects.filter(indicator=indicator).order_by('period_start_date')
+        context['indicator_point_list'] = IndicatorPoint.objects.filter(indicator=indicator).annotate(
+            has_attachments=Exists(IndicatorPoint.attachment.through.objects.filter(indicatorpoint_id=OuterRef('pk'))),
+        ).order_by('period_start_date')
         return context
 
 

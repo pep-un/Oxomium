@@ -399,3 +399,13 @@ class AttachmentPanelTests(TestCase):
 
         self.assertEqual(response.status_code, 404)
         self.assertTrue(Attachment.objects.filter(pk=self.attachment.pk).exists())
+
+    def test_indicator_history_marks_only_measurements_with_attachments(self):
+        self.indicator_point.attachment.add(self.attachment)
+        response = self.client.get(reverse("conformity:indicator_detail", args=[self.indicator.pk]))
+        self.assertEqual(response.status_code, 200)
+        self.assertContains(response, 'title="Attachments available"', count=1)
+        self.assertContains(response, '<span class="visually-hidden">Attachments</span>', count=1)
+        self.indicator_point.attachment.clear()
+        response = self.client.get(reverse("conformity:indicator_detail", args=[self.indicator.pk]))
+        self.assertNotContains(response, 'title="Attachments available"')

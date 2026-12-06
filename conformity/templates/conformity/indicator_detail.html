@@ -64,6 +64,7 @@
             <th class="text-center text-nowrap">Value</th>
             <th class="text-center text-nowrap">Status</th>
             <th>Comment</th>
+            <th class="text-center"><i class="bi bi-paperclip" aria-hidden="true"></i><span class="visually-hidden">Attachments</span></th>
             <th class="text-center">Actions</th>
         </tr>
     </thead>
@@ -78,6 +79,11 @@
             </td>
             <td>{{ point.comment}}</td>
             <td class="text-center">
+                {% if point.has_attachments %}
+                    <i class="bi bi-paperclip" aria-hidden="true" title="Attachments available"></i><span class="visually-hidden">Attachments available</span>
+                {% endif %}
+            </td>
+            <td class="text-center">
                 {% if point.status == "TOBE" %}
                     <a class="btn btn-sm btn-warning bi bi-pencil-square"
                        href="{% url 'conformity:indicatorpoint_form' point.pk %}" aria-label="Edit measurement"></a>
@@ -85,7 +91,7 @@
             </td>
         </tr>
         {% empty %}
-            <tr><td colspan="6" class="text-center">No indicator point associated to this indicator.</td></tr>
+            <tr><td colspan="7" class="text-center">No indicator point associated to this indicator.</td></tr>
         {% endfor %}
     </tbody>
 </table>
