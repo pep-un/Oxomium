@@ -168,7 +168,7 @@ class FindingTable(BaseRichTable):
     cvss = tables.TemplateColumn(
         verbose_name="CVSS",
         template_code="""
-            {% include 'conformity/includes/finding_cvss_badge.html' with finding=record %}
+            {% include 'conformity/includes/finding_cvss_badge.html' with finding=record table_badge=True %}
         """,
         order_by=("cvss",),
         attrs=CENTER,
@@ -507,7 +507,7 @@ class AuditLogTable(BaseRichTable):
     actor = tables.TemplateColumn(
         template_code="""
             {{ record.actor|default_if_none:"Oxomium" }}
-            <span class="badge rounded-pill text-bg-secondary">
+            <span class="badge text-bg-secondary">
                 {{ record.remote_addr|default_if_none:"" }}
             </span>
         """,
@@ -517,13 +517,13 @@ class AuditLogTable(BaseRichTable):
     action = tables.TemplateColumn(
         template_code="""
             {% if record.action is 0 %}
-                <span class="badge rounded-pill text-bg-success">CREATE</span>
+                <span class="badge rounded-pill w-100 text-bg-success">CREATE</span>
             {% elif record.action is 1 %}
-                <span class="badge rounded-pill text-bg-primary">UPDATE</span>
+                <span class="badge rounded-pill w-100 text-bg-primary">UPDATE</span>
             {% elif record.action is 2 %}
-                <span class="badge rounded-pill text-bg-danger">DELETE</span>
+                <span class="badge rounded-pill w-100 text-bg-danger">DELETE</span>
             {% elif record.action is 3 %}
-                <span class="badge rounded-pill text-bg-secondary">ACCESS</span>
+                <span class="badge rounded-pill w-100 text-bg-secondary">ACCESS</span>
             {% endif %}
         """,
         order_by=("action",),
@@ -534,7 +534,7 @@ class AuditLogTable(BaseRichTable):
         verbose_name="Resource",
         template_code="""
             {{ record.object_repr|truncatechars:30 }}
-            <span class="badge rounded-pill text-bg-secondary">{{ record.content_type|lower }}</span>
+            <span class="badge text-bg-secondary">{{ record.content_type|lower }}</span>
         """,
         order_by=("object_repr",),
     )
@@ -546,7 +546,7 @@ class AuditLogTable(BaseRichTable):
                 {% for change in record.m2m_changes %}
                     <li class="text-wrap">
                         {{ change.field }}:
-                        <span class="badge rounded-pill text-bg-secondary">
+                        <span class="badge text-bg-secondary">
                             {{ change.operation }}: {{ change.objects|join:", " }}
                         </span>
                     </li>
@@ -555,25 +555,25 @@ class AuditLogTable(BaseRichTable):
                     {% if record.action is 0 %}
                         <li class="text-wrap">
                             {{ key }}:
-                            <span class="badge rounded-pill text-bg-success" title="{{ value.1 }}">
+                            <span class="badge text-bg-success" title="{{ value.1 }}">
                                 {{ value.1|truncatechars:40 }}
                             </span>
                         </li>
                     {% elif record.action is 1 %}
                         <li class="text-wrap">
                             {{ key }}:
-                            <span class="badge rounded-pill text-bg-secondary" title="{{ value.0 }}">
+                            <span class="badge text-bg-secondary" title="{{ value.0 }}">
                                 {{ value.0|truncatechars:20 }}
                             </span>
                             ⇒
-                            <span class="badge rounded-pill text-bg-primary" title="{{ value.1 }}">
+                            <span class="badge text-bg-primary" title="{{ value.1 }}">
                                 {{ value.1|truncatechars:20 }}
                             </span>
                         </li>
                     {% elif record.action is 2 %}
                         <li class="text-wrap">
                             {{ key }}:
-                            <span class="badge rounded-pill text-bg-danger" title="{{ value.0 }}">
+                            <span class="badge text-bg-danger" title="{{ value.0 }}">
                                 {{ value.0|truncatechars:40 }}
                             </span>
                         </li>
