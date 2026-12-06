@@ -74,7 +74,7 @@
             <td class="text-center">{{ point.period_end_date }}</td>
             <td class="text-center">{{ point.value|default_if_none:"–" }}</td>
             <td class="text-center">
-                {% include "conformity/includes/point_status.html" with point=point %}
+                {% include "conformity/includes/point_status.html" with point=point table_badge=True %}
             </td>
             <td>{{ point.comment}}</td>
             <td class="text-center">

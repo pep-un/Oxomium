@@ -57,7 +57,7 @@
             {% endif %}
             {% if point %}
                 </h5>
-                <p class="mb-0">{% include "conformity/includes/point_status.html" with point=point %}</p>
+                <p class="mb-0"><span class="indicator-status-width">{% include "conformity/includes/point_status.html" with point=point table_badge=True %}</span></p>
             {% endif %}
             </div>
             <div class="card-body">
