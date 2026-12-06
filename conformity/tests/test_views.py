@@ -327,7 +327,7 @@ class SharedUxComponentsTests(BaseDataMixin, TestCase):
                 html = response.content.decode()
                 self.assertGreater(html.index("detail-metadata"), html.index("border-bottom", html.index("<main")))
         response = self.client.get(reverse("conformity:finding_detail", args=[self.find_obs.pk]))
-        self.assertRegex(response.content.decode(), r'(?s)<h1[^>]*>[^\x00]*?cvss-badge[^\x00]*?</h1>')
+        self.assertRegex(response.content.decode(), r'(?s)<h1[^>]*>(?:(?!</h1>).)*cvss-badge(?:(?!</h1>).)*</h1>')
 
     def test_conformity_summary_label_is_inside_status_badge(self):
         response = self.client.get(
@@ -336,7 +336,7 @@ class SharedUxComponentsTests(BaseDataMixin, TestCase):
         self.assertEqual(response.status_code, 200)
         self.assertRegex(
             response.content.decode(),
-            r'<span class="badge rounded-pill text-bg-[^"]+">Conformity: [^<]+</span>',
+            r'<span class="badge text-bg-[^"]+">Conformity: [^<]+</span>',
         )
         self.assertContains(response, "Conformity:", count=1)
         self.assertContains(response, 'class="d-inline-grid gap-2 mw-100"')
