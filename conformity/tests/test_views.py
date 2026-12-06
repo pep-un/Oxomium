@@ -331,6 +331,18 @@ class SharedUxComponentsTests(BaseDataMixin, TestCase):
         response = self.client.get(reverse("conformity:finding_detail", args=[self.find_obs.pk]))
         self.assertContains(response, 'class="col-12 col-lg-8 col-xl-6 list-group mb-3"')
 
+    def test_pagination_current_page_is_not_a_link(self):
+        from django.core.paginator import Paginator
+        from django.template.loader import render_to_string
+
+        for count in (3, 10):
+            with self.subTest(count=count):
+                page = Paginator(range(count), 1).page(2)
+                html = render_to_string("includes/pagination.html", {"page_obj": page})
+                self.assertIn('aria-current="page"', html)
+                self.assertIn('<span class="page-link">2</span>', html)
+                self.assertNotIn('href="#"', html)
+
     def test_create_form_headers(self):
         for kind in ("action", "audit", "control", "finding", "indicator", "organization"):
             with self.subTest(kind=kind):

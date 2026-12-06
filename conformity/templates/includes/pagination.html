@@ -1,13 +1,15 @@
 <nav aria-label="Paginator" class="d-flex flex-wrap gap-2 justify-content-between">
     <ul class="pagination flex-wrap">
         <li class="page-item disabled">
-            <a class="page-link" href="#">Page</a>
+            <span class="page-link">Page</span>
         </li>
         {% if page_obj.paginator.num_pages <= 5 %}
             {% for i in page_obj.paginator.page_range %}
-                <li class="page-item {% if page_obj.number == i %}active{% endif %}">
-                    <a class="page-link" href="?page={{ i }}">{{ i }}</a>
-                </li>
+                {% if page_obj.number == i %}
+                    <li class="page-item active" aria-current="page"><span class="page-link">{{ i }}</span></li>
+                {% else %}
+                    <li class="page-item"><a class="page-link" href="?page={{ i }}">{{ i }}</a></li>
+                {% endif %}
             {% endfor %}
         {% else %}
             {% if page_obj.has_previous %}
@@ -16,7 +18,7 @@
                 </li>
                 {% if page_obj.number > 3 %}
                     <li class="page-item disabled">
-                        <a class="page-link px-0" href="#">…</a>
+                        <span class="page-link px-0">…</span>
                     </li>
                 {% endif %}
                 {% if page_obj.previous_page_number != 1 %}
@@ -27,7 +29,7 @@
             {% endif %}
 
             <li class="page-item active" aria-current="page">
-                <a class="page-link" href="#">{{ page_obj.number }}</a>
+                <span class="page-link">{{ page_obj.number }}</span>
             </li>
 
             {% if page_obj.has_next %}
@@ -38,7 +40,7 @@
                 {% endif %}
                 {% if page_obj.number < page_obj.paginator.num_pages|add:"-2" %}
                     <li class="page-item disabled">
-                        <a class="page-link px-0" href="#">…</a>
+                        <span class="page-link px-0">…</span>
                     </li>
                 {% endif %}
                 <li class="page-item">

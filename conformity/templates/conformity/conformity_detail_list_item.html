@@ -69,7 +69,8 @@
 
     <td class="text-center">
         {% if con.comment %}
-            <i class="bi bi-chat-text" title="{{ con.comment }}"></i>
+            <i class="bi bi-chat-text" title="{{ con.comment }}" aria-hidden="true"></i>
+            <span class="visually-hidden">{{ con.comment }}</span>
         {% endif %}
     </td>
 
