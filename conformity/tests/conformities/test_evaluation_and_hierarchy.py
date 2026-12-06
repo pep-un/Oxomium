@@ -14,7 +14,7 @@ def _uniq(s: str) -> str:
     import random, string
     return f"{s}-" + "".join(random.choices(string.ascii_uppercase + string.digits, k=6))
 
-class ConformityModelFullTests(TestCase):
+class ConformityHierarchyAndGuardTests(TestCase):
     """
     Unit tests for Conformity helpers and guards aligned with current models.py:
     - Action has ManyToMany 'associated_conformity' (related_name='actions')

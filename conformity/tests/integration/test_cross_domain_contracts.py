@@ -60,7 +60,7 @@ from conformity.views import (
 User = get_user_model()
 
 
-class RemainingCoverageTests(TestCase):
+class CrossDomainContractTests(TestCase):
     def setUp(self):
         self.factory = RequestFactory()
         self.user = User.objects.create_user(username="coverage-user", password="secret")
@@ -304,7 +304,7 @@ class RemainingCoverageTests(TestCase):
         with self.assertRaises(CommandError):
             call_command("audit_requirement_codes")
 
-    def test_remaining_model_helpers_and_indicator_statuses(self):
+    def test_model_helpers_and_indicator_statuses(self):
         self.assertEqual(Requirement.objects.get_by_natural_key(self.leaf.name), self.leaf)
         self.assertEqual(self.root_conformity.get_completeness(), 0)
         self.leaf_conformity.status = 100

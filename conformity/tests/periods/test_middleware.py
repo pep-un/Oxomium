@@ -123,7 +123,7 @@ class SanityCheckMiddlewareTest(TestCase):
         self.assertEqual(self.scheduled_control_2.status, 'TOBE')
         self.assertEqual(self.scheduled_control_3.status, 'SCHD')
 
-    def test_no_update(self):
+    def test_ineligible_control_points_keep_their_status(self):
         """Test some control that should not be updated"""
         today = datetime.today().date()
         SanityCheckMiddleware.check_control_points(today)
