@@ -133,6 +133,10 @@ class FindingFilter(FilterSet):
 class IndicatorFilter(FilterSet):
     name = CharFilter(lookup_expr='icontains', label='Name')
     goal = CharFilter(lookup_expr='icontains', label='Goal')
+    measurement_status = ChoiceFilter(
+        field_name='indicatorpoint__status', choices=IndicatorPoint.Status.choices,
+        label='Measurement status', distinct=True,
+    )
 
     class Meta:
         model = Indicator

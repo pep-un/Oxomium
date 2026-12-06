@@ -136,6 +136,9 @@ class HomeView(LoginRequiredMixin, TemplateView):
                 responsible=user
             ).order_by('status', 'pk'),
             'cp_list': ControlPoint.objects.filter(status='TOBE').order_by('period_end_date', 'pk'),
+            'ip_list': IndicatorPoint.objects.filter(
+                status=IndicatorPoint.Status.TOBEEVALUATED, indicator__isnull=False,
+            ).select_related('indicator').order_by('period_end_date', 'pk'),
         }
         for name, queryset in lists.items():
             context[name] = queryset[:limit]

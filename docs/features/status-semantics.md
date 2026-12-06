@@ -27,3 +27,5 @@ Dark denotes the highest severity or priority where appropriate (critical Findin
 - Audit log: operation labels and before/after change badges retain their CRUD-specific conventions. They are not risk assessments.
 
 Reuse the domain includes in `conformity/templates/conformity/includes/` and the two color filters in `ui_tags.py`. Do not add a generic badge framework. These are presentation conventions only; domain rules, thresholds, choices and database models are unchanged.
+
+Home dashboard status pills (Actions, Conformities, Controls and pending IndicatorPoints) share a compact 10rem width, constrained on narrow screens. Pending indicator measurements are selected by TOBE status, ordered by period end and primary key, limited by HOME_ITEMS_LIMIT and counted before slicing. The card links to each measurement and to the filtered Indicators index.
