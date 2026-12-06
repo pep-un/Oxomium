@@ -103,6 +103,8 @@ def action_post_save_sync(instance: Action, **kwargs):
 
 @receiver(post_save, sender=Indicator)
 def indicator_post_save_bootstrap(instance: Indicator, **kwargs):
+    if kwargs.get('raw'):
+        return
     instance.indicator_point_init()
 
 @receiver(pre_save, sender=IndicatorPoint)

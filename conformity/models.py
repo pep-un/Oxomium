@@ -3,8 +3,7 @@ Conformity module manage all the manual declarative aspect of conformity managem
 It's Organized around Organization, Framework, Requirement and Conformity classes.
 """
 # Standard library
-from calendar import monthrange
-from datetime import date, timedelta
+from datetime import date
 from typing import List, Literal, Tuple
 
 # Django (third-party)
@@ -1225,24 +1224,9 @@ class Indicator (models.Model):
         return super().save(*args, **kwargs)
 
     def indicator_point_init(self):
-        IndicatorPoint.objects.filter(indicator=self).filter(Q(status='SCHD') | Q(status='TOBE')).delete()
+        from .services.indicators import generate_indicatorpoints
 
-        num_cp = self.frequency
-        today = date.today()
-        start_date = date(today.year, 1, 1)
-        delta = timedelta(days=365 // num_cp - 2)
-        end_date = start_date + delta
-        for _ in range(num_cp):
-            period_start_date = date(start_date.year, start_date.month, 1)
-            period_end_date = date(end_date.year, end_date.month, monthrange(end_date.year, end_date.month)[1])
-            if not IndicatorPoint.objects.filter(indicator=self, period_start_date=period_start_date, period_end_date=period_end_date).exists() :
-                IndicatorPoint.objects.create(
-                    indicator=self,
-                    period_start_date=period_start_date,
-                    period_end_date=period_end_date,
-                )
-            start_date = period_end_date + timedelta(days=1)
-            end_date = start_date + delta - timedelta(days=1)
+        generate_indicatorpoints(self)
 
     def get_current_point(self):
         today = timezone.now().date()
