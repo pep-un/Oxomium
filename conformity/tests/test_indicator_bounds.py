@@ -208,6 +208,25 @@ class IndicatorBoundsTests(TestCase):
         point.refresh_from_db()
         self.assertEqual((point.value, point.status), (0, 'OK'))
 
+    def test_historical_result_is_not_reclassified_after_threshold_change(self):
+        self.assertEqual(self.client.post(self.url, {'value': 90}).status_code, 302)
+        self.point.refresh_from_db()
+        measured_at = self.point.control_date
+        self.indicator.worst = 0
+        self.indicator.critical = 10
+        self.indicator.warning = 20
+        self.indicator.best = 40
+        self.indicator.save()
+        self.point.refresh_from_db()
+        self.assertEqual((self.point.value, self.point.status), (90, 'OK'))
+        self.point.comment = 'Exceptional backend annotation'
+        self.point.full_clean()
+        self.point.save()
+        self.point.refresh_from_db()
+        self.assertEqual((self.point.value, self.point.status), (90, 'OK'))
+        self.assertEqual(self.point.control_date, measured_at)
+        self.assertEqual(self.point.control_user, self.user)
+
     def test_admin_rejects_out_of_bounds_measurement(self):
         self.user.is_staff = self.user.is_superuser = True
         self.user.save()
