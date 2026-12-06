@@ -318,6 +318,21 @@ class SharedUxComponentsTests(BaseDataMixin, TestCase):
         self.assertContains(response, "Export formats")
         self.assertNotContains(response, '<a type="button"')
 
+    def test_control_history_has_one_final_actions_column(self):
+        other = self.ctrl_q.get_controlpoint().exclude(pk=self.cp.pk).first()
+        self.assertIsNotNone(other)
+        ControlPoint.objects.filter(pk=other.pk).update(status=ControlPoint.Status.COMPLIANT)
+        ControlPoint.objects.filter(pk=self.cp.pk).update(status=ControlPoint.Status.TOBEEVALUATED)
+        response = self.client.get(reverse("conformity:control_detail", args=[self.ctrl_q.pk]))
+        self.assertContains(response, '<th class="text-center">Actions</th>', count=1)
+        for point, color, icon, label in (
+            (self.cp, "warning", "pencil-square", "Edit"),
+            (other, "primary", "eye", "View"),
+        ):
+            with self.subTest(point=point.pk):
+                url = reverse("conformity:controlpoint_form", args=[point.pk])
+                self.assertContains(response, f'<a href="{url}" class="btn btn-sm btn-{color} bi bi-{icon}" aria-label="{label} control point"></a>', html=True)
+
     def test_contextual_creation_actions_are_unique_and_beside_section_titles(self):
         for kind, obj, route, parameter, heading in (
             ("audit", self.audit, "finding_create", "audit", "Findings"),

@@ -11,13 +11,16 @@
 
 {% block content %}
 
-<h2>Indicator description</h2>
+<div class="d-inline-grid gap-2 mw-100 mb-3 detail-metadata" style="grid-template-columns: repeat(3, minmax(0, 1fr));">
+    <span class="badge text-bg-secondary text-wrap"><i class="bi bi-building" aria-hidden="true"></i> {{ indicator.organization|default_if_none:"–" }}</span>
+    <span class="badge text-bg-secondary text-wrap"><i class="bi bi-clock-history" aria-hidden="true"></i> {{ indicator.get_frequency_display }}</span>
+    <span class="badge text-bg-secondary text-wrap"><i class="bi bi-person" aria-hidden="true"></i> {{ indicator.responsible|default_if_none:"–" }}</span>
+</div>
+
+<h2 class="h4">Indicator description</h2>
 <div class="row g-3">
     <div class="col-12 col-lg-8 col-xl-9">
         <ul>
-            <li><b>Organization:</b> {{ indicator.organization }}</li>
-            <li><b>Responsible:</b> {{ indicator.responsible }}</li>
-            <li><b>Frequency:</b> {{ indicator.get_frequency_display }}</li>
             <li><b>Goal:</b> {{ indicator.goal }}</li>
             <li><b>Source of data:</b> {{ indicator.source }}</li>
             <li><b>Formula or calculation:</b> {{ indicator.formula }}</li>
@@ -61,6 +64,7 @@
             <th class="text-center text-nowrap">Value</th>
             <th class="text-center text-nowrap">Status</th>
             <th>Comment</th>
+            <th class="text-center">Actions</th>
         </tr>
     </thead>
     <tbody>
@@ -71,15 +75,17 @@
             <td class="text-center">{{ point.value|default_if_none:"–" }}</td>
             <td class="text-center">
                 {% include "conformity/includes/point_status.html" with point=point %}
+            </td>
+            <td>{{ point.comment}}</td>
+            <td class="text-center">
                 {% if point.status == "TOBE" %}
-                    <a class="btn btn-sm btn-outline-secondary bi bi-pencil-square"
+                    <a class="btn btn-sm btn-warning bi bi-pencil-square"
                        href="{% url 'conformity:indicatorpoint_form' point.pk %}" aria-label="Edit measurement"></a>
                 {% endif %}
             </td>
-            <td>{{ point.comment}}</td>
         </tr>
         {% empty %}
-            <tr><td colspan="5" class="text-center">No indicator point associated to this indicator.</td></tr>
+            <tr><td colspan="6" class="text-center">No indicator point associated to this indicator.</td></tr>
         {% endfor %}
     </tbody>
 </table>

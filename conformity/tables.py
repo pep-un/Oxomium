@@ -331,13 +331,13 @@ class ControlTable(BaseRichTable):
                         {% include 'conformity/includes/controlpoint_status.html' with controlpoint=point %}
                     {% else %}
                         <a href="{% url 'conformity:controlpoint_form' point.pk %}"
-                           class="btn btn-sm btn-outline-primary w-75 mx-auto bi bi-pencil-square">
+                           class="btn btn-sm btn-warning w-75 mx-auto bi bi-pencil-square">
                             Evaluate
                         </a>
                     {% endif %}
                 {% else %}
                     <a href="{% url 'conformity:control_form' record.pk %}"
-                       class="btn btn-sm btn-outline-secondary w-75 mx-auto bi bi-arrow-repeat">
+                       class="btn btn-sm btn-warning w-75 mx-auto bi bi-pencil-square">
                         Update control
                     </a>
                 {% endif %}

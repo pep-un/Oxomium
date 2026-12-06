@@ -32,7 +32,7 @@
             <th class="">End Date</th>
             <th class="">Owner</th>
             <th class="">Status</th>
-            <th class="text-center">Edit</th>
+            <th class="text-center">Actions</th>
         </tr>
     </thead>
     <tbody>
@@ -51,13 +51,9 @@
                 {% include 'conformity/includes/controlpoint_status.html' with controlpoint=cp %}
             </td>
             <td class="text-center">
-                <a href="{% url 'conformity:controlpoint_form' cp.id %}" aria-label="{% if cp.status == 'TOBE' %}Edit{% else %}View{% endif %} control point">
-                    {% if cp.status == "TOBE" %}
-                    <i class="bi bi-pencil-square"></i>
-                    {% else %}
-                    <i class="bi bi-eye"></i>
-                    {% endif %}
-                </a>
+                <a href="{% url 'conformity:controlpoint_form' cp.id %}"
+                   class="btn btn-sm {% if cp.status == 'TOBE' %}btn-warning bi bi-pencil-square{% else %}btn-primary bi bi-eye{% endif %}"
+                   aria-label="{% if cp.status == 'TOBE' %}Edit{% else %}View{% endif %} control point"></a>
             </td>
         </tr>
     {% empty %}

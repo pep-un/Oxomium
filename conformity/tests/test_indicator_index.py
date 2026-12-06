@@ -63,10 +63,13 @@ class IndicatorIndexTests(TestCase):
             reverse('conformity:indicator_detail', args=[self.indicator.pk])
         )
         self.assertEqual(response.status_code, 200)
+        self.assertContains(response, '<th class="text-center">Actions</th>', count=1)
+        self.assertContains(response, 'detail-metadata')
         for point in (previous, current):
             with self.subTest(point=point.pk):
                 url = reverse('conformity:indicatorpoint_form', args=[point.pk])
                 self.assertContains(response, f'href="{url}"', count=1)
+                self.assertContains(response, f'class="btn btn-sm btn-warning bi bi-pencil-square"\n                       href="{url}" aria-label="Edit measurement"')
                 edit_response = self.client.get(url)
                 self.assertEqual(edit_response.status_code, 200)
                 self.assertEqual(edit_response.context['form'].instance.pk, point.pk)
