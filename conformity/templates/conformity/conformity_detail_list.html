@@ -15,7 +15,7 @@
 <div class="d-flex flex-wrap align-items-center gap-2 mb-3 fs-5">
         <span class="badge rounded-pill bg-secondary"> {{ conformity_list.0.get_leaf | length }} Requirements</span>
         <span class="badge rounded-pill bg-secondary"> Completeness: {{ conformity_list.0.get_completeness }} % </span>
-        <span class="text-break">Conformity: {% include "conformity/includes/conformity_status.html" with conformity=conformity_list.0 %}</span>
+        {% include "conformity/includes/conformity_status.html" with conformity=conformity_list.0 show_label=True %}
 
         <div class="btn-group ms-auto">
             <a class="btn btn-secondary bi bi-file-earmark-arrow-down-fill"

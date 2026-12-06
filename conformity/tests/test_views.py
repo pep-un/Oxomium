@@ -318,6 +318,17 @@ class SharedUxComponentsTests(BaseDataMixin, TestCase):
         self.assertContains(response, "Export formats")
         self.assertNotContains(response, '<a type="button"')
 
+    def test_conformity_summary_label_is_inside_status_badge(self):
+        response = self.client.get(
+            reverse("conformity:conformity_detail_index", args=[self.org.pk, self.fw.pk])
+        )
+        self.assertEqual(response.status_code, 200)
+        self.assertRegex(
+            response.content.decode(),
+            r'<span class="badge rounded-pill text-bg-[^"]+">Conformity: [^<]+</span>',
+        )
+        self.assertContains(response, "Conformity:", count=1)
+
     def test_detail_tables_and_associated_actions_are_responsive(self):
         indicator = Indicator.objects.create(name="Responsive indicator", responsible=self.user)
         for url in (
