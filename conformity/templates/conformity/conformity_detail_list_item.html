@@ -53,7 +53,7 @@
 
     <td class="text-center">
         {% if con.get_control %}
-            <a href="{% url 'conformity:control_index' %}?conformity={{con.id}}" class="btn btn-outline-primary" title="{% for c in con.get_control %}{{ c.title }}{% if not forloop.last %}&#10;{% endif %}{% endfor %}">
+            <a href="{% url 'conformity:control_index' %}?conformity={{con.id}}" class="btn btn-sm btn-outline-secondary" title="{% for c in con.get_control %}{{ c.title }}{% if not forloop.last %}&#10;{% endif %}{% endfor %}">
                     {{ con.get_control | length }} controls
                 </a>
         {% endif %}
@@ -61,7 +61,7 @@
 
     <td class="text-center">
         {% if con.get_action %}
-            <a href="{% url 'conformity:action_index' %}?associated_conformity={{con.id}}" class="btn btn-outline-primary" title="{% for a in con.get_action %}{{ a.title }}{% if not forloop.last %}&#10;{% endif %}{% endfor %}">
+            <a href="{% url 'conformity:action_index' %}?associated_conformity={{con.id}}" class="btn btn-sm btn-outline-secondary" title="{% for a in con.get_action %}{{ a.title }}{% if not forloop.last %}&#10;{% endif %}{% endfor %}">
                     {{ con.get_action | length }} actions
                 </a>
         {% endif %}

@@ -451,40 +451,30 @@ class AttachmentTable(BaseRichTable):
         template_code="""
             <div class="d-flex flex-wrap gap-1 justify-content-center">
                 {% for org in record.organizations.all %}
-                    <a href="{% url 'conformity:organization_detail' org.id %}">
-                        <span class="badge text-bg-secondary px-3">
+                    <a href="{% url 'conformity:organization_detail' org.id %}" class="btn btn-sm btn-outline-secondary text-wrap">
                             <i class="bi bi-building pe-2"></i>{{ org }}
-                        </span>
-                    </a>
+                        </a>
                 {% endfor %}
                 {% for framework in record.frameworks.all %}
-                    <a href="{% url 'conformity:framework_detail' framework.id %}#attachments">
-                        <span class="badge text-bg-secondary px-3">
+                    <a href="{% url 'conformity:framework_detail' framework.id %}#attachments" class="btn btn-sm btn-outline-secondary text-wrap">
                             <i class="bi bi-card-checklist pe-2"></i>{{ framework }}
-                        </span>
-                    </a>
+                        </a>
                 {% endfor %}
                 {% for cp in record.ControlPoint.all %}
-                    <a href="{% url 'conformity:controlpoint_form' cp.id %}">
-                        <span class="badge text-bg-secondary px-3">
+                    <a href="{% url 'conformity:controlpoint_form' cp.id %}" class="btn btn-sm btn-outline-secondary text-wrap">
                             <i class="bi bi-clipboard2-check pe-2"></i>{{ cp }}
-                        </span>
-                    </a>
+                        </a>
                 {% endfor %}
                 {% for audit in record.audits.all %}
-                    <a href="{% url 'conformity:audit_detail' audit.id %}">
-                        <span class="badge text-bg-secondary px-3">
+                    <a href="{% url 'conformity:audit_detail' audit.id %}" class="btn btn-sm btn-outline-secondary text-wrap">
                             <i class="bi bi-ui-checks-grid pe-2"></i>{{ audit }}
-                        </span>
-                    </a>
+                        </a>
                 {% endfor %}
                 {% for point in record.IndicatorPoint.all %}
-                    <a href="{% url 'conformity:indicatorpoint_form' point.id %}">
-                        <span class="badge text-bg-secondary px-3">
+                    <a href="{% url 'conformity:indicatorpoint_form' point.id %}" class="btn btn-sm btn-outline-secondary text-wrap">
                             <i class="bi bi-speedometer pe-2"></i>
                             {{ point.indicator.name }} · {{ point.period_start_date|date:"d-M-Y" }} – {{ point.period_end_date|date:"d-M-Y" }}
-                        </span>
-                    </a>
+                        </a>
                 {% endfor %}
             </div>
         """,

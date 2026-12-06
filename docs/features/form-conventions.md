@@ -27,3 +27,10 @@ Indicator cards use one, two, three or four columns at the base, md, xl and xxl 
 ### Manual browser checks
 
 Check at 375, 768 and 1024 pixels and at normal desktop width. Verify that only wide table containers scroll horizontally, that long titles and toolbar actions wrap, and that dropdowns remain usable. At 200% zoom, check that controls and form errors remain visible. Use Tab and Shift+Tab to check visible focus and navigation order, Enter for links, Enter/Space for buttons, and Escape for dropdowns. Exercise create/edit, save/stay/next, filters, exports, requirement hierarchy, attachment actions and periodic measurements. Automated rendering tests complement but do not replace these manual checks.
+
+## Visual roles and placement
+
+- Detail headers contain the back link, object title, optional inline classification pill (CVSS), and primary Edit action only.
+- Place metadata and summary badges below the header divider in the page body. Use plain Bootstrap badges, compact equal-width groups, gap-2 spacing and wrapping text. Keep summary colors and labels. Do not stretch badge groups to fill the page.
+- Reserve rounded pills for emphasized table classifications and inline title classifications. Table classification widths are consistent within each column, not across unrelated columns.
+- Use small outline-secondary buttons for associated object navigation, including attachment references. Keep primary actions, Requirement navigation and disabled Requirement codes, and existing hexagon status conventions unchanged.
