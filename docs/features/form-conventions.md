@@ -16,3 +16,14 @@ Use `includes/detail_header.html` for the title, back link and optional primary 
 ## Responsive indicator and control views
 
 Indicator cards use one, two, three or four columns at the base, md, xl and xxl breakpoints. Control inventory stacks above the frequency cards below xl; frequency cards use two, three or six columns at the base, md and xxl breakpoints. Control history uses the full content width with Bootstrap's responsive table wrapper, preserving all columns and row actions.
+
+## UI accessibility and responsive conventions
+
+- Use links for navigation and downloads, buttons for submit actions and dropdown toggles. Never nest interactive controls. Preserve the existing visual distinction between active and disabled Requirement codes.
+- Give icon-only actions an accessible name using visible text, visually hidden text or an aria-label. Hide decorative icons from assistive technology. Keep Bootstrap focus indicators.
+- Use wrapping flex layouts for toolbars and pagination, responsive grid classes for panels and table-responsive wrappers for wide tables. Keep every data column and action available on small screens.
+- Use non-interactive spans for pagination labels, ellipses and the current page; mark the current page with aria-current.
+
+### Manual browser checks
+
+Check at 375, 768 and 1024 pixels and at normal desktop width. Verify that only wide table containers scroll horizontally, that long titles and toolbar actions wrap, and that dropdowns remain usable. At 200% zoom, check that controls and form errors remain visible. Use Tab and Shift+Tab to check visible focus and navigation order, Enter for links, Enter/Space for buttons, and Escape for dropdowns. Exercise create/edit, save/stay/next, filters, exports, requirement hierarchy, attachment actions and periodic measurements. Automated rendering tests complement but do not replace these manual checks.
