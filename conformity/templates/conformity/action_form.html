@@ -4,7 +4,7 @@
 
 {% block header %}
 {% url 'conformity:action_index' as back_url %}
-{% include "includes/form_header.html" with back_url=back_url back_label="Back to actions" editing=object object_name=object.title object_type="action" %}
+{% include "includes/form_header.html" with back_url=back_url back_label="Back to actions" editing=object object_name=object.title object_type="action" title_badge_template="conformity/includes/action_priority.html" action=object %}
 {% endblock %}
 
 {% block content %}

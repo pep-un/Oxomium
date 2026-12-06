@@ -318,7 +318,7 @@ class SharedUxComponentsTests(BaseDataMixin, TestCase):
         self.assertContains(response, "Export formats")
         self.assertNotContains(response, '<a type="button"')
 
-    def test_detail_metadata_is_in_body_and_cvss_is_in_title(self):
+    def test_detail_metadata_is_in_body_and_classification_is_beside_title(self):
         for kind, obj in (("control", self.ctrl_q), ("framework", self.fw), ("organization", self.org)):
             with self.subTest(kind=kind):
                 response = self.client.get(reverse(f"conformity:{kind}_detail", args=[obj.pk]))
@@ -327,7 +327,12 @@ class SharedUxComponentsTests(BaseDataMixin, TestCase):
                 html = response.content.decode()
                 self.assertGreater(html.index("detail-metadata"), html.index("border-bottom", html.index("<main")))
         response = self.client.get(reverse("conformity:finding_detail", args=[self.find_obs.pk]))
-        self.assertRegex(response.content.decode(), r'(?s)<h1[^>]*>(?:(?!</h1>).)*cvss-badge(?:(?!</h1>).)*</h1>')
+        self.assertRegex(response.content.decode(), r'(?s)</h1>\s*<span class="title-classification flex-shrink-0">\s*<span class="badge rounded-pill cvss-badge')
+        response = self.client.get(reverse("conformity:action_form", args=[self.act1.pk]))
+        self.assertEqual(response.status_code, 200)
+        self.assertRegex(response.content.decode(), r'(?s)</h1>\s*<span class="title-classification flex-shrink-0">\s*<span class="badge rounded-pill text-nowrap')
+        response = self.client.get(reverse("conformity:action_create"))
+        self.assertNotContains(response, "title-classification flex-shrink-0")
 
     def test_conformity_summary_label_is_inside_status_badge(self):
         response = self.client.get(

@@ -75,7 +75,7 @@ class ActionTable(BaseRichTable):
     owner = tables.Column(default="", attrs={"td": {"class": "text-nowrap"}})
     priority = tables.TemplateColumn(
         template_code="""
-            {% include 'conformity/includes/action_priority.html' with action=record %}
+            {% include 'conformity/includes/action_priority.html' with action=record table_badge=True %}
         """,
         order_by=("priority",),
         attrs=CENTER,
