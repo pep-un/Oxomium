@@ -12,7 +12,7 @@ from statistics import mean
 
 # pylint: disable=no-member
 
-class AuditAndFindingExtraTests(TestCase):
+class AuditFindingRelationshipTests(TestCase):
     def setUp(self):
         self.org = Organization.objects.create(name="Org Y")
         self.fw = Framework.objects.create(name="FW-Audit", version=1, publish_by="X",

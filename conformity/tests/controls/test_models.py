@@ -23,7 +23,7 @@ class ControlModelTest(TestCase):
     def test_get_absolute_url(self):
         self.assertEqual(Control.objects.first().get_absolute_url(), '/control/')
 
-    def test_control_point_number(self):
+    def test_control_point_count_matches_frequency(self):
         yearly_cp_count = ControlPoint.objects.filter(control=self.yearly_control).count()
         halfyearly_cp_count = ControlPoint.objects.filter(control=self.halfyearly_control).count()
         quarterly_cp_count = ControlPoint.objects.filter(control=self.quarterly_control).count()
@@ -36,7 +36,7 @@ class ControlModelTest(TestCase):
         self.assertEqual(bimonthly_cp_count, 6)
         self.assertEqual(monthly_cp_count, 12)
 
-    def test_control_point_date(self):
+    def test_control_periods_match_calendar_boundaries(self):
         yearly_cp = ControlPoint.objects.filter(control=self.yearly_control)
         halfyearly_cp_list = ControlPoint.objects.filter(control=self.halfyearly_control)
         quarterly_cp_list = ControlPoint.objects.filter(control=self.quarterly_control)
@@ -108,7 +108,7 @@ class ControlPointModelTest(TestCase):
         self.assertEqual(ControlPoint.objects.first().get_absolute_url(), '/control/')
 
 
-class ControlAndControlPointExtrasTests(TestCase):
+class ControlPointLifecycleTests(TestCase):
     def setUp(self):
         self.org = Organization.objects.create(name="Org Z")
         self.ctl = Control.objects.create(title="Ctl", organization=self.org)

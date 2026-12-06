@@ -12,7 +12,7 @@ from statistics import mean
 
 # pylint: disable=no-member
 
-class AttachmentModelLightTests(TestCase):
+class AttachmentFilenameTests(TestCase):
     """
     Very light sanity check for Attachment.
     We avoid strict content-type assertions to remain platform-agnostic.

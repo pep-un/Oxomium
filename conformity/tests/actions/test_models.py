@@ -12,7 +12,7 @@ from statistics import mean
 
 # pylint: disable=no-member
 
-class ActionExtrasTests(TestCase):
+class ActionLifecycleTests(TestCase):
     def setUp(self):
         self.org = Organization.objects.create(name="Org A")
 

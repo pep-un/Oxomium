@@ -35,7 +35,7 @@ class AuditModelTests(TestCase):
         audit = Audit.objects.get(id=1)
         self.assertEqual(audit.get_frameworks().count(), 1)
 
-    def test_type(self):
+    def test_default_audit_type_is_other(self):
         audit = Audit.objects.get(id=1)
         self.assertEqual(audit.get_type(), 'Other')
 

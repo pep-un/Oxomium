@@ -78,7 +78,7 @@ class ConformityModelTest(TestCase):
         self.assertIn(action2, actions)
         self.assertIn(action2, actions)
 
-    def test_update_status(self):
+    def test_parent_status_aggregates_child_results(self):
         conformity_parent = Conformity.objects.get(id=3)
         children = conformity_parent.get_children()
         for child in children:
