@@ -79,9 +79,12 @@
             </td>
             <td>{{ point.comment}}</td>
             <td class="text-center">
-                {% if point.has_attachments %}
-                    <i class="bi bi-paperclip" aria-hidden="true" title="Attachments available"></i><span class="visually-hidden">Attachments available</span>
-                {% endif %}
+                {% for attachment in point.attachment.all %}
+                    <a class="d-inline-block px-1" href="{% url 'conformity:attachment_download' attachment.pk %}"
+                       title="{{ attachment }}" aria-label="Download {{ attachment }}">
+                        <i class="bi bi-paperclip" aria-hidden="true"></i>
+                    </a>
+                {% endfor %}
             </td>
             <td class="text-center">
                 {% if point.status == "TOBE" %}
