@@ -1,8 +1,10 @@
 from datetime import date
+from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 from django.contrib.auth import get_user_model
-from django.test import TestCase
+from django.core.files.uploadedfile import SimpleUploadedFile
+from django.test import TestCase, override_settings
 
 from conformity.models import Attachment, Indicator, IndicatorPoint
 from conformity.services.indicators import generate_indicatorpoints
@@ -78,7 +80,10 @@ class IndicatorPeriodsTests(TestCase):
         old = list(self.points(indicator))
         old[1].comment = "Pending review"
         old[1].save()
-        attachment = Attachment.objects.create(file="test/calendar-evidence.txt")
+        with TemporaryDirectory() as media_root, override_settings(MEDIA_ROOT=media_root):
+            attachment = Attachment.objects.create(
+                file=SimpleUploadedFile("calendar-evidence.txt", b"Calendar evidence text.\n", content_type="text/plain"),
+            )
         old[2].attachment.add(attachment)
         old[3].control_user = self.user
         old[3].save()
