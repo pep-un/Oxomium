@@ -55,6 +55,13 @@ class HomeItemsLimitTests(TestCase):
                 self.assertEqual(response.context[f"{key}_total"], 2)
                 self.assertContains(response, f">{2} {label}</a>")
         self.assertContains(response, 'class="home-status-width"', count=4)
+        self.assertContains(response, "home-count-button", count=7)
+        html = response.content.decode()
+        self.assertLess(html.index('id="home-work-title"'), html.index('id="home-links-title"'))
+        work = html.split('aria-labelledby="home-work-title">', 1)[1].split("</section>", 1)[0]
+        links = html.split('aria-labelledby="home-links-title">', 1)[1].split("</section>", 1)[0]
+        self.assertEqual(work.count("home-count-button"), 4)
+        self.assertEqual(links.count("home-count-button"), 3)
         self.assertContains(response, 'class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-2" href="' + reverse("conformity:conformity_form", args=[response.context["my_conformity"][0].pk]) + '"')
 
     @override_config(HOME_ITEMS_LIMIT=3)

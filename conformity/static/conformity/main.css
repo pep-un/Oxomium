@@ -272,3 +272,10 @@
     width: 100%;
     white-space: normal;
 }
+
+/* Home card counters share one compact width, including wrapped headers. */
+.home-count-button {
+    width: 10rem;
+    max-width: 100%;
+    flex-shrink: 0;
+}

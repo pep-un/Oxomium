@@ -45,3 +45,5 @@ Check at 375, 768 and 1024 pixels and at normal desktop width. Verify that only 
 - Use h2 with h4 visual styling for detail sections; retain the semantic hierarchy of Requirement headings. Keep metadata badges in the body, not in the page header.
 
 - A section heading, its contextual actions and its content share the same responsive container width; align creation buttons with the right edge of that section, not necessarily the page.
+
+- Home separates assigned work and pending evaluations from generic Quick links. Use a responsive two-column work grid at xl and a three-column quick-link grid at lg, stacked below those breakpoints. Keep previews and totals, and use a common compact 10rem width for all seven card counter buttons and for status pills where space permits.

@@ -5,117 +5,129 @@
 {% endblock %}
 
 {% block content %}
-<div class="row d-flex justify-content-evenly">
-    <div class="col-lg-8">
-        <div class="card shadow-sm  my-3">
-            <div class="card-header d-flex flex-wrap gap-2 justify-content-between align-items-start bg-gradient">
-                <h5 class="my-0"><i class="bi bi-clipboard2-check"></i> Controls to be done</h5>
-                <a class="btn btn-outline-info btn-sm"
-                   href="{%url 'conformity:controlpoint_index'%}?status=TOBE" >{{cp_list_total}} controls</a>
-            </div>
-            <ul class="list-group list-group-flush">
-                {% for cp in cp_list %}
-                    <a class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-2" href="{% url 'conformity:controlpoint_form' cp.id %}">
-                        <span class="text-break">{{cp}}</span> <span class="home-status-width">{% include "conformity/includes/controlpoint_status.html" with controlpoint=cp %}</span>
-                    </a>
-                {% endfor %}
-            </ul>
-        </div>
-
-        <div class="card shadow-sm my-3">
-            <div class="card-header d-flex flex-wrap gap-2 justify-content-between align-items-start bg-gradient">
-                <h5 class="my-0"><i class="bi bi-speedometer" aria-hidden="true"></i> Indicators to be evaluated</h5>
-                <a class="btn btn-outline-info btn-sm"
-                   href="{% url 'conformity:indicator_index' %}?measurement_status=TOBE">{{ip_list_total}} measurements</a>
-            </div>
-            <div class="list-group list-group-flush">
-                {% for point in ip_list %}
-                    <a class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-2" href="{% url 'conformity:indicatorpoint_form' point.pk %}">
-                        <span class="text-break">{{ point.indicator }} — {{ point.period_start_date|date:"d-M-Y" }} – {{ point.period_end_date|date:"d-M-Y" }}</span>
-                        <span class="home-status-width">{% include "conformity/includes/point_status.html" with point=point %}</span>
-                    </a>
-                {% empty %}
-                    <p class="list-group-item text-body-secondary mb-0">No indicator to evaluate.</p>
-                {% endfor %}
+<section class="mb-4" aria-labelledby="home-work-title">
+    <h2 class="h4 mb-1" id="home-work-title"><i class="bi bi-list-task" aria-hidden="true"></i> Work to do</h2>
+    <p class="text-body-secondary mb-3">Evaluations and assigned work</p>
+    <div class="row g-3">
+        <div class="col-12 col-xl-6">
+            <div class="card shadow-sm h-100">
+                <div class="card-header d-flex flex-wrap gap-2 justify-content-between align-items-center bg-gradient">
+                    <h3 class="h5 my-0"><i class="bi bi-arrow-repeat"></i> My active actions</h3>
+                    <a class="btn btn-outline-info btn-sm home-count-button ms-auto"
+                       href="{%url 'conformity:action_index'%}" >{{my_action_total}} actions</a>
+                </div>
+                <div class="list-group list-group-flush">
+                    {% for action in my_action %}
+                        <a class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-2" href="{% url 'conformity:action_form' action.id %}">
+                            <span class="text-break">{{action}}</span>
+                            <span class="home-status-width">{% include "conformity/includes/action_status.html" with action=action %}</span>
+                        </a>
+                    {% endfor %}
+                </div>
             </div>
         </div>
-
-        <div class="card shadow-sm  my-3">
-            <div class="card-header d-flex flex-wrap gap-2 justify-content-between align-items-start bg-gradient">
-                <h5 class="my-0"><i class="bi bi-shield-shaded"></i> My Conformities</h5>
-                <a class="btn btn-outline-info btn-sm"
-                   href="{%url 'conformity:action_index'%}" >{{my_conformity_total}} conformities</a>
+        <div class="col-12 col-xl-6">
+            <div class="card shadow-sm h-100">
+                <div class="card-header d-flex flex-wrap gap-2 justify-content-between align-items-center bg-gradient">
+                    <h3 class="h5 my-0"><i class="bi bi-shield-shaded"></i> My Conformities</h3>
+                    <a class="btn btn-outline-info btn-sm home-count-button ms-auto"
+                       href="{%url 'conformity:action_index'%}" >{{my_conformity_total}} conformities</a>
+                </div>
+                <div class="list-group list-group-flush">
+                    {% for conformity in my_conformity %}
+                        <a class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-2" href="{% url 'conformity:conformity_form' conformity.id %}">
+                            <span class="text-break">{{conformity}}</span>
+                            <span class="home-status-width">{% include "conformity/includes/conformity_status.html" %}</span>
+                        </a>
+                    {% endfor %}
+                </div>
             </div>
-            <ul class="list-group list-group-flush">
-                {% for conformity in my_conformity %}
-                    <a class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-2" href="{% url 'conformity:conformity_form' conformity.id %}">
-                        <span class="text-break">{{conformity}}</span>
-                        <span class="home-status-width">{% include "conformity/includes/conformity_status.html" %}</span>
-                    </a>
-                {% endfor %}
-            </ul>
         </div>
-
-        <div class="card shadow-sm my-3">
-            <div class="card-header d-flex flex-wrap gap-2 justify-content-between align-items-start bg-gradient">
-                <h5 class="my-0"><i class="bi bi-arrow-repeat"></i> My actives actions</h5>
-                <a class="btn btn-outline-info btn-sm"
-                   href="{%url 'conformity:action_index'%}" >{{my_action_total}} actions</a>
+        <div class="col-12 col-xl-6">
+            <div class="card shadow-sm h-100">
+                <div class="card-header d-flex flex-wrap gap-2 justify-content-between align-items-center bg-gradient">
+                    <h3 class="h5 my-0"><i class="bi bi-clipboard2-check"></i> Controls to be done</h3>
+                    <a class="btn btn-outline-info btn-sm home-count-button ms-auto"
+                       href="{%url 'conformity:controlpoint_index'%}?status=TOBE" >{{cp_list_total}} controls</a>
+                </div>
+                <div class="list-group list-group-flush">
+                    {% for cp in cp_list %}
+                        <a class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-2" href="{% url 'conformity:controlpoint_form' cp.id %}">
+                            <span class="text-break">{{cp}}</span> <span class="home-status-width">{% include "conformity/includes/controlpoint_status.html" with controlpoint=cp %}</span>
+                        </a>
+                    {% endfor %}
+                </div>
             </div>
-            <ul class="list-group list-group-flush">
-                {% for action in my_action %}
-                    <a class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-2" href="{% url 'conformity:action_form' action.id %}">
-                        <span class="text-break">{{action}}</span>
-                        <span class="home-status-width">{% include "conformity/includes/action_status.html" with action=action %}</span>
-                    </a>
-                {% endfor %}
-            </ul>
         </div>
-    </div>
-
-
-        <div class="col-lg-4">
-        <div class="card shadow-sm  my-3">
-            <div class="card-header d-flex flex-wrap gap-2 justify-content-between align-items-start bg-gradient">
-                <h5 class="my-0"><i class="bi bi-card-checklist"></i> Frameworks</h5>
-                <a class="btn btn-outline-info btn-sm"
-                   href="{%url 'conformity:framework_index'%}">{{framework_list_total}} frameworks</a>
+        <div class="col-12 col-xl-6">
+            <div class="card shadow-sm h-100">
+                <div class="card-header d-flex flex-wrap gap-2 justify-content-between align-items-center bg-gradient">
+                    <h3 class="h5 my-0"><i class="bi bi-speedometer" aria-hidden="true"></i> Indicators to be evaluated</h3>
+                    <a class="btn btn-outline-info btn-sm home-count-button ms-auto"
+                       href="{% url 'conformity:indicator_index' %}?measurement_status=TOBE">{{ip_list_total}} measurements</a>
+                </div>
+                <div class="list-group list-group-flush">
+                    {% for point in ip_list %}
+                        <a class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-2" href="{% url 'conformity:indicatorpoint_form' point.pk %}">
+                            <span class="text-break">{{ point.indicator }} — {{ point.period_start_date|date:"d-M-Y" }} – {{ point.period_end_date|date:"d-M-Y" }}</span>
+                            <span class="home-status-width">{% include "conformity/includes/point_status.html" with point=point %}</span>
+                        </a>
+                    {% empty %}
+                        <p class="list-group-item text-body-secondary mb-0">No indicator to evaluate.</p>
+                    {% endfor %}
+                </div>
             </div>
-            <ul class="list-group list-group-flush">
-                {% for framework in framework_list %}
-                    <a class="list-group-item list-group-item-action"
-                       href="{%url 'conformity:framework_detail' framework.id %}"> {{framework}}</a>
-                {% endfor %}
-            </ul>
-        </div>
-
-        <div class="card shadow-sm  my-3">
-            <div class="card-header d-flex flex-wrap gap-2 justify-content-between align-items-start bg-gradient">
-                <h5 class="my-0"><i class="bi bi-building"></i> Organization</h5>
-                <a class="btn btn-outline-info btn-sm"
-                    href="{%url 'conformity:organization_index'%}" >{{organization_list_total}} organizations</a>
-            </div>
-            <ul class="list-group list-group-flush">
-                {% for organization in organization_list %}
-                    <a class="list-group-item list-group-item-action"
-                       href="{%url 'conformity:organization_form' organization.id %}"> {{organization}}</a>
-                {% endfor %}
-            </ul>
-        </div>
-
-        <div class="card shadow-sm  my-3">
-            <div class="card-header d-flex flex-wrap gap-2 justify-content-between align-items-start bg-gradient">
-                <h5 class="my-0"><i class="bi bi-ui-checks-grid"></i> Audit</h5>
-                <a class="btn btn-outline-info btn-sm"
-                   href="{%url 'conformity:audit_index'%}" >{{audit_list_total}} audits</a>
-            </div>
-            <ul class="list-group list-group-flush">
-                {% for audit in audit_list %}
-                    <a class="list-group-item list-group-item-action"
-                       href="{%url 'conformity:audit_detail' audit.id %}"> {{audit}}</a>
-                {% endfor %}
-            </ul>
         </div>
     </div>
-</div>
+</section>
+<section class="border-top pt-3" aria-labelledby="home-links-title">
+    <h2 class="h4 mb-3" id="home-links-title"><i class="bi bi-link-45deg" aria-hidden="true"></i> Quick links</h2>
+    <div class="row g-3">
+        <div class="col-12 col-lg-4">
+            <div class="card h-100">
+                <div class="card-header d-flex flex-wrap gap-2 justify-content-between align-items-center bg-gradient">
+                    <h3 class="h5 my-0"><i class="bi bi-card-checklist"></i> Frameworks</h3>
+                    <a class="btn btn-outline-info btn-sm home-count-button ms-auto"
+                       href="{%url 'conformity:framework_index'%}">{{framework_list_total}} frameworks</a>
+                </div>
+                <div class="list-group list-group-flush">
+                    {% for framework in framework_list %}
+                        <a class="list-group-item list-group-item-action"
+                           href="{%url 'conformity:framework_detail' framework.id %}"> {{framework}}</a>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-lg-4">
+            <div class="card h-100">
+                <div class="card-header d-flex flex-wrap gap-2 justify-content-between align-items-center bg-gradient">
+                    <h3 class="h5 my-0"><i class="bi bi-building"></i> Organizations</h3>
+                    <a class="btn btn-outline-info btn-sm home-count-button ms-auto"
+                        href="{%url 'conformity:organization_index'%}" >{{organization_list_total}} organizations</a>
+                </div>
+                <div class="list-group list-group-flush">
+                    {% for organization in organization_list %}
+                        <a class="list-group-item list-group-item-action"
+                           href="{%url 'conformity:organization_form' organization.id %}"> {{organization}}</a>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-lg-4">
+            <div class="card h-100">
+                <div class="card-header d-flex flex-wrap gap-2 justify-content-between align-items-center bg-gradient">
+                    <h3 class="h5 my-0"><i class="bi bi-ui-checks-grid"></i> Audits</h3>
+                    <a class="btn btn-outline-info btn-sm home-count-button ms-auto"
+                       href="{%url 'conformity:audit_index'%}" >{{audit_list_total}} audits</a>
+                </div>
+                <div class="list-group list-group-flush">
+                    {% for audit in audit_list %}
+                        <a class="list-group-item list-group-item-action"
+                           href="{%url 'conformity:audit_detail' audit.id %}"> {{audit}}</a>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
 {% endblock %}
