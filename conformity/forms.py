@@ -245,7 +245,7 @@ class IndicatorPointForm(AttachmentUploadFormMixin, ModelForm):
 
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
-        self.editable = self.instance.can_evaluate
+        self.editable = self.instance._state.adding or self.instance.can_evaluate
         if not self.editable:
             self.fields.pop('attachments')
             for field in self.fields.values():

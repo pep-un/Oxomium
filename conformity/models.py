@@ -1274,6 +1274,7 @@ class IndicatorPoint(models.Model):
         return self.value is None and (
             self.status == self.Status.TOBEEVALUATED
             or (self.status == self.Status.SCHEDULED
+                and self.period_start_date is not None and self.period_end_date is not None
                 and self.period_start_date <= timezone.localdate() <= self.period_end_date)
         )
 
