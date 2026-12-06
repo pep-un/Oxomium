@@ -41,99 +41,42 @@ class SignalTests(TestCase):
         self.assertEqual(Conformity.objects.filter(organization=org).count(), 0)
 
     def test_control_post_save_bootstrap_and_rebootstrap(self):
-        """
-        Deterministic with random date:
-        - Pick a random date and freeze date.today() inside model/signals modules,
-          so business logic always computes statuses against that date.
-        - Do NOT delete ControlPoints manually: the save() logic must handle rebootstrap.
-        - Invariants tested:
-            1. Past ControlPoints are preserved.
-            2. At least one non-past ControlPoint is generated.
-            3. At least one of those has a monthly-sized window (≤ 31 days).
-        """
-        import datetime, random, importlib, contextlib
+        """Keep the current identity and all past results on frequency changes."""
         from unittest.mock import patch
 
-        # --- Random date (safe range for each month) ---
-        year = random.randint(1970, 2999)
-        month = random.randint(1, 12)
-        if month == 2:
-            day = random.randint(1, 28)
-        elif month in (4, 6, 9, 11):
-            day = random.randint(1, 30)
-        else:
-            day = random.randint(1, 31)
-        frozen_today = datetime.date(year, month, day)
-
-        # --- Custom subclass freezing today() ---
-        class FrozenDate(datetime.date):
+        class FrozenDate(date):
             @classmethod
             def today(cls):
-                return frozen_today
+                return date(2028, 5, 15)
 
-        # Patch modules that import/use `date.today()`
-        cp_mod = importlib.import_module(ControlPoint.__module__)
-        try:
-            signals_mod = importlib.import_module("conformity.signals")
-            signals_ctx = patch.object(signals_mod, "date", FrozenDate, create=True)
-        except ModuleNotFoundError:
-            signals_ctx = contextlib.nullcontext()
-
-        with patch.object(cp_mod, "date", FrozenDate, create=True), signals_ctx:
-            # Create initial Control with QUARTERLY frequency -> bootstrap ControlPoints
+        with patch("conformity.models.date", FrozenDate):
             ctrl = Control.objects.create(title="Bootstrap", frequency=Control.Frequency.QUARTERLY)
-            self.assertEqual(
-                ControlPoint.objects.filter(control=ctrl).count(),
-                4,
-                "Initial bootstrap must create 4 ControlPoints",
-            )
+            original = list(ctrl.get_controlpoint())
+            self.assertEqual(len(original), 4)
+            current = original[1]
+            current.status = ControlPoint.Status.COMPLIANT
+            current.comment = "Completed"
+            current.save()
+            original[2].comment = "Future preparation"
+            original[2].save()
 
-            # Insert one explicit past CP so preservation can be tested regardless of random date
-            manual_past = ControlPoint.objects.create(
-                control=ctrl,
-                period_start_date=frozen_today - datetime.timedelta(days=40),
-                period_end_date=frozen_today - datetime.timedelta(days=30),
-            )
-            manual_past.refresh_from_db()
-            self.assertEqual(manual_past.status, ControlPoint.Status.MISSED)
-
-            # Collect IDs of past CPs before frequency change
-            before_qs = ControlPoint.objects.filter(control=ctrl)
-            past_ids = set(
-                before_qs.filter(period_end_date__lt=frozen_today).values_list("id", flat=True)
-            )
-            self.assertIn(manual_past.id, past_ids, "The manual past CP must be preserved later")
-
-            # Change frequency to MONTHLY -> should preserve past and rebootstrap non-past CPs
             ctrl.frequency = Control.Frequency.MONTHLY
             ctrl.save()
-
-            after_qs = ControlPoint.objects.filter(control=ctrl).order_by("period_start_date", "pk")
-
-            # Past CPs are preserved
-            after_ids = set(after_qs.values_list("id", flat=True))
-            self.assertTrue(
-                past_ids.issubset(after_ids),
-                "Past ControlPoints must be preserved after frequency change",
-            )
-
-            # At least one non-past CP exists (current or future)
-            non_past_after_qs = after_qs.filter(period_end_date__gte=frozen_today)
-            self.assertGreater(
-                non_past_after_qs.count(),
-                0,
-                "Rebootstrap must generate at least one non-past ControlPoint",
-            )
-
-            # At least one regenerated CP looks like a monthly window (≤ 31 days)
-            monthly_like = any(
-                (pe - ps).days <= 31
-                for ps, pe in non_past_after_qs.values_list("period_start_date", "period_end_date")
-            )
-            self.assertTrue(
-                monthly_like,
-                "Changing to MONTHLY must create at least one monthly-sized period (≤ 31 days)",
-            )
+            current.refresh_from_db()
+            self.assertEqual(current.period_start_date, date(2028, 4, 1))
+            self.assertEqual(current.period_end_date, date(2028, 5, 31))
+            self.assertEqual(current.status, ControlPoint.Status.COMPLIANT)
+            self.assertEqual(current.comment, "Completed")
+            self.assertTrue(ControlPoint.objects.filter(pk=original[0].pk).exists())
+            original[2].refresh_from_db()
+            self.assertEqual(original[2].comment, "Future preparation")
+            points = list(ctrl.get_controlpoint())
+            for left, right in zip(points, points[1:]):
+                self.assertEqual(left.period_end_date + timedelta(days=1), right.period_start_date)
+            self.assertEqual(points[-1].period_end_date, date(2028, 12, 31))
+            ids = [point.pk for point in points]
+            ctrl.save()
+            self.assertEqual(list(ctrl.get_controlpoint().values_list("pk", flat=True)), ids)
 
     def test_controlpoint_presave_status_transitions(self):
         """ControlPoint update_status should set status based on the current period window."""

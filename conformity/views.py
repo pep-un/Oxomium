@@ -795,13 +795,14 @@ class AttachmentUnlinkView(LoginRequiredMixin, View):
         "indicatorpoint": (IndicatorPoint, "conformity:indicatorpoint_form"),
     }
 
+    @transaction.atomic
     def post(self, request, owner_type, owner_pk, attachment_pk):
         owner_config = self.owner_models.get(owner_type)
         if owner_config is None:
             raise Http404("Unsupported attachment owner.")
 
         owner_model, return_route = owner_config
-        owner = get_object_or_404(owner_model, pk=owner_pk)
+        owner = get_object_or_404(owner_model.objects.select_for_update(), pk=owner_pk)
         if owner_type == 'indicatorpoint' and not owner.can_evaluate:
             raise PermissionDenied("This measurement is read-only.")
         attachment = get_object_or_404(

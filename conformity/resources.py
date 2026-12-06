@@ -126,8 +126,8 @@ class ActionResource(resources.ModelResource):
 class IndicatorResource(resources.ModelResource):
     class Meta:
         model = Indicator
-        fields = ("name", "coal", "source", "formula", "worst", "critical", "warning", "best",
-                  "responsible", "organization_name", "conformity", "frequency")
+        fields = ("name", "goal", "source", "formula", "worst", "critical", "warning", "best",
+                  "responsible", "organization__name", "conformity", "frequency")
 
 
     def dehydrate_responsible(self, obj):
@@ -139,7 +139,7 @@ class IndicatorResource(resources.ModelResource):
             name = full()
             if name:
                 return name
-        return getattr(u, "responsible", str(u))
+        return getattr(u, "username", str(u))
 
     def dehydrate_frequency(self, obj):
         if hasattr(obj, "get_frequency_display"):

@@ -1306,7 +1306,7 @@ class IndicatorPoint(models.Model):
         changed = (update_fields is None or bool(update_fields & {'value', 'indicator', 'indicator_id'})) and self.measurement_changed()
         if changed:
             self.validate_value_bounds()
-            if self.value is None:
+            if self.value is None and not self._state.adding:
                 today = timezone.localdate()
                 self.status = (self.Status.MISSED if self.period_end_date < today else
                                self.Status.TOBEEVALUATED if self.period_start_date <= today else self.Status.SCHEDULED)

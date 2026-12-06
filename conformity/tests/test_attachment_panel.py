@@ -71,14 +71,13 @@ class AttachmentPanelTests(TestCase):
             responsible=self.user,
             organization=self.organization,
         )
-        self.indicator_point = IndicatorPoint.objects.filter(
-            indicator=self.indicator,
-        ).first()
+        self.indicator_point = self.indicator.get_current_point()
         if self.indicator_point is None:
             self.indicator_point = IndicatorPoint.objects.create(
                 indicator=self.indicator,
                 period_start_date=date.today(),
                 period_end_date=date.today(),
+                status=IndicatorPoint.Status.TOBEEVALUATED,
             )
 
         self.attachment = Attachment.objects.create(
@@ -420,3 +419,34 @@ class AttachmentPanelTests(TestCase):
         response = self.client.get(reverse("conformity:indicator_detail", args=[self.indicator.pk]))
         self.assertNotContains(response, f'href="{url}"')
         self.assertNotContains(response, f'href="{second_url}"')
+
+
+    def test_control_history_attachment_downloads(self):
+        self.control_point.attachment.add(self.attachment)
+        response = self.client.get(reverse("conformity:control_detail", args=[self.control.pk]))
+        url = reverse("conformity:attachment_download", args=[self.attachment.pk])
+        self.assertContains(response, f'href="{url}"', count=1)
+        self.control_point.attachment.clear()
+        response = self.client.get(reverse("conformity:control_detail", args=[self.control.pk]))
+        self.assertNotContains(response, f'href="{url}"')
+
+    def test_measured_indicator_is_read_only_including_attachments(self):
+        self.indicator_point.attachment.add(self.attachment)
+        self.indicator_point.value = 0
+        self.indicator_point.comment = "Original"
+        self.indicator_point.save()
+        url = reverse("conformity:indicatorpoint_form", args=[self.indicator_point.pk])
+        response = self.client.get(url)
+        self.assertContains(response, "Read-only measurement.")
+        self.assertContains(response, "Measurement period:")
+        self.assertNotContains(response, "Add another document")
+        self.assertNotContains(response, "Remove attachment")
+        self.assertNotContains(response, 'name="action" value="save"')
+        self.assertEqual(self.client.post(url, {"value": 90, "comment": "Changed"}).status_code, 403)
+        self.assertEqual(self.client.post(reverse("conformity:attachment_unlink", args=[
+            "indicatorpoint", self.indicator_point.pk, self.attachment.pk,
+        ])).status_code, 403)
+        self.indicator_point.refresh_from_db()
+        self.assertEqual(self.indicator_point.value, 0)
+        self.assertEqual(self.indicator_point.comment, "Original")
+        self.assertTrue(self.indicator_point.attachment.filter(pk=self.attachment.pk).exists())
