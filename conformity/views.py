@@ -3,6 +3,7 @@ View of the Conformity Module
 """
 
 from django.contrib import messages
+from django.core.exceptions import PermissionDenied
 from django.contrib.auth.mixins import LoginRequiredMixin
 from django.db import transaction
 from django.db.models import Count, F, Prefetch
@@ -264,6 +265,16 @@ class FindingUpdateView(LoginRequiredMixin, SaveStayMixin, UpdateView):
     stay_url_name = "conformity:finding_form"
     model = Finding
     form_class = FindingForm
+
+    @transaction.atomic
+    def post(self, request, *args, **kwargs):
+        self.object = get_object_or_404(Finding.objects.select_for_update(), pk=kwargs['pk'])
+        if self.object.archived:
+            form = self.form_class(instance=self.object)
+            return self.render_to_response(self.get_context_data(
+                form=form, readonly_conflict="This finding is archived and cannot be updated. Your changes were not saved.",
+            ), status=403)
+        return super().post(request, *args, **kwargs)
 
 
 class FindingExportView(LoginRequiredMixin, FilteredExportMixin, View):
@@ -619,6 +630,11 @@ class ControlDetailView(LoginRequiredMixin, DetailView):
     model = Control
     template_name = 'conformity/control_detail_list.html'
 
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        context['control_points'] = self.object.get_controlpoint().prefetch_related('attachment')
+        return context
+
 
 class ControlPointIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
     model = ControlPoint
@@ -636,6 +652,25 @@ class ControlPointUpdateView(AttachmentUploadViewMixin, LoginRequiredMixin, Save
     stay_url_name = "conformity:controlpoint_form"
     model = ControlPoint
     form_class = ControlPointForm
+
+    @transaction.atomic
+    def post(self, request, *args, **kwargs):
+        self.object = get_object_or_404(ControlPoint.objects.select_for_update(), pk=kwargs['pk'])
+        if self.object.status != ControlPoint.Status.TOBEEVALUATED:
+            # The evidence panel remains editable, but stale evaluation fields must not be silently ignored.
+            if any(field in request.POST for field in ('status', 'comment', 'control_date', 'control_user')):
+                form = self.form_class(instance=self.object, user=request.user)
+                return self.render_to_response(self.get_context_data(
+                    form=form, readonly_conflict="This control result is read-only and cannot be updated. Your changes were not saved.",
+                ), status=403)
+            form = self.get_form()
+            if form.is_valid():
+                self.save_attachments(form)
+                if request.POST.get("action") == "save_stay":
+                    return redirect(self.stay_url_name, self.object.pk)
+                return redirect(self.object.get_absolute_url())
+            return self.form_invalid(form)
+        return super().post(request, *args, **kwargs)
 
     def get_form_kwargs(self):
         kwargs = super().get_form_kwargs()
@@ -673,7 +708,9 @@ class IndicatorDetailView(LoginRequiredMixin, DetailView):
         context = super().get_context_data(**kwargs)
         indicator = self.get_object()
 
-        context['indicator_point_list'] = IndicatorPoint.objects.filter(indicator=indicator).order_by('period_start_date')
+        context['indicator_point_list'] = IndicatorPoint.objects.filter(
+            indicator=indicator,
+        ).prefetch_related('attachment').order_by('period_start_date')
         return context
 
 
@@ -704,6 +741,27 @@ class IndicatorPointUpdateView(AttachmentUploadViewMixin, LoginRequiredMixin, Sa
     stay_url_name = "conformity:indicatorpoint_form"
     model = IndicatorPoint
     form_class = IndicatorPointForm
+
+    @transaction.atomic
+    def post(self, request, *args, **kwargs):
+        point = get_object_or_404(IndicatorPoint.objects.select_for_update(), pk=kwargs['pk'])
+        if not point.can_evaluate:
+            self.object = point
+            form = self.form_class(instance=point)
+            message = (
+                "This measurement has already been recorded and cannot be updated. "
+                "Your changes were not saved." if point.value is not None else
+                "This measurement is read-only. Your changes were not saved."
+            )
+            return self.render_to_response(
+                self.get_context_data(form=form, readonly_conflict=message), status=403,
+            )
+        return super().post(request, *args, **kwargs)
+
+    def form_valid(self, form):
+        form.instance.control_date = timezone.now()
+        form.instance.control_user = self.request.user
+        return super().form_valid(form)
 
 
 
@@ -775,13 +833,16 @@ class AttachmentUnlinkView(LoginRequiredMixin, View):
         "indicatorpoint": (IndicatorPoint, "conformity:indicatorpoint_form"),
     }
 
+    @transaction.atomic
     def post(self, request, owner_type, owner_pk, attachment_pk):
         owner_config = self.owner_models.get(owner_type)
         if owner_config is None:
             raise Http404("Unsupported attachment owner.")
 
         owner_model, return_route = owner_config
-        owner = get_object_or_404(owner_model, pk=owner_pk)
+        owner = get_object_or_404(owner_model.objects.select_for_update(), pk=owner_pk)
+        if owner_type == 'indicatorpoint' and not owner.can_evaluate:
+            raise PermissionDenied("This measurement is read-only.")
         attachment = get_object_or_404(
             getattr(owner, "attachment").all(),
             pk=attachment_pk,

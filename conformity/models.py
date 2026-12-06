@@ -3,8 +3,7 @@ Conformity module manage all the manual declarative aspect of conformity managem
 It's Organized around Organization, Framework, Requirement and Conformity classes.
 """
 # Standard library
-from calendar import monthrange
-from datetime import date, timedelta
+from datetime import date
 from typing import List, Literal, Tuple
 
 # Django (third-party)
@@ -12,7 +11,7 @@ from django.conf import settings
 from django.contrib.auth import get_user_model
 from django.core.exceptions import ValidationError
 from django.core.validators import MaxValueValidator, MinValueValidator
-from django.db import models
+from django.db import models, transaction
 from django.db.models import Count, Q
 from django.urls import reverse
 from django.utils import timezone
@@ -748,10 +747,14 @@ class Control(models.Model):
         """return the absolute URL for Forms, could probably do better"""
         return reverse('conformity:control_index')
 
+    def save(self, *args, **kwargs):
+        with transaction.atomic(using=kwargs.get('using') or self._state.db):
+            return super().save(*args, **kwargs)
+
     @staticmethod
-    def controlpoint_bootstrap(instance):
+    def controlpoint_bootstrap(instance, *, resize_current=True):
         from .services.controls import generate_controlpoints
-        generate_controlpoints(instance, year=date.today().year)
+        generate_controlpoints(instance, today=date.today(), resize_current=resize_current)
 
 
     def get_controlpoint(self):
@@ -1222,30 +1225,16 @@ class Indicator (models.Model):
     def save(self, *args, **kwargs):
         # ModelForm/admin call clean(); direct model writes need the same guard.
         self.validate_thresholds()
-        return super().save(*args, **kwargs)
+        with transaction.atomic(using=kwargs.get('using') or self._state.db):
+            return super().save(*args, **kwargs)
 
-    def indicator_point_init(self):
-        IndicatorPoint.objects.filter(indicator=self).filter(Q(status='SCHD') | Q(status='TOBE')).delete()
+    def indicator_point_init(self, *, resize_current=True):
+        from .services.indicators import generate_indicatorpoints
 
-        num_cp = self.frequency
-        today = date.today()
-        start_date = date(today.year, 1, 1)
-        delta = timedelta(days=365 // num_cp - 2)
-        end_date = start_date + delta
-        for _ in range(num_cp):
-            period_start_date = date(start_date.year, start_date.month, 1)
-            period_end_date = date(end_date.year, end_date.month, monthrange(end_date.year, end_date.month)[1])
-            if not IndicatorPoint.objects.filter(indicator=self, period_start_date=period_start_date, period_end_date=period_end_date).exists() :
-                IndicatorPoint.objects.create(
-                    indicator=self,
-                    period_start_date=period_start_date,
-                    period_end_date=period_end_date,
-                )
-            start_date = period_end_date + timedelta(days=1)
-            end_date = start_date + delta - timedelta(days=1)
+        generate_indicatorpoints(self, resize_current=resize_current)
 
     def get_current_point(self):
-        today = timezone.now().date()
+        today = timezone.localdate()
         return (
             IndicatorPoint.objects
             .filter(indicator=self, period_start_date__lte=today, period_end_date__gte=today)
@@ -1280,9 +1269,24 @@ class IndicatorPoint(models.Model):
         """return the absolute URL for Forms, could probably do better"""
         return reverse('conformity:indicator_index')
 
+    @property
+    def can_evaluate(self):
+        return self.value is None and (
+            self.status == self.Status.TOBEEVALUATED
+            or (self.status == self.Status.SCHEDULED
+                and self.period_start_date is not None and self.period_end_date is not None
+                and self.period_start_date <= timezone.localdate() <= self.period_end_date)
+        )
+
+    def measurement_changed(self):
+        if self._state.adding:
+            return True
+        previous = type(self).objects.filter(pk=self.pk).values_list('value', 'indicator_id').first()
+        return previous != (self.value, self.indicator_id)
+
     def validate_value_bounds(self):
-        if self.value is None:
-            # Automatically generated periods have no measurement yet.
+        if self.value is None or not self.measurement_changed():
+            # Historical measurements are not validated against newer thresholds.
             return
         try:
             self.value = self._meta.get_field('value').clean(self.value, self)
@@ -1303,11 +1307,18 @@ class IndicatorPoint(models.Model):
 
     def save(self, force_insert=False, force_update=False, using=None, update_fields=None):
         # Validate and derive status before auditlog's pre_save receiver.
-        self.validate_value_bounds()
-        self.status_update()
         if update_fields is not None:
             update_fields = set(update_fields)
-            if update_fields & {'value', 'indicator', 'indicator_id'}:
+        changed = (update_fields is None or bool(update_fields & {'value', 'indicator', 'indicator_id'})) and self.measurement_changed()
+        if changed:
+            self.validate_value_bounds()
+            if self.value is None and not self._state.adding:
+                today = timezone.localdate()
+                self.status = (self.Status.MISSED if self.period_end_date < today else
+                               self.Status.TOBEEVALUATED if self.period_start_date <= today else self.Status.SCHEDULED)
+            else:
+                self.status_update()
+            if update_fields is not None:
                 update_fields.add('status')
         return super().save(
             force_insert=force_insert, force_update=force_update,

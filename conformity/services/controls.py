@@ -1,42 +1,35 @@
-from calendar import monthrange
 from datetime import date
 
 from django.db import transaction
 
-
-def calendar_periods(year, frequency):
-    """Return exact month-aligned periods, including leap-year February."""
-    count = int(frequency)
-    if count not in (1, 2, 4, 6, 12):
-        raise ValueError(f'Unsupported control frequency: {frequency}')
-    months_per_period = 12 // count
-    for month in range(1, 13, months_per_period):
-        end_month = month + months_per_period - 1
-        yield date(year, month, 1), date(year, end_month, monthrange(year, end_month)[1])
+from .periods import calendar_periods, reconcile_periods
 
 
-def generate_controlpoints(control, year=None):
-    """Reconcile open periods; retain completed evaluations and their evidence."""
+def generate_controlpoints(control, year=None, today=None, *, resize_current=True):
+    """Resize the current period and preserve historical and populated points."""
     from conformity.models import Control, ControlPoint
 
-    year = year or date.today().year
-    desired = set(calendar_periods(year, control.frequency))
+    today = today or date.today()
+    year = year or today.year
     with transaction.atomic():
-        Control.objects.select_for_update().get(pk=control.pk)
+        control = Control.objects.select_for_update().get(pk=control.pk)
+        desired = set(calendar_periods(year, control.frequency))
         points = list(ControlPoint.objects.filter(
-            control=control, period_start_date__year=year
-        ))
-        for point in points:
-            pair = (point.period_start_date, point.period_end_date)
-            if pair not in desired and point.status in (
-                ControlPoint.Status.SCHEDULED, ControlPoint.Status.TOBEEVALUATED
-            ) and not point.attachment.exists():
-                point.delete()
+            control=control, period_start_date__lte=date(year, 12, 31),
+            period_end_date__gte=date(year, 1, 1),
+        ).prefetch_related('attachment').order_by('period_start_date', 'pk'))
 
-        for start, end in sorted(desired):
-            if not ControlPoint.objects.filter(
-                control=control, period_start_date=start, period_end_date=end
-            ).exists():
-                ControlPoint.objects.create(
-                    control=control, period_start_date=start, period_end_date=end
-                )
+        def can_remove(point):
+            return (
+                point.period_start_date.year == year and point.period_end_date.year == year
+                and point.period_start_date > today
+                and point.status in (ControlPoint.Status.SCHEDULED, ControlPoint.Status.TOBEEVALUATED)
+                and not point.comment and not point.attachment.all()
+                and point.control_date is None and point.control_user_id is None
+                and not point.actions.exists()
+            )
+
+        def create(start, end):
+            ControlPoint.objects.create(control=control, period_start_date=start, period_end_date=end)
+
+        reconcile_periods(points, desired, today, can_remove, create, resize_current=resize_current)

@@ -137,7 +137,9 @@ class CalendarControlTests(TestCase):
         generate_controlpoints(control, 2024)
         point.refresh_from_db()
         self.assertEqual(point.status, ControlPoint.Status.COMPLIANT)
-        self.assertEqual(ControlPoint.objects.filter(
-            control=control, period_start_date=date(2024, 1, 1),
-            period_end_date=date(2024, 3, 31)
-        ).count(), 1)
+        # A completed historical annual point must not be split into quarters.
+        self.assertEqual(point.period_start_date, date(2024, 1, 1))
+        self.assertEqual(point.period_end_date, date(2024, 12, 31))
+        self.assertEqual(list(ControlPoint.objects.filter(
+            control=control, period_start_date__year=2024
+        ).values_list('pk', flat=True)), [point.pk])

@@ -64,6 +64,7 @@
             <th class="text-center text-nowrap">Value</th>
             <th class="text-center text-nowrap">Status</th>
             <th>Comment</th>
+            <th class="text-center"><i class="bi bi-paperclip" aria-hidden="true"></i><span class="visually-hidden">Attachments</span></th>
             <th class="text-center">Actions</th>
         </tr>
     </thead>
@@ -78,14 +79,25 @@
             </td>
             <td>{{ point.comment}}</td>
             <td class="text-center">
-                {% if point.status == "TOBE" %}
+                {% for attachment in point.attachment.all %}
+                    <a class="d-inline-block px-1" href="{% url 'conformity:attachment_download' attachment.pk %}"
+                       title="{{ attachment }}" aria-label="Download {{ attachment }}">
+                        <i class="bi bi-paperclip" aria-hidden="true"></i>
+                    </a>
+                {% endfor %}
+            </td>
+            <td class="text-center">
+                {% if point.can_evaluate %}
                     <a class="btn btn-sm btn-warning bi bi-pencil-square"
                        href="{% url 'conformity:indicatorpoint_form' point.pk %}" aria-label="Edit measurement"></a>
+                {% elif point.value != None or point.status != "SCHD" %}
+                    <a class="btn btn-sm btn-primary bi bi-eye"
+                       href="{% url 'conformity:indicatorpoint_form' point.pk %}" aria-label="View measurement"></a>
                 {% endif %}
             </td>
         </tr>
         {% empty %}
-            <tr><td colspan="6" class="text-center">No indicator point associated to this indicator.</td></tr>
+            <tr><td colspan="7" class="text-center">No indicator point associated to this indicator.</td></tr>
         {% endfor %}
     </tbody>
 </table>

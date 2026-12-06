@@ -32,11 +32,12 @@
             <th class="">End Date</th>
             <th class="">Owner</th>
             <th class="">Status</th>
+            <th class="text-center"><i class="bi bi-paperclip" aria-hidden="true"></i><span class="visually-hidden">Attachments</span></th>
             <th class="text-center">Actions</th>
         </tr>
     </thead>
     <tbody>
-    {% for cp in control.get_controlpoint %}
+    {% for cp in control_points %}
         <tr>
             <td class="text-nowrap">
                 {{ cp.period_start_date | date:'d-M-Y'}}
@@ -51,13 +52,21 @@
                 {% include 'conformity/includes/controlpoint_status.html' with controlpoint=cp table_badge=True %}
             </td>
             <td class="text-center">
+                {% for attachment in cp.attachment.all %}
+                    <a class="d-inline-block px-1" href="{% url 'conformity:attachment_download' attachment.pk %}"
+                       title="{{ attachment }}" aria-label="Download {{ attachment }}">
+                        <i class="bi bi-paperclip" aria-hidden="true"></i>
+                    </a>
+                {% endfor %}
+            </td>
+            <td class="text-center">
                 <a href="{% url 'conformity:controlpoint_form' cp.id %}"
                    class="btn btn-sm {% if cp.status == 'TOBE' %}btn-warning bi bi-pencil-square{% else %}btn-primary bi bi-eye{% endif %}"
                    aria-label="{% if cp.status == 'TOBE' %}Edit{% else %}View{% endif %} control point"></a>
             </td>
         </tr>
     {% empty %}
-        <tr><td colspan="5" class="text-center">No control recorded.</td></tr>
+        <tr><td colspan="6" class="text-center">No control recorded.</td></tr>
     {% endfor %}
 </table>
 </div>

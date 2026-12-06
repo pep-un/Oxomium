@@ -77,6 +77,7 @@ class IndicatorBoundsTests(TestCase):
                 with self.assertRaises(ValidationError) as caught:
                     self.point.full_clean()
                 self.assertIn('value', caught.exception.message_dict)
+                self.point.refresh_from_db()
                 form = IndicatorPointForm(data={'value': value}, instance=self.point)
                 self.assertFalse(form.is_valid())
                 self.assertIn('value', form.errors)
@@ -92,6 +93,7 @@ class IndicatorBoundsTests(TestCase):
             self.configure(worst, best, warning, critical)
             for value, status in cases:
                 with self.subTest(worst=worst, best=best, value=value):
+                    IndicatorPoint.objects.filter(pk=self.point.pk).update(value=None, status='SCHD')
                     response = self.client.post(self.url, {'value': value, 'comment': 'Measured'})
                     self.assertEqual(response.status_code, 302)
                     self.point.refresh_from_db()
@@ -102,11 +104,12 @@ class IndicatorBoundsTests(TestCase):
         self.point.value = 50
         self.point.save()
         LogEntry.objects.all().delete()
-        for value in (-1, 101, '1.5', '', 'abc'):
+        for value in (-1, 0, 60, 101, '1.5', '', 'abc'):
             with self.subTest(value=value):
                 response = self.client.post(self.url, {'value': value, 'comment': 'Invalid'})
-                self.assertEqual(response.status_code, 200)
-                self.assertIn('value', response.context['form'].errors)
+                self.assertContains(response, 'This measurement has already been recorded and cannot be updated.', status_code=403)
+                self.assertContains(response, 'Your changes were not saved.', status_code=403)
+                self.assertContains(response, 'Read-only measurement.', status_code=403)
                 self.point.refresh_from_db()
                 self.assertEqual(self.point.value, 50)
                 self.assertEqual(self.point.status, 'WARN')
@@ -155,6 +158,8 @@ class IndicatorBoundsTests(TestCase):
         self.assertEqual(response.status_code, 302)
         self.point.refresh_from_db()
         self.assertEqual(self.point.status, 'OK')
+        self.assertEqual(self.point.control_user, self.user)
+        self.assertIsNotNone(self.point.control_date)
         entry = LogEntry.objects.get_for_object(self.point).get()
         self.assertEqual(entry.actor, self.user)
         self.assertEqual(entry.changes['value'], ['None', '0'])
@@ -193,12 +198,36 @@ class IndicatorBoundsTests(TestCase):
             {**data, 'worst': 100, 'best': 0, 'warning': 20, 'critical': 80},
         )
         self.assertEqual(response.status_code, 302)
+        self.assertEqual(self.client.post(url, {'value': 0}).status_code, 403)
+        point.refresh_from_db()
+        self.assertEqual((point.value, point.status), (100, 'OK'))
+        # An exceptional backend reset permits testing the new thresholds on an unfilled point.
+        IndicatorPoint.objects.filter(pk=point.pk).update(value=None, status='TOBE')
         response = self.client.post(url, {'value': 101})
         self.assertEqual(response.status_code, 200)
         self.assertIn('value', response.context['form'].errors)
         self.assertEqual(self.client.post(url, {'value': 0}).status_code, 302)
         point.refresh_from_db()
         self.assertEqual((point.value, point.status), (0, 'OK'))
+
+    def test_historical_result_is_not_reclassified_after_threshold_change(self):
+        self.assertEqual(self.client.post(self.url, {'value': 90}).status_code, 302)
+        self.point.refresh_from_db()
+        measured_at = self.point.control_date
+        self.indicator.worst = 0
+        self.indicator.critical = 10
+        self.indicator.warning = 20
+        self.indicator.best = 40
+        self.indicator.save()
+        self.point.refresh_from_db()
+        self.assertEqual((self.point.value, self.point.status), (90, 'OK'))
+        self.point.comment = 'Exceptional backend annotation'
+        self.point.full_clean()
+        self.point.save()
+        self.point.refresh_from_db()
+        self.assertEqual((self.point.value, self.point.status), (90, 'OK'))
+        self.assertEqual(self.point.control_date, measured_at)
+        self.assertEqual(self.point.control_user, self.user)
 
     def test_admin_rejects_out_of_bounds_measurement(self):
         self.user.is_staff = self.user.is_superuser = True
