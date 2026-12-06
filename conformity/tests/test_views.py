@@ -318,6 +318,20 @@ class SharedUxComponentsTests(BaseDataMixin, TestCase):
         self.assertContains(response, "Export formats")
         self.assertNotContains(response, '<a type="button"')
 
+    def test_contextual_creation_actions_are_unique_and_beside_section_titles(self):
+        for kind, obj, route, parameter, heading in (
+            ("audit", self.audit, "finding_create", "audit", "Findings"),
+            ("finding", self.find_obs, "action_create", "finding", "Associated actions"),
+        ):
+            with self.subTest(kind=kind):
+                response = self.client.get(reverse(f"conformity:{kind}_detail", args=[obj.pk]))
+                url = f"{reverse('conformity:' + route)}?{parameter}={obj.pk}"
+                self.assertContains(response, f'href="{url}"', count=1)
+                self.assertContains(response, f'<h2 class="h4 mb-0">{heading}</h2>')
+                self.assertContains(response, f'href="{url}" class="btn btn-success bi bi-plus-circle"')
+        response = self.client.get(reverse("conformity:finding_detail", args=[self.find_maj_arch.pk]))
+        self.assertNotContains(response, "Register a corrective action")
+
     def test_detail_metadata_is_in_body_and_classification_is_beside_title(self):
         for kind, obj in (("control", self.ctrl_q), ("framework", self.fw), ("organization", self.org)):
             with self.subTest(kind=kind):

@@ -32,7 +32,10 @@
     <h2 class="h4">Conclusion</h2>
     <p> {{ audit.conclusion  | linebreaksbr }} </p>
 
-    <h2 class="h4">Finding</h2>
+    <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
+        <h2 class="h4 mb-0">Findings</h2>
+        <a href="{% url 'conformity:finding_create' %}?audit={{ audit.id }}" class="btn btn-success bi bi-plus-circle"> Register a new finding</a>
+    </div>
     <div class="row">
         <div class="col-md-4">
             <div class="card bg-dark text-white">
@@ -148,10 +151,5 @@
 
     {% include "includes/attachment_panel.html" with attachments=audit.attachment.all %}
 
-    <br />
-
-    <a href="{% url 'conformity:finding_create' %}?audit={{ audit.id }}" class="btn btn-success bi bi-plus-circle"> Register a new finding</a>
-
-    <br />
 
 {% endblock %}
