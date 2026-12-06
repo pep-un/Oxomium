@@ -19,12 +19,12 @@
         <span class="me-4">Conformity: {% include "conformity/includes/conformity_status.html" with conformity=conformity_list.0 %}</span>
 
         <div class="btn-group ms-auto">
-            <a type="button" class="btn btn btn-secondary bi bi-file-earmark-arrow-down-fill"
+            <a class="btn btn-secondary bi bi-file-earmark-arrow-down-fill"
                href="{% url 'conformity:conformity_export' conformity_list.0.organization.id conformity_list.0.requirement.framework.id %}">
                  Export</a>
-            <a type="button" class="btn btn btn-secondary dropdown-toggle dropdown-toggle-split" data-bs-toggle="dropdown" aria-expanded="false">
-                <span class="visually-hidden">Toggle Dropdown</span>
-            </a>
+            <button type="button" class="btn btn-secondary dropdown-toggle dropdown-toggle-split" data-bs-toggle="dropdown" aria-expanded="false">
+                <span class="visually-hidden">Export formats</span>
+            </button>
             <ul class="dropdown-menu" style="z-index:1500">
                 <li><a class="dropdown-item" href="{% url 'conformity:conformity_export' conformity_list.0.organization.id conformity_list.0.requirement.framework.id %}?format=csv">CSV Format</a></li>
                 <li><a class="dropdown-item" href="{% url 'conformity:conformity_export' conformity_list.0.organization.id conformity_list.0.requirement.framework.id %}?format=xlsx">XLSX Format</a></li>

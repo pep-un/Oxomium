@@ -310,6 +310,14 @@ class SharedUxComponentsTests(BaseDataMixin, TestCase):
         self.assertEqual(response.status_code, 200)
         self.assertNotContains(response, "detail-edit-link")
 
+    def test_detail_navigation_uses_links_and_export_uses_button(self):
+        response = self.client.get(reverse("conformity:audit_detail", args=[self.audit.pk]))
+        self.assertContains(response, f'href="{reverse("conformity:finding_create")}?audit={self.audit.pk}" class="btn btn-success bi bi-plus-circle"')
+        response = self.client.get(reverse("conformity:conformity_detail_index", args=[self.org.pk, self.fw.pk]))
+        self.assertContains(response, '<button type="button" class="btn btn-secondary dropdown-toggle dropdown-toggle-split"')
+        self.assertContains(response, "Export formats")
+        self.assertNotContains(response, '<a type="button"')
+
     def test_create_form_headers(self):
         for kind in ("action", "audit", "control", "finding", "indicator", "organization"):
             with self.subTest(kind=kind):
