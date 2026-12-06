@@ -2,31 +2,31 @@ from datetime import date
 
 from django.db import transaction
 
-from .periods import calendar_periods
+from .periods import calendar_periods, reconcile_periods
 
 
 def generate_controlpoints(control, year=None):
-    """Reconcile open periods; retain completed evaluations and their evidence."""
+    """Resize the current period and preserve historical and populated points."""
     from conformity.models import Control, ControlPoint
 
-    year = year or date.today().year
+    today = date.today()
+    year = year or today.year
     desired = set(calendar_periods(year, control.frequency))
     with transaction.atomic():
-        Control.objects.select_for_update().get(pk=control.pk)
+        control = Control.objects.select_for_update().get(pk=control.pk)
         points = list(ControlPoint.objects.filter(
-            control=control, period_start_date__year=year
-        ))
-        for point in points:
-            pair = (point.period_start_date, point.period_end_date)
-            if pair not in desired and point.status in (
-                ControlPoint.Status.SCHEDULED, ControlPoint.Status.TOBEEVALUATED
-            ) and not point.attachment.exists():
-                point.delete()
+            control=control, period_start_date__year=year,
+        ).prefetch_related('attachment').order_by('period_start_date', 'pk'))
 
-        for start, end in sorted(desired):
-            if not ControlPoint.objects.filter(
-                control=control, period_start_date=start, period_end_date=end
-            ).exists():
-                ControlPoint.objects.create(
-                    control=control, period_start_date=start, period_end_date=end
-                )
+        def can_remove(point):
+            return (
+                point.period_start_date > today
+                and point.status in (ControlPoint.Status.SCHEDULED, ControlPoint.Status.TOBEEVALUATED)
+                and not point.comment and not point.attachment.all()
+                and point.control_date is None and point.control_user_id is None
+                and not point.actions.exists()
+            )
+
+        reconcile_periods(points, desired, today, can_remove, lambda start, end:
+                          ControlPoint.objects.create(control=control, period_start_date=start,
+                                                      period_end_date=end))
