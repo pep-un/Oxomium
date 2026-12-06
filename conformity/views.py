@@ -3,6 +3,7 @@ View of the Conformity Module
 """
 
 from django.contrib import messages
+from django.core.exceptions import PermissionDenied
 from django.contrib.auth.mixins import LoginRequiredMixin
 from django.db import transaction
 from django.db.models import Count, F, Prefetch
@@ -619,6 +620,11 @@ class ControlDetailView(LoginRequiredMixin, DetailView):
     model = Control
     template_name = 'conformity/control_detail_list.html'
 
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        context['control_points'] = self.object.get_controlpoint().prefetch_related('attachment')
+        return context
+
 
 class ControlPointIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
     model = ControlPoint
@@ -707,6 +713,18 @@ class IndicatorPointUpdateView(AttachmentUploadViewMixin, LoginRequiredMixin, Sa
     model = IndicatorPoint
     form_class = IndicatorPointForm
 
+    @transaction.atomic
+    def post(self, request, *args, **kwargs):
+        point = get_object_or_404(IndicatorPoint.objects.select_for_update(), pk=kwargs['pk'])
+        if not point.can_evaluate:
+            raise PermissionDenied("This measurement is read-only.")
+        return super().post(request, *args, **kwargs)
+
+    def form_valid(self, form):
+        form.instance.control_date = timezone.now()
+        form.instance.control_user = self.request.user
+        return super().form_valid(form)
+
 
 
 class IndicatorExportView(LoginRequiredMixin, FilteredExportMixin, View):
@@ -784,6 +802,8 @@ class AttachmentUnlinkView(LoginRequiredMixin, View):
 
         owner_model, return_route = owner_config
         owner = get_object_or_404(owner_model, pk=owner_pk)
+        if owner_type == 'indicatorpoint' and not owner.can_evaluate:
+            raise PermissionDenied("This measurement is read-only.")
         attachment = get_object_or_404(
             getattr(owner, "attachment").all(),
             pk=attachment_pk,

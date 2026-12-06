@@ -87,9 +87,12 @@
                 {% endfor %}
             </td>
             <td class="text-center">
-                {% if point.status == "TOBE" %}
+                {% if point.can_evaluate %}
                     <a class="btn btn-sm btn-warning bi bi-pencil-square"
                        href="{% url 'conformity:indicatorpoint_form' point.pk %}" aria-label="Edit measurement"></a>
+                {% elif point.value != None or point.status != "SCHD" %}
+                    <a class="btn btn-sm btn-primary bi bi-eye"
+                       href="{% url 'conformity:indicatorpoint_form' point.pk %}" aria-label="View measurement"></a>
                 {% endif %}
             </td>
         </tr>

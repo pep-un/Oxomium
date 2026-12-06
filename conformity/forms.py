@@ -245,7 +245,12 @@ class IndicatorPointForm(AttachmentUploadFormMixin, ModelForm):
 
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
-        if self.instance.indicator_id is not None:
+        self.editable = self.instance.can_evaluate
+        if not self.editable:
+            self.fields.pop('attachments')
+            for field in self.fields.values():
+                field.disabled = True
+        if self.editable and self.instance.indicator_id is not None:
             lower, upper = self.instance.indicator.value_bounds
             self.fields['value'].widget.attrs.update(min=lower, max=upper, step=1)
             self.fields['value'].help_text = _(

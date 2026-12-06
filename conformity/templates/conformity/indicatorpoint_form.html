@@ -4,7 +4,11 @@
 
 {% block header %}
 {% url 'conformity:indicator_detail' indicatorpoint.indicator.pk as back_url %}
-{% include "includes/form_header.html" with back_url=back_url back_label="Back to indicator" editing=True object_name=indicatorpoint.indicator.name %}
+{% if form.editable %}
+    {% include "includes/form_header.html" with back_url=back_url back_label="Back to indicator" editing=True object_name=indicatorpoint.indicator.name %}
+{% else %}
+    {% include "includes/detail_header.html" with back_url=back_url back_label="Back to indicator" detail_title=indicatorpoint.indicator.name %}
+{% endif %}
 {% endblock %}
 
 {% block content %}
@@ -13,6 +17,11 @@
         {% csrf_token %}
         <div class="row justify-content-center">
             <div class="col-12 col-lg-8 col-xl-6">
+                <p><strong>Measurement period:</strong> {{ indicatorpoint.period_start_date|date:"d-M-Y" }} – {{ indicatorpoint.period_end_date|date:"d-M-Y" }}</p>
+                {% if not form.editable %}
+                    <p class="text-body-secondary">Read-only measurement.</p>
+                    <p>Evaluated {{ indicatorpoint.control_date|default_if_none:"–" }} by {{ indicatorpoint.control_user|default_if_none:"–" }}</p>
+                {% endif %}
                 {% bootstrap_form_errors form type='non_fields' %}
                 {% for field in form %}
                     {% if field.name != "attachments" %}
@@ -25,9 +34,11 @@
 
     <div class="row justify-content-center">
         <div class="col-12 col-lg-8 col-xl-6">
-            {% include "includes/attachment_panel.html" with attachments=indicatorpoint.attachment.all owner=indicatorpoint owner_type="indicatorpoint" editable=True attachment_field=form.attachments %}
+            {% include "includes/attachment_panel.html" with attachments=indicatorpoint.attachment.all owner=indicatorpoint owner_type="indicatorpoint" editable=form.editable attachment_field=form.attachments %}
             {% url 'conformity:indicator_detail' indicatorpoint.indicator.pk as cancel_url %}
-            {% include "includes/form_toolbar.html" with cancel_url=cancel_url form_id="object-form" %}
+            {% if form.editable %}
+                {% include "includes/form_toolbar.html" with cancel_url=cancel_url form_id="object-form" %}
+            {% endif %}
         </div>
     </div>
 {% endblock %}

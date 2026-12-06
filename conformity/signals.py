@@ -1,7 +1,7 @@
 from django.db.models.signals import m2m_changed, pre_save, post_save
 from django.dispatch import receiver
 from .models import Requirement, Control, ControlPoint, Action, Finding, Conformity, \
-    Indicator, IndicatorPoint
+    Indicator
 
 
 @receiver(post_save, sender=Control)
@@ -106,7 +106,3 @@ def indicator_post_save_bootstrap(instance: Indicator, **kwargs):
     if kwargs.get('raw'):
         return
     instance.indicator_point_init()
-
-@receiver(pre_save, sender=IndicatorPoint)
-def indicatorpoint_pre_save_ctrl(instance: IndicatorPoint, **kwargs):
-    instance.status_update()

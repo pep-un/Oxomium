@@ -1229,7 +1229,7 @@ class Indicator (models.Model):
         generate_indicatorpoints(self)
 
     def get_current_point(self):
-        today = timezone.now().date()
+        today = timezone.localdate()
         return (
             IndicatorPoint.objects
             .filter(indicator=self, period_start_date__lte=today, period_end_date__gte=today)
@@ -1264,9 +1264,23 @@ class IndicatorPoint(models.Model):
         """return the absolute URL for Forms, could probably do better"""
         return reverse('conformity:indicator_index')
 
+    @property
+    def can_evaluate(self):
+        return self.value is None and (
+            self.status == self.Status.TOBEEVALUATED
+            or (self.status == self.Status.SCHEDULED
+                and self.period_start_date <= timezone.localdate() <= self.period_end_date)
+        )
+
+    def measurement_changed(self):
+        if self._state.adding:
+            return True
+        previous = type(self).objects.filter(pk=self.pk).values_list('value', 'indicator_id').first()
+        return previous != (self.value, self.indicator_id)
+
     def validate_value_bounds(self):
-        if self.value is None:
-            # Automatically generated periods have no measurement yet.
+        if self.value is None or not self.measurement_changed():
+            # Historical measurements are not validated against newer thresholds.
             return
         try:
             self.value = self._meta.get_field('value').clean(self.value, self)
@@ -1287,11 +1301,18 @@ class IndicatorPoint(models.Model):
 
     def save(self, force_insert=False, force_update=False, using=None, update_fields=None):
         # Validate and derive status before auditlog's pre_save receiver.
-        self.validate_value_bounds()
-        self.status_update()
         if update_fields is not None:
             update_fields = set(update_fields)
-            if update_fields & {'value', 'indicator', 'indicator_id'}:
+        changed = (update_fields is None or bool(update_fields & {'value', 'indicator', 'indicator_id'})) and self.measurement_changed()
+        if changed:
+            self.validate_value_bounds()
+            if self.value is None:
+                today = timezone.localdate()
+                self.status = (self.Status.MISSED if self.period_end_date < today else
+                               self.Status.TOBEEVALUATED if self.period_start_date <= today else self.Status.SCHEDULED)
+            else:
+                self.status_update()
+            if update_fields is not None:
                 update_fields.add('status')
         return super().save(
             force_insert=force_insert, force_update=force_update,
