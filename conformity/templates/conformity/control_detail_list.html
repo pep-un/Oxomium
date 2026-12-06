@@ -7,10 +7,10 @@
     {% url 'conformity:control_index' as back_url %}
     {% url 'conformity:control_form' control.pk as edit_url %}
     {% include "includes/detail_header.html" with back_url=back_url back_label="Back to controls" detail_title=control.title %}
-    <div class="row row-cols-1 row-cols-sm-3 g-2 mx-0 mt-2">
-        <div class="col"><span class="badge text-bg-secondary w-100 text-wrap">{{ control.get_level_display }}</span></div>
-        <div class="col"><span class="badge text-bg-secondary w-100 text-wrap"><i class="bi bi-clock-history"></i> {{ control.get_frequency_display }}</span></div>
-        <div class="col"><span class="badge text-bg-secondary w-100 text-wrap"><i class="bi bi-building"></i> {{ control.organization }}</span></div>
+    <div class="d-flex flex-wrap gap-2 mt-2">
+        <span class="badge text-bg-secondary">{{ control.get_level_display }}</span>
+        <span class="badge text-bg-secondary"><i class="bi bi-clock-history"></i> {{ control.get_frequency_display }}</span>
+        <span class="badge text-bg-secondary"><i class="bi bi-building"></i> {{ control.organization }}</span>
     </div>
 </div>
 {% endblock %}

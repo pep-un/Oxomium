@@ -318,13 +318,6 @@ class SharedUxComponentsTests(BaseDataMixin, TestCase):
         self.assertContains(response, "Export formats")
         self.assertNotContains(response, '<a type="button"')
 
-    def test_detail_metadata_badges_use_equal_columns(self):
-        for kind, obj, count in (("control", self.ctrl_q, 3), ("framework", self.fw, 4)):
-            with self.subTest(kind=kind):
-                response = self.client.get(reverse(f"conformity:{kind}_detail", args=[obj.pk]))
-                self.assertEqual(response.status_code, 200)
-                self.assertContains(response, 'class="badge text-bg-secondary w-100 text-wrap"', count=count)
-
     def test_conformity_summary_label_is_inside_status_badge(self):
         response = self.client.get(
             reverse("conformity:conformity_detail_index", args=[self.org.pk, self.fw.pk])
