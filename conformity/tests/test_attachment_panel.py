@@ -450,3 +450,18 @@ class AttachmentPanelTests(TestCase):
         self.assertEqual(self.indicator_point.value, 0)
         self.assertEqual(self.indicator_point.comment, "Original")
         self.assertTrue(self.indicator_point.attachment.filter(pk=self.attachment.pk).exists())
+
+
+    def test_read_only_control_still_accepts_attachment_only_upload(self):
+        self.control_point.status = ControlPoint.Status.COMPLIANT
+        self.control_point.comment = "Original"
+        self.control_point.save()
+        url = reverse("conformity:controlpoint_form", args=[self.control_point.pk])
+        response = self.client.post(url, {
+            "attachments": [SimpleUploadedFile("late.txt", b"Late evidence", content_type="text/plain")],
+        })
+        self.assertEqual(response.status_code, 302)
+        self.control_point.refresh_from_db()
+        self.assertEqual(self.control_point.status, ControlPoint.Status.COMPLIANT)
+        self.assertEqual(self.control_point.comment, "Original")
+        self.assertEqual(self.control_point.attachment.count(), 1)

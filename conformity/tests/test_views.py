@@ -617,3 +617,29 @@ class SharedUxComponentsTests(BaseDataMixin, TestCase):
         self.assertContains(response, reverse("conformity:control_index"))
         self.assertContains(response, 'class="table-responsive"')
         self.assertContains(response, reverse("conformity:controlpoint_form", args=[self.cp.pk]))
+
+
+class ReadOnlySubmissionTests(BaseDataMixin, TestCase):
+    FRAMEWORK_NAME = "FW-ReadOnlySubmission"
+
+    def test_archived_finding_rejects_stale_submission(self):
+        self.client.force_login(self.user)
+        url = reverse("conformity:finding_form", args=[self.find_maj_arch.pk])
+        response = self.client.post(url, {"short_description": "Changed", "archived": False})
+        self.assertContains(response, "This finding is archived and cannot be updated.", status_code=403)
+        self.find_maj_arch.refresh_from_db()
+        self.assertEqual(self.find_maj_arch.short_description, "MajA")
+        self.assertTrue(self.find_maj_arch.archived)
+        self.assertNotContains(response, 'name="action" value="save"', status_code=403)
+
+    def test_evaluated_control_rejects_stale_submission(self):
+        self.client.force_login(self.user)
+        self.cp.status = ControlPoint.Status.COMPLIANT
+        self.cp.comment = "Original"
+        self.cp.save()
+        url = reverse("conformity:controlpoint_form", args=[self.cp.pk])
+        response = self.client.post(url, {"status": "NOK", "comment": "Changed"})
+        self.assertContains(response, "This control result is read-only and cannot be updated.", status_code=403)
+        self.cp.refresh_from_db()
+        self.assertEqual(self.cp.status, ControlPoint.Status.COMPLIANT)
+        self.assertEqual(self.cp.comment, "Original")

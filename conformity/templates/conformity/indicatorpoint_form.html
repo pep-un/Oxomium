@@ -18,9 +18,7 @@
         <div class="row justify-content-center">
             <div class="col-12 col-lg-8 col-xl-6">
                 <p><strong>Measurement period:</strong> {{ indicatorpoint.period_start_date|date:"d-M-Y" }} – {{ indicatorpoint.period_end_date|date:"d-M-Y" }}</p>
-                {% if measurement_conflict %}
-                    <div class="alert alert-warning" role="alert">{{ measurement_conflict }}</div>
-                {% endif %}
+                {% include "includes/readonly_conflict.html" %}
                 {% if not form.editable %}
                     <p class="text-body-secondary">Read-only measurement.</p>
                     <p>Evaluated {{ indicatorpoint.control_date|default_if_none:"–" }} by {{ indicatorpoint.control_user|default_if_none:"–" }}</p>

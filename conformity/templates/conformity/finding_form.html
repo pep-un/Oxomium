@@ -18,13 +18,16 @@
         {% csrf_token %}
         <div class="row justify-content-center">
             <div class="col-12 col-lg-8 col-xl-6">
+                {% include "includes/readonly_conflict.html" %}
                 {% bootstrap_form form %}
                 {% if object %}
                     {% url 'conformity:finding_detail' object.pk as cancel_url %}
                 {% else %}
                     {% url 'conformity:finding_index' as cancel_url %}
                 {% endif %}
-                {% include "includes/form_toolbar.html" with cancel_url=cancel_url %}
+                {% if not object.archived %}
+                    {% include "includes/form_toolbar.html" with cancel_url=cancel_url %}
+                {% endif %}
             </div>
         </div>
     </form>

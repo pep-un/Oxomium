@@ -266,6 +266,16 @@ class FindingUpdateView(LoginRequiredMixin, SaveStayMixin, UpdateView):
     model = Finding
     form_class = FindingForm
 
+    @transaction.atomic
+    def post(self, request, *args, **kwargs):
+        self.object = get_object_or_404(Finding.objects.select_for_update(), pk=kwargs['pk'])
+        if self.object.archived:
+            form = self.form_class(instance=self.object)
+            return self.render_to_response(self.get_context_data(
+                form=form, readonly_conflict="This finding is archived and cannot be updated. Your changes were not saved.",
+            ), status=403)
+        return super().post(request, *args, **kwargs)
+
 
 class FindingExportView(LoginRequiredMixin, FilteredExportMixin, View):
     resource_class = FindingResource
@@ -643,6 +653,25 @@ class ControlPointUpdateView(AttachmentUploadViewMixin, LoginRequiredMixin, Save
     model = ControlPoint
     form_class = ControlPointForm
 
+    @transaction.atomic
+    def post(self, request, *args, **kwargs):
+        self.object = get_object_or_404(ControlPoint.objects.select_for_update(), pk=kwargs['pk'])
+        if self.object.status != ControlPoint.Status.TOBEEVALUATED:
+            # The evidence panel remains editable, but stale evaluation fields must not be silently ignored.
+            if any(field in request.POST for field in ('status', 'comment', 'control_date', 'control_user')):
+                form = self.form_class(instance=self.object, user=request.user)
+                return self.render_to_response(self.get_context_data(
+                    form=form, readonly_conflict="This control result is read-only and cannot be updated. Your changes were not saved.",
+                ), status=403)
+            form = self.get_form()
+            if form.is_valid():
+                self.save_attachments(form)
+                if request.POST.get("action") == "save_stay":
+                    return redirect(self.stay_url_name, self.object.pk)
+                return redirect(self.object.get_absolute_url())
+            return self.form_invalid(form)
+        return super().post(request, *args, **kwargs)
+
     def get_form_kwargs(self):
         kwargs = super().get_form_kwargs()
         kwargs['user'] = self.request.user
@@ -725,7 +754,7 @@ class IndicatorPointUpdateView(AttachmentUploadViewMixin, LoginRequiredMixin, Sa
                 "This measurement is read-only. Your changes were not saved."
             )
             return self.render_to_response(
-                self.get_context_data(form=form, measurement_conflict=message), status=403,
+                self.get_context_data(form=form, readonly_conflict=message), status=403,
             )
         return super().post(request, *args, **kwargs)
 
