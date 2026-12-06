@@ -279,14 +279,20 @@ class ActionPriorityRenderingTests(TestCase):
         }
 
         for priority, (css_class, label) in expected.items():
-            with self.subTest(priority=priority):
-                html = render_to_string(
-                    "conformity/includes/action_priority.html",
-                    {"action": Action(priority=priority)},
-                )
-                self.assertIn("badge rounded-pill w-75", html)
-                self.assertIn(css_class, html)
-                self.assertIn(label, html)
+            for table_badge, expected_classes in (
+                (True, "badge rounded-pill w-100 text-wrap"),
+                (False, "badge rounded-pill text-nowrap"),
+            ):
+                with self.subTest(priority=priority, table_badge=table_badge):
+                    html = render_to_string(
+                        "conformity/includes/action_priority.html",
+                        {"action": Action(priority=priority), "table_badge": table_badge},
+                    )
+                    self.assertIn(expected_classes, html)
+                    self.assertIn(css_class, html)
+                    self.assertIn(label, html)
+                    if not table_badge:
+                        self.assertNotIn("w-100", html)
 
 
 class ActionPriorityListTests(TestCase):
