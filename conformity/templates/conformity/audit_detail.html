@@ -17,7 +17,7 @@
         Performed from {{ audit.start_date }} to {{ audit.end_date }}.
         Report submitted on the {{ audit.report_date }}.
     </p>
-    {% if finding.audit.get_frameworks %}
+    {% if audit.get_frameworks %}
     <p>The following frameworks were within the audit scope : </p>
     <ul>
         {% for framework in audit.get_frameworks %}
@@ -32,23 +32,26 @@
     <h2 class="h4">Conclusion</h2>
     <p> {{ audit.conclusion  | linebreaksbr }} </p>
 
-    <h2 class="h4">Finding</h2>
+    <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
+        <h2 class="h4 mb-0">Findings</h2>
+        <a href="{% url 'conformity:finding_create' %}?audit={{ audit.id }}" class="btn btn-success bi bi-plus-circle"> Register a new finding</a>
+    </div>
     <div class="row">
         <div class="col-md-4">
             <div class="card bg-dark text-white">
                 <div class="card-header position-relative"> Critical
                     <span class="badge bg-light text-black position-absolute top-50 end-0 translate-middle-y me-3"> {{ audit.get_critical_findings | length }} </span>
                 </div>
-                <ul class="list-group list-group-flush">
+                <div class="list-group list-group-flush">
                     {% for finding in audit.get_critical_findings %}
                         <a href="{% url 'conformity:finding_detail' finding.id %}" class="list-group-item list-group-item-dark">
                             {% if finding.archived %}<i class="bi bi-archive"></i> {% endif%}
                             {{ finding.short_description }}
                         </a>
                     {% empty %}
-                        <li class="list-group-item bi-check2-circle"> No critical finding !</li>
+                        <div class="list-group-item bi-check2-circle"> No critical finding !</div>
                     {% endfor %}
-                </ul>
+                </div>
             </div>
             <br />
         </div>
@@ -57,16 +60,16 @@
                 <div class="card-header position-relative"> Major
                     <span class="badge bg-light text-black position-absolute top-50 end-0 translate-middle-y me-3"> {{ audit.get_major_findings | length }} </span>
                 </div>
-                <ul class="list-group list-group-flush">
+                <div class="list-group list-group-flush">
                     {% for finding in audit.get_major_findings %}
                         <a href="{% url 'conformity:finding_detail' finding.id %}" class="list-group-item list-group-item-danger">
                             {% if finding.archived %}<i class="bi bi-archive"></i> {% endif%}
                             {{ finding.short_description }}
                         </a>
                     {% empty %}
-                        <li class="list-group-item bi-check2-circle"> No major findings !</li>
+                        <div class="list-group-item bi-check2-circle"> No major findings !</div>
                     {% endfor %}
-                </ul>
+                </div>
             </div>
             <br />
         </div>
@@ -75,16 +78,16 @@
                 <div class="card-header position-relative"> Minor
                     <span class="badge bg-light text-black position-absolute top-50 end-0 translate-middle-y me-3"> {{ audit.get_minor_findings | length }} </span>
                 </div>
-                <ul class="list-group list-group-flush">
+                <div class="list-group list-group-flush">
                     {% for finding in audit.get_minor_findings %}
                         <a href="{% url 'conformity:finding_detail' finding.id %}" class="list-group-item list-group-item-warning">
                             {% if finding.archived %}<i class="bi bi-archive"></i> {% endif%}
                             {{ finding.short_description }}
                         </a>
                     {% empty %}
-                        <li class="list-group-item bi-check2-circle"> No minor findings ! </li>
+                        <div class="list-group-item bi-check2-circle"> No minor findings ! </div>
                     {% endfor %}
-                </ul>
+                </div>
             </div>
             <br />
         </div>
@@ -93,16 +96,16 @@
                 <div class="card-header position-relative"> Opportunity for improvement
                     <span class="badge bg-light text-black position-absolute top-50 end-0 translate-middle-y me-3"> {{ audit.get_observation_findings | length }} </span>
                 </div>
-                <ul class="list-group list-group-flush">
+                <div class="list-group list-group-flush">
                     {% for finding in audit.get_observation_findings %}
                         <a href="{% url 'conformity:finding_detail' finding.id %}" class="list-group-item list-group-item-info">
                             {% if finding.archived %}<i class="bi bi-archive"></i> {% endif%}
                             {{ finding.short_description }}
                         </a>
                     {% empty %}
-                        <li class="list-group-item"> No observations.</li>
+                        <div class="list-group-item"> No observations.</div>
                     {% endfor %}
-                </ul>
+                </div>
             </div>
             <br />
         </div>
@@ -111,16 +114,16 @@
                 <div class="card-header position-relative"> Comment
                     <span class="badge text-bg-secondary position-absolute top-50 end-0 translate-middle-y me-3"> {{ audit.get_other_findings | length }} </span>
                 </div>
-                <ul class="list-group list-group-flush">
+                <div class="list-group list-group-flush">
                     {% for finding in audit.get_other_findings %}
                         <a href="{% url 'conformity:finding_detail' finding.id %}" class="list-group-item list-group-item-light">
                             {% if finding.archived %}<i class="bi bi-archive"></i> {% endif%}
                             {{ finding.short_description }}
                         </a>
                     {% empty %}
-                        <li class="list-group-item"> No other remark.</li>
+                        <div class="list-group-item"> No other remark.</div>
                     {% endfor %}
-                </ul>
+                </div>
             </div>
             <br />
         </div>
@@ -129,16 +132,16 @@
                 <div class="card-header position-relative"> Positive comment
                     <span class="badge bg-light text-black position-absolute top-50 end-0 translate-middle-y me-3"> {{ audit.get_positive_findings | length }} </span>
                 </div>
-                <ul class="list-group list-group-flush">
+                <div class="list-group list-group-flush">
                     {% for finding in audit.get_positive_findings %}
                         <a href="{% url 'conformity:finding_detail' finding.id %}" class="list-group-item list-group-item-success">
                             {% if finding.archived %}<i class="bi bi-archive"></i> {% endif%}
                             {{ finding.short_description }}
                         </a>
                     {% empty %}
-                        <li class="list-group-item"> No positive finding.</li>
+                        <div class="list-group-item"> No positive finding.</div>
                     {% endfor %}
-                </ul>
+                </div>
             </div>
             <br />
         </div>
@@ -148,10 +151,5 @@
 
     {% include "includes/attachment_panel.html" with attachments=audit.attachment.all %}
 
-    <br />
-
-    <a href="{% url 'conformity:finding_create' %}?audit={{ audit.id }}" class="btn btn-success bi bi-plus-circle"> Register a new finding</a>
-
-    <br />
 
 {% endblock %}

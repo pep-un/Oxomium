@@ -5,6 +5,17 @@ from conformity.models import Action, Conformity, ControlPoint, IndicatorPoint
 
 
 class StatusSemanticsTests(SimpleTestCase):
+    def test_point_status_pills_use_contextual_width(self):
+        for status in IndicatorPoint.Status.values:
+            for table_badge in (True, False):
+                with self.subTest(status=status, table_badge=table_badge):
+                    html = render_to_string(
+                        "conformity/includes/point_status.html",
+                        {"point": IndicatorPoint(status=status), "table_badge": table_badge},
+                    )
+                    self.assertIn("badge rounded-pill text-bg-light", html)
+                    self.assertEqual("w-100" in html, table_badge)
+
     def test_canceled_and_missed_use_red_outline(self):
         for template, context, label in (
             ("action_status", {"action": Action(status=Action.Status.CANCELED)}, "Canceled"),

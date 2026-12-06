@@ -136,6 +136,9 @@ class HomeView(LoginRequiredMixin, TemplateView):
                 responsible=user
             ).order_by('status', 'pk'),
             'cp_list': ControlPoint.objects.filter(status='TOBE').order_by('period_end_date', 'pk'),
+            'ip_list': IndicatorPoint.objects.filter(
+                status=IndicatorPoint.Status.TOBEEVALUATED, indicator__isnull=False,
+            ).select_related('indicator').order_by('period_end_date', 'pk'),
         }
         for name, queryset in lists.items():
             context[name] = queryset[:limit]
@@ -678,6 +681,17 @@ class IndicatorIndexView(LoginRequiredMixin, FilterView):
     model = Indicator
     filterset_class = IndicatorFilter
     template_name = 'conformity/indicator_list.html'
+
+    def get_queryset(self):
+        queryset = super().get_queryset()
+        status = self.request.GET.get('measurement_status')
+        if status in IndicatorPoint.Status.values:
+            queryset = queryset.prefetch_related(Prefetch(
+                'indicatorpoint_set',
+                queryset=IndicatorPoint.objects.filter(status=status).order_by('period_end_date', 'pk'),
+                to_attr='filtered_measurements',
+            ))
+        return queryset
 
 
 class IndicatorUpdateView(LoginRequiredMixin, SaveStayMixin, UpdateView):

@@ -21,13 +21,13 @@
         <a class="btn btn-sm btn-outline-secondary" href="{% url 'conformity:audit_detail' finding.audit.id %}"> See audit </a>
     </p>
 
-    <h2>Description</h2>
+    <h2 class="h4">Description</h2>
     <p> {{ finding.description | default:"No detail provided" | linebreaksbr }} </p>
 
-    <h2>Observation</h2>
+    <h2 class="h4">Observation</h2>
     <p> {{ finding.observation | default:"No detail provided" | linebreaksbr }} </p>
 
-    <h2>Scoring</h2>
+    <h2 class="h4">Scoring</h2>
     <p>
         CVSS Score: {{finding.cvss}}
         <br />
@@ -41,30 +41,32 @@
         {%endif%}
     </p>
 
-    <h2>Recommendation</h2>
+    <h2 class="h4">Recommendation</h2>
     <p> {{ finding.recommendation | linebreaksbr }} </p>
 
-    <h2  class="pt-1">Associated action</h2>
-    <div class="col-12 col-lg-8 col-xl-6 list-group mb-3">
-        {% for action in finding.get_action %}
-            <a class="list-group-item list-group-item-action d-flex justify-content-between align-items-start" href="{% url 'conformity:action_form' action.id %}">
-                <span>{{ action }}</span>
-                <span class="badge rounded-pill text-bg-light text-dark border text-center text-wrap ms-2">
-                    {% include 'conformity/includes/action_status.html' with action=action %}
-                </span>
-            </a>
-        {% empty %}
-            <p class="list-group-item list-group-item-warning text-center my-0">No action associated</p>
-        {% endfor %}
-        {% if not finding.archived %}
-            <a class="list-group-item list-group-item-action list-group-item-success text-center text-success"  href="{% url 'conformity:action_create' %}?finding={{ finding.id }}">
-                <i class="bi bi-plus-circle"></i> Register a corrective action
-            </a>
-        {% endif %}
-    </div>
+    <section class="col-12 col-lg-8 col-xl-6 mb-3" aria-labelledby="associated-actions-title">
+        <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
+            <h2 class="h4 mb-0" id="associated-actions-title">Associated actions</h2>
+            {% if not finding.archived %}
+                <a href="{% url 'conformity:action_create' %}?finding={{ finding.id }}" class="btn btn-success bi bi-plus-circle"> Register a corrective action</a>
+            {% endif %}
+        </div>
+        <div class="list-group">
+            {% for action in finding.get_action %}
+                <a class="list-group-item list-group-item-action d-flex justify-content-between align-items-start" href="{% url 'conformity:action_form' action.id %}">
+                    <span>{{ action }}</span>
+                    <span class="ms-2">
+                        {% include 'conformity/includes/action_status.html' with action=action %}
+                    </span>
+                </a>
+            {% empty %}
+                <p class="list-group-item list-group-item-warning text-center my-0">No action associated</p>
+            {% endfor %}
+        </div>
+    </section>
 
     {% if finding.reference %}
-        <h2>External Reference</h2>
+        <h2 class="h4">External Reference</h2>
         <p> {{ finding.reference }} </p>
     {% endif %}
 

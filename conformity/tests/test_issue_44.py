@@ -84,6 +84,18 @@ class RichTableConfigurationTests(TestCase):
 
 
 class ActionStatusComponentTests(TestCase):
+    def test_action_status_width_matches_table_context(self):
+        for status in Action.Status.values:
+            for table_badge in (True, False):
+                with self.subTest(status=status, table_badge=table_badge):
+                    html = render_to_string(
+                        "conformity/includes/action_status.html",
+                        {"action": Action(status=status), "table_badge": table_badge},
+                    )
+                    self.assertIn("action-status-badge", html)
+                    self.assertEqual("w-100" in html, table_badge)
+
+
     def test_planning_uses_primary_filled_hexagon(self):
         action = Action(status=Action.Status.PLANNING)
 
@@ -94,6 +106,7 @@ class ActionStatusComponentTests(TestCase):
 
         self.assertIn("bi-hexagon-fill text-primary", html)
         self.assertIn("Planning", html)
+        self.assertIn("action-status-badge", html)
 
     def test_frozen_uses_info_outline_hexagon(self):
         action = Action(status=Action.Status.FROZEN)
@@ -147,7 +160,7 @@ class FindingActionStatusTests(TestCase):
     def setUp(self):
         self.client.force_login(self.user)
 
-    def test_finding_detail_wraps_shared_action_status_in_neutral_pill(self):
+    def test_finding_detail_uses_shared_action_status_pill(self):
         response = self.client.get(
             reverse("conformity:finding_detail", args=[self.finding.pk]),
         )
@@ -155,7 +168,7 @@ class FindingActionStatusTests(TestCase):
         self.assertEqual(response.status_code, 200)
         self.assertContains(
             response,
-            'badge rounded-pill text-bg-light text-dark border text-center text-wrap ms-2',
+            'badge rounded-pill text-bg-light text-dark border text-center text-wrap action-status-badge',
         )
         self.assertContains(response, "bi-hexagon-fill text-primary")
         self.assertContains(response, "Planning")

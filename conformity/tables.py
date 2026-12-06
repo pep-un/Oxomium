@@ -82,9 +82,10 @@ class ActionTable(BaseRichTable):
     )
     status = tables.TemplateColumn(
         template_code="""
-            {% include 'conformity/includes/action_status.html' with action=record %}
+            {% include 'conformity/includes/action_status.html' with action=record table_badge=True %}
         """,
         order_by=("status",),
+        attrs=CENTER,
     )
     update_date = tables.DateColumn(verbose_name="Last update", format="d-M-Y")
     associations = tables.TemplateColumn(
@@ -328,16 +329,16 @@ class ControlTable(BaseRichTable):
             {% with point=record.current_controlpoints.0 %}
                 {% if point %}
                     {% if point.is_final_status %}
-                        {% include 'conformity/includes/controlpoint_status.html' with controlpoint=point %}
+                        {% include 'conformity/includes/controlpoint_status.html' with controlpoint=point table_badge=True %}
                     {% else %}
                         <a href="{% url 'conformity:controlpoint_form' point.pk %}"
-                           class="btn btn-sm btn-outline-primary w-75 mx-auto bi bi-pencil-square">
+                           class="btn btn-sm btn-warning w-75 mx-auto bi bi-pencil-square">
                             Evaluate
                         </a>
                     {% endif %}
                 {% else %}
                     <a href="{% url 'conformity:control_form' record.pk %}"
-                       class="btn btn-sm btn-outline-secondary w-75 mx-auto bi bi-arrow-repeat">
+                       class="btn btn-sm btn-warning w-75 mx-auto bi bi-pencil-square">
                         Update control
                     </a>
                 {% endif %}
@@ -389,9 +390,10 @@ class ControlPointTable(BaseRichTable):
     control_user = tables.Column(verbose_name="Owner", default="")
     status = tables.TemplateColumn(
         template_code="""
-            {% include 'conformity/includes/controlpoint_status.html' with controlpoint=record %}
+            {% include 'conformity/includes/controlpoint_status.html' with controlpoint=record table_badge=True %}
         """,
         order_by=("status",),
+        attrs=CENTER,
     )
 
     class Meta(BaseRichTable.Meta):

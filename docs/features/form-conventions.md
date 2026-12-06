@@ -32,5 +32,18 @@ Check at 375, 768 and 1024 pixels and at normal desktop width. Verify that only 
 
 - Detail headers contain the back link, object title, optional compact classification pill (CVSS or Action priority) beside, not inside, the title heading, and primary Edit action only.
 - Place metadata and summary badges below the header divider in the page body. Use plain Bootstrap badges, compact equal-width groups, gap-2 spacing and wrapping text. Keep summary colors and labels. Do not stretch badge groups to fill the page.
-- Reserve rounded pills for emphasized table classifications and inline title classifications. Table classification widths are consistent within each column, not across unrelated columns.
+- Reserve rounded pills for emphasized table classifications, inline title classifications and Action workflow status (neutral bordered pill with colored hexagon). Table classification widths are consistent within each column, not across unrelated columns.
 - Use small outline-secondary buttons for associated object navigation, including attachment references. Keep primary actions, Requirement navigation and disabled Requirement codes, and existing hexagon status conventions unchanged.
+
+## Contextual actions and row navigation
+
+- Keep the existing back chevron; do not add breadcrumbs or duplicate Return buttons.
+- Keep the main object Edit action in the detail header. Place related-object creation next to its section heading, using a green plus-circle button. Keep Export beside the summary in the body.
+- In tables, use the primary object name as the detail link when available; do not add a redundant blue eye button. When row-level viewing is needed and the name does not already provide it, use a small blue eye button (btn-primary, bi-eye). Use a small yellow pencil-square button (btn-warning) for row editing. Place these in one final Actions column, never separate View and Edit columns.
+- Preserve the existing indicator card eye/pencil button group: its title is not a navigation link. Preserve existing point workflow restrictions and archived Finding restrictions. Do not invent a read-only IndicatorPoint route or expose new historical editing actions.
+- Keep icon-only controls accessible with a descriptive label. Navigation uses styled anchors, not nested buttons. Retain the existing Requirement hierarchy controls.
+- Use h2 with h4 visual styling for detail sections; retain the semantic hierarchy of Requirement headings. Keep metadata badges in the body, not in the page header.
+
+- A section heading, its contextual actions and its content share the same responsive container width; align creation buttons with the right edge of that section, not necessarily the page.
+
+- Home separates assigned work and pending evaluations from generic Quick links. Use a responsive two-column work grid at xl and a three-column quick-link grid at lg, stacked below those breakpoints. Keep previews and totals, and use a common compact 10rem width for all seven card counter buttons and for status pills where space permits.

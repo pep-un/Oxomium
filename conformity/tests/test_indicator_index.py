@@ -63,10 +63,13 @@ class IndicatorIndexTests(TestCase):
             reverse('conformity:indicator_detail', args=[self.indicator.pk])
         )
         self.assertEqual(response.status_code, 200)
+        self.assertContains(response, '<th class="text-center">Actions</th>', count=1)
+        self.assertContains(response, 'detail-metadata')
         for point in (previous, current):
             with self.subTest(point=point.pk):
                 url = reverse('conformity:indicatorpoint_form', args=[point.pk])
                 self.assertContains(response, f'href="{url}"', count=1)
+                self.assertContains(response, f'class="btn btn-sm btn-warning bi bi-pencil-square"\n                       href="{url}" aria-label="Edit measurement"')
                 edit_response = self.client.get(url)
                 self.assertEqual(edit_response.status_code, 200)
                 self.assertEqual(edit_response.context['form'].instance.pk, point.pk)
@@ -93,3 +96,21 @@ class IndicatorIndexTests(TestCase):
         self.assertContains(response, 'class="card h-100"')
         self.assertContains(response, reverse('conformity:indicator_detail', args=[self.indicator.pk]))
         self.assertContains(response, reverse('conformity:indicator_form', args=[self.indicator.pk]))
+
+    def test_status_pill_is_outside_measurement_heading(self):
+        IndicatorPoint.objects.filter(indicator=self.indicator).delete()
+        today = timezone.localdate()
+        point = IndicatorPoint.objects.create(
+            indicator=self.indicator, period_start_date=today, period_end_date=today,
+            status=IndicatorPoint.Status.TOBEEVALUATED,
+        )
+        for value in (None, 90):
+            with self.subTest(value=value):
+                point.value = value
+                point.save()
+                response = self.client.get(reverse('conformity:indicator_index'))
+                self.assertEqual(response.status_code, 200)
+                self.assertRegex(
+                    response.content.decode(),
+                    r'</h5>\s*<p class="mb-0"><span class="indicator-status-width"><span class="badge rounded-pill text-bg-light text-dark border text-center text-wrap point-status-badge w-100">',
+                )

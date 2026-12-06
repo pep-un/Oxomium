@@ -19,9 +19,9 @@
         <span class="badge text-bg-secondary text-wrap"><i class="bi bi-building"></i> {{ control.organization }}</span>
     </div>
 
-<p><strong>Titre : </strong> {{ control.title }} </p>
-<p><strong>Description : </strong> {{ control.description }} </p>
-<p><strong>Control history : </strong> </p>
+<h2 class="h4">Description</h2>
+<p>{{ control.description|linebreaksbr }}</p>
+<h2 class="h4">Control history</h2>
 
 <div class="table-responsive">
 <table class="table table-striped align-middle">
@@ -32,7 +32,7 @@
             <th class="">End Date</th>
             <th class="">Owner</th>
             <th class="">Status</th>
-            <th class="text-center">Edit</th>
+            <th class="text-center">Actions</th>
         </tr>
     </thead>
     <tbody>
@@ -48,16 +48,12 @@
                 {{ cp.control_user| default_if_none:"" }}
             </td>
             <td class="text-nowrap">
-                {% include 'conformity/includes/controlpoint_status.html' with controlpoint=cp %}
+                {% include 'conformity/includes/controlpoint_status.html' with controlpoint=cp table_badge=True %}
             </td>
             <td class="text-center">
-                <a href="{% url 'conformity:controlpoint_form' cp.id %}" aria-label="{% if cp.status == 'TOBE' %}Edit{% else %}View{% endif %} control point">
-                    {% if cp.status == "TOBE" %}
-                    <i class="bi bi-pencil-square"></i>
-                    {% else %}
-                    <i class="bi bi-eye"></i>
-                    {% endif %}
-                </a>
+                <a href="{% url 'conformity:controlpoint_form' cp.id %}"
+                   class="btn btn-sm {% if cp.status == 'TOBE' %}btn-warning bi bi-pencil-square{% else %}btn-primary bi bi-eye{% endif %}"
+                   aria-label="{% if cp.status == 'TOBE' %}Edit{% else %}View{% endif %} control point"></a>
             </td>
         </tr>
     {% empty %}

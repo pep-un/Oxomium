@@ -1,11 +1,11 @@
-from datetime import date
+from datetime import date, timedelta
 
 from constance.test import override_config
 from django.contrib.auth import get_user_model
 from django.test import TestCase
 from django.urls import reverse
 
-from conformity.models import Action, Audit, Conformity, Control, ControlPoint, Framework, Organization, Requirement
+from conformity.models import Action, Audit, Conformity, Control, ControlPoint, Framework, Indicator, IndicatorPoint, Organization, Requirement
 
 
 class HomeItemsLimitTests(TestCase):
@@ -28,10 +28,17 @@ class HomeItemsLimitTests(TestCase):
                 status=ControlPoint.Status.TOBEEVALUATED,
             )
 
+            indicator = Indicator.objects.create(name=f"Indicator {index}", responsible=user)
+            IndicatorPoint.objects.filter(indicator=indicator).delete()
+            IndicatorPoint.objects.create(
+                indicator=indicator, period_start_date=date.today(), period_end_date=date.today(),
+                status=IndicatorPoint.Status.TOBEEVALUATED,
+            )
+
         response = self.client.get(reverse("conformity:home"))
         self.assertEqual(response.status_code, 200)
         for key in ("organization_list", "framework_list", "conformity_list", "audit_list",
-                    "action_list", "my_action", "my_conformity", "cp_list"):
+                    "action_list", "my_action", "my_conformity", "cp_list", "ip_list"):
             with self.subTest(key=key):
                 self.assertEqual(len(response.context[key]), 1)
 
@@ -42,10 +49,24 @@ class HomeItemsLimitTests(TestCase):
             ("my_action", "actions"),
             ("my_conformity", "conformities"),
             ("cp_list", "controls"),
+            ("ip_list", "measurements"),
         ):
             with self.subTest(key=key):
                 self.assertEqual(response.context[f"{key}_total"], 2)
                 self.assertContains(response, f">{2} {label}</a>")
+        self.assertContains(response, 'class="home-status-width"', count=4)
+        self.assertContains(response, "home-count-button", count=7)
+        html = response.content.decode()
+        self.assertLess(html.index('id="home-work-title"'), html.index('id="home-links-title"'))
+        work = html.split('aria-labelledby="home-work-title">', 1)[1].split("</section>", 1)[0]
+        links = html.split('aria-labelledby="home-links-title">', 1)[1].split("</section>", 1)[0]
+        self.assertEqual(work.count("home-count-button"), 4)
+        for title in ("My active actions", "My conformities", "Controls to evaluate", "Indicators to evaluate"):
+            self.assertIn(f"{title}</h3>", work)
+        conformity_url = reverse("conformity:conformity_index")
+        self.assertContains(response, f'href="{conformity_url}">2 conformities</a>')
+        self.assertEqual(links.count("home-count-button"), 3)
+        self.assertContains(response, 'class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-2" href="' + reverse("conformity:conformity_form", args=[response.context["my_conformity"][0].pk]) + '"')
 
     @override_config(HOME_ITEMS_LIMIT=3)
     def test_frameworks_are_ordered_by_assigned_organizations(self):
@@ -65,3 +86,33 @@ class HomeItemsLimitTests(TestCase):
         self.assertEqual(response.status_code, 200)
         self.assertEqual(list(response.context["framework_list"]), [first, second, third])
         self.assertEqual(response.context["framework_list_total"], 4)
+
+    def test_pending_indicator_measurements_and_home_pills(self):
+        user = get_user_model().objects.create_user(username="pending-indicators")
+        self.client.force_login(user)
+        indicator = Indicator.objects.create(name="Pending indicator", responsible=user)
+        other = Indicator.objects.create(name="Scheduled indicator", responsible=user)
+        IndicatorPoint.objects.filter(indicator__in=[indicator, other]).delete()
+        pending = IndicatorPoint.objects.create(
+            indicator=indicator, period_start_date=date.today() - timedelta(days=2),
+            period_end_date=date.today() - timedelta(days=1),
+            status=IndicatorPoint.Status.TOBEEVALUATED,
+        )
+        current = IndicatorPoint.objects.create(
+            indicator=indicator, period_start_date=date.today(), period_end_date=date.today(),
+            value=90,
+        )
+        IndicatorPoint.objects.create(
+            indicator=other, period_start_date=date.today(), period_end_date=date.today(),
+            status=IndicatorPoint.Status.SCHEDULED,
+        )
+        response = self.client.get(reverse("conformity:home"))
+        self.assertEqual(list(response.context["ip_list"]), [pending])
+        self.assertEqual(response.context["ip_list_total"], 1)
+        self.assertContains(response, reverse("conformity:indicatorpoint_form", args=[pending.pk]))
+        self.assertContains(response, 'class="home-status-width"')
+        response = self.client.get(reverse("conformity:indicator_index"), {"measurement_status": "TOBE"})
+        self.assertEqual(list(response.context["indicator_list"]), [indicator])
+        self.assertContains(response, reverse("conformity:indicatorpoint_form", args=[pending.pk]))
+        self.assertNotContains(response, reverse("conformity:indicatorpoint_form", args=[current.pk]))
+        self.assertContains(response, "To evaluate")
