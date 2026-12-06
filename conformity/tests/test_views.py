@@ -310,6 +310,69 @@ class SharedUxComponentsTests(BaseDataMixin, TestCase):
         self.assertEqual(response.status_code, 200)
         self.assertNotContains(response, "detail-edit-link")
 
+    def test_detail_navigation_uses_links_and_export_uses_button(self):
+        response = self.client.get(reverse("conformity:audit_detail", args=[self.audit.pk]))
+        self.assertContains(response, f'href="{reverse("conformity:finding_create")}?audit={self.audit.pk}" class="btn btn-success bi bi-plus-circle"')
+        response = self.client.get(reverse("conformity:conformity_detail_index", args=[self.org.pk, self.fw.pk]))
+        self.assertContains(response, '<button type="button" class="btn btn-secondary dropdown-toggle dropdown-toggle-split"')
+        self.assertContains(response, "Export formats")
+        self.assertNotContains(response, '<a type="button"')
+
+    def test_detail_metadata_is_in_body_and_classification_is_beside_title(self):
+        for kind, obj in (("control", self.ctrl_q), ("framework", self.fw), ("organization", self.org)):
+            with self.subTest(kind=kind):
+                response = self.client.get(reverse(f"conformity:{kind}_detail", args=[obj.pk]))
+                self.assertEqual(response.status_code, 200)
+                self.assertContains(response, "detail-metadata")
+                html = response.content.decode()
+                self.assertGreater(html.index("detail-metadata"), html.index("border-bottom", html.index("<main")))
+        response = self.client.get(reverse("conformity:finding_detail", args=[self.find_obs.pk]))
+        self.assertRegex(response.content.decode(), r'(?s)</h1>\s*<span class="title-classification flex-shrink-0">\s*<span class="badge rounded-pill cvss-badge')
+        response = self.client.get(reverse("conformity:action_form", args=[self.act1.pk]))
+        self.assertEqual(response.status_code, 200)
+        self.assertRegex(response.content.decode(), r'(?s)</h1>\s*<span class="title-classification flex-shrink-0">\s*<span class="badge rounded-pill text-nowrap')
+        response = self.client.get(reverse("conformity:action_create"))
+        self.assertNotContains(response, "title-classification flex-shrink-0")
+
+    def test_conformity_summary_label_is_inside_status_badge(self):
+        response = self.client.get(
+            reverse("conformity:conformity_detail_index", args=[self.org.pk, self.fw.pk])
+        )
+        self.assertEqual(response.status_code, 200)
+        self.assertRegex(
+            response.content.decode(),
+            r'<span class="badge text-bg-[^"]+">Conformity: [^<]+</span>',
+        )
+        self.assertContains(response, "Conformity:", count=1)
+        self.assertContains(response, 'class="d-inline-grid gap-2 mw-100"')
+        self.assertContains(response, 'grid-template-columns: repeat(3, minmax(0, 1fr));')
+        self.assertContains(response, 'w-100 text-wrap"', count=3)
+
+    def test_detail_tables_and_associated_actions_are_responsive(self):
+        indicator = Indicator.objects.create(name="Responsive indicator", responsible=self.user)
+        for url in (
+            reverse("conformity:conformity_detail_index", args=[self.org.pk, self.fw.pk]),
+            reverse("conformity:indicator_detail", args=[indicator.pk]),
+        ):
+            with self.subTest(url=url):
+                response = self.client.get(url)
+                self.assertEqual(response.status_code, 200)
+                self.assertContains(response, 'class="table-responsive"')
+        response = self.client.get(reverse("conformity:finding_detail", args=[self.find_obs.pk]))
+        self.assertContains(response, 'class="col-12 col-lg-8 col-xl-6 list-group mb-3"')
+
+    def test_pagination_current_page_is_not_a_link(self):
+        from django.core.paginator import Paginator
+        from django.template.loader import render_to_string
+
+        for count in (3, 10):
+            with self.subTest(count=count):
+                page = Paginator(range(count), 1).page(2)
+                html = render_to_string("includes/pagination.html", {"page_obj": page})
+                self.assertIn('aria-current="page"', html)
+                self.assertIn('<span class="page-link">2</span>', html)
+                self.assertNotIn('href="#"', html)
+
     def test_create_form_headers(self):
         for kind in ("action", "audit", "control", "finding", "indicator", "organization"):
             with self.subTest(kind=kind):

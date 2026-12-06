@@ -5,8 +5,7 @@
 <div class="w-100">
     {% url 'conformity:finding_index' as back_url %}
     {% if not finding.archived %}{% url 'conformity:finding_form' finding.pk as edit_url %}{% endif %}
-    {% include "includes/detail_header.html" with back_url=back_url back_label="Back to findings" detail_title=finding.short_description %}
-    <div class="mt-2">{% include 'conformity/includes/finding_cvss_badge.html' with finding=finding %}</div>
+    {% include "includes/detail_header.html" with back_url=back_url back_label="Back to findings" detail_title=finding.short_description title_badge_template="conformity/includes/finding_cvss_badge.html" %}
 </div>
 {% endblock %}
 
@@ -19,7 +18,7 @@
     {% endif %}
     <p class="alert alert-info">
         <i class="bi bi-ui-checks-grid"></i> Audit of {{ audit.organization }} realised by {{ audit.auditor }} ({{ audit.get_type }}).
-        <a class="text-info" href="{% url 'conformity:audit_detail' finding.audit.id %}"> See audit </a>
+        <a class="btn btn-sm btn-outline-secondary" href="{% url 'conformity:audit_detail' finding.audit.id %}"> See audit </a>
     </p>
 
     <h2>Description</h2>
@@ -46,11 +45,11 @@
     <p> {{ finding.recommendation | linebreaksbr }} </p>
 
     <h2  class="pt-1">Associated action</h2>
-    <div class="col-4 list-group mb-3">
+    <div class="col-12 col-lg-8 col-xl-6 list-group mb-3">
         {% for action in finding.get_action %}
             <a class="list-group-item list-group-item-action d-flex justify-content-between align-items-start" href="{% url 'conformity:action_form' action.id %}">
                 <span>{{ action }}</span>
-                <span class="badge rounded-pill text-bg-light text-dark border col-5 text-center">
+                <span class="badge rounded-pill text-bg-light text-dark border text-center text-wrap ms-2">
                     {% include 'conformity/includes/action_status.html' with action=action %}
                 </span>
             </a>

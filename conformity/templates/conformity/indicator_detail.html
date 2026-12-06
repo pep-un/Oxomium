@@ -12,8 +12,8 @@
 {% block content %}
 
 <h2>Indicator description</h2>
-<div class="row">
-    <div class="col-9">
+<div class="row g-3">
+    <div class="col-12 col-lg-8 col-xl-9">
         <ul>
             <li><b>Organization:</b> {{ indicator.organization }}</li>
             <li><b>Responsible:</b> {{ indicator.responsible }}</li>
@@ -25,7 +25,7 @@
         </ul>
     </div>
 
-    <div class="col-3">
+    <div class="col-12 col-lg-4 col-xl-3">
         <div class="card">
             <div class="card-header h5">
                 Thresholds
@@ -51,14 +51,15 @@
 </div>
 
 <h2 class="mt-3">Indicator values</h2>
-<table class="table table-striped">
+<div class="table-responsive">
+<table class="table table-striped align-middle">
     <caption class="d-none">List of the indicator point</caption>
     <thead>
         <tr>
-            <th class="col-2 text-center">Period start</th>
-            <th class="col-2 text-center">Period end</th>
-            <th class="col-1 text-center">Value</th>
-            <th class="col-1 text-center">Status</th>
+            <th class="text-center text-nowrap">Period start</th>
+            <th class="text-center text-nowrap">Period end</th>
+            <th class="text-center text-nowrap">Value</th>
+            <th class="text-center text-nowrap">Status</th>
             <th>Comment</th>
         </tr>
     </thead>
@@ -78,11 +79,10 @@
             <td>{{ point.comment}}</td>
         </tr>
         {% empty %}
-            <div class="alert alert-info" role="alert">
-                No indicator point associated to this indicator.
-            </div>
+            <tr><td colspan="5" class="text-center">No indicator point associated to this indicator.</td></tr>
         {% endfor %}
     </tbody>
 </table>
+</div>
 
 {% endblock %}

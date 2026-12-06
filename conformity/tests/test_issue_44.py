@@ -155,7 +155,7 @@ class FindingActionStatusTests(TestCase):
         self.assertEqual(response.status_code, 200)
         self.assertContains(
             response,
-            'badge rounded-pill text-bg-light text-dark border col-5 text-center',
+            'badge rounded-pill text-bg-light text-dark border text-center text-wrap ms-2',
         )
         self.assertContains(response, "bi-hexagon-fill text-primary")
         self.assertContains(response, "Planning")

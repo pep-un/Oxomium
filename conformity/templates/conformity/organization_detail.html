@@ -6,23 +6,21 @@
     {% url 'conformity:organization_index' as back_url %}
     {% url 'conformity:organization_form' organization.pk as edit_url %}
     {% include "includes/detail_header.html" with back_url=back_url back_label="Back to organizations" detail_title=organization.name %}
-    <span class="badge text-bg-secondary mt-2"> {{ organization.administrative_id | default:'ø' }}</span>
 </div>
 {% endblock %}
 
 {% block content %}
 
+    <div class="mb-3 detail-metadata"><span class="badge text-bg-secondary">ID: {{ organization.administrative_id | default:'ø' }}</span></div>
+
     <p> {{ organization.description  | linebreaksbr }}</p>
 
     <h2 class="h4">Applicable policy : </h2>
-    {% for item in organization.get_frameworks %}
-        <a href="{% url 'conformity:conformity_detail_index' organization.id item.id %}">
-           <div class="btn btn-primary my-1 mx-5 w-25" style="width:15em;">
-            {{ item }}
-           </div>
-        </a>
-        <br />
-    {% endfor %}
+    <div class="d-flex flex-wrap gap-2 mb-3">
+        {% for item in organization.get_frameworks %}
+            <a href="{% url 'conformity:conformity_detail_index' organization.id item.id %}" class="btn btn-sm btn-outline-secondary">{{ item }}</a>
+        {% endfor %}
+    </div>
 
     <br />
 

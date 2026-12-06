@@ -146,7 +146,7 @@
 /* Keep CVSS severity pills visually stable in tables and grouped views. */
 .cvss-badge {
     display: inline-block;
-    width: 10rem;
+    min-width: 10rem;
     text-align: center;
 }
 
@@ -174,6 +174,24 @@
         width: calc(100vw - 2rem);
         min-width: 0;
     }
+}
+
+.title-classification {
+    display: inline-flex;
+    align-items: center;
+}
+
+.title-classification .badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 12rem;
+    min-width: 0;
+    font-size: 1rem;
+    line-height: 1;
+    padding: .45em .75em;
+    text-align: center;
+    white-space: nowrap;
 }
 
 .header-back-link {

@@ -75,7 +75,7 @@ class ActionTable(BaseRichTable):
     owner = tables.Column(default="", attrs={"td": {"class": "text-nowrap"}})
     priority = tables.TemplateColumn(
         template_code="""
-            {% include 'conformity/includes/action_priority.html' with action=record %}
+            {% include 'conformity/includes/action_priority.html' with action=record table_badge=True %}
         """,
         order_by=("priority",),
         attrs=CENTER,
@@ -168,7 +168,7 @@ class FindingTable(BaseRichTable):
     cvss = tables.TemplateColumn(
         verbose_name="CVSS",
         template_code="""
-            {% include 'conformity/includes/finding_cvss_badge.html' with finding=record %}
+            {% include 'conformity/includes/finding_cvss_badge.html' with finding=record table_badge=True %}
         """,
         order_by=("cvss",),
         attrs=CENTER,
@@ -451,40 +451,30 @@ class AttachmentTable(BaseRichTable):
         template_code="""
             <div class="d-flex flex-wrap gap-1 justify-content-center">
                 {% for org in record.organizations.all %}
-                    <a href="{% url 'conformity:organization_detail' org.id %}">
-                        <span class="badge text-bg-secondary px-3">
+                    <a href="{% url 'conformity:organization_detail' org.id %}" class="btn btn-sm btn-outline-secondary text-wrap">
                             <i class="bi bi-building pe-2"></i>{{ org }}
-                        </span>
-                    </a>
+                        </a>
                 {% endfor %}
                 {% for framework in record.frameworks.all %}
-                    <a href="{% url 'conformity:framework_detail' framework.id %}#attachments">
-                        <span class="badge text-bg-secondary px-3">
+                    <a href="{% url 'conformity:framework_detail' framework.id %}#attachments" class="btn btn-sm btn-outline-secondary text-wrap">
                             <i class="bi bi-card-checklist pe-2"></i>{{ framework }}
-                        </span>
-                    </a>
+                        </a>
                 {% endfor %}
                 {% for cp in record.ControlPoint.all %}
-                    <a href="{% url 'conformity:controlpoint_form' cp.id %}">
-                        <span class="badge text-bg-secondary px-3">
+                    <a href="{% url 'conformity:controlpoint_form' cp.id %}" class="btn btn-sm btn-outline-secondary text-wrap">
                             <i class="bi bi-clipboard2-check pe-2"></i>{{ cp }}
-                        </span>
-                    </a>
+                        </a>
                 {% endfor %}
                 {% for audit in record.audits.all %}
-                    <a href="{% url 'conformity:audit_detail' audit.id %}">
-                        <span class="badge text-bg-secondary px-3">
+                    <a href="{% url 'conformity:audit_detail' audit.id %}" class="btn btn-sm btn-outline-secondary text-wrap">
                             <i class="bi bi-ui-checks-grid pe-2"></i>{{ audit }}
-                        </span>
-                    </a>
+                        </a>
                 {% endfor %}
                 {% for point in record.IndicatorPoint.all %}
-                    <a href="{% url 'conformity:indicatorpoint_form' point.id %}">
-                        <span class="badge text-bg-secondary px-3">
+                    <a href="{% url 'conformity:indicatorpoint_form' point.id %}" class="btn btn-sm btn-outline-secondary text-wrap">
                             <i class="bi bi-speedometer pe-2"></i>
                             {{ point.indicator.name }} · {{ point.period_start_date|date:"d-M-Y" }} – {{ point.period_end_date|date:"d-M-Y" }}
-                        </span>
-                    </a>
+                        </a>
                 {% endfor %}
             </div>
         """,
@@ -507,7 +497,7 @@ class AuditLogTable(BaseRichTable):
     actor = tables.TemplateColumn(
         template_code="""
             {{ record.actor|default_if_none:"Oxomium" }}
-            <span class="badge rounded-pill text-bg-secondary">
+            <span class="badge text-bg-secondary">
                 {{ record.remote_addr|default_if_none:"" }}
             </span>
         """,
@@ -517,13 +507,13 @@ class AuditLogTable(BaseRichTable):
     action = tables.TemplateColumn(
         template_code="""
             {% if record.action is 0 %}
-                <span class="badge rounded-pill text-bg-success">CREATE</span>
+                <span class="badge rounded-pill w-100 text-bg-success">CREATE</span>
             {% elif record.action is 1 %}
-                <span class="badge rounded-pill text-bg-primary">UPDATE</span>
+                <span class="badge rounded-pill w-100 text-bg-primary">UPDATE</span>
             {% elif record.action is 2 %}
-                <span class="badge rounded-pill text-bg-danger">DELETE</span>
+                <span class="badge rounded-pill w-100 text-bg-danger">DELETE</span>
             {% elif record.action is 3 %}
-                <span class="badge rounded-pill text-bg-secondary">ACCESS</span>
+                <span class="badge rounded-pill w-100 text-bg-secondary">ACCESS</span>
             {% endif %}
         """,
         order_by=("action",),
@@ -534,7 +524,7 @@ class AuditLogTable(BaseRichTable):
         verbose_name="Resource",
         template_code="""
             {{ record.object_repr|truncatechars:30 }}
-            <span class="badge rounded-pill text-bg-secondary">{{ record.content_type|lower }}</span>
+            <span class="badge text-bg-secondary">{{ record.content_type|lower }}</span>
         """,
         order_by=("object_repr",),
     )
@@ -546,7 +536,7 @@ class AuditLogTable(BaseRichTable):
                 {% for change in record.m2m_changes %}
                     <li class="text-wrap">
                         {{ change.field }}:
-                        <span class="badge rounded-pill text-bg-secondary">
+                        <span class="badge text-bg-secondary">
                             {{ change.operation }}: {{ change.objects|join:", " }}
                         </span>
                     </li>
@@ -555,25 +545,25 @@ class AuditLogTable(BaseRichTable):
                     {% if record.action is 0 %}
                         <li class="text-wrap">
                             {{ key }}:
-                            <span class="badge rounded-pill text-bg-success" title="{{ value.1 }}">
+                            <span class="badge text-bg-success" title="{{ value.1 }}">
                                 {{ value.1|truncatechars:40 }}
                             </span>
                         </li>
                     {% elif record.action is 1 %}
                         <li class="text-wrap">
                             {{ key }}:
-                            <span class="badge rounded-pill text-bg-secondary" title="{{ value.0 }}">
+                            <span class="badge text-bg-secondary" title="{{ value.0 }}">
                                 {{ value.0|truncatechars:20 }}
                             </span>
                             ⇒
-                            <span class="badge rounded-pill text-bg-primary" title="{{ value.1 }}">
+                            <span class="badge text-bg-primary" title="{{ value.1 }}">
                                 {{ value.1|truncatechars:20 }}
                             </span>
                         </li>
                     {% elif record.action is 2 %}
                         <li class="text-wrap">
                             {{ key }}:
-                            <span class="badge rounded-pill text-bg-danger" title="{{ value.0 }}">
+                            <span class="badge text-bg-danger" title="{{ value.0 }}">
                                 {{ value.0|truncatechars:40 }}
                             </span>
                         </li>
