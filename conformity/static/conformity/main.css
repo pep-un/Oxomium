@@ -177,8 +177,11 @@
 }
 
 .title-classification .badge {
-    width: auto;
+    width: 12rem;
     min-width: 0;
+    font-size: 1rem;
+    padding: .45em .75em;
+    text-align: center;
     white-space: nowrap;
 }
 
