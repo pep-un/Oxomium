@@ -14,7 +14,10 @@
                 <div class="card-header d-flex flex-wrap gap-2 justify-content-between align-items-center bg-gradient">
                     <h3 class="h5 my-0"><i class="bi bi-arrow-repeat"></i> My active actions</h3>
                     <a class="btn btn-outline-info btn-sm home-count-button ms-auto"
-                       href="{%url 'conformity:action_index'%}" >{{my_action_total}} actions</a>
+                       href="{% url 'conformity:action_index' %}?owner={{ request.user.pk }}" >{{my_action_total}} actions</a>
+                    {% if my_action_shown < my_action_total %}
+                        <small class="text-body-secondary w-100 text-end">Showing {{my_action_shown}} of {{my_action_total}}</small>
+                    {% endif %}
                 </div>
                 <div class="list-group list-group-flush">
                     {% for action in my_action %}
@@ -22,6 +25,8 @@
                             <span class="text-break">{{action}}</span>
                             <span class="home-status-width">{% include "conformity/includes/action_status.html" with action=action %}</span>
                         </a>
+                    {% empty %}
+                        <p class="list-group-item text-body-secondary mb-0">No active action.</p>
                     {% endfor %}
                 </div>
             </div>
@@ -32,6 +37,9 @@
                     <h3 class="h5 my-0"><i class="bi bi-shield-shaded"></i> My conformities</h3>
                     <a class="btn btn-outline-info btn-sm home-count-button ms-auto"
                        href="{% url 'conformity:conformity_index' %}">{{my_conformity_total}} conformities</a>
+                    {% if my_conformity_shown < my_conformity_total %}
+                        <small class="text-body-secondary w-100 text-end">Showing {{my_conformity_shown}} of {{my_conformity_total}}</small>
+                    {% endif %}
                 </div>
                 <div class="list-group list-group-flush">
                     {% for conformity in my_conformity %}
@@ -39,6 +47,8 @@
                             <span class="text-break">{{conformity}}</span>
                             <span class="home-status-width">{% include "conformity/includes/conformity_status.html" %}</span>
                         </a>
+                    {% empty %}
+                        <p class="list-group-item text-body-secondary mb-0">No assigned conformity.</p>
                     {% endfor %}
                 </div>
             </div>
@@ -49,12 +59,17 @@
                     <h3 class="h5 my-0"><i class="bi bi-clipboard2-check"></i> Controls to evaluate</h3>
                     <a class="btn btn-outline-info btn-sm home-count-button ms-auto"
                        href="{%url 'conformity:controlpoint_index'%}?status=TOBE" >{{cp_list_total}} controls</a>
+                    {% if cp_list_shown < cp_list_total %}
+                        <small class="text-body-secondary w-100 text-end">Showing {{cp_list_shown}} of {{cp_list_total}}</small>
+                    {% endif %}
                 </div>
                 <div class="list-group list-group-flush">
                     {% for cp in cp_list %}
                         <a class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-2" href="{% url 'conformity:controlpoint_form' cp.id %}">
                             <span class="text-break">{{cp}}</span> <span class="home-status-width">{% include "conformity/includes/controlpoint_status.html" with controlpoint=cp %}</span>
                         </a>
+                    {% empty %}
+                        <p class="list-group-item text-body-secondary mb-0">No control to evaluate.</p>
                     {% endfor %}
                 </div>
             </div>
@@ -65,6 +80,9 @@
                     <h3 class="h5 my-0"><i class="bi bi-speedometer" aria-hidden="true"></i> Indicators to evaluate</h3>
                     <a class="btn btn-outline-info btn-sm home-count-button ms-auto"
                        href="{% url 'conformity:indicator_index' %}?measurement_status=TOBE">{{ip_list_total}} measurements</a>
+                    {% if ip_list_shown < ip_list_total %}
+                        <small class="text-body-secondary w-100 text-end">Showing {{ip_list_shown}} of {{ip_list_total}}</small>
+                    {% endif %}
                 </div>
                 <div class="list-group list-group-flush">
                     {% for point in ip_list %}
@@ -89,11 +107,16 @@
                     <h3 class="h5 my-0"><i class="bi bi-card-checklist"></i> Frameworks</h3>
                     <a class="btn btn-outline-info btn-sm home-count-button ms-auto"
                        href="{%url 'conformity:framework_index'%}">{{framework_list_total}} frameworks</a>
+                    {% if framework_list_shown < framework_list_total %}
+                        <small class="text-body-secondary w-100 text-end">Showing {{framework_list_shown}} of {{framework_list_total}}</small>
+                    {% endif %}
                 </div>
                 <div class="list-group list-group-flush">
                     {% for framework in framework_list %}
                         <a class="list-group-item list-group-item-action"
                            href="{%url 'conformity:framework_detail' framework.id %}"> {{framework}}</a>
+                    {% empty %}
+                        <p class="list-group-item text-body-secondary mb-0">No framework.</p>
                     {% endfor %}
                 </div>
             </div>
@@ -104,11 +127,16 @@
                     <h3 class="h5 my-0"><i class="bi bi-building"></i> Organizations</h3>
                     <a class="btn btn-outline-info btn-sm home-count-button ms-auto"
                         href="{%url 'conformity:organization_index'%}" >{{organization_list_total}} organizations</a>
+                    {% if organization_list_shown < organization_list_total %}
+                        <small class="text-body-secondary w-100 text-end">Showing {{organization_list_shown}} of {{organization_list_total}}</small>
+                    {% endif %}
                 </div>
                 <div class="list-group list-group-flush">
                     {% for organization in organization_list %}
                         <a class="list-group-item list-group-item-action"
                            href="{%url 'conformity:organization_form' organization.id %}"> {{organization}}</a>
+                    {% empty %}
+                        <p class="list-group-item text-body-secondary mb-0">No organization.</p>
                     {% endfor %}
                 </div>
             </div>
@@ -119,11 +147,16 @@
                     <h3 class="h5 my-0"><i class="bi bi-ui-checks-grid"></i> Audits</h3>
                     <a class="btn btn-outline-info btn-sm home-count-button ms-auto"
                        href="{%url 'conformity:audit_index'%}" >{{audit_list_total}} audits</a>
+                    {% if audit_list_shown < audit_list_total %}
+                        <small class="text-body-secondary w-100 text-end">Showing {{audit_list_shown}} of {{audit_list_total}}</small>
+                    {% endif %}
                 </div>
                 <div class="list-group list-group-flush">
                     {% for audit in audit_list %}
                         <a class="list-group-item list-group-item-action"
                            href="{%url 'conformity:audit_detail' audit.id %}"> {{audit}}</a>
+                    {% empty %}
+                        <p class="list-group-item text-body-secondary mb-0">No audit.</p>
                     {% endfor %}
                 </div>
             </div>

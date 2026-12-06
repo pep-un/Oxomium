@@ -131,11 +131,11 @@ class HomeView(LoginRequiredMixin, TemplateView):
             'conformity_list': Conformity.objects.with_related().roots(),
             'audit_list': Audit.objects.order_by('-report_date', '-start_date', 'pk'),
             'action_list': Action.objects.order_by('status', '-update_date', 'pk'),
-            'my_action': Action.objects.filter(owner=user, active=True).order_by('status', 'pk'),
+            'my_action': Action.objects.filter(owner=user, active=True).select_related('organization').order_by('status', 'pk'),
             'my_conformity': Conformity.objects.with_related().filter(
                 responsible=user
             ).order_by('status', 'pk'),
-            'cp_list': ControlPoint.objects.filter(status='TOBE').order_by('period_end_date', 'pk'),
+            'cp_list': ControlPoint.objects.filter(status='TOBE').select_related('control__organization').order_by('period_end_date', 'pk'),
             'ip_list': IndicatorPoint.objects.filter(
                 status=IndicatorPoint.Status.TOBEEVALUATED, indicator__isnull=False,
             ).select_related('indicator').order_by('period_end_date', 'pk'),
@@ -143,7 +143,9 @@ class HomeView(LoginRequiredMixin, TemplateView):
         for name, queryset in lists.items():
             context[name] = queryset[:limit]
             if name not in ('conformity_list', 'action_list'):
-                context[f'{name}_total'] = queryset.count()
+                total = queryset.count()
+                context[f'{name}_total'] = total
+                context[f'{name}_shown'] = min(total, limit)
 
         return context
 

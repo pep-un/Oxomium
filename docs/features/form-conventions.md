@@ -47,3 +47,5 @@ Check at 375, 768 and 1024 pixels and at normal desktop width. Verify that only 
 - A section heading, its contextual actions and its content share the same responsive container width; align creation buttons with the right edge of that section, not necessarily the page.
 
 - Home separates assigned work and pending evaluations from generic Quick links. Use a responsive two-column work grid at xl and a three-column quick-link grid at lg, stacked below those breakpoints. Keep previews and totals, and use a common compact 10rem width for all seven card counter buttons and for status pills where space permits.
+
+- Home counter buttons show the complete matching total. Show `Showing N of T` only when the preview is truncated, and an explicit empty message when no records match. Keep the existing list destinations (including the grouped Conformity index); the My active actions button filters by owner.

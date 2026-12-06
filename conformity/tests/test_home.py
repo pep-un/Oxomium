@@ -54,6 +54,7 @@ class HomeItemsLimitTests(TestCase):
             with self.subTest(key=key):
                 self.assertEqual(response.context[f"{key}_total"], 2)
                 self.assertContains(response, f">{2} {label}</a>")
+        self.assertContains(response, "Showing 1 of 2", count=7)
         self.assertContains(response, 'class="home-status-width"', count=4)
         self.assertContains(response, "home-count-button", count=7)
         html = response.content.decode()
@@ -86,6 +87,9 @@ class HomeItemsLimitTests(TestCase):
         self.assertEqual(response.status_code, 200)
         self.assertEqual(list(response.context["framework_list"]), [first, second, third])
         self.assertEqual(response.context["framework_list_total"], 4)
+        self.assertContains(response, "Showing 3 of 4")
+        self.assertEqual(response.context["organization_list_shown"], 2)
+        self.assertNotContains(response, "Showing 2 of 2")
 
     def test_pending_indicator_measurements_and_home_pills(self):
         user = get_user_model().objects.create_user(username="pending-indicators")
@@ -116,3 +120,28 @@ class HomeItemsLimitTests(TestCase):
         self.assertContains(response, reverse("conformity:indicatorpoint_form", args=[pending.pk]))
         self.assertNotContains(response, reverse("conformity:indicatorpoint_form", args=[current.pk]))
         self.assertContains(response, "To evaluate")
+
+    @override_config(HOME_ITEMS_LIMIT=10)
+    def test_empty_and_below_limit_dashboard(self):
+        user = get_user_model().objects.create_user(username="empty-dashboard")
+        self.client.force_login(user)
+        keys = ("my_action", "my_conformity", "cp_list", "ip_list",
+                "framework_list", "organization_list", "audit_list")
+        response = self.client.get(reverse("conformity:home"))
+        for key in keys:
+            with self.subTest(key=key):
+                self.assertEqual(response.context[f"{key}_total"], 0)
+                self.assertEqual(response.context[f"{key}_shown"], 0)
+                self.assertEqual(list(response.context[key]), [])
+        self.assertNotContains(response, "Showing 0 of 0")
+        self.assertContains(response, "No active action.")
+        self.assertContains(response, "No indicator to evaluate.")
+        organization = Organization.objects.create(name="One organization")
+        Action.objects.create(title="My action", owner=user, organization=organization)
+        other = get_user_model().objects.create_user(username="other-dashboard")
+        Action.objects.create(title="Other action", owner=other, organization=organization)
+        response = self.client.get(reverse("conformity:home"))
+        self.assertEqual(response.context["my_action_total"], 1)
+        self.assertEqual(response.context["my_action_shown"], 1)
+        self.assertNotContains(response, "Showing 1 of 1")
+        self.assertContains(response, reverse("conformity:action_index") + f"?owner={user.pk}")
