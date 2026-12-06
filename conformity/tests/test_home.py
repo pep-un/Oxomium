@@ -61,6 +61,10 @@ class HomeItemsLimitTests(TestCase):
         work = html.split('aria-labelledby="home-work-title">', 1)[1].split("</section>", 1)[0]
         links = html.split('aria-labelledby="home-links-title">', 1)[1].split("</section>", 1)[0]
         self.assertEqual(work.count("home-count-button"), 4)
+        for title in ("My active actions", "My conformities", "Controls to evaluate", "Indicators to evaluate"):
+            self.assertIn(f"{title}</h3>", work)
+        conformity_url = reverse("conformity:conformity_index")
+        self.assertContains(response, f'href="{conformity_url}">2 conformities</a>')
         self.assertEqual(links.count("home-count-button"), 3)
         self.assertContains(response, 'class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-2" href="' + reverse("conformity:conformity_form", args=[response.context["my_conformity"][0].pk]) + '"')
 

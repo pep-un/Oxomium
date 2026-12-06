@@ -29,9 +29,9 @@
         <div class="col-12 col-xl-6">
             <div class="card shadow-sm h-100">
                 <div class="card-header d-flex flex-wrap gap-2 justify-content-between align-items-center bg-gradient">
-                    <h3 class="h5 my-0"><i class="bi bi-shield-shaded"></i> My Conformities</h3>
+                    <h3 class="h5 my-0"><i class="bi bi-shield-shaded"></i> My conformities</h3>
                     <a class="btn btn-outline-info btn-sm home-count-button ms-auto"
-                       href="{%url 'conformity:action_index'%}" >{{my_conformity_total}} conformities</a>
+                       href="{% url 'conformity:conformity_index' %}">{{my_conformity_total}} conformities</a>
                 </div>
                 <div class="list-group list-group-flush">
                     {% for conformity in my_conformity %}
@@ -46,7 +46,7 @@
         <div class="col-12 col-xl-6">
             <div class="card shadow-sm h-100">
                 <div class="card-header d-flex flex-wrap gap-2 justify-content-between align-items-center bg-gradient">
-                    <h3 class="h5 my-0"><i class="bi bi-clipboard2-check"></i> Controls to be done</h3>
+                    <h3 class="h5 my-0"><i class="bi bi-clipboard2-check"></i> Controls to evaluate</h3>
                     <a class="btn btn-outline-info btn-sm home-count-button ms-auto"
                        href="{%url 'conformity:controlpoint_index'%}?status=TOBE" >{{cp_list_total}} controls</a>
                 </div>
@@ -62,7 +62,7 @@
         <div class="col-12 col-xl-6">
             <div class="card shadow-sm h-100">
                 <div class="card-header d-flex flex-wrap gap-2 justify-content-between align-items-center bg-gradient">
-                    <h3 class="h5 my-0"><i class="bi bi-speedometer" aria-hidden="true"></i> Indicators to be evaluated</h3>
+                    <h3 class="h5 my-0"><i class="bi bi-speedometer" aria-hidden="true"></i> Indicators to evaluate</h3>
                     <a class="btn btn-outline-info btn-sm home-count-button ms-auto"
                        href="{% url 'conformity:indicator_index' %}?measurement_status=TOBE">{{ip_list_total}} measurements</a>
                 </div>
