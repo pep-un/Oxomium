@@ -13,7 +13,7 @@
 {% block content %}
 
 <div class="d-flex flex-wrap align-items-center gap-2 mb-3 fs-5">
-        <div class="row row-cols-1 row-cols-sm-3 g-2 mx-0 flex-grow-1">
+        <div class="d-inline-grid gap-2 mw-100" style="grid-template-columns: repeat(3, minmax(0, 1fr));">
             <div class="col">
                 <span class="badge rounded-pill bg-secondary w-100 text-wrap">{{ conformity_list.0.get_leaf | length }} Requirements</span>
             </div>
