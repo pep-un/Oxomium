@@ -12,11 +12,10 @@
 
 {% block content %}
 
-<h3>
-    <div class="d-flex">
-        <span class="badge rounded-pill bg-secondary me-4"> {{ conformity_list.0.get_leaf | length }} Requirements</span>
-        <span class="badge rounded-pill bg-secondary me-4"> Completeness: {{ conformity_list.0.get_completeness }} % </span>
-        <span class="me-4">Conformity: {% include "conformity/includes/conformity_status.html" with conformity=conformity_list.0 %}</span>
+<div class="d-flex flex-wrap align-items-center gap-2 mb-3 fs-5">
+        <span class="badge rounded-pill bg-secondary"> {{ conformity_list.0.get_leaf | length }} Requirements</span>
+        <span class="badge rounded-pill bg-secondary"> Completeness: {{ conformity_list.0.get_completeness }} % </span>
+        <span class="text-break">Conformity: {% include "conformity/includes/conformity_status.html" with conformity=conformity_list.0 %}</span>
 
         <div class="btn-group ms-auto">
             <a class="btn btn-secondary bi bi-file-earmark-arrow-down-fill"
@@ -30,29 +29,27 @@
                 <li><a class="dropdown-item" href="{% url 'conformity:conformity_export' conformity_list.0.organization.id conformity_list.0.requirement.framework.id %}?format=xlsx">XLSX Format</a></li>
             </ul>
         </div>
-    </div>
-</h3>
+</div>
+<div class="table-responsive">
 <table class="table align-middle">
   <caption class="d-none">List and status of framework requirements for the organisation.</caption>
-    <thead class="sticky-top bg-white lh-lg">
+    <thead class="bg-white lh-lg">
         <tr>
-            <th class="text-start col">Requirement</th>
-            <th class="text-center col-2">Status</th>
-            <th class="text-center col-1">Owner</th>
-            <th class="text-center col-1">Control</th>
-            <th class="text-center col-1">Action</th>
-            <th class="text-center col-1">Comment</th>
-            <th class="text-center col-1">Edit</th>
+            <th class="text-start">Requirement</th>
+            <th class="text-center text-nowrap">Status</th>
+            <th class="text-center text-nowrap">Owner</th>
+            <th class="text-center text-nowrap">Control</th>
+            <th class="text-center text-nowrap">Action</th>
+            <th class="text-center text-nowrap">Comment</th>
+            <th class="text-center text-nowrap">Edit</th>
         </tr>
     </thead>
     <tbody>
     {% for con in conformity_list.0.get_children %}
         {% include 'conformity/conformity_detail_list_item.html' with con=con style="primary" %}
     {% empty %}
-        <div class="alert alert-info" role="alert">
-            No conformity review for this organization and this framework.
-        </div>
-        <tr><td colspan="8">No data to display</td></tr>
+        <tr><td colspan="7" class="text-center">No conformity review for this organization and this framework.</td></tr>
     {% endfor %}
 </table>
+</div>
 {% endblock %}

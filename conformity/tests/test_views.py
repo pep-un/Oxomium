@@ -318,6 +318,19 @@ class SharedUxComponentsTests(BaseDataMixin, TestCase):
         self.assertContains(response, "Export formats")
         self.assertNotContains(response, '<a type="button"')
 
+    def test_detail_tables_and_associated_actions_are_responsive(self):
+        indicator = Indicator.objects.create(name="Responsive indicator", responsible=self.user)
+        for url in (
+            reverse("conformity:conformity_detail_index", args=[self.org.pk, self.fw.pk]),
+            reverse("conformity:indicator_detail", args=[indicator.pk]),
+        ):
+            with self.subTest(url=url):
+                response = self.client.get(url)
+                self.assertEqual(response.status_code, 200)
+                self.assertContains(response, 'class="table-responsive"')
+        response = self.client.get(reverse("conformity:finding_detail", args=[self.find_obs.pk]))
+        self.assertContains(response, 'class="col-12 col-lg-8 col-xl-6 list-group mb-3"')
+
     def test_create_form_headers(self):
         for kind in ("action", "audit", "control", "finding", "indicator", "organization"):
             with self.subTest(kind=kind):
