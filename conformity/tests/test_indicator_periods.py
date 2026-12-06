@@ -73,7 +73,9 @@ class IndicatorPeriodsTests(TestCase):
         self.assertEqual(points[-1].period_end_date, date(2028, 12, 31))
         for previous, following in zip(points, points[1:]):
             self.assertLess(previous.period_end_date, following.period_start_date)
-        self.assertFalse(IndicatorPoint.objects.filter(pk__in=[p.pk for p in old[1:]]).exists())
+        self.assertEqual(points[1].pk, old[1].pk)
+        self.assertEqual(points[1].period_end_date, date(2028, 4, 30))
+        self.assertFalse(IndicatorPoint.objects.filter(pk__in=[p.pk for p in old[2:]]).exists())
 
     def test_frequency_change_preserves_nonempty_open_points(self):
         indicator = self.create_indicator()
@@ -89,7 +91,12 @@ class IndicatorPeriodsTests(TestCase):
         old[3].save()
         indicator.frequency = Indicator.Frequency.MONTHLY
         indicator.save()
-        self.assertEqual(list(self.points(indicator).values_list("pk", flat=True)), [p.pk for p in old])
+        points = list(self.points(indicator))
+        self.assertEqual(len(points), 6)
+        self.assertTrue({p.pk for p in old}.issubset({p.pk for p in points}))
+        old[1].refresh_from_db()
+        self.assertEqual(old[1].period_end_date, date(2028, 4, 30))
+        self.assertEqual(old[1].comment, "Pending review")
         old[2].refresh_from_db()
         self.assertEqual(list(old[2].attachment.all()), [attachment])
 

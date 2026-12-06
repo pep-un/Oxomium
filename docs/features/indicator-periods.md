@@ -1,25 +1,27 @@
-# Indicator periods
+# Control and indicator periods
 
 Controls and Indicators share the month-aligned calendar calculation in
 `conformity/services/periods.py`. Annual, semiannual, quarterly, bimonthly
 and monthly periods cover January 1 through December 31 inclusively,
 including leap years.
 
-Saving an Indicator reconciles its current year's periods in a transaction.
-Matching points retain their identifiers and data. Only incompatible,
-current or future Scheduled/To evaluate points without a value, evaluation
-date/user, comment or attachment may be removed. Past periods, evaluated
-or missed points, and points outside the current year are preserved.
+Saving a definition reconciles its current year's periods in a transaction.
+The period containing today keeps its identity, result, comment, evidence,
+evaluation author and timestamp, regardless of its status. Its end date
+is adjusted to the new calendar. Its start retains elapsed coverage and
+must not overlap earlier completed periods. Past points are unchanged.
+If a protected future point would overlap an extended current period,
+its start limits the extension. Subsequent periods are reconciled on the
+new calendar, filling uncovered segments without rewriting history.
 
-When a retained period overlaps a candidate period after a frequency
-change, the retained period takes precedence; no overlapping replacement
-is generated. The new frequency applies to remaining non-overlapping
-calendar periods. Existing overlapping historical records are not rewritten.
-A newly created point is Missed if past, To evaluate if current, or
-Scheduled if future. Existing statuses are not recalculated by generation.
+Future points with comments, attachments, evaluation data, or (for Controls)
+associated actions are preserved. Empty obsolete future points may be
+removed; matching points retain their identifiers. New points receive
+the temporal status appropriate to their period. Existing historical
+overlaps are not automatically repaired.
 
 Fixture deserialization does not trigger generation. Existing installations
-require no schema migration or automatic historical rewrite; saving an
-Indicator reconciles its current-year schedule. Annual generation still
+require no schema migration or automatic historical rewrite; saving the
+definition reconciles its current-year schedule. Annual generation still
 uses the existing save-triggered workflow; automated year rollover is
 outside this change.

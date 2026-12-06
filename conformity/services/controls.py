@@ -5,15 +5,15 @@ from django.db import transaction
 from .periods import calendar_periods, reconcile_periods
 
 
-def generate_controlpoints(control, year=None):
+def generate_controlpoints(control, year=None, today=None):
     """Resize the current period and preserve historical and populated points."""
     from conformity.models import Control, ControlPoint
 
-    today = date.today()
+    today = today or date.today()
     year = year or today.year
-    desired = set(calendar_periods(year, control.frequency))
     with transaction.atomic():
         control = Control.objects.select_for_update().get(pk=control.pk)
+        desired = set(calendar_periods(year, control.frequency))
         points = list(ControlPoint.objects.filter(
             control=control, period_start_date__year=year,
         ).prefetch_related('attachment').order_by('period_start_date', 'pk'))
@@ -27,6 +27,7 @@ def generate_controlpoints(control, year=None):
                 and not point.actions.exists()
             )
 
-        reconcile_periods(points, desired, today, can_remove, lambda start, end:
-                          ControlPoint.objects.create(control=control, period_start_date=start,
-                                                      period_end_date=end))
+        def create(start, end):
+            ControlPoint.objects.create(control=control, period_start_date=start, period_end_date=end)
+
+        reconcile_periods(points, desired, today, can_remove, create)

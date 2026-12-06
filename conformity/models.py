@@ -750,7 +750,7 @@ class Control(models.Model):
     @staticmethod
     def controlpoint_bootstrap(instance):
         from .services.controls import generate_controlpoints
-        generate_controlpoints(instance, year=date.today().year)
+        generate_controlpoints(instance, today=date.today())
 
 
     def get_controlpoint(self):
