@@ -5,11 +5,11 @@
 <div class="w-100">
     {% url 'conformity:framework_index' as back_url %}
     {% include "includes/detail_header.html" with back_url=back_url back_label="Back to frameworks" detail_title=framework.name edit_url="" %}
-<div class="d-flex flex-wrap gap-2 mt-2">
-    <span class="badge text-bg-secondary"> Version : {{ framework.version | default:'-' }} </span>
-    <span class="badge text-bg-secondary"> Language : {{ framework.get_language_display | default:'-' }} </span>
-    <span class="badge text-bg-secondary"> Published by : {{ framework.publish_by | default:'-' }} </span>
-    <span class="badge text-bg-secondary"> Type : {{ framework.get_type | default:'-' }} </span>
+<div class="row row-cols-1 row-cols-sm-2 row-cols-xl-4 g-2 mx-0 mt-2">
+    <div class="col"><span class="badge text-bg-secondary w-100 text-wrap"> Version : {{ framework.version | default:'-' }} </span></div>
+    <div class="col"><span class="badge text-bg-secondary w-100 text-wrap"> Language : {{ framework.get_language_display | default:'-' }} </span></div>
+    <div class="col"><span class="badge text-bg-secondary w-100 text-wrap"> Published by : {{ framework.publish_by | default:'-' }} </span></div>
+    <div class="col"><span class="badge text-bg-secondary w-100 text-wrap"> Type : {{ framework.get_type | default:'-' }} </span></div>
 </div>
 </div>
 {% endblock %}

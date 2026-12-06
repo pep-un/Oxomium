@@ -27,3 +27,5 @@ Indicator cards use one, two, three or four columns at the base, md, xl and xxl 
 ### Manual browser checks
 
 Check at 375, 768 and 1024 pixels and at normal desktop width. Verify that only wide table containers scroll horizontally, that long titles and toolbar actions wrap, and that dropdowns remain usable. At 200% zoom, check that controls and form errors remain visible. Use Tab and Shift+Tab to check visible focus and navigation order, Enter for links, Enter/Space for buttons, and Escape for dropdowns. Exercise create/edit, save/stay/next, filters, exports, requirement hierarchy, attachment actions and periodic measurements. Automated rendering tests complement but do not replace these manual checks.
+
+Adjacent summary and metadata badges use equal-width responsive columns and wrapping text. Isolated badges and Requirement hierarchy codes retain their existing sizing.
