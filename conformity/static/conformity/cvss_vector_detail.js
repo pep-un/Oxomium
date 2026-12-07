@@ -8,6 +8,8 @@
     const impactLabels = {
         VC: "Confidentiality", VI: "Integrity", VA: "Availability",
         SC: "Confidentiality", SI: "Integrity", SA: "Availability",
+        MVC: "Confidentiality", MVI: "Integrity", MVA: "Availability",
+        MSC: "Confidentiality", MSI: "Integrity", MSA: "Availability",
     };
     const descriptions = {
         AV: "Access needed to reach the vulnerable component.",
@@ -121,8 +123,8 @@
                     pill.disabled = !canEdit();
                     pill.setAttribute("aria-pressed", String(active));
                 }
-                pill.classList.toggle("btn-primary", active);
-                pill.classList.toggle("btn-outline-secondary", !active);
+                pill.classList.toggle("btn-light", active);
+                pill.classList.toggle("btn-outline-light", !active);
                 if (active) pill.setAttribute("aria-current", "true");
                 else pill.removeAttribute("aria-current");
             }
@@ -190,27 +192,60 @@
             return row;
         };
 
-        // Base groups are visible; optional groups remember their open state.
-        const renderGroup = (result, group) => {
-            const mandatory = group.keys.some(key => result.schema.metrics[key].required);
-            const explicitCount = group.keys.filter(key => owns(result.values, key)).length;
-            const section = element(mandatory ? "section" : "details", "mb-3");
-            if (mandatory) {
-                section.append(element("h3", "h6 bg-body-tertiary rounded p-2 mb-1", group.name));
-            } else {
-                section.dataset.metricGroup = group.name;
-                section.classList.add("border", "rounded");
-                section.open = groupStates.has(group.name) ? groupStates.get(group.name) : explicitCount > 0;
-                const summary = element("summary", "p-2 fw-medium small", group.name);
-                summary.append(element("span", "float-end text-body-secondary fw-normal",
-                    explicitCount ? explicitCount + "/" + group.keys.length + " provided" : "Not defined"));
-                section.append(summary);
+        // Presentation order is independent of the canonical vector order in the schema.
+        const renderSections = result => {
+            const groups = result.schema.groups;
+            if (result.version !== "4.0") {
+                const base = groups.filter(group => group.keys.some(key => result.schema.metrics[key].required));
+                metrics.append(renderSection(result, "Base Metrics", base, false));
+                for (const group of groups.filter(group => !base.includes(group))) {
+                    metrics.append(renderSection(result, group.name, [group], true));
+                }
+                return;
             }
-            const list = element("div", mandatory ? "" : "border-top px-2");
-            for (const key of group.keys) {
-                list.append(renderMetric(result, key));
+            const base = groups.filter(group => group.keys.some(key => result.schema.metrics[key].required));
+            const environmental = groups.find(group => group.keys.includes("MAV"));
+            const supplemental = groups.find(group => group.keys.includes("AU"));
+            const threat = groups.find(group => group.keys.includes("E"));
+            const subset = (name, keys) => ({name, keys: keys.split(" ")});
+            metrics.append(renderSection(result, "Base Metrics", base, false));
+            metrics.append(renderSection(result, "Supplemental Metrics", [supplemental], true));
+            metrics.append(renderSection(result, "Environmental - Modified Base Metrics", [
+                subset("Exploitability", "MAV MAC MAT MPR MUI"),
+                subset("Vulnerable System Impact (VSI)", "MVC MVI MVA"),
+                subset("Subsequent System Impact (SSI)", "MSC MSI MSA"),
+            ], true));
+            metrics.append(renderSection(result, "Environmental - Security Requirements", [
+                {name: "Security Requirements", keys: environmental.keys.filter(key => ["CR", "IR", "AR"].includes(key))},
+            ], true));
+            metrics.append(renderSection(result, "Threat Metrics", [threat], true));
+        };
+
+        // Secondary section headers contain tertiary subgroup headings where needed.
+        const renderSection = (result, name, groups, collapsible) => {
+            const section = element(collapsible ? "details" : "section", "border rounded mb-3");
+            const keys = groups.flatMap(group => group.keys);
+            const count = keys.filter(key => owns(result.values, key)).length;
+            const header = element(collapsible ? "summary" : "h3",
+                "h6 text-bg-secondary rounded-top p-2 mb-0", name);
+            if (collapsible) {
+                section.dataset.metricGroup = name;
+                section.open = groupStates.has(name) ? groupStates.get(name) : count > 0;
+                header.append(element("span", "float-end fw-normal small",
+                    count ? count + "/" + keys.length + " provided" : "Not defined"));
             }
-            section.append(list);
+            section.append(header);
+            const body = element("div", "p-2");
+            for (const group of groups) {
+                if (groups.length > 1) {
+                    const title = group.name.replace(/^Base metrics — /, "");
+                    const label = title === "Vulnerable system impact" ? "Vulnerable System Impact (VSI)" :
+                        title === "Subsequent system impact" ? "Subsequent System Impact (SSI)" : title;
+                    body.append(element("h4", "h6 bg-body-tertiary rounded p-2 mb-1", label));
+                }
+                for (const key of group.keys) body.append(renderMetric(result, key));
+            }
+            section.append(body);
             return section;
         };
 
@@ -238,9 +273,7 @@
             highlightVersion(result.version);
             reference.href = result.version === "2.0" ? "https://www.first.org/cvss/v2/guide" :
                 "https://www.first.org/cvss/v" + result.version + "/specification-document";
-            for (const group of result.schema.groups) {
-                metrics.append(renderGroup(result, group));
-            }
+            renderSections(result);
         };
         // Both typing and editor actions (including clearing) emit the same input event.
         if (input) {
