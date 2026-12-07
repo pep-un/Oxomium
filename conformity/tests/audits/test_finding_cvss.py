@@ -140,3 +140,33 @@ class CVSSDecoderTests(SimpleTestCase):
         self.assertNotIn("<details open", html)
         self.assertNotIn("<script>alert(1)</script>", html)
         self.assertIn("&lt;script&gt;", html)
+
+
+class CVSSLiveAssessmentTests(TestCase):
+    def setUp(self):
+        from django.contrib.auth import get_user_model
+        from django.urls import reverse
+
+        self.url = reverse("conformity:finding_cvss_assess")
+        self.user = get_user_model().objects.create_user(username="cvss-live")
+
+    def test_authentication_required(self):
+        self.assertEqual(self.client.post(self.url, {"vector": "invalid"}).status_code, 302)
+
+    def test_calculates_without_saving(self):
+        self.client.force_login(self.user)
+        response = self.client.post(self.url, {
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+        })
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(response.json(), {"version": "3.1", "score": "9.8", "severity": "CRT"})
+        self.assertFalse(Finding.objects.exists())
+
+    def test_invalid_vector_is_rejected(self):
+        self.client.force_login(self.user)
+        for vector in ("", "CVSS:3.1/AV:N", "x" * 257):
+            with self.subTest(vector=vector):
+                response = self.client.post(self.url, {"vector": vector})
+                self.assertEqual(response.status_code, 400)
+                self.assertIn("error", response.json())
+        self.assertEqual(self.client.get(self.url).status_code, 405)
