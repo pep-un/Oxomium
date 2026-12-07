@@ -91,7 +91,7 @@
                 status.className = "small text-danger";
                 status.textContent = result.errors.join(" ");
             } else {
-                status.textContent = "Read-only interpretation. Final validation takes place on save.";
+                status.textContent = "Read-only interpretation of the supplied vector.";
             }
             if (!result.version) return;
             versionLabel.textContent = "CVSS " + result.version;
