@@ -1,3 +1,4 @@
+// Coordinate the three assessment fields and request authoritative scores from Django.
 (() => {
     const form = document.querySelector("[data-finding-assessment]");
     if (!form) return;
@@ -22,8 +23,10 @@
         }
         node.append(document.createTextNode(text));
     };
-    const classify = n => n >= 9 ? "CRT" : n >= 7 ? "MAJ" :
-        n >= 4 ? "MIN" : n > 0 ? "OBS" : "OTHER";
+    const config = JSON.parse(document.getElementById("finding-assessment-config").textContent);
+    const classify = value => config.thresholds.find(([minimum]) => value >= minimum)[1];
+    const isValidScore = value => Number.isFinite(value) && value >= 0 && value <= 10 &&
+        Math.abs(value * 10 - Math.round(value * 10)) < 1e-8;
 
     // Keep the user's manual selection separate from derived display values.
     let manualSeverity = severity.value || "OBS";
@@ -47,35 +50,33 @@
     };
 
     const badge = form.querySelector("[data-live-severity-badge]");
-    const badgeStyles = {
-        CRT: ["Critical", "text-bg-dark"],
-        MAJ: ["Major", "text-bg-danger"],
-        MIN: ["Minor", "text-bg-warning"],
-        OBS: ["Opportunity", "text-bg-info"],
-        OTHER: ["Other", "text-bg-light text-dark border"],
-        POS: ["Positive", "text-bg-success"],
-    };
+    const badgeStyles = config.badges;
     const updateBadge = () => {
         const code = severity.value;
         const style = badgeStyles[code];
         badge.hidden = !style;
         if (!style) return;
         const value = Number(score.value);
-        const showScore = code !== "POS" && code !== "OTHER" && score.value !== "" &&
+        const showScore = style.show_score && score.value !== "" &&
             Number.isFinite(value) && value >= 0 && value <= 10;
-        badge.className = "ms-auto badge rounded-pill cvss-badge " + style[1];
-        badge.textContent = style[0] + (showScore ? " (" + value.toFixed(1) + ")" : "");
+        badge.className = "ms-auto badge rounded-pill cvss-badge " + style.classes;
+        badge.textContent = style.label + (showScore ? " (" + value.toFixed(1) + ")" : "");
     };
-    const sync = () => {
+    // Derive the active mode from the current input, not from a separate selector.
+    const assessmentMode = () => {
         const hasVector = vector.value !== "";
         const positive = !hasVector && manualSeverity === "POS";
         const other = !hasVector && manualSeverity === "OTHER";
         const hasScore = !other && (score.value !== "" || score.validity.badInput);
         const n = Number(score.value);
-        const valid = hasScore && !score.validity.badInput && Number.isFinite(n) &&
-            n >= 0 && n <= 10 && Math.abs(n * 10 - Math.round(n * 10)) < 1e-8;
+        const valid = hasScore && !score.validity.badInput && isValidScore(n);
+        return {hasVector, positive, other, hasScore, n, valid};
+    };
 
-        vector.disabled = readonly || positive;
+    const sync = () => {
+        const {hasVector, positive, other, hasScore, n, valid} = assessmentMode();
+
+        if (vector.disabled !== (readonly || positive)) vector.disabled = readonly || positive;
         score.disabled = readonly || hasVector || positive || other;
         severity.disabled = readonly || hasVector || hasScore;
         severity.required = !severity.disabled;
@@ -107,6 +108,7 @@
             "Enter a score from 0.0 to 10.0 with at most one decimal place." : "");
     };
 
+    // Debounce input and ignore stale responses when the vector changes.
     const refreshAssessment = () => {
         if (readonly) return;
         const requestId = ++generation;
@@ -152,8 +154,7 @@
     const formatScore = () => {
         if (score.value === "" || score.validity.badInput) return;
         const value = Number(score.value);
-        if (Number.isFinite(value) && value >= 0 && value <= 10 &&
-            Math.abs(value * 10 - Math.round(value * 10)) < 1e-8) {
+        if (isValidScore(value)) {
             score.value = value.toFixed(1);
         }
     };
@@ -168,8 +169,7 @@
     });
     clearVector.addEventListener("click", () => {
         vector.value = "";
-        score.value = "";
-        refreshAssessment();
+        vector.dispatchEvent(new Event("input", {bubbles: true}));
         vector.focus();
     });
     clearScore.addEventListener("click", () => {
