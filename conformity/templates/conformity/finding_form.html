@@ -44,6 +44,7 @@
                             {% if form.cvss_descriptor.help_text %}<div class="form-text" id="{{ form.cvss_descriptor.auto_id }}_helptext">{{ form.cvss_descriptor.help_text }}</div>{% endif %}
                         </div>
                     </div>
+                    {% include "conformity/includes/cvss_vector_detail.html" with editable=True %}
                     <div data-assessment-field="score">
                         <div class="mb-3">
                             <div class="d-flex flex-wrap align-items-baseline justify-content-between gap-2 mb-2">
