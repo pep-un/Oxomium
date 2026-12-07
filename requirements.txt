@@ -14,4 +14,4 @@ django-mptt
 django-constance
 pycountry
 tablib[xlsx]
-cvss==3.6
+cvss
