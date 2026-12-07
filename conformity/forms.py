@@ -2,7 +2,7 @@
 Forms for front-end editing of Models instance
 """
 
-from django.forms import ModelForm, FileField, ClearableFileInput, BooleanField, ModelChoiceField, ChoiceField
+from django.forms import ModelForm, FileField, ClearableFileInput, BooleanField, ModelChoiceField
 from django.utils import timezone
 from django.utils.translation import gettext_lazy as _
 from .models import Conformity, Organization, Audit, Finding, Action, Control, ControlPoint, Indicator, IndicatorPoint
@@ -78,25 +78,15 @@ class AuditForm(AttachmentUploadFormMixin, ModelForm):
 
 
 class FindingForm(ModelForm):
-    assessment_mode = ChoiceField(
-        label=_('Assessment method'),
-        choices=[('manual', _('Manual severity')), ('score', _('CVSS score')), ('vector', _('CVSS vector'))],
-        required=False,
-        help_text=_('Choose one method. CVSS determines severity automatically on save.'),
-    )
-
     class Meta:
         model = Finding
         fields = ['name', 'audit', 'severity', 'short_description', 'description', 'observation', 'recommendation', 'reference', 'cvss', 'cvss_descriptor', 'archived']
     def __init__(self, *args, **kwargs):
         super(FindingForm, self).__init__(*args, **kwargs)
         self.fields['severity'].required = False
-        self.fields['assessment_mode'].initial = (
-            'vector' if self.instance.cvss_descriptor else
-            'score' if self.instance.cvss is not None and self.instance.severity != Finding.Severity.OTHER else
-            'manual'
-        )
         self.fields['cvss_descriptor'].strip = False
+        self.fields['cvss'].widget.attrs.update({'min': '0', 'max': '10', 'step': '0.1'})
+        self.fields['severity'].help_text = _('Select a severity manually only when no CVSS score or vector is provided.')
         self.fields['cvss_descriptor'].help_text = _('Paste a CVSS vector (2.0, 3.0, 3.1 or 4.0). Score and severity are calculated on save.')
         self.fields['cvss'].help_text = _('Optional manual score from 0.0 to 10.0; ignored when a vector is provided.')
 
@@ -121,29 +111,18 @@ class FindingForm(ModelForm):
 
     def clean(self):
         cleaned = super().clean()
-        mode = cleaned.get('assessment_mode')
-        if not mode:
-            # Preserve compatibility with callers submitting the original form fields.
-            mode = 'vector' if cleaned.get('cvss_descriptor') else (
-                'score' if cleaned.get('cvss') is not None else 'manual'
-            )
-            if cleaned.get('severity') == Finding.Severity.POSITIVE:
-                return cleaned
-        if mode == 'vector':
-            if not cleaned.get('cvss_descriptor'):
-                self.add_error('cvss_descriptor', _('Enter a CVSS vector.'))
-            cleaned['cvss'] = None
-            cleaned['severity'] = Finding.Severity.OBSERVATION
-        elif mode == 'score':
-            if cleaned.get('cvss') is None:
-                self.add_error('cvss', _('Enter a CVSS score.'))
-            cleaned['cvss_descriptor'] = ''
-            cleaned['severity'] = Finding.Severity.OBSERVATION
-        elif mode == 'manual':
-            cleaned['cvss'] = None
-            cleaned['cvss_descriptor'] = ''
-            if not cleaned.get('severity'):
-                self.add_error('severity', _('Select a severity.'))
+        vector = cleaned.get('cvss_descriptor')
+        score = cleaned.get('cvss')
+        severity = cleaned.get('severity')
+        if vector or score is not None:
+            # Disabled browser fields are absent from POST. Derive their values
+            # server-side, but reject explicit incompatible Positive assessments.
+            if not severity:
+                cleaned['severity'] = Finding.Severity.OBSERVATION
+            if vector:
+                cleaned['cvss'] = None
+        elif not severity:
+            self.add_error('severity', _('Select a severity.'))
         return cleaned
 
 
