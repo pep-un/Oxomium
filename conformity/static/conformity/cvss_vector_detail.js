@@ -4,6 +4,11 @@
     if (!data) return;
     const definitions = JSON.parse(data.textContent);
     const owns = (object, key) => Object.prototype.hasOwnProperty.call(object, key);
+    // The CVSS 4.0 group headings already identify the impacted system.
+    const impactLabels = {
+        VC: "Confidentiality", VI: "Integrity", VA: "Availability",
+        SC: "Confidentiality", SI: "Integrity", SA: "Availability",
+    };
     const descriptions = {
         AV: "Access needed to reach the vulnerable component.",
         AC: "Conditions that make exploitation more difficult.",
@@ -167,7 +172,8 @@
             const row = element("div", "border-bottom py-2");
             const scroll = element("div", "overflow-x-auto");
             const choices = element("div", "btn-group btn-group-sm");
-            choices.append(element("span", "btn btn-secondary fw-semibold pe-none text-nowrap", metric.name + " (" + key + ")"));
+            const label = result.version === "4.0" ? impactLabels[key] || metric.name : metric.name;
+            choices.append(element("span", "btn btn-secondary fw-semibold pe-none text-nowrap", label + " (" + key + ")"));
             choices.dataset.metricKey = key;
             choices.setAttribute("role", "group");
             choices.setAttribute("aria-label", metric.name);
