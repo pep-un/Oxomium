@@ -4,16 +4,16 @@
 <details class="border rounded mb-3" data-cvss-decoder{% if not editable %} data-stored-vector="{{ vector }}"{% endif %}>
     <summary class="p-3 fw-medium">
         <span class="bi bi-list-ul me-1" aria-hidden="true"></span> CVSS Vector Detail
-        <span class="btn-group btn-group-sm cvss-choice-group cvss-version-group float-end ms-2" role="group" data-cvss-version aria-label="CVSS version">
+        <span class="btn-group btn-group-sm float-end ms-2" role="group" data-cvss-version aria-label="CVSS version">
             {% for version in definitions %}
-                {% if editable %}<button type="button" class="btn btn-outline-secondary" data-version="{{ version }}" aria-pressed="false">{{ version }}</button>{% else %}<span class="btn btn-outline-secondary" data-version="{{ version }}">{{ version }}</span>{% endif %}
+                {% if editable %}<button type="button" class="btn btn-outline-secondary" data-version="{{ version }}" aria-pressed="false">{{ version }}</button>{% else %}<span class="btn btn-outline-secondary pe-none" data-version="{{ version }}">{{ version }}</span>{% endif %}
             {% endfor %}
         </span>
     </summary>
     <div class="border-top p-3">
         {% if not editable %}
             <div class="d-flex align-items-start gap-2 mb-3">
-                <code class="text-break flex-grow-1" style="white-space: pre-wrap">{{ vector }}</code>
+                <code class="text-break flex-grow-1" >{{ vector }}</code>
                 <button type="button" class="btn btn-sm btn-outline-secondary" data-cvss-copy aria-label="Copy CVSS vector"><span class="bi bi-copy" aria-hidden="true"></span> Copy</button>
             </div>
         {% endif %}
