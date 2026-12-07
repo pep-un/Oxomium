@@ -60,9 +60,6 @@
                         {% bootstrap_field form.severity %}
                         <small class="text-body-secondary d-block" data-assessment-message="manual"></small>
                     </div>
-                    <div class="d-flex align-items-center gap-2 mt-3" aria-live="polite">
-                        <span data-assessment-preview></span>
-                    </div>
                     {% if object and object.cvss is not None %}
                         <p class="small text-body-secondary mb-0">Last saved assessment: {{ object.get_severity_display }}{% if object.severity != 'OTHER' and object.severity != 'POS' %} ({{ object.cvss|floatformat:1 }}){% endif %}</p>
                     {% endif %}
