@@ -1,15 +1,15 @@
 {% with score=finding.cvss|floatformat:1 %}
     {% if finding.severity == "CRT" %}
-        <span class="badge rounded-pill cvss-badge{% if table_badge %} w-100 text-wrap{% endif %} text-bg-dark">Critical ({{ score|default:"-" }})</span>
+        <span class="badge rounded-pill cvss-badge{% if table_badge %} w-100 text-wrap{% endif %} text-bg-dark">Critical{% if finding.cvss is not None %} ({{ score }}){% endif %}</span>
     {% elif finding.severity == "MAJ" %}
-        <span class="badge rounded-pill cvss-badge{% if table_badge %} w-100 text-wrap{% endif %} text-bg-danger">Major ({{ score|default:"-" }})</span>
+        <span class="badge rounded-pill cvss-badge{% if table_badge %} w-100 text-wrap{% endif %} text-bg-danger">Major{% if finding.cvss is not None %} ({{ score }}){% endif %}</span>
     {% elif finding.severity == "MIN" %}
-        <span class="badge rounded-pill cvss-badge{% if table_badge %} w-100 text-wrap{% endif %} text-bg-warning">Minor ({{ score|default:"-" }})</span>
+        <span class="badge rounded-pill cvss-badge{% if table_badge %} w-100 text-wrap{% endif %} text-bg-warning">Minor{% if finding.cvss is not None %} ({{ score }}){% endif %}</span>
     {% elif finding.severity == "OBS" %}
-        <span class="badge rounded-pill cvss-badge{% if table_badge %} w-100 text-wrap{% endif %} text-bg-info">Opportunity ({{ score|default:"-" }})</span>
+        <span class="badge rounded-pill cvss-badge{% if table_badge %} w-100 text-wrap{% endif %} text-bg-info">Opportunity{% if finding.cvss is not None %} ({{ score }}){% endif %}</span>
     {% elif finding.severity == "OTHER" %}
-        <span class="badge rounded-pill cvss-badge{% if table_badge %} w-100 text-wrap{% endif %} text-bg-light text-dark border">Other ({{ score|default:"-" }})</span>
+        <span class="badge rounded-pill cvss-badge{% if table_badge %} w-100 text-wrap{% endif %} text-bg-light text-dark border">Other</span>
     {% elif finding.severity == "POS" %}
-        <span class="badge rounded-pill cvss-badge{% if table_badge %} w-100 text-wrap{% endif %} text-bg-success">Positive ({{ score|default:"-" }})</span>
+        <span class="badge rounded-pill cvss-badge{% if table_badge %} w-100 text-wrap{% endif %} text-bg-success">Positive</span>
     {% endif %}
 {% endwith %}
