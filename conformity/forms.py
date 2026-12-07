@@ -83,6 +83,15 @@ class FindingForm(ModelForm):
         fields = ['name', 'audit', 'severity', 'short_description', 'description', 'observation', 'recommendation', 'reference', 'cvss', 'cvss_descriptor', 'archived']
     def __init__(self, *args, **kwargs):
         super(FindingForm, self).__init__(*args, **kwargs)
+        self.fields['severity'].required = False
+        self.fields['cvss_descriptor'].strip = False
+        self.fields['cvss_descriptor'].widget.attrs['class'] = 'form-control'
+        self.fields['cvss'].label = _('CVSS Score')
+        self.fields['cvss'].widget.attrs['class'] = 'form-control'
+        self.fields['cvss'].widget.attrs.update({'min': '0', 'max': '10', 'step': '0.1'})
+        self.fields['severity'].help_text = _('Select a severity manually only when no CVSS score or vector is provided.')
+        self.fields['cvss_descriptor'].help_text = _('Paste a CVSS vector (2.0, 3.0, 3.1 or 4.0). Score and severity are calculated automatically.')
+        self.fields['cvss'].help_text = _('Optional manual score from 0.0 to 10.0; ignored when a vector is provided.')
 
         # Only lock the audit when creating a finding from an audit page.
         # Existing findings carry their audit in initial too and must stay editable.
@@ -102,6 +111,22 @@ class FindingForm(ModelForm):
         if self.get_initial_for_field(self.fields['archived'], 'archived') :
             for key, value in self.fields.items():
                 self.fields[key].disabled = True
+
+    def clean(self):
+        cleaned = super().clean()
+        vector = cleaned.get('cvss_descriptor')
+        score = cleaned.get('cvss')
+        severity = cleaned.get('severity')
+        if vector or score is not None:
+            # Disabled browser fields are absent from POST. Derive their values
+            # server-side, but reject explicit incompatible Positive assessments.
+            if not severity:
+                cleaned['severity'] = Finding.Severity.OBSERVATION
+            if vector:
+                cleaned['cvss'] = None
+        elif not severity:
+            self.add_error('severity', _('Select a severity.'))
+        return cleaned
 
 
 class ActionForm(ModelForm):

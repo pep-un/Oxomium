@@ -3,7 +3,7 @@ View of the Conformity Module
 """
 
 from django.contrib import messages
-from django.core.exceptions import PermissionDenied
+from django.core.exceptions import PermissionDenied, ValidationError
 from django.contrib.auth.mixins import LoginRequiredMixin
 from django.db import transaction
 from django.db.models import Count, F, Prefetch
@@ -30,7 +30,7 @@ from .tables import ActionTable, AttachmentTable, AuditLogTable, AuditTable, Con
 from .services.attachments import unlink_attachment
 
 from django.views import View
-from django.http import FileResponse, HttpResponse, Http404, HttpResponseRedirect
+from django.http import FileResponse, HttpResponse, Http404, HttpResponseRedirect, JsonResponse
 from django.shortcuts import get_object_or_404, redirect
 import os
 
@@ -236,6 +236,25 @@ class FindingIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
                 archived=False,
             )
         return queryset.order_by("severity", "pk")
+
+
+class FindingCVSSAssessmentView(LoginRequiredMixin, View):
+    """Calculate an unsaved vector locally, using the same engine as Finding.save."""
+    def post(self, request, *args, **kwargs):
+        from .services.finding_assessment import assess_vector, severity_from_score
+
+        vector = request.POST.get("vector", "")
+        if not vector or len(vector) > Finding._meta.get_field("cvss_descriptor").max_length:
+            return JsonResponse({"error": "Enter a valid CVSS vector."}, status=400)
+        try:
+            version, score = assess_vector(vector)
+        except ValidationError as exc:
+            return JsonResponse({"error": " ".join(exc.messages)}, status=400)
+        return JsonResponse({
+            "version": version,
+            "score": format(score, ".1f"),
+            "severity": severity_from_score(score),
+        })
 
 
 class FindingCreateView(LoginRequiredMixin, SaveStayMixin, CreateView):

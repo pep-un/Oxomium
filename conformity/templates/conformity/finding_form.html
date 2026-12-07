@@ -1,6 +1,7 @@
 {% extends "conformity/main.html" %}
 {% load django_bootstrap5 %}
 {% load ui_tags %}
+{% load static cvss_tags %}
 
 {% block header %}
 {% if object %}
@@ -14,12 +15,69 @@
 
 {% block content %}
 
-    <form class="form" method="post" action="">
+    <form class="form" method="post" action="" data-finding-assessment data-cvss-assess-url="{% url 'conformity:finding_cvss_assess' %}">
         {% csrf_token %}
         <div class="row justify-content-center">
             <div class="col-12 col-lg-8 col-xl-6">
                 {% include "includes/readonly_conflict.html" %}
-                {% bootstrap_form form %}
+                {% bootstrap_form_errors form type='non_fields' %}
+                {% for field in form %}
+                    {% if field.name != 'severity' and field.name != 'cvss' and field.name != 'cvss_descriptor' %}
+                        {% bootstrap_field field %}
+                    {% endif %}
+                {% endfor %}
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+                    <h2 class="h4 mb-0" id="severity-assessment-title">Severity assessment</h2>
+                    <span data-live-severity-badge aria-live="polite" class="ms-auto" hidden></span>
+                </div>
+                <fieldset class="border rounded p-3 mb-3" aria-labelledby="severity-assessment-title">
+                    <div data-assessment-field="vector">
+                        <div class="mb-3">
+                            <div class="d-flex flex-wrap align-items-baseline justify-content-between gap-2 mb-2">
+                                <label class="form-label mb-0" for="{{ form.cvss_descriptor.id_for_label }}">{{ form.cvss_descriptor.label }}</label>
+                                <small class="text-info-emphasis ms-auto text-end" data-assessment-message="vector" aria-live="polite" hidden></small>
+                            </div>
+                            <div class="input-group">
+                                {{ form.cvss_descriptor }}
+                                <button type="button" class="btn btn-outline-secondary" data-clear-assessment="vector" aria-label="Clear CVSS vector" title="Clear CVSS vector" disabled><span class="bi bi-x-lg" aria-hidden="true"></span></button>
+                            </div>
+                            {% if form.cvss_descriptor.errors %}
+                                {% for error in form.cvss_descriptor.errors %}<div class="invalid-feedback d-block">{{ error }}</div>{% endfor %}
+                            {% endif %}
+                            <div class="small mt-1" data-cvss-live-status role="status" hidden></div>
+                            {% if form.cvss_descriptor.help_text %}<div class="form-text" id="{{ form.cvss_descriptor.auto_id }}_helptext">{{ form.cvss_descriptor.help_text }}</div>{% endif %}
+                        </div>
+                    </div>
+                    {% include "conformity/includes/cvss_vector_detail.html" with editable=True %}
+                    <div data-assessment-field="score">
+                        <div class="mb-3">
+                            <div class="d-flex flex-wrap align-items-baseline justify-content-between gap-2 mb-2">
+                                <label class="form-label mb-0" for="{{ form.cvss.id_for_label }}">{{ form.cvss.label }}</label>
+                                <small class="text-info-emphasis ms-auto text-end" data-assessment-message="score" aria-live="polite" hidden></small>
+                            </div>
+                            <div class="input-group">
+                                {{ form.cvss }}
+                                <button type="button" class="btn btn-outline-secondary" data-clear-assessment="score" aria-label="Clear CVSS score" title="Clear CVSS score" disabled><span class="bi bi-x-lg" aria-hidden="true"></span></button>
+                            </div>
+                            {% if form.cvss.errors %}
+                                {% for error in form.cvss.errors %}<div class="invalid-feedback d-block">{{ error }}</div>{% endfor %}
+                            {% endif %}
+                            {% if form.cvss.help_text %}<div class="form-text" id="{{ form.cvss.auto_id }}_helptext">{{ form.cvss.help_text }}</div>{% endif %}
+                        </div>
+                    </div>
+                    <div data-assessment-field="manual">
+                        <div class="mb-3">
+                            <div class="d-flex flex-wrap align-items-baseline justify-content-between gap-2 mb-2">
+                                <label class="form-label mb-0" for="{{ form.severity.id_for_label }}">{{ form.severity.label }}</label>
+                                <small class="text-info-emphasis ms-auto text-end" data-assessment-message="manual" aria-live="polite" hidden></small>
+                            </div>
+                            {% bootstrap_field form.severity show_label=False %}
+                        </div>
+                    </div>
+                    {% if object and object.cvss is not None %}
+                        <p class="small text-body-secondary mb-0">Last saved assessment: {{ object.get_severity_display }}{% if object.severity != 'OTHER' and object.severity != 'POS' %} ({{ object.cvss|floatformat:1 }}){% endif %}</p>
+                    {% endif %}
+                </fieldset>
                 {% if object %}
                     {% url 'conformity:finding_detail' object.pk as cancel_url %}
                 {% else %}
@@ -31,4 +89,7 @@
             </div>
         </div>
     </form>
+    {% assessment_definitions as assessment_config %}
+    {{ assessment_config|json_script:"finding-assessment-config" }}
+    <script src="{% static 'conformity/finding_assessment.js' %}" defer></script>
 {% endblock %}

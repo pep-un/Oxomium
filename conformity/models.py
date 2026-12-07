@@ -636,9 +636,22 @@ class Finding(models.Model):
         ordering = ['severity']
 
     def clean(self):
-        if self.cvss is not None and (self.cvss < 0.1 or self.cvss > 10.0):
-            raise ValidationError('CVSS must be between 0.1 and 10.0.')
+        from .services.finding_assessment import resolve_assessment
+
+        self.cvss, self.severity = resolve_assessment(
+            self.cvss_descriptor, self.cvss, self.severity
+        )
         super().clean()
+
+    def save(self, *args, **kwargs):
+        # Archiving is a technical update, not a reassessment of historical data.
+        fields = kwargs.get("update_fields")
+        assessment_fields = {"cvss", "cvss_descriptor", "severity"}
+        if fields is None or assessment_fields.intersection(fields):
+            self.clean()
+            if fields is not None:
+                kwargs["update_fields"] = set(fields) | assessment_fields
+        return super().save(*args, **kwargs)
 
     def __str__(self):
         return str(self.short_description)

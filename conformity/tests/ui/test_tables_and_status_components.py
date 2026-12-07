@@ -196,9 +196,10 @@ class FindingCvssBadgeTests(TestCase):
         )
 
         self.assertIn("text-bg-light text-dark border", html)
-        self.assertIn("Other (4.2)", html)
+        self.assertIn("Other</span>", html)
+        self.assertNotIn("(4.2)", html)
 
-    def test_missing_cvss_score_uses_dash(self):
+    def test_missing_cvss_score_has_no_parentheses(self):
         finding = Finding(severity=Finding.Severity.MINOR, cvss=None)
 
         html = render_to_string(
@@ -206,7 +207,8 @@ class FindingCvssBadgeTests(TestCase):
             {"finding": finding},
         )
 
-        self.assertIn("Minor (-)", html)
+        self.assertIn("Minor</span>", html)
+        self.assertNotIn("(-)", html)
 
 
 class RichTableInteractionTests(TestCase):

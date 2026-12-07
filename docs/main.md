@@ -36,6 +36,7 @@ Start with [Installation overview](installation/main.md).
 - [User feedback](features/user-feedback.md)
 - [Status and badge conventions](features/status-semantics.md)
 - [Form presentation conventions](features/form-conventions.md)
+- [Finding CVSS assessment](features/finding-cvss.md)
 
 ## Project information
 
