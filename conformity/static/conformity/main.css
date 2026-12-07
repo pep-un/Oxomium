@@ -279,3 +279,27 @@
     max-width: 100%;
     flex-shrink: 0;
 }
+
+
+/* Read-only CVSS choices: equal intrinsic columns, not full-width controls.
+   On narrow screens the group scrolls horizontally rather than shrinking labels. */
+.cvss-choice-scroll {
+    max-width: 100%;
+    overflow-x: auto;
+}
+.cvss-choice-group.btn-group {
+    display: inline-grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
+    width: max-content;
+    vertical-align: middle;
+}
+.cvss-choice-group > .btn {
+    white-space: nowrap;
+    cursor: default;
+    pointer-events: none;
+    opacity: 1;
+}
+.cvss-version-group > .btn {
+    min-width: 2.75rem;
+}
