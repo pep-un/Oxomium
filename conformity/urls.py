@@ -26,6 +26,7 @@ urlpatterns = [
 
     path('finding/', views.FindingIndexView.as_view(), name='finding_index'),
     path('finding/<int:pk>', views.FindingDetailView.as_view(), name='finding_detail'),
+    path('finding/cvss/assess', views.FindingCVSSAssessmentView.as_view(), name='finding_cvss_assess'),
     path('finding/create', views.FindingCreateView.as_view(), name='finding_create'),
     path('finding/update/<int:pk>', views.FindingUpdateView.as_view(), name='finding_form'),
     path('finding/export', views.FindingExportView.as_view(), name='finding_export'),
