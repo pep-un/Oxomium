@@ -281,7 +281,7 @@
 }
 
 
-/* Equal-width value cells; the metric heading has its own compact column. */
+/* CVSS groups use intrinsic equal grid tracks, independent of Bootstrap flex sizing. */
 .cvss-choice-scroll {
     max-width: 100%;
     overflow-x: auto;
@@ -289,7 +289,6 @@
 .cvss-choice-group.btn-group {
     display: inline-grid !important;
     grid-auto-flow: column;
-    grid-auto-columns: minmax(max-content, 1fr);
     width: max-content;
     vertical-align: middle;
     gap: 0;
@@ -297,20 +296,16 @@
 .cvss-metric-group.btn-group {
     grid-template-columns: max-content repeat(var(--cvss-value-count), minmax(0, 1fr));
 }
-/* Explicit equal tracks sized from the longest value, including in collapsed panels. */
-.cvss-metric-group.btn-group {
-    grid-template-columns: max-content repeat(var(--cvss-value-count), var(--cvss-choice-width));
-}
 .cvss-version-group.btn-group {
     grid-template-columns: repeat(4, 2.75rem);
 }
 .cvss-choice-group.btn-group > .btn {
     box-sizing: border-box;
     display: block;
-    width: auto !important;
+    width: 100% !important;
     min-width: 0;
     max-width: none;
-    margin-left: 0 !important;
+    margin: 0 !important;
     white-space: nowrap;
     cursor: default;
     pointer-events: none;
@@ -319,23 +314,7 @@
 }
 .cvss-choice-group > .cvss-metric-title {
     font-weight: 600;
-    background: var(--bs-secondary-bg);
-    color: var(--bs-emphasis-color);
-    border-color: var(--bs-secondary-color);
 }
 .cvss-choice-group > .btn:not(:first-child) {
     border-left-width: 0;
-}
-.cvss-choice-measure.btn-group {
-    position: fixed;
-    left: -10000px;
-    top: 0;
-    visibility: hidden;
-    display: inline-flex !important;
-    width: max-content;
-}
-.cvss-choice-measure.btn-group > .btn {
-    flex: none;
-    width: max-content !important;
-    border-left-width: 1px;
 }
