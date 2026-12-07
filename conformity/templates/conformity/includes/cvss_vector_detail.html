@@ -4,7 +4,11 @@
 <details class="border rounded mb-3" data-cvss-decoder{% if not editable %} data-stored-vector="{{ vector }}"{% endif %}>
     <summary class="p-3 fw-medium">
         <span class="bi bi-list-ul me-1" aria-hidden="true"></span> CVSS Vector Detail
-        <span class="float-end small text-body-secondary" data-cvss-version></span>
+        <span class="d-inline-flex flex-wrap gap-1 float-end small" data-cvss-version aria-label="CVSS version">
+            {% for version in definitions %}
+                <span class="rounded-pill border bg-body-tertiary text-body-secondary px-2 py-1" data-version="{{ version }}">{{ version }}</span>
+            {% endfor %}
+        </span>
     </summary>
     <div class="border-top p-3">
         {% if not editable %}
@@ -13,7 +17,7 @@
                 <button type="button" class="btn btn-sm btn-outline-secondary" data-cvss-copy aria-label="Copy CVSS vector"><span class="bi bi-copy" aria-hidden="true"></span> Copy</button>
             </div>
         {% endif %}
-        <p class="small text-body-secondary" data-cvss-status role="status"></p>
+        <p class="small text-body-secondary" data-cvss-status role="status" hidden></p>
         <div data-cvss-metrics></div>
         <a class="small" data-cvss-reference href="https://www.first.org/cvss/" target="_blank" rel="noopener noreferrer">FIRST CVSS reference <span class="bi bi-box-arrow-up-right" aria-hidden="true"></span></a>
         <noscript>Enable JavaScript to decode the vector locally.</noscript>
