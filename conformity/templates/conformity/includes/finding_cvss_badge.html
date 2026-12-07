@@ -1,15 +1,5 @@
-{% with score=finding.cvss|floatformat:1 %}
-    {% if finding.severity == "CRT" %}
-        <span class="badge rounded-pill cvss-badge{% if table_badge %} w-100 text-wrap{% endif %} text-bg-dark">Critical{% if finding.cvss is not None %} ({{ score }}){% endif %}</span>
-    {% elif finding.severity == "MAJ" %}
-        <span class="badge rounded-pill cvss-badge{% if table_badge %} w-100 text-wrap{% endif %} text-bg-danger">Major{% if finding.cvss is not None %} ({{ score }}){% endif %}</span>
-    {% elif finding.severity == "MIN" %}
-        <span class="badge rounded-pill cvss-badge{% if table_badge %} w-100 text-wrap{% endif %} text-bg-warning">Minor{% if finding.cvss is not None %} ({{ score }}){% endif %}</span>
-    {% elif finding.severity == "OBS" %}
-        <span class="badge rounded-pill cvss-badge{% if table_badge %} w-100 text-wrap{% endif %} text-bg-info">Opportunity{% if finding.cvss is not None %} ({{ score }}){% endif %}</span>
-    {% elif finding.severity == "OTHER" %}
-        <span class="badge rounded-pill cvss-badge{% if table_badge %} w-100 text-wrap{% endif %} text-bg-light text-dark border">Other</span>
-    {% elif finding.severity == "POS" %}
-        <span class="badge rounded-pill cvss-badge{% if table_badge %} w-100 text-wrap{% endif %} text-bg-success">Positive</span>
-    {% endif %}
-{% endwith %}
+{% load cvss_tags %}
+{% cvss_badge_style finding.severity as badge %}
+{% if badge %}
+    <span class="badge rounded-pill cvss-badge{% if table_badge %} w-100 text-wrap{% endif %} {{ badge.classes }}">{{ badge.label }}{% if badge.show_score and finding.cvss is not None %} ({{ finding.cvss|floatformat:1 }}){% endif %}</span>
+{% endif %}
