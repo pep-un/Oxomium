@@ -86,10 +86,11 @@ class FindingForm(ModelForm):
         self.fields['severity'].required = False
         self.fields['cvss_descriptor'].strip = False
         self.fields['cvss_descriptor'].widget.attrs['class'] = 'form-control'
+        self.fields['cvss'].label = _('CVSS Score')
         self.fields['cvss'].widget.attrs['class'] = 'form-control'
         self.fields['cvss'].widget.attrs.update({'min': '0', 'max': '10', 'step': '0.1'})
         self.fields['severity'].help_text = _('Select a severity manually only when no CVSS score or vector is provided.')
-        self.fields['cvss_descriptor'].help_text = _('Paste a CVSS vector (2.0, 3.0, 3.1 or 4.0). Score and severity are calculated on save.')
+        self.fields['cvss_descriptor'].help_text = _('Paste a CVSS vector (2.0, 3.0, 3.1 or 4.0). Score and severity are calculated automatically.')
         self.fields['cvss'].help_text = _('Optional manual score from 0.0 to 10.0; ignored when a vector is provided.')
 
         # Only lock the audit when creating a finding from an audit page.
