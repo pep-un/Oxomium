@@ -13,7 +13,7 @@
     <div class="border-top p-3">
         {% if not editable %}
             <div class="d-flex align-items-start gap-2 mb-3">
-                <code class="text-break flex-grow-1" >{{ vector }}</code>
+                <pre class="overflow-x-auto flex-grow-1 mb-0"><code>{{ vector }}</code></pre>
                 <button type="button" class="btn btn-sm btn-outline-secondary" data-cvss-copy aria-label="Copy CVSS vector"><span class="bi bi-copy" aria-hidden="true"></span> Copy</button>
             </div>
         {% endif %}
