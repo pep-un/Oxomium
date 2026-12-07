@@ -44,7 +44,7 @@
         probe.classList.add("cvss-choice-measure");
         probe.setAttribute("aria-hidden", "true");
         document.body.append(probe);
-        const width = Math.ceil(Math.max(...Array.from(probe.children,
+        const width = Math.ceil(Math.max(...Array.from(probe.querySelectorAll('[data-cvss-value]'),
             choice => choice.getBoundingClientRect().width)));
         probe.remove();
         if (width > 0) group.style.setProperty("--cvss-choice-width", width + "px");
@@ -149,20 +149,18 @@
                     const explicit = owns(result.values, key);
                     const value = result.values[key];
                     const invalid = explicit ? !owns(metric.values, value) : metric.required;
-                    const selected = explicit ? key + ":" + value : metric.required ? "Missing" : "Not provided";
                     const row = element("div", "border-bottom py-2");
-                    const heading = element("div", "d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-1");
-                    heading.append(element("span", "small fw-medium", metric.name + " (" + key + ")"));
-                    heading.append(element("code", "small text-break " + (invalid ? "text-danger" : "text-body-secondary"), selected));
-                    row.append(heading);
                     const scroll = element("div", "cvss-choice-scroll");
-                    const choices = element("div", "btn-group btn-group-sm cvss-choice-group");
+                    const choices = element("div", "btn-group btn-group-sm cvss-choice-group cvss-metric-group");
+                    choices.style.setProperty("--cvss-value-count", Object.keys(metric.values).length);
+                    choices.append(element("span", "btn cvss-metric-title", metric.name + " (" + key + ")"));
                     choices.setAttribute("role", "group");
                     choices.setAttribute("aria-label", metric.name);
                     for (const [code, name] of Object.entries(metric.values)) {
                         const active = explicit && value === code;
                         const choice = element("span", "btn " +
                             (active ? "btn-primary" : "btn-outline-secondary"));
+                        choice.dataset.cvssValue = code;
                         if (active) {
                             const check = element("span", "bi bi-check me-1");
                             check.setAttribute("aria-hidden", "true");
@@ -175,6 +173,7 @@
                     equalizeChoices(choices);
                     scroll.append(choices);
                     row.append(scroll);
+                    if (invalid) row.append(element("div", "small text-danger mt-1", explicit ? "Invalid value: " + value : "Missing required metric"));
                     const explanation = key === "S" ? (result.version === "4.0" ? "Potential human safety consequences." : "Whether impact crosses a security authority boundary.") :
                         descriptions[key] || (key.startsWith("M") ? "Environment-specific adjustment of the corresponding base metric." : "");
                     if (explanation) row.append(element("div", "small text-body-secondary mt-1", explanation));
