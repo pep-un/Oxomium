@@ -15,7 +15,7 @@
 
 {% block content %}
 
-    <form class="form" method="post" action="" data-finding-assessment>
+    <form class="form" method="post" action="" data-finding-assessment data-cvss-assess-url="{% url 'conformity:finding_cvss_assess' %}">
         {% csrf_token %}
         <div class="row justify-content-center">
             <div class="col-12 col-lg-8 col-xl-6">
@@ -27,7 +27,7 @@
                     {% endif %}
                 {% endfor %}
                 <fieldset class="border rounded p-3 mb-3">
-                    <legend class="float-none w-auto px-2 fs-6">Assessment</legend>
+                    <legend class="float-none w-auto px-2 fs-6">Severity assessment</legend>
                     <div data-assessment-field="vector">
                         <div class="mb-3">
                             <div class="d-flex flex-wrap align-items-baseline justify-content-between gap-2 mb-2">
@@ -41,6 +41,7 @@
                             {% if form.cvss_descriptor.errors %}
                                 {% for error in form.cvss_descriptor.errors %}<div class="invalid-feedback d-block">{{ error }}</div>{% endfor %}
                             {% endif %}
+                            <div class="small mt-1" data-cvss-live-status role="status" hidden></div>
                             {% if form.cvss_descriptor.help_text %}<div class="form-text" id="{{ form.cvss_descriptor.auto_id }}_helptext">{{ form.cvss_descriptor.help_text }}</div>{% endif %}
                         </div>
                     </div>
