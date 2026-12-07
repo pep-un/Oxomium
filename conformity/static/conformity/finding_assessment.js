@@ -12,6 +12,8 @@
     const message = (key, text, locked = false) => {
         const node = form.querySelector('[data-assessment-message="' + key + '"]');
         node.replaceChildren();
+        node.hidden = !locked || !text;
+        if (!locked || !text) return;
         if (locked) {
             const icon = document.createElement("span");
             icon.className = "bi bi-lock me-1";
@@ -59,14 +61,14 @@
         }
         clearVector.disabled = readonly || !hasVector;
         clearScore.disabled = readonly || !hasScore || hasVector || positive;
-        message("vector", positive ? "CVSS is not applicable to positive findings." :
-            "Paste a vector to calculate score and severity on save.", positive);
-        message("score", hasVector ? "Calculated automatically from the vector." :
-            positive ? "No score for positive findings." :
-            other ? "Other comments have a score of 0.0." :
-            "Enter a manual score if no vector is available.", score.disabled);
-        message("manual", severity.disabled ?
-            (readonly ? "This finding is read-only." : "Severity is derived from CVSS.") : "", severity.disabled);
+        message("vector", readonly ? "Read-only finding." :
+            "Not applicable to positive findings.", vector.disabled);
+        message("score", readonly ? "Read-only finding." :
+            hasVector ? "Calculated from CVSS vector." :
+            positive ? "Not applicable to positive findings." :
+            "Fixed at 0.0 for other comments.", score.disabled);
+        message("manual", readonly ? "Read-only finding." :
+            "Severity is derived from CVSS.", severity.disabled);
         score.setCustomValidity(!score.disabled && hasScore && !valid ?
             "Enter a score from 0.0 to 10.0 with at most one decimal place." : "");
     };
