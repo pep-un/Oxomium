@@ -1,0 +1,74 @@
+from decimal import Decimal
+
+from django.core.exceptions import ValidationError
+from django.test import SimpleTestCase, TestCase
+
+from conformity.forms import FindingForm
+from conformity.models import Audit, Finding, Organization
+from conformity.services.finding_assessment import assess_vector, resolve_assessment
+
+
+class CVSSAssessmentTests(SimpleTestCase):
+    def test_reference_base_vectors(self):
+        for version, vector, expected in (
+            ("2.0", "AV:N/AC:L/Au:N/C:C/I:C/A:C", "10.0"),
+            ("3.0", "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "9.8"),
+            ("3.1", "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "9.8"),
+            ("4.0", "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H", "10.0"),
+        ):
+            with self.subTest(version=version):
+                self.assertEqual(assess_vector(vector), (version, Decimal(expected)))
+
+    def test_manual_boundaries(self):
+        for score, expected in (
+            ("0.0", "OTHER"), ("0.1", "OBS"), ("3.9", "OBS"),
+            ("4.0", "MIN"), ("6.9", "MIN"), ("7.0", "MAJ"),
+            ("8.9", "MAJ"), ("9.0", "CRT"), ("10.0", "CRT"),
+        ):
+            with self.subTest(score=score):
+                self.assertEqual(resolve_assessment("", score, "OBS"), (Decimal(score), expected))
+
+    def test_invalid_inputs(self):
+        for score in ("-0.1", "10.1", "7.55", "NaN", "Infinity"):
+            with self.subTest(score=score), self.assertRaises(ValidationError):
+                resolve_assessment("", score, "OBS")
+        for vector in ("CVSS:5.0/AV:N", "CVSS:3.1/AV:N", "not a vector"):
+            with self.subTest(vector=vector), self.assertRaises(ValidationError):
+                resolve_assessment(vector, None, "OBS")
+
+    def test_special_categories(self):
+        self.assertEqual(resolve_assessment("", None, "OTHER"), (Decimal("0.0"), "OTHER"))
+        self.assertEqual(resolve_assessment("", None, "POS"), (None, "POS"))
+        self.assertEqual(resolve_assessment("", None, "MIN"), (None, "MIN"))
+        with self.assertRaises(ValidationError):
+            resolve_assessment("", 0, "POS")
+
+
+class FindingCVSSPersistenceTests(TestCase):
+    @classmethod
+    def setUpTestData(cls):
+        organization = Organization.objects.create(name="CVSS test org")
+        cls.audit = Audit.objects.create(name="CVSS test audit", organization=organization)
+
+    def test_orm_calculates_score_and_severity(self):
+        vector = "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        finding = Finding.objects.create(audit=self.audit, short_description="Test", cvss_descriptor=vector)
+        finding.refresh_from_db()
+        self.assertEqual(finding.cvss, 9.8)
+        self.assertEqual(finding.severity, "CRT")
+        self.assertEqual(finding.cvss_descriptor, vector)
+
+    def test_form_reports_invalid_vector(self):
+        form = FindingForm(data={"audit": self.audit.pk, "short_description": "Test",
+                                 "severity": "OBS", "cvss_descriptor": "CVSS:3.1/AV:N"})
+        self.assertFalse(form.is_valid())
+        self.assertIn("cvss_descriptor", form.errors)
+
+    def test_archive_update_does_not_reclassify_historical_data(self):
+        finding = Finding.objects.create(audit=self.audit, short_description="Historical")
+        Finding.objects.filter(pk=finding.pk).update(cvss=9.8, severity="OBS")
+        finding.refresh_from_db()
+        finding.archived = True
+        finding.save(update_fields=["archived"])
+        finding.refresh_from_db()
+        self.assertEqual(finding.severity, "OBS")
