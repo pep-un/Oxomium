@@ -30,9 +30,21 @@
     if (vector.value || (score.value !== "" && manualSeverity !== "OTHER")) {
         manualSeverity = "OBS";
     }
-    const automatic = new Option("Automatically determined on save", "__auto__");
+    const automatic = new Option("Automatically determined", "__auto__");
     severity.add(automatic);
     automatic.hidden = true;
+
+    let assessment = null;
+    let timer;
+    let controller;
+    let generation = 0;
+    const liveStatus = form.querySelector("[data-cvss-live-status]");
+    const showStatus = (text = "", error = false) => {
+        liveStatus.textContent = text;
+        liveStatus.hidden = !text;
+        liveStatus.classList.toggle("text-danger", error);
+        liveStatus.classList.toggle("text-body-secondary", !error);
+    };
 
     const sync = () => {
         const hasVector = vector.value !== "";
@@ -47,10 +59,11 @@
         score.disabled = readonly || hasVector || positive || other;
         severity.disabled = readonly || hasVector || hasScore;
         severity.required = !severity.disabled;
-        score.placeholder = hasVector ? "Calculated on save" : "0.0 – 10.0";
+        score.placeholder = hasVector ? "Calculated automatically" : "0.0 – 10.0";
         if (!readonly) {
             if (hasVector) {
-                severity.value = "__auto__";
+                score.value = assessment ? assessment.score : "";
+                severity.value = assessment ? assessment.severity : "__auto__";
             } else if (hasScore) {
                 severity.value = valid ? classify(n) : "__auto__";
             } else {
@@ -73,10 +86,46 @@
             "Enter a score from 0.0 to 10.0 with at most one decimal place." : "");
     };
 
-    vector.addEventListener("input", () => {
-        // A vector replaces the manual score. Clearing it restores manual entry.
-        if (vector.value !== "") score.value = "";
+    const refreshAssessment = () => {
+        if (readonly) return;
+        const requestId = ++generation;
+        clearTimeout(timer);
+        controller?.abort();
+        assessment = null;
+        const value = vector.value;
+        showStatus();
         sync();
+        if (!value) return;
+        showStatus("Calculating CVSS…");
+        timer = setTimeout(async () => {
+            controller = new AbortController();
+            try {
+                const response = await fetch(form.dataset.cvssAssessUrl, {
+                    method: "POST",
+                    credentials: "same-origin",
+                    headers: {"X-CSRFToken": form.elements.csrfmiddlewaretoken.value},
+                    body: new URLSearchParams({vector: value}),
+                    signal: controller.signal,
+                });
+                const data = await response.json();
+                if (requestId !== generation || value !== vector.value) return;
+                if (!response.ok) {
+                    showStatus(data.error || "Unable to calculate CVSS.", true);
+                    return;
+                }
+                assessment = data;
+                showStatus();
+                sync();
+            } catch (error) {
+                if (error.name === "AbortError" || requestId !== generation) return;
+                showStatus("Live calculation unavailable. The vector will be validated on save.", true);
+            }
+        }, 250);
+    };
+
+    vector.addEventListener("input", () => {
+        score.value = "";
+        refreshAssessment();
     });
     // Do not round invalid input or interfere with typing a decimal separator.
     const formatScore = () => {
@@ -99,7 +148,7 @@
     clearVector.addEventListener("click", () => {
         vector.value = "";
         score.value = "";
-        sync();
+        refreshAssessment();
         vector.focus();
     });
     clearScore.addEventListener("click", () => {
@@ -108,5 +157,6 @@
         score.focus();
     });
     formatScore();
-    sync();
+    if (!readonly && vector.value) refreshAssessment();
+    else sync();
 })();
