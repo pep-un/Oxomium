@@ -1,7 +1,7 @@
 {% extends "conformity/main.html" %}
 {% load django_bootstrap5 %}
 {% load ui_tags %}
-{% load static %}
+{% load static cvss_tags %}
 
 {% block header %}
 {% if object %}
@@ -89,5 +89,7 @@
             </div>
         </div>
     </form>
+    {% assessment_definitions as assessment_config %}
+    {{ assessment_config|json_script:"finding-assessment-config" }}
     <script src="{% static 'conformity/finding_assessment.js' %}" defer></script>
 {% endblock %}
