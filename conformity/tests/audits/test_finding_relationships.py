@@ -38,6 +38,8 @@ class AuditFindingRelationshipTests(TestCase):
         with self.assertRaises(ValidationError):
             f.clean()
 
+        f.refresh_from_db()
+
         # update_archived with actions
         a1 = Action.objects.create(title="A", organization=self.org, status=Action.Status.ANALYSING)
         a1.associated_findings.add(f)
