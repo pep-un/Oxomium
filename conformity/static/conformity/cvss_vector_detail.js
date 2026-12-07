@@ -167,16 +167,15 @@
                     const value = result.values[key];
                     const invalid = explicit ? !owns(metric.values, value) : metric.required;
                     const row = element("div", "border-bottom py-2");
-                    const scroll = element("div", "cvss-choice-scroll");
-                    const choices = element("div", "btn-group btn-group-sm cvss-choice-group cvss-metric-group");
-                    choices.style.setProperty("--cvss-value-count", Object.keys(metric.values).length);
-                    choices.append(element("span", "btn btn-secondary cvss-metric-title", metric.name + " (" + key + ")"));
+                    const scroll = element("div", "overflow-x-auto");
+                    const choices = element("div", "btn-group btn-group-sm");
+                    choices.append(element("span", "btn btn-secondary fw-semibold pe-none text-nowrap", metric.name + " (" + key + ")"));
                     choices.dataset.metricKey = key;
                     choices.setAttribute("role", "group");
                     choices.setAttribute("aria-label", metric.name);
                     for (const [code, name] of Object.entries(metric.values)) {
                         const active = explicit && value === code;
-                        const choice = element(input ? "button" : "span", "btn " +
+                        const choice = element(input ? "button" : "span", "btn text-nowrap " + (!input ? "pe-none " : "") +
                             (active ? "btn-primary" : "btn-outline-secondary"));
                         choice.dataset.cvssValue = code;
                         if (input) {
@@ -224,7 +223,12 @@
         if (input) {
             input.addEventListener("input", render);
             // Positive findings and archived forms can lock the source input.
-            new MutationObserver(render).observe(input, {attributes: true, attributeFilter: ["disabled"]});
+            let wasDisabled = input.disabled;
+            new MutationObserver(() => {
+                if (wasDisabled === input.disabled) return;
+                wasDisabled = input.disabled;
+                render();
+            }).observe(input, {attributes: true, attributeFilter: ["disabled"]});
             panel.closest("form").querySelector('[data-clear-assessment="vector"]')?.addEventListener("click", () => queueMicrotask(render));
         }
         panel.querySelector("[data-cvss-copy]")?.addEventListener("click", async event => {
