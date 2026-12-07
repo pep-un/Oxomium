@@ -23,7 +23,7 @@ CVSS is optional. A Finding can have a vector, a manual score, or a manually sel
 | `conformity/static/conformity/cvss_vector_detail.js` | Parse, serialize, display and edit the vector |
 | `conformity/templates/conformity/includes/cvss_vector_detail.html` | Shared editor/detail markup |
 
-The server uses the pinned [Red Hat CVSS library](https://github.com/RedHatProductSecurity/cvss) (`cvss==3.6`). Do not implement the scoring algorithms in JavaScript. The browser uses Django's JSON script tags for the shared metric definitions, thresholds and badge styles. All requests stay within Oxomium. The interface uses the project's existing Bootstrap classes; no new custom CSS is needed.
+The server uses the [Red Hat CVSS library](https://github.com/RedHatProductSecurity/cvss) (`cvss`). Do not implement the scoring algorithms in JavaScript. The browser uses Django's JSON script tags for the shared metric definitions, thresholds and badge styles. All requests stay within Oxomium. The interface uses the project's existing Bootstrap classes; no new custom CSS is needed.
 
 Editor changes dispatch the vector field's native input event, just like typing or pasting. The assessment script debounces requests and ignores stale responses. The server validates again on save. A regular technical archive update does not reassess historical data; queryset updates and bulk operations bypass model save and must not be used to write assessments without explicit validation.
 
