@@ -85,6 +85,8 @@ class FindingForm(ModelForm):
         super(FindingForm, self).__init__(*args, **kwargs)
         self.fields['severity'].required = False
         self.fields['cvss_descriptor'].strip = False
+        self.fields['cvss_descriptor'].widget.attrs['class'] = 'form-control'
+        self.fields['cvss'].widget.attrs['class'] = 'form-control'
         self.fields['cvss'].widget.attrs.update({'min': '0', 'max': '10', 'step': '0.1'})
         self.fields['severity'].help_text = _('Select a severity manually only when no CVSS score or vector is provided.')
         self.fields['cvss_descriptor'].help_text = _('Paste a CVSS vector (2.0, 3.0, 3.1 or 4.0). Score and severity are calculated on save.')
