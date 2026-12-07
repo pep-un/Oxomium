@@ -50,7 +50,7 @@
         const errors = [];
         const order = schema.groups.flatMap(group => group.keys);
         let previous = -1;
-        for (const token of body.split("/")) {
+        for (const token of body ? body.split("/") : []) {
             const parts = token.split(":");
             const [key, value] = parts;
             if (parts.length !== 2 || !owns(schema.metrics, key)) {
@@ -82,9 +82,37 @@
         const versionPills = Array.from(versionLabel.querySelectorAll("[data-version]"));
         versionPills.sort((a, b) => a.dataset.version.localeCompare(b.dataset.version));
         versionLabel.replaceChildren(...versionPills);
+        const canEdit = () => Boolean(input && !input.disabled);
+        const writeVector = (version, values) => {
+            if (!canEdit()) return;
+            const schema = definitions[version];
+            const tokens = schema.groups.flatMap(group => group.keys)
+                .filter(key => owns(values, key) && owns(schema.metrics[key].values, values[key]))
+                .map(key => key + ":" + values[key]);
+            input.value = "CVSS:" + version + "/" + tokens.join("/");
+            input.dispatchEvent(new Event("input", {bubbles: true}));
+        };
+        for (const pill of versionPills) {
+            if (pill.tagName !== "BUTTON") continue;
+            pill.addEventListener("click", event => {
+                event.preventDefault();
+                event.stopPropagation();
+                if (!canEdit()) return;
+                const current = decode(raw());
+                const version = pill.dataset.version;
+                if (current.version === version) { panel.open = true; return; }
+                if (raw() && !window.confirm("Change CVSS version? The current vector will be cleared.")) return;
+                panel.open = true;
+                writeVector(version, Object.create(null));
+            });
+        }
         const highlightVersion = version => {
             for (const pill of versionPills) {
                 const active = pill.dataset.version === version;
+                if (pill.tagName === "BUTTON") {
+                    pill.disabled = !canEdit();
+                    pill.setAttribute("aria-pressed", String(active));
+                }
                 pill.classList.toggle("btn-warning", active);
                 pill.classList.toggle("btn-outline-secondary", !active);
                 if (active) pill.setAttribute("aria-current", "true");
@@ -104,7 +132,7 @@
             status.textContent = "";
             status.className = "small text-body-secondary";
             reference.href = "https://www.first.org/cvss/";
-            if (!vector) { status.hidden = false; status.textContent = "No CVSS vector provided."; return; }
+            if (!vector) { status.hidden = false; status.textContent = canEdit() ? "Select a CVSS version to start, or paste a vector." : "No CVSS vector provided."; return; }
             const result = decode(vector);
             if (result.errors.length) {
                 status.hidden = false;
@@ -143,13 +171,33 @@
                     const choices = element("div", "btn-group btn-group-sm cvss-choice-group cvss-metric-group");
                     choices.style.setProperty("--cvss-value-count", Object.keys(metric.values).length);
                     choices.append(element("span", "btn btn-primary cvss-metric-title", metric.name + " (" + key + ")"));
+                    choices.dataset.metricKey = key;
                     choices.setAttribute("role", "group");
                     choices.setAttribute("aria-label", metric.name);
                     for (const [code, name] of Object.entries(metric.values)) {
                         const active = explicit && value === code;
-                        const choice = element("span", "btn " +
+                        const choice = element(input ? "button" : "span", "btn " +
                             (active ? "btn-warning" : "btn-outline-secondary"));
                         choice.dataset.cvssValue = code;
+                        if (input) {
+                            choice.type = "button";
+                            choice.disabled = !canEdit();
+                            choice.setAttribute("aria-pressed", String(active));
+                            choice.addEventListener("click", () => {
+                                if (!canEdit()) return;
+                                const current = decode(raw());
+                                if (current.version !== result.version) return;
+                                const updated = Object.assign(Object.create(null), current.values);
+                                if (!metric.required && (code === "X" || code === "ND")) delete updated[key];
+                                else updated[key] = code;
+                                writeVector(current.version, updated);
+                                // Restore keyboard focus after replacing the rendered groups.
+                                const replacement = Array.from(metrics.querySelectorAll("button[data-cvss-value]"))
+                                    .find(button => button.dataset.cvssValue === code &&
+                                        button.closest("[data-metric-key]")?.dataset.metricKey === key);
+                                replacement?.focus({preventScroll: true});
+                            });
+                        }
                         if (active) {
                             const check = element("span", "bi bi-check me-1");
                             check.setAttribute("aria-hidden", "true");
@@ -175,6 +223,8 @@
         // Refresh on input and on programmatic clearing by the existing reset button.
         if (input) {
             input.addEventListener("input", render);
+            // Positive findings and archived forms can lock the source input.
+            new MutationObserver(render).observe(input, {attributes: true, attributeFilter: ["disabled"]});
             panel.closest("form").querySelector('[data-clear-assessment="vector"]')?.addEventListener("click", () => queueMicrotask(render));
         }
         panel.querySelector("[data-cvss-copy]")?.addEventListener("click", async event => {
