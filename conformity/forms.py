@@ -83,6 +83,9 @@ class FindingForm(ModelForm):
         fields = ['name', 'audit', 'severity', 'short_description', 'description', 'observation', 'recommendation', 'reference', 'cvss', 'cvss_descriptor', 'archived']
     def __init__(self, *args, **kwargs):
         super(FindingForm, self).__init__(*args, **kwargs)
+        self.fields['cvss_descriptor'].strip = False
+        self.fields['cvss_descriptor'].help_text = _('Paste a CVSS vector (2.0, 3.0, 3.1 or 4.0). Score and severity are calculated on save.')
+        self.fields['cvss'].help_text = _('Optional manual score from 0.0 to 10.0; ignored when a vector is provided.')
 
         # Only lock the audit when creating a finding from an audit page.
         # Existing findings carry their audit in initial too and must stay editable.
