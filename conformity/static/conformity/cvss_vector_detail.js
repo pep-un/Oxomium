@@ -38,17 +38,6 @@
         if (text !== undefined) node.textContent = text;
         return node;
     };
-    // Measure outside the collapsed details so hidden panels also get real widths.
-    const equalizeChoices = group => {
-        const probe = group.cloneNode(true);
-        probe.classList.add("cvss-choice-measure");
-        probe.setAttribute("aria-hidden", "true");
-        document.body.append(probe);
-        const width = Math.ceil(Math.max(...Array.from(probe.querySelectorAll('[data-cvss-value]'),
-            choice => choice.getBoundingClientRect().width)));
-        probe.remove();
-        if (width > 0) group.style.setProperty("--cvss-choice-width", width + "px");
-    };
     const decode = raw => {
         const match = /^CVSS:(2\.0|3\.0|3\.1|4\.0)\//.exec(raw);
         const version = match ? match[1] :
@@ -96,7 +85,7 @@
         const highlightVersion = version => {
             for (const pill of versionPills) {
                 const active = pill.dataset.version === version;
-                pill.classList.toggle("btn-primary", active);
+                pill.classList.toggle("btn-warning", active);
                 pill.classList.toggle("btn-outline-secondary", !active);
                 if (active) pill.setAttribute("aria-current", "true");
                 else pill.removeAttribute("aria-current");
@@ -153,13 +142,13 @@
                     const scroll = element("div", "cvss-choice-scroll");
                     const choices = element("div", "btn-group btn-group-sm cvss-choice-group cvss-metric-group");
                     choices.style.setProperty("--cvss-value-count", Object.keys(metric.values).length);
-                    choices.append(element("span", "btn cvss-metric-title", metric.name + " (" + key + ")"));
+                    choices.append(element("span", "btn btn-primary cvss-metric-title", metric.name + " (" + key + ")"));
                     choices.setAttribute("role", "group");
                     choices.setAttribute("aria-label", metric.name);
                     for (const [code, name] of Object.entries(metric.values)) {
                         const active = explicit && value === code;
                         const choice = element("span", "btn " +
-                            (active ? "btn-primary" : "btn-outline-secondary"));
+                            (active ? "btn-warning" : "btn-outline-secondary"));
                         choice.dataset.cvssValue = code;
                         if (active) {
                             const check = element("span", "bi bi-check me-1");
@@ -170,7 +159,6 @@
                         choice.append(document.createTextNode(name + " (" + code + ")"));
                         choices.append(choice);
                     }
-                    equalizeChoices(choices);
                     scroll.append(choices);
                     row.append(scroll);
                     if (invalid) row.append(element("div", "small text-danger mt-1", explicit ? "Invalid value: " + value : "Missing required metric"));
