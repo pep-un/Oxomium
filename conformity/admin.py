@@ -102,10 +102,12 @@ class ControlPointAdmin(ImportExportModelAdmin):
 class FindingResources(resources.ModelResource):
     class Meta:
         model = Finding
+        clean_model_instances = True
+        use_bulk = False
 
 
 class FindingAdmin(ImportExportModelAdmin):
-    ressource_class = Finding
+    resource_classes = [FindingResources]
     list_select_related = ['audit']
 
 
