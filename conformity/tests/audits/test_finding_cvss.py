@@ -170,3 +170,45 @@ class CVSSLiveAssessmentTests(TestCase):
                 self.assertEqual(response.status_code, 400)
                 self.assertIn("error", response.json())
         self.assertEqual(self.client.get(self.url).status_code, 405)
+
+
+class CVSSPresentationTests(SimpleTestCase):
+    def test_shared_thresholds_match_server_classification(self):
+        from conformity.services.finding_assessment import severity_from_score
+        from conformity.templatetags.cvss_tags import assessment_definitions
+
+        config = assessment_definitions()
+        for tenth in range(101):
+            score = Decimal(tenth) / 10
+            expected = next(code for minimum, code in config["thresholds"]
+                            if score >= Decimal(str(minimum)))
+            self.assertEqual(severity_from_score(score), expected)
+
+    def test_badges_use_shared_styles_and_hide_inapplicable_scores(self):
+        from django.template.loader import render_to_string
+        from conformity.templatetags.cvss_tags import assessment_definitions
+
+        for code, style in assessment_definitions()["badges"].items():
+            for score in (None, 0.0, 9.8):
+                with self.subTest(code=code, score=score):
+                    html = render_to_string(
+                        "conformity/includes/finding_cvss_badge.html",
+                        {"finding": Finding(severity=code, cvss=score)},
+                    )
+                    self.assertIn(style["classes"], html)
+                    self.assertIn(style["label"], html)
+                    self.assertNotIn("()", html)
+                    self.assertEqual("(" in html, style["show_score"] and score is not None)
+
+    def test_only_editable_decoder_has_version_buttons(self):
+        from django.template.loader import render_to_string
+
+        for editable in (True, False):
+            with self.subTest(editable=editable):
+                html = render_to_string(
+                    "conformity/includes/cvss_vector_detail.html",
+                    {"editable": editable, "vector": "CVSS:3.1/AV:N"},
+                )
+                self.assertEqual('aria-pressed="false"' in html, editable)
+                self.assertNotIn('style="', html)
+                self.assertIn('data-version="4.0"', html)
