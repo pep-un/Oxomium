@@ -46,6 +46,26 @@
         liveStatus.classList.toggle("text-body-secondary", !error);
     };
 
+    const badge = form.querySelector("[data-live-severity-badge]");
+    const badgeStyles = {
+        CRT: ["Critical", "text-bg-dark"],
+        MAJ: ["Major", "text-bg-danger"],
+        MIN: ["Minor", "text-bg-warning"],
+        OBS: ["Opportunity", "text-bg-info"],
+        OTHER: ["Other", "text-bg-light text-dark border"],
+        POS: ["Positive", "text-bg-success"],
+    };
+    const updateBadge = () => {
+        const code = severity.value;
+        const style = badgeStyles[code];
+        badge.hidden = !style;
+        if (!style) return;
+        const value = Number(score.value);
+        const showScore = code !== "POS" && code !== "OTHER" && score.value !== "" &&
+            Number.isFinite(value) && value >= 0 && value <= 10;
+        badge.className = "ms-auto badge rounded-pill cvss-badge " + style[1];
+        badge.textContent = style[0] + (showScore ? " (" + value.toFixed(1) + ")" : "");
+    };
     const sync = () => {
         const hasVector = vector.value !== "";
         const positive = !hasVector && manualSeverity === "POS";
@@ -82,6 +102,7 @@
             "Fixed at 0.0 for other comments.", score.disabled);
         message("manual", readonly ? "Read-only finding." :
             "Severity is derived from CVSS.", severity.disabled);
+        updateBadge();
         score.setCustomValidity(!score.disabled && hasScore && !valid ?
             "Enter a score from 0.0 to 10.0 with at most one decimal place." : "");
     };
