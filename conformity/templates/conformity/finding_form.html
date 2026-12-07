@@ -30,7 +30,10 @@
                     <legend class="float-none w-auto px-2 fs-6">Assessment</legend>
                     <div data-assessment-field="vector">
                         <div class="mb-3">
-                            <label class="form-label" for="{{ form.cvss_descriptor.id_for_label }}">{{ form.cvss_descriptor.label }}</label>
+                            <div class="d-flex flex-wrap align-items-baseline justify-content-between gap-2 mb-2">
+                                <label class="form-label mb-0" for="{{ form.cvss_descriptor.id_for_label }}">{{ form.cvss_descriptor.label }}</label>
+                                <small class="text-info-emphasis ms-auto text-end" data-assessment-message="vector" aria-live="polite" hidden></small>
+                            </div>
                             <div class="input-group">
                                 {{ form.cvss_descriptor }}
                                 <button type="button" class="btn btn-outline-secondary" data-clear-assessment="vector" aria-label="Clear CVSS vector" title="Clear CVSS vector" disabled><span class="bi bi-x-lg" aria-hidden="true"></span></button>
@@ -40,11 +43,13 @@
                             {% endif %}
                             {% if form.cvss_descriptor.help_text %}<div class="form-text" id="{{ form.cvss_descriptor.auto_id }}_helptext">{{ form.cvss_descriptor.help_text }}</div>{% endif %}
                         </div>
-                        <small class="text-body-secondary d-block" data-assessment-message="vector"></small>
                     </div>
                     <div data-assessment-field="score">
                         <div class="mb-3">
-                            <label class="form-label" for="{{ form.cvss.id_for_label }}">{{ form.cvss.label }}</label>
+                            <div class="d-flex flex-wrap align-items-baseline justify-content-between gap-2 mb-2">
+                                <label class="form-label mb-0" for="{{ form.cvss.id_for_label }}">{{ form.cvss.label }}</label>
+                                <small class="text-info-emphasis ms-auto text-end" data-assessment-message="score" aria-live="polite" hidden></small>
+                            </div>
                             <div class="input-group">
                                 {{ form.cvss }}
                                 <button type="button" class="btn btn-outline-secondary" data-clear-assessment="score" aria-label="Clear CVSS score" title="Clear CVSS score" disabled><span class="bi bi-x-lg" aria-hidden="true"></span></button>
@@ -54,11 +59,15 @@
                             {% endif %}
                             {% if form.cvss.help_text %}<div class="form-text" id="{{ form.cvss.auto_id }}_helptext">{{ form.cvss.help_text }}</div>{% endif %}
                         </div>
-                        <small class="text-body-secondary d-block" data-assessment-message="score"></small>
                     </div>
                     <div data-assessment-field="manual">
-                        {% bootstrap_field form.severity %}
-                        <small class="text-body-secondary d-block" data-assessment-message="manual"></small>
+                        <div class="mb-3">
+                            <div class="d-flex flex-wrap align-items-baseline justify-content-between gap-2 mb-2">
+                                <label class="form-label mb-0" for="{{ form.severity.id_for_label }}">{{ form.severity.label }}</label>
+                                <small class="text-info-emphasis ms-auto text-end" data-assessment-message="manual" aria-live="polite" hidden></small>
+                            </div>
+                            {% bootstrap_field form.severity show_label=False %}
+                        </div>
                     </div>
                     {% if object and object.cvss is not None %}
                         <p class="small text-body-secondary mb-0">Last saved assessment: {{ object.get_severity_display }}{% if object.severity != 'OTHER' and object.severity != 'POS' %} ({{ object.cvss|floatformat:1 }}){% endif %}</p>
