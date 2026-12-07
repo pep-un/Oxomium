@@ -111,3 +111,32 @@ class FindingCVSSPersistenceTests(TestCase):
         finding = form.save()
         finding.refresh_from_db()
         self.assertEqual((finding.severity, finding.cvss, finding.cvss_descriptor), ("MIN", None, ""))
+
+
+class CVSSDecoderTests(SimpleTestCase):
+    def test_definitions_cover_all_metrics(self):
+        from cvss import constants2, constants3, constants4
+        from conformity.templatetags.cvss_tags import cvss_definitions
+
+        definitions = cvss_definitions()
+        for version, constants in (("2.0", constants2), ("3.0", constants3),
+                                   ("3.1", constants3), ("4.0", constants4)):
+            with self.subTest(version=version):
+                schema = definitions[version]
+                keys = [key for group in schema["groups"] for key in group["keys"]]
+                self.assertCountEqual(keys, constants.METRICS_ABBREVIATIONS.keys())
+                self.assertEqual(set(schema["metrics"]), set(keys))
+                for key in keys:
+                    self.assertEqual(schema["metrics"][key]["values"],
+                                     dict(constants.METRICS_VALUE_NAMES[key]))
+
+    def test_decoder_is_collapsed_and_escapes_stored_vector(self):
+        from django.template.loader import render_to_string
+
+        html = render_to_string("conformity/includes/cvss_vector_detail.html",
+                                {"vector": '<script>alert(1)</script>', "editable": False})
+        self.assertIn("CVSS Vector Detail", html)
+        self.assertIn("cvss-metric-definitions", html)
+        self.assertNotIn("<details open", html)
+        self.assertNotIn("<script>alert(1)</script>", html)
+        self.assertIn("&lt;script&gt;", html)
