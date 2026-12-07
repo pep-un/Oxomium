@@ -85,10 +85,8 @@
         const highlightVersion = version => {
             for (const pill of versionPills) {
                 const active = pill.dataset.version === version;
-                pill.classList.toggle("text-bg-primary", active);
-                pill.classList.toggle("border-primary", active);
-                pill.classList.toggle("bg-body-tertiary", !active);
-                pill.classList.toggle("text-body-secondary", !active);
+                pill.classList.toggle("btn-primary", active);
+                pill.classList.toggle("btn-outline-secondary", !active);
                 if (active) pill.setAttribute("aria-current", "true");
                 else pill.removeAttribute("aria-current");
             }
@@ -146,11 +144,14 @@
                     heading.append(element("span", "small fw-medium", metric.name + " (" + key + ")"));
                     heading.append(element("code", "small text-break " + (invalid ? "text-danger" : "text-body-secondary"), selected));
                     row.append(heading);
-                    const choices = element("div", "d-flex flex-wrap gap-1");
+                    const scroll = element("div", "cvss-choice-scroll");
+                    const choices = element("div", "btn-group btn-group-sm cvss-choice-group");
+                    choices.setAttribute("role", "group");
+                    choices.setAttribute("aria-label", metric.name);
                     for (const [code, name] of Object.entries(metric.values)) {
                         const active = explicit && value === code;
-                        const choice = element("span", "small rounded border px-2 py-1 " +
-                            (active ? "text-bg-primary border-primary" : "bg-body-tertiary text-body-secondary"));
+                        const choice = element("span", "btn " +
+                            (active ? "btn-primary" : "btn-outline-secondary"));
                         if (active) {
                             const check = element("span", "bi bi-check me-1");
                             check.setAttribute("aria-hidden", "true");
@@ -160,7 +161,8 @@
                         choice.append(document.createTextNode(name + " (" + code + ")"));
                         choices.append(choice);
                     }
-                    row.append(choices);
+                    scroll.append(choices);
+                    row.append(scroll);
                     const explanation = key === "S" ? (result.version === "4.0" ? "Potential human safety consequences." : "Whether impact crosses a security authority boundary.") :
                         descriptions[key] || (key.startsWith("M") ? "Environment-specific adjustment of the corresponding base metric." : "");
                     if (explanation) row.append(element("div", "small text-body-secondary mt-1", explanation));
