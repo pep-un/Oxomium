@@ -4,9 +4,9 @@
 <details class="border rounded mb-3" data-cvss-decoder{% if not editable %} data-stored-vector="{{ vector }}"{% endif %}>
     <summary class="p-3 fw-medium">
         <span class="bi bi-list-ul me-1" aria-hidden="true"></span> CVSS Vector Detail
-        <span class="d-inline-flex flex-wrap gap-1 float-end small" data-cvss-version aria-label="CVSS version">
+        <span class="btn-group btn-group-sm cvss-choice-group cvss-version-group float-end ms-2" role="group" data-cvss-version aria-label="CVSS version">
             {% for version in definitions %}
-                <span class="rounded-pill border bg-body-tertiary text-body-secondary px-2 py-1" data-version="{{ version }}">{{ version }}</span>
+                <span class="btn btn-outline-secondary" data-version="{{ version }}">{{ version }}</span>
             {% endfor %}
         </span>
     </summary>
