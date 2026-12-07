@@ -318,3 +318,12 @@
 .cvss-choice-group > .btn:not(:first-child) {
     border-left-width: 0;
 }
+
+/* Only editable CVSS values and version selectors accept interaction. */
+.cvss-choice-group.btn-group > button.btn:not(:disabled) {
+    cursor: pointer;
+    pointer-events: auto;
+}
+.cvss-choice-group.btn-group > button.btn:disabled {
+    opacity: .65;
+}
