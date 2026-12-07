@@ -28,18 +28,10 @@
     <p> {{ finding.observation | default:"No detail provided" | linebreaksbr }} </p>
 
     <h2 class="h4">Scoring</h2>
-    <p>
-        CVSS Score: {{finding.cvss}}
-        <br />
-        CVSS Vector:
-        {% if finding.cvss_descriptor %}
-            <br />
-            <a class="btn btn-outline-primary" href="https://www.first.org/cvss/calculator/#{{finding.cvss_descriptor}}" target="_blank">
-                {{ finding.cvss_descriptor }}
-                <i class="bi bi-box-arrow-up-right ms-2"></i>
-            </a>
-        {%endif%}
-    </p>
+    <p>CVSS Score: {% if finding.cvss is not None %}{{ finding.cvss|floatformat:1 }}{% else %}Not provided{% endif %}</p>
+    {% if finding.cvss_descriptor %}
+        {% include "conformity/includes/cvss_vector_detail.html" with vector=finding.cvss_descriptor editable=False %}
+    {% endif %}
 
     <h2 class="h4">Recommendation</h2>
     <p> {{ finding.recommendation | linebreaksbr }} </p>
