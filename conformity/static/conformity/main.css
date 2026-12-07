@@ -290,13 +290,13 @@
 .cvss-choice-group.btn-group {
     display: inline-grid;
     grid-auto-flow: column;
-    grid-auto-columns: minmax(0, 1fr);
+    grid-auto-columns: var(--cvss-choice-width, max-content);
     width: max-content;
     vertical-align: middle;
 }
 .cvss-choice-group > .btn {
     box-sizing: border-box;
-    width: var(--cvss-choice-width, auto);
+    width: var(--cvss-choice-width, max-content) !important;
     min-width: 0;
     margin-left: 0 !important;
     white-space: nowrap;
@@ -304,6 +304,18 @@
     pointer-events: none;
     opacity: 1;
 }
-.cvss-version-group > .btn {
-    min-width: 2.75rem;
+.cvss-version-group {
+    --cvss-choice-width: 2.75rem;
+}
+.cvss-choice-measure.btn-group {
+    position: fixed;
+    left: -10000px;
+    top: 0;
+    visibility: hidden;
+    display: inline-flex;
+    width: max-content;
+}
+.cvss-choice-measure > .btn {
+    flex: none;
+    width: max-content !important;
 }
