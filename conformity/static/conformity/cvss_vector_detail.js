@@ -79,6 +79,20 @@
         const metrics = panel.querySelector("[data-cvss-metrics]");
         const versionLabel = panel.querySelector("[data-cvss-version]");
         const reference = panel.querySelector("[data-cvss-reference]");
+        const versionPills = Array.from(versionLabel.querySelectorAll("[data-version]"));
+        versionPills.sort((a, b) => a.dataset.version.localeCompare(b.dataset.version));
+        versionLabel.replaceChildren(...versionPills);
+        const highlightVersion = version => {
+            for (const pill of versionPills) {
+                const active = pill.dataset.version === version;
+                pill.classList.toggle("text-bg-primary", active);
+                pill.classList.toggle("border-primary", active);
+                pill.classList.toggle("bg-body-tertiary", !active);
+                pill.classList.toggle("text-body-secondary", !active);
+                if (active) pill.setAttribute("aria-current", "true");
+                else pill.removeAttribute("aria-current");
+            }
+        };
         let previousVersion = null;
         let groupStates = new Map();
         const render = () => {
@@ -87,30 +101,24 @@
                 groupStates.set(group.dataset.metricGroup, group.open);
             }
             metrics.replaceChildren();
-            versionLabel.textContent = "";
+            highlightVersion(null);
+            status.hidden = true;
+            status.textContent = "";
             status.className = "small text-body-secondary";
             reference.href = "https://www.first.org/cvss/";
-            if (!vector) { status.textContent = "No CVSS vector provided."; return; }
+            if (!vector) { status.hidden = false; status.textContent = "No CVSS vector provided."; return; }
             const result = decode(vector);
             if (result.errors.length) {
+                status.hidden = false;
                 status.className = "small text-danger";
                 status.textContent = result.errors.join(" ");
-            } else {
-                status.textContent = "Read-only interpretation of the supplied vector.";
             }
             if (!result.version) return;
             if (previousVersion !== result.version) groupStates.clear();
             previousVersion = result.version;
-            versionLabel.textContent = "CVSS " + result.version;
+            highlightVersion(result.version);
             reference.href = result.version === "2.0" ? "https://www.first.org/cvss/v2/guide" :
                 "https://www.first.org/cvss/v" + result.version + "/specification-document";
-            const legend = element("div", "d-flex flex-wrap align-items-center gap-2 mb-3 small");
-            legend.append(
-                element("span", "rounded border border-primary text-bg-primary px-2 py-1", "Selected value"),
-                element("span", "rounded border bg-body-tertiary text-body-secondary px-2 py-1", "Possible value"),
-                element("span", "text-body-secondary", "Read-only")
-            );
-            metrics.append(legend);
             for (const group of result.schema.groups) {
                 const mandatory = group.keys.some(key => result.schema.metrics[key].required);
                 const explicitCount = group.keys.filter(key => owns(result.values, key)).length;
