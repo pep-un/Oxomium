@@ -6,6 +6,10 @@ from cvss.exceptions import CVSS2Error, CVSS3Error, CVSS4Error
 from django.core.exceptions import ValidationError
 
 
+# Ordered highest to lowest. The browser uses these same thresholds for previews.
+SEVERITY_THRESHOLDS = ((9, "CRT"), (7, "MAJ"), (4, "MIN"), (0.1, "OBS"), (0, "OTHER"))
+
+
 def assess_vector(vector):
     """Return the version and overall score without changing the stored vector."""
     if vector.startswith("CVSS:4.0/"):
@@ -27,6 +31,7 @@ def assess_vector(vector):
 
 
 def validate_score(score):
+    """Validate the manual score without silently rounding invalid input."""
     try:
         value = Decimal(str(score))
     except (InvalidOperation, ValueError) as exc:
@@ -37,18 +42,15 @@ def validate_score(score):
 
 
 def severity_from_score(score):
-    if score >= 9:
-        return "CRT"
-    if score >= 7:
-        return "MAJ"
-    if score >= 4:
-        return "MIN"
-    if score > 0:
-        return "OBS"
-    return "OTHER"
+    """Classify a validated score according to Oxomium's severity thresholds."""
+    for minimum, severity in SEVERITY_THRESHOLDS:
+        if score >= Decimal(str(minimum)):
+            return severity
+    raise ValueError("Score must be non-negative.")
 
 
 def resolve_assessment(vector, score, severity):
+    """Resolve the three assessment modes; a vector takes precedence over a score."""
     if severity == "POS":
         if vector or score is not None:
             raise ValidationError({"severity": "Clear the CVSS vector and score before selecting Positive finding."})
