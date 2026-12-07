@@ -79,8 +79,13 @@
         const metrics = panel.querySelector("[data-cvss-metrics]");
         const versionLabel = panel.querySelector("[data-cvss-version]");
         const reference = panel.querySelector("[data-cvss-reference]");
+        let previousVersion = null;
+        let groupStates = new Map();
         const render = () => {
             const vector = raw();
+            for (const group of metrics.querySelectorAll("details[data-metric-group]")) {
+                groupStates.set(group.dataset.metricGroup, group.open);
+            }
             metrics.replaceChildren();
             versionLabel.textContent = "";
             status.className = "small text-body-secondary";
@@ -94,27 +99,63 @@
                 status.textContent = "Read-only interpretation of the supplied vector.";
             }
             if (!result.version) return;
+            if (previousVersion !== result.version) groupStates.clear();
+            previousVersion = result.version;
             versionLabel.textContent = "CVSS " + result.version;
             reference.href = result.version === "2.0" ? "https://www.first.org/cvss/v2/guide" :
                 "https://www.first.org/cvss/v" + result.version + "/specification-document";
+            const legend = element("div", "d-flex flex-wrap align-items-center gap-2 mb-3 small");
+            legend.append(
+                element("span", "rounded border border-primary text-bg-primary px-2 py-1", "Selected value"),
+                element("span", "rounded border bg-body-tertiary text-body-secondary px-2 py-1", "Possible value"),
+                element("span", "text-body-secondary", "Read-only")
+            );
+            metrics.append(legend);
             for (const group of result.schema.groups) {
-                const section = element("section", "mb-3");
-                section.append(element("h3", "h6 bg-body-tertiary rounded p-2", group.name));
-                const list = element("dl", "mb-0");
+                const mandatory = group.keys.some(key => result.schema.metrics[key].required);
+                const explicitCount = group.keys.filter(key => owns(result.values, key)).length;
+                const section = element(mandatory ? "section" : "details", "mb-3");
+                if (mandatory) {
+                    section.append(element("h3", "h6 bg-body-tertiary rounded p-2 mb-1", group.name));
+                } else {
+                    section.dataset.metricGroup = group.name;
+                    section.classList.add("border", "rounded");
+                    section.open = groupStates.has(group.name) ? groupStates.get(group.name) : explicitCount > 0;
+                    const summary = element("summary", "p-2 fw-medium small", group.name);
+                    summary.append(element("span", "float-end text-body-secondary fw-normal",
+                        explicitCount ? explicitCount + "/" + group.keys.length + " provided" : "Not defined"));
+                    section.append(summary);
+                }
+                const list = element("div", mandatory ? "" : "border-top px-2");
                 for (const key of group.keys) {
                     const metric = result.schema.metrics[key];
                     const explicit = owns(result.values, key);
                     const value = result.values[key];
-                    const selected = explicit ? (owns(metric.values, value) ? metric.values[value] + " (" + value + ")" : "Unknown (" + value + ")") :
-                        metric.required ? "Missing" : "Not provided";
+                    const invalid = explicit ? !owns(metric.values, value) : metric.required;
+                    const selected = explicit ? key + ":" + value : metric.required ? "Missing" : "Not provided";
                     const row = element("div", "border-bottom py-2");
-                    const heading = element("div", "d-flex flex-wrap justify-content-between gap-2");
-                    heading.append(element("dt", "small", metric.name + " (" + key + ")"));
-                    heading.append(element("dd", "small fw-medium mb-0 " + (!explicit ? "text-body-secondary" : ""), selected));
+                    const heading = element("div", "d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-1");
+                    heading.append(element("span", "small fw-medium", metric.name + " (" + key + ")"));
+                    heading.append(element("code", "small text-break " + (invalid ? "text-danger" : "text-body-secondary"), selected));
                     row.append(heading);
+                    const choices = element("div", "d-flex flex-wrap gap-1");
+                    for (const [code, name] of Object.entries(metric.values)) {
+                        const active = explicit && value === code;
+                        const choice = element("span", "small rounded border px-2 py-1 " +
+                            (active ? "text-bg-primary border-primary" : "bg-body-tertiary text-body-secondary"));
+                        if (active) {
+                            const check = element("span", "bi bi-check me-1");
+                            check.setAttribute("aria-hidden", "true");
+                            choice.append(check);
+                            choice.append(element("span", "visually-hidden", "Selected: "));
+                        }
+                        choice.append(document.createTextNode(name + " (" + code + ")"));
+                        choices.append(choice);
+                    }
+                    row.append(choices);
                     const explanation = key === "S" ? (result.version === "4.0" ? "Potential human safety consequences." : "Whether impact crosses a security authority boundary.") :
                         descriptions[key] || (key.startsWith("M") ? "Environment-specific adjustment of the corresponding base metric." : "");
-                    if (explanation) row.append(element("div", "small text-body-secondary", explanation));
+                    if (explanation) row.append(element("div", "small text-body-secondary mt-1", explanation));
                     if (explicit && (value === "X" || value === "ND")) row.append(element("div", "small text-body-secondary", "Explicitly not defined; standard defaults apply where relevant."));
                     list.append(row);
                 }
