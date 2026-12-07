@@ -66,16 +66,15 @@
                 if (positive) score.value = "";
             }
         }
-        clearVector.hidden = readonly || !hasVector;
-        clearScore.hidden = readonly || !hasScore || hasVector || positive;
+        clearVector.disabled = readonly || !hasVector;
+        clearScore.disabled = readonly || !hasScore || hasVector || positive;
         message("vector", positive ? "CVSS is not applicable to positive findings." :
             "Paste a vector to calculate score and severity on save.", positive);
         message("score", hasVector ? "Calculated automatically from the vector." :
             positive ? "No score for positive findings." :
             other ? "Other comments have a score of 0.0." :
             "Enter a manual score if no vector is available.", score.disabled);
-        message("manual", hasVector || hasScore ?
-            "Severity is derived from CVSS." : "Select severity manually.", severity.disabled);
+        message("manual", "", severity.disabled);
 
         preview.className = "small";
         if (readonly) {
