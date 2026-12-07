@@ -1,3 +1,4 @@
+// Shared read-only decoder and interactive editor. Scoring is handled by Django.
 (() => {
     const data = document.getElementById("cvss-metric-definitions");
     if (!data) return;
@@ -38,6 +39,7 @@
         if (text !== undefined) node.textContent = text;
         return node;
     };
+    // Parse partial vectors too, so users can build an assessment one metric at a time.
     const decode = raw => {
         const match = /^CVSS:(2\.0|3\.0|3\.1|4\.0)\//.exec(raw);
         const version = match ? match[1] :
@@ -83,6 +85,7 @@
         versionPills.sort((a, b) => a.dataset.version.localeCompare(b.dataset.version));
         versionLabel.replaceChildren(...versionPills);
         const canEdit = () => Boolean(input && !input.disabled);
+        // Only explicit edits serialize the vector; merely opening the panel preserves it.
         const writeVector = (version, values) => {
             if (!canEdit()) return;
             const schema = definitions[version];
@@ -121,6 +124,90 @@
         };
         let previousVersion = null;
         let groupStates = new Map();
+        // Render a value as a button in forms, or as a static label in detail views.
+        const renderChoice = (result, key, metric, code, name, active) => {
+            const choice = element(input ? "button" : "span", "btn text-nowrap " + (!input ? "pe-none " : "") +
+                (active ? "btn-primary" : "btn-outline-secondary"));
+            choice.dataset.cvssValue = code;
+            if (input) {
+                choice.type = "button";
+                choice.disabled = !canEdit();
+                choice.setAttribute("aria-pressed", String(active));
+                choice.addEventListener("click", () => {
+                    if (!canEdit()) return;
+                    const current = decode(raw());
+                    if (current.version !== result.version) return;
+                    const updated = Object.assign(Object.create(null), current.values);
+                    if (!metric.required && (code === "X" || code === "ND")) delete updated[key];
+                    else updated[key] = code;
+                    writeVector(current.version, updated);
+                    // Restore keyboard focus after replacing the rendered groups.
+                    const replacement = Array.from(metrics.querySelectorAll("button[data-cvss-value]"))
+                        .find(button => button.dataset.cvssValue === code &&
+                            button.closest("[data-metric-key]")?.dataset.metricKey === key);
+                    replacement?.focus({preventScroll: true});
+                });
+            }
+            if (active) {
+                const check = element("span", "bi bi-check me-1");
+                check.setAttribute("aria-hidden", "true");
+                choice.append(check);
+                choice.append(element("span", "visually-hidden", "Selected: "));
+            }
+            choice.append(document.createTextNode(name + " (" + code + ")"));
+            return choice;
+        };
+
+        // A metric row contains its label, possible values and explanation.
+        const renderMetric = (result, key) => {
+            const metric = result.schema.metrics[key];
+            const explicit = owns(result.values, key);
+            const value = result.values[key];
+            const invalid = explicit ? !owns(metric.values, value) : metric.required;
+            const row = element("div", "border-bottom py-2");
+            const scroll = element("div", "overflow-x-auto");
+            const choices = element("div", "btn-group btn-group-sm");
+            choices.append(element("span", "btn btn-secondary fw-semibold pe-none text-nowrap", metric.name + " (" + key + ")"));
+            choices.dataset.metricKey = key;
+            choices.setAttribute("role", "group");
+            choices.setAttribute("aria-label", metric.name);
+            for (const [code, name] of Object.entries(metric.values)) {
+                choices.append(renderChoice(result, key, metric, code, name, explicit && value === code));
+            }
+            scroll.append(choices);
+            row.append(scroll);
+            if (invalid) row.append(element("div", "small text-danger mt-1", explicit ? "Invalid value: " + value : "Missing required metric"));
+            const explanation = key === "S" ? (result.version === "4.0" ? "Potential human safety consequences." : "Whether impact crosses a security authority boundary.") :
+                descriptions[key] || (key.startsWith("M") ? "Environment-specific adjustment of the corresponding base metric." : "");
+            if (explanation) row.append(element("div", "small text-body-secondary mt-1", explanation));
+            if (explicit && (value === "X" || value === "ND")) row.append(element("div", "small text-body-secondary", "Explicitly not defined; standard defaults apply where relevant."));
+            return row;
+        };
+
+        // Base groups are visible; optional groups remember their open state.
+        const renderGroup = (result, group) => {
+            const mandatory = group.keys.some(key => result.schema.metrics[key].required);
+            const explicitCount = group.keys.filter(key => owns(result.values, key)).length;
+            const section = element(mandatory ? "section" : "details", "mb-3");
+            if (mandatory) {
+                section.append(element("h3", "h6 bg-body-tertiary rounded p-2 mb-1", group.name));
+            } else {
+                section.dataset.metricGroup = group.name;
+                section.classList.add("border", "rounded");
+                section.open = groupStates.has(group.name) ? groupStates.get(group.name) : explicitCount > 0;
+                const summary = element("summary", "p-2 fw-medium small", group.name);
+                summary.append(element("span", "float-end text-body-secondary fw-normal",
+                    explicitCount ? explicitCount + "/" + group.keys.length + " provided" : "Not defined"));
+                section.append(summary);
+            }
+            const list = element("div", mandatory ? "" : "border-top px-2");
+            for (const key of group.keys) {
+                list.append(renderMetric(result, key));
+            }
+            section.append(list);
+            return section;
+        };
+
         const render = () => {
             const vector = raw();
             for (const group of metrics.querySelectorAll("details[data-metric-group]")) {
@@ -146,80 +233,10 @@
             reference.href = result.version === "2.0" ? "https://www.first.org/cvss/v2/guide" :
                 "https://www.first.org/cvss/v" + result.version + "/specification-document";
             for (const group of result.schema.groups) {
-                const mandatory = group.keys.some(key => result.schema.metrics[key].required);
-                const explicitCount = group.keys.filter(key => owns(result.values, key)).length;
-                const section = element(mandatory ? "section" : "details", "mb-3");
-                if (mandatory) {
-                    section.append(element("h3", "h6 bg-body-tertiary rounded p-2 mb-1", group.name));
-                } else {
-                    section.dataset.metricGroup = group.name;
-                    section.classList.add("border", "rounded");
-                    section.open = groupStates.has(group.name) ? groupStates.get(group.name) : explicitCount > 0;
-                    const summary = element("summary", "p-2 fw-medium small", group.name);
-                    summary.append(element("span", "float-end text-body-secondary fw-normal",
-                        explicitCount ? explicitCount + "/" + group.keys.length + " provided" : "Not defined"));
-                    section.append(summary);
-                }
-                const list = element("div", mandatory ? "" : "border-top px-2");
-                for (const key of group.keys) {
-                    const metric = result.schema.metrics[key];
-                    const explicit = owns(result.values, key);
-                    const value = result.values[key];
-                    const invalid = explicit ? !owns(metric.values, value) : metric.required;
-                    const row = element("div", "border-bottom py-2");
-                    const scroll = element("div", "overflow-x-auto");
-                    const choices = element("div", "btn-group btn-group-sm");
-                    choices.append(element("span", "btn btn-secondary fw-semibold pe-none text-nowrap", metric.name + " (" + key + ")"));
-                    choices.dataset.metricKey = key;
-                    choices.setAttribute("role", "group");
-                    choices.setAttribute("aria-label", metric.name);
-                    for (const [code, name] of Object.entries(metric.values)) {
-                        const active = explicit && value === code;
-                        const choice = element(input ? "button" : "span", "btn text-nowrap " + (!input ? "pe-none " : "") +
-                            (active ? "btn-primary" : "btn-outline-secondary"));
-                        choice.dataset.cvssValue = code;
-                        if (input) {
-                            choice.type = "button";
-                            choice.disabled = !canEdit();
-                            choice.setAttribute("aria-pressed", String(active));
-                            choice.addEventListener("click", () => {
-                                if (!canEdit()) return;
-                                const current = decode(raw());
-                                if (current.version !== result.version) return;
-                                const updated = Object.assign(Object.create(null), current.values);
-                                if (!metric.required && (code === "X" || code === "ND")) delete updated[key];
-                                else updated[key] = code;
-                                writeVector(current.version, updated);
-                                // Restore keyboard focus after replacing the rendered groups.
-                                const replacement = Array.from(metrics.querySelectorAll("button[data-cvss-value]"))
-                                    .find(button => button.dataset.cvssValue === code &&
-                                        button.closest("[data-metric-key]")?.dataset.metricKey === key);
-                                replacement?.focus({preventScroll: true});
-                            });
-                        }
-                        if (active) {
-                            const check = element("span", "bi bi-check me-1");
-                            check.setAttribute("aria-hidden", "true");
-                            choice.append(check);
-                            choice.append(element("span", "visually-hidden", "Selected: "));
-                        }
-                        choice.append(document.createTextNode(name + " (" + code + ")"));
-                        choices.append(choice);
-                    }
-                    scroll.append(choices);
-                    row.append(scroll);
-                    if (invalid) row.append(element("div", "small text-danger mt-1", explicit ? "Invalid value: " + value : "Missing required metric"));
-                    const explanation = key === "S" ? (result.version === "4.0" ? "Potential human safety consequences." : "Whether impact crosses a security authority boundary.") :
-                        descriptions[key] || (key.startsWith("M") ? "Environment-specific adjustment of the corresponding base metric." : "");
-                    if (explanation) row.append(element("div", "small text-body-secondary mt-1", explanation));
-                    if (explicit && (value === "X" || value === "ND")) row.append(element("div", "small text-body-secondary", "Explicitly not defined; standard defaults apply where relevant."));
-                    list.append(row);
-                }
-                section.append(list);
-                metrics.append(section);
+                metrics.append(renderGroup(result, group));
             }
         };
-        // Refresh on input and on programmatic clearing by the existing reset button.
+        // Both typing and editor actions (including clearing) emit the same input event.
         if (input) {
             input.addEventListener("input", render);
             // Positive findings and archived forms can lock the source input.
@@ -229,7 +246,6 @@
                 wasDisabled = input.disabled;
                 render();
             }).observe(input, {attributes: true, attributeFilter: ["disabled"]});
-            panel.closest("form").querySelector('[data-clear-assessment="vector"]')?.addEventListener("click", () => queueMicrotask(render));
         }
         panel.querySelector("[data-cvss-copy]")?.addEventListener("click", async event => {
             const button = event.currentTarget;
