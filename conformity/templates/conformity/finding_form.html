@@ -29,16 +29,30 @@
                 <fieldset class="border rounded p-3 mb-3">
                     <legend class="float-none w-auto px-2 fs-6">Assessment</legend>
                     <div data-assessment-field="vector">
-                        <div class="d-flex align-items-baseline gap-2">
-                            <div class="flex-grow-1">{% bootstrap_field form.cvss_descriptor %}</div>
-                            <button type="button" class="btn btn-outline-secondary" data-clear-assessment="vector" aria-label="Clear CVSS vector" hidden><span class="bi bi-x-lg" aria-hidden="true"></span></button>
+                        <div class="mb-3">
+                            <label class="form-label" for="{{ form.cvss_descriptor.id_for_label }}">{{ form.cvss_descriptor.label }}</label>
+                            <div class="input-group">
+                                {{ form.cvss_descriptor }}
+                                <button type="button" class="btn btn-outline-secondary" data-clear-assessment="vector" aria-label="Clear CVSS vector" title="Clear CVSS vector" disabled><span class="bi bi-x-lg" aria-hidden="true"></span></button>
+                            </div>
+                            {% if form.cvss_descriptor.errors %}
+                                {% for error in form.cvss_descriptor.errors %}<div class="invalid-feedback d-block">{{ error }}</div>{% endfor %}
+                            {% endif %}
+                            {% if form.cvss_descriptor.help_text %}<div class="form-text" id="{{ form.cvss_descriptor.auto_id }}_helptext">{{ form.cvss_descriptor.help_text }}</div>{% endif %}
                         </div>
                         <small class="text-body-secondary d-block" data-assessment-message="vector"></small>
                     </div>
                     <div data-assessment-field="score">
-                        <div class="d-flex align-items-baseline gap-2">
-                            <div class="flex-grow-1">{% bootstrap_field form.cvss %}</div>
-                            <button type="button" class="btn btn-outline-secondary" data-clear-assessment="score" aria-label="Clear CVSS score" hidden><span class="bi bi-x-lg" aria-hidden="true"></span></button>
+                        <div class="mb-3">
+                            <label class="form-label" for="{{ form.cvss.id_for_label }}">{{ form.cvss.label }}</label>
+                            <div class="input-group">
+                                {{ form.cvss }}
+                                <button type="button" class="btn btn-outline-secondary" data-clear-assessment="score" aria-label="Clear CVSS score" title="Clear CVSS score" disabled><span class="bi bi-x-lg" aria-hidden="true"></span></button>
+                            </div>
+                            {% if form.cvss.errors %}
+                                {% for error in form.cvss.errors %}<div class="invalid-feedback d-block">{{ error }}</div>{% endfor %}
+                            {% endif %}
+                            {% if form.cvss.help_text %}<div class="form-text" id="{{ form.cvss.auto_id }}_helptext">{{ form.cvss.help_text }}</div>{% endif %}
                         </div>
                         <small class="text-body-secondary d-block" data-assessment-message="score"></small>
                     </div>
@@ -47,7 +61,6 @@
                         <small class="text-body-secondary d-block" data-assessment-message="manual"></small>
                     </div>
                     <div class="d-flex align-items-center gap-2 mt-3" aria-live="polite">
-                        <span class="small text-body-secondary">Assessment preview:</span>
                         <span data-assessment-preview></span>
                     </div>
                     {% if object and object.cvss is not None %}
