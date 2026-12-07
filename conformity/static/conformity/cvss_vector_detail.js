@@ -113,7 +113,7 @@
                     pill.disabled = !canEdit();
                     pill.setAttribute("aria-pressed", String(active));
                 }
-                pill.classList.toggle("btn-warning", active);
+                pill.classList.toggle("btn-primary", active);
                 pill.classList.toggle("btn-outline-secondary", !active);
                 if (active) pill.setAttribute("aria-current", "true");
                 else pill.removeAttribute("aria-current");
@@ -170,14 +170,14 @@
                     const scroll = element("div", "cvss-choice-scroll");
                     const choices = element("div", "btn-group btn-group-sm cvss-choice-group cvss-metric-group");
                     choices.style.setProperty("--cvss-value-count", Object.keys(metric.values).length);
-                    choices.append(element("span", "btn btn-primary cvss-metric-title", metric.name + " (" + key + ")"));
+                    choices.append(element("span", "btn btn-secondary cvss-metric-title", metric.name + " (" + key + ")"));
                     choices.dataset.metricKey = key;
                     choices.setAttribute("role", "group");
                     choices.setAttribute("aria-label", metric.name);
                     for (const [code, name] of Object.entries(metric.values)) {
                         const active = explicit && value === code;
                         const choice = element(input ? "button" : "span", "btn " +
-                            (active ? "btn-warning" : "btn-outline-secondary"));
+                            (active ? "btn-primary" : "btn-outline-secondary"));
                         choice.dataset.cvssValue = code;
                         if (input) {
                             choice.type = "button";
