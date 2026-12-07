@@ -72,3 +72,26 @@ class FindingCVSSPersistenceTests(TestCase):
         finding.save(update_fields=["archived"])
         finding.refresh_from_db()
         self.assertEqual(finding.severity, "OBS")
+
+    def test_explicit_assessment_modes(self):
+        for mode, fields, expected in (
+            ("manual", {"severity": "MIN", "cvss": "9.8"}, ("MIN", None, "")),
+            ("score", {"cvss": "7.5"}, ("MAJ", 7.5, "")),
+            ("vector", {"cvss_descriptor": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"},
+             ("CRT", 9.8, "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H")),
+        ):
+            with self.subTest(mode=mode):
+                form = FindingForm(data={"audit": self.audit.pk, "short_description": "Test",
+                                         "assessment_mode": mode, **fields})
+                self.assertTrue(form.is_valid(), form.errors)
+                finding = form.save()
+                finding.refresh_from_db()
+                self.assertEqual((finding.severity, finding.cvss, finding.cvss_descriptor), expected)
+
+    def test_assessment_mode_requires_selected_input(self):
+        for mode, field in (("manual", "severity"), ("score", "cvss"), ("vector", "cvss_descriptor")):
+            with self.subTest(mode=mode):
+                form = FindingForm(data={"audit": self.audit.pk, "short_description": "Test",
+                                         "assessment_mode": mode})
+                self.assertFalse(form.is_valid())
+                self.assertIn(field, form.errors)
