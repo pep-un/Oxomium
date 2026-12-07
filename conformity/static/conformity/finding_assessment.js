@@ -7,7 +7,6 @@
     if (!vector || !score || !severity) return;
 
     const readonly = vector.disabled || score.disabled || severity.disabled;
-    const preview = form.querySelector("[data-assessment-preview]");
     const clearVector = form.querySelector('[data-clear-assessment="vector"]');
     const clearScore = form.querySelector('[data-clear-assessment="score"]');
     const message = (key, text, locked = false) => {
@@ -20,14 +19,6 @@
             node.append(icon);
         }
         node.append(document.createTextNode(text));
-    };
-    const labels = {
-        CRT: ["Critical", "text-bg-dark"],
-        MAJ: ["Major", "text-bg-danger"],
-        MIN: ["Minor", "text-bg-warning"],
-        OBS: ["Opportunity", "text-bg-info"],
-        OTHER: ["Other", "text-bg-light text-dark border"],
-        POS: ["Positive", "text-bg-success"],
     };
     const classify = n => n >= 9 ? "CRT" : n >= 7 ? "MAJ" :
         n >= 4 ? "MIN" : n > 0 ? "OBS" : "OTHER";
@@ -74,27 +65,10 @@
             positive ? "No score for positive findings." :
             other ? "Other comments have a score of 0.0." :
             "Enter a manual score if no vector is available.", score.disabled);
-        message("manual", "", severity.disabled);
-
-        preview.className = "small";
-        if (readonly) {
-            const label = labels[severity.value];
-            preview.textContent = label ? label[0] : severity.value;
-            return;
-        }
-        if (hasVector) {
-            preview.textContent = "Calculated on save";
-        } else if (hasScore && !valid) {
-            preview.classList.add("text-danger");
-            preview.textContent = "Enter a score from 0.0 to 10.0 with at most one decimal place.";
-        } else {
-            const code = hasScore ? classify(n) : manualSeverity;
-            const label = labels[code];
-            if (!label) { preview.textContent = "Select a severity"; return; }
-            preview.className = "badge rounded-pill " + label[1];
-            preview.textContent = label[0] +
-                (hasScore && code !== "OTHER" ? " (" + n.toFixed(1) + ")" : "");
-        }
+        message("manual", severity.disabled ?
+            (readonly ? "This finding is read-only." : "Severity is derived from CVSS.") : "", severity.disabled);
+        score.setCustomValidity(!score.disabled && hasScore && !valid ?
+            "Enter a score from 0.0 to 10.0 with at most one decimal place." : "");
     };
 
     vector.addEventListener("input", () => {
@@ -102,7 +76,18 @@
         if (vector.value !== "") score.value = "";
         sync();
     });
+    // Do not round invalid input or interfere with typing a decimal separator.
+    const formatScore = () => {
+        if (score.value === "" || score.validity.badInput) return;
+        const value = Number(score.value);
+        if (Number.isFinite(value) && value >= 0 && value <= 10 &&
+            Math.abs(value * 10 - Math.round(value * 10)) < 1e-8) {
+            score.value = value.toFixed(1);
+        }
+    };
     score.addEventListener("input", sync);
+    score.addEventListener("blur", () => { formatScore(); sync(); });
+    score.addEventListener("change", () => { formatScore(); sync(); });
     severity.addEventListener("change", () => {
         if (severity.value === "__auto__") return;
         if (manualSeverity === "OTHER") score.value = "";
@@ -120,5 +105,6 @@
         sync();
         score.focus();
     });
+    formatScore();
     sync();
 })();
