@@ -38,6 +38,17 @@
         if (text !== undefined) node.textContent = text;
         return node;
     };
+    // Measure outside the collapsed details so hidden panels also get real widths.
+    const equalizeChoices = group => {
+        const probe = group.cloneNode(true);
+        probe.classList.add("cvss-choice-measure");
+        probe.setAttribute("aria-hidden", "true");
+        document.body.append(probe);
+        const width = Math.ceil(Math.max(...Array.from(probe.children,
+            choice => choice.getBoundingClientRect().width)));
+        probe.remove();
+        if (width > 0) group.style.setProperty("--cvss-choice-width", width + "px");
+    };
     const decode = raw => {
         const match = /^CVSS:(2\.0|3\.0|3\.1|4\.0)\//.exec(raw);
         const version = match ? match[1] :
@@ -161,6 +172,7 @@
                         choice.append(document.createTextNode(name + " (" + code + ")"));
                         choices.append(choice);
                     }
+                    equalizeChoices(choices);
                     scroll.append(choices);
                     row.append(scroll);
                     const explanation = key === "S" ? (result.version === "4.0" ? "Potential human safety consequences." : "Whether impact crosses a security authority boundary.") :
