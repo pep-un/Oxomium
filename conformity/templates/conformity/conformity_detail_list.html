@@ -25,6 +25,8 @@
             </div>
         </div>
 
+        <a class="btn btn-sm btn-outline-secondary" href="{% url 'conformity:conformity_detail' conformity_list.0.pk %}">View conformity</a>
+
         <div class="btn-group ms-auto">
             <a class="btn btn-secondary bi bi-file-earmark-arrow-down-fill"
                href="{% url 'conformity:conformity_export' conformity_list.0.organization.id conformity_list.0.requirement.framework.id %}">

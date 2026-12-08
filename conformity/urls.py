@@ -18,6 +18,7 @@ urlpatterns = [
 
     path('conformity/', views.ConformityIndexView.as_view(), name='conformity_index'),
     path('conformity/export', views.ConformityIndexExportView.as_view(), name='conformity_index_export'),
+    path('conformity/<int:pk>/', views.ConformityDetailView.as_view(), name='conformity_detail'),
     path('conformity/update/<int:pk>', views.ConformityUpdateView.as_view(), name='conformity_form'),
     path('conformity/organization/<int:org>/framework/<int:pol>/', views.ConformityDetailIndexView.as_view(),
          name='conformity_detail_index'),
