@@ -301,17 +301,24 @@ class Conformity(models.Model):
     natural_key.dependencies = ['conformity.framework', 'conformity.requirement', 'conformity.organization']
 
     def get_leaf(self):
-        """Get all leaf from a node"""
-        return [n for n in self.get_descendants() if n.requirement.is_leaf_node()]
+        """Return terminal conformities in this subtree, including a leaf itself."""
+        if self.requirement_id is None:
+            return []
+        if self.requirement.is_leaf_node():
+            return [self]
+        return [
+            node for node in self.get_descendants().select_related('requirement')
+            if node.requirement.is_leaf_node()
+        ]
 
     def get_completeness(self):
-        leaves = self.get_leaf() or []
-        total = len(leaves)
-        if total == 0:
-            return 0
+        """Return evaluated applicable leaf coverage, or None when not applicable."""
+        leaves = [node for node in self.get_leaf() if node.applicable]
+        if not leaves:
+            return None
 
         complete = sum(1 for conformity in leaves if conformity.status is not None)
-        return round((complete / total) * 100)
+        return round((complete / len(leaves)) * 100)
 
     def get_absolute_url(self):
         """Return the absolute URL of the class for Form, probably not the best way to do it"""
