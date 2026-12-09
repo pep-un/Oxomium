@@ -15,6 +15,8 @@ Use `includes/detail_header.html` for the title, back link and optional primary 
 
 The individual Conformity detail page is a read-only consultation of the current numeric result, recorded justification, metadata and related objects. Requirement titles in the framework review open the detail page; the existing edit button still opens the assessment form. The reviewed root has a separate View conformity link. The detail page uses the shared header and links to the existing filtered audit log. Its related-object lists are restricted to the same organization; Findings are linked indirectly via associated Actions, not presented as evidence. Existing authentication and editing rules remain in force until the organization authorization and Evidence engine changes (#174, #150, #220).
 
+The individual Conformity detail uses a full-content two-column layout from the large breakpoint: requirement and assessment occupy eight grid columns, related objects occupy four. On smaller screens the columns stack. The three green registration buttons in the related-object sidebar fill the same width; contextual indicator creation preselects and locks the organization and conformity, like contextual action/control creation.
+
 ## Responsive indicator and control views
 
 Indicator cards use one, two, three or four columns at the base, md, xl and xxl breakpoints. Control inventory stacks above the frequency cards below xl; frequency cards use two, three or six columns at the base, md and xxl breakpoints. Control history uses the full content width with Bootstrap's responsive table wrapper, preserving all columns and row actions.

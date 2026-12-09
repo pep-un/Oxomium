@@ -10,47 +10,49 @@
 {% endblock %}
 
 {% block content %}
-<div class="d-flex flex-wrap gap-2 mb-3 detail-metadata">
-    <a class="btn btn-sm btn-outline-secondary text-break" href="{% url 'conformity:organization_detail' conformity.organization_id %}">
-        <i class="bi bi-building" aria-hidden="true"></i> {{ conformity.organization }}
-    </a>
-    <a class="btn btn-sm btn-outline-secondary text-break" href="{% url 'conformity:framework_detail' conformity.requirement.framework_id %}">
-        {{ conformity.requirement.framework }}
-    </a>
-    {% include "conformity/includes/conformity_status.html" with conformity=conformity show_label=True %}
-</div>
+<div class="row g-4 align-items-stretch">
+    <div class="col-12 col-lg-8">
+        <div class="d-flex flex-wrap gap-2 mb-3 detail-metadata">
+            <a class="btn btn-sm btn-outline-secondary text-break" href="{% url 'conformity:organization_detail' conformity.organization_id %}">
+                <i class="bi bi-building" aria-hidden="true"></i> {{ conformity.organization }}
+            </a>
+            <a class="btn btn-sm btn-outline-secondary text-break" href="{% url 'conformity:framework_detail' conformity.requirement.framework_id %}">
+                {{ conformity.requirement.framework }}
+            </a>
+            {% include "conformity/includes/conformity_status.html" with conformity=conformity show_label=True %}
+        </div>
 
-<section class="mb-4" aria-labelledby="requirement-title">
-    <h2 class="h4" id="requirement-title">Requirement</h2>
-    <p class="text-body-secondary">{{ conformity.requirement.full_path }}</p>
-    <p>{{ conformity.requirement.description|default:"No description provided."|linebreaksbr }}</p>
-</section>
+        <section class="mb-4" aria-labelledby="requirement-title">
+            <h2 class="h4" id="requirement-title">Requirement</h2>
+            <p class="text-body-secondary">{{ conformity.requirement.full_path }}</p>
+            <p>{{ conformity.requirement.description|default:"No description provided."|linebreaksbr }}</p>
+        </section>
 
-<div class="row g-4">
-    <section class="col-12 col-lg-6" aria-labelledby="assessment-title">
-        <h2 class="h4" id="assessment-title">Assessment</h2>
-        <dl class="row">
-            <dt class="col-sm-5">Applicability</dt>
-            <dd class="col-sm-7">{% if conformity.applicable %}Applicable{% else %}Not applicable{% endif %}</dd>
-            <dt class="col-sm-5">Responsible</dt>
-            <dd class="col-sm-7">{{ conformity.responsible|default_if_none:"Unassigned" }}</dd>
-            <dt class="col-sm-5">Recorded result source</dt>
-            <dd class="col-sm-7">{% if conformity.applicable and conformity.status is not None %}{{ conformity.get_status_justification_display|default:"Not recorded" }}{% else %}–{% endif %}</dd>
-            <dt class="col-sm-5">Last status update</dt>
-            <dd class="col-sm-7">{{ conformity.status_last_update|date:"d-M-Y H:i"|default:"Not recorded" }}</dd>
-            <dt class="col-sm-5">Comment</dt>
-            <dd class="col-sm-7 text-break">{{ conformity.comment|default:"No comment."|linebreaksbr }}</dd>
-        </dl>
-        <a class="btn btn-sm btn-outline-secondary" href="{% url 'conformity:auditlog_index' %}?content_type={{ conformity_content_type_id }}&amp;object_pk={{ conformity.pk }}">
-            <i class="bi bi-clock-history" aria-hidden="true"></i> View audit history
-        </a>
-    </section>
+        <section class="mb-4" aria-labelledby="assessment-title">
+            <h2 class="h4" id="assessment-title">Assessment</h2>
+            <dl class="row">
+                <dt class="col-sm-5">Applicability</dt>
+                <dd class="col-sm-7">{% if conformity.applicable %}Applicable{% else %}Not applicable{% endif %}</dd>
+                <dt class="col-sm-5">Responsible</dt>
+                <dd class="col-sm-7">{{ conformity.responsible|default_if_none:"Unassigned" }}</dd>
+                <dt class="col-sm-5">Recorded result source</dt>
+                <dd class="col-sm-7">{% if conformity.applicable and conformity.status is not None %}{{ conformity.get_status_justification_display|default:"Not recorded" }}{% else %}–{% endif %}</dd>
+                <dt class="col-sm-5">Last status update</dt>
+                <dd class="col-sm-7">{{ conformity.status_last_update|date:"d-M-Y H:i"|default:"Not recorded" }}</dd>
+                <dt class="col-sm-5">Comment</dt>
+                <dd class="col-sm-7 text-break">{{ conformity.comment|default:"No comment."|linebreaksbr }}</dd>
+            </dl>
+            <a class="btn btn-sm btn-outline-secondary" href="{% url 'conformity:auditlog_index' %}?content_type={{ conformity_content_type_id }}&amp;object_pk={{ conformity.pk }}">
+                <i class="bi bi-clock-history" aria-hidden="true"></i> View audit history
+            </a>
+        </section>
+    </div>
 
-    <div class="col-12 col-lg-6">
+    <aside class="col-12 col-lg-4" aria-label="Associated objects">
         <section class="mb-4" aria-labelledby="actions-title">
-            <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
+            <div class="d-grid gap-2 mb-2">
                 <h2 class="h4 mb-0" id="actions-title">Associated actions</h2>
-                <a class="btn btn-success btn-sm" href="{% url 'conformity:action_create' %}?conformity={{ conformity.pk }}">
+                <a class="btn btn-success btn-sm w-100" href="{% url 'conformity:action_create' %}?conformity={{ conformity.pk }}">
                     <i class="bi bi-plus-circle" aria-hidden="true"></i> Register a corrective action
                 </a>
             </div>
@@ -67,9 +69,9 @@
         </section>
 
         <section class="mb-4" aria-labelledby="controls-title">
-            <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
+            <div class="d-grid gap-2 mb-2">
                 <h2 class="h4 mb-0" id="controls-title">Associated controls</h2>
-                <a class="btn btn-success btn-sm" href="{% url 'conformity:control_create' %}?conformity={{ conformity.pk }}">
+                <a class="btn btn-success btn-sm w-100" href="{% url 'conformity:control_create' %}?conformity={{ conformity.pk }}">
                     <i class="bi bi-plus-circle" aria-hidden="true"></i> Register a control
                 </a>
             </div>
@@ -83,7 +85,12 @@
         </section>
 
         <section class="mb-4" aria-labelledby="indicators-title">
-            <h2 class="h4" id="indicators-title">Associated indicators</h2>
+            <div class="d-grid gap-2 mb-2">
+                <h2 class="h4 mb-0" id="indicators-title">Associated indicators</h2>
+                <a class="btn btn-success btn-sm w-100" href="{% url 'conformity:indicator_create' %}?conformity={{ conformity.pk }}">
+                    <i class="bi bi-plus-circle" aria-hidden="true"></i> Register an indicator
+                </a>
+            </div>
             <div class="list-group">
                 {% for indicator in associated_indicators %}
                     <a class="list-group-item list-group-item-action text-break" href="{% url 'conformity:indicator_detail' indicator.pk %}">{{ indicator.name }}</a>
@@ -107,6 +114,6 @@
                 {% endfor %}
             </div>
         </section>
-    </div>
+    </aside>
 </div>
 {% endblock %}

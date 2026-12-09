@@ -107,3 +107,55 @@ class ConformityDetailTests(TestCase):
         self.assertContains(
             response, f"{reverse('conformity:auditlog_index')}?content_type={content_type_id}&amp;object_pk={self.conformity.pk}",
         )
+
+    def test_sidebar_layout_and_equal_width_creation_links(self):
+        response = self.client.get(self.url)
+        self.assertContains(response, 'class="col-12 col-lg-8"')
+        self.assertContains(response, '<aside class="col-12 col-lg-4" aria-label="Associated objects">')
+        for route, label in (
+            ("action_create", "Register a corrective action"),
+            ("control_create", "Register a control"),
+            ("indicator_create", "Register an indicator"),
+        ):
+            with self.subTest(route=route):
+                url = reverse(f"conformity:{route}")
+                self.assertContains(
+                    response,
+                    f'class="btn btn-success btn-sm w-100" href="{url}?conformity={self.conformity.pk}"',
+                )
+                self.assertContains(response, label)
+
+    def test_indicator_creation_preserves_conformity_and_organization(self):
+        url = f"{reverse('conformity:indicator_create')}?conformity={self.conformity.pk}"
+        response = self.client.get(url)
+        self.assertEqual(response.status_code, 200)
+        form = response.context["form"]
+        self.assertEqual(form.initial["conformity"], [self.conformity])
+        self.assertEqual(form.initial["organization"], self.org.pk)
+        self.assertTrue(form.fields["conformity"].disabled)
+        self.assertTrue(form.fields["organization"].disabled)
+
+        response = self.client.post(url, {
+            "name": "Indicator registered from conformity",
+            "worst": 0, "critical": 20, "warning": 80, "best": 100,
+            "frequency": Indicator.Frequency.QUARTERLY,
+            "responsible": self.user.pk,
+            "organization": self.other_org.pk,
+            "conformity": [self.root.pk],
+            "action": "save",
+        })
+        indicator = Indicator.objects.get(name="Indicator registered from conformity")
+        self.assertRedirects(response, reverse("conformity:indicator_index"))
+        self.assertEqual(indicator.organization, self.org)
+        self.assertEqual(list(indicator.conformity.all()), [self.conformity])
+        self.assertContains(self.client.get(self.url), indicator.name)
+
+    def test_indicator_creation_rejects_invalid_conformity_context(self):
+        url = reverse("conformity:indicator_create")
+        for value in ("invalid", "1.5", "999999999"):
+            for method in ("get", "post"):
+                with self.subTest(value=value, method=method):
+                    self.assertEqual(getattr(self.client, method)(f"{url}?conformity={value}").status_code, 404)
+        form = self.client.get(url).context["form"]
+        self.assertFalse(form.fields["organization"].disabled)
+        self.assertFalse(form.fields["conformity"].disabled)

@@ -260,6 +260,18 @@ class IndicatorForm(ModelForm):
             'responsible', 'organization', 'conformity', 'frequency',
         ]
 
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        # Match contextual action/control creation without changing ordinary indicator forms.
+        if self.instance.pk is None and self.initial.get('conformity') and 'organization' in self.initial:
+            organization = self.initial['organization']
+            organization_id = getattr(organization, 'pk', organization)
+            self.fields['conformity'].queryset = Conformity.objects.filter(
+                organization_id=organization_id,
+            )
+            self.fields['conformity'].disabled = True
+            self.fields['organization'].disabled = True
+
 
 class IndicatorPointForm(AttachmentUploadFormMixin, ModelForm):
     attachments = MultipleFileField(required=False)

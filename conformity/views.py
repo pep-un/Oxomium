@@ -751,6 +751,22 @@ class IndicatorCreateView(LoginRequiredMixin, SaveStayMixin, CreateView):
     model = Indicator
     form_class = IndicatorForm
 
+    def get_initial(self):
+        initial = super().get_initial()
+        conformity_id = self.request.GET.get('conformity')
+        if conformity_id:
+            try:
+                conformity_id = int(conformity_id)
+            except ValueError as exc:
+                raise Http404('Invalid conformity identifier.') from exc
+            conformity = get_object_or_404(
+                Conformity, pk=conformity_id, organization__isnull=False,
+                requirement__isnull=False,
+            )
+            initial['conformity'] = [conformity]
+            initial['organization'] = conformity.organization_id
+        return initial
+
 
 class IndicatorDetailView(LoginRequiredMixin, DetailView):
     model = Indicator
