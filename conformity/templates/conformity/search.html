@@ -1,0 +1,43 @@
+{% extends "conformity/main.html" %}
+{% load django_bootstrap5 %}
+
+{% block header %}
+    <h1 class="h1 mb-0">Search</h1>
+{% endblock %}
+
+{% block content %}
+    <form method="get" action="{% url 'conformity:search' %}" role="search" class="mb-4">
+        <div class="row g-2 align-items-start">
+            <div class="col-12 col-md-8">
+                {% bootstrap_field search_form.q show_label=False %}
+            </div>
+            <div class="col-auto">
+                <button class="btn btn-primary" type="submit"><i class="bi bi-search" aria-hidden="true"></i> Search</button>
+            </div>
+        </div>
+        <p class="form-text">Search names, titles and identifiers in frameworks, organizations, conformities, controls, indicators, audits, active findings and actions.</p>
+    </form>
+
+    {% if search_form.is_bound and not search_form.errors %}
+        {% if search_groups %}
+            <div class="row g-3">
+                {% for group in search_groups %}
+                    <section class="col-12 col-lg-6" aria-labelledby="search-group-{{ forloop.counter }}">
+                        <h2 class="h4" id="search-group-{{ forloop.counter }}">{{ group.label }}</h2>
+                        <div class="list-group">
+                            {% for result in group.results %}
+                                <a class="list-group-item list-group-item-action text-break" href="{{ result.url }}">
+                                    <span class="d-block fw-medium">{{ result.title }}</span>
+                                    {% if result.context %}<small class="text-body-secondary">{{ result.context }}</small>{% endif %}
+                                </a>
+                            {% endfor %}
+                        </div>
+                        {% if group.truncated %}<p class="form-text">Showing first 10 results. Refine your search to see others.</p>{% endif %}
+                    </section>
+                {% endfor %}
+            </div>
+        {% else %}
+            <p role="status">No matching results.</p>
+        {% endif %}
+    {% endif %}
+{% endblock %}

@@ -29,6 +29,7 @@ from .models import Organization, Framework, Conformity, Audit, Action, Finding,
 from .resources import ActionResource, AttachmentResource, AuditLogResource, AuditResource, ConformityResource, ControlPointResource, ControlResource, FindingResource, FrameworkResource, IndicatorResource, OrganizationResource
 from .tables import ActionTable, AttachmentTable, AuditLogTable, AuditTable, ConformityTable, ControlTable, ControlPointTable, FindingTable, FrameworkTable, OrganizationTable
 from .services.attachments import unlink_attachment
+from .search import SearchForm, search_groups
 
 from django.views import View
 from django.http import FileResponse, HttpResponse, Http404, HttpResponseRedirect, JsonResponse
@@ -1013,3 +1014,47 @@ class AuditLogExportView(LoginRequiredMixin, FilteredExportMixin, View):
 
     def get_export_queryset(self, request):
         return LogEntry.objects.all().order_by("-timestamp")
+
+
+class GlobalSearchView(LoginRequiredMixin, TemplateView):
+    """Search metadata from the existing authenticated consultation querysets."""
+    template_name = 'conformity/search.html'
+
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        form = SearchForm(self.request.GET if 'q' in self.request.GET else None)
+        context['search_form'] = form
+        context['search_groups'] = []
+        if form.is_bound and form.is_valid():
+            # Reuse the current consultation querysets rather than granting a new
+            # independent data scope. Default workflow exclusions remain in force.
+            def queryset(view_class):
+                view = view_class()
+                view.setup(self.request)
+                return view.get_queryset()
+
+            sources = (
+                ('Frameworks', queryset(FrameworkIndexView), 'framework_detail',
+                 ('name', 'publish_by'), ('name',), ()),
+                ('Organizations', queryset(OrganizationIndexView), 'organization_detail',
+                 ('name', 'administrative_id'), ('name',), ()),
+                ('Conformities', queryset(ConformityDetailView), 'conformity_detail',
+                 ('requirement__title', 'requirement__code', 'requirement__name'),
+                 ('requirement__name', 'requirement__title'),
+                 ('organization__name', 'requirement__framework__name')),
+                ('Controls', queryset(ControlIndexView), 'control_detail',
+                 ('title',), ('title',), ('organization__name',)),
+                ('Indicators', queryset(IndicatorIndexView), 'indicator_detail',
+                 ('name',), ('name',), ('organization__name',)),
+                ('Audits', queryset(AuditIndexView), 'audit_detail',
+                 ('name', 'auditor'), ('name', 'auditor'), ('organization__name',)),
+                ('Findings', queryset(FindingIndexView).filter(
+                    archived=False, severity__in=['CRT', 'MAJ', 'MIN', 'OBS'],
+                 ), 'finding_detail', ('short_description', 'name'), ('short_description',),
+                 ('audit__organization__name',)),
+                ('Actions', queryset(ActionIndexView).exclude(
+                    status__in=[Action.Status.ENDED, Action.Status.CANCELED],
+                 ), 'action_form', ('title',), ('title',), ('organization__name',)),
+            )
+            context['search_groups'] = search_groups(form.cleaned_data['q'], sources)
+        return context

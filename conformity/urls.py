@@ -9,6 +9,7 @@ from . import views
 app_name = 'conformity'
 urlpatterns = [
     path('', views.HomeView.as_view(), name='home'),
+    path('search/', views.GlobalSearchView.as_view(), name='search'),
 
     path('audit/', views.AuditIndexView.as_view(), name='audit_index'),
     path('audit/<int:pk>', views.AuditDetailView.as_view(), name='audit_detail'),
