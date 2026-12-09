@@ -3,18 +3,21 @@
 {% load django_bootstrap5 %}
 
 {% block header %}
-{% url 'conformity:indicator_detail' indicatorpoint.indicator.pk as back_url %}
+{% url 'conformity:indicator_detail' indicatorpoint.indicator.pk as default_back_url %}
+{% with back_url=return_url|default:default_back_url back_label=return_label|default:"Back to indicator" %}
 {% if form.editable %}
-    {% include "includes/form_header.html" with back_url=back_url back_label="Back to indicator" editing=True object_name=indicatorpoint.indicator.name %}
+    {% include "includes/form_header.html" with back_url=back_url back_label=back_label editing=True object_name=indicatorpoint.indicator.name %}
 {% else %}
-    {% include "includes/detail_header.html" with back_url=back_url back_label="Back to indicator" detail_title=indicatorpoint.indicator.name %}
+    {% include "includes/detail_header.html" with back_url=back_url back_label=back_label detail_title=indicatorpoint.indicator.name %}
 {% endif %}
+{% endwith %}
 {% endblock %}
 
 {% block content %}
 
     <form id="object-form" class="form" method="post" action="" enctype="multipart/form-data">
         {% csrf_token %}
+        {% if return_url %}<input type="hidden" name="return_to" value="{{ return_url }}">{% endif %}
         <div class="row justify-content-center">
             <div class="col-12 col-lg-8 col-xl-6">
                 <p><strong>Measurement period:</strong> {{ indicatorpoint.period_start_date|date:"d-M-Y" }} – {{ indicatorpoint.period_end_date|date:"d-M-Y" }}</p>
@@ -36,10 +39,12 @@
     <div class="row justify-content-center">
         <div class="col-12 col-lg-8 col-xl-6">
             {% include "includes/attachment_panel.html" with attachments=indicatorpoint.attachment.all owner=indicatorpoint owner_type="indicatorpoint" editable=form.editable attachment_field=form.attachments %}
-            {% url 'conformity:indicator_detail' indicatorpoint.indicator.pk as cancel_url %}
+            {% url 'conformity:indicator_detail' indicatorpoint.indicator.pk as default_cancel_url %}
+            {% with cancel_url=return_url|default:default_cancel_url %}
             {% if form.editable %}
                 {% include "includes/form_toolbar.html" with cancel_url=cancel_url form_id="object-form" %}
             {% endif %}
+            {% endwith %}
         </div>
     </div>
 {% endblock %}

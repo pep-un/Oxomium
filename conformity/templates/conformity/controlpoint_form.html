@@ -3,14 +3,17 @@
 {% load django_bootstrap5 %}
 
 {% block header %}
-{% url 'conformity:control_detail' controlpoint.control.pk as back_url %}
-{% include "includes/form_header.html" with back_url=back_url back_label="Back to control" editing=True object_name=controlpoint.control.title %}
+{% url 'conformity:control_detail' controlpoint.control.pk as default_back_url %}
+{% with back_url=return_url|default:default_back_url back_label=return_label|default:"Back to control" %}
+{% include "includes/form_header.html" with back_url=back_url back_label=back_label editing=True object_name=controlpoint.control.title %}
+{% endwith %}
 {% endblock %}
 
 {% block content %}
 
     <form id="object-form" class="form" method="post" action="" enctype="multipart/form-data">
         {% csrf_token %}
+        {% if return_url %}<input type="hidden" name="return_to" value="{{ return_url }}">{% endif %}
         <div class="row justify-content-center">
             <div class="col-12 col-lg-8 col-xl-6">
                 {% include "includes/readonly_conflict.html" %}
@@ -49,8 +52,10 @@
     <div class="row justify-content-center">
         <div class="col-12 col-lg-8 col-xl-6">
             {% include "includes/attachment_panel.html" with attachments=controlpoint.attachment.all owner=controlpoint owner_type="controlpoint" editable=True attachment_field=form.attachments %}
-            {% url 'conformity:control_detail' controlpoint.control.pk as cancel_url %}
+            {% url 'conformity:control_detail' controlpoint.control.pk as default_cancel_url %}
+            {% with cancel_url=return_url|default:default_cancel_url %}
             {% include "includes/form_toolbar.html" with cancel_url=cancel_url form_id="object-form" %}
+            {% endwith %}
         </div>
     </div>
 {% endblock %}

@@ -49,3 +49,7 @@ Check at 375, 768 and 1024 pixels and at normal desktop width. Verify that only 
 - A section heading, its contextual actions and its content share the same responsive container width; align creation buttons with the right edge of that section, not necessarily the page.
 
 - Home separates assigned work and pending evaluations from generic Quick links. Use a responsive two-column work grid at xl and a three-column quick-link grid at lg, stacked below those breakpoints. Keep previews and totals, and use a common compact 10rem width for all seven card counter buttons and for status pills where space permits.
+
+## Contextual return navigation (#218)
+
+Point evaluation forms opened from Home carry the originating local URL in `return_to`. The reusable navigation helper accepts only explicitly allowed read destinations and preserves the query string (filters, sorting, pagination). Save, Cancel and Back use it; Save & Stay and attachment unlink preserve it on the form. Direct access or invalid context retains the existing routes. No session state or Referer is used. Other forms can adopt the helper in separate increments; existing non-Home entry links are unchanged.

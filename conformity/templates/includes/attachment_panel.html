@@ -17,6 +17,7 @@
                           action="{% url 'conformity:attachment_unlink' owner_type owner.pk attachment.pk %}"
                           class="flex-shrink-0">
                         {% csrf_token %}
+                        {% if return_url %}<input type="hidden" name="return_to" value="{{ return_url }}">{% endif %}
                         <button type="submit"
                                 class="btn btn-sm btn-outline-danger"
                                 title="Remove attachment"

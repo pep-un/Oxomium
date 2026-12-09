@@ -29,6 +29,7 @@ from .models import Organization, Framework, Conformity, Audit, Action, Finding,
 from .resources import ActionResource, AttachmentResource, AuditLogResource, AuditResource, ConformityResource, ControlPointResource, ControlResource, FindingResource, FrameworkResource, IndicatorResource, OrganizationResource
 from .tables import ActionTable, AttachmentTable, AuditLogTable, AuditTable, ConformityTable, ControlTable, ControlPointTable, FindingTable, FrameworkTable, OrganizationTable
 from .services.attachments import unlink_attachment
+from .navigation import ContextualReturnMixin, contextual_url, get_return_url
 
 from django.views import View
 from django.http import FileResponse, HttpResponse, Http404, HttpResponseRedirect, JsonResponse
@@ -700,7 +701,7 @@ class ControlPointIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
         ).order_by("period_end_date", "pk")
 
 
-class ControlPointUpdateView(AttachmentUploadViewMixin, LoginRequiredMixin, SaveStayMixin, UpdateView):
+class ControlPointUpdateView(AttachmentUploadViewMixin, LoginRequiredMixin, ContextualReturnMixin, SaveStayMixin, UpdateView):
     stay_url_name = "conformity:controlpoint_form"
     model = ControlPoint
     form_class = ControlPointForm
@@ -719,8 +720,8 @@ class ControlPointUpdateView(AttachmentUploadViewMixin, LoginRequiredMixin, Save
             if form.is_valid():
                 self.save_attachments(form)
                 if request.POST.get("action") == "save_stay":
-                    return redirect(self.stay_url_name, self.object.pk)
-                return redirect(self.object.get_absolute_url())
+                    return redirect(self.get_contextual_stay_url())
+                return redirect(self.get_success_url())
             return self.form_invalid(form)
         return super().post(request, *args, **kwargs)
 
@@ -789,7 +790,7 @@ class IndicatorUpdateView(LoginRequiredMixin, SaveStayMixin, UpdateView):
     form_class = IndicatorForm
 
 
-class IndicatorPointUpdateView(AttachmentUploadViewMixin, LoginRequiredMixin, SaveStayMixin, UpdateView):
+class IndicatorPointUpdateView(AttachmentUploadViewMixin, LoginRequiredMixin, ContextualReturnMixin, SaveStayMixin, UpdateView):
     stay_url_name = "conformity:indicatorpoint_form"
     model = IndicatorPoint
     form_class = IndicatorPointForm
@@ -906,6 +907,8 @@ class AttachmentUnlinkView(LoginRequiredMixin, View):
         else:
             messages.success(request, "Attachment removed from this object.")
 
+        if owner_type in {'controlpoint', 'indicatorpoint'}:
+            return redirect(contextual_url(return_route, owner.pk, return_url=get_return_url(request)))
         return redirect(return_route, owner.pk)
 
 
