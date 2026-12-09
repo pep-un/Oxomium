@@ -413,13 +413,21 @@ class ConformityDetailIndexView(LoginRequiredMixin, ListView):
 
     def get_queryset(self, **kwargs):
         root_id = self.request.GET.get('root_id')
+        root = Conformity.objects.filter(
+            organization_id=self.kwargs['org'],
+            requirement__framework_id=self.kwargs['pol'],
+        )
 
         if root_id:
-            root = Conformity.objects.filter(id=root_id)
+            try:
+                root_id = int(root_id)
+            except ValueError as exc:
+                raise Http404("Invalid conformity review root.") from exc
+            if not 0 < root_id <= 2**63 - 1:
+                raise Http404("Invalid conformity review root.")
+            root = root.filter(pk=root_id)
         else:
-            root = Conformity.objects.filter(organization__id=self.kwargs['org']) \
-                .filter(requirement__framework__id=self.kwargs['pol']) \
-                .filter(requirement__level=0)
+            root = root.filter(requirement__level=0)
 
         if not root.exists():
             raise Http404("No conformity review exists for this organization and framework.")
