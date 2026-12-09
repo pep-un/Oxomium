@@ -465,3 +465,34 @@ class AttachmentPanelTests(TestCase):
         self.assertEqual(self.control_point.status, ControlPoint.Status.COMPLIANT)
         self.assertEqual(self.control_point.comment, "Original")
         self.assertEqual(self.control_point.attachment.count(), 1)
+
+    def test_contextual_point_attachment_unlink_preserves_return(self):
+        from conformity.navigation import contextual_url
+
+        home = reverse("conformity:home")
+        self.control_point.attachment.add(self.attachment)
+        self.indicator_point.attachment.add(self.attachment)
+        for owner, owner_type in ((self.control_point, "controlpoint"),
+                                  (self.indicator_point, "indicatorpoint")):
+            url = contextual_url(f"conformity:{owner_type}_form", owner.pk, return_url=home)
+            response = self.client.get(url)
+            self.assertContains(response, f'name="return_to" value="{home}"', count=2)
+            unlink = reverse("conformity:attachment_unlink", args=[owner_type, owner.pk, self.attachment.pk])
+            response = self.client.post(unlink, {"return_to": home})
+            self.assertRedirects(response, url, fetch_redirect_response=False)
+            self.assertFalse(owner.attachment.filter(pk=self.attachment.pk).exists())
+
+    def test_read_only_control_contextual_attachment_save(self):
+        from conformity.navigation import contextual_url
+
+        self.control_point.status = ControlPoint.Status.COMPLIANT
+        self.control_point.save()
+        home = reverse("conformity:home")
+        url = contextual_url("conformity:controlpoint_form", self.control_point.pk, return_url=home)
+        response = self.client.post(url, {
+            "attachments": [SimpleUploadedFile("late-context.txt", b"Late context evidence", content_type="text/plain")],
+            "action": "save_stay",
+        })
+        self.assertRedirects(response, url, fetch_redirect_response=False)
+        self.assertEqual(self.control_point.attachment.count(), 1)
+        self.assertRedirects(self.client.post(url, {"action": "save"}), home)

@@ -85,3 +85,31 @@ class PointReturnNavigationTests(TestCase):
         self.assertNotContains(response, 'name="return_to"')
         response = self.client.post(self.cp_url, {'status': 'OK'})
         self.assertRedirects(response, reverse('conformity:control_index'))
+
+    def test_return_preserves_filtered_list_and_post_context_precedence(self):
+        origin = reverse('conformity:indicator_index') + '?name=Navigation&page=2'
+        url = contextual_url('conformity:indicatorpoint_form', self.ip.pk, return_url=origin)
+        response = self.client.get(url)
+        self.assertEqual(response.context['return_url'], origin)
+        self.assertContains(response, 'aria-label="Back to previous page"')
+        response = self.client.post(url, {'value': 90, 'return_to': origin})
+        self.assertEqual(response.status_code, 302)
+        self.assertEqual(response.url, origin)
+
+    def test_stale_evaluations_preserve_context_without_mutation(self):
+        self.ip.value = 90
+        self.ip.save()
+        self.cp.status = ControlPoint.Status.COMPLIANT
+        self.cp.save()
+        for url, data in ((self.ip_url, {'value': 50}), (self.cp_url, {'status': 'NOK'})):
+            response = self.client.post(self.from_home(url), data)
+            self.assertEqual(response.status_code, 403)
+            self.assertEqual(response.context['return_url'], self.home)
+        self.ip.refresh_from_db()
+        self.cp.refresh_from_db()
+        self.assertEqual(self.ip.value, 90)
+        self.assertEqual(self.cp.status, ControlPoint.Status.COMPLIANT)
+
+    def test_indicator_direct_access_keeps_original_navigation(self):
+        self.assertContains(self.client.get(self.ip_url), 'aria-label="Back to indicator"')
+        self.assertRedirects(self.client.post(self.ip_url, {'value': 90}), reverse('conformity:indicator_index'))
