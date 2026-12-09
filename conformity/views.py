@@ -29,6 +29,7 @@ from .models import Organization, Framework, Conformity, Audit, Action, Finding,
 from .resources import ActionResource, AttachmentResource, AuditLogResource, AuditResource, ConformityResource, ControlPointResource, ControlResource, FindingResource, FrameworkResource, IndicatorResource, OrganizationResource
 from .tables import ActionTable, AttachmentTable, AuditLogTable, AuditTable, ConformityTable, ControlTable, ControlPointTable, FindingTable, FrameworkTable, OrganizationTable
 from .services.attachments import unlink_attachment
+from .services.conformity_review import build_review_rows
 
 from django.views import View
 from django.http import FileResponse, HttpResponse, Http404, HttpResponseRedirect, JsonResponse
@@ -425,6 +426,12 @@ class ConformityDetailIndexView(LoginRequiredMixin, ListView):
             raise Http404("No conformity review exists for this organization and framework.")
 
         return root
+
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        roots = list(context['object_list'])
+        context['review_rows'] = build_review_rows(roots[0]) if roots else []
+        return context
 
 
 class ConformityDetailView(LoginRequiredMixin, DetailView):

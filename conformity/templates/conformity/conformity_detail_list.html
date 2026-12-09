@@ -55,8 +55,8 @@
         </tr>
     </thead>
     <tbody>
-    {% for con in conformity_list.0.get_children %}
-        {% include 'conformity/conformity_detail_list_item.html' with con=con style="primary" %}
+    {% for row in review_rows %}
+        {% include 'conformity/conformity_detail_list_item.html' with con=row.conformity style=row.style row=row %}
     {% empty %}
         <tr><td colspan="7" class="text-center">No conformity review for this organization and this framework.</td></tr>
     {% endfor %}

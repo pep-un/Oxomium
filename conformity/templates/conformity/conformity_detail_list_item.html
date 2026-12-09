@@ -8,23 +8,23 @@
     {% if con.requirement.is_leaf_node %}
     <td class="">
         {% if con.requirement.level == 1 %}
-            <a class="btn btn-sm btn-outline-secondary me-1 disabled" >{{ con.requirement.full_path }}</a>
+            <a class="btn btn-sm btn-outline-secondary me-1 disabled" >{{ row.full_path }}</a>
         {% elif con.requirement.level == 2 %}
-            <a class="btn btn-sm btn-outline-secondary me-1 ms-3 disabled" >{{ con.requirement.full_path }}</a>
+            <a class="btn btn-sm btn-outline-secondary me-1 ms-3 disabled" >{{ row.full_path }}</a>
         {% else %}
-            <a class="btn btn-sm btn-outline-secondary me-1 ms-5 disabled" >{{ con.requirement.full_path }}</a>
+            <a class="btn btn-sm btn-outline-secondary me-1 ms-5 disabled" >{{ row.full_path }}</a>
         {% endif %}
-        <a href="{% url 'conformity:conformity_detail' con.pk %}" class="table-primary-link">{{ con.requirement.title|default:con.requirement.full_path }}</a>
+        <a href="{% url 'conformity:conformity_detail' con.pk %}" class="table-primary-link">{{ con.requirement.title|default:row.full_path }}</a>
     {% else %}
     <td class="">
         {% if con.requirement.level == 1 %}
-            <a class="btn btn-sm btn-primary me-1" href="?root_id={{con.id}}">{{ con.requirement.full_path }}</a>
+            <a class="btn btn-sm btn-primary me-1" href="?root_id={{con.id}}">{{ row.full_path }}</a>
         {% elif con.requirement.level == 2 %}
-            <a class="btn btn-sm btn-info me-1 ms-3" href="?root_id={{con.id}}">{{ con.requirement.full_path }}</a>
+            <a class="btn btn-sm btn-info me-1 ms-3" href="?root_id={{con.id}}">{{ row.full_path }}</a>
         {% else %}
-            <a class="btn btn-sm btn-secondary me-1 ms-5" href="?root_id={{con.id}}">{{ con.requirement.full_path }}</a>
+            <a class="btn btn-sm btn-secondary me-1 ms-5" href="?root_id={{con.id}}">{{ row.full_path }}</a>
         {% endif %}
-        <b><a href="{% url 'conformity:conformity_detail' con.pk %}" class="table-primary-link">{{ con.requirement.title|default:con.requirement.full_path }}</a></b>
+        <b><a href="{% url 'conformity:conformity_detail' con.pk %}" class="table-primary-link">{{ con.requirement.title|default:row.full_path }}</a></b>
     {% endif %}
     </td>
 
@@ -52,17 +52,17 @@
     </td>
 
     <td class="text-center">
-        {% if con.get_control %}
-            <a href="{% url 'conformity:control_index' %}?conformity={{con.id}}" class="btn btn-sm btn-outline-secondary" title="{% for c in con.get_control %}{{ c.title }}{% if not forloop.last %}&#10;{% endif %}{% endfor %}">
-                    {{ con.get_control | length }} controls
+        {% if row.controls %}
+            <a href="{% url 'conformity:control_index' %}?conformity={{con.id}}" class="btn btn-sm btn-outline-secondary" title="{% for c in row.controls %}{{ c.title }}{% if not forloop.last %}&#10;{% endif %}{% endfor %}">
+                    {{ row.controls | length }} controls
                 </a>
         {% endif %}
     </td>
 
     <td class="text-center">
-        {% if con.get_action %}
-            <a href="{% url 'conformity:action_index' %}?associated_conformity={{con.id}}" class="btn btn-sm btn-outline-secondary" title="{% for a in con.get_action %}{{ a.title }}{% if not forloop.last %}&#10;{% endif %}{% endfor %}">
-                    {{ con.get_action | length }} actions
+        {% if row.actions %}
+            <a href="{% url 'conformity:action_index' %}?associated_conformity={{con.id}}" class="btn btn-sm btn-outline-secondary" title="{% for a in row.actions %}{{ a.title }}{% if not forloop.last %}&#10;{% endif %}{% endfor %}">
+                    {{ row.actions | length }} actions
                 </a>
         {% endif %}
     </td>
@@ -83,13 +83,3 @@
         </div>
     </td>
 </tr>
-
-{% for con in con.get_children %}
-        {% if con.requirement.level == 1 %}
-            {% include 'conformity/conformity_detail_list_item.html' with con=con style="primary" %}
-        {% elif con.requirement.level == 2 %}
-            {% include 'conformity/conformity_detail_list_item.html' with con=con style="info" %}
-        {% else %}
-            {% include 'conformity/conformity_detail_list_item.html' with con=con style="secondary" %}
-        {% endif %}
-{% endfor %}
