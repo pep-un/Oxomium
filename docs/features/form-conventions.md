@@ -13,6 +13,8 @@ The existing form tests cover the shared toolbar and workflows, with additional 
 
 Use `includes/detail_header.html` for the title, back link and optional primary Edit action. The button sits on the right and wraps below the title when space is limited. Keep contextual badges and row-level actions. Framework and conformity overview pages have no global edit form; archived Findings retain their existing read-only presentation. Avoid duplicate Edit buttons at the bottom of pages.
 
+The individual Conformity detail page is a read-only consultation of the current numeric result, recorded justification, metadata and related objects. Requirement titles in the framework review open the detail page; the existing edit button still opens the assessment form. The reviewed root has a separate View conformity link. The detail page uses the shared header and links to the existing filtered audit log. Its related-object lists are restricted to the same organization; Findings are linked indirectly via associated Actions, not presented as evidence. Existing authentication and editing rules remain in force until the organization authorization and Evidence engine changes (#174, #150, #220).
+
 ## Responsive indicator and control views
 
 Indicator cards use one, two, three or four columns at the base, md, xl and xxl breakpoints. Control inventory stacks above the frequency cards below xl; frequency cards use two, three or six columns at the base, md and xxl breakpoints. Control history uses the full content width with Bootstrap's responsive table wrapper, preserving all columns and row actions.

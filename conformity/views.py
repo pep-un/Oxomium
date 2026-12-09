@@ -5,6 +5,7 @@ View of the Conformity Module
 from django.contrib import messages
 from django.core.exceptions import PermissionDenied, ValidationError
 from django.contrib.auth.mixins import LoginRequiredMixin
+from django.contrib.contenttypes.models import ContentType
 from django.db import transaction
 from django.db.models import Count, F, Prefetch
 from django.views.generic import DetailView, ListView, TemplateView
@@ -424,6 +425,38 @@ class ConformityDetailIndexView(LoginRequiredMixin, ListView):
             raise Http404("No conformity review exists for this organization and framework.")
 
         return root
+
+
+class ConformityDetailView(LoginRequiredMixin, DetailView):
+    """Consult a single assessment without changing the existing evaluation workflow."""
+    model = Conformity
+    context_object_name = 'conformity'
+    template_name = 'conformity/conformity_detail.html'
+
+    def get_queryset(self):
+        return Conformity.objects.with_related().select_related('responsible').filter(
+            organization__isnull=False, requirement__isnull=False,
+        )
+
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        conformity = self.object
+        organization_id = conformity.organization_id
+        actions = conformity.actions.filter(organization_id=organization_id)
+        context.update(
+            associated_actions=actions.order_by('status', '-update_date', 'pk'),
+            associated_controls=Control.objects.filter(
+                conformity=conformity, organization_id=organization_id,
+            ).order_by('title', 'pk'),
+            associated_indicators=Indicator.objects.filter(
+                conformity=conformity, organization_id=organization_id,
+            ).order_by('name', 'pk'),
+            related_findings=Finding.objects.filter(
+                actions__in=actions, audit__organization_id=organization_id,
+            ).distinct().order_by('severity', 'short_description', 'pk'),
+            conformity_content_type_id=ContentType.objects.get_for_model(Conformity).pk,
+        )
+        return context
 
 
 class ConformityUpdateView(LoginRequiredMixin, UpdateView):
