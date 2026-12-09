@@ -159,3 +159,19 @@ class ConformityDetailTests(TestCase):
         form = self.client.get(url).context["form"]
         self.assertFalse(form.fields["organization"].disabled)
         self.assertFalse(form.fields["conformity"].disabled)
+
+    def test_long_detail_title_keeps_edit_in_non_wrapping_header(self):
+        title = "A long requirement title " * 5
+        Requirement.objects.filter(pk=self.conformity.requirement_id).update(title=title)
+        response = self.client.get(self.url)
+        self.assertContains(response, title.strip())
+        self.assertContains(
+            response, 'class="detail-header d-flex flex-nowrap align-items-center justify-content-between gap-2 w-100"',
+        )
+        self.assertContains(
+            response, 'class="detail-header-title d-flex flex-wrap flex-grow-1 align-items-center gap-2"',
+        )
+        edit_url = reverse("conformity:conformity_form", args=[self.conformity.pk])
+        self.assertContains(
+            response, f'href="{edit_url}" class="btn btn-primary flex-shrink-0 detail-edit-link"', count=1,
+        )

@@ -11,7 +11,7 @@ The existing form tests cover the shared toolbar and workflows, with additional 
 
 ## Detail pages
 
-Use `includes/detail_header.html` for the title, back link and optional primary Edit action. The button sits on the right and wraps below the title when space is limited. Keep contextual badges and row-level actions. Framework and conformity overview pages have no global edit form; archived Findings retain their existing read-only presentation. Avoid duplicate Edit buttons at the bottom of pages.
+Use `includes/detail_header.html` for the title, back link and optional primary Edit action. The button stays on the right and is vertically centered alongside the title area, even when the title wraps onto several lines. Reserve its width and allow the title and optional classification badge to wrap within the remaining space. Keep contextual badges and row-level actions. Framework and conformity overview pages have no global edit form; archived Findings retain their existing read-only presentation. Avoid duplicate Edit buttons at the bottom of pages.
 
 The individual Conformity detail page is a read-only consultation of the current numeric result, recorded justification, metadata and related objects. Requirement titles in the framework review open the detail page; the existing edit button still opens the assessment form. The reviewed root has a separate View conformity link. The detail page uses the shared header and links to the existing filtered audit log. Its related-object lists are restricted to the same organization; Findings are linked indirectly via associated Actions, not presented as evidence. Existing authentication and editing rules remain in force until the organization authorization and Evidence engine changes (#174, #150, #220).
 

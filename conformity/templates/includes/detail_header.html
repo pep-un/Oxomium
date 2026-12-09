@@ -1,11 +1,11 @@
-<div class="d-flex flex-wrap align-items-center justify-content-between gap-2 w-100">
-    <div class="d-flex flex-wrap align-items-center gap-2 mw-100">
-    <h1 class="h1 d-flex align-items-center gap-2 mb-0">
-        <a href="{{ back_url }}" class="header-back-link" aria-label="{{ back_label }}" title="{{ back_label }}">
-            <i class="bi bi-chevron-left" aria-hidden="true"></i>
-        </a>
-        <span class="text-break">{{ detail_title }}</span>
-    </h1>
+<div class="detail-header d-flex flex-nowrap align-items-center justify-content-between gap-2 w-100">
+    <div class="detail-header-title d-flex flex-wrap flex-grow-1 align-items-center gap-2">
+        <h1 class="h1 d-flex align-items-center gap-2 mb-0">
+            <a href="{{ back_url }}" class="header-back-link" aria-label="{{ back_label }}" title="{{ back_label }}">
+                <i class="bi bi-chevron-left" aria-hidden="true"></i>
+            </a>
+            <span class="text-break">{{ detail_title }}</span>
+        </h1>
         {% if title_badge_template %}<span class="title-classification flex-shrink-0">{% include title_badge_template %}</span>{% endif %}
     </div>
     {% if edit_url %}

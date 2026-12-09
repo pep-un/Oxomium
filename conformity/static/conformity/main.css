@@ -176,6 +176,36 @@
     }
 }
 
+/* Reserve space for the Edit action and let only the title area wrap. */
+.detail-header-title,
+.detail-header-title h1,
+.detail-header-title h1 > span {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.detail-header-title h1 > span {
+    overflow-wrap: anywhere;
+}
+
+.detail-header .header-back-link {
+    flex-shrink: 0;
+}
+
+.detail-header .detail-edit-link {
+    white-space: nowrap;
+}
+
+.detail-header-title .title-classification {
+    max-width: 100%;
+}
+
+.detail-header-title .title-classification .badge {
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
 .title-classification {
     display: inline-flex;
     align-items: center;
