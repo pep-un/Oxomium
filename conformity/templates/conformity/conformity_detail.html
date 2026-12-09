@@ -22,11 +22,66 @@
             {% include "conformity/includes/conformity_status.html" with conformity=conformity show_label=True %}
         </div>
 
+        <nav class="mb-3" aria-label="Requirement hierarchy">
+            <ol class="breadcrumb flex-wrap mb-2">
+                {% for entry in hierarchy %}
+                    <li class="breadcrumb-item text-break">
+                        {% if entry.conformity %}
+                            <a href="{% url 'conformity:conformity_detail' entry.conformity.pk %}">{{ entry.requirement.code }} — {{ entry.requirement.title|default:entry.requirement.name }}</a>
+                        {% else %}
+                            <span>{{ entry.requirement.code }} — {{ entry.requirement.title|default:entry.requirement.name }}</span>
+                        {% endif %}
+                    </li>
+                {% endfor %}
+                <li class="breadcrumb-item active text-break" aria-current="page">{{ conformity.requirement.code }} — {{ conformity.requirement.title|default:conformity.requirement.name }}</li>
+            </ol>
+        </nav>
+
+        <nav class="d-flex flex-wrap gap-2 mb-4" aria-label="Requirement tree navigation">
+            {% for item in tree_navigation %}
+                {% if item.target %}
+                    <a class="btn btn-sm btn-outline-secondary" href="{% url 'conformity:conformity_detail' item.target.pk %}" title="{{ item.target.requirement.title }}">
+                        <i class="bi {{ item.icon }}" aria-hidden="true"></i> {{ item.label }}
+                    </a>
+                {% else %}
+                    <span class="btn btn-sm btn-outline-secondary disabled" aria-disabled="true">
+                        <i class="bi {{ item.icon }}" aria-hidden="true"></i> {{ item.label }}
+                    </span>
+                {% endif %}
+            {% endfor %}
+        </nav>
+
         <section class="mb-4" aria-labelledby="requirement-title">
             <h2 class="h4" id="requirement-title">Requirement</h2>
             <p class="text-body-secondary">{{ conformity.requirement.full_path }}</p>
             <p>{{ conformity.requirement.description|default:"No description provided."|linebreaksbr }}</p>
         </section>
+
+        {% if not conformity.requirement.is_leaf_node %}
+            <section class="mb-4" aria-labelledby="children-title">
+                <h2 class="h4" id="children-title">Child requirements</h2>
+                <div class="list-group">
+                    {% for entry in child_nodes %}
+                        {% if entry.conformity %}
+                            <a class="list-group-item list-group-item-action d-flex flex-wrap justify-content-between align-items-center gap-2" href="{% url 'conformity:conformity_detail' entry.conformity.pk %}">
+                                <span class="text-break"><i class="bi {% if entry.requirement.is_leaf_node %}bi-file-earmark-text{% else %}bi-diagram-3{% endif %}" aria-hidden="true"></i>
+                                    {{ entry.requirement.code }} — {{ entry.requirement.title|default:entry.requirement.name }}
+                                    <span class="small text-body-secondary">({% if entry.requirement.is_leaf_node %}Leaf{% else %}Node{% endif %})</span>
+                                </span>
+                                {% include "conformity/includes/conformity_status.html" with conformity=entry.conformity %}
+                            </a>
+                        {% else %}
+                            <div class="list-group-item d-flex flex-wrap justify-content-between align-items-center gap-2">
+                                <span class="text-break">{{ entry.requirement.code }} — {{ entry.requirement.title|default:entry.requirement.name }} <span class="small text-body-secondary">({% if entry.requirement.is_leaf_node %}Leaf{% else %}Node{% endif %})</span></span>
+                                <span class="badge text-bg-secondary">No conformity record</span>
+                            </div>
+                        {% endif %}
+                    {% empty %}
+                        <p class="list-group-item text-body-secondary mb-0">No child requirements.</p>
+                    {% endfor %}
+                </div>
+            </section>
+        {% endif %}
 
         <section class="mb-4" aria-labelledby="assessment-title">
             <h2 class="h4" id="assessment-title">Assessment</h2>
@@ -101,8 +156,10 @@
         </section>
 
         <section class="mb-4" aria-labelledby="findings-title">
-            <h2 class="h4" id="findings-title">Findings linked through actions</h2>
-            <p class="text-body-secondary small">Indirect associations for traceability; not direct conformity evidence.</p>
+            <div class="d-grid gap-2 mb-2">
+                <h2 class="h4 mb-0" id="findings-title">Associated findings</h2>
+                <p class="text-body-secondary small mb-0">Linked through existing actions.</p>
+            </div>
             <div class="list-group">
                 {% for finding in related_findings %}
                     <a class="list-group-item list-group-item-action d-flex flex-wrap justify-content-between align-items-center gap-2" href="{% url 'conformity:finding_detail' finding.pk %}">
@@ -110,7 +167,7 @@
                         {% include "conformity/includes/finding_cvss_badge.html" with finding=finding %}
                     </a>
                 {% empty %}
-                    <p class="list-group-item text-body-secondary mb-0">No findings linked through actions.</p>
+                    <p class="list-group-item text-body-secondary mb-0">No associated findings.</p>
                 {% endfor %}
             </div>
         </section>

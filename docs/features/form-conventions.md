@@ -13,9 +13,11 @@ The existing form tests cover the shared toolbar and workflows, with additional 
 
 Use `includes/detail_header.html` for the title, back link and optional primary Edit action. The button stays on the right and is vertically centered alongside the title area, even when the title wraps onto several lines. Reserve its width and allow the title and optional classification badge to wrap within the remaining space. Keep contextual badges and row-level actions. Framework and conformity overview pages have no global edit form; archived Findings retain their existing read-only presentation. Avoid duplicate Edit buttons at the bottom of pages.
 
-The individual Conformity detail page is a read-only consultation of the current numeric result, recorded justification, metadata and related objects. Requirement titles in the framework review open the detail page; the existing edit button still opens the assessment form. The reviewed root has a separate View conformity link. The detail page uses the shared header and links to the existing filtered audit log. Its related-object lists are restricted to the same organization; Findings are linked indirectly via associated Actions, not presented as evidence. Existing authentication and editing rules remain in force until the organization authorization and Evidence engine changes (#174, #150, #220).
+The individual Conformity detail page is a read-only consultation of the current numeric result, recorded justification, metadata and related objects. Requirement titles in the framework review open the detail page; the existing edit button still opens the assessment form. The reviewed root has a separate View conformity link. The detail page uses the shared header and links to the existing filtered audit log. Its related-object lists are restricted to the same organization. Associated findings use the existing links through Actions; this is a consultation feature, not a new direct model relation or evaluation rule. Existing authentication and editing rules remain in force until the organization authorization and Evidence engine changes (#174, #150, #220).
 
 The individual Conformity detail uses a full-content two-column layout from the large breakpoint: requirement and assessment occupy eight grid columns, related objects occupy four. On smaller screens the columns stack. The three green registration buttons in the related-object sidebar fill the same width; contextual indicator creation preselects and locks the organization and conformity, like contextual action/control creation.
+
+The Conformity detail body includes a clickable requirement hierarchy (codes and titles), Previous/Next sibling navigation, Parent and first available Child navigation, and a list of immediate child nodes/leaves with their current status. All navigation is scoped to the same organization and framework; missing Conformity records are displayed without links. Unavailable navigation actions are disabled. The hierarchy is content-specific and does not replace the header back link.
 
 ## Responsive indicator and control views
 
@@ -41,7 +43,7 @@ Check at 375, 768 and 1024 pixels and at normal desktop width. Verify that only 
 
 ## Contextual actions and row navigation
 
-- Keep the existing back chevron; do not add breadcrumbs or duplicate Return buttons.
+- Keep the existing back chevron; do not add generic breadcrumbs or duplicate Return buttons. The requirement hierarchy in the Conformity detail body is a domain-specific exception.
 - Keep the main object Edit action in the detail header. Place related-object creation next to its section heading, using a green plus-circle button. Keep Export beside the summary in the body.
 - In tables, use the primary object name as the detail link when available; do not add a redundant blue eye button. When row-level viewing is needed and the name does not already provide it, use a small blue eye button (btn-primary, bi-eye). Use a small yellow pencil-square button (btn-warning) for row editing. Place these in one final Actions column, never separate View and Edit columns.
 - Preserve the existing indicator card eye/pencil button group: its title is not a navigation link. Preserve existing point workflow restrictions and archived Finding restrictions. Do not invent a read-only IndicatorPoint route or expose new historical editing actions.

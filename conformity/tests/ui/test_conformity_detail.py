@@ -85,8 +85,8 @@ class ConformityDetailTests(TestCase):
         duplicate_action.associated_findings.add(finding)
         other_action.associated_findings.add(wrong_path_finding)
         response = self.client.get(self.url)
-        self.assertContains(response, "Findings linked through actions")
-        self.assertContains(response, "not direct conformity evidence")
+        self.assertContains(response, "Associated findings")
+        self.assertContains(response, "Linked through existing actions.")
         for value in ("Linked action", "(Inactive)", "Linked control", "Linked indicator", "Linked finding"):
             self.assertContains(response, value)
         for value in ("Foreign action", "Foreign control", "Foreign indicator", "Foreign finding",
@@ -175,3 +175,68 @@ class ConformityDetailTests(TestCase):
         self.assertContains(
             response, f'href="{edit_url}" class="btn btn-primary flex-shrink-0 detail-edit-link"', count=1,
         )
+
+    def test_hierarchy_and_tree_navigation(self):
+        root_requirement = self.root.requirement
+        chapter = Requirement.objects.create(
+            framework=self.framework, parent=root_requirement, code="CH", title="Security chapter", order=2,
+        )
+        other_chapter = Requirement.objects.create(
+            framework=self.framework, parent=root_requirement, code="OTHER", title="Operations chapter", order=3,
+        )
+        chapter_conf = Conformity.objects.create(organization=self.org, requirement=chapter)
+        other_chapter_conf = Conformity.objects.create(organization=self.org, requirement=other_chapter)
+        first = Requirement.objects.create(
+            framework=self.framework, parent=chapter, code="DOC", title="Documentation", order=1,
+        )
+        missing = Requirement.objects.create(
+            framework=self.framework, parent=chapter, code="GAP", title="Missing assessment", order=2,
+        )
+        last = Requirement.objects.create(
+            framework=self.framework, parent=chapter, code="END", title="Last requirement", order=3,
+        )
+        duplicate = Requirement.objects.create(
+            framework=self.framework, parent=other_chapter, code="DOC", title="Documentation",
+        )
+        first_conf = Conformity.objects.create(organization=self.org, requirement=first)
+        last_conf = Conformity.objects.create(organization=self.org, requirement=last)
+        duplicate_conf = Conformity.objects.create(organization=self.org, requirement=duplicate)
+        Conformity.objects.create(organization=self.other_org, requirement=missing)
+
+        def detail(obj):
+            return self.client.get(reverse("conformity:conformity_detail", args=[obj.pk]))
+
+        response = detail(first_conf)
+        self.assertContains(response, "Security chapter")
+        self.assertNotContains(response, "Operations chapter")
+        self.assertEqual(
+            [entry["conformity"] for entry in response.context["hierarchy"]],
+            [self.root, chapter_conf],
+        )
+        self.assertEqual(
+            {item["label"]: item["target"] for item in response.context["tree_navigation"]},
+            {"Previous": None, "Next": last_conf, "Parent": chapter_conf, "Child": None},
+        )
+        self.assertNotContains(response, "Child requirements")
+        self.assertContains(detail(duplicate_conf), "Operations chapter")
+        self.assertNotContains(detail(duplicate_conf), "Security chapter")
+
+        response = detail(chapter_conf)
+        self.assertContains(response, "Child requirements")
+        self.assertContains(response, "No conformity record")
+        self.assertEqual(
+            [entry["conformity"] for entry in response.context["child_nodes"]],
+            [first_conf, None, last_conf],
+        )
+        self.assertEqual(
+            {item["label"]: item["target"] for item in response.context["tree_navigation"]},
+            {"Previous": self.conformity, "Next": other_chapter_conf,
+             "Parent": self.root, "Child": first_conf},
+        )
+        response = detail(self.root)
+        self.assertEqual(
+            {item["label"]: item["target"] for item in response.context["tree_navigation"]},
+            {"Previous": None, "Next": None, "Parent": None, "Child": self.conformity},
+        )
+        self.assertContains(response, "(Node)")
+        self.assertContains(response, "(Leaf)")

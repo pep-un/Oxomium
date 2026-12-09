@@ -443,6 +443,7 @@ class ConformityDetailView(LoginRequiredMixin, DetailView):
         conformity = self.object
         organization_id = conformity.organization_id
         actions = conformity.actions.filter(organization_id=organization_id)
+        context.update(self.get_hierarchy_context())
         context.update(
             associated_actions=actions.order_by('status', '-update_date', 'pk'),
             associated_controls=Control.objects.filter(
@@ -457,6 +458,44 @@ class ConformityDetailView(LoginRequiredMixin, DetailView):
             conformity_content_type_id=ContentType.objects.get_for_model(Conformity).pk,
         )
         return context
+
+    def get_hierarchy_context(self):
+        """Resolve tree navigation within the current organization and framework."""
+        requirement = self.object.requirement
+        scope = Conformity.objects.filter(
+            organization_id=self.object.organization_id,
+            requirement__framework_id=requirement.framework_id,
+        ).select_related('requirement')
+        ancestors = list(requirement.get_ancestors().filter(framework_id=requirement.framework_id))
+        children = list(requirement.get_children().filter(framework_id=requirement.framework_id))
+        related = {
+            item.requirement_id: item
+            for item in scope.filter(requirement_id__in=[node.pk for node in ancestors + children])
+        }
+        hierarchy = [
+            {'requirement': node, 'conformity': related.get(node.pk)}
+            for node in ancestors
+        ]
+        child_nodes = [
+            {'requirement': node, 'conformity': related.get(node.pk)}
+            for node in children
+        ]
+
+        siblings = scope.filter(requirement__parent_id=requirement.parent_id)
+        position = 'requirement__tree_id' if requirement.parent_id is None else 'requirement__lft'
+        current = requirement.tree_id if requirement.parent_id is None else requirement.lft
+        previous = siblings.filter(**{f'{position}__lt': current}).order_by(f'-{position}').first()
+        following = siblings.filter(**{f'{position}__gt': current}).order_by(position).first()
+
+        navigation = [
+            {'label': 'Previous', 'icon': 'bi-chevron-left', 'target': previous},
+            {'label': 'Next', 'icon': 'bi-chevron-right', 'target': following},
+            {'label': 'Parent', 'icon': 'bi-arrow-up', 'target': related.get(requirement.parent_id)},
+            {'label': 'Child', 'icon': 'bi-arrow-down', 'target': next(
+                (entry['conformity'] for entry in child_nodes if entry['conformity']), None,
+            )},
+        ]
+        return {'hierarchy': hierarchy, 'child_nodes': child_nodes, 'tree_navigation': navigation}
 
 
 class ConformityUpdateView(LoginRequiredMixin, UpdateView):
