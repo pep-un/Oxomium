@@ -623,7 +623,6 @@ class Finding(models.Model):
     recommendation = models.TextField(max_length=4096, blank=True)
     reference = models.TextField(max_length=4096, blank=True)
     audit = models.ForeignKey(Audit, on_delete=models.CASCADE)
-    conformity = models.ManyToManyField(Conformity, blank=True, related_name='findings')
     severity = models.CharField(
         max_length=5,
         choices=Severity.choices,

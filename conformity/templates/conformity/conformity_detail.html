@@ -101,22 +101,16 @@
         </section>
 
         <section class="mb-4" aria-labelledby="findings-title">
-            <div class="d-grid gap-2 mb-2">
-                <h2 class="h4 mb-0" id="findings-title">Associated findings</h2>
-                {% if conformity.requirement.is_leaf_node %}
-                    <a class="btn btn-success btn-sm w-100" href="{% url 'conformity:finding_create' %}?conformity={{ conformity.pk }}">
-                        <i class="bi bi-plus-circle" aria-hidden="true"></i> Register a finding
-                    </a>
-                {% endif %}
-            </div>
+            <h2 class="h4" id="findings-title">Findings linked through actions</h2>
+            <p class="text-body-secondary small">Indirect associations for traceability; not direct conformity evidence.</p>
             <div class="list-group">
-                {% for finding in associated_findings %}
+                {% for finding in related_findings %}
                     <a class="list-group-item list-group-item-action d-flex flex-wrap justify-content-between align-items-center gap-2" href="{% url 'conformity:finding_detail' finding.pk %}">
                         <span class="text-break">{{ finding.short_description }}{% if finding.archived %} <span class="text-body-secondary">(Archived)</span>{% endif %}</span>
                         {% include "conformity/includes/finding_cvss_badge.html" with finding=finding %}
                     </a>
                 {% empty %}
-                    <p class="list-group-item text-body-secondary mb-0">No associated findings.</p>
+                    <p class="list-group-item text-body-secondary mb-0">No findings linked through actions.</p>
                 {% endfor %}
             </div>
         </section>
