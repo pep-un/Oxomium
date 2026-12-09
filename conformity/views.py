@@ -274,11 +274,34 @@ class FindingCreateView(LoginRequiredMixin, SaveStayMixin, CreateView):
             audit = get_object_or_404(Audit, pk=audit_id)
             initial['audit'] = audit
             initial['organization'] = audit.organization
+        conformity_id = self.request.GET.get('conformity')
+        if conformity_id:
+            try:
+                conformity_id = int(conformity_id)
+            except ValueError as exc:
+                raise Http404('Invalid conformity identifier.') from exc
+            conformity = get_object_or_404(
+                Conformity.objects.select_related('requirement'),
+                pk=conformity_id, organization__isnull=False, requirement__isnull=False,
+            )
+            if not conformity.requirement.is_leaf_node():
+                raise Http404('A finding must be associated with a leaf conformity.')
+            if audit_id and initial['audit'].organization_id != conformity.organization_id:
+                raise Http404('Audit and conformity organizations do not match.')
+            initial['conformity'] = [conformity]
+            initial['conformity_organization_id'] = conformity.organization_id
         return initial
 
 
 class FindingDetailView(LoginRequiredMixin, DetailView):
     model = Finding
+
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        context['associated_conformities'] = self.object.conformity.filter(
+            organization_id=self.object.audit.organization_id, requirement__isnull=False,
+        ).select_related('requirement')
+        return context
 
 
 class FindingUpdateView(LoginRequiredMixin, SaveStayMixin, UpdateView):
@@ -451,9 +474,9 @@ class ConformityDetailView(LoginRequiredMixin, DetailView):
             associated_indicators=Indicator.objects.filter(
                 conformity=conformity, organization_id=organization_id,
             ).order_by('name', 'pk'),
-            related_findings=Finding.objects.filter(
-                actions__in=actions, audit__organization_id=organization_id,
-            ).distinct().order_by('severity', 'short_description', 'pk'),
+            associated_findings=Finding.objects.filter(
+                conformity=conformity, audit__organization_id=organization_id,
+            ).order_by('severity', 'short_description', 'pk'),
             conformity_content_type_id=ContentType.objects.get_for_model(Conformity).pk,
         )
         return context

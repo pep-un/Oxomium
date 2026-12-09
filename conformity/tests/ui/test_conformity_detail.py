@@ -59,7 +59,7 @@ class ConformityDetailTests(TestCase):
         self.assertContains(response, "Conformity: Not applicable")
         self.assertNotContains(response, "Conformity: 100 %")
 
-    def test_related_objects_are_scoped_and_findings_are_indirect(self):
+    def test_related_objects_are_scoped_and_findings_are_direct(self):
         action = Action.objects.create(title="Linked action", organization=self.org)
         action.associated_conformity.add(self.conformity)
         Action.objects.filter(pk=action.pk).update(active=False)
@@ -81,18 +81,19 @@ class ConformityDetailTests(TestCase):
         finding = Finding.objects.create(audit=audit, short_description="Linked finding")
         foreign_finding = Finding.objects.create(audit=other_audit, short_description="Foreign finding")
         wrong_path_finding = Finding.objects.create(audit=audit, short_description="Finding via foreign action")
-        action.associated_findings.add(finding, foreign_finding)
-        duplicate_action.associated_findings.add(finding)
+        indirect_finding = Finding.objects.create(audit=audit, short_description="Indirect finding only")
+        finding.conformity.add(self.conformity)
+        action.associated_findings.add(indirect_finding, foreign_finding)
         other_action.associated_findings.add(wrong_path_finding)
         response = self.client.get(self.url)
-        self.assertContains(response, "Findings linked through actions")
-        self.assertContains(response, "not direct conformity evidence")
+        self.assertContains(response, "Associated findings")
+        self.assertNotContains(response, "Findings linked through actions")
         for value in ("Linked action", "(Inactive)", "Linked control", "Linked indicator", "Linked finding"):
             self.assertContains(response, value)
         for value in ("Foreign action", "Foreign control", "Foreign indicator", "Foreign finding",
-                      "Finding via foreign action", "Unrelated action"):
+                      "Finding via foreign action", "Unrelated action", "Indirect finding only"):
             self.assertNotContains(response, value)
-        self.assertEqual(list(response.context["related_findings"]), [finding])
+        self.assertEqual(list(response.context["associated_findings"]), [finding])
         for route, obj in (("action_form", action), ("control_detail", control),
                            ("indicator_detail", indicator), ("finding_detail", finding)):
             self.assertContains(response, reverse(f"conformity:{route}", args=[obj.pk]))
@@ -116,6 +117,7 @@ class ConformityDetailTests(TestCase):
             ("action_create", "Register a corrective action"),
             ("control_create", "Register a control"),
             ("indicator_create", "Register an indicator"),
+            ("finding_create", "Register a finding"),
         ):
             with self.subTest(route=route):
                 url = reverse(f"conformity:{route}")
@@ -175,3 +177,41 @@ class ConformityDetailTests(TestCase):
         self.assertContains(
             response, f'href="{edit_url}" class="btn btn-primary flex-shrink-0 detail-edit-link"', count=1,
         )
+
+    def test_contextual_finding_creation_and_audit_scope(self):
+        audit = Audit.objects.create(name="Local audit", organization=self.org, auditor="Auditor")
+        foreign = Audit.objects.create(name="Foreign audit", organization=self.other_org, auditor="Auditor")
+        url = f"{reverse('conformity:finding_create')}?conformity={self.conformity.pk}"
+        form = self.client.get(url).context["form"]
+        self.assertTrue(form.fields["conformity"].disabled)
+        self.assertEqual(form.initial["conformity"], [self.conformity])
+        self.assertIn(audit, form.fields["audit"].queryset)
+        self.assertNotIn(foreign, form.fields["audit"].queryset)
+        data = {
+            "short_description": "Direct finding", "severity": Finding.Severity.MAJOR,
+            "audit": foreign.pk, "conformity": [self.root.pk], "action": "save",
+        }
+        response = self.client.post(url, data)
+        self.assertEqual(response.status_code, 200)
+        self.assertIn("audit", response.context["form"].errors)
+        self.assertFalse(Finding.objects.filter(short_description="Direct finding").exists())
+        data["audit"] = audit.pk
+        response = self.client.post(url, data)
+        finding = Finding.objects.get(short_description="Direct finding")
+        self.assertRedirects(response, reverse("conformity:finding_detail", args=[finding.pk]))
+        self.assertEqual(list(finding.conformity.all()), [self.conformity])
+        self.assertContains(self.client.get(self.url), finding.short_description)
+        self.assertContains(self.client.get(finding.get_absolute_url()), self.url)
+
+    def test_finding_creation_rejects_parent_and_foreign_conformity(self):
+        url = reverse("conformity:finding_create")
+        self.assertEqual(self.client.get(url, {"conformity": self.root.pk}).status_code, 404)
+        self.assertEqual(self.client.get(url, {"conformity": "invalid"}).status_code, 404)
+        audit = Audit.objects.create(organization=self.other_org, auditor="Auditor")
+        response = self.client.post(url, {
+            "short_description": "Wrong organization", "severity": Finding.Severity.MAJOR,
+            "audit": audit.pk, "conformity": [self.conformity.pk], "action": "save",
+        })
+        self.assertEqual(response.status_code, 200)
+        self.assertIn("conformity", response.context["form"].errors)
+        self.assertFalse(Finding.objects.filter(short_description="Wrong organization").exists())

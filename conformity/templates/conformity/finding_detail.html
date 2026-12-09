@@ -57,6 +57,17 @@
         </div>
     </section>
 
+    <section class="col-12 col-lg-8 col-xl-6 mb-3" aria-labelledby="associated-conformities-title">
+        <h2 class="h4" id="associated-conformities-title">Associated conformities</h2>
+        <div class="list-group">
+            {% for conformity in associated_conformities %}
+                <a class="list-group-item list-group-item-action text-break" href="{% url 'conformity:conformity_detail' conformity.pk %}">{{ conformity.requirement.full_path }} — {{ conformity.requirement.title }}</a>
+            {% empty %}
+                <p class="list-group-item text-body-secondary mb-0">No associated conformities.</p>
+            {% endfor %}
+        </div>
+    </section>
+
     {% if finding.reference %}
         <h2 class="h4">External Reference</h2>
         <p> {{ finding.reference }} </p>

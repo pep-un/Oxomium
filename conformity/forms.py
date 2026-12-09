@@ -3,6 +3,7 @@ Forms for front-end editing of Models instance
 """
 
 from django.forms import ModelForm, FileField, ClearableFileInput, BooleanField, ModelChoiceField
+from django.db.models import F
 from django.utils import timezone
 from django.utils.translation import gettext_lazy as _
 from .models import Conformity, Organization, Audit, Finding, Action, Control, ControlPoint, Indicator, IndicatorPoint
@@ -80,7 +81,7 @@ class AuditForm(AttachmentUploadFormMixin, ModelForm):
 class FindingForm(ModelForm):
     class Meta:
         model = Finding
-        fields = ['name', 'audit', 'severity', 'short_description', 'description', 'observation', 'recommendation', 'reference', 'cvss', 'cvss_descriptor', 'archived']
+        fields = ['name', 'audit', 'conformity', 'severity', 'short_description', 'description', 'observation', 'recommendation', 'reference', 'cvss', 'cvss_descriptor', 'archived']
     def __init__(self, *args, **kwargs):
         super(FindingForm, self).__init__(*args, **kwargs)
         self.fields['severity'].required = False
@@ -104,16 +105,49 @@ class FindingForm(ModelForm):
                 queryset=Organization.objects.all(), required=False, disabled=True
             )
             self.order_fields([
-                'name', 'audit', 'organization', 'severity', 'short_description',
+                'name', 'audit', 'organization', 'conformity', 'severity', 'short_description',
                 'description', 'observation', 'recommendation', 'reference', 'cvss',
                 'cvss_descriptor', 'archived',
             ])
+        # A Finding belongs to an Audit. Only leaf conformities of its organization are eligible.
+        self.fields['conformity'].queryset = Conformity.objects.filter(
+            organization__isnull=False, requirement__rght=F('requirement__lft') + 1,
+        )
+        self.fields['conformity'].label = _('Associated conformities')
+        contextual_organization = self.initial.get('conformity_organization_id')
+        if self.instance.pk is None and contextual_organization is not None:
+            self.fields['audit'].queryset = Audit.objects.filter(organization_id=contextual_organization)
+            self.fields['conformity'].queryset = self.fields['conformity'].queryset.filter(
+                organization_id=contextual_organization,
+            )
+            self.fields['conformity'].disabled = True
+        else:
+            audit = self.initial.get('audit')
+            if self.is_bound and not self.fields['audit'].disabled:
+                audit = self.data.get(self.add_prefix('audit'))
+            if audit:
+                try:
+                    organization_id = Audit.objects.filter(pk=getattr(audit, 'pk', audit)).values_list(
+                        'organization_id', flat=True,
+                    ).first()
+                except (ValueError, TypeError):
+                    organization_id = None
+                if organization_id is not None:
+                    self.fields['conformity'].queryset = self.fields['conformity'].queryset.filter(
+                        organization_id=organization_id,
+                    )
         if self.get_initial_for_field(self.fields['archived'], 'archived') :
             for key, value in self.fields.items():
                 self.fields[key].disabled = True
 
     def clean(self):
         cleaned = super().clean()
+        audit = cleaned.get('audit')
+        conformities = cleaned.get('conformity')
+        if audit and conformities is not None and conformities.exclude(
+            organization_id=audit.organization_id,
+        ).exists():
+            self.add_error('conformity', _('Associated conformities must belong to the audit organization.'))
         vector = cleaned.get('cvss_descriptor')
         score = cleaned.get('cvss')
         severity = cleaned.get('severity')
