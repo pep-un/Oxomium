@@ -1,7 +1,8 @@
 from django.contrib.auth import get_user_model
-from django.test import TestCase
+from django.test import RequestFactory, TestCase
 from django.urls import reverse
 
+from conformity.views import GlobalSearchView
 from conformity.models import (
     Action, Audit, Conformity, Control, Finding, Framework, Indicator, Organization, Requirement,
 )
@@ -63,3 +64,13 @@ class GlobalSearchTests(TestCase):
         self.assertContains(response, "Showing first 10 results")
         self.assertContains(response, "&lt;script&gt;")
         self.assertNotContains(response, "<script>0</script>")
+
+    def test_search_queries_are_bounded_by_number_of_sources(self):
+        factory = RequestFactory()
+        for params, expected in (({}, 0), ({"q": "x"}, 0), ({"q": "Needle"}, 8)):
+            with self.subTest(params=params):
+                request = factory.get(self.url, params)
+                request.user = self.user
+                with self.assertNumQueries(expected):
+                    response = GlobalSearchView.as_view()(request)
+                self.assertEqual(response.status_code, 200)
