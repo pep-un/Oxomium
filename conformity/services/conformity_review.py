@@ -19,8 +19,9 @@ def build_review_rows(root):
         by_parent[conformity.requirement.parent_id].append(conformity)
 
     rows = []
+    root_path = root.requirement.full_path
     stack = [
-        (child, root.requirement.full_path, 'primary')
+        (child, root_path, 'primary')
         for child in reversed(by_parent[root.requirement_id])
     ]
     while stack:
