@@ -39,6 +39,7 @@ class ConformityReviewPerformanceTests(TestCase):
         cls.action.associated_conformity.add(*cls.leaves)
         inactive = Action.objects.create(title="Inactive review action", organization=cls.org, active=False)
         inactive.associated_conformity.add(*cls.leaves)
+        Action.objects.filter(pk=inactive.pk).update(active=False)
 
     def test_batch_rows_match_legacy_traversal_and_reduce_queries(self):
         root = Conformity.objects.with_related().get(pk=self.root.pk)
