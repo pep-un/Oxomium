@@ -25,3 +25,20 @@ Read the current issue templates before creating an issue through an API or chat
 
 ## Intake and triage
 The GitHub forms are deliberately short intake forms, not the Definition of Ready. Before Ready, the business analyst enriches the issue using the full specification above, including automated verification and manual acceptance scenarios. Agents creating issues through an API should produce the full specification when the information is available and apply the same existing repository labels explicitly: `bug` for defects, `enhancement` for feature requests; add `Major feature` for new capabilities, `UX` for user experience, `CI/CD` for pipeline work, or `security` for appropriate non-sensitive security work. Dropdown and checkbox answers are issue-body data, not automatic label rules; the maintainer or authorized agent applies additional labels during triage. Do not invent labels or publish vulnerability details. Keep optional fields optional at intake.
+
+## Technical impact and complexity labels
+Apply one label for every confirmed technical impact selected in either issue form. Reuse existing labels where possible; the following new labels are proposed for maintainer approval before provisioning:
+
+| Form selection | GitHub label | Status |
+| --- | --- | --- |
+| Data model / schema / migration | Data model | Proposed |
+| Security / permissions | security | Existing |
+| Architecture / cross-component changes | Architecture | Proposed |
+| API / integrations | API / integrations | Proposed |
+| Performance / scalability | Performance | Proposed |
+| UX / accessibility | UX | Existing |
+| CI/CD / deployment | CI/CD | Existing |
+
+Use at most one complexity label: `complexity: low` (localized change with known implementation), `complexity: medium` (multiple components or meaningful migration/integration work), or `complexity: high` (cross-cutting changes, significant uncertainty or difficult rollout). These three labels are proposed. Unknown means no complexity label yet. Complexity is not business priority or defect severity. Confirm or revise estimates during technical triage.
+
+The bug form's additional information checkboxes map to proposed labels `regression` and `reproduced` respectively; a suspected regression must be confirmed or clearly marked as suspected in the issue. GitHub Issue Forms do not dynamically assign labels from checkbox or dropdown values. Until a separately reviewed automation is enabled, an authorized agent or maintainer must apply the mapping during triage. Do not silently create missing labels; report them for provisioning. Do not remove unrelated labels.
