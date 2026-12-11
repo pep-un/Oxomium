@@ -19,3 +19,6 @@ Provide actual vs expected behavior, reproducible steps, environment/version, im
 Do not invent technical details from repository code; verify or mark as assumptions. Do not prescribe implementation when an outcome-based requirement is sufficient.
 
 References: https://scrumguides.org/scrum-guide.html ; https://agilemanifesto.org/principles.html ; https://cucumber.io/docs/gherkin/reference/
+
+## Authoring and handoff
+Read the current issue templates before creating an issue through an API or chat connector; these tools may not apply templates automatically. Use stable IDs (AC-01, AC-02) and separate automated verification from human acceptance. For manual scenarios include prerequisites, test data, steps and expected results. Keep non-applicable sections short. Ask about material ambiguity before marking Ready; do not mark your own assumptions as approved. For security-sensitive reports use the private reporting route in CONTRIBUTING.md.
