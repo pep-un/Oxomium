@@ -27,6 +27,12 @@ body:
     validations:
       required: true
   - type: textarea
+    id: manual
+    attributes:
+      label: Recette humaine (prérequis, étapes, résultats attendus)
+    validations:
+      required: true
+  - type: textarea
     id: evidence
     attributes:
       label: Logs ou captures anonymisés, hypothèses
