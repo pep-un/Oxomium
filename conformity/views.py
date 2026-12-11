@@ -30,6 +30,7 @@ from .resources import ActionResource, AttachmentResource, AuditLogResource, Aud
 from .tables import ActionTable, AttachmentTable, AuditLogTable, AuditTable, ConformityTable, ControlTable, ControlPointTable, FindingTable, FrameworkTable, OrganizationTable
 from .services.attachments import unlink_attachment
 from .services.conformity_associations import associated_queryset
+from .services.conformity_tree import build_conformity_tree
 from urllib.parse import urlencode
 from django.urls import reverse
 
@@ -459,7 +460,10 @@ class ConformityDetailView(LoginRequiredMixin, DetailView):
         subtree = not is_leaf and scope == 'subtree'
         scope = 'subtree' if subtree else 'node'
         context.update(self.get_hierarchy_context())
+        tree_rows, tree_levels = build_conformity_tree(conformity)
         context.update(
+            tree_rows=tree_rows,
+            tree_levels=tree_levels,
             association_scope=scope,
             is_leaf=is_leaf,
             requirement_count=1 if is_leaf else conformity.requirement.get_descendants().filter(
@@ -510,12 +514,12 @@ class ConformityDetailView(LoginRequiredMixin, DetailView):
         following = siblings.filter(**{f'{position}__gt': current}).order_by(position).first()
 
         navigation = [
-            {'label': 'Previous', 'icon': 'bi-chevron-left', 'target': previous},
-            {'label': 'Next', 'icon': 'bi-chevron-right', 'target': following},
+            {'label': 'Previous', 'icon': 'bi-arrow-left', 'target': previous},
             {'label': 'Parent', 'icon': 'bi-arrow-up', 'target': related.get(requirement.parent_id)},
             {'label': 'Child', 'icon': 'bi-arrow-down', 'target': next(
                 (entry['conformity'] for entry in child_nodes if entry['conformity']), None,
             )},
+            {'label': 'Next', 'icon': 'bi-arrow-right', 'target': following},
         ]
         return {'hierarchy': hierarchy, 'child_nodes': child_nodes, 'tree_navigation': navigation}
 
@@ -721,11 +725,10 @@ class ControlIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
 
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
+        if self.request.GET.get('conformity_context'):
+            return context  # The scoped list does not display global dashboard counters.
         controls = Control.objects.all()
         points = ControlPoint.objects.all()
-        if self.request.GET.get('conformity_context'):
-            controls = context['object_list']
-            points = points.filter(control__in=controls)
         context['controlpoint_list'] = points
         context['c1st'] = controls.filter(level="1").count()
         context['c2nd'] = controls.filter(level="2").count()

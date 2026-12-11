@@ -56,3 +56,5 @@ Check at 375, 768 and 1024 pixels and at normal desktop width. Verify that only 
 
 
 Conformity detail uses shared completeness and conformity badges, with a leaf requirement count. The associated-object sidebar offers current-node or whole-subtree scope for non-leaves, unique same-organization results, five-row previews and links to matching filtered lists. Register actions always target the current node. Findings remain indirectly associated through actions. The full review and legacy URL convergence remain #237.
+
+Conformity detail uses a full-width Requirement section (including its breadcrumb), compact summary and four directional navigation buttons, two-column assessment metadata and a full-width Child conformities tree. Only existing assessments appear in the tree; first relative level is visible initially, deeper levels can be expanded individually or together. If a parent assessment is missing, descendants remain reachable under the nearest available ancestor. Leaf coverage is computed bottom-up from a single descendant query. The legacy review remains available pending #237.

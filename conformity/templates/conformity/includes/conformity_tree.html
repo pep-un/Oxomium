@@ -1,0 +1,36 @@
+{% load ui_tags %}
+<section class="border-top pt-3 mt-3" aria-labelledby="children-title" data-conformity-tree>
+    <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
+        <h2 class="h4 mb-0" id="children-title">Child conformities</h2>
+        <div class="d-flex flex-wrap gap-1" aria-label="Tree expansion">
+            {% for level in tree_levels %}
+                <button type="button" class="btn btn-sm btn-outline-secondary" data-tree-level="{{ level }}">Level {{ level }}</button>
+            {% endfor %}
+            <button type="button" class="btn btn-sm btn-outline-secondary" data-tree-level="all">Expand all</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary" data-tree-level="1">Collapse all</button>
+        </div>
+    </div>
+    <div class="table-responsive">
+        <table class="table table-sm align-middle conformity-tree">
+            <thead><tr><th scope="col">Conformity</th><th scope="col" class="text-center">Completeness</th><th scope="col" class="text-center">Status</th></tr></thead>
+            <tbody>
+            {% for row in tree_rows %}
+                <tr data-tree-id="{{ row.conformity.pk }}" data-tree-parent="{{ row.parent_id|default_if_none:'' }}" data-tree-depth="{{ row.depth }}"{% if row.depth > 1 %} hidden{% endif %}>
+                    <td>
+                        <div class="d-flex align-items-center gap-1" style="padding-left: calc({{ row.depth }} * .75rem - .75rem)">
+                            {% if row.has_children %}
+                                <button type="button" class="btn btn-sm btn-outline-secondary border-0 tree-toggle" data-tree-toggle aria-expanded="false" aria-label="Toggle {{ row.conformity.requirement.title }}"><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+                            {% else %}
+                                <span class="tree-toggle text-center text-body-secondary" aria-hidden="true"><i class="bi bi-file-earmark-text"></i></span>
+                            {% endif %}
+                            <a class="text-break" href="{% url 'conformity:conformity_detail' row.conformity.pk %}">{{ row.conformity.requirement.code }} — {{ row.conformity.requirement.title|default:row.conformity.requirement.name }}</a>
+                        </div>
+                    </td>
+                    <td class="text-center"><span class="badge text-bg-{{ row.completeness|percentage_color }}">{% if row.completeness is None %}N/A{% else %}{{ row.completeness }} %{% endif %}</span></td>
+                    <td class="text-center">{% include "conformity/includes/conformity_status.html" with conformity=row.conformity only %}</td>
+                </tr>
+            {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</section>

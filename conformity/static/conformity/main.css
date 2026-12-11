@@ -309,3 +309,15 @@
     max-width: 100%;
     flex-shrink: 0;
 }
+
+/* Detail summary and compact tree layout. */
+.conformity-summary .badge {
+    font-size: .85rem;
+    white-space: normal;
+    width: auto !important;
+}
+.conformity-tree [hidden] { display: none !important; }
+.conformity-tree .tree-toggle { width: 1.8rem; flex: 0 0 1.8rem; }
+.conformity-tree th:not(:first-child) { width: 9rem; }
+.conformity-tree td .badge { white-space: normal; }
+.associated-section { min-width: 0; }

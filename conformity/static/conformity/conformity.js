@@ -328,3 +328,43 @@ document.addEventListener('paste', (event) => {
     event.preventDefault();
     input._addAttachmentFiles(normalized);
 });
+
+// Relative-depth expansion for the conformity tree. All rows are loaded in one query.
+document.querySelectorAll('[data-conformity-tree]').forEach((tree) => {
+    const rows = Array.from(tree.querySelectorAll('[data-tree-id]'));
+    const expanded = new Set();
+    const refresh = () => {
+        const visible = new Set();
+        rows.forEach((row) => {
+            const parent = row.dataset.treeParent;
+            row.hidden = Boolean(parent && (!visible.has(parent) || !expanded.has(parent)));
+            if (!row.hidden) visible.add(row.dataset.treeId);
+            const toggle = row.querySelector('[data-tree-toggle]');
+            if (toggle) {
+                const open = expanded.has(row.dataset.treeId);
+                toggle.setAttribute('aria-expanded', String(open));
+                toggle.querySelector('i').className = open ? 'bi bi-chevron-down' : 'bi bi-chevron-right';
+            }
+        });
+    };
+    tree.addEventListener('click', (event) => {
+        const level = event.target.closest('[data-tree-level]');
+        const toggle = event.target.closest('[data-tree-toggle]');
+        if (level) {
+            expanded.clear();
+            rows.forEach((row) => {
+                if (level.dataset.treeLevel === 'all' || Number(row.dataset.treeDepth) < Number(level.dataset.treeLevel)) {
+                    expanded.add(row.dataset.treeId);
+                }
+            });
+        } else if (toggle) {
+            const id = toggle.closest('[data-tree-id]').dataset.treeId;
+            if (expanded.has(id)) expanded.delete(id);
+            else expanded.add(id);
+        } else {
+            return;
+        }
+        refresh();
+    });
+    refresh();
+});

@@ -10,8 +10,6 @@
 {% endblock %}
 
 {% block content %}
-<div class="row g-3 align-items-start">
-    <div class="col-12 col-lg-8">
         <div class="d-flex flex-wrap gap-2 mb-3 detail-metadata">
             <a class="btn btn-sm btn-outline-secondary text-break" href="{% url 'conformity:organization_detail' conformity.organization_id %}">
                 <i class="bi bi-building" aria-hidden="true"></i> {{ conformity.organization }}
@@ -20,12 +18,29 @@
                 {{ conformity.requirement.framework }}
             </a>
         </div>
-        <div class="d-flex flex-wrap gap-2 mb-3">
-            <span class="badge text-bg-secondary">{{ requirement_count }} Requirements</span>
-            <div>{% include "conformity/includes/conformity_completeness.html" with conformity=conformity show_badge=True only %}</div>
-            {% include "conformity/includes/conformity_status.html" with conformity=conformity show_label=True %}
-        </div>
 
+<div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
+    <div class="d-flex flex-wrap align-items-center gap-2 conformity-summary">
+        <span class="badge text-bg-secondary">{{ requirement_count }} Requirements</span>
+        {% include "conformity/includes/conformity_completeness.html" with conformity=conformity show_badge=True only %}
+        {% include "conformity/includes/conformity_status.html" with conformity=conformity show_label=True %}
+    </div>
+    <nav class="btn-group btn-group-sm ms-auto" aria-label="Requirement tree navigation">
+        {% for item in tree_navigation %}
+            {% if item.target %}
+                <a class="btn btn-outline-secondary" href="{% url 'conformity:conformity_detail' item.target.pk %}" aria-label="{{ item.label }}" title="{{ item.label }}: {{ item.target.requirement.title }}">
+                    <i class="bi {{ item.icon }}" aria-hidden="true"></i>
+                </a>
+            {% else %}
+                <button type="button" class="btn btn-outline-secondary" disabled aria-label="{{ item.label }}" title="{{ item.label }} unavailable">
+                    <i class="bi {{ item.icon }}" aria-hidden="true"></i>
+                </button>
+            {% endif %}
+        {% endfor %}
+    </nav>
+</div>
+<section class="border-top pt-3 mb-3" aria-labelledby="requirement-title">
+    <h2 class="h4" id="requirement-title">Requirement</h2>
         <nav class="mb-3" aria-label="Requirement hierarchy">
             <ol class="breadcrumb flex-wrap mb-2">
                 {% for entry in hierarchy %}
@@ -41,80 +56,53 @@
             </ol>
         </nav>
 
-        <nav class="d-flex flex-wrap gap-2 mb-3" aria-label="Requirement tree navigation">
-            {% for item in tree_navigation %}
-                {% if item.target %}
-                    <a class="btn btn-sm btn-outline-secondary" href="{% url 'conformity:conformity_detail' item.target.pk %}" title="{{ item.target.requirement.title }}">
-                        <i class="bi {{ item.icon }}" aria-hidden="true"></i> {{ item.label }}
-                    </a>
-                {% else %}
-                    <span class="btn btn-sm btn-outline-secondary disabled" aria-disabled="true">
-                        <i class="bi {{ item.icon }}" aria-hidden="true"></i> {{ item.label }}
-                    </span>
-                {% endif %}
-            {% endfor %}
-        </nav>
 
-        <section class="mb-3" aria-labelledby="requirement-title">
-            <h2 class="h5" id="requirement-title">Requirement</h2>
-            <p>{{ conformity.requirement.description|default:"No description provided."|linebreaksbr }}</p>
-        </section>
-
-        {% if not conformity.requirement.is_leaf_node %}
-            <section class="mb-3" aria-labelledby="children-title">
-                <h2 class="h5" id="children-title">Child requirements</h2>
-                <div class="list-group">
-                    {% for entry in child_nodes %}
-                        {% if entry.conformity %}
-                            <a class="list-group-item list-group-item-action d-flex flex-wrap justify-content-between align-items-center gap-2" href="{% url 'conformity:conformity_detail' entry.conformity.pk %}">
-                                <span class="text-break"><i class="bi {% if entry.requirement.is_leaf_node %}bi-file-earmark-text{% else %}bi-diagram-3{% endif %}" aria-hidden="true"></i>
-                                    {{ entry.requirement.code }} — {{ entry.requirement.title|default:entry.requirement.name }}
-                                    <span class="small text-body-secondary">({% if entry.requirement.is_leaf_node %}Leaf{% else %}Node{% endif %})</span>
-                                </span>
-                                {% include "conformity/includes/conformity_status.html" with conformity=entry.conformity %}
-                            </a>
-                        {% else %}
-                            <div class="list-group-item d-flex flex-wrap justify-content-between align-items-center gap-2">
-                                <span class="text-break">{{ entry.requirement.code }} — {{ entry.requirement.title|default:entry.requirement.name }} <span class="small text-body-secondary">({% if entry.requirement.is_leaf_node %}Leaf{% else %}Node{% endif %})</span></span>
-                                <span class="badge text-bg-secondary">No conformity record</span>
-                            </div>
-                        {% endif %}
-                    {% empty %}
-                        <p class="list-group-item text-body-secondary mb-0">No child requirements.</p>
-                    {% endfor %}
+    <p class="mb-0">{{ conformity.requirement.description|default:"No description provided."|linebreaksbr }}</p>
+</section>
+<div class="row g-3 align-items-start border-top pt-3">
+    <div class="col-12 col-lg-8">
+        <section aria-labelledby="assessment-title">
+            <h2 class="h4" id="assessment-title">Assessment</h2>
+            <dl class="row g-2 mb-3">
+                <div class="col-12 col-sm-6">
+                    <dt class="small text-body-secondary">Applicability</dt>
+                    <dd class="mb-0">{% if conformity.applicable %}Applicable{% else %}Not applicable{% endif %}</dd>
                 </div>
-            </section>
-        {% endif %}
-
-        <section class="mb-3" aria-labelledby="assessment-title">
-            <h2 class="h5" id="assessment-title">Assessment</h2>
-            <dl class="row">
-                <dt class="col-sm-5">Applicability</dt>
-                <dd class="col-sm-7">{% if conformity.applicable %}Applicable{% else %}Not applicable{% endif %}</dd>
-                <dt class="col-sm-5">Responsible</dt>
-                <dd class="col-sm-7">{{ conformity.responsible|default_if_none:"Unassigned" }}</dd>
-                <dt class="col-sm-5">Recorded result source</dt>
-                <dd class="col-sm-7">{% if conformity.applicable and conformity.status is not None %}{{ conformity.get_status_justification_display|default:"Not recorded" }}{% else %}–{% endif %}</dd>
-                <dt class="col-sm-5">Last status update</dt>
-                <dd class="col-sm-7">{{ conformity.status_last_update|date:"d-M-Y H:i"|default:"Not recorded" }}</dd>
-                <dt class="col-sm-5">Comment</dt>
-                <dd class="col-sm-7 text-break">{{ conformity.comment|default:"No comment."|linebreaksbr }}</dd>
+                <div class="col-12 col-sm-6">
+                    <dt class="small text-body-secondary">Responsible</dt>
+                    <dd class="mb-0">{{ conformity.responsible|default_if_none:"Unassigned" }}</dd>
+                </div>
+                <div class="col-12 col-sm-6">
+                    <dt class="small text-body-secondary">Recorded result source</dt>
+                    <dd class="mb-0">{% if conformity.applicable and conformity.status is not None %}{{ conformity.get_status_justification_display|default:"Not recorded" }}{% else %}–{% endif %}</dd>
+                </div>
+                <div class="col-12 col-sm-6">
+                    <dt class="small text-body-secondary">Last status update</dt>
+                    <dd class="mb-0">{{ conformity.status_last_update|date:"d-M-Y H:i"|default:"Not recorded" }}</dd>
+                </div>
+                <div class="col-12">
+                    <dt>Comment</dt>
+                    <dd class="mb-0 text-break">{{ conformity.comment|default:"No comment."|linebreaksbr }}</dd>
+                </div>
             </dl>
             <a class="btn btn-sm btn-outline-secondary" href="{% url 'conformity:auditlog_index' %}?content_type={{ conformity_content_type_id }}&amp;object_pk={{ conformity.pk }}">
                 <i class="bi bi-clock-history" aria-hidden="true"></i> View audit history
             </a>
         </section>
     </div>
-
     <aside class="col-12 col-lg-4" aria-label="Associated objects">
-        <h2 class="h5">Associated objects</h2>
-        {% if not is_leaf %}
-            <nav class="btn-group btn-group-sm w-100 mb-3" aria-label="Association scope">
+        <h2 class="h4">Associated objects</h2>
+        <nav class="btn-group btn-group-sm w-100 mb-3" aria-label="Association scope">
+            {% if is_leaf %}
+                <button type="button" class="btn btn-outline-secondary active" disabled aria-pressed="true">Current node</button>
+                <button type="button" class="btn btn-outline-secondary" disabled aria-pressed="false">Entire subtree</button>
+            {% else %}
                 <a class="btn btn-outline-secondary{% if association_scope == 'node' %} active{% endif %}" href="?association_scope=node"{% if association_scope == 'node' %} aria-current="true"{% endif %}>Current node</a>
                 <a class="btn btn-outline-secondary{% if association_scope == 'subtree' %} active{% endif %}" href="?association_scope=subtree"{% if association_scope == 'subtree' %} aria-current="true"{% endif %}>Entire subtree</a>
-            </nav>
-        {% endif %}
-        <details class="border rounded mb-2" open>
+            {% endif %}
+        </nav>
+        <div class="d-flex align-items-start gap-1">
+        <details class="border rounded mb-2 flex-grow-1 associated-section" id="associated-actions"{% if associated_actions_count %} open{% endif %}>
             <summary class="px-2 py-2 fw-semibold" id="actions-title">Associated actions ({{ associated_actions_count }})</summary>
             <div class="px-2 pb-2 small">
             <div class="list-group">
@@ -129,12 +117,15 @@
             </div>
                 <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mt-2">
                     {% if associated_actions_count %}<a href="{{ associated_actions_url }}">View all {{ associated_actions_count }} actions</a>{% endif %}
-                    <a class="btn btn-success btn-sm" href="{% url 'conformity:action_create' %}?conformity={{ conformity.pk }}"> <i class="bi bi-plus-circle" aria-hidden="true"></i> Register a corrective action </a>
+                    
                 </div>
             </div>
         </details>
+            <a class="btn btn-success btn-sm" href="{% url 'conformity:action_create' %}?conformity={{ conformity.pk }}" title="Register a corrective action"><i class="bi bi-plus-circle" aria-hidden="true"></i><span class="visually-hidden">Register a corrective action</span></a>
+        </div>
 
-        <details class="border rounded mb-2">
+        <div class="d-flex align-items-start gap-1">
+        <details class="border rounded mb-2 flex-grow-1 associated-section" id="associated-controls"{% if associated_controls_count %} open{% endif %}>
             <summary class="px-2 py-2 fw-semibold" id="controls-title">Associated controls ({{ associated_controls_count }})</summary>
             <div class="px-2 pb-2 small">
             <div class="list-group">
@@ -146,12 +137,15 @@
             </div>
                 <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mt-2">
                     {% if associated_controls_count %}<a href="{{ associated_controls_url }}">View all {{ associated_controls_count }} controls</a>{% endif %}
-                    <a class="btn btn-success btn-sm" href="{% url 'conformity:control_create' %}?conformity={{ conformity.pk }}"> <i class="bi bi-plus-circle" aria-hidden="true"></i> Register a control </a>
+                    
                 </div>
             </div>
         </details>
+            <a class="btn btn-success btn-sm" href="{% url 'conformity:control_create' %}?conformity={{ conformity.pk }}" title="Register a control"><i class="bi bi-plus-circle" aria-hidden="true"></i><span class="visually-hidden">Register a control</span></a>
+        </div>
 
-        <details class="border rounded mb-2">
+        <div class="d-flex align-items-start gap-1">
+        <details class="border rounded mb-2 flex-grow-1 associated-section" id="associated-indicators"{% if associated_indicators_count %} open{% endif %}>
             <summary class="px-2 py-2 fw-semibold" id="indicators-title">Associated indicators ({{ associated_indicators_count }})</summary>
             <div class="px-2 pb-2 small">
             <div class="list-group">
@@ -163,12 +157,14 @@
             </div>
                 <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mt-2">
                     {% if associated_indicators_count %}<a href="{{ associated_indicators_url }}">View all {{ associated_indicators_count }} indicators</a>{% endif %}
-                    <a class="btn btn-success btn-sm" href="{% url 'conformity:indicator_create' %}?conformity={{ conformity.pk }}"> <i class="bi bi-plus-circle" aria-hidden="true"></i> Register an indicator </a>
+                    
                 </div>
             </div>
         </details>
+            <a class="btn btn-success btn-sm" href="{% url 'conformity:indicator_create' %}?conformity={{ conformity.pk }}" title="Register an indicator"><i class="bi bi-plus-circle" aria-hidden="true"></i><span class="visually-hidden">Register an indicator</span></a>
+        </div>
 
-        <details class="border rounded mb-2">
+        <details class="border rounded mb-2" id="associated-findings"{% if related_findings_count %} open{% endif %}>
             <summary class="px-2 py-2 fw-semibold" id="findings-title">Associated findings ({{ related_findings_count }})</summary>
             <div class="px-2 pb-2 small">
                 <p class="text-body-secondary mb-2">Linked through existing actions.</p>
@@ -188,5 +184,9 @@
             </div>
         </details>
     </aside>
+
 </div>
+{% if tree_rows %}
+    {% include "conformity/includes/conformity_tree.html" %}
+{% endif %}
 {% endblock %}

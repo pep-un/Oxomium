@@ -220,13 +220,13 @@ class ConformityDetailTests(TestCase):
             {item["label"]: item["target"] for item in response.context["tree_navigation"]},
             {"Previous": None, "Next": last_conf, "Parent": chapter_conf, "Child": None},
         )
-        self.assertNotContains(response, "Child requirements")
+        self.assertNotContains(response, "Child conformities")
         self.assertContains(detail(duplicate_conf), "Operations chapter")
         self.assertNotContains(detail(duplicate_conf), "Security chapter")
 
         response = detail(chapter_conf)
-        self.assertContains(response, "Child requirements")
-        self.assertContains(response, "No conformity record")
+        self.assertContains(response, "Child conformities")
+        self.assertNotContains(response, "Missing assessment")
         self.assertEqual(
             [entry["conformity"] for entry in response.context["child_nodes"]],
             [first_conf, None, last_conf],
@@ -241,8 +241,8 @@ class ConformityDetailTests(TestCase):
             {item["label"]: item["target"] for item in response.context["tree_navigation"]},
             {"Previous": None, "Next": None, "Parent": None, "Child": self.conformity},
         )
-        self.assertContains(response, "(Node)")
-        self.assertContains(response, "(Leaf)")
+        self.assertContains(response, "Child conformities")
+        self.assertContains(response, "data-tree-depth=\"2\" hidden")
 
     def test_subtree_associations_preview_and_list_links(self):
         root_url = reverse("conformity:conformity_detail", args=[self.root.pk])
@@ -315,3 +315,28 @@ class ConformityDetailTests(TestCase):
         self.assertEqual(response.context["associated_actions_count"], 30)
         self.assertEqual(len(response.context["associated_actions"]), 5)
         self.assertLessEqual(len(large), len(small) + 2)
+
+    def test_tree_coverage_matches_model_and_query_count(self):
+        from conformity.services.conformity_tree import build_conformity_tree
+        branch = Requirement.objects.create(framework=self.framework, parent=self.root.requirement,
+                                            code="BR", title="Branch", order=2)
+        branch_conf = Conformity.objects.create(organization=self.org, requirement=branch)
+        for i in range(12):
+            req = Requirement.objects.create(framework=self.framework, parent=branch,
+                                             code=f"L{i}", title=f"Leaf {i}")
+            conf = Conformity.objects.create(organization=self.org, requirement=req)
+            Conformity.objects.filter(pk=conf.pk).update(applicable=i < 10, status=0 if i < 5 else None)
+        Conformity.objects.create(organization=self.other_org, requirement=branch)
+        root = Conformity.objects.select_related("requirement").get(pk=self.root.pk)
+        with self.assertNumQueries(1):
+            rows, levels = build_conformity_tree(root)
+        self.assertEqual(list(levels), [1, 2])
+        self.assertEqual(len(rows), 14)
+        self.assertEqual(next(row["completeness"] for row in rows if row["conformity"] == branch_conf), 50)
+        for row in rows:
+            self.assertEqual(row["completeness"], row["conformity"].get_completeness())
+        response = self.client.get(reverse("conformity:conformity_detail", args=[root.pk]))
+        self.assertContains(response, 'data-tree-level="2"')
+        self.assertContains(response, 'data-tree-depth="2" hidden', count=12)
+        self.assertContains(response, 'aria-label="Parent"')
+        self.assertContains(self.client.get(self.url), 'disabled aria-pressed="true">Current node')
