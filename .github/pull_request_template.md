@@ -13,3 +13,7 @@ Refs #
 
 ## Manual acceptance
 <!-- Steps, expected results and outstanding criteria. Human decision: pending / accepted / rejected. Do not close the issue before acceptance. -->
+
+- [ ] Test n°1 : actions and expected result
+- [ ] Test n°2 : actions and expected result
+- [ ] Test n°3 : actions and expected result
