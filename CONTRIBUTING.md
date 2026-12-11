@@ -72,3 +72,23 @@ See [docs/development/ci.md](docs/development/ci.md) for the complete CI/CD trig
 - Describe how the change was tested.
 - Call out migrations, dependency changes, or compatibility considerations when relevant.
 - Address review feedback with focused follow-up commits or an updated branch.
+
+## Contribution workflow and responsibilities
+
+This process applies to human and AI contributors. AI-specific role instructions are in [AGENTS.md](AGENTS.md); detailed guides are under [docs/ai/](docs/ai/).
+
+We use a lightweight Kanban-inspired flow: **Backlog → Ready → In Progress → In Review → Ready for Acceptance → Done**. These are working states, not mandatory ceremonies. Keep work in progress small and make blockers visible.
+
+**Definition of Ready (working agreement):** objective and business value clear; scope and testable acceptance criteria recorded; material blockers resolved; dependencies identified. It is not a formal Scrum requirement.
+
+**Definition of Done (Oxomium policy):** relevant tests and checks completed with evidence, code reviewed, documentation and migrations addressed, acceptance criteria evaluated, business acceptance explicitly recorded by the responsible human, and PR merged. Passing CI alone does not imply business acceptance.
+
+Use the GitHub feature/bug templates to capture expected behavior, edge cases and acceptance tests. Link the issue in the PR, map acceptance criteria to verification evidence and clearly disclose checks that could not run. Changes with material security impact require security review; cross-cutting design changes warrant architect/tech-lead review. Do not merge, deploy or close issues without appropriate authorization.
+
+### Reference practices
+
+- [Agile Manifesto principles](https://agilemanifesto.org/principles.html): feedback, simplicity and adaptation.
+- [Scrum Guide](https://scrumguides.org/scrum-guide.html): transparent backlog and Definition of Done.
+- [Kanban Guide](https://kanbanguides.org/): visible workflow and explicit policies.
+- [DORA](https://dora.dev/): small changes, continuous integration and delivery performance.
+- [OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/): risk-based application security checks.
