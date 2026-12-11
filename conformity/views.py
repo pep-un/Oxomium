@@ -23,13 +23,12 @@ from mptt.templatetags.mptt_tags import cache_tree_children
 from .filterset import ActionFilter, ControlFilter, ControlPointFilter, FrameworkFilter, OrganizationFilter, \
     ConformityFilter, AuditFilter, FindingFilter, IndicatorFilter, AttachmentFilter, AuditLogFilter
 from .forms import ConformityForm, AuditForm, FindingForm, ActionForm, OrganizationForm, ControlForm, ControlPointForm, \
-    IndicatorForm, IndicatorPointForm
+    IndicatorForm, IndicatorPointForm, ConformityReviewParametersForm
 from .models import Organization, Framework, Conformity, Audit, Action, Finding, Control, ControlPoint, Attachment, \
     Requirement, Indicator, IndicatorPoint
 from .resources import ActionResource, AttachmentResource, AuditLogResource, AuditResource, ConformityResource, ControlPointResource, ControlResource, FindingResource, FrameworkResource, IndicatorResource, OrganizationResource
 from .tables import ActionTable, AttachmentTable, AuditLogTable, AuditTable, ConformityTable, ControlTable, ControlPointTable, FindingTable, FrameworkTable, OrganizationTable
 from .services.attachments import unlink_attachment
-from .http_validation import validate_pk
 
 from django.views import View
 from django.http import FileResponse, HttpResponse, Http404, HttpResponseRedirect, JsonResponse
@@ -413,19 +412,22 @@ class ConformityDetailIndexView(LoginRequiredMixin, ListView):
     template_name = 'conformity/conformity_detail_list.html'
 
     def get_queryset(self, **kwargs):
-        organization_id = validate_pk(self.kwargs['org'], Organization)
-        framework_id = validate_pk(self.kwargs['pol'], Framework)
-        root_id = self.request.GET.get('root_id')
-        if root_id:
-            root_id = validate_pk(root_id, Conformity)
+        form = ConformityReviewParametersForm({
+            'org': self.kwargs['org'],
+            'pol': self.kwargs['pol'],
+            'root_id': self.request.GET.get('root_id'),
+        })
+        if not form.is_valid():
+            raise Http404("Invalid conformity review parameters.")
 
+        params = form.cleaned_data
         root = Conformity.objects.filter(
-            organization_id=organization_id,
-            requirement__framework_id=framework_id,
+            organization_id=params['org'],
+            requirement__framework_id=params['pol'],
         )
 
-        if root_id:
-            root = root.filter(pk=root_id)
+        if params['root_id'] is not None:
+            root = root.filter(pk=params['root_id'])
         else:
             root = root.filter(requirement__level=0)
 

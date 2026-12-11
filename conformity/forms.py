@@ -2,10 +2,11 @@
 Forms for front-end editing of Models instance
 """
 
-from django.forms import ModelForm, FileField, ClearableFileInput, BooleanField, ModelChoiceField
+from django.db import connections, router
+from django.forms import Form, IntegerField, ModelForm, FileField, ClearableFileInput, BooleanField, ModelChoiceField
 from django.utils import timezone
 from django.utils.translation import gettext_lazy as _
-from .models import Conformity, Organization, Audit, Finding, Action, Control, ControlPoint, Indicator, IndicatorPoint
+from .models import Conformity, Organization, Framework, Audit, Finding, Action, Control, ControlPoint, Indicator, IndicatorPoint
 from .validators import attachment_accept, attachment_max_size_help, validate_attachment
 
 
@@ -45,6 +46,24 @@ class AttachmentUploadFormMixin:
         for uploaded_file in uploaded_files:
             validate_attachment(uploaded_file)
         return uploaded_files
+
+
+class ConformityReviewParametersForm(Form):
+    """Validate review URL parameters using Django's native integer fields."""
+
+    org = IntegerField(min_value=1)
+    pol = IntegerField(min_value=1)
+    root_id = IntegerField(min_value=1, required=False)
+
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        for name, model in (('org', Organization), ('pol', Framework), ('root_id', Conformity)):
+            # Use native IntegerField bounds for the actual database PK type.
+            connection = connections[router.db_for_read(model)]
+            _, maximum = connection.ops.integer_field_range(model._meta.pk.get_internal_type())
+            self.fields[name] = IntegerField(
+                min_value=1, max_value=maximum, required=name != 'root_id',
+            )
 
 
 class ConformityForm(ModelForm):
