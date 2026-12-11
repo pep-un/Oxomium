@@ -279,7 +279,7 @@ class ConformityTable(BaseRichTable):
         attrs=CENTER,
     )
     completeness = tables.TemplateColumn(
-        template_code="{{ record.get_completeness }} %",
+        template_code="{% include 'conformity/includes/conformity_completeness.html' with conformity=record only %}",
         orderable=False,
         attrs=CENTER,
     )

@@ -1,0 +1,1 @@
+{% load ui_tags %}{% with completeness=conformity.get_completeness %}{% if show_badge %}<span class="badge text-bg-{{ completeness|percentage_color }} w-100 text-wrap">Completeness: {% endif %}{% if completeness is None %}N/A{% else %}{{ completeness }} %{% endif %}{% if show_badge %}</span>{% endif %}{% endwith %}
