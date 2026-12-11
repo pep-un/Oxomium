@@ -35,12 +35,27 @@ body:
   - type: checkboxes
     id: impacts
     attributes:
-      label: Potential impacts
+      label: Technical impacts
+      description: Select all known impacts. Leave unchecked if unknown; triage will confirm.
       options:
-        - label: Security or permissions
-        - label: Data model or migration
-        - label: Architecture or integrations
-        - label: Performance or accessibility
+        - label: Data model / schema / migration
+        - label: Security / permissions
+        - label: Architecture / cross-component changes
+        - label: API / integrations
+        - label: Performance / scalability
+        - label: UX / accessibility
+        - label: CI/CD / deployment
+  - type: dropdown
+    id: complexity
+    attributes:
+      label: Estimated implementation complexity
+      description: Preliminary estimate, not priority or user impact.
+      options:
+        - Unknown
+        - Low
+        - Medium
+        - High
+      default: 0
   - type: textarea
     id: context
     attributes:
