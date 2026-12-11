@@ -51,8 +51,16 @@ def conformity_color(conformity):
         return "secondary"
     if conformity.status is None:
         return "light"
-    if conformity.status >= 80:
+    return percentage_color(conformity.status)
+
+
+@register.filter
+def percentage_color(value):
+    """Use the shared conformity percentage thresholds, with N/A in gray."""
+    if value is None:
+        return "secondary"
+    if value >= 80:
         return "success"
-    if conformity.status >= 50:
+    if value >= 50:
         return "warning"
     return "danger"

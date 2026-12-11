@@ -4,6 +4,7 @@ from django.test import TestCase
 from django.urls import reverse
 
 from conformity.models import Conformity, Framework, Organization, Requirement
+from conformity.templatetags.ui_tags import percentage_color
 
 
 class ConformityCompletenessTests(TestCase):
@@ -109,3 +110,31 @@ class ConformityCompletenessTests(TestCase):
         self.assertContains(response, "Completeness: N/A")
         self.assertNotContains(response, "Completeness: None")
         self.assertNotContains(response, "Completeness: 0 %")
+
+    def test_completeness_badge_uses_shared_percentage_colors(self):
+        self.client.force_login(self.user)
+        url = reverse("conformity:conformity_detail_index",
+                      args=[self.organization.pk, self.framework.pk])
+        for count, value, color in ((0, 0, "danger"), (1, 33, "danger"),
+                                    (2, 67, "warning"), (3, 100, "success")):
+            with self.subTest(count=count):
+                for index, leaf in enumerate((self.first, self.second, self.third)):
+                    self.update(leaf, status=0 if index < count else None)
+                self.assertContains(
+                    self.client.get(url),
+                    f'<span class="badge text-bg-{color} w-100 text-wrap">Completeness: {value} %</span>',
+                    html=True,
+                )
+        for leaf in (self.first, self.second, self.third):
+            self.update(leaf, applicable=False)
+        self.assertContains(
+            self.client.get(url),
+            '<span class="badge text-bg-secondary w-100 text-wrap">Completeness: N/A</span>',
+            html=True,
+        )
+
+    def test_percentage_color_boundaries(self):
+        for value, color in ((None, "secondary"), (0, "danger"), (49, "danger"),
+                             (50, "warning"), (79, "warning"), (80, "success"), (100, "success")):
+            with self.subTest(value=value):
+                self.assertEqual(percentage_color(value), color)
