@@ -10,6 +10,12 @@ body:
     validations:
       required: true
   - type: textarea
+    id: objective
+    attributes:
+      label: User story / objectif
+    validations:
+      required: true
+  - type: textarea
     id: scope
     attributes:
       label: Périmètre inclus / exclu
@@ -31,7 +37,13 @@ body:
   - type: textarea
     id: tests
     attributes:
-      label: Tests automatisés attendus et recette manuelle
+      label: Tests automatisés attendus
+    validations:
+      required: true
+  - type: textarea
+    id: manual
+    attributes:
+      label: Recette humaine (prérequis, étapes, résultats attendus)
     validations:
       required: true
   - type: textarea
