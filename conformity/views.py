@@ -29,6 +29,7 @@ from .models import Organization, Framework, Conformity, Audit, Action, Finding,
 from .resources import ActionResource, AttachmentResource, AuditLogResource, AuditResource, ConformityResource, ControlPointResource, ControlResource, FindingResource, FrameworkResource, IndicatorResource, OrganizationResource
 from .tables import ActionTable, AttachmentTable, AuditLogTable, AuditTable, ConformityTable, ControlTable, ControlPointTable, FindingTable, FrameworkTable, OrganizationTable
 from .services.attachments import unlink_attachment
+from .http_validation import validate_pk
 
 from django.views import View
 from django.http import FileResponse, HttpResponse, Http404, HttpResponseRedirect, JsonResponse
@@ -412,19 +413,18 @@ class ConformityDetailIndexView(LoginRequiredMixin, ListView):
     template_name = 'conformity/conformity_detail_list.html'
 
     def get_queryset(self, **kwargs):
+        organization_id = validate_pk(self.kwargs['org'], Organization)
+        framework_id = validate_pk(self.kwargs['pol'], Framework)
         root_id = self.request.GET.get('root_id')
+        if root_id:
+            root_id = validate_pk(root_id, Conformity)
+
         root = Conformity.objects.filter(
-            organization_id=self.kwargs['org'],
-            requirement__framework_id=self.kwargs['pol'],
+            organization_id=organization_id,
+            requirement__framework_id=framework_id,
         )
 
         if root_id:
-            try:
-                root_id = int(root_id)
-            except ValueError as exc:
-                raise Http404("Invalid conformity review root.") from exc
-            if not 0 < root_id <= 2**63 - 1:
-                raise Http404("Invalid conformity review root.")
             root = root.filter(pk=root_id)
         else:
             root = root.filter(requirement__level=0)

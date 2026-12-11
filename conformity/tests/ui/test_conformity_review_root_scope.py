@@ -44,6 +44,14 @@ class ConformityReviewRootScopeTests(TestCase):
                 self.assertEqual(self.client.get(self.url, {"root_id": conformity.pk}).status_code, 404)
 
     def test_malformed_and_nonexistent_roots_are_not_found(self):
-        for value in ("abc", "1.5", " ", "0", "-1", str(2**63), "999999999"):
+        for value in ("abc", "1.5", " ", "0", "-1", "+1", "1_0", "１２", str(2**63), "999999999"):
             with self.subTest(value=value):
                 self.assertEqual(self.client.get(self.url, {"root_id": value}).status_code, 404)
+
+    def test_invalid_organization_and_framework_identifiers(self):
+        for value in (0, 2**63, 999999999):
+            for org, framework in ((value, self.framework.pk), (self.org.pk, value)):
+                for query in ({}, {"root_id": self.child.pk}):
+                    with self.subTest(org=org, framework=framework, query=query):
+                        url = reverse("conformity:conformity_detail_index", args=[org, framework])
+                        self.assertEqual(self.client.get(url, query).status_code, 404)
