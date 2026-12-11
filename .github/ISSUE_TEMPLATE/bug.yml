@@ -1,38 +1,58 @@
-name: Bug
-description: Reproducible defect with expected behavior
+name: Bug report
+description: Report unexpected behavior or a regression.
 title: "[Bug] "
+labels: ["bug"]
 body:
-  - type: textarea
-    id: observed
+  - type: dropdown
+    id: impact
     attributes:
-      label: Observed behavior and impact
+      label: User impact
+      options:
+        - Blocks a workflow
+        - Workflow degraded
+        - Minor or cosmetic
+        - Unknown
     validations:
       required: true
-  - type: textarea
-    id: expected
+  - type: dropdown
+    id: environment
     attributes:
-      label: Expected behavior
+      label: Environment
+      options:
+        - Production
+        - Test / staging
+        - Local development
+        - Unknown
     validations:
       required: true
-  - type: textarea
-    id: reproduce
+  - type: input
+    id: version
     attributes:
-      label: Reproduction steps and environment
-    validations:
-      required: true
+      label: Version or commit
+      placeholder: Release, branch or commit SHA (if known)
   - type: textarea
-    id: acceptance
+    id: behavior
     attributes:
-      label: Acceptance criteria and regression tests
-    validations:
-      required: true
-  - type: textarea
-    id: manual
-    attributes:
-      label: Manual acceptance testing (prerequisites, steps, expected results)
+      label: Behavior and reproduction
+      description: Include expected behavior and the shortest reproducible steps.
+      value: |
+        **Observed:**
+
+        **Expected:**
+
+        **Steps to reproduce:**
+        1.
     validations:
       required: true
   - type: textarea
     id: evidence
     attributes:
-      label: Redacted logs or screenshots, assumptions
+      label: Supporting evidence
+      description: Optional redacted logs, screenshots, browser details or links. Report exploitable vulnerabilities privately.
+  - type: checkboxes
+    id: regression
+    attributes:
+      label: Additional information
+      options:
+        - label: Previously worked (suspected regression)
+        - label: Reproduced more than once
