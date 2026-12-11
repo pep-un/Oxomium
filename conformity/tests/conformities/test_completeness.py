@@ -1,4 +1,5 @@
 from django.contrib.auth import get_user_model
+from django.db import IntegrityError, transaction
 from django.test import TestCase
 from django.urls import reverse
 
@@ -69,10 +70,11 @@ class ConformityCompletenessTests(TestCase):
         self.assertCountEqual(branch.get_leaf(), [self.first, self.second])
         self.assertEqual(leaf.get_leaf(), [])
 
-    def test_missing_requirement_has_no_leaves_or_completeness(self):
-        conformity = Conformity(organization=self.organization)
-        self.assertEqual(conformity.get_leaf(), [])
-        self.assertIsNone(conformity.get_completeness())
+    def test_requirement_cannot_be_null(self):
+        with self.assertRaises(IntegrityError), transaction.atomic():
+            Conformity.objects.filter(pk=self.first.pk).update(requirement=None)
+        self.first.refresh_from_db()
+        self.assertIsNotNone(self.first.requirement_id)
 
     def test_terminal_requirement_counts_itself(self):
         self.assertEqual(self.coverage(self.first), 0)

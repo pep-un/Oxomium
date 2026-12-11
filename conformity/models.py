@@ -264,7 +264,7 @@ class Conformity(models.Model):
 
     objects = ConformityManager()
     organization = models.ForeignKey(Organization, on_delete=models.CASCADE, null=True, related_name='conformities')
-    requirement = models.ForeignKey(Requirement, on_delete=models.CASCADE, null=True, related_name='conformities')
+    requirement = models.ForeignKey(Requirement, on_delete=models.CASCADE, related_name='conformities')
     applicable = models.BooleanField(default=True)
     responsible = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL, null=True, blank=True)
     comment = models.TextField(max_length=4096, blank=True)
@@ -302,8 +302,6 @@ class Conformity(models.Model):
 
     def get_leaf(self):
         """Return all descendant leaves, excluding the current conformity."""
-        if self.requirement_id is None:
-            return []
         return [
             node for node in self.get_descendants().select_related('requirement')
             if node.requirement.is_leaf_node()
@@ -311,9 +309,6 @@ class Conformity(models.Model):
 
     def get_completeness(self):
         """Return evaluated applicable leaf coverage, or None when not applicable."""
-        if self.requirement_id is None:
-            return None
-
         terminal_nodes = [self] if self.requirement.is_leaf_node() else self.get_leaf()
         leaves = [node for node in terminal_nodes if node.applicable]
         if not leaves:
