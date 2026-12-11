@@ -1,52 +1,48 @@
-name: Feature / enhancement
-description: Functional specification and acceptance criteria
+name: Feature or enhancement
+description: Propose a new capability or improve an existing one.
 title: "[Feature] "
+labels: ["enhancement"]
 body:
-  - type: textarea
-    id: value
+  - type: dropdown
+    id: category
     attributes:
-      label: Context, problem and business value
-      description: Who is affected, why, and what outcome is expected?
+      label: Category
+      options:
+        - New capability
+        - Existing feature improvement
+        - UX / accessibility
+        - Technical improvement
+        - CI/CD
+        - Other
     validations:
       required: true
   - type: textarea
-    id: objective
+    id: proposal
     attributes:
-      label: User story / objective
-    validations:
-      required: true
-  - type: textarea
-    id: scope
-    attributes:
-      label: In scope / out of scope
-    validations:
-      required: true
-  - type: textarea
-    id: rules
-    attributes:
-      label: Business rules, UX, edge cases and constraints
+      label: Problem and proposed outcome
+      description: Explain who benefits, why, and what should change.
+      placeholder: "As a ... I want ... so that ..."
     validations:
       required: true
   - type: textarea
     id: acceptance
     attributes:
-      label: Numbered acceptance criteria
-      description: Observable and testable criteria; use Given/When/Then where appropriate.
-    validations:
-      required: true
-  - type: textarea
-    id: tests
+      label: Acceptance criteria
+      description: Add observable outcomes if known. The business analyst will refine scope and tests before Ready.
+      placeholder: |
+        - AC-01:
+        - AC-02:
+  - type: checkboxes
+    id: impacts
     attributes:
-      label: Expected automated tests
-    validations:
-      required: true
+      label: Potential impacts
+      options:
+        - label: Security or permissions
+        - label: Data model or migration
+        - label: Architecture or integrations
+        - label: Performance or accessibility
   - type: textarea
-    id: manual
+    id: context
     attributes:
-      label: Manual acceptance testing (prerequisites, steps, expected results)
-    validations:
-      required: true
-  - type: textarea
-    id: unknowns
-    attributes:
-      label: Dependencies, assumptions and open questions
+      label: Additional context
+      description: Optional constraints, links, screenshots or open questions. Do not include secrets.
