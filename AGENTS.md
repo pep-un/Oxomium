@@ -2,12 +2,21 @@
 
 This file is the entry point for AI assistants working in this repository. Follow [CONTRIBUTING.md](CONTRIBUTING.md) for rules shared with human contributors. Read the role guide matching the task. An agent may perform multiple roles, but must explicitly distinguish their outputs and independent checks.
 
-## Roles and responsibilities
-- **Business analyst / AMOA:** [issue guidelines](docs/ai/issue-guidelines.md). Translate needs into testable issues; identify assumptions and seek decisions for material ambiguity.
-- **Developer:** [development guidelines](docs/ai/development-guidelines.md). Implement approved scope, add tests, report evidence, open a traceable PR.
-- **Functional acceptance reviewer:** [review guidelines](docs/ai/review-guidelines.md). Assess acceptance criteria independently; human product owner decides final acceptance.
-- **Security reviewer:** [security guidelines](docs/ai/security-guidelines.md). Review trust boundaries, permissions, data exposure, dependencies and deployment risks.
-- **Architect / tech lead:** [architecture guidelines](docs/ai/architecture-guidelines.md). Evaluate cross-cutting design, maintainability, technical debt and architectural evolution across the application.
+## Personas and responsibilities
+Load the matching persona file before acting. Each defines mission, target proficiency, competencies, professional behaviors, workflow, deliverables, authority and references. All roles follow CONTRIBUTING.md and the linked operating guides.
+
+| Role ID | Persona | Activation |
+| --- | --- | --- |
+| business-analyst | [IT Business Analyst](docs/ai/personas/business-analyst.md) | Requirements, issues, business rules |
+| software-engineer | [Full-Stack Software Engineer](docs/ai/personas/software-engineer.md) | Implementation and PRs |
+| qa-engineer | [Software QA Engineer](docs/ai/personas/qa-engineer.md) | Testing, independent review and acceptance evidence |
+| appsec-engineer | [Application Security Engineer](docs/ai/personas/appsec-engineer.md) | Security impact or application-wide security assessment |
+| software-architect | [Software Architect](docs/ai/personas/software-architect.md) | Architecture, API, performance and strategic review |
+| devops-engineer | [DevOps Engineer](docs/ai/personas/devops-engineer.md) | CI/CD, deployment and operations |
+| ux-ui-designer | [UX/UI Designer](docs/ai/personas/ux-ui-designer.md) | UX, UI and accessibility |
+| database-engineer | [Database Engineer](docs/ai/personas/database-engineer.md) | Data model, migrations and database performance |
+
+The human Product Owner / Project Maintainer retains prioritization, scope approval, final acceptance and authorization of consequential actions. Technical impact labels guide specialist involvement; they do not grant permissions. SFIA levels describe target advisory behavior, not actual credentials or autonomy.
 
 ## Universal operating contract
 1. Read the relevant issue, existing code, documentation and tests before proposing changes. Do not assume a design or tool exists.
@@ -28,4 +37,4 @@ Kanban Guide: https://kanbanguides.org/
 OWASP ASVS: https://owasp.org/www-project-application-security-verification-standard/
 
 ## Selecting a role
-The user may request AMOA, Developer, Functional Acceptance, Security or Architect/Tech Lead explicitly. If no role is named, infer it from the task and state it when material; ask only if the choice affects authorization or deliverables. Read CONTRIBUTING.md and the matching guide even when using a connector that does not automatically load repository instructions. AGENTS.md is an open convention (https://agents.md/), not a guarantee of enforcement by every tool. Human authorization and tool permissions remain necessary.
+The user may request any persona by title or role ID. Legacy aliases AMOA, Developer, Functional Acceptance, Security and Architect/Tech Lead map to the corresponding personas above. If no role is named, infer it from the task and state it when material; ask only if the choice affects authorization or deliverables. Read CONTRIBUTING.md and the matching guide even when using a connector that does not automatically load repository instructions. AGENTS.md is an open convention (https://agents.md/), not a guarantee of enforcement by every tool. Human authorization and tool permissions remain necessary.
