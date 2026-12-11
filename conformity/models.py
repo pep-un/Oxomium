@@ -301,11 +301,9 @@ class Conformity(models.Model):
     natural_key.dependencies = ['conformity.framework', 'conformity.requirement', 'conformity.organization']
 
     def get_leaf(self):
-        """Return terminal conformities in this subtree, including a leaf itself."""
+        """Return all descendant leaves, excluding the current conformity."""
         if self.requirement_id is None:
             return []
-        if self.requirement.is_leaf_node():
-            return [self]
         return [
             node for node in self.get_descendants().select_related('requirement')
             if node.requirement.is_leaf_node()
@@ -313,7 +311,11 @@ class Conformity(models.Model):
 
     def get_completeness(self):
         """Return evaluated applicable leaf coverage, or None when not applicable."""
-        leaves = [node for node in self.get_leaf() if node.applicable]
+        if self.requirement_id is None:
+            return None
+
+        terminal_nodes = [self] if self.requirement.is_leaf_node() else self.get_leaf()
+        leaves = [node for node in terminal_nodes if node.applicable]
         if not leaves:
             return None
 

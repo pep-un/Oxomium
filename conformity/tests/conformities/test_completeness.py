@@ -61,6 +61,19 @@ class ConformityCompletenessTests(TestCase):
             self.update(leaf, applicable=False, status=100)
         self.assertIsNone(self.coverage(self.root))
 
+    def test_get_leaf_returns_only_descendant_leaves(self):
+        root = Conformity.objects.get(pk=self.root.pk)
+        branch = Conformity.objects.get(pk=self.branch.pk)
+        leaf = Conformity.objects.get(pk=self.first.pk)
+        self.assertCountEqual(root.get_leaf(), [self.first, self.second, self.third])
+        self.assertCountEqual(branch.get_leaf(), [self.first, self.second])
+        self.assertEqual(leaf.get_leaf(), [])
+
+    def test_missing_requirement_has_no_leaves_or_completeness(self):
+        conformity = Conformity(organization=self.organization)
+        self.assertEqual(conformity.get_leaf(), [])
+        self.assertIsNone(conformity.get_completeness())
+
     def test_terminal_requirement_counts_itself(self):
         self.assertEqual(self.coverage(self.first), 0)
         self.update(self.first, status=0)
