@@ -50,6 +50,30 @@ body:
       label: Supporting evidence
       description: Optional redacted logs, screenshots, browser details or links. Report exploitable vulnerabilities privately.
   - type: checkboxes
+    id: impacts
+    attributes:
+      label: Technical impacts
+      description: Select all known impacts. Leave unchecked if unknown; triage will confirm.
+      options:
+        - label: Data model / schema / migration
+        - label: Security / permissions
+        - label: Architecture / cross-component changes
+        - label: API / integrations
+        - label: Performance / scalability
+        - label: UX / accessibility
+        - label: CI/CD / deployment
+  - type: dropdown
+    id: complexity
+    attributes:
+      label: Estimated implementation complexity
+      description: Preliminary estimate, not priority or user impact.
+      options:
+        - Unknown
+        - Low
+        - Medium
+        - High
+      default: 0
+  - type: checkboxes
     id: regression
     attributes:
       label: Additional information
