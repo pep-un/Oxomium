@@ -340,3 +340,31 @@ class ConformityDetailTests(TestCase):
         self.assertContains(response, 'data-tree-depth="2" hidden', count=12)
         self.assertContains(response, 'aria-label="Parent"')
         self.assertContains(self.client.get(self.url), 'disabled aria-pressed="true">Current node')
+
+    def test_assessment_and_tree_header_controls(self):
+        response = self.client.get(self.url)
+        self.assertContains(response, "Evaluate")
+        self.assertContains(response, 'aria-expanded="false"')
+        self.assertContains(response, "View all actions")
+        self.assertContains(response, 'bg-body-tertiary rounded px-3 py-2')
+        self.assertContains(response, "Last update not recorded")
+        root = self.client.get(reverse("conformity:conformity_detail", args=[self.root.pk]))
+        self.assertContains(root, "Visibility")
+        self.assertNotContains(root, "bi-file-earmark-text")
+        self.assertContains(root, 'aria-label="0 actions"')
+
+    def test_tree_direct_association_counts(self):
+        from conformity.services.conformity_tree import build_conformity_tree
+        action = Action.objects.create(title="Direct action", organization=self.org)
+        action.associated_conformity.add(self.conformity)
+        other = Action.objects.create(title="Foreign action", organization=self.other_org)
+        other.associated_conformity.add(self.conformity)
+        audit = Audit.objects.create(organization=self.org, auditor="Auditor")
+        finding = Finding.objects.create(audit=audit, short_description="Direct finding")
+        action.associated_findings.add(finding)
+        other.associated_findings.add(finding)
+        root = Conformity.objects.select_related("requirement").get(pk=self.root.pk)
+        with self.assertNumQueries(5):
+            rows, _ = build_conformity_tree(root, include_associations=True)
+        self.assertEqual(rows[0]["actions"], 1)
+        self.assertEqual(rows[0]["findings"], 1)

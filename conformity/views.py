@@ -32,6 +32,8 @@ from .services.attachments import unlink_attachment
 from .services.conformity_associations import associated_queryset
 from .services.conformity_tree import build_conformity_tree
 from urllib.parse import urlencode
+from datetime import timedelta, timezone as datetime_timezone
+from django.utils.dateparse import parse_datetime
 from django.urls import reverse
 
 from django.views import View
@@ -460,8 +462,31 @@ class ConformityDetailView(LoginRequiredMixin, DetailView):
         subtree = not is_leaf and scope == 'subtree'
         scope = 'subtree' if subtree else 'node'
         context.update(self.get_hierarchy_context())
-        tree_rows, tree_levels = build_conformity_tree(conformity)
+        tree_rows, tree_levels = build_conformity_tree(conformity, include_associations=True)
+        content_type = ContentType.objects.get_for_model(Conformity)
+        last_status_entry = None
+        if conformity.status_last_update:
+            # Match the recorded status timestamp, not unrelated subsequent edits.
+            entries = LogEntry.objects.filter(
+                content_type=content_type, object_pk=str(conformity.pk),
+                action__in=(LogEntry.Action.CREATE, LogEntry.Action.UPDATE),
+                timestamp__gte=conformity.status_last_update - timedelta(seconds=5),
+                timestamp__lte=conformity.status_last_update + timedelta(seconds=5),
+            ).select_related('actor').order_by('-timestamp')
+            for entry in entries:
+                change = entry.changes_dict.get('status_last_update')
+                if isinstance(change, (list, tuple)) and len(change) == 2:
+                    try:
+                        recorded = parse_datetime(str(change[1]))
+                        if recorded and timezone.is_naive(recorded):
+                            recorded = timezone.make_aware(recorded, datetime_timezone.utc)
+                        if recorded and abs((recorded - conformity.status_last_update).total_seconds()) < 1:
+                            last_status_entry = entry
+                            break
+                    except (ValueError, TypeError):
+                        continue
         context.update(
+            last_status_entry=last_status_entry,
             tree_rows=tree_rows,
             tree_levels=tree_levels,
             association_scope=scope,
@@ -470,7 +495,7 @@ class ConformityDetailView(LoginRequiredMixin, DetailView):
                 framework_id=conformity.requirement.framework_id,
                 rght=F('lft') + 1,
             ).count(),
-            conformity_content_type_id=ContentType.objects.get_for_model(Conformity).pk,
+            conformity_content_type_id=content_type.pk,
         )
         params = urlencode({'conformity_context': conformity.pk, 'association_scope': scope})
         for key, route, queryset in (
