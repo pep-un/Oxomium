@@ -1,38 +1,38 @@
 name: Bug
-description: Anomalie reproductible avec résultat attendu
+description: Reproducible defect with expected behavior
 title: "[Bug] "
 body:
   - type: textarea
     id: observed
     attributes:
-      label: Comportement observé et impact
+      label: Observed behavior and impact
     validations:
       required: true
   - type: textarea
     id: expected
     attributes:
-      label: Comportement attendu
+      label: Expected behavior
     validations:
       required: true
   - type: textarea
     id: reproduce
     attributes:
-      label: Étapes de reproduction et environnement
+      label: Reproduction steps and environment
     validations:
       required: true
   - type: textarea
     id: acceptance
     attributes:
-      label: Critères de correction et tests de non-régression
+      label: Acceptance criteria and regression tests
     validations:
       required: true
   - type: textarea
     id: manual
     attributes:
-      label: Recette humaine (prérequis, étapes, résultats attendus)
+      label: Manual acceptance testing (prerequisites, steps, expected results)
     validations:
       required: true
   - type: textarea
     id: evidence
     attributes:
-      label: Logs ou captures anonymisés, hypothèses
+      label: Redacted logs or screenshots, assumptions
