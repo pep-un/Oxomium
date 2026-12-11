@@ -1,29 +1,29 @@
-## Issue liée
+## Related issue
 Refs #
 
-## Objectif et changements
-<!-- Décrire le résultat et les fichiers/composants affectés. -->
+## Objective and changes
+<!-- Describe the outcome and affected files/components. -->
 
-## Critères d'acceptation et preuves
-<!-- AC-1 : implémentation + test/preuve ; indiquer ce qui reste à valider. -->
+## Acceptance criteria and evidence
+<!-- AC-01: implementation and test/evidence; identify outstanding validation. -->
 
-## Vérifications réellement exécutées
-<!-- Commande | résultat | environnement | révision. Ne pas cocher ce qui n'a pas été exécuté. Indiquer N/A et pourquoi si non pertinent. -->
-- [ ] Tests Django
-- [ ] Vérification migrations
-- [ ] Pylint (si Python modifié)
-- [ ] Vérifications Docker (si concerné)
-- [ ] Tests de sécurité/permissions pertinents
+## Checks actually performed
+<!-- Command | result | environment | revision. Do not check items that were not performed. Explain any N/A items. -->
+- [ ] Django tests
+- [ ] Migration checks
+- [ ] Pylint (if Python code changed)
+- [ ] Docker checks (if applicable)
+- [ ] Relevant security and permission tests
 
-## Impacts et risques
-<!-- Migrations, compatibilité, performance, sécurité, déploiement, rollback, dépendances. -->
+## Impacts and risks
+<!-- Migrations, compatibility, performance, security, deployment, rollback, dependencies. -->
 
-## Revue et recette
-- [ ] Revue technique demandée
-- [ ] Revue sécurité/architecture demandée si nécessaire
-- [ ] Scénarios de recette métier documentés
-- Validation métier : en attente / acceptée / refusée (décision humaine, date et preuve)
-- [ ] Aucun critère obligatoire non satisfait avant clôture
+## Review and acceptance
+- [ ] Technical review requested
+- [ ] Security/architecture review requested where required
+- [ ] Business acceptance scenarios documented
+- Business acceptance: pending / accepted / rejected (human decision, date and evidence)
+- [ ] All mandatory acceptance criteria satisfied before closure
 
-## Limites / questions ouvertes
-<!-- Mentionner les contrôles non exécutés et leurs raisons. -->
+## Limitations / open questions
+<!-- List checks not performed and explain why. -->
