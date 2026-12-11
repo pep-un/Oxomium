@@ -1,6 +1,8 @@
 from django.contrib.auth import get_user_model
 from django.contrib.contenttypes.models import ContentType
 from django.test import TestCase
+from django.db import connection
+from django.test.utils import CaptureQueriesContext
 from django.urls import reverse
 from django.utils import timezone
 
@@ -268,3 +270,48 @@ class ConformityDetailTests(TestCase):
     def test_detail_completeness_not_applicable(self):
         Conformity.objects.filter(pk=self.conformity.pk).update(applicable=False)
         self.assertContains(self.client.get(self.url), "Completeness: N/A")
+
+    def test_subtree_all_categories_and_filtered_lists(self):
+        action = Action.objects.create(title="Subtree action", organization=self.org)
+        action.associated_conformity.add(self.root, self.conformity)
+        Action.objects.filter(pk=action.pk).update(status=Action.Status.ENDED, active=False)
+        audit = Audit.objects.create(organization=self.org, auditor="Auditor")
+        finding = Finding.objects.create(audit=audit, short_description="Subtree archived finding")
+        action.associated_findings.add(finding)
+        Finding.objects.filter(pk=finding.pk).update(archived=True)
+        control = Control.objects.create(title="Subtree control", organization=self.org)
+        control.conformity.add(self.root, self.conformity)
+        indicator = Indicator.objects.create(name="Subtree indicator", organization=self.org, responsible=self.user)
+        indicator.conformity.add(self.conformity)
+        foreign = Control.objects.create(title="Foreign subtree control", organization=self.other_org)
+        foreign.conformity.add(self.conformity)
+        root_url = reverse("conformity:conformity_detail", args=[self.root.pk])
+        response = self.client.get(root_url, {"association_scope": "subtree"})
+        for key, obj in (("associated_actions", action), ("associated_controls", control),
+                         ("associated_indicators", indicator), ("related_findings", finding)):
+            with self.subTest(key=key):
+                self.assertEqual(response.context[key + "_count"], 1)
+                self.assertEqual(response.context[key], [obj])
+                listing = self.client.get(response.context[key + "_url"])
+                self.assertEqual(listing.status_code, 200)
+                self.assertEqual(list(listing.context["object_list"]), [obj])
+        self.assertEqual(self.client.get(root_url).context["associated_indicators_count"], 0)
+
+    def test_sidebar_query_count_does_not_scale_with_associated_actions(self):
+        url = reverse("conformity:conformity_detail", args=[self.root.pk])
+        for i in range(5):
+            action = Action.objects.create(title=f"Initial action {i}", organization=self.org)
+            action.associated_conformity.add(self.conformity)
+        # Warm framework/content-type caches before measuring both requests.
+        self.client.get(url, {"association_scope": "subtree"})
+        with CaptureQueriesContext(connection) as small:
+            response = self.client.get(url, {"association_scope": "subtree"})
+        self.assertEqual(response.context["associated_actions_count"], 5)
+        for i in range(25):
+            action = Action.objects.create(title=f"Extra action {i}", organization=self.org)
+            action.associated_conformity.add(self.conformity)
+        with CaptureQueriesContext(connection) as large:
+            response = self.client.get(url, {"association_scope": "subtree"})
+        self.assertEqual(response.context["associated_actions_count"], 30)
+        self.assertEqual(len(response.context["associated_actions"]), 5)
+        self.assertLessEqual(len(large), len(small) + 2)

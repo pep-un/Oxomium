@@ -8,6 +8,7 @@
 
 {% block content %}
 
+{% if not request.GET.conformity_context %}
 <div class="row g-3">
     <div class="col-12 col-xl-3">
         <div class="card h-100">
@@ -105,6 +106,7 @@
 </div>
 
 <hr class="mb-3" />
+{% endif %}
 
 {% route_url 'conformity:control_create' as create_url %}
 {% route_url 'conformity:control_export' as export_url %}

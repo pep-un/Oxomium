@@ -721,15 +721,20 @@ class ControlIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
 
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
-        context['controlpoint_list'] = ControlPoint.objects.all()
-        context['c1st'] = Control.objects.filter(level="1").count()
-        context['c2nd'] = Control.objects.filter(level="2").count()
-        context['cp0x'] = ControlPoint.objects.filter(status="TOBE").count()
-        context['cp1x'] = ControlPoint.objects.filter(control__frequency="1").filter(status="TOBE").count()
-        context['cp2x'] = ControlPoint.objects.filter(control__frequency="2").filter(status="TOBE").count()
-        context['cp4x'] = ControlPoint.objects.filter(control__frequency="4").filter(status="TOBE").count()
-        context['cp6x'] = ControlPoint.objects.filter(control__frequency="6").filter(status="TOBE").count()
-        context['cp12x'] = ControlPoint.objects.filter(control__frequency="12").filter(status="TOBE").count()
+        controls = Control.objects.all()
+        points = ControlPoint.objects.all()
+        if self.request.GET.get('conformity_context'):
+            controls = context['object_list']
+            points = points.filter(control__in=controls)
+        context['controlpoint_list'] = points
+        context['c1st'] = controls.filter(level="1").count()
+        context['c2nd'] = controls.filter(level="2").count()
+        context['cp0x'] = points.filter(status="TOBE").count()
+        context['cp1x'] = points.filter(control__frequency="1").filter(status="TOBE").count()
+        context['cp2x'] = points.filter(control__frequency="2").filter(status="TOBE").count()
+        context['cp4x'] = points.filter(control__frequency="4").filter(status="TOBE").count()
+        context['cp6x'] = points.filter(control__frequency="6").filter(status="TOBE").count()
+        context['cp12x'] = points.filter(control__frequency="12").filter(status="TOBE").count()
         return context
 
 

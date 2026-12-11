@@ -9,6 +9,7 @@ from django import forms
 from django_filters import FilterSet, CharFilter, DateFilter, ModelChoiceFilter, ChoiceFilter
 from .models import Action, Attachment, Control, ControlPoint, Conformity, Finding, Requirement, Framework, Organization, Audit, \
     Indicator, IndicatorPoint
+from .services.conformity_associations import associated_queryset
 
 
 def audit_actor_choices():
@@ -19,9 +20,6 @@ def audit_actor_choices():
             for user in get_user_model().objects.order_by('username')
         ),
     ]
-
-
-from .services.conformity_associations import associated_queryset
 
 
 class ConformityAssociationFilter(FilterSet):
