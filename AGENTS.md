@@ -26,3 +26,6 @@ Agile principles: https://agilemanifesto.org/principles.html
 Scrum Guide: https://scrumguides.org/scrum-guide.html
 Kanban Guide: https://kanbanguides.org/
 OWASP ASVS: https://owasp.org/www-project-application-security-verification-standard/
+
+## Selecting a role
+The user may request AMOA, Developer, Functional Acceptance, Security or Architect/Tech Lead explicitly. If no role is named, infer it from the task and state it when material; ask only if the choice affects authorization or deliverables. Read CONTRIBUTING.md and the matching guide even when using a connector that does not automatically load repository instructions. AGENTS.md is an open convention (https://agents.md/), not a guarantee of enforcement by every tool. Human authorization and tool permissions remain necessary.
