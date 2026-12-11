@@ -3,19 +3,11 @@ description: Propose a new capability or improve an existing one.
 title: "[Feature] "
 labels: ["enhancement"]
 body:
-  - type: dropdown
-    id: category
+  - type: markdown
     attributes:
-      label: Category
-      options:
-        - New capability
-        - Existing feature improvement
-        - UX / accessibility
-        - Technical improvement
-        - CI/CD
-        - Other
-    validations:
-      required: true
+      value: |
+        > [!NOTE]
+        > Describe the need and expected outcome. Complete what you know; the business analyst will refine the specification before development. Do not include secrets.
   - type: textarea
     id: proposal
     attributes:
@@ -25,37 +17,34 @@ body:
     validations:
       required: true
   - type: textarea
-    id: acceptance
+    id: rules
     attributes:
-      label: Acceptance criteria
-      description: Add observable outcomes if known. The business analyst will refine scope and tests before Ready.
+      label: Business rules
+      description: Relevant rules, scope, constraints and edge cases, if known.
       placeholder: |
-        - AC-01:
-        - AC-02:
+        - BR-01:
+        - BR-02:
   - type: checkboxes
     id: impacts
     attributes:
       label: Technical impacts
-      description: Select all known impacts. Leave unchecked if unknown; triage will confirm.
+      description: Select known impacts. The label in brackets is applied during triage.
       options:
-        - label: Data model / schema / migration
-        - label: Security / permissions
-        - label: Architecture / cross-component changes
-        - label: API / integrations
-        - label: Performance / scalability
-        - label: UX / accessibility
-        - label: CI/CD / deployment
-  - type: dropdown
-    id: complexity
+        - label: "Data model / schema / migration [Data model]"
+        - label: "Security / permissions [security]"
+        - label: "Architecture / cross-component changes [Architecture]"
+        - label: "API / integrations [API / integrations]"
+        - label: "Performance / scalability [Performance]"
+        - label: "UX [UX]"
+        - label: "CI/CD / deployment [CI/CD]"
+  - type: textarea
+    id: acceptance
     attributes:
-      label: Estimated implementation complexity
-      description: Preliminary estimate, not priority or user impact.
-      options:
-        - Unknown
-        - Low
-        - Medium
-        - High
-      default: 0
+      label: Acceptance criteria
+      description: Observable outcomes, if known. Refine during triage.
+      placeholder: |
+        - AC-01:
+        - AC-02:
   - type: textarea
     id: context
     attributes:
