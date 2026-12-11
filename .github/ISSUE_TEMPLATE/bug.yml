@@ -48,27 +48,19 @@ body:
         1.
     validations:
       required: true
-  - type: textarea
-    id: rules
-    attributes:
-      label: Business rules
-      description: Relevant rules, scope, constraints and edge cases, if known.
-      placeholder: |
-        - BR-01:
-        - BR-02:
   - type: checkboxes
     id: impacts
     attributes:
       label: Technical impacts
       description: Select known impacts. The label in brackets is applied during triage.
       options:
-        - label: "Data model / schema / migration [Data model]"
-        - label: "Security / permissions [security]"
-        - label: "Architecture / cross-component changes [Architecture]"
-        - label: "API / integrations [API / integrations]"
-        - label: "Performance / scalability [Performance]"
-        - label: "UX [UX]"
-        - label: "CI/CD / deployment [CI/CD]"
+        - label: "Data model [Data model]"
+        - label: "Security [Security]"
+        - label: "Technical Architecture [Architecture]"
+        - label: "API or interface [API]"
+        - label: "Performance & scalability [Performance]"
+        - label: "User eXperience / User Interface [UX]"
+        - label: "Pipeline, deployment [CI/CD]"
   - type: textarea
     id: acceptance
     attributes:
