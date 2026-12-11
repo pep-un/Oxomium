@@ -109,7 +109,7 @@ class ConformityDetailTests(TestCase):
             response, f"{reverse('conformity:auditlog_index')}?content_type={content_type_id}&amp;object_pk={self.conformity.pk}",
         )
 
-    def test_sidebar_layout_and_equal_width_creation_links(self):
+    def test_sidebar_layout_and_creation_links(self):
         response = self.client.get(self.url)
         self.assertContains(response, 'class="col-12 col-lg-8"')
         self.assertContains(response, '<aside class="col-12 col-lg-4" aria-label="Associated objects">')
@@ -122,7 +122,7 @@ class ConformityDetailTests(TestCase):
                 url = reverse(f"conformity:{route}")
                 self.assertContains(
                     response,
-                    f'class="btn btn-success btn-sm w-100" href="{url}?conformity={self.conformity.pk}"',
+                    f'class="btn btn-success btn-sm" href="{url}?conformity={self.conformity.pk}"',
                 )
                 self.assertContains(response, label)
 
@@ -241,3 +241,30 @@ class ConformityDetailTests(TestCase):
         )
         self.assertContains(response, "(Node)")
         self.assertContains(response, "(Leaf)")
+
+    def test_subtree_associations_preview_and_list_links(self):
+        root_url = reverse("conformity:conformity_detail", args=[self.root.pk])
+        shared = Action.objects.create(title="Shared action", organization=self.org)
+        shared.associated_conformity.add(self.root, self.conformity)
+        for i in range(7):
+            action = Action.objects.create(title=f"Child action {i}", organization=self.org)
+            action.associated_conformity.add(self.conformity)
+        foreign = Action.objects.create(title="Foreign subtree action", organization=self.other_org)
+        foreign.associated_conformity.add(self.conformity)
+        direct = self.client.get(root_url)
+        self.assertEqual(direct.context["associated_actions_count"], 1)
+        self.assertContains(direct, "Completeness: 0 %")
+        subtree = self.client.get(root_url, {"association_scope": "subtree"})
+        self.assertEqual(subtree.context["associated_actions_count"], 8)
+        self.assertEqual(len(subtree.context["associated_actions"]), 5)
+        self.assertNotContains(subtree, "Foreign subtree action")
+        listing = self.client.get(subtree.context["associated_actions_url"])
+        self.assertEqual(listing.context["result_total_count"], 8)
+        self.assertContains(subtree, f"?conformity={self.root.pk}")
+        leaf = self.client.get(self.url, {"association_scope": "subtree"})
+        self.assertEqual(leaf.context["association_scope"], "node")
+        self.assertEqual(leaf.context["requirement_count"], 1)
+
+    def test_detail_completeness_not_applicable(self):
+        Conformity.objects.filter(pk=self.conformity.pk).update(applicable=False)
+        self.assertContains(self.client.get(self.url), "Completeness: N/A")

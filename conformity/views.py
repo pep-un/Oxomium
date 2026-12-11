@@ -29,6 +29,9 @@ from .models import Organization, Framework, Conformity, Audit, Action, Finding,
 from .resources import ActionResource, AttachmentResource, AuditLogResource, AuditResource, ConformityResource, ControlPointResource, ControlResource, FindingResource, FrameworkResource, IndicatorResource, OrganizationResource
 from .tables import ActionTable, AttachmentTable, AuditLogTable, AuditTable, ConformityTable, ControlTable, ControlPointTable, FindingTable, FrameworkTable, OrganizationTable
 from .services.attachments import unlink_attachment
+from .services.conformity_associations import associated_queryset
+from urllib.parse import urlencode
+from django.urls import reverse
 
 from django.views import View
 from django.http import FileResponse, HttpResponse, Http404, HttpResponseRedirect, JsonResponse
@@ -231,7 +234,7 @@ class FindingIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
             .select_related("audit")
             .annotate(actions_count=Count("actions", distinct=True))
         )
-        if not (self.request.GET.get("audit") or self.request.GET.get("action")):
+        if not (self.request.GET.get("audit") or self.request.GET.get("action") or self.request.GET.get("conformity_context")):
             queryset = queryset.filter(
                 severity__in=["CRT", "MAJ", "MIN", "OBS"],
                 archived=False,
@@ -307,7 +310,7 @@ class FindingExportView(LoginRequiredMixin, FilteredExportMixin, View):
 
     def get_selection_queryset(self, request):
         queryset = Finding.objects.all()
-        if request.GET.get("audit") or request.GET.get("action"):
+        if request.GET.get("audit") or request.GET.get("action") or request.GET.get("conformity_context"):
             return queryset
         return queryset.filter(
             severity__in=["CRT", "MAJ", "MIN", "OBS"],
@@ -451,22 +454,31 @@ class ConformityDetailView(LoginRequiredMixin, DetailView):
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
         conformity = self.object
-        organization_id = conformity.organization_id
-        actions = conformity.actions.filter(organization_id=organization_id)
+        is_leaf = conformity.requirement.is_leaf_node()
+        scope = self.request.GET.get('association_scope', 'node')
+        subtree = not is_leaf and scope == 'subtree'
+        scope = 'subtree' if subtree else 'node'
         context.update(self.get_hierarchy_context())
         context.update(
-            associated_actions=actions.order_by('status', '-update_date', 'pk'),
-            associated_controls=Control.objects.filter(
-                conformity=conformity, organization_id=organization_id,
-            ).order_by('title', 'pk'),
-            associated_indicators=Indicator.objects.filter(
-                conformity=conformity, organization_id=organization_id,
-            ).order_by('name', 'pk'),
-            related_findings=Finding.objects.filter(
-                actions__in=actions, audit__organization_id=organization_id,
-            ).distinct().order_by('severity', 'short_description', 'pk'),
+            association_scope=scope,
+            is_leaf=is_leaf,
+            requirement_count=1 if is_leaf else conformity.requirement.get_descendants().filter(
+                framework_id=conformity.requirement.framework_id,
+                rght=F('lft') + 1,
+            ).count(),
             conformity_content_type_id=ContentType.objects.get_for_model(Conformity).pk,
         )
+        params = urlencode({'conformity_context': conformity.pk, 'association_scope': scope})
+        for key, route, queryset in (
+            ('associated_actions', 'action_index', Action.objects.order_by('-active', 'status', '-update_date', 'pk')),
+            ('associated_controls', 'control_index', Control.objects.order_by('title', 'pk')),
+            ('associated_indicators', 'indicator_index', Indicator.objects.order_by('name', 'pk')),
+            ('related_findings', 'finding_index', Finding.objects.order_by('archived', 'severity', 'short_description', 'pk')),
+        ):
+            matches = associated_queryset(queryset, conformity, subtree)
+            context[key] = list(matches[:5])
+            context[key + '_count'] = matches.count()
+            context[key + '_url'] = f"{reverse('conformity:' + route)}?{params}"
         return context
 
     def get_hierarchy_context(self):
@@ -621,7 +633,7 @@ class ActionIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
                 controlpoints_count=Count("associated_controlPoints", distinct=True),
             )
         )
-        if not self.request.GET.get('status'):
+        if not (self.request.GET.get('status') or self.request.GET.get('conformity_context')):
             queryset = queryset.exclude(
                 status__in=[Action.Status.ENDED, Action.Status.CANCELED]
             )
@@ -649,7 +661,7 @@ class ActionExportView(LoginRequiredMixin, FilteredExportMixin, View):
 
     def get_selection_queryset(self, request):
         queryset = Action.objects.all()
-        if not request.GET.get("status"):
+        if not (request.GET.get("status") or request.GET.get("conformity_context")):
             queryset = queryset.exclude(
                 status__in=[Action.Status.ENDED, Action.Status.CANCELED]
             )

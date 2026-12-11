@@ -21,7 +21,34 @@ def audit_actor_choices():
     ]
 
 
-class ActionFilter(FilterSet):
+from .services.conformity_associations import associated_queryset
+
+
+class ConformityAssociationFilter(FilterSet):
+    conformity_context = ModelChoiceFilter(
+        queryset=Conformity.objects.filter(organization__isnull=False).select_related('requirement', 'organization'),
+        label='Associated conformity', method='filter_conformity_context',
+    )
+    association_scope = ChoiceFilter(
+        choices=(('node', 'Current node'), ('subtree', 'Entire subtree')),
+        label='Association scope', method='filter_association_scope',
+    )
+
+    def filter_conformity_context(self, queryset, name, value):
+        return associated_queryset(queryset, value, self.form.cleaned_data.get('association_scope') == 'subtree')
+
+    def filter_association_scope(self, queryset, name, value):
+        return queryset
+
+    @property
+    def qs(self):
+        # Invalid context must not turn a scoped export into an unfiltered export.
+        if self.is_bound and self.data.get('conformity_context') and not self.form.is_valid():
+            return self.queryset.none()
+        return super().qs
+
+
+class ActionFilter(ConformityAssociationFilter):
     title = CharFilter(lookup_expr='icontains', label="Title")
     associated_conformity = ModelChoiceFilter(queryset=Conformity.objects.all(), label='Conformity')
     associated_findings = ModelChoiceFilter(queryset=Finding.objects.all(), label='Finding')
@@ -33,7 +60,7 @@ class ActionFilter(FilterSet):
                   'associated_conformity', 'associated_findings', 'associated_controlPoints']
 
 
-class ControlFilter(FilterSet):
+class ControlFilter(ConformityAssociationFilter):
     title = CharFilter(lookup_expr='icontains', label="Title")
     conformity = ModelChoiceFilter(queryset=Conformity.objects.all(), label='Conformity')
 
@@ -114,7 +141,7 @@ class AuditFilter(FilterSet):
         model = Audit
         fields = [ 'name', 'auditor', 'type' ]
 
-class FindingFilter(FilterSet):
+class FindingFilter(ConformityAssociationFilter):
     name = CharFilter(lookup_expr='icontains', label='Name')
     short_description = CharFilter(lookup_expr='icontains', label='Short Description')
     cvss = CharFilter(lookup_expr='icontains', label='CVSS')
@@ -130,7 +157,7 @@ class FindingFilter(FilterSet):
         model = Finding
         fields = ['name', 'short_description', 'cvss', 'audit', 'action']
 
-class IndicatorFilter(FilterSet):
+class IndicatorFilter(ConformityAssociationFilter):
     name = CharFilter(lookup_expr='icontains', label='Name')
     goal = CharFilter(lookup_expr='icontains', label='Goal')
     measurement_status = ChoiceFilter(

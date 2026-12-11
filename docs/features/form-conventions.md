@@ -53,3 +53,6 @@ Check at 375, 768 and 1024 pixels and at normal desktop width. Verify that only 
 - A section heading, its contextual actions and its content share the same responsive container width; align creation buttons with the right edge of that section, not necessarily the page.
 
 - Home separates assigned work and pending evaluations from generic Quick links. Use a responsive two-column work grid at xl and a three-column quick-link grid at lg, stacked below those breakpoints. Keep previews and totals, and use a common compact 10rem width for all seven card counter buttons and for status pills where space permits.
+
+
+Conformity detail uses shared completeness and conformity badges, with a leaf requirement count. The associated-object sidebar offers current-node or whole-subtree scope for non-leaves, unique same-organization results, five-row previews and links to matching filtered lists. Register actions always target the current node. Findings remain indirectly associated through actions. The full review and legacy URL convergence remain #237.
