@@ -23,7 +23,7 @@ from mptt.templatetags.mptt_tags import cache_tree_children
 from .filterset import ActionFilter, ControlFilter, ControlPointFilter, FrameworkFilter, OrganizationFilter, \
     ConformityFilter, AuditFilter, FindingFilter, IndicatorFilter, AttachmentFilter, AuditLogFilter
 from .forms import ConformityForm, AuditForm, FindingForm, ActionForm, OrganizationForm, ControlForm, ControlPointForm, \
-    IndicatorForm, IndicatorPointForm
+    IndicatorForm, IndicatorPointForm, ConformityReviewParametersForm
 from .models import Organization, Framework, Conformity, Audit, Action, Finding, Control, ControlPoint, Attachment, \
     Requirement, Indicator, IndicatorPoint
 from .resources import ActionResource, AttachmentResource, AuditLogResource, AuditResource, ConformityResource, ControlPointResource, ControlResource, FindingResource, FrameworkResource, IndicatorResource, OrganizationResource
@@ -412,14 +412,24 @@ class ConformityDetailIndexView(LoginRequiredMixin, ListView):
     template_name = 'conformity/conformity_detail_list.html'
 
     def get_queryset(self, **kwargs):
-        root_id = self.request.GET.get('root_id')
+        form = ConformityReviewParametersForm({
+            'org': self.kwargs['org'],
+            'pol': self.kwargs['pol'],
+            'root_id': self.request.GET.get('root_id'),
+        })
+        if not form.is_valid():
+            raise Http404("Invalid conformity review parameters.")
 
-        if root_id:
-            root = Conformity.objects.filter(id=root_id)
+        params = form.cleaned_data
+        root = Conformity.objects.filter(
+            organization_id=params['org'],
+            requirement__framework_id=params['pol'],
+        )
+
+        if params['root_id'] is not None:
+            root = root.filter(pk=params['root_id'])
         else:
-            root = Conformity.objects.filter(organization__id=self.kwargs['org']) \
-                .filter(requirement__framework__id=self.kwargs['pol']) \
-                .filter(requirement__level=0)
+            root = root.filter(requirement__level=0)
 
         if not root.exists():
             raise Http404("No conformity review exists for this organization and framework.")
@@ -435,7 +445,7 @@ class ConformityDetailView(LoginRequiredMixin, DetailView):
 
     def get_queryset(self):
         return Conformity.objects.with_related().select_related('responsible').filter(
-            organization__isnull=False, requirement__isnull=False,
+            organization__isnull=False,
         )
 
     def get_context_data(self, **kwargs):

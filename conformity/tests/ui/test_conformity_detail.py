@@ -34,7 +34,8 @@ class ConformityDetailTests(TestCase):
         self.assertRedirects(self.client.get(self.url), f"{reverse('login')}?next={self.url}")
         self.client.force_login(self.user)
         self.assertEqual(self.client.get(reverse("conformity:conformity_detail", args=[999999])).status_code, 404)
-        incomplete = Conformity.objects.create(organization=self.org, requirement=None)
+        # Organization remains nullable; requirement is now mandatory.
+        incomplete = Conformity.objects.create(organization=None, requirement=self.conformity.requirement)
         self.assertEqual(self.client.get(reverse("conformity:conformity_detail", args=[incomplete.pk])).status_code, 404)
 
     def test_read_only_detail_and_legacy_edit_link(self):

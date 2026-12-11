@@ -18,7 +18,7 @@
                 <span class="badge bg-secondary w-100 text-wrap">{{ conformity_list.0.get_leaf | length }} Requirements</span>
             </div>
             <div class="col">
-                <span class="badge bg-secondary w-100 text-wrap">Completeness: {{ conformity_list.0.get_completeness }} %</span>
+                {% include "conformity/includes/conformity_completeness.html" with conformity=conformity_list.0 show_badge=True only %}
             </div>
             <div class="col">
                 {% include "conformity/includes/conformity_status.html" with conformity=conformity_list.0 show_label=True full_width=True %}
