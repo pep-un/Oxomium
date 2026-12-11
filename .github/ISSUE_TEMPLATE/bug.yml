@@ -6,7 +6,6 @@ body:
   - type: markdown
     attributes:
       value: |
-        > [!NOTE]
         > Describe the unexpected behavior and how to reproduce it. Complete what you know; triage will refine the correction and acceptance criteria. Report exploitable vulnerabilities privately.
   - type: dropdown
     id: impact
