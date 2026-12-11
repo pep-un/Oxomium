@@ -1,0 +1,40 @@
+name: Feature / évolution
+description: Spécification fonctionnelle et critères de recette
+title: "[Feature] "
+body:
+  - type: textarea
+    id: value
+    attributes:
+      label: Contexte, problème et valeur métier
+      description: Qui est concerné, pourquoi et quel résultat attendu ?
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Périmètre inclus / exclu
+    validations:
+      required: true
+  - type: textarea
+    id: rules
+    attributes:
+      label: Règles métier, UX, cas limites et contraintes
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Critères d'acceptation numérotés
+      description: Critères observables et testables ; Given/When/Then si pertinent.
+    validations:
+      required: true
+  - type: textarea
+    id: tests
+    attributes:
+      label: Tests automatisés attendus et recette manuelle
+    validations:
+      required: true
+  - type: textarea
+    id: unknowns
+    attributes:
+      label: Dépendances, hypothèses et questions ouvertes
