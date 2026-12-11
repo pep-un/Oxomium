@@ -435,7 +435,7 @@ class ConformityDetailView(LoginRequiredMixin, DetailView):
 
     def get_queryset(self):
         return Conformity.objects.with_related().select_related('responsible').filter(
-            organization__isnull=False, requirement__isnull=False,
+            organization__isnull=False,
         )
 
     def get_context_data(self, **kwargs):

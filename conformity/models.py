@@ -295,7 +295,7 @@ class Conformity(models.Model):
     def natural_key(self):
         return (
             self.organization.name if self.organization_id else None,
-            self.requirement.name if self.requirement_id else None,
+            self.requirement.name,
         )
 
     natural_key.dependencies = ['conformity.framework', 'conformity.requirement', 'conformity.organization']
