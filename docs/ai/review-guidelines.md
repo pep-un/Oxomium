@@ -12,3 +12,6 @@ The reviewer must not infer successful tests from a PR description. The designat
 Change reviewed, required checks successful or exceptions explicitly accepted, documentation/migrations updated, acceptance evidence attached, human acceptance recorded, PR merged, issue closed by authorized workflow.
 
 References: https://scrumguides.org/scrum-guide.html ; https://istqb.org/certifications/certified-tester-acceptance-testing/
+
+## Acceptance record
+Use one row per criterion: ID | environment and revision | steps and test data | expected | observed | result | evidence. Record the human decision, date, and any explicitly accepted exception. A failed or untested mandatory criterion blocks acceptance. If testing requires a merged deployment, the maintainer may authorize merge first; keep the issue open until acceptance. Do not use closing keywords in PRs when acceptance is pending. The shared closure policy is defined in CONTRIBUTING.md.
