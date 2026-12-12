@@ -24,7 +24,7 @@ jobs:
   deploy:
     name: Rebuild demo
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 35
     environment: demo
     env:
       IMAGE_REF: ${{ inputs.image_ref }}
@@ -47,7 +47,7 @@ jobs:
           [[ "$DEMO_SSH_USER" == oxomium-demo ]]
           port="${DEMO_SSH_PORT:-22}"
           [[ "$port" =~ ^[1-9][0-9]{0,4}$ ]] && (( port <= 65535 ))
-          [[ "${DEMO_DEPLOY_PATH:-/opt/oxomium-demo}" == /opt/oxomium-demo ]]
+          [[ "${DEMO_DEPLOY_PATH:-/opt/docker/rootless/oxomium-demo}" == /opt/docker/rootless/oxomium-demo ]]
           [[ "$DEMO_HEALTHCHECK_URL" =~ ^https://[A-Za-z0-9.-]+(:[0-9]+)?/demo-health/$ ]]
       - name: Configure pinned SSH identity
         shell: bash
@@ -66,7 +66,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          ssh -i ~/.ssh/demo_deploy -p "${DEMO_SSH_PORT:-22}" \
+          ssh -T -i ~/.ssh/demo_deploy -p "${DEMO_SSH_PORT:-22}" \
             -o BatchMode=yes -o IdentitiesOnly=yes -o ClearAllForwardings=yes -o StrictHostKeyChecking=yes \
             -o UserKnownHostsFile="$HOME/.ssh/demo_known_hosts" \
             -o GlobalKnownHostsFile=/dev/null -o ConnectTimeout=15 \
