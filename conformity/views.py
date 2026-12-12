@@ -7,7 +7,7 @@ from django.core.exceptions import PermissionDenied, ValidationError
 from django.contrib.auth.mixins import LoginRequiredMixin
 from django.contrib.contenttypes.models import ContentType
 from django.db import transaction
-from django.db.models import Count, F, Prefetch
+from django.db.models import Count, F, Max, Prefetch
 from django.views.generic import DetailView, ListView, TemplateView
 from django.views.generic.edit import UpdateView, CreateView
 from django_filters import FilterSet
@@ -29,6 +29,12 @@ from .models import Organization, Framework, Conformity, Audit, Action, Finding,
 from .resources import ActionResource, AttachmentResource, AuditLogResource, AuditResource, ConformityResource, ControlPointResource, ControlResource, FindingResource, FrameworkResource, IndicatorResource, OrganizationResource
 from .tables import ActionTable, AttachmentTable, AuditLogTable, AuditTable, ConformityTable, ControlTable, ControlPointTable, FindingTable, FrameworkTable, OrganizationTable
 from .services.attachments import unlink_attachment
+from .services.conformity_associations import associated_queryset, association_tooltip
+from .services.conformity_tree import build_conformity_tree
+from urllib.parse import urlencode
+from datetime import timedelta, timezone as datetime_timezone
+from django.utils.dateparse import parse_datetime
+from django.urls import reverse
 
 from django.views import View
 from django.http import FileResponse, HttpResponse, Http404, HttpResponseRedirect, JsonResponse
@@ -231,7 +237,7 @@ class FindingIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
             .select_related("audit")
             .annotate(actions_count=Count("actions", distinct=True))
         )
-        if not (self.request.GET.get("audit") or self.request.GET.get("action")):
+        if not (self.request.GET.get("audit") or self.request.GET.get("action") or self.request.GET.get("conformity_context")):
             queryset = queryset.filter(
                 severity__in=["CRT", "MAJ", "MIN", "OBS"],
                 archived=False,
@@ -307,7 +313,7 @@ class FindingExportView(LoginRequiredMixin, FilteredExportMixin, View):
 
     def get_selection_queryset(self, request):
         queryset = Finding.objects.all()
-        if request.GET.get("audit") or request.GET.get("action"):
+        if request.GET.get("audit") or request.GET.get("action") or request.GET.get("conformity_context"):
             return queryset
         return queryset.filter(
             severity__in=["CRT", "MAJ", "MIN", "OBS"],
@@ -328,9 +334,11 @@ class OrganizationIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
     template_name = "conformity/organization_list.html"
 
     def get_queryset(self):
-        return Organization.objects.prefetch_related("applicable_frameworks").order_by(
-            "name", "pk"
-        )
+        return Organization.objects.prefetch_related(
+            "applicable_frameworks",
+            Prefetch("conformities", queryset=Conformity.objects.roots().select_related("requirement"),
+                     to_attr="prefetched_conformity_roots"),
+        ).order_by("name", "pk")
 
 
 class OrganizationDetailView(LoginRequiredMixin, DetailView):
@@ -437,6 +445,16 @@ class ConformityDetailIndexView(LoginRequiredMixin, ListView):
         return root
 
 
+def terminal_requirement_count(requirement):
+    """Count terminal requirements consistently in detail and assessment views."""
+    if requirement.is_leaf_node():
+        return 1
+    return requirement.get_descendants().filter(
+        framework_id=requirement.framework_id,
+        rght=F('lft') + 1,
+    ).count()
+
+
 class ConformityDetailView(LoginRequiredMixin, DetailView):
     """Consult a single assessment without changing the existing evaluation workflow."""
     model = Conformity
@@ -451,27 +469,125 @@ class ConformityDetailView(LoginRequiredMixin, DetailView):
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
         conformity = self.object
-        organization_id = conformity.organization_id
-        actions = conformity.actions.filter(organization_id=organization_id)
+        is_leaf = conformity.requirement.is_leaf_node()
+        scope = self.request.GET.get('association_scope', 'node')
+        subtree = not is_leaf and scope == 'subtree'
+        scope = 'subtree' if subtree else 'node'
+        context.update(self.get_hierarchy_context())
+        tree_rows, tree_levels = build_conformity_tree(conformity, include_associations=True)
+        # Keep the visibility toolbar stable across all branches of the framework.
+        max_tree_depth = max(tree_levels, default=0)
+        framework_depth = 0
+        if tree_rows:
+            framework_depth = Requirement.objects.filter(
+                framework_id=conformity.requirement.framework_id,
+            ).aggregate(max_depth=Max('level'))['max_depth'] or 0
+        visibility_levels = range(1, max(framework_depth, max_tree_depth) + 1)
+        # Root-level rows already aggregate every available descendant leaf once.
+        completion_total = sum(row['total'] for row in tree_rows if row['parent_id'] is None)
+        completion_evaluated = sum(row['evaluated'] for row in tree_rows if row['parent_id'] is None)
+        content_type = ContentType.objects.get_for_model(Conformity)
+        last_status_entry = None
+        if conformity.status_last_update:
+            # Match the recorded status timestamp, not unrelated subsequent edits.
+            entries = LogEntry.objects.filter(
+                content_type=content_type, object_pk=str(conformity.pk),
+                action__in=(LogEntry.Action.CREATE, LogEntry.Action.UPDATE),
+                timestamp__gte=conformity.status_last_update - timedelta(seconds=5),
+                timestamp__lte=conformity.status_last_update + timedelta(seconds=5),
+            ).select_related('actor').order_by('-timestamp')
+            for entry in entries:
+                change = entry.changes_dict.get('status_last_update')
+                if isinstance(change, (list, tuple)) and len(change) == 2:
+                    try:
+                        recorded = parse_datetime(str(change[1]))
+                        if recorded and timezone.is_naive(recorded):
+                            recorded = timezone.make_aware(recorded, datetime_timezone.utc)
+                        if recorded and abs((recorded - conformity.status_last_update).total_seconds()) < 1:
+                            last_status_entry = entry
+                            break
+                    except (ValueError, TypeError):
+                        continue
         context.update(
-            associated_actions=actions.order_by('status', '-update_date', 'pk'),
-            associated_controls=Control.objects.filter(
-                conformity=conformity, organization_id=organization_id,
-            ).order_by('title', 'pk'),
-            associated_indicators=Indicator.objects.filter(
-                conformity=conformity, organization_id=organization_id,
-            ).order_by('name', 'pk'),
-            related_findings=Finding.objects.filter(
-                actions__in=actions, audit__organization_id=organization_id,
-            ).distinct().order_by('severity', 'short_description', 'pk'),
-            conformity_content_type_id=ContentType.objects.get_for_model(Conformity).pk,
+            last_status_entry=last_status_entry,
+            tree_rows=tree_rows,
+            tree_levels=tree_levels,
+            visibility_levels=visibility_levels,
+            max_tree_depth=max_tree_depth,
+            completion_total=completion_total,
+            completion_evaluated=completion_evaluated,
+            association_scope=scope,
+            is_leaf=is_leaf,
+            requirement_count=terminal_requirement_count(conformity.requirement),
+            conformity_content_type_id=content_type.pk,
         )
+        params = urlencode({'conformity_context': conformity.pk, 'association_scope': scope})
+        for key, category, route, name_field, queryset in (
+            ('associated_controls', 'controls', 'control_index', 'title', Control.objects.order_by('title', 'pk')),
+            ('associated_indicators', 'indicators', 'indicator_index', 'name', Indicator.objects.order_by('name', 'pk')),
+            ('related_findings', 'findings', 'finding_index', 'short_description', Finding.objects.order_by('archived', 'severity', 'short_description', 'pk')),
+            ('associated_actions', 'actions', 'action_index', 'title', Action.objects.order_by('-active', 'status', '-update_date', 'pk')),
+        ):
+            matches = associated_queryset(queryset, conformity, subtree)
+            context[key] = list(matches[:5])
+            # Replace the count query with a lightweight distinct ID/name query.
+            names = [name for _, name in matches.order_by(name_field, 'pk').values_list('pk', name_field)]
+            context[key + '_count'] = len(names)
+            context[key + '_tooltip'] = association_tooltip(category, names)
+            context[key + '_url'] = f"{reverse('conformity:' + route)}?{params}"
         return context
+
+    def get_hierarchy_context(self):
+        """Resolve tree navigation within the current organization and framework."""
+        requirement = self.object.requirement
+        scope = Conformity.objects.filter(
+            organization_id=self.object.organization_id,
+            requirement__framework_id=requirement.framework_id,
+        ).select_related('requirement')
+        ancestors = list(requirement.get_ancestors().filter(framework_id=requirement.framework_id))
+        children = list(requirement.get_children().filter(framework_id=requirement.framework_id))
+        related = {
+            item.requirement_id: item
+            for item in scope.filter(requirement_id__in=[node.pk for node in ancestors + children])
+        }
+        hierarchy = [
+            {'requirement': node, 'conformity': related.get(node.pk)}
+            for node in ancestors
+        ]
+        child_nodes = [
+            {'requirement': node, 'conformity': related.get(node.pk)}
+            for node in children
+        ]
+
+        siblings = scope.filter(requirement__parent_id=requirement.parent_id)
+        position = 'requirement__tree_id' if requirement.parent_id is None else 'requirement__lft'
+        current = requirement.tree_id if requirement.parent_id is None else requirement.lft
+        previous = siblings.filter(**{f'{position}__lt': current}).order_by(f'-{position}').first()
+        following = siblings.filter(**{f'{position}__gt': current}).order_by(position).first()
+
+        navigation = [
+            {'label': 'Previous', 'icon': 'bi-arrow-left', 'target': previous},
+            {'label': 'Parent', 'icon': 'bi-arrow-up', 'target': related.get(requirement.parent_id)},
+            {'label': 'Child', 'icon': 'bi-arrow-down', 'target': next(
+                (entry['conformity'] for entry in child_nodes if entry['conformity']), None,
+            )},
+            {'label': 'Next', 'icon': 'bi-arrow-right', 'target': following},
+        ]
+        return {'hierarchy': hierarchy, 'child_nodes': child_nodes, 'tree_navigation': navigation}
 
 
 class ConformityUpdateView(LoginRequiredMixin, UpdateView):
     model = Conformity
     form_class = ConformityForm
+
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        requirement = self.object.requirement
+        context['hierarchy'] = [
+            {'requirement': ancestor}
+            for ancestor in requirement.get_ancestors().filter(framework_id=requirement.framework_id)
+        ]
+        return context
 
     def form_valid(self, form):
         # starting point of the set_status and status tree update logic
@@ -532,6 +648,41 @@ class ConformityExportView(LoginRequiredMixin, View):
         return response
 
 
+class ConformityNodeExportView(LoginRequiredMixin, View):
+    """Export a whole framework or the current node including its descendants."""
+
+    def get(self, request, pk):
+        node = get_object_or_404(
+            Conformity.objects.with_related().filter(organization__isnull=False), pk=pk,
+        )
+        scope = request.GET.get('scope', 'framework')
+        file_format = request.GET.get('format', 'xlsx')
+        if scope not in ('framework', 'subtree') or file_format not in ('csv', 'xlsx'):
+            raise Http404("Invalid conformity export parameters.")
+        requirement = node.requirement
+        if scope == 'framework':
+            try:
+                requirement = Requirement.objects.roots().get(framework_id=requirement.framework_id)
+            except (Requirement.DoesNotExist, Requirement.MultipleObjectsReturned) as exc:
+                raise Http404("Framework must have exactly one root requirement.") from exc
+            get_object_or_404(Conformity, organization_id=node.organization_id, requirement=requirement)
+        qs = Conformity.objects.filter(
+            organization_id=node.organization_id,
+            requirement__framework_id=requirement.framework_id,
+            requirement__tree_id=requirement.tree_id,
+            requirement__lft__gte=requirement.lft,
+            requirement__rght__lte=requirement.rght,
+        ).with_related().select_related('responsible').prefetch_related(
+            Prefetch('actions', queryset=Action.objects.filter(organization_id=node.organization_id)),
+            Prefetch('controls', queryset=Control.objects.filter(organization_id=node.organization_id)),
+        ).order_by('requirement__tree_id', 'requirement__lft', 'pk')
+        dataset = ConformityResource().export(qs)
+        export_format = base_formats.CSV() if file_format == 'csv' else base_formats.XLSX()
+        response = HttpResponse(export_format.export_data(dataset), content_type=export_format.get_content_type())
+        response['Content-Disposition'] = f'attachment; filename="conformity-{node.pk}-{scope}.{export_format.get_extension()}"'
+        return response
+
+
 #
 # Action
 #
@@ -582,7 +733,7 @@ class ActionIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
                 controlpoints_count=Count("associated_controlPoints", distinct=True),
             )
         )
-        if not self.request.GET.get('status'):
+        if not (self.request.GET.get('status') or self.request.GET.get('conformity_context')):
             queryset = queryset.exclude(
                 status__in=[Action.Status.ENDED, Action.Status.CANCELED]
             )
@@ -610,7 +761,7 @@ class ActionExportView(LoginRequiredMixin, FilteredExportMixin, View):
 
     def get_selection_queryset(self, request):
         queryset = Action.objects.all()
-        if not request.GET.get("status"):
+        if not (request.GET.get("status") or request.GET.get("conformity_context")):
             queryset = queryset.exclude(
                 status__in=[Action.Status.ENDED, Action.Status.CANCELED]
             )
@@ -670,15 +821,19 @@ class ControlIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
 
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
-        context['controlpoint_list'] = ControlPoint.objects.all()
-        context['c1st'] = Control.objects.filter(level="1").count()
-        context['c2nd'] = Control.objects.filter(level="2").count()
-        context['cp0x'] = ControlPoint.objects.filter(status="TOBE").count()
-        context['cp1x'] = ControlPoint.objects.filter(control__frequency="1").filter(status="TOBE").count()
-        context['cp2x'] = ControlPoint.objects.filter(control__frequency="2").filter(status="TOBE").count()
-        context['cp4x'] = ControlPoint.objects.filter(control__frequency="4").filter(status="TOBE").count()
-        context['cp6x'] = ControlPoint.objects.filter(control__frequency="6").filter(status="TOBE").count()
-        context['cp12x'] = ControlPoint.objects.filter(control__frequency="12").filter(status="TOBE").count()
+        if self.request.GET.get('conformity_context'):
+            return context  # The scoped list does not display global dashboard counters.
+        controls = Control.objects.all()
+        points = ControlPoint.objects.all()
+        context['controlpoint_list'] = points
+        context['c1st'] = controls.filter(level="1").count()
+        context['c2nd'] = controls.filter(level="2").count()
+        context['cp0x'] = points.filter(status="TOBE").count()
+        context['cp1x'] = points.filter(control__frequency="1").filter(status="TOBE").count()
+        context['cp2x'] = points.filter(control__frequency="2").filter(status="TOBE").count()
+        context['cp4x'] = points.filter(control__frequency="4").filter(status="TOBE").count()
+        context['cp6x'] = points.filter(control__frequency="6").filter(status="TOBE").count()
+        context['cp12x'] = points.filter(control__frequency="12").filter(status="TOBE").count()
         return context
 
 
@@ -760,6 +915,22 @@ class IndicatorCreateView(LoginRequiredMixin, SaveStayMixin, CreateView):
     stay_url_name = "conformity:indicator_form"
     model = Indicator
     form_class = IndicatorForm
+
+    def get_initial(self):
+        initial = super().get_initial()
+        conformity_id = self.request.GET.get('conformity')
+        if conformity_id:
+            try:
+                conformity_id = int(conformity_id)
+            except ValueError as exc:
+                raise Http404('Invalid conformity identifier.') from exc
+            conformity = get_object_or_404(
+                Conformity, pk=conformity_id, organization__isnull=False,
+                requirement__isnull=False,
+            )
+            initial['conformity'] = [conformity]
+            initial['organization'] = conformity.organization_id
+        return initial
 
 
 class IndicatorDetailView(LoginRequiredMixin, DetailView):

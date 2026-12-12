@@ -328,3 +328,76 @@ document.addEventListener('paste', (event) => {
     event.preventDefault();
     input._addAttachmentFiles(normalized);
 });
+
+// Relative-depth expansion for the conformity tree. All rows are loaded in one query.
+document.querySelectorAll('[data-conformity-tree]').forEach((tree) => {
+    const rows = Array.from(tree.querySelectorAll('[data-tree-id]'));
+    const controls = Array.from(tree.querySelectorAll('[data-tree-level]'));
+    const maxDepth = rows.reduce((depth, row) => Math.max(depth, Number(row.dataset.treeDepth)), 0);
+    const expanded = new Set();
+    const refresh = () => {
+        const visible = new Set();
+        rows.forEach((row) => {
+            const parent = row.dataset.treeParent;
+            row.hidden = Boolean(parent && (!visible.has(parent) || !expanded.has(parent)));
+            if (!row.hidden) visible.add(row.dataset.treeId);
+            const toggle = row.querySelector('[data-tree-toggle]');
+            if (toggle) {
+                const open = expanded.has(row.dataset.treeId);
+                toggle.setAttribute('aria-expanded', String(open));
+                toggle.querySelector('i').className = open ? 'bi bi-chevron-down' : 'bi bi-chevron-right';
+            }
+        });
+        // A preset is selected only when every row matches its visibility rule.
+        const fullyExpanded = rows.every((row) => !row.hidden);
+        const fullyCollapsed = rows.every((row) => row.hidden === (Number(row.dataset.treeDepth) > 1));
+        controls.forEach((button) => {
+            const value = button.dataset.treeLevel;
+            if (value === 'all' || value === 'collapse') {
+                button.disabled = value === 'all' ? fullyExpanded : fullyCollapsed;
+                return;
+            }
+            const depth = Number(value);
+            button.disabled = depth > maxDepth;
+            const selected = !button.disabled && rows.every((row) => row.hidden === (Number(row.dataset.treeDepth) > depth));
+            button.classList.toggle('btn-primary', selected);
+            button.classList.toggle('btn-outline-secondary', !selected);
+            button.setAttribute('aria-pressed', String(selected));
+        });
+    };
+    tree.addEventListener('click', (event) => {
+        const level = event.target.closest('[data-tree-level]');
+        const toggle = event.target.closest('[data-tree-toggle]');
+        if (level) {
+            if (level.disabled) return;
+            expanded.clear();
+            rows.forEach((row) => {
+                const value = level.dataset.treeLevel;
+                if (value === 'all' || (value !== 'collapse' && Number(row.dataset.treeDepth) < Number(value))) {
+                    expanded.add(row.dataset.treeId);
+                }
+            });
+        } else if (toggle) {
+            const id = toggle.closest('[data-tree-id]').dataset.treeId;
+            if (expanded.has(id)) expanded.delete(id);
+            else expanded.add(id);
+        } else {
+            return;
+        }
+        refresh();
+    });
+    refresh();
+});
+
+
+// Delegated Bootstrap tooltips for association icons, including disabled wrappers.
+// Text-only content preserves line breaks without interpreting object names as HTML.
+if (document.querySelector('[data-association-tooltip]') && typeof bootstrap !== 'undefined') {
+    new bootstrap.Tooltip(document.body, {
+        selector: '[data-association-tooltip]',
+        container: 'body',
+        customClass: 'association-tooltip',
+        html: false,
+        trigger: 'hover focus',
+    });
+}

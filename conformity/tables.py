@@ -221,9 +221,13 @@ class OrganizationTable(BaseRichTable):
         verbose_name="Applicable frameworks",
         template_code="""
             <div class="d-grid gap-1">
-                {% for item in record.get_frameworks %}
-                    <a href="{% url 'conformity:conformity_detail_index' record.id item.id %}"
-                       class="btn btn-sm btn-outline-secondary w-75 mx-auto">{{ item }}</a>
+                {% for item in record.get_framework_conformity_links %}
+                    {% if item.root %}
+                        <a href="{% url 'conformity:conformity_detail' item.root.pk %}"
+                           class="btn btn-sm btn-outline-secondary w-75 mx-auto">{{ item.framework }}</a>
+                    {% else %}
+                        <span class="btn btn-sm btn-outline-secondary disabled w-75 mx-auto" aria-disabled="true" title="Conformity root unavailable">{{ item.framework }}</span>
+                    {% endif %}
                 {% endfor %}
             </div>
         """,
@@ -264,7 +268,7 @@ class ConformityTable(BaseRichTable):
     conformity = tables.TemplateColumn(
         verbose_name="Name",
         template_code="""
-            <a href="{% url 'conformity:conformity_detail_index' record.organization.id record.requirement.framework.id %}"
+            <a href="{% url 'conformity:conformity_detail' record.pk %}"
                class="table-primary-link">
                 {{ record.organization }} / {{ record.requirement.framework }}
             </a>
@@ -352,7 +356,7 @@ class ControlTable(BaseRichTable):
         template_code="""
             <div class="d-grid gap-1">
                 {% for conformity in record.conformity.all %}
-                    <a href="{% url 'conformity:conformity_detail_index' conformity.organization.id conformity.requirement.framework.id %}#requirement-{{ conformity.requirement.id }}"
+                    <a href="{% url 'conformity:conformity_detail' conformity.pk %}"
                        class="btn btn-sm btn-outline-secondary w-75 mx-auto"
                        title="{{ conformity.requirement.title }}">{{ conformity.requirement.full_path }}</a>
                 {% endfor %}

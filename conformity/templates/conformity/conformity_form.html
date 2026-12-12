@@ -4,9 +4,9 @@
 {% load mptt_tags %}
 
 {% block header %}
-{% url 'conformity:conformity_detail_index' conformity.organization.pk conformity.requirement.framework.pk as back_url %}
+{% url 'conformity:conformity_detail' conformity.pk as back_url %}
 {% with object_name=conformity.requirement.full_path|add:" — "|add:conformity.organization.name %}
-    {% include "includes/form_header.html" with back_url=back_url back_label="Back to conformity review" editing=True object_name=object_name %}
+    {% include "includes/form_header.html" with back_url=back_url back_label="Back to conformity detail" editing=True object_name=object_name %}
 {% endwith %}
 {% endblock %}
 
@@ -16,28 +16,7 @@
         {% csrf_token %}
         {% bootstrap_form_errors form type='non_fields' %}
 
-        <div class="card border-info">
-            <div class="card-header border-info text-bg-info text-secondary h4">
-                <h6 class="card-subtitle text-body-secondary">
-                    <nav aria-label="breadcrumb">
-                        <ol class="breadcrumb mb-0">
-                            {% for item in conformity.requirement.get_ancestors %}
-                                <li class="breadcrumb-item"> {{ item.title }} </li>
-                            {% endfor %}
-                        </ol>
-                    </nav>
-                </h6>
-            </div>
-            <div class="card-header border-info text-bg-info h4">
-                <h4 class="card-title">
-                    <span class="badge text-bg-secondary" >{{ conformity.requirement.full_path }}</span>
-                    {{ conformity.requirement.title }}
-                </h4>
-            </div>
-            <div class="card-body bg-info bg-opacity-25">
-                <p class="card-text">{{ conformity.requirement.description }}</p>
-            </div>
-        </div>
+        {% include "conformity/includes/requirement_card.html" with conformity=conformity hierarchy=hierarchy only %}
 
         <div class="row g-3 justify-content-center">
             <div class="col-12 col-lg-6">
@@ -104,7 +83,7 @@
         </div>
 
 
-        {% url 'conformity:conformity_detail_index' conformity.organization.pk conformity.requirement.framework.pk as cancel_url %}
+        {% url 'conformity:conformity_detail' conformity.pk as cancel_url %}
         {% if conformity.requirement.get_next_sibling and conformity.requirement.is_leaf_node %}
             {% include "includes/form_toolbar.html" with cancel_url=cancel_url show_save_next=True save_next_enabled=True %}
         {% else %}

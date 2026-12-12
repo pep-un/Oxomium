@@ -176,6 +176,36 @@
     }
 }
 
+/* Reserve space for the Edit action and let only the title area wrap. */
+.detail-header-title,
+.detail-header-title h1,
+.detail-header-title h1 > span {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.detail-header-title h1 > span {
+    overflow-wrap: anywhere;
+}
+
+.detail-header .header-back-link {
+    flex-shrink: 0;
+}
+
+.detail-header .detail-edit-link {
+    white-space: nowrap;
+}
+
+.detail-header-title .title-classification {
+    max-width: 100%;
+}
+
+.detail-header-title .title-classification .badge {
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
 .title-classification {
     display: inline-flex;
     align-items: center;
@@ -279,3 +309,52 @@
     max-width: 100%;
     flex-shrink: 0;
 }
+
+/* Detail summary and compact tree layout. */
+.conformity-summary .badge {
+    font-size: .85rem;
+    white-space: normal;
+    width: auto !important;
+}
+.conformity-tree [hidden] { display: none !important; }
+.conformity-tree .tree-toggle { width: 1.8rem; flex: 0 0 1.8rem; }
+.conformity-tree th:not(:first-child) { width: 9rem; }
+.conformity-tree td .badge { white-space: normal; }
+.conformity-tree td:nth-child(2) .badge,
+.conformity-tree td:nth-child(3) .badge {
+    display: inline-block;
+    width: 8rem;
+    max-width: 100%;
+    text-align: center;
+}
+.assessment-progress { height: 1.5rem; }
+.assessment-progress-label {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #111;
+    font-weight: 600;
+    text-shadow: -1px -1px 0 #fff, 1px -1px 0 #fff, -1px 1px 0 #fff, 1px 1px 0 #fff;
+    pointer-events: none;
+}
+.associated-section { min-width: 0; }
+
+.assessment-tile { display: flex; align-items: center; gap: .75rem; min-width: 0; }
+.association-group-item .association-toggle { min-width: 0; white-space: normal; }
+.association-toggle[aria-expanded="false"] .bi-chevron-down { display: inline-block; transform: rotate(-90deg); }
+.association-scope .btn { font-size: .75rem; padding: .2rem .4rem; }
+.conformity-tree th:last-child { width: 5rem; }
+.conformity-tree th:nth-child(4) { width: auto; }
+
+
+.association-tooltip .tooltip-inner {
+    max-width: min(28rem, calc(100vw - 2rem));
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+    text-align: left;
+}
+
+.conformity-tree th:nth-child(5) { width: 5rem; }
+.conformity-tree th:last-child { width: 6rem; }

@@ -36,7 +36,7 @@ class ConformityModelTest(TestCase):
 
     def test_get_absolute_url(self):
         conformity = Conformity.objects.get(id=1)
-        self.assertEqual(conformity.get_absolute_url(), '/conformity/organization/1/framework/1/')
+        self.assertEqual(conformity.get_absolute_url(), '/conformity/1/')
 
     def test_get_descendants(self):
         conformity = Conformity.objects.get(id=1)
