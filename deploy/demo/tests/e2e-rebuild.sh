@@ -116,7 +116,7 @@ sudo chmod 755 "$root/storage"
 printf '%s\n' "$project" | sudo tee "$root/storage/.demo-storage" >/dev/null
 sudo chmod 644 "$root/storage/.demo-storage"
 sudo install -d -o "$runtime_user" -g "$runtime_user" -m 700 "$root/state" "$root/docker-data" "$root/docker-data/engine"
-sudo install -d -o "$runtime_user" -g "$runtime_user" -m 755 "$root/storage/"{data,media,staticfiles}
+sudo install -d -o "$runtime_user" -g "$runtime_user" -m 755 "$root/storage/"{data,media,staticfiles,run}
 sudo install -d -m 755 "/etc/systemd/system/user-$runtime_uid.slice.d" "/etc/systemd/system/user@$runtime_uid.service.d"
 sudo install -m 644 "$source_root/deploy/demo/user-slice.conf.example" "/etc/systemd/system/user-$runtime_uid.slice.d/oxomium.conf"
 printf '[Service]\nDelegate=cpu cpuset io memory pids\n' | sudo tee "/etc/systemd/system/user@$runtime_uid.service.d/oxomium-ci.conf" >/dev/null
@@ -136,6 +136,12 @@ if as_demo docker --host unix:///var/run/docker.sock info >/dev/null 2>&1 || as_
     echo 'Unexpected access to main daemon or sudo' >&2; exit 1
 fi
 rootless_docker info --format '{{json .SecurityOptions}}' | grep -q 'name=rootless'
+# Since Engine 29.5 the daemon can use the host network namespace for pulls.
+daemon_pid="$(pgrep -u "$runtime_user" -x dockerd)"
+if [[ "$(sudo readlink "/proc/$daemon_pid/ns/net")" == "$(sudo readlink /proc/1/ns/net)" ]]; then
+    rootless_repo="$registry_repo"
+fi
+echo "CI registry endpoint: $rootless_repo"
 [[ "$(rootless_docker info --format '{{.DockerRootDir}}')" == "$root/docker-data/engine" ]]
 [[ "$(main_docker info --format '{{.DockerRootDir}}')" != "$root/docker-data/engine" ]]
 # Docker may adjust its own root directory's mode; keep it private.
@@ -195,7 +201,7 @@ shared_id="$(rootless_docker run -d --name "$shared_container" --network none \
 # Set the static directory owner in the actual user namespace, not to the
 # unmapped numeric container UID on the host.
 rootless_docker pull "$first"
-for name in data media staticfiles; do
+for name in data media staticfiles run; do
     rootless_docker run --rm --network none --user 0 -v "$root/storage/$name:/target" \
         --entrypoint chown "$first" "$uid:$gid" /target
     [[ "$(stat -c %u "$root/storage/$name")" != "$uid" ]]
@@ -212,13 +218,14 @@ chmod 644 "$workspace/cert.pem"
     printf '%s\n' 'server {' 'listen 127.0.0.1:443 ssl;' 'server_name 127.0.0.1;' \
         'ssl_certificate /test/cert.pem;' 'ssl_certificate_key /test/key.pem;' \
         'add_header Strict-Transport-Security "max-age=31536000" always;'
-    sed "s@/var/opt/oxomium-demo/storage/staticfiles/@$root/storage/staticfiles/@g" "$source_root/deploy/demo/nginx.conf.example"
+    sed "s@/var/opt/oxomium-demo/storage/@$root/storage/@g" "$source_root/deploy/demo/nginx.conf.example"
     printf '%s\n' '}' '}'
 } > "$workspace/nginx.conf"
 main_docker run -d --name "$proxy" --network host \
     -v "$workspace/nginx.conf:/etc/nginx/nginx.conf:ro" \
     -v "$workspace/cert.pem:/test/cert.pem:ro" -v "$workspace/key.pem:/test/key.pem:ro" \
-    -v "$root/storage/staticfiles:$root/storage/staticfiles:ro" nginx:alpine >/dev/null
+    -v "$root/storage/staticfiles:$root/storage/staticfiles:ro" \
+    -v "$root/storage/run:$root/storage/run:ro" nginx:alpine >/dev/null
 # Same project and volume names on the main daemon must survive every rebuild.
 for name in "$witness" "$other_witness"; do
     role="${name##*_}"
@@ -305,7 +312,7 @@ import sys
 source = Path(sys.argv[1]).read_text()
 assert source.count("/opt/docker/rootless/oxomium-demo/scripts/rebuild-demo.sh") == 1
 assert source.count(r"docker\.io/pepun/oxomium@sha256:") == 1
-source = source.replace(r"docker\.io/pepun/oxomium@sha256:", r"10\.0\.2\.2:5000/oxomium@sha256:")
+source = source.replace(r"docker\.io/pepun/oxomium@sha256:", r"(?:10\.0\.2\.2|127\.0\.0\.1):5000/oxomium@sha256:")
 source = source.replace("/opt/docker/rootless/oxomium-demo/scripts/rebuild-demo.sh", sys.argv[2] + "/rebuild-demo.sh")
 print(source, end="")
 PY
@@ -374,12 +381,17 @@ as_demo test ! -e "$root/state/rebuild-pending"
 compose exec -T web python -c '
 import os
 assert os.statvfs("/app").f_flag & os.ST_RDONLY
+import stat
+assert stat.S_ISSOCK(os.stat("/app/run/gunicorn.sock").st_mode)
 tmp = os.statvfs("/tmp")
 assert 0 < tmp.f_blocks * tmp.f_frsize <= 64 * 1024**2
 assert not (tmp.f_flag & os.ST_RDONLY)
 '
-# The application cannot access the other daemon's registry, even though
-# the CI rootless daemon itself is allowed to pull from that registry.
+# No TCP port or IP network is available to the isolated application.
+web_id="$(compose ps -q web)"
+[[ "$(rootless_docker inspect --format '{{.HostConfig.NetworkMode}}' "$web_id")" == none ]]
+[[ -z "$(rootless_docker port "$web_id")" ]]
+# The application cannot access the other daemon's registry.
 compose exec -T web python -c '
 import socket
 try:
