@@ -50,7 +50,8 @@ class ConformityDetailTests(TestCase):
                       "Conformity: 0 %", "From successful control"):
             self.assertContains(response, value)
         self.assertContains(response, reverse("conformity:conformity_form", args=[self.conformity.pk]))
-        self.assertContains(response, self.review_url)
+        self.assertContains(response, reverse("conformity:conformity_index"))
+        self.assertNotContains(response, self.review_url)
         self.assertEqual(self.client.post(self.url, {"status": 100}).status_code, 405)
         self.conformity.refresh_from_db()
         self.assertEqual(self.conformity.status, 0)
@@ -545,3 +546,84 @@ class ConformityDetailTests(TestCase):
         self.assertEqual(positions, sorted(positions))
         empty = self.client.get(url)
         self.assertEqual(empty.context["associated_actions_tooltip"], "No associated actions")
+
+
+    def test_canonical_index_tree_and_form_links(self):
+        self.org.applicable_frameworks.add(self.framework)
+        root_url = reverse("conformity:conformity_detail", args=[self.root.pk])
+        for url in (reverse("conformity:conformity_index"),
+                    reverse("conformity:organization_index"),
+                    reverse("conformity:organization_detail", args=[self.org.pk])):
+            response = self.client.get(url)
+            self.assertContains(response, f'href="{root_url}"')
+            self.assertNotContains(response, self.review_url)
+        root = self.client.get(root_url)
+        self.assertContains(root, f'href="{self.url}" title="View conformity"')
+        edit_url = reverse("conformity:conformity_form", args=[self.conformity.pk])
+        self.assertContains(root, f'href="{edit_url}" title="Edit conformity"')
+        self.assertContains(self.client.get(edit_url), f'href="{self.url}"')
+        self.assertEqual(self.conformity.get_absolute_url(), self.url)
+        response = self.client.post(edit_url, {
+            "applicable": True, "status": 0, "comment": "Saved", "action": "save",
+        })
+        self.assertRedirects(response, self.url)
+
+    def test_export_framework_and_subtree_csv_and_xlsx(self):
+        import csv
+        import io
+        from openpyxl import load_workbook
+        branch = Requirement.objects.create(framework=self.framework, parent=self.root.requirement,
+                                            code="EXP", title="Export branch")
+        node = Conformity.objects.create(organization=self.org, requirement=branch)
+        leaf = Requirement.objects.create(framework=self.framework, parent=branch,
+                                          code="L", title="Export descendant")
+        child = Conformity.objects.create(organization=self.org, requirement=leaf)
+        Conformity.objects.create(organization=self.other_org, requirement=leaf, comment="Foreign export secret")
+        other = Framework.objects.create(name="Other export framework")
+        other_root = Requirement.objects.create(framework=other, code="OTHER", title="Unrelated export")
+        Conformity.objects.create(organization=self.org, requirement=other_root)
+        foreign = Action.objects.create(title="Foreign linked action", organization=self.other_org)
+        foreign.associated_conformity.add(child)
+        action = Action.objects.create(title="Local linked action", organization=self.org)
+        action.associated_conformity.add(child)
+        export = reverse("conformity:conformity_node_export", args=[node.pk])
+        for scope, expected in (("framework", 4), ("subtree", 2)):
+            for fmt in ("csv", "xlsx"):
+                with self.subTest(scope=scope, fmt=fmt):
+                    response = self.client.get(export, {"scope": scope, "format": fmt})
+                    self.assertEqual(response.status_code, 200)
+                    if fmt == "csv":
+                        rows = list(csv.reader(io.StringIO(response.content.decode("utf-8-sig"))))
+                    else:
+                        book = load_workbook(io.BytesIO(response.content), read_only=True)
+                        rows = list(book.active.values)
+                        book.close()
+                    self.assertEqual(len(rows), expected + 1)
+                    content = str(rows)
+                    self.assertIn("Export branch", content)
+                    self.assertIn("Export descendant", content)
+                    self.assertIn("Local linked action", content)
+                    self.assertNotIn("Foreign linked action", content)
+                    self.assertNotIn("Foreign export secret", content)
+                    self.assertNotIn("Unrelated export", content)
+                    self.assertEqual("Assessment title" in content, scope == "framework")
+        response = self.client.get(reverse("conformity:conformity_detail", args=[node.pk]))
+        for scope in ("framework", "subtree"):
+            for fmt in ("csv", "xlsx"):
+                self.assertContains(response, f'{export}?scope={scope}&amp;format={fmt}')
+        root = self.client.get(reverse("conformity:conformity_detail", args=[self.root.pk]))
+        self.assertContains(root, 'class="dropdown-item disabled" aria-disabled="true"', count=2)
+        leaf_export = reverse("conformity:conformity_node_export", args=[child.pk])
+        response = self.client.get(leaf_export, {"scope": "subtree", "format": "csv"})
+        self.assertEqual(len(list(csv.reader(io.StringIO(response.content.decode("utf-8-sig"))))), 2)
+        for query in ({"scope": "invalid"}, {"format": "invalid"}):
+            self.assertEqual(self.client.get(export, query).status_code, 404)
+        self.assertEqual(self.client.get(reverse("conformity:conformity_node_export", args=[999999])).status_code, 404)
+        self.client.logout()
+        self.assertEqual(self.client.get(export).status_code, 302)
+
+    def test_framework_export_rejects_ambiguous_root(self):
+        extra_root = Requirement.objects.create(framework=self.framework, code="SECOND", title="Invalid extra root")
+        Conformity.objects.create(organization=self.org, requirement=extra_root)
+        export = reverse("conformity:conformity_node_export", args=[self.root.pk])
+        self.assertEqual(self.client.get(export, {"scope": "framework"}).status_code, 404)
