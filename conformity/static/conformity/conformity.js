@@ -414,13 +414,19 @@ document.querySelectorAll('[data-conformity-applicability]').forEach(form => {
     };
     applicable.addEventListener('change', sync);
     form.addEventListener('submit', event => {
-        if (String(applicable.checked) === form.dataset.originalApplicable) return;
+        const messages = [];
         const affectsOthers = applicable.checked ? form.dataset.confirmActivation : form.dataset.confirmExclusion;
-        if (affectsOthers !== 'true') return;
-        const message = applicable.checked
-            ? 'Mark this requirement, its descendants and ancestors as applicable? Other branches are unchanged.'
-            : 'Mark this requirement and all its descendants as not applicable?';
-        if (!window.confirm(message)) event.preventDefault();
+        if (String(applicable.checked) !== form.dataset.originalApplicable && affectsOthers === 'true') {
+            messages.push(applicable.checked
+                ? 'Mark this requirement, its descendants and ancestors as applicable? Other branches are unchanged.'
+                : 'Mark this requirement and all its descendants as not applicable?');
+        }
+        const responsible = form.querySelector('#id_responsible');
+        if (!responsible.disabled && responsible.value !== form.dataset.originalResponsible
+                && form.dataset.hasDescendants === 'true') {
+            messages.push('Apply the responsible assignment (or removal) to all descendants? Ancestors and other branches are unchanged.');
+        }
+        if (messages.length && !window.confirm(messages.join('\n\n'))) event.preventDefault();
     });
     sync();
 });
