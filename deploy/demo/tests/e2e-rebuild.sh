@@ -108,7 +108,7 @@ sudo install -d -o "$runtime_user" -g "$runtime_user" -m 700 "$root/state" "$roo
 sudo install -d -o "$runtime_user" -g "$runtime_user" -m 755 "$root/storage/"{data,media,staticfiles,run}
 sudo install -d -m 755 "/etc/systemd/system/user-$runtime_uid.slice.d" "/etc/systemd/system/user@$runtime_uid.service.d"
 sudo install -m 644 "$source_root/deploy/demo/user-slice.conf.example" "/etc/systemd/system/user-$runtime_uid.slice.d/oxomium.conf"
-printf '[Service]\nDelegate=cpu cpuset io memory pids\n' | sudo tee "/etc/systemd/system/user@$runtime_uid.service.d/oxomium-ci.conf" >/dev/null
+printf '[Service]\nDelegate=cpu cpuset io memory pids\nEnvironment=HOME=/home/%s\nEnvironment=XDG_RUNTIME_DIR=/run/user/%s\nEnvironment=XDG_CONFIG_HOME=/home/%s/.config\nEnvironment=XDG_DATA_HOME=/home/%s/.local/share\nEnvironment=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/%s/bus\n' "$runtime_user" "$runtime_uid" "$runtime_user" "$runtime_user" "$runtime_uid" | sudo tee "/etc/systemd/system/user@$runtime_uid.service.d/oxomium-ci.conf" >/dev/null
 sudo systemctl daemon-reload
 sudo loginctl enable-linger "$runtime_user"
 sudo systemctl start "user@$runtime_uid.service"
@@ -120,7 +120,8 @@ printf '{"data-root":"%s","features":{"containerd-snapshotter":true},"insecure-r
 sudo install -o "$runtime_user" -g "$runtime_user" -m 644 "$source_root/deploy/demo/rootless-docker.service.d/override.conf" "/home/$runtime_user/.config/systemd/user/docker.service.d/override.conf"
 as_demo sed -i 's/DISABLE_HOST_LOOPBACK=true/DISABLE_HOST_LOOPBACK=false/' "/home/$runtime_user/.config/systemd/user/docker.service.d/override.conf"
 echo "Installing rootless daemon with isolated user environment"
-as_demo systemctl --user unset-environment XDG_CONFIG_HOME XDG_DATA_HOME DOCKER_CONFIG DOCKER_HOST DOCKER_CONTEXT
+as_demo systemctl --user unset-environment DOCKER_CONFIG DOCKER_HOST DOCKER_CONTEXT
+as_demo systemctl --user set-environment HOME="/home/$runtime_user" XDG_RUNTIME_DIR="/run/user/$runtime_uid" XDG_CONFIG_HOME="/home/$runtime_user/.config" XDG_DATA_HOME="/home/$runtime_user/.local/share" DBUS_SESSION_BUS_ADDRESS="unix:path=/run/user/$runtime_uid/bus"
 as_demo dockerd-rootless-setuptool.sh install --force
 as_demo systemctl --user is-active docker.service
 if as_demo docker --host unix:///var/run/docker.sock info >/dev/null 2>&1 || as_demo sudo -n true 2>/dev/null; then
