@@ -86,7 +86,7 @@ class RebuildSafetyTests(unittest.TestCase):
         self.bin.mkdir()
         self.storage = self.root / 'storage'
         self.storage.mkdir()
-        for name in ('data', 'media', 'staticfiles'):
+        for name in ('data', 'media', 'staticfiles', 'run'):
             (self.storage / name).mkdir()
         (self.storage / '.demo-storage').write_text('oxomium-demo\n')
         (self.root / '.demo-instance').write_text('oxomium-demo\n')
@@ -145,7 +145,8 @@ class RebuildSafetyTests(unittest.TestCase):
                 'tmpfs': ['/tmp:rw,noexec,nosuid,nodev,size=64m,mode=1777'],
                 'logging': {'driver': 'json-file', 'options': {'max-size': '10m', 'max-file': '3'}},
                 'cap_drop': ['ALL'], 'security_opt': ['no-new-privileges:true'],
-                'networks': {'default': None},
+                'network_mode': 'none',
+                'command': ['gunicorn', '--bind', 'unix:/app/run/gunicorn.sock', '--umask', '0', 'oxomium.wsgi:application'],
                 'environment': {
                     'OXOMIUM_DEMO_INSTANCE': 'true', 'DEBUG': 'False',
                     'DB_NAME': 'data/demo.sqlite3', 'MEDIA_ROOT': '/app/media',
@@ -154,14 +155,12 @@ class RebuildSafetyTests(unittest.TestCase):
                     'SESSION_COOKIE_HTTPONLY': 'True', 'SECURE_HSTS_SECONDS': '31536000',
                     'SECRET_KEY': 'test-only-key', 'DEMO_PASSWORD': 'test-only-password',
                 },
-                'ports': [{'host_ip': '127.0.0.1', 'published': '8001', 'target': 8000}],
                 'volumes': [
                     {'type': 'bind', 'source': str(self.storage / name),
                      'target': '/app/' + name, 'bind': {'create_host_path': False}}
-                    for name in ('data', 'media', 'staticfiles')
+                    for name in ('data', 'media', 'staticfiles', 'run')
                 ],
             }},
-            'networks': {'default': {'internal': True}},
         }
         self.config = self.root / 'config.json'
         self.config.write_text(json.dumps(config))
@@ -235,7 +234,7 @@ class RebuildSafetyTests(unittest.TestCase):
 
     def test_external_network_is_rejected(self):
         config = json.loads(self.config.read_text())
-        config['networks']['default']['internal'] = False
+        config['services']['web']['network_mode'] = 'bridge'
         self.config.write_text(json.dumps(config))
         self.assertNotEqual(self.invoke('release', IMAGE, SHA, STAMP).returncode, 0)
         self.assert_not_destructive()
