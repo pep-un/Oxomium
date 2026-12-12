@@ -401,3 +401,26 @@ if (document.querySelector('[data-association-tooltip]') && typeof bootstrap !==
         trigger: 'hover focus',
     });
 }
+
+
+// Applicability follows the tree automatically; comment propagation is independent.
+document.querySelectorAll('[data-conformity-applicability]').forEach(form => {
+    const applicable = form.querySelector('#id_applicable');
+    const sync = () => {
+        form.querySelector('#id_responsible').disabled = !applicable.checked;
+        form.querySelector('#id_status').disabled = !applicable.checked || form.dataset.isLeaf !== 'true';
+        form.querySelector('#id_comment').required = !applicable.checked;
+        applicable.setAttribute('aria-checked', String(applicable.checked));
+    };
+    applicable.addEventListener('change', sync);
+    form.addEventListener('submit', event => {
+        if (String(applicable.checked) === form.dataset.originalApplicable) return;
+        const affectsOthers = applicable.checked ? form.dataset.confirmActivation : form.dataset.confirmExclusion;
+        if (affectsOthers !== 'true') return;
+        const message = applicable.checked
+            ? 'Mark this requirement, its descendants and ancestors as applicable? Other branches are unchanged.'
+            : 'Mark this requirement and all its descendants as not applicable?';
+        if (!window.confirm(message)) event.preventDefault();
+    });
+    sync();
+});
