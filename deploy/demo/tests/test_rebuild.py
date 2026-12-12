@@ -124,6 +124,7 @@ class RebuildSafetyTests(unittest.TestCase):
         content = content.replace('flock -w 120', 'flock -w 1')
         # Host boundary checks are exercised on the real dual-daemon runner.
         content = content.replace("check_host_bounds || fail 'Host resource boundary verification failed'", 'true', 1)
+        content = content.replace('\ncheck_host_bounds\n', '\ntrue\n')
         self.script.write_text(content)
         for name, source in [('docker', DOCKER), ('curl', CURL)]:
             path = self.bin / name
