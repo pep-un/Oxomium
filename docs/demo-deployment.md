@@ -1,99 +1,140 @@
-# Demo environment deployment — Debian 13 shared host (ADR-09)
+# Demo environment deployment — Debian 13 shared host (revised ADR-09)
 
-Refs #158 and ADR-01–09. The demo is disposable: each successfully published release and each nightly rebuild restores the release's bundled reference and fictional data. This guide describes authorized provisioning, not permission to deploy. Retain the existing host Nginx and Docker services.
+Refs #158 and #184. The demo is disposable: each successfully published release and each nightly reconstruction restores reference frameworks, fictional fixtures and the non-admin demo account. Do not enter real or sensitive data. This guide describes authorized provisioning, not permission to deploy.
 
-## Architecture and prerequisites
+## Architecture and trust boundary
 
-The release job scans and publishes the image, captures its registry digest, then invokes the reusable demo CD workflow. A dedicated SSH identity can request only `trigger IMAGE_REF RELEASE_SHA PUBLISHED_AT`. The trigger executes the shared reconstruction locally as the non-root Linux account `oxomium-demo`, synchronously returning its exit code. The same account runs a dedicated rootless daemon and user systemd timer. No routine sudo grant, main Docker socket access, SSH forwarding, interactive session or file transfer is permitted.
+The release job scans/publishes the exact image and passes its registry digest to the reusable CD workflow. SSH account `oxomium-demo` can only submit `trigger IMAGE_REF RELEASE_SHA PUBLISHED_AT` through a root-owned forced command. The command connects to `/run/oxomium-demo/deploy.sock`, a root-controlled systemd Unix socket. The activated service authenticates the peer UID, independently validates the fixed request grammar, executes the common reconstruction as `docker-rootless` and returns the actual exit status. It never evaluates request text as shell code. Logs go to the journal. Both release and nightly executions share the same lock.
 
-Rootless is not a virtual machine: the kernel, host network and resources remain shared. Before exposing this instance, review other workloads and the residual shared-host risk. Do not proceed if isolation cannot be verified; do not fall back to rootful Docker.
+The existing shared rootless Docker daemon is the only permitted engine. The SSH identity has no Docker socket, sudo, deployment configuration or writable home access. The runtime identity, by contrast, necessarily has authority over all workloads on its shared daemon. Rootless is not a VM; other workloads and the kernel are shared. Do not deploy until the residual shared-daemon risk, network isolation and disk budget have been reviewed.
 
-Inspect without making changes:
+### Target host contract
 
-    cat /etc/os-release
-    docker --version
-    docker compose version
-    stat -fc %T /sys/fs/cgroup
-    command -v newuidmap newgidmap dockerd-rootless-setuptool.sh slirp4netns
-    sudo ss -lntp
-    sudo docker info --format '{{.DockerRootDir}}'
-    df -h
-    lsblk
+| Resource | Value |
+| --- | --- |
+| Host | Debian 13 dysprosium |
+| SSH account | oxomium-demo (UID/GID 1003) |
+| Runtime | docker-rootless (UID/GID 1002), linger enabled |
+| Docker socket | /run/user/1002/docker.sock |
+| Docker data root | /var/lib/docker-rootless (existing containerd overlayfs) |
+| Config root | /opt/docker/rootless/oxomium-demo |
+| State | /var/opt/oxomium-demo/state |
+| Bounded storage | /var/opt/oxomium-demo/storage, ext4 loop filesystem, 4 GiB |
+| Public endpoint | https://demo.oxomium.org |
+| Backend | 127.0.0.1:8001 |
+| Schedule / application timezone | 03:00 UTC / UTC |
+| Locale | en-us |
+| Container resource limits | 2 CPUs, 1 GiB RAM, 128 tasks, 64 MiB /tmp, read-only rootfs |
+| Container logs | json-file, 10m × 3 per container |
+| Shared Docker image store | No per-project hard quota; minimum 2 GiB free before pull and before deletion |
+
+The deployment must not modify the rootful daemon, existing rootless daemon configuration, unrelated containers, images, networks, or volumes. Do not install a second production daemon or apply a whole-user-slice resource cap to the shared runtime. The example daemon configuration documents the existing data-root only, not a file to overwrite.
+
+## Administrator provisioning
+
+Verify Debian packages, Docker/Compose versions, rootless prerequisites, systemd linger, cgroup v2 with CPU/memory/PIDs delegation, socket/data root, free space and port availability. The daemon must be rootless with verified owner and canonical socket; never fall back to another context. Inspect:
+
+    runuser -u docker-rootless -- docker --host unix:///run/user/1002/docker.sock info
+    findmnt -T /var/lib/docker-rootless
+    ss -lntp
     timedatectl
 
-Use the installed distribution's compatible rootless extras (Docker CE: docker-ce-rootless-extras, uidmap, slirp4netns, dbus-user-session; confirm package availability before installing). Avoid replacing/upgrading existing Docker packages or disabling the main Docker daemon without a separate approved maintenance plan. Docker Compose v2 must support JSON config and wait. Require systemd, cgroup v2 with CPU/memory/pids delegation, non-overlapping subordinate UID and GID allocations of at least 65536, local storage supported by rootless overlay2, Bash, Python 3, util-linux flock/findmnt and curl.
+Ensure the SSH-only account is unprivileged with a valid local shell for the forced command, root-owned home (0750, group oxomium-demo), no sudo or docker group, no unrelated keys. Verify neither Docker socket nor configuration/state is accessible to this account. The already installed runtime account and its subordinate UID/GID mappings are retained.
 
-## Provisioning (authorized administrator only)
+### Bounded storage
 
-1. Create a dedicated Linux account `oxomium-demo` with a valid local shell for OpenSSH forced commands, a dedicated group and home directory. Disable password authentication; no docker group, sudo grants, admin SSH keys or production credentials. Review account lock/account expiration rules to ensure public-key forced-command access is possible. Assign unique subordinate UID/GID ranges and inspect `/etc/subuid` and `/etc/subgid`.
-2. Provision an exclusive local filesystem mounted at `/opt/oxomium-demo` with a capacity of at most 20 GiB (proposed initial operating budget; confirm actual space and persistent mount). The script requires the mountpoint and a device distinct from the host root filesystem, and all demo data/state/static directories must be on that device. Never mount or reuse the main Docker filesystem. Size and reserve the underlying disk so it cannot starve the other workloads. Prefer a dedicated logical volume; no automatic disk repartitioning is included.
-3. Make the installation directory root-owned mode 0755, with root-owned operational files not writable by the runtime user. Under it create state/ and docker-data/ owned by oxomium-demo with mode 0700, and docker-data/engine/ owned by that identity. The private parent protects the daemon's engine data even if Docker adjusts the inner directory mode. Use the provided rootless-daemon.json.example as the user's ~/.config/docker/daemon.json, with the exact data root and classic image store to keep layers inside that budget. Account home, Docker config and journald must also have bounded usage; configure and verify host log retention, home quota and free-space alerts without changing unrelated services automatically.
-4. Install user-slice.conf.example in /etc/systemd/system/user-UID.slice.d/oxomium-demo.conf, substituting the dedicated account's numeric UID. The initial limits are CPUQuota=300%, MemoryMax=3G, TasksMax=512. Configure delegation for that user's user@UID.service only (Delegate=cpu cpuset io memory pids), and validate the existing distribution configuration. Run systemctl daemon-reload, enable linger for the dedicated user and start its user manager. Ensure PAM/systemd places SSH sessions in the dedicated user slice. Do not change global delegation or security policies merely to make demo work.
-5. Under the dedicated user's systemd manager, install the rootless daemon with the distribution-provided dockerd-rootless-setuptool.sh install --force; --force is necessary when retaining the existing rootful daemon. Install the rootless-docker.service.d/override.conf as a user service drop-in before starting/restarting the dedicated daemon, retaining host-loopback blocking. The administrator should control the approved provisioning configuration. Use the dedicated user's runtime environment (XDG_RUNTIME_DIR=/run/user/UID, DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/UID/bus). Do not use the setup tool as root and do not disable the system docker.service or docker.socket.
-6. Verify the dedicated socket at /run/user/UID/docker.sock, owner UID and canonical path. Query only that endpoint with docker --host unix:///run/user/UID/docker.sock info. Confirm SecurityOptions contains name=rootless, DockerRootDir is /opt/oxomium-demo/docker-data/engine, CgroupDriver=systemd and CgroupVersion=2, with memory, CPU quota and PID support. Confirm the main daemon and unrelated containers remain unchanged. The rebuild checks these conditions before deleting anything. Never create a symlink to the main socket or use a caller-provided Docker context.
+On Dysprosium the 4 GiB ext4 filesystem is already provisioned and mounted by systemd; do not recreate or format it. For a new, empty installation only, an administrator can allocate a 4 GiB file, create ext4 and mount it with loop,nosuid,nodev,noexec. Reserve the actual space before deployment. An unmounted storage directory must be root-owned mode 000. Example fstab entry:
 
-Official references: https://docs.docker.com/engine/security/rootless/ , https://docs.docker.com/engine/security/rootless/tips/ , https://docs.docker.com/engine/security/rootless/uid-gid-mapping/ .
+    /var/opt/oxomium-demo/storage.img /var/opt/oxomium-demo/storage ext4 loop,nosuid,nodev,noexec,nofail 0 0
 
-## Install Oxomium operations files
+Mount via the system manager, not in an isolated SSH mount namespace:
 
-Install the versioned files from deploy/demo, from the approved revision. Do not start a rebuild until authorized.
+    systemctl daemon-reload
+    systemctl start "$(systemd-escape --path --suffix=mount /var/opt/oxomium-demo/storage)"
 
-| Path under /opt/oxomium-demo | Owner / mode |
+The root-owned mount root is 0755, and has a root-owned 0644 .demo-storage file containing exactly oxomium-demo. Create data/, media/ and staticfiles/ **inside the mounted filesystem**, owned by the actual mapped application UID/GID. On the observed image the internal UID/GID are 100:101 and host mapping is 296707:296708. Verify again for the candidate release; do not chown unrelated data. Use 0750 for data/media and 0755 for staticfiles. Confirm Nginx traversal/read and application write access. State/ and storage.img are outside disposable storage; image layers, rootless daemon metadata and host logs are outside the 4 GiB cap.
+
+The user manager must attempt to mount before starting the shared daemon; install the following root-owned drop-in at /etc/systemd/system/user@1002.service.d/oxomium-storage.conf, using the escaped unit name generated by systemd-escape:
+
+    [Unit]
+    Wants=var-opt-oxomium\x2ddemo-storage.mount
+    After=var-opt-oxomium\x2ddemo-storage.mount
+
+Wants rather than Requires keeps unrelated rootless workloads independent of a failed demo mount. Check both PID 1 and the dockerd mount namespace using findmnt -N PID -T /var/opt/oxomium-demo/storage. If a mount is missing in the daemon namespace, stop and arrange authorized maintenance; do not weaken permissions or modify propagation globally. A controlled daemon restart may be needed after the mount becomes visible to systemd. Test ordering on a later authorized reboot. Both demo services independently require the mount; the rebuild also checks identity, separate device, capacity, absence of nested mounts and visibility in the actual container. Never execute it with the underlying unmounted directory.
+
+### Install protected deployment files
+
+Install only the reviewed revision; do not overwrite unrelated applications. The root-owned /opt/docker/rootless directory may be group-writable by docker-rootless if sticky (1770); protect all ancestors against unauthorized renames. The root-owned demo directory is root:docker-rootless 0750.
+
+| Path | Owner / mode |
 | --- | --- |
-| compose.yaml, .demo-instance, health-url | root:root 0644 |
-| rebuild-demo.sh | root:root 0755 |
-| .env | root:oxomium-demo 0640 |
-| state/ | oxomium-demo:oxomium-demo 0700 |
-| docker-data/ | oxomium-demo:oxomium-demo 0700 |
-| staticfiles/ | actual mapped app UID/GID, readable/traversable by Nginx |
+| /opt/docker/rootless/oxomium-demo/compose.yaml, .demo-instance, health-url | root:docker-rootless 0640 |
+| /opt/docker/rootless/oxomium-demo/.env | root:docker-rootless 0640 |
+| /opt/docker/rootless/oxomium-demo/scripts/ | root:docker-rootless 0750 |
+| /opt/docker/rootless/oxomium-demo/scripts/rebuild-demo.sh | root:docker-rootless 0750 |
+| /var/opt/oxomium-demo/state/ | docker-rootless:docker-rootless 0700 |
+| /var/opt/oxomium-demo/storage/.demo-storage | root:root 0644 |
+| /usr/local/libexec/oxomium-demo-ssh | root:root 0755 |
+| /usr/local/libexec/oxomium-demo/trigger_socket.py | root:root 0644 |
 
-Set .demo-instance to exactly oxomium-demo, and health-url to the exact public HTTPS endpoint (e.g. https://demo.example.org/demo-health/). Use env.example with a unique secret, configured demo password, real ALLOWED_HOSTS, DEBUG=False and secure-cookie/TLS settings. The example digest is a placeholder for Compose validation. Do not log or copy credentials into the repository. State files are created by the script inside state/ with mode 0600; never fabricate a successful deployment record.
+Set .demo-instance and .demo-storage to exactly oxomium-demo. Set health-url to https://demo.oxomium.org/demo-health/. The deployment script creates state files with mode 0600; never fabricate a successful deployment record.
 
-Static files are intentionally outside disposable volumes and regenerated. Obtain the actual application UID/GID from the verified release image, and set the static directory ownership through the rootless user namespace (for example a separately authorized one-shot container running as namespace root, mounting only the dedicated static directory and using chown to the actual in-image app IDs). Do not chown to the unmapped numeric container UID or use recursive permissions across other paths. Verify Nginx can read files, cannot follow symlinks, and cannot access .env or state. The proxy uses a dedicated static alias with disable_symlinks on.
+Use env.example with a unique secret, configured public demo account, correct ALLOWED_HOSTS, DEBUG=False and secure-cookie/TLS settings. The public demo account must be non-admin and shared-account password management must be disabled. Never log the secret key or SSH key. The image reference in .env is only a placeholder/initial configuration; the script exports the exact successful release digest and nightly reuses recorded state.
 
-Compose uses only a dedicated internal network, loopback TCP port 8001 and two named volumes within the rootless daemon. Confirm port availability first; change every guarded reference consistently if a different port is required. The application does not need general egress. Verify the internal network can serve HTTPS through the host proxy while denying access to unrelated host/internal services. If the chosen rootless engine cannot publish this internal network safely, stop and review the architecture rather than opening general egress. Host firewall/egress policy for the dedicated daemon/account must be independently assessed: permit necessary registry/DNS/HTTPS and deny unrelated internal services. Never expose the Docker API over TCP.
+## SSH, systemd and GitHub Environment
 
-## Restricted SSH and GitHub Environment
+Install demo-ssh-gate.sh at /usr/local/libexec/oxomium-demo-ssh and trigger_socket.py as listed above. Install oxomium-demo-deploy.socket, oxomium-demo-deploy@.service, oxomium-demo-reset.service and oxomium-demo-reset.timer in /etc/systemd/system, root:root 0644. These are **system** units with User=docker-rootless, not user units or root execution of the rebuild. Review the UID-specific paths for any other host. The units restrict filesystem writes to state; the separate existing Docker daemon mounts the bounded application storage. Validate:
 
-Install demo-ssh-gate.sh as /usr/local/libexec/oxomium-demo-ssh, root:root 0755, with root-controlled parent directories. The account runs it unprivileged; it validates exactly the trigger grammar and invokes the common script without sudo. The old privileged dispatcher and sudoers example are no longer used. Audit any previously installed grants and remove obsolete demo-only grants through a separately authorized administrative change.
+    systemd-analyze verify /etc/systemd/system/oxomium-demo-{deploy.socket,deploy@.service,reset.service,reset.timer}
+    systemctl daemon-reload
 
-Install the actual CI public key in /etc/ssh/authorized_keys/oxomium-demo, root-controlled, using authorized_keys.example and sshd_config.example. Ensure the global PermitUserEnvironment setting is no. Validate sshd -t and effective Match User settings with sshd -T -C user=oxomium-demo,host=localhost,addr=127.0.0.1 before a separately authorized reload. Test rejected shell, forwarding, file transfer, malformed requests and access to the main socket/sudo. A forced command restricts SSH, not all actions of a compromised local account.
+Install the actual CI public key in /etc/ssh/authorized_keys/oxomium-demo using authorized_keys.example and sshd_config.example. Parent directories and key file must be root-controlled (file readable by sshd for the account). Set global PermitUserEnvironment no. Verify sshd -t and sshd -T -C user=oxomium-demo,host=localhost,addr=127.0.0.1 before an authorized reload. Disable forwarding, PTY, password/keyboard-interactive authentication and user rc. Audit and remove obsolete demo-only sudo grants if any exist. Test a malformed trigger, shell, SCP/SFTP, forwarding and direct socket/config access rejection. A forced command does not protect against a separately compromised local runtime account.
 
-Create the GitHub Environment demo and protect trusted release tags (creation/update/deletion limited to maintainers). Configure deployment approval according to maintainer policy, especially for the first deployment.
+Enable the deployment socket only when explicitly authorizing installation and real deployment:
+
+    systemctl enable --now oxomium-demo-deploy.socket
+
+The socket admits a bounded number of concurrent connections; the rebuild lock serializes release, nightly and manual operations. A malformed request cannot choose the command, file paths or Docker context. A compromised deployment key can still cause repeated legitimate resets; revoke it promptly and monitor request rates.
+
+Create GitHub Environment demo and protect trusted release tags and approvals, especially for the initial deployment.
 
 | Name | Type | Meaning |
 | --- | --- | --- |
 | DEMO_SSH_PRIVATE_KEY | Secret | Dedicated deployment key |
-| DEMO_SSH_KNOWN_HOSTS | Secret | Independently verified SSH host key (include port when nonstandard) |
-| DEMO_HOST | Variable | Server hostname or IPv4 |
+| DEMO_SSH_KNOWN_HOSTS | Secret | Independently verified SSH host key |
+| DEMO_HOST | Variable | dysprosium.diacquenod.fr or approved reachable address |
 | DEMO_SSH_USER | Variable | oxomium-demo |
 | DEMO_SSH_PORT | Variable | Default 22 |
-| DEMO_DEPLOY_PATH | Variable | /opt/oxomium-demo (fixed, optional) |
-| DEMO_HEALTHCHECK_URL | Variable | Same HTTPS /demo-health/ URL as host health-url |
+| DEMO_DEPLOY_PATH | Variable | /opt/docker/rootless/oxomium-demo (fixed, optional; update old value) |
+| DEMO_HEALTHCHECK_URL | Variable | https://demo.oxomium.org/demo-health/ |
 
-CD calls trigger IMAGE_REF RELEASE_SHA PUBLISHED_AT and waits for completion. The release tag validation and exact digest publication handoff are unchanged. No server GitHub write access. Protect registry publication credentials separately.
+CD calls the restricted trigger only after release image publication succeeds and verifies HTTPS independently. No server GitHub write access.
 
-## Host proxy, systemd and supervision
+## Host proxy and reconstruction
 
-Retain existing Nginx; integrate nginx.conf.example in the dedicated HTTPS virtual host. Configure documented rate/connection zones, HSTS, verified certificate and renewal, proxy X-Forwarded-Proto overwrite, and the static alias. Test nginx -t before an authorized reload. Verify real TLS, Django check --deploy, loopback exposure and access isolation. Do not change other virtual hosts.
+Retain existing Nginx TLS configuration. Use nginx.conf.example with the new storage/staticfiles alias, disable_symlinks, fixed forwarded protocol, rate and connection limits, HSTS and loopback backend. Verify certificate renewal, nginx -t **with the intended virtual host included**, then authorize reload only when ready for the first reconstruction. A pre-existing demo must be retired only after confirming the old service and new project cannot conflict. Nginx may return 502 during initial deployment; the script's HTTPS check requires the intended proxy enabled. Verify actual TLS, effective loopback exposure, static file reads, and no access from the internal network to unrelated services. Do not open general egress to fix a failed internal network.
 
-Install the root-controlled oxomium-demo-reset.service and .timer into /etc/systemd/user (available only when enabled for the dedicated user). The service depends on that user's docker.service, not the system daemon. Enable lingering and verify the user timer at 03:00 server local time; Persistent=true catches up missed runs. Enable the timer only after a successful authorized initial deployment. The runtime rebuild checks the dedicated user slice and effective container CPU, memory and PID limits. Verify the cgroup of SSH and timer processes, quota/free space and image/log growth in the actual deployment.
+The rebuild verifies trusted files, state, storage identity and bounds, daemon socket/security options/data-root, exact digest, safe rendered Compose configuration and absence of unrelated consumers of demo bind mounts/network. It locks state and preflights the candidate with no real secrets or mounts, then probes actual bind mount device and write access. It stops the demo project, verifies no project containers remain, and clears only contents of the three fixed bind mounts using the unprivileged application identity. Symlinks are unlinked; unexpected nested devices fail. No Docker volume deletion, global prune or arbitrary host rm. The runtime is trusted; the check does not defend against an administrator or another Docker-authorized process racing the reset.
 
-Monitor HTTPS availability, expected digest, user slice resource pressure, disk usage, certificate expiry, last successful reset and pending failures. Verify journald and Nginx log retention. The demo account is shared; visitors can see each other's changes/uploads. Do not enter real or sensitive data.
+Migrations, existing loadframeworks, demo-data.yaml, account initialization, static regeneration and authenticated smoke test precede startup. Then verify actual running image, cgroup limits and HTTPS 200 with expected digest (no redirect downgrade or insecure certificate bypass).
 
-## Rebuild and recovery
+Enable the system timer only after a successful initial deployment:
 
-The shared script validates account, root-controlled configuration, storage paths, dedicated bounded mount and user cgroup, rootless daemon socket/security options/data root, exact image digest, Compose configuration, internal network, volumes and attached containers. It locks state before stopping or deleting anything. Preflight runs without live mounts, network or real credentials. Only the dedicated data and media volumes are removed. Migrations, existing loadframeworks, demo-data.yaml, account initialization, static regeneration and authenticated smoke test precede startup. After startup, actual container image and cgroup limits and HTTPS 200 with the expected digest are verified. No TLS downgrade or insecure certificate bypass.
+    systemctl enable --now oxomium-demo-reset.timer
+    systemctl list-timers oxomium-demo-reset.timer
+    journalctl -u oxomium-demo-reset.service
 
-Manual recovery is only for an authorized operator, executed as the dedicated account inside its user slice (e.g. using its user systemd manager). Commands destroy demo data:
+OnCalendar=03:00 UTC and Persistent=true catches up missed runs. Monitor HTTPS, last successful reset, pending marker, disk and inode usage, container logs, Nginx/journal retention, certificates and shared daemon pressure. Free-space checks do not reserve or cap shared image layers; no global image cleanup is allowed.
 
-    /opt/oxomium-demo/rebuild-demo.sh nightly
-    /opt/oxomium-demo/rebuild-demo.sh recover IMAGE_REF RELEASE_SHA PUBLISHED_AT
+Manual recovery is authorized maintenance only; it destroys demo data. For nightly, start the system service. To recover a known compatible digest explicitly, use the same protected script with the runtime identity and fixed runtime environment:
 
-Nightly uses state/deployed-release. A failed destructive rebuild leaves state/rebuild-pending and blocks unattended nightly rollback. Recover explicitly using a verified compatible image and its original release identity. No automatic rollback or global Docker cleanup. If installation fails, disable only the new demo user timer/daemon and restore only the demo-specific Nginx configuration. Do not run broad prune or delete another daemon's data. An old bind-mounted demo migration is a separately authorized operation; never import production data.
+    systemctl start oxomium-demo-reset.service
+    runuser -u docker-rootless -- env HOME=/home/docker-rootless XDG_RUNTIME_DIR=/run/user/1002 /opt/docker/rootless/oxomium-demo/scripts/rebuild-demo.sh recover IMAGE_REF RELEASE_SHA PUBLISHED_AT
+
+Nightly uses state/deployed-release. A failed destructive rebuild leaves state/rebuild-pending, blocking unattended nightly rollback. Preserve last successful identity and review the logs before explicit retry. No automatic rollback or global cleanup. Stop only demo socket/timer/services and disable its own virtual host if needed; do not stop the shared daemon for recovery. Never import production data.
 
 ## CI evidence and acceptance
 
-The Docker job builds a candidate image, uses a disposable GitHub-hosted runner with a dedicated rootless daemon and a separate main daemon, local synthetic registry/TLS and bounded test filesystem. The test adapts only installation/project/registry constants in a temporary copy. It exercises real restricted SSH using synthetic loopback keys and a disposable sshd instance, an accelerated user systemd timer using the actual service, initial/nightly/second-digest rebuilds, actual migrations, fixtures, account login, data/media/session reset, static files and cgroup limits. Matching-name volumes and a running container on the main daemon must remain unchanged, and foreign volume consumers, wrong/missing daemon and blocked network access must be checked. The SSH test adapts the registry/root and test CA only. It rejects arbitrary commands and forwarding. Mocked tests cover additional failures and SSH grammar/exit status. The actual production 03:00 execution remains to be verified. The CI daemon permits host loopback only for its synthetic registry; the production configuration blocks it. CI runner setup is not a production security policy.
+PR CI retains the existing required checks. Host tests use disposable fake Docker/curl and real foreign bind-consumer tests; the end-to-end harness provisions a second daemon only on an ephemeral GitHub-hosted runner to model the shared runtime and rootful witness. It uses separate SSH and runtime accounts, local synthetic registry/TLS, actual system socket activation, bounded loop storage, initial/nightly/second-digest rebuilds, actual migrations, fixture/account login, media/session reset, effective limits and wrong-daemon/foreign-consumer refusal. CI adaptations substitute test paths, UID, project and registry only; the production guards are not bypassed by the integration harness. The CI-specific daemon configuration permits host loopback for the synthetic registry; do not install it on Dysprosium.
 
-All 26 criteria and MT-01–05 in #158 require evidence. Rootless CI does not establish real host package compatibility, live SSH restrictions, timer behavior, host network policy, effective disk isolation or actual release deployment. Review these on the authorized Debian 13 target, including bounded filesystem capacity and shared-host risk, before acceptance. No merge, installation, deployment or destructive server operation is authorized by this document.
+All #158 acceptance criteria remain unchecked until evidence is reviewed. CI does not prove live host isolation, certificate renewal, SSH configuration, actual release deployment, hard per-project image-layer quota or reboot mount ordering. Explicit maintainer acceptance and independent security/QA review remain required. No merge or deployment is implied.
