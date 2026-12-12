@@ -490,3 +490,23 @@ class ConformityDetailTests(TestCase):
         ), tree)
         self.assertIn('class="btn btn-outline-secondary" disabled title="No controls"', tree)
         self.assertNotIn('class="btn btn-outline-primary"', tree)
+
+    def test_visibility_presets_stay_consistent_across_branches(self):
+        parent = self.root.requirement
+        deep_nodes = []
+        for depth in range(1, 4):
+            parent = Requirement.objects.create(framework=self.framework, parent=parent,
+                                               code=f"V{depth}", title=f"Visibility {depth}")
+            deep_nodes.append(Conformity.objects.create(organization=self.org, requirement=parent))
+        for obj, depth in ((self.root, 3), (deep_nodes[0], 2), (deep_nodes[1], 1)):
+            with self.subTest(depth=depth):
+                response = self.client.get(reverse("conformity:conformity_detail", args=[obj.pk]))
+                self.assertEqual(list(response.context["visibility_levels"]), [1, 2, 3])
+                self.assertEqual(response.context["max_tree_depth"], depth)
+                self.assertContains(response, 'class="btn btn-sm btn-primary" data-tree-level="1" aria-pressed="true"')
+                for level in (2, 3):
+                    attributes = f'data-tree-level="{level}" aria-pressed="false"'
+                    self.assertContains(response, attributes + (' disabled' if level > depth else '') + '>')
+                self.assertContains(response, 'data-tree-level="all"' + (' disabled' if depth == 1 else '') + '>')
+                self.assertContains(response, 'data-tree-level="collapse" disabled>')
+        self.assertNotContains(self.client.get(self.url), 'aria-label="Tree visibility"')
