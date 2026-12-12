@@ -4,6 +4,23 @@ updates:
     directory: "/"
     schedule:
       interval: "daily"
+    groups:
+      python-dependencies:
+        patterns:
+          - "*"
+        exclude-patterns:
+          - "django"
+    ignore:
+      - dependency-name: "django"
+        versions: ["6.0.*", "6.1.*"]
+      - dependency-name: "*"
+        exclude-patterns:
+          - "django"
+        update-types: ["version-update:semver-major"]
+  - package-ecosystem: "docker"
+    directory: "/"
+    schedule:
+      interval: "daily"
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
