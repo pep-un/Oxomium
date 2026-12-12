@@ -6,8 +6,8 @@ from auditlog.registry import auditlog
 from constance import config
 from django.contrib.contenttypes.models import ContentType
 from django.core import signing
-from django.core.exceptions import ValidationError
-from django.db.models import Case, CharField, F, Max, Min, Q, Value, When
+from django.core.exceptions import FieldDoesNotExist, ValidationError
+from django.db.models import BooleanField, Case, CharField, F, Max, Min, Q, Value, When
 from django.db.models.functions import Cast, Coalesce, Concat
 from django.urls import reverse
 from django.utils.dateparse import parse_datetime
@@ -92,12 +92,12 @@ def parse_filters(params, choices):
     """Missing selection = all; explicit empty selection = no events."""
     types = None
     authors = None
-    if 'types_present' in params:
+    if 'types_present' in params or 'action' in params:
         raw = params.getlist('action')
         if any(value not in {'0', '1', '2'} for value in raw):
             raise ValidationError('Invalid event type.')
         types = sorted({int(value) for value in raw})
-    if 'authors_present' in params:
+    if 'authors_present' in params or 'actor' in params:
         raw = params.getlist('actor')
         valid = {value for value, _ in choices}
         if any(value not in valid for value in raw):
@@ -111,19 +111,35 @@ def batch_size():
     return value if isinstance(value, int) and not isinstance(value, bool) and value > 0 else 10
 
 
+def display_value(field, value):
+    """Use model choices where available; retain stored historical identities."""
+    if value is None or field is None:
+        return value
+    if isinstance(field, BooleanField) and str(value) in ('True', 'False'):
+        return 'Yes' if str(value) == 'True' else 'No'
+    return {str(key): str(label) for key, label in field.flatchoices}.get(str(value), value)
+
+
 def render_changes(entry):
     """Preserve historical field names and values, including M2M deltas."""
     result = []
+    model = entry.content_type.model_class()
     for field, values in entry.changes_dict.items():
         # Never render secrets from historical records, even if they were logged.
         lowered = field.lower()
         if any(part in lowered for part in ('password', 'secret', 'token', 'api_key', 'private_key')):
             continue
+        try:
+            model_field = model._meta.get_field(field) if model else None
+        except FieldDoesNotExist:
+            model_field = None
+        label = str(model_field.verbose_name).capitalize() if model_field and hasattr(model_field, 'verbose_name') else field
         if isinstance(values, dict) and values.get('type') == 'm2m':
-            result.append({'field': field, 'operation': values.get('operation'),
+            result.append({'field': label, 'operation': values.get('operation'),
                            'objects': values.get('objects') or []})
         elif isinstance(values, (tuple, list)) and len(values) == 2:
-            result.append({'field': field, 'before': values[0], 'after': values[1]})
+            result.append({'field': label, 'before': display_value(model_field, values[0]),
+                           'after': display_value(model_field, values[1])})
     return result
 
 
@@ -132,6 +148,8 @@ def page_events(queryset, types, authors, cursor, identity):
     scope = [identity, types, authors]
     if cursor:
         try:
+            if len(cursor) > 16384:
+                raise ValueError('Cursor too long.')
             state = signing.loads(cursor, salt=CURSOR_SALT)
             if state['scope'] != scope:
                 raise ValueError('Cursor belongs to another filter or object.')
