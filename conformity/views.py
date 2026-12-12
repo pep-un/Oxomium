@@ -443,6 +443,16 @@ class ConformityDetailIndexView(LoginRequiredMixin, ListView):
         return root
 
 
+def terminal_requirement_count(requirement):
+    """Count terminal requirements consistently in detail and assessment views."""
+    if requirement.is_leaf_node():
+        return 1
+    return requirement.get_descendants().filter(
+        framework_id=requirement.framework_id,
+        rght=F('lft') + 1,
+    ).count()
+
+
 class ConformityDetailView(LoginRequiredMixin, DetailView):
     """Consult a single assessment without changing the existing evaluation workflow."""
     model = Conformity
@@ -491,10 +501,7 @@ class ConformityDetailView(LoginRequiredMixin, DetailView):
             tree_levels=tree_levels,
             association_scope=scope,
             is_leaf=is_leaf,
-            requirement_count=1 if is_leaf else conformity.requirement.get_descendants().filter(
-                framework_id=conformity.requirement.framework_id,
-                rght=F('lft') + 1,
-            ).count(),
+            requirement_count=terminal_requirement_count(conformity.requirement),
             conformity_content_type_id=content_type.pk,
         )
         params = urlencode({'conformity_context': conformity.pk, 'association_scope': scope})
@@ -552,6 +559,16 @@ class ConformityDetailView(LoginRequiredMixin, DetailView):
 class ConformityUpdateView(LoginRequiredMixin, UpdateView):
     model = Conformity
     form_class = ConformityForm
+
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        requirement = self.object.requirement
+        context['hierarchy'] = [
+            {'requirement': ancestor}
+            for ancestor in requirement.get_ancestors().filter(framework_id=requirement.framework_id)
+        ]
+        context['requirement_count'] = terminal_requirement_count(requirement)
+        return context
 
     def form_valid(self, form):
         # starting point of the set_status and status tree update logic
