@@ -5,6 +5,7 @@ from auditlog.context import set_actor
 from auditlog.models import LogEntry, LogEntryManager
 from django.contrib.auth import get_user_model
 from django.test import TestCase
+from django.core.exceptions import ValidationError
 
 from conformity.middleware import SanityCheckMiddleware
 from conformity.models import Conformity, Control, ControlPoint, Framework, Indicator, IndicatorPoint, Organization, Requirement
@@ -26,12 +27,14 @@ class AutomaticAuditTests(TestCase):
     def test_propagation_records_real_values_and_user(self):
         with set_actor(self.user):
             propagate_applicable_and_comment(self.parent, False, 'Excluded')
-        entry = LogEntry.objects.get_for_object(self.child).get()
-        self.assertEqual(entry.actor, self.user)
-        self.assertEqual(entry.changes, {'applicable': ['True', 'False'], 'comment': ['', 'Excluded']})
+        entries = list(LogEntry.objects.get_for_object(self.child))
+        self.assertEqual(len(entries), 2)
+        self.assertTrue(all(entry.actor == self.user for entry in entries))
+        self.assertCountEqual([entry.changes for entry in entries],
+                              [{'applicable': ['True', 'False']}, {'comment': ['', 'Excluded']}])
         with set_actor(self.user):
             propagate_applicable_and_comment(self.parent, False, 'Excluded')
-        self.assertEqual(LogEntry.objects.get_for_object(self.child).count(), 1)
+        self.assertEqual(LogEntry.objects.get_for_object(self.child).count(), 2)
         self.parent.responsible = self.user
         with set_actor(self.user):
             self.parent.update_responsible()
@@ -39,13 +42,14 @@ class AutomaticAuditTests(TestCase):
         self.assertEqual(entry.actor, self.user)
         self.assertEqual(entry.changes, {'responsible': ['None', str(self.user.pk)]})
 
-    def test_reenabling_child_audits_ancestor(self):
+    def test_reenabling_child_cannot_reactivate_ancestor(self):
         Conformity.objects.filter(pk=self.parent.pk).update(applicable=False)
-        with set_actor(self.user):
+        LogEntry.objects.all().delete()
+        with set_actor(self.user), self.assertRaises(ValidationError):
             propagate_applicable_and_comment(self.child, True)
-        entry = LogEntry.objects.get_for_object(self.parent).get()
-        self.assertEqual(entry.actor, self.user)
-        self.assertEqual(entry.changes, {'applicable': ['False', 'True']})
+        self.parent.refresh_from_db()
+        self.assertFalse(self.parent.applicable)
+        self.assertFalse(LogEntry.objects.exists())
 
     def test_parent_recomputation_keeps_actor(self):
         self.child.status = 80
