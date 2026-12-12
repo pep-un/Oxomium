@@ -116,6 +116,9 @@ class ConformityDetailTests(TestCase):
         response = self.client.get(self.url)
         self.assertContains(response, 'class="col-12 col-lg-8"')
         self.assertContains(response, '<aside class="col-12 col-lg-4" aria-label="Associated objects">')
+        self.assertContains(response, 'class="list-group association-group"', count=1)
+        self.assertContains(response, 'class="list-group-item p-0 association-group-item"', count=4)
+        self.assertContains(response, 'class="list-group list-group-flush"', count=4)
         for route, label in (
             ("action_create", "Register a corrective action"),
             ("control_create", "Register a control"),
