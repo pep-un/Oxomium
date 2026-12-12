@@ -83,7 +83,7 @@ def recompute_status(node, *, clear_empty=False):
     """Reuse the existing mean of applicable direct children."""
     from conformity.models import Conformity
 
-    if not node.applicable or node.requirement.is_leaf_node():
+    if not node.applicable or (clear_empty and node.requirement.is_leaf_node()):
         return
     mean = Conformity.objects.filter(
         organization_id=node.organization_id,
