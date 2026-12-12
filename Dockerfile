@@ -24,8 +24,8 @@ RUN python -m pip install --only-binary=:all: --no-cache-dir -r requirements.txt
 
 COPY --chown=app:app . .
 COPY docker/scripts/entrypoint.sh /usr/local/bin/entrypoint
-RUN mkdir -p /app/data /app/staticfiles /app/media \
-    && chown -R app:app /app/data /app/staticfiles /app/media \
+RUN mkdir -p /app/data /app/staticfiles /app/media /app/run \
+    && chown -R app:app /app/data /app/staticfiles /app/media /app/run \
     && chmod +x /usr/local/bin/entrypoint
 
 USER app
