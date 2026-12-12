@@ -188,6 +188,9 @@ ATTACHMENT_MIME_CATEGORY_CHOICES = (
 )
 
 CONSTANCE_ADDITIONAL_FIELDS = {
+    'audit_timeline_page_size': [
+        'django.forms.fields.IntegerField', {'min_value': 1},
+    ],
     'feedback_alert_levels': [
         'django.forms.fields.MultipleChoiceField',
         {
@@ -218,7 +221,7 @@ CONSTANCE_CONFIG = {
     'AUDIT_TIMELINE_PAGE_SIZE': (
         10,
         "Number of logical audit events loaded per batch (positive integer)",
-        int),
+        'audit_timeline_page_size'),
     'HOME_ITEMS_LIMIT': (
         10,
         "Maximum number of items displayed in each home dashboard list",
