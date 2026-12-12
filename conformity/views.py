@@ -587,21 +587,29 @@ class ConformityUpdateView(LoginRequiredMixin, UpdateView):
             {'requirement': ancestor}
             for ancestor in requirement.get_ancestors().filter(framework_id=requirement.framework_id)
         ]
+        from .services.conformities import applicability_relations
+        descendants, ancestors = applicability_relations(self.object)
+        context['has_descendant_assessments'] = descendants.exists()
+        context['confirm_exclusion'] = descendants.filter(applicable=True).exists()
+        context['confirm_activation'] = (descendants.filter(applicable=False).exists()
+                                         or ancestors.filter(applicable=False).exists())
         return context
 
+    @transaction.atomic
     def form_valid(self, form):
-        # starting point of the set_status and status tree update logic
+        from .services.conformities import propagate_applicable_and_comment, propagate_comment
         self.object = form.save()
 
-        # Child propagation is an explicit form action.
-        if form.cleaned_data['propagate_to_children']:
-            from .services.conformities import propagate_applicable_and_comment
+        copy_comment = form.cleaned_data['propagate_to_children']
+        if 'applicable' in form.changed_data:
             propagate_applicable_and_comment(
-                self.object, self.object.applicable, self.object.comment
+                self.object, self.object.applicable, self.object.comment if copy_comment else None,
             )
+        elif copy_comment:
+            propagate_comment(self.object, self.object.comment)
         if "responsible" in form.changed_data:
             self.object.update_responsible()
-        if "status" in form.changed_data:
+        if "status" in form.changed_data and "applicable" not in form.changed_data:
             self.object.update_status()
 
         # Manage Save&Next and Save&Stay submitting to allow easy filling of the conformity
@@ -620,7 +628,7 @@ class ConformityUpdateView(LoginRequiredMixin, UpdateView):
         elif self.request.POST.get("action") == "save_stay":
             return redirect("conformity:conformity_form", self.object.pk)
 
-        return super().form_valid(form)
+        return HttpResponseRedirect(self.get_success_url())
 
 
 class ConformityExportView(LoginRequiredMixin, View):

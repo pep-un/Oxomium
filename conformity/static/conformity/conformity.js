@@ -401,3 +401,32 @@ if (document.querySelector('[data-association-tooltip]') && typeof bootstrap !==
         trigger: 'hover focus',
     });
 }
+
+
+// Applicability follows the tree automatically; comment propagation is independent.
+document.querySelectorAll('[data-conformity-applicability]').forEach(form => {
+    const applicable = form.querySelector('#id_applicable');
+    const sync = () => {
+        form.querySelector('#id_responsible').disabled = !applicable.checked;
+        form.querySelector('#id_status').disabled = !applicable.checked || form.dataset.isLeaf !== 'true';
+        form.querySelector('#id_comment').required = !applicable.checked;
+        applicable.setAttribute('aria-checked', String(applicable.checked));
+    };
+    applicable.addEventListener('change', sync);
+    form.addEventListener('submit', event => {
+        const messages = [];
+        const affectsOthers = applicable.checked ? form.dataset.confirmActivation : form.dataset.confirmExclusion;
+        if (String(applicable.checked) !== form.dataset.originalApplicable && affectsOthers === 'true') {
+            messages.push(applicable.checked
+                ? 'Mark this requirement, its descendants and ancestors as applicable? Other branches are unchanged.'
+                : 'Mark this requirement and all its descendants as not applicable?');
+        }
+        const responsible = form.querySelector('#id_responsible');
+        if (!responsible.disabled && responsible.value !== form.dataset.originalResponsible
+                && form.dataset.hasDescendants === 'true') {
+            messages.push('Apply the responsible assignment (or removal) to all descendants? Ancestors and other branches are unchanged.');
+        }
+        if (messages.length && !window.confirm(messages.join('\n\n'))) event.preventDefault();
+    });
+    sync();
+});

@@ -68,7 +68,7 @@ class ConformityReviewParametersForm(Form):
 
 class ConformityForm(ModelForm):
     propagate_to_children = BooleanField(
-        required=False, label='Apply applicability and comment to child requirements'
+        required=False, label='Apply comment to child requirements'
     )
 
     class Meta:
@@ -77,8 +77,16 @@ class ConformityForm(ModelForm):
 
     def __init__(self, *args, **kwargs):
         super(ConformityForm, self).__init__(*args, **kwargs)
-        if self.instance.get_descendants().exists():
+        if not self.instance.requirement.is_leaf_node():
             self.fields['status'].disabled = True
+            self.fields['responsible'].help_text = (
+                'Changing or clearing the responsible also updates all descendants, never ancestors.'
+            )
+        if self.is_bound and not self.fields['applicable'].widget.value_from_datadict(
+                self.data, self.files, self.add_prefix('applicable')):
+            # Keep stored values when the N/A switch disables their browser fields.
+            self.fields['status'].disabled = True
+            self.fields['responsible'].disabled = True
 
 
 class OrganizationForm(AttachmentUploadFormMixin, ModelForm):

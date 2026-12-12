@@ -323,6 +323,8 @@ class Conformity(models.Model):
 
     def get_completeness(self):
         """Return evaluated applicable leaf coverage, or None when not applicable."""
+        if not self.applicable:
+            return None
         terminal_nodes = [self] if self.requirement.is_leaf_node() else self.get_leaf()
         leaves = [node for node in terminal_nodes if node.applicable]
         if not leaves:
@@ -450,12 +452,9 @@ class Conformity(models.Model):
         return items
 
     def update_responsible(self):
-        """Update the responsible in the descendants when added"""
-        from .services.audit import update_with_audit
-        update_with_audit(Conformity.objects.filter(
-            organization=self.organization,
-            requirement__in=self.requirement.get_descendants()
-        ), responsible=self.responsible)
+        """Copy the explicit assignment (including None) strictly to descendants."""
+        from .services.conformities import propagate_responsible
+        propagate_responsible(self)
 
     def update_status(self):
         """Update this node's conformity status and propagate update to its parent."""
@@ -463,12 +462,15 @@ class Conformity(models.Model):
         recompute_parent_chain(self)
 
     def update_applicable(self):
-        """Explicit API for callers that intentionally propagate applicability."""
+        """Apply an explicit applicability change to the related requirements."""
         from .services.conformities import propagate_applicable_and_comment
         propagate_applicable_and_comment(self, self.applicable)
 
     def set_status_from(self, value: int, justification: "Conformity.StatusJustification"):
         """Single point to update status + provenance + timestamp."""
+        # Evaluation must not override a deliberate applicability decision.
+        if not self.applicable:
+            return False
         changed = (self.status != value) or (self.status_justification != justification)
         if not changed:
             return False
@@ -483,11 +485,10 @@ class Conformity(models.Model):
             if value == 100 and negatives_exist:
                 return False
 
-        self.applicable = True
         self.status = value
         self.status_justification = justification
         self.status_last_update = timezone.now()
-        self.save()
+        self.save(update_fields=['status', 'status_justification', 'status_last_update'])
         return True
 
 

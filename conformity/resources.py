@@ -37,6 +37,8 @@ class ConformityResource(resources.ModelResource):
         return getattr(obj, "status_justification", "")
 
     def dehydrate_status(self, obj):
+        if not getattr(obj, 'applicable', True):
+            return None
         val = getattr(obj, "status", None)
         if val is None:
             return None
