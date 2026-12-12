@@ -44,7 +44,14 @@ as_demo() {
 rootless_docker() { as_demo docker --host "unix://$socket" "$@"; }
 cleanup() {
     local rc=$?
-    trap - EXIT
+    trap - EXIT ERR
+    set +e
+    if (( rc != 0 )); then
+        echo "Integration test failed (exit $rc); collecting diagnostics" >&2
+        if [[ -f "$workspace/sshd.log" ]]; then sudo tail -n 80 "$workspace/sshd.log" >&2; fi
+        main_docker logs --tail 40 "$registry" >&2 || true
+        main_docker logs --tail 40 "$proxy" >&2 || true
+    fi
     if [[ -n "$sshd_pid" ]]; then sudo kill "$sshd_pid" 2>/dev/null || true; fi
     sudo systemctl stop oxomium-demo-deploy.socket oxomium-demo-reset.timer 2>/dev/null || true
     if [[ -n "$image" && -f "$root/compose.yaml" ]]; then
@@ -75,6 +82,8 @@ cleanup() {
     exit "$rc"
 }
 trap cleanup EXIT
+# Do not print BASH_COMMAND: it can contain synthetic credentials.
+trap 'rc=$?; printf "::error::Demo integration failed at line %s (exit %s)\\n" "$LINENO" "$rc" >&2' ERR
 trap 'exit 130' INT
 trap 'exit 143' TERM
 # Keep the root-owned sticky workspace writable for the trusted CI runner.
@@ -149,6 +158,7 @@ if [[ "$(sudo readlink "/proc/$daemon_pid/ns/net")" == "$(sudo readlink /proc/1/
     rootless_repo="$registry_repo"
 fi
 echo "CI registry endpoint: $rootless_repo"
+echo "Verifying rootless daemon identity and cgroup delegation"
 [[ "$(rootless_docker info --format '{{.DockerRootDir}}')" == "$root/docker-data/engine" ]]
 [[ "$(main_docker info --format '{{.DockerRootDir}}')" != "$root/docker-data/engine" ]]
 # Docker may adjust its own root directory's mode; keep it private.
@@ -157,6 +167,7 @@ sudo systemctl show "user-$runtime_uid.slice" -p MemoryMax -p TasksMax -p CPUQuo
 [[ "$(sudo systemctl show "user-$runtime_uid.slice" -p MemoryMax --value)" == 3221225472 ]]
 [[ "$(sudo systemctl show "user-$runtime_uid.slice" -p TasksMax --value)" == 512 ]]
 
+echo "Preparing isolated Compose installation"
 sudo install -o root -g root -m 644 "$source_root/deploy/demo/compose.yaml" "$root/compose.yaml"
 sudo sed -i -e "s@/var/opt/oxomium-demo/storage@$root/storage@g" -e "s/^name: oxomium-demo$/name: $project/" "$root/compose.yaml"
 printf '%s\n' "$project" | sudo tee "$root/.demo-instance" >/dev/null
@@ -176,6 +187,7 @@ sudo install -o root -g root -m 755 "$workspace/rebuild-demo.sh" "$root/rebuild-
 uid="$(main_docker run --rm --entrypoint id "$candidate" -u)"
 gid="$(main_docker run --rm --entrypoint id "$candidate" -g)"
 # Bind the registry exclusively to loopback; Docker permits the local registry.
+echo "Starting synthetic registry"
 main_docker run -d --name "$registry" -p 127.0.0.1:5000:5000 registry:3 >/dev/null
 for attempt in {1..20}; do
     if curl -q --fail --silent http://127.0.0.1:5000/v2/ >/dev/null; then break; fi
@@ -199,6 +211,7 @@ second_container=''
 second="$(publish_local "$registry_repo:second")"
 [[ "$first" != "$second" ]]
 # A distinct application on the same rootless daemon must also survive resets.
+echo "Pulling first published digest into rootless daemon"
 rootless_docker pull "$first"
 rootless_docker volume create "$shared_witness" >/dev/null
 rootless_docker run --rm --network none --user 0 -v "$shared_witness:/witness" \
@@ -296,6 +309,7 @@ verify_clean() {
 }
 bash -n "$root/rebuild-demo.sh"
 # Real forced-command SSH over loopback, with disposable keys and local test CA.
+echo "Preparing isolated SSH server and socket activation"
 if [[ ! -x /usr/sbin/sshd ]]; then
     sudo apt-get update -qq
     sudo apt-get install -y --no-install-recommends openssh-server
@@ -358,9 +372,13 @@ ssh_demo() {
         -o UserKnownHostsFile="$workspace/known_hosts" -o ConnectTimeout=10 \
         "$trigger_user@127.0.0.1" "$@"
 }
+echo "Testing SSH authentication and forced-command rejection"
 for request in '' id sftp 'trigger invalid'; do
-    if ssh_demo "$request"; then
-        echo 'Unexpected SSH command accepted' >&2; exit 1
+    status=0
+    output="$(ssh_demo "$request" 2>&1)" || status=$?
+    if [[ "$status" != 1 || "$output" != 'Demo trigger unavailable or rejected' ]]; then
+        printf 'Unexpected SSH response (status %s): %s\n' "$status" "$output" >&2
+        exit 1
     fi
 done
 if ssh -F /dev/null -p 2222 -i "$workspace/client-key" -o BatchMode=yes \
