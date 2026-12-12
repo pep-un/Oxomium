@@ -179,8 +179,8 @@ require(len(mounts) == 3 and not c.get("volumes"))
 require({(v.get("type"), v.get("source"), v.get("target")) for v in mounts} ==
         {("bind", sys.argv[1] + "/" + name, "/app/" + name)
          for name in ("data", "media", "staticfiles")})
-require(all(v.get("bind", {}).get("create_host_path") is False
-            and not v.get("bind", {}).get("propagation") and not v.get("read_only") for v in mounts))
+require(all(v.get("bind", {}).get("create_host_path", False) is False
+            and v.get("bind", {}).get("propagation", "rprivate") in ("", "private", "rprivate") and not v.get("read_only") for v in mounts))
 ' "$STORAGE" "$image"
 
 check_foreign_mounts() {
@@ -261,6 +261,7 @@ trap 'exit 130' INT
 trap 'exit 143' TERM
 log 'Stopping demo containers'
 compose down
+[[ -z "$(docker_local ps -aq --filter "label=com.docker.compose.project=$PROJECT")" ]] || fail 'Demo containers remain after shutdown'
 check_foreign_mounts
 check_host_bounds
 # The application identity deletes only the contents of the three fixed bind
