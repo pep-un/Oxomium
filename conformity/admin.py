@@ -62,10 +62,12 @@ class RequirementAdmin(ImportExportModelAdmin):
 class ConformityResources(resources.ModelResource):
     class Meta:
         model = Conformity
+        clean_model_instances = True
+        use_bulk = False
 
 
 class ConformityAdmin(ImportExportModelAdmin):
-    ressource_class = Conformity
+    resource_classes = [ConformityResources]
     list_select_related = ['organization', 'requirement']
 
 
