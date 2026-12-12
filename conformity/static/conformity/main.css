@@ -326,5 +326,5 @@
 .association-card .association-toggle { min-width: 0; white-space: normal; }
 .association-toggle[aria-expanded="false"] .bi-chevron-down { display: inline-block; transform: rotate(-90deg); }
 .association-scope .btn { font-size: .75rem; padding: .2rem .4rem; }
-.conformity-tree th:last-child { width: 22%; }
+.conformity-tree th:last-child { width: 5rem; }
 .conformity-tree th:nth-child(4) { width: auto; }
