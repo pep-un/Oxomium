@@ -25,6 +25,8 @@ Initial registry of verified Bootstrap Icons used by the navigation, conformity 
 | `bi-chevron-down`, `bi-chevron-right` | Expand/collapse tree or section |
 | `bi-arrow-left`, `bi-arrow-up`, `bi-arrow-down`, `bi-arrow-right` | Requirement previous, parent, child, next |
 | `bi-person-fill` | User account |
+| `bi-person-circle` | Responsible person in assessment metadata |
+| `bi-check-circle`, `bi-dash-circle` | Applicable / not applicable in the assessment context |
 | `bi-house-door` | Home |
 | `bi-envelope-fill` | Email |
 | `bi-power` | Logout |
@@ -33,4 +35,4 @@ Initial registry of verified Bootstrap Icons used by the navigation, conformity 
 | `bi-info-circle` | Information |
 | `bi-github` | GitHub |
 
-Use the established object icon consistently in navigation and counts. Do not reuse status, object or action icons as decorative assessment-tile illustrations. Prefer explicit text for ambiguous values. Give icon-only controls an accessible name; hide decorative glyphs from assistive technology. Use actual disabled buttons for unavailable actions, not clickable zero counters. The inactive paperclip on conformity rows means direct attachments are not supported, not that a supported attachment count is zero.
+Use the established object icon consistently in navigation and counts. Do not reuse status, object or action icons as decorative assessment-tile illustrations. Prefer explicit text for ambiguous values. Give icon-only controls an accessible name; hide decorative glyphs from assistive technology. Use actual disabled buttons for unavailable actions, not clickable zero counters. Conformity tree rows do not show attachment icons because direct conformity attachments are not modeled.
