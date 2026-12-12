@@ -11,6 +11,9 @@ jobs:
   release:
     name: Release
     runs-on: ubuntu-latest
+    outputs:
+      image_ref: ${{ steps.push.outputs.image_ref }}
+      release_sha: ${{ steps.revision.outputs.sha }}
     env:
       IMAGE: docker.io/pepun/oxomium
       RELEASE_TAG: ${{ github.event.release.tag_name }}
@@ -21,6 +24,11 @@ jobs:
         with:
           ref: ${{ github.event.release.tag_name }}
           fetch-depth: 0
+
+      - name: Record released revision
+        id: revision
+        shell: bash
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
       - name: Derive release version
         id: version
@@ -146,16 +154,28 @@ jobs:
           fi
 
       - name: Tag and push the validated Docker image
+        id: push
         shell: bash
         env:
           DOCKER_TAGS: ${{ steps.meta.outputs.tags }}
+          VERSION: ${{ steps.version.outputs.version }}
         run: |
           set -euo pipefail
+          version_tag="$IMAGE:$VERSION"
+          # Capture the digest returned by the push of the exact scanned image.
+          # Do not resolve a mutable registry tag after publishing.
+          log="$(mktemp)"
+          trap 'rm -f "$log"' EXIT
+          docker push "$version_tag" 2>&1 | tee "$log"
+          digest="$(sed -nE 's/.*digest: (sha256:[0-9a-f]{64}).*/\1/p' "$log" | tail -n 1)"
+          [[ "$digest" =~ ^sha256:[0-9a-f]{64}$ ]] || { echo "::error::Registry digest missing"; exit 1; }
           while IFS= read -r tag; do
             [ -n "$tag" ] || continue
-            docker tag "${IMAGE}:${{ steps.version.outputs.version }}" "$tag"
+            [ "$tag" != "$version_tag" ] || continue
+            docker tag "$version_tag" "$tag"
             docker push "$tag"
           done <<< "$DOCKER_TAGS"
+          echo "image_ref=$IMAGE@$digest" >> "$GITHUB_OUTPUT"
 
       - name: Attach release artifacts
         uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
@@ -167,3 +187,14 @@ jobs:
             ${{ steps.version.outputs.tarball_sbom }}
             ${{ steps.version.outputs.docker_sbom }}
             SHA256SUMS
+
+  deploy_demo:
+    name: Deploy demo
+    needs: release
+    permissions:
+      contents: read
+    uses: ./.github/workflows/deploy-demo.yml
+    with:
+      image_ref: ${{ needs.release.outputs.image_ref }}
+      release_sha: ${{ needs.release.outputs.release_sha }}
+      published_at: ${{ github.event.release.published_at }}

@@ -23,7 +23,8 @@ To adopt or retire a Python version, update this file first. Pull-request job na
 | `.github/workflows/ci-pull-request.yml` | Pull request targeting main | Compatibility and merge gate | All supported versions | Lint/config validation only, when Docker files change |
 | `.github/workflows/ci-main.yml` | Push to main | Canonical post-merge integration validation | Django/migrations on all supported versions; Pylint/Sonar on current | Full build, security scan and smoke test |
 | `.github/workflows/docker-publish.yml` | Manual `workflow_dispatch` | Explicit Docker Hub publication outside the release flow | N/A | Build and publish |
-| `.github/workflows/release.yml` | Published GitHub Release | Build, scan, publish and attach release artifacts | N/A | Release build and publication |
+| `.github/workflows/release.yml` | Published GitHub Release | Build, scan, publish and attach release artifacts, then call demo CD | N/A | Release build and publication |
+| `.github/workflows/deploy-demo.yml` | `workflow_call` after successful release publication | Rebuild isolated demo with the published registry digest | N/A | Pull only; no build |
 
 CI workflows are intentionally separated by event. A contributor should be able to infer when a workflow runs without first reading its YAML.
 
@@ -87,7 +88,8 @@ The pull-request Docker job runs only:
 1. Hadolint on `Dockerfile`;
 2. copy `.env.example` to the temporary CI `.env`;
 3. validate the root `compose.yaml`;
-4. validate both deployment Compose files under `deploy/docker/`.
+4. validate both deployment Compose files under `deploy/docker/`;
+5. validate the demo Compose definition and reconstruction script syntax.
 
 The purpose is to catch Dockerfile style/errors and invalid Compose configuration cheaply before merge. Runtime integration, image vulnerability scanning and HTTP smoke testing are deliberately deferred to the canonical `main` commit.
 
@@ -109,7 +111,7 @@ Its stages are:
 
 1. lint `Dockerfile` with Hadolint;
 2. create the temporary CI `.env` from `.env.example`;
-3. validate `compose.yaml` and the deployment Compose files;
+3. validate `compose.yaml` and the deployment Compose files, including demo, and check reconstruction script syntax;
 4. build the Compose web image once;
 4. run `python manage.py check` inside that image;
 5. scan the validated image with Trivy;

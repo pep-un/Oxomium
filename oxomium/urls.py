@@ -11,12 +11,14 @@ Class-based views
     2. Add a URL to urlpatterns:  path('', Home.as_view(), name='home')
 Including another URLconf
     1. Import the include() function: from django.urls import include, path
+from conformity.demo import demo_health
     2. Add a URL to urlpatterns:  path('blog/', include('blog.urls'))
 """
 from django.contrib import admin
 from django.urls import include, path
 
 urlpatterns = [
+    path('demo-health/', demo_health, name='demo_health'),
     path('', include('conformity.urls')),
     path('accounts/', include('django.contrib.auth.urls')),
     path('django-backend/', admin.site.urls),

@@ -26,6 +26,15 @@ SECRET_KEY = config('SECRET_KEY')
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = config('DEBUG', default='False', cast=bool)
 
+# Opt-in only for an isolated, disposable demonstration deployment.
+OXOMIUM_DEMO_INSTANCE = config('OXOMIUM_DEMO_INSTANCE', default=False, cast=bool)
+DEMO_USERNAME = config('DEMO_USERNAME', default='demo')
+DEMO_IMAGE_REF = config('DEMO_IMAGE_REF', default='')
+if OXOMIUM_DEMO_INSTANCE:
+    # The demo web listener is reachable only through the trusted host proxy.
+    SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')
+    CSRF_COOKIE_SECURE = True
+
 # SECURITY WARNING: to be configured before production setup
 ALLOWED_HOSTS = config('ALLOWED_HOSTS', default='[localhost,127.0.0.1]', cast=Csv())
 
@@ -65,6 +74,7 @@ MIDDLEWARE = [
     'django.middleware.common.CommonMiddleware',
     'django.middleware.csrf.CsrfViewMiddleware',
     'django.contrib.auth.middleware.AuthenticationMiddleware',
+    'conformity.demo.DemoAccountMiddleware',
     'django.contrib.messages.middleware.MessageMiddleware',
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
     'auditlog.middleware.AuditlogMiddleware',
@@ -81,6 +91,7 @@ TEMPLATES = [
         'OPTIONS': {
             'context_processors': [
                 'constance.context_processors.config',
+                'conformity.demo.demo_context',
                 'django.template.context_processors.debug',
                 'django.template.context_processors.request',
                 'django.contrib.auth.context_processors.auth',
@@ -137,6 +148,8 @@ USE_TZ = config('USE_TZ', default='True', cast=bool)
 
 STATIC_URL = config('STATIC_URL', default='/static/')
 STATIC_ROOT = config('STATIC_ROOT', default=str(BASE_DIR / 'staticfiles'))
+# Preserve Django's default for existing deployments; demo uses its own volume.
+MEDIA_ROOT = config('MEDIA_ROOT', default='')
 
 # Default primary key field type
 # https://docs.djangoproject.com/en/4.0/ref/settings/#default-auto-field

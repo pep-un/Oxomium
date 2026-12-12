@@ -1,9 +1,14 @@
 [Unit]
-Description=Reset Oxomium demonstration data
+Description=Rebuild the isolated Oxomium demo environment
 Requires=docker.service
-After=docker.service
+After=docker.service network-online.target
+Wants=network-online.target
 
 [Service]
 Type=oneshot
+User=oxomium-demo
+Group=oxomium-demo
 WorkingDirectory=/opt/oxomium-demo
-ExecStart=/opt/oxomium-demo/reset-demo.sh
+ExecStart=/opt/oxomium-demo/rebuild-demo.sh nightly
+TimeoutStartSec=30min
+UMask=0077

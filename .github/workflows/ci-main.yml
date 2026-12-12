@@ -145,6 +145,11 @@ jobs:
           docker compose config --quiet
           docker compose --project-directory . -f deploy/docker/system-nginx.yaml config --quiet
           docker compose --project-directory . -f deploy/docker/integrated-nginx.yaml config --quiet
+          cp deploy/demo/env.example deploy/demo/.env
+          docker compose --env-file deploy/demo/.env -f deploy/demo/compose.yaml config --quiet
+          rm deploy/demo/.env
+          bash -n deploy/demo/rebuild-demo.sh
+          python3 -m unittest discover -s deploy/demo/tests
       - name: Build Compose web image
         run: docker compose --project-name oxomium-ci build web
       - name: Tag validated image
