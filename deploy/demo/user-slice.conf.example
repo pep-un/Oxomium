@@ -1,4 +1,4 @@
-# Install for the numeric dedicated UID only, under user-UID.slice.d.
+# CI-only disposable-daemon fixture. Do not apply to a shared runtime account.
 [Slice]
 CPUQuota=300%
 MemoryMax=3G
