@@ -29,7 +29,7 @@ from .models import Organization, Framework, Conformity, Audit, Action, Finding,
 from .resources import ActionResource, AttachmentResource, AuditLogResource, AuditResource, ConformityResource, ControlPointResource, ControlResource, FindingResource, FrameworkResource, IndicatorResource, OrganizationResource
 from .tables import ActionTable, AttachmentTable, AuditLogTable, AuditTable, ConformityTable, ControlTable, ControlPointTable, FindingTable, FrameworkTable, OrganizationTable
 from .services.attachments import unlink_attachment
-from .services.conformity_associations import associated_queryset
+from .services.conformity_associations import associated_queryset, association_tooltip
 from .services.conformity_tree import build_conformity_tree
 from urllib.parse import urlencode
 from datetime import timedelta, timezone as datetime_timezone
@@ -520,15 +520,18 @@ class ConformityDetailView(LoginRequiredMixin, DetailView):
             conformity_content_type_id=content_type.pk,
         )
         params = urlencode({'conformity_context': conformity.pk, 'association_scope': scope})
-        for key, route, queryset in (
-            ('associated_actions', 'action_index', Action.objects.order_by('-active', 'status', '-update_date', 'pk')),
-            ('associated_controls', 'control_index', Control.objects.order_by('title', 'pk')),
-            ('associated_indicators', 'indicator_index', Indicator.objects.order_by('name', 'pk')),
-            ('related_findings', 'finding_index', Finding.objects.order_by('archived', 'severity', 'short_description', 'pk')),
+        for key, category, route, name_field, queryset in (
+            ('associated_controls', 'controls', 'control_index', 'title', Control.objects.order_by('title', 'pk')),
+            ('associated_indicators', 'indicators', 'indicator_index', 'name', Indicator.objects.order_by('name', 'pk')),
+            ('related_findings', 'findings', 'finding_index', 'short_description', Finding.objects.order_by('archived', 'severity', 'short_description', 'pk')),
+            ('associated_actions', 'actions', 'action_index', 'title', Action.objects.order_by('-active', 'status', '-update_date', 'pk')),
         ):
             matches = associated_queryset(queryset, conformity, subtree)
             context[key] = list(matches[:5])
-            context[key + '_count'] = matches.count()
+            # Replace the count query with a lightweight distinct ID/name query.
+            names = [name for _, name in matches.order_by(name_field, 'pk').values_list('pk', name_field)]
+            context[key + '_count'] = len(names)
+            context[key + '_tooltip'] = association_tooltip(category, names)
             context[key + '_url'] = f"{reverse('conformity:' + route)}?{params}"
         return context
 
