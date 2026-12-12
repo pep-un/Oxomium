@@ -79,6 +79,9 @@ class ConformityForm(ModelForm):
         super(ConformityForm, self).__init__(*args, **kwargs)
         if not self.instance.requirement.is_leaf_node():
             self.fields['status'].disabled = True
+            self.fields['responsible'].help_text = (
+                'Changing or clearing the responsible also updates all descendants, never ancestors.'
+            )
         if self.is_bound and not self.fields['applicable'].widget.value_from_datadict(
                 self.data, self.files, self.add_prefix('applicable')):
             # Keep stored values when the N/A switch disables their browser fields.
