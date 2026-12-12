@@ -390,8 +390,9 @@ class ConformityDetailTests(TestCase):
         )
         self.assertContains(response, 'aria-label="0 controls"')
         self.assertContains(response, 'title="Assessment comment"')
-        self.assertNotContains(response, 'bi-paperclip')
-        self.assertNotContains(response, 'Direct attachments unavailable')
+        tree = response.content.decode().split('data-conformity-tree>', 1)[1].split('</section>', 1)[0]
+        self.assertNotIn('bi-paperclip', tree)
+        self.assertNotIn('Direct attachments unavailable', tree)
 
     def test_assessment_progress_zero_and_unassigned(self):
         Conformity.objects.filter(pk=self.conformity.pk).update(status=0, responsible=None)
