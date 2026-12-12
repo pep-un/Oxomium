@@ -368,3 +368,26 @@ class ConformityDetailTests(TestCase):
             rows, _ = build_conformity_tree(root, include_associations=True)
         self.assertEqual(rows[0]["actions"], 1)
         self.assertEqual(rows[0]["findings"], 1)
+
+    def test_detail_toolbar_and_empty_association_buttons(self):
+        response = self.client.get(self.url)
+        self.assertContains(response, 'bi-card-checklist')
+        self.assertContains(response, 'class="card border-info mb-3"')
+        for category in ("actions", "controls", "indicators", "findings"):
+            self.assertContains(
+                response, f'class="btn btn-primary" disabled title="View all {category}"',
+            )
+        self.assertContains(response, 'aria-label="Register a finding (unavailable)"')
+        self.assertContains(response, 'Direct attachments unavailable', count=0)
+
+    def test_tree_counter_links_and_comment_icon(self):
+        action = Action.objects.create(title="Direct action", organization=self.org)
+        action.associated_conformity.add(self.conformity)
+        response = self.client.get(reverse("conformity:conformity_detail", args=[self.root.pk]))
+        url = reverse("conformity:action_index")
+        self.assertContains(
+            response, f'href="{url}?conformity_context={self.conformity.pk}&amp;association_scope=node"',
+        )
+        self.assertContains(response, 'aria-label="0 controls"')
+        self.assertContains(response, 'title="Assessment comment"')
+        self.assertContains(response, 'aria-label="Direct attachments unavailable"')
