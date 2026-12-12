@@ -255,7 +255,7 @@ class ConformityDetailTests(TestCase):
         foreign.associated_conformity.add(self.conformity)
         direct = self.client.get(root_url)
         self.assertEqual(direct.context["associated_actions_count"], 1)
-        self.assertContains(direct, "Completeness: 0 %")
+        self.assertContains(direct, "0 on 1 completed")
         subtree = self.client.get(root_url, {"association_scope": "subtree"})
         self.assertEqual(subtree.context["associated_actions_count"], 8)
         self.assertEqual(len(subtree.context["associated_actions"]), 5)
@@ -270,9 +270,9 @@ class ConformityDetailTests(TestCase):
     def test_detail_completeness_not_applicable(self):
         Conformity.objects.filter(pk=self.root.pk).update(applicable=False)
         response = self.client.get(reverse("conformity:conformity_detail", args=[self.root.pk]))
-        self.assertContains(response, "Completeness: N/A")
+        self.assertContains(response, 'Completeness: </span>N/A')
         Conformity.objects.filter(pk=self.conformity.pk).update(applicable=False)
-        self.assertNotContains(self.client.get(self.url), "Completeness:")
+        self.assertContains(self.client.get(self.url), 'Completeness: </span>N/A')
 
     def test_subtree_all_categories_and_filtered_lists(self):
         action = Action.objects.create(title="Subtree action", organization=self.org)
@@ -404,10 +404,11 @@ class ConformityDetailTests(TestCase):
         self.assertContains(response, 'bi-person-circle')
         self.assertContains(response, 'bi-check-circle')
         self.assertContains(response, 'aria-label="Conformity: 0 %"')
+        self.assertContains(response, 'Completeness: </span>Completed')
         self.assertNotContains(response, 'aria-label="Completeness:')
         self.assertContains(response, 'class="assessment-progress-label" aria-hidden="true">0 %')
         root = self.client.get(reverse("conformity:conformity_detail", args=[self.root.pk]))
-        self.assertContains(root, 'aria-label="Completeness: 100 %"')
+        self.assertContains(root, '1 on 1 completed')
 
     def test_non_applicable_branch_hides_tree_completeness(self):
         branch = Requirement.objects.create(framework=self.framework, parent=self.root.requirement,
@@ -458,3 +459,20 @@ class ConformityDetailTests(TestCase):
         self.assertNotContains(self.client.get(self.url), '>1 Requirement</span>')
         update = self.client.get(reverse("conformity:conformity_form", args=[self.root.pk]))
         self.assertNotContains(update, '>2 Requirements</span>')
+
+    def test_completion_tile_counts_applicable_terminal_assessments(self):
+        self.assertContains(self.client.get(self.url), 'Completeness: </span>Not completed')
+        Conformity.objects.filter(pk=self.conformity.pk).update(status=0)
+        branch = Requirement.objects.create(framework=self.framework, parent=self.root.requirement,
+                                            code="COMP", title="Completion branch")
+        Conformity.objects.create(organization=self.org, requirement=branch)
+        for code, applicable in (("PENDING", True), ("NA", False)):
+            requirement = Requirement.objects.create(framework=self.framework, parent=branch,
+                                                     code=code, title=code)
+            Conformity.objects.create(organization=self.org, requirement=requirement, applicable=applicable)
+        response = self.client.get(reverse("conformity:conformity_detail", args=[self.root.pk]))
+        self.assertEqual(response.context["completion_evaluated"], 1)
+        self.assertEqual(response.context["completion_total"], 2)
+        self.assertContains(response, "1 on 2 completed")
+        self.assertContains(response, 'data-assessment-completeness')
+        self.assertContains(response, 'class="col-12 col-md-4"', count=3)
