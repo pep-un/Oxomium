@@ -243,8 +243,10 @@ mutate() {
         'from conformity.models import Organization, Attachment; from django.core.files.base import ContentFile; org=Organization.objects.create(name="CI temporary organization"); assert Organization.objects.exclude(pk=org.pk).update(description="CI altered record") == 3; attachment=Attachment.objects.create(file=ContentFile(b"synthetic upload for reset verification\n",name="ci-temporary.txt")); org.attachment.add(attachment); assert attachment.file.storage.exists(attachment.file.name); assert Attachment.objects.count()==1'
 }
 verify_witness() {
-    [[ "$(rootless_docker inspect --format '{{.Id}}:{{.State.Running}}' "$shared_container")" == "$shared_id:true" ]]
-    [[ "$(rootless_docker run --rm --network none -v "$shared_witness:/witness:ro" --entrypoint cat "$first" /witness/sentinel)" == untouched ]]
+    if [[ "${1:-all}" == all ]]; then
+        [[ "$(rootless_docker inspect --format '{{.Id}}:{{.State.Running}}' "$shared_container")" == "$shared_id:true" ]]
+        [[ "$(rootless_docker run --rm --network none -v "$shared_witness:/witness:ro" --entrypoint cat "$first" /witness/sentinel)" == untouched ]]
+    fi
     [[ "$(main_docker inspect --format '{{.Id}}:{{.State.Running}}' "$other_container")" == "$witness_id:true" ]]
     for name in "$witness" "$other_witness"; do
         [[ "$(main_docker run --rm --network none -v "$name:/witness:ro" --entrypoint cat "$candidate" /witness/sentinel)" == untouched ]]
@@ -427,5 +429,5 @@ if rebuild nightly; then
     echo 'Unexpected rebuild with daemon stopped' >&2; exit 1
 fi
 as_demo test ! -e "$root/state/rebuild-pending"
-verify_witness
+verify_witness rootful
 echo 'End-to-end rootless reconstruction passed: real socket activation, separate identities, bounded bind reset, HTTPS and rootful witnesses.'
