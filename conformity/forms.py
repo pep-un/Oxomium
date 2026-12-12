@@ -81,7 +81,7 @@ class ConformityForm(ModelForm):
             self.fields['status'].disabled = True
         if self.is_bound and not self.fields['applicable'].widget.value_from_datadict(
                 self.data, self.files, self.add_prefix('applicable')):
-            # Browser-disabled fields are omitted from POST: keep historical values.
+            # Keep stored values when the N/A switch disables their browser fields.
             self.fields['status'].disabled = True
             self.fields['responsible'].disabled = True
 
