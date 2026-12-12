@@ -253,7 +253,7 @@ class FrameworkTable(BaseRichTable):
     publish_by = tables.Column(verbose_name="Published by")
     type = tables.Column(accessor="get_type_display", verbose_name="Type", order_by=("type",))
     requirements = tables.Column(
-        accessor="get_requirements_number",
+        accessor="terminal_count",
         verbose_name="Requirements",
         orderable=False,
         attrs=CENTER,

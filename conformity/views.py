@@ -398,7 +398,9 @@ class FrameworkIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
     template_name = 'conformity/framework_list.html'
 
     def get_queryset(self):
-        return Framework.objects.prefetch_related("requirements").order_by("name", "pk")
+        return Framework.objects.annotate(
+            terminal_count=Count('requirements', filter=Q(requirements__rght=F('requirements__lft') + 1)),
+        ).order_by("name", "pk")
 
 
 class FrameworkDetailView(LoginRequiredMixin, DetailView):
