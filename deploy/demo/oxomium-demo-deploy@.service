@@ -1,6 +1,9 @@
 [Unit]
 Description=Handle one restricted Oxomium demo deployment request
 
+RequiresMountsFor=/var/opt/oxomium-demo/storage
+After=user@1002.service
+
 [Service]
 Type=exec
 User=docker-rootless
