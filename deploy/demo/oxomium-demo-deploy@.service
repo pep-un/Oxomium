@@ -1,4 +1,5 @@
 [Unit]
+CollectMode=inactive-or-failed
 Description=Handle one restricted Oxomium demo deployment request
 
 RequiresMountsFor=/var/opt/oxomium-demo/storage
@@ -22,4 +23,3 @@ PrivateTmp=true
 ProtectSystem=strict
 ProtectHome=read-only
 ReadWritePaths=/var/opt/oxomium-demo/state
-CollectMode=inactive-or-failed
