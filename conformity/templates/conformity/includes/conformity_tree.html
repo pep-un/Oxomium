@@ -1,7 +1,10 @@
 {% load ui_tags %}
 <section class="border-top pt-3 mt-3" aria-labelledby="children-title" data-conformity-tree>
     <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
-        <h2 class="h4 mb-0" id="children-title">Child conformities</h2>
+        <div class="d-flex flex-wrap align-items-center gap-2">
+            <h2 class="h4 mb-0" id="children-title">Child conformities</h2>
+            <span class="badge text-bg-secondary">{{ requirement_count }} Requirement{{ requirement_count|pluralize }}</span>
+        </div>
         <div class="btn-group btn-group-sm flex-wrap" role="group" aria-label="Tree visibility">
             <button type="button" class="btn btn-secondary" disabled>Visibility</button>
             {% for level in tree_levels %}
