@@ -476,3 +476,17 @@ class ConformityDetailTests(TestCase):
         self.assertContains(response, "1 on 2 completed")
         self.assertContains(response, 'data-assessment-completeness')
         self.assertContains(response, 'class="col-12 col-md-4"', count=3)
+
+    def test_conformity_card_header_and_primary_tree_associations(self):
+        response = self.client.get(self.url)
+        self.assertContains(response, '<h3 class="card-header h6 mb-0"><i class="bi bi-shield-shaded me-1" aria-hidden="true"></i>Conformity</h3>', html=True)
+        self.assertContains(response, '<h3 class="card-header h6 mb-0"><i class="bi bi-chat-left-text me-1" aria-hidden="true"></i>Comment</h3>', html=True)
+        action = Action.objects.create(title="Primary tree action", organization=self.org)
+        action.associated_conformity.add(self.conformity)
+        root = self.client.get(reverse("conformity:conformity_detail", args=[self.root.pk]))
+        tree = root.content.decode().split('data-conformity-tree>', 1)[1].split('</section>', 1)[0]
+        self.assertIn('class="btn btn-primary" href="%s?conformity_context=%s&amp;association_scope=node"' % (
+            reverse("conformity:action_index"), self.conformity.pk,
+        ), tree)
+        self.assertIn('class="btn btn-outline-secondary" disabled title="No controls"', tree)
+        self.assertNotIn('class="btn btn-outline-primary"', tree)
