@@ -74,5 +74,7 @@ urlpatterns = [
 
     path('help/', TemplateView.as_view(template_name='help.html'), name='help'),
     path('auditlog/', views.AuditLogDetailView.as_view(), name='auditlog_index'),
+    path('auditlog/timeline/<int:content_type_id>/<int:object_pk>/',
+         views.AuditTimelineView.as_view(), name='audit_timeline'),
     path('auditlog/export', views.AuditLogExportView.as_view(), name='auditlog_export'),
 ]
