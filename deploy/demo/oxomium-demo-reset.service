@@ -1,12 +1,20 @@
 [Unit]
-Description=Rebuild the isolated Oxomium demo environment
-Requires=docker.service
-After=docker.service
+Description=Rebuild the Oxomium demo environment
+RequiresMountsFor=/var/opt/oxomium-demo/storage
+After=user@1002.service
 
 [Service]
 Type=oneshot
-WorkingDirectory=/opt/oxomium-demo
-ExecStart=/opt/oxomium-demo/rebuild-demo.sh nightly
+User=docker-rootless
+Group=docker-rootless
+Environment=HOME=/home/docker-rootless
+Environment=XDG_RUNTIME_DIR=/run/user/1002
+WorkingDirectory=/opt/docker/rootless/oxomium-demo
+ExecStart=/opt/docker/rootless/oxomium-demo/scripts/rebuild-demo.sh nightly
 TimeoutStartSec=30min
 UMask=0077
 NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=/var/opt/oxomium-demo/state
