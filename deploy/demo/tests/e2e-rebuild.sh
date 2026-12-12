@@ -19,6 +19,8 @@ proxy="$project-proxy"
 witness="${project}_data"
 other_witness="${project}_media"
 other_container="$project-web-1"
+shared_witness="$project-unrelated-volume"
+shared_container="$project-unrelated-container"
 registry_repo=127.0.0.1:5000/oxomium
 rootless_repo=10.0.2.2:5000/oxomium
 runtime_user=docker-rootless
@@ -55,6 +57,8 @@ cleanup() {
     main_docker rm -f "$other_container" >/dev/null 2>&1 || true
     main_docker volume rm "$witness" "$other_witness" >/dev/null 2>&1 || true
     if [[ -n "$runtime_uid" ]]; then
+        rootless_docker rm -f "$shared_container" >/dev/null 2>&1 || true
+        rootless_docker volume rm "$shared_witness" >/dev/null 2>&1 || true
         as_demo systemctl --user stop docker.service || true
         sudo loginctl disable-linger "$runtime_user" || true
     fi
@@ -162,6 +166,13 @@ main_docker rm "$second_container" >/dev/null
 second_container=''
 second="$(publish_local "$registry_repo:second")"
 [[ "$first" != "$second" ]]
+# A distinct application on the same rootless daemon must also survive resets.
+rootless_docker pull "$first"
+rootless_docker volume create "$shared_witness" >/dev/null
+rootless_docker run --rm --network none --user 0 -v "$shared_witness:/witness" \
+    --entrypoint sh "$first" -ec 'printf untouched >/witness/sentinel'
+shared_id="$(rootless_docker run -d --name "$shared_container" --network none \
+    -v "$shared_witness:/witness:ro" --entrypoint sleep "$first" 1800)"
 # Set the static directory owner in the actual user namespace, not to the
 # unmapped numeric container UID on the host.
 rootless_docker pull "$first"
@@ -232,6 +243,8 @@ mutate() {
         'from conformity.models import Organization, Attachment; from django.core.files.base import ContentFile; org=Organization.objects.create(name="CI temporary organization"); assert Organization.objects.exclude(pk=org.pk).update(description="CI altered record") == 3; attachment=Attachment.objects.create(file=ContentFile(b"synthetic upload for reset verification\n",name="ci-temporary.txt")); org.attachment.add(attachment); assert attachment.file.storage.exists(attachment.file.name); assert Attachment.objects.count()==1'
 }
 verify_witness() {
+    [[ "$(rootless_docker inspect --format '{{.Id}}:{{.State.Running}}' "$shared_container")" == "$shared_id:true" ]]
+    [[ "$(rootless_docker run --rm --network none -v "$shared_witness:/witness:ro" --entrypoint cat "$first" /witness/sentinel)" == untouched ]]
     [[ "$(main_docker inspect --format '{{.Id}}:{{.State.Running}}' "$other_container")" == "$witness_id:true" ]]
     for name in "$witness" "$other_witness"; do
         [[ "$(main_docker run --rm --network none -v "$name:/witness:ro" --entrypoint cat "$candidate" /witness/sentinel)" == untouched ]]
@@ -328,6 +341,22 @@ if curl -q --proto '=https' --silent --max-time 10 "$url/demo-health/" >/dev/nul
     exit 1
 fi
 verify_witness
+# A wrong mount marker must abort before stopping the healthy instance.
+printf 'wrong-project\n' | sudo tee "$root/storage/.demo-storage" >/dev/null
+if rebuild nightly; then
+    echo 'Unexpected rebuild on wrong storage identity' >&2; exit 1
+fi
+printf '%s\n' "$project" | sudo tee "$root/storage/.demo-storage" >/dev/null
+[[ "$(https --fail "$url/demo-health/")" == "$image" ]]
+as_demo test ! -e "$root/state/rebuild-pending"
+# Verify the actual read-only rootfs and bounded tmpfs in the running candidate.
+compose exec -T web python -c '
+import os
+assert os.statvfs("/app").f_flag & os.ST_RDONLY
+tmp = os.statvfs("/tmp")
+assert 0 < tmp.f_blocks * tmp.f_frsize <= 64 * 1024**2
+assert not (tmp.f_flag & os.ST_RDONLY)
+'
 # The application cannot access the other daemon's registry, even though
 # the CI rootless daemon itself is allowed to pull from that registry.
 compose exec -T web python -c '
