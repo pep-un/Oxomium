@@ -1,6 +1,6 @@
 """Build the conformity subtree and leaf coverage in one descendant query."""
-from django.db.models import Count, F, Q
 from conformity.models import Action, Conformity, Control, Indicator
+from .conformity_associations import association_tooltip
 
 
 def build_conformity_tree(root, *, include_associations=False):
@@ -50,20 +50,28 @@ def build_conformity_tree(root, *, include_associations=False):
 
 
 def add_association_counts(rows, organization_id):
-    """Count direct associations per row, scoped to the same organization."""
+    """Fetch unique direct association names and counts in four scoped queries."""
     ids = [row['conformity'].pk for row in rows]
     sources = (
-        ('actions', Action.objects.filter(organization_id=organization_id), 'associated_conformity'),
-        ('controls', Control.objects.filter(organization_id=organization_id), 'conformity'),
-        ('indicators', Indicator.objects.filter(organization_id=organization_id), 'conformity'),
+        ('controls', Control.objects.filter(organization_id=organization_id),
+         'conformity', 'pk', 'title'),
+        ('indicators', Indicator.objects.filter(organization_id=organization_id),
+         'conformity', 'pk', 'name'),
         ('findings', Action.objects.filter(organization_id=organization_id,
             associated_findings__audit__organization_id=organization_id,
-        ), 'associated_conformity'),
+         ), 'associated_conformity', 'associated_findings__pk', 'associated_findings__short_description'),
+        ('actions', Action.objects.filter(organization_id=organization_id),
+         'associated_conformity', 'pk', 'title'),
     )
-    for key, queryset, relation in sources:
-        counts = dict(queryset.filter(**{relation + '__in': ids}).order_by().values(
-            node_id=F(relation),
-        ).annotate(total=Count('associated_findings' if key == 'findings' else 'pk', distinct=True, filter=Q(associated_findings__audit__organization_id=organization_id) if key == 'findings' else None)).values_list('node_id', 'total'))
+    for key, queryset, relation, object_id, name_field in sources:
+        names_by_node = {pk: {} for pk in ids}
+        associations = queryset.filter(**{relation + '__in': ids}).order_by().values_list(
+            relation, object_id, name_field,
+        ).distinct()
+        for node_id, pk, name in associations:
+            if node_id in names_by_node and pk is not None:
+                names_by_node[node_id][pk] = name
         for row in rows:
-            row[key] = counts.get(row['conformity'].pk, 0)
-
+            names = sorted(names_by_node[row['conformity'].pk].values(), key=str.casefold)
+            row[key] = len(names)
+            row[key + '_tooltip'] = association_tooltip(key, names)
