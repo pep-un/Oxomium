@@ -43,35 +43,24 @@
                 </a>
             </div>
             <div class="row g-2 mb-3">
-                <div class="col-12 col-sm-6">
+                <div class="col-12 col-md-4">
                     <div class="assessment-tile bg-body-tertiary rounded p-3 h-100">
                         <i class="bi {% if conformity.applicable %}bi-check-circle text-success{% else %}bi-dash-circle text-secondary{% endif %} fs-4" aria-hidden="true"></i>
                         <div class="fw-semibold">{% if conformity.applicable %}Applicable{% else %}Not applicable{% endif %}</div>
                     </div>
                 </div>
-                <div class="col-12 col-sm-6">
+                <div class="col-12 col-md-4">
+                    <div class="assessment-tile bg-body-tertiary rounded p-3 h-100">
+                        <i class="bi bi-list-check fs-4 text-secondary" aria-hidden="true"></i>
+                        <div class="fw-semibold text-break" data-assessment-completeness><span class="visually-hidden">Completeness: </span>{% if not conformity.applicable %}N/A{% elif is_leaf %}{% if conformity.status is not None %}Completed{% else %}Not completed{% endif %}{% elif not completion_total %}N/A{% else %}{{ completion_evaluated }} on {{ completion_total }} completed{% endif %}</div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4">
                     <div class="assessment-tile bg-body-tertiary rounded p-3 h-100">
                         <i class="bi bi-person-circle fs-4 text-secondary" aria-hidden="true"></i>
                         <div class="fw-semibold text-break"><span class="visually-hidden">Responsible: </span>{{ conformity.responsible|default_if_none:"Not assignated" }}</div>
                     </div>
                 </div>
-                {% if not is_leaf %}
-                    <div class="col-12">
-                        <div class="border rounded p-3 h-100">
-                            <div class="small fw-semibold mb-1">Completeness</div>
-                            {% with completeness=conformity.get_completeness %}
-                                {% if conformity.applicable and completeness is not None %}
-                                    <div class="progress assessment-progress position-relative" role="progressbar" aria-label="Completeness: {{ completeness }} %" aria-valuenow="{{ completeness }}" aria-valuemin="0" aria-valuemax="100">
-                                        <div class="progress-bar bg-{{ completeness|percentage_color }}" style="width: {{ completeness }}%"></div>
-                                        <span class="assessment-progress-label" aria-hidden="true">{{ completeness }} %</span>
-                                    </div>
-                                {% else %}
-                                    <div class="assessment-progress rounded bg-body-tertiary d-flex align-items-center justify-content-center small text-body-secondary" aria-label="Completeness: N/A">N/A</div>
-                                {% endif %}
-                            {% endwith %}
-                        </div>
-                    </div>
-                {% endif %}
                 <div class="col-12">
                     <div class="border rounded p-3 h-100">
                         <div class="small fw-semibold mb-1">Conformity</div>
