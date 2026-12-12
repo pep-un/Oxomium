@@ -109,6 +109,12 @@ sudo install -d -o "$runtime_user" -g "$runtime_user" -m 755 "$root/storage/"{da
 sudo install -d -m 755 "/etc/systemd/system/user-$runtime_uid.slice.d" "/etc/systemd/system/user@$runtime_uid.service.d"
 sudo install -m 644 "$source_root/deploy/demo/user-slice.conf.example" "/etc/systemd/system/user-$runtime_uid.slice.d/oxomium.conf"
 printf '[Service]\nDelegate=cpu cpuset io memory pids\nEnvironment=HOME=/home/%s\nEnvironment=XDG_RUNTIME_DIR=/run/user/%s\nEnvironment=XDG_CONFIG_HOME=/home/%s/.config\nEnvironment=XDG_DATA_HOME=/home/%s/.local/share\nEnvironment=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/%s/bus\n' "$runtime_user" "$runtime_uid" "$runtime_user" "$runtime_user" "$runtime_uid" | sudo tee "/etc/systemd/system/user@$runtime_uid.service.d/oxomium-ci.conf" >/dev/null
+# The runner's GnuPG SSH agent is unrelated to Docker; its socket's
+# ExecStartPost invokes systemctl during user-manager startup and can deadlock
+# when the hosted runner exports another user's session bus.
+# Mask only for this disposable test account, before starting its manager.
+sudo install -d -o "$runtime_user" -g "$runtime_user" -m 755 "/home/$runtime_user/.config/systemd/user"
+sudo ln -s /dev/null "/home/$runtime_user/.config/systemd/user/gpg-agent-ssh.socket"
 sudo systemctl daemon-reload
 sudo loginctl enable-linger "$runtime_user"
 sudo systemctl start "user@$runtime_uid.service"
