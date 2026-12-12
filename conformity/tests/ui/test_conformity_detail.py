@@ -390,4 +390,30 @@ class ConformityDetailTests(TestCase):
         )
         self.assertContains(response, 'aria-label="0 controls"')
         self.assertContains(response, 'title="Assessment comment"')
-        self.assertContains(response, 'aria-label="Direct attachments unavailable"')
+        self.assertNotContains(response, 'bi-paperclip')
+        self.assertNotContains(response, 'Direct attachments unavailable')
+
+    def test_assessment_progress_zero_and_unassigned(self):
+        Conformity.objects.filter(pk=self.conformity.pk).update(status=0, responsible=None)
+        response = self.client.get(self.url)
+        self.assertContains(response, 'Not assignated')
+        self.assertContains(response, 'bi-person-circle')
+        self.assertContains(response, 'bi-check-circle')
+        self.assertContains(response, 'aria-label="Conformity: 0 %"')
+        self.assertContains(response, 'aria-label="Completeness: 100 %"')
+        self.assertContains(response, 'class="assessment-progress-label" aria-hidden="true">0 %')
+        self.assertContains(response, 'class="assessment-progress-label" aria-hidden="true">100 %')
+
+    def test_non_applicable_branch_hides_tree_completeness(self):
+        branch = Requirement.objects.create(framework=self.framework, parent=self.root.requirement,
+                                            code="NA", title="Non-applicable branch")
+        node = Conformity.objects.create(organization=self.org, requirement=branch, applicable=False)
+        leaf = Requirement.objects.create(framework=self.framework, parent=branch,
+                                          code="L", title="Leaf under branch")
+        Conformity.objects.create(organization=self.org, requirement=leaf)
+        response = self.client.get(reverse("conformity:conformity_detail", args=[self.root.pk]))
+        self.assertContains(response, 'data-tree-id="%s"' % node.pk)
+        row = response.content.decode().split('data-tree-id="%s"' % node.pk, 1)[1].split('</tr>', 1)[0]
+        self.assertIn('<td class="text-center"><span class="text-body-secondary">–</span></td>', row)
+        self.assertIn('Not applicable', row)
+        self.assertEqual(row.count('rounded-pill'), 1)
