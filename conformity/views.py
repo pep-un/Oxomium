@@ -589,11 +589,16 @@ class ConformityUpdateView(LoginRequiredMixin, UpdateView):
         ]
         return context
 
+    @transaction.atomic
     def form_valid(self, form):
-        # starting point of the set_status and status tree update logic
-        self.object = form.save()
+        try:
+            with transaction.atomic():
+                self.object = form.save()
+        except ValidationError as exc:
+            form.add_error(None, exc.messages)
+            return self.form_invalid(form)
 
-        # Child propagation is an explicit form action.
+        # Applicability is enforced by the model; comment propagation is optional.
         if form.cleaned_data['propagate_to_children']:
             from .services.conformities import propagate_applicable_and_comment
             propagate_applicable_and_comment(
@@ -620,7 +625,7 @@ class ConformityUpdateView(LoginRequiredMixin, UpdateView):
         elif self.request.POST.get("action") == "save_stay":
             return redirect("conformity:conformity_form", self.object.pk)
 
-        return super().form_valid(form)
+        return HttpResponseRedirect(self.get_success_url())
 
 
 class ConformityExportView(LoginRequiredMixin, View):
