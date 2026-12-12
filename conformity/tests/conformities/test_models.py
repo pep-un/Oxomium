@@ -1,6 +1,7 @@
 from calendar import monthrange
 from datetime import timedelta
 from django.core.files.uploadedfile import SimpleUploadedFile
+from django.core.exceptions import ValidationError
 from django.db import IntegrityError
 from django.test import TestCase
 from django.urls import NoReverseMatch
@@ -260,12 +261,16 @@ class ConformityRelationAndGuardsTests(TestCase):
         self.c_child.refresh_from_db()
         self.assertFalse(self.c_child.applicable)
 
-        # Turn child applicable -> ancestors should be applicable
+        # A child cannot implicitly reactivate an excluded ancestor.
         self.c_child.applicable = True
-        self.c_child.save(update_fields=["applicable"])
-        self.c_child.update_applicable()
+        with self.assertRaises(ValidationError):
+            self.c_child.save(update_fields=["applicable"])
         self.c_root.refresh_from_db()
-        self.assertTrue(self.c_root.applicable)
+        self.assertFalse(self.c_root.applicable)
+        self.c_root.applicable = True
+        self.c_root.update_applicable()
+        self.c_child.refresh_from_db()
+        self.assertFalse(self.c_child.applicable)
 
     def test_update_responsible_propagates(self):
         user = get_user_model().objects.create(username="bob")
