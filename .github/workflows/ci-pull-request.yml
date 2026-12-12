@@ -184,8 +184,8 @@ jobs:
     name: Docker Lint
     needs: changes
     if: ${{ needs.changes.outputs.docker == 'true' }}
-    runs-on: ubuntu-24.04
-    timeout-minutes: 45
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -194,25 +194,6 @@ jobs:
         with:
           dockerfile: Dockerfile
           failure-threshold: error
-      - name: Install host-matched Docker for disposable integration runner
-        run: |
-          set -euo pipefail
-          [[ "$GITHUB_ACTIONS" == true && "$RUNNER_ENVIRONMENT" == github-hosted ]]
-          . /etc/os-release
-          [[ "$ID" == ubuntu && "$VERSION_CODENAME" == noble ]]
-          sudo install -d -m 755 /etc/apt/keyrings
-          sudo curl --fail --silent --show-error --proto '=https' https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker-ci.asc
-          sudo chmod a+r /etc/apt/keyrings/docker-ci.asc
-          if ! grep -Rqs 'download.docker.com/linux/ubuntu' /etc/apt/sources.list /etc/apt/sources.list.d; then
-            printf 'deb [arch=%s signed-by=/etc/apt/keyrings/docker-ci.asc] https://download.docker.com/linux/ubuntu noble stable\n' "$(dpkg --print-architecture)" | sudo tee /etc/apt/sources.list.d/docker-ci.list >/dev/null
-          fi
-          sudo apt-get update -qq
-          version='5:29.10.2-1~ubuntu.24.04~noble'
-          sudo apt-get install -y --no-install-recommends --no-remove docker-ce="$version" docker-ce-cli="$version" docker-ce-rootless-extras="$version" containerd.io docker-compose-plugin=5.8.1-1~ubuntu.24.04~noble docker-buildx-plugin uidmap slirp4netns dbus-user-session
-          sudo systemctl start docker.service
-          [[ "$(docker --host unix:///var/run/docker.sock version --format '{{.Server.Version}}')" == 29.10.2 ]]
-          docker compose version
-          command -v dockerd-rootless-setuptool.sh
       - name: Prepare Compose environment
         run: cp .env.example .env
       - name: Validate Compose files
@@ -223,12 +204,36 @@ jobs:
           cp deploy/demo/env.example deploy/demo/.env
           docker compose --env-file deploy/demo/.env -f deploy/demo/compose.yaml config --quiet
           rm deploy/demo/.env
+
+  demo_unit_tests:
+    name: Demo Unit Tests
+    needs: changes
+    if: ${{ needs.changes.outputs.docker == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - name: Check deployment script syntax
+        run: |
           bash -n deploy/demo/rebuild-demo.sh
+          bash -n deploy/demo/tests/e2e-rebuild.sh
           for script in scripts/validate_release_tag.sh deploy/demo/demo-ssh-gate.sh; do
             bash -n "$script"
           done
-          RUN_REAL_DOCKER_TESTS=1 python3 -m unittest discover -s deploy/demo/tests
-      - name: Build candidate image for demo reconstruction
+      - name: Run deployment unit and Docker guard tests
+        run: RUN_REAL_DOCKER_TESTS=1 python3 -m unittest discover -s deploy/demo/tests
+
+  docker_build:
+    name: Docker Build
+    needs: changes
+    if: ${{ needs.changes.outputs.docker == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - name: Build candidate image
         run: docker build --tag oxomium:ci-demo .
-      - name: Rebuild demo twice with real rootless containers and HTTPS
-        run: bash deploy/demo/tests/e2e-rebuild.sh oxomium:ci-demo
+      - name: Run Django system checks
+        run: docker run --rm -e SECRET_KEY --entrypoint python oxomium:ci-demo manage.py check

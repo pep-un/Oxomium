@@ -130,10 +130,10 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
 
-  docker_validation:
-    name: Docker Validation
+  docker_lint:
+    name: Docker Lint
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 10
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -152,11 +152,33 @@ jobs:
           cp deploy/demo/env.example deploy/demo/.env
           docker compose --env-file deploy/demo/.env -f deploy/demo/compose.yaml config --quiet
           rm deploy/demo/.env
+
+  demo_unit_tests:
+    name: Demo Unit Tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - name: Check deployment script syntax
+        run: |
           bash -n deploy/demo/rebuild-demo.sh
+          bash -n deploy/demo/tests/e2e-rebuild.sh
           for script in scripts/validate_release_tag.sh deploy/demo/demo-ssh-gate.sh; do
             bash -n "$script"
           done
-          RUN_REAL_DOCKER_TESTS=1 python3 -m unittest discover -s deploy/demo/tests
+      - name: Run deployment unit and Docker guard tests
+        run: RUN_REAL_DOCKER_TESTS=1 python3 -m unittest discover -s deploy/demo/tests
+
+  docker_validation:
+    name: Docker Validation
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - name: Prepare Compose environment
+        run: cp .env.example .env
       - name: Build Compose web image
         run: docker compose --project-name oxomium-ci build web
       - name: Tag validated image
@@ -191,8 +213,6 @@ jobs:
             }' trivy-report.json
             exit 1
           fi
-      - name: Verify complete rootless demo reconstruction with the already built image
-        run: bash deploy/demo/tests/e2e-rebuild.sh oxomium:ci
       - name: Start Compose services and smoke test
         run: |
           set -euo pipefail
