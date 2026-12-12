@@ -13,7 +13,7 @@
     </div>
     <div class="table-responsive">
         <table class="table table-sm align-middle conformity-tree">
-            <thead><tr><th scope="col">Conformity</th><th scope="col" class="text-center">Completeness</th><th scope="col" class="text-center">Status</th><th scope="col" class="text-center" title="Objects directly associated with this conformity">Associated objects</th><th scope="col" class="text-center">Notes</th></tr></thead>
+            <thead><tr><th scope="col">Conformity</th><th scope="col" class="text-center">Completeness</th><th scope="col" class="text-center">Status</th><th scope="col" class="text-center" title="Objects directly associated with this conformity">Associated objects</th><th scope="col" class="text-center">Comment</th></tr></thead>
             <tbody>
             {% for row in tree_rows %}
                 <tr data-tree-id="{{ row.conformity.pk }}" data-tree-parent="{{ row.parent_id|default_if_none:'' }}" data-tree-depth="{{ row.depth }}"{% if row.depth > 1 %} hidden{% endif %}>
@@ -27,7 +27,7 @@
                             <a class="text-break" href="{% url 'conformity:conformity_detail' row.conformity.pk %}">{{ row.conformity.requirement.code }} — {{ row.conformity.requirement.title|default:row.conformity.requirement.name }}</a>
                         </div>
                     </td>
-                    <td class="text-center">{% if not row.conformity.requirement.is_leaf_node %}<span class="badge text-bg-{{ row.completeness|percentage_color }}">{% if row.completeness is None %}N/A{% else %}{{ row.completeness }} %{% endif %}</span>{% else %}<span class="text-body-secondary">–</span>{% endif %}</td>
+                    <td class="text-center">{% if row.conformity.applicable and not row.conformity.requirement.is_leaf_node %}<span class="badge rounded-pill text-bg-{{ row.completeness|percentage_color }}">{% if row.completeness is None %}N/A{% else %}{{ row.completeness }} %{% endif %}</span>{% else %}<span class="text-body-secondary">–</span>{% endif %}</td>
                     <td class="text-center">{% include "conformity/includes/conformity_status.html" with conformity=row.conformity only %}</td>
                     <td class="text-center text-nowrap">
                         <div class="btn-group btn-group-sm" role="group" aria-label="Direct associated objects">
@@ -43,7 +43,6 @@
                         {% else %}
                             <span class="text-body-secondary opacity-50" role="img" aria-label="No comment" title="No comment"><i class="bi bi-chat-left-text" aria-hidden="true"></i></span>
                         {% endif %}
-                        <span class="text-body-secondary opacity-50 ms-2" role="img" aria-label="Direct attachments unavailable" title="Direct attachments unavailable for conformities"><i class="bi bi-paperclip" aria-hidden="true"></i></span>
                     </td>
                 </tr>
             {% endfor %}
