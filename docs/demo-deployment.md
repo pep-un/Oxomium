@@ -48,6 +48,10 @@ Django's initialize_demo command is non-destructive, requires demo mode and an e
 
 After initialization, Compose starts Gunicorn; the script verifies the local running image identity and requires HTTPS 200 with the expected digest from /demo-health/ (no redirects and TLS verification enabled). GitHub Actions independently verifies the same endpoint after release deployments. On success, deployed-release records the digest, commit and timestamp. Nightly resets use that exact identity; superseded release events are rejected. Logs record stages and failures, not secret values.
 
+## Isolated CI reconstruction
+
+The Docker PR check builds the candidate image; main reuses its already built image. The test at deploy/demo/tests/e2e-rebuild.sh runs only on a GitHub-hosted ephemeral runner. It uses a temporary Compose project, loopback registry and local Nginx HTTPS proxy with a synthetic trusted certificate. It changes only the installation root/project and accepted local registry namespace in a temporary copy of the real rebuild script; production guards are unchanged. It performs real migrations, reference/demo fixture loads, account login, data/media/session mutation, nightly reset and a second digest deployment, verifying the baseline and a foreign witness volume. It uses no deployment secrets, remote server, external image publication or release event. The actual published image, SSH, systemd scheduling and live TLS still require acceptance on an authorized target.
+
 ## Manual recovery and verification
 
 Authorized operator commands (these destroy demo application data; never run against another environment):

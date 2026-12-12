@@ -118,10 +118,14 @@ jobs:
         if: ${{ env.SONAR_TOKEN != '' }}
         run: |
           coverage run manage.py test
+          coverage run --append -m unittest discover -s deploy/demo/tests
+          coverage report --include='conformity/demo.py,conformity/management/commands/initialize_demo.py,conformity/management/commands/smoke_demo.py' --show-missing
           coverage xml
       - name: SonarCloud Scan
         if: ${{ env.SONAR_TOKEN != '' }}
         uses: SonarSource/sonarqube-scan-action@70bad232163b09d998ea0707ee80c0ec80798c16 # v8
+        with:
+          args: -Dsonar.qualitygate.wait=true -Dsonar.qualitygate.timeout=300
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
@@ -187,6 +191,8 @@ jobs:
             }' trivy-report.json
             exit 1
           fi
+      - name: Verify complete demo reconstruction with the already built image
+        run: bash deploy/demo/tests/e2e-rebuild.sh oxomium:ci
       - name: Start Compose services and smoke test
         run: |
           set -euo pipefail

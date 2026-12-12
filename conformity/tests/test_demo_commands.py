@@ -7,6 +7,7 @@ from django.contrib.auth.models import Group
 from django.core.management import call_command
 from django.core.management.base import CommandError
 from django.test import TestCase, override_settings
+from django.db import DatabaseError
 from django.urls import reverse
 
 from conformity.demo import DEMO_READY_GROUP
@@ -114,6 +115,75 @@ class DemoInitializationTests(TestCase):
                                             is_staff=True)
         Group.objects.create(name=DEMO_READY_GROUP)
         self.assertEqual(self.client.get(reverse('demo_health')).status_code, 503)
+
+    @patch.dict(os.environ, {'DEMO_PASSWORD': 'demo-test-password'})
+    def test_preflight_rejects_non_sqlite_engine(self):
+        with patch.dict('django.conf.settings.DATABASES', {
+            'default': {'ENGINE': 'django.db.backends.postgresql'}
+        }):
+            with self.assertRaisesMessage(CommandError, 'requires SQLite'):
+                call_command('initialize_demo', check_config=True, verbosity=0)
+
+    @patch.dict(os.environ, {'DEMO_PASSWORD': 'demo-test-password'})
+    @override_settings(DEMO_USERNAME='')
+    def test_empty_username_is_rejected(self):
+        with self.assertRaisesMessage(CommandError, 'DEMO_USERNAME'):
+            call_command('initialize_demo', check_config=True, verbosity=0)
+
+    @patch.dict(os.environ, {'DEMO_PASSWORD': 'demo-test-password'})
+    def test_missing_released_fixtures_are_rejected(self):
+        for files, message in (
+            ([False], 'demo fixture is missing'),
+            ([True, False], 'reference manifest is missing'),
+        ):
+            with self.subTest(message=message):
+                with patch('pathlib.Path.is_file', side_effect=files):
+                    with self.assertRaisesMessage(CommandError, message):
+                        call_command('initialize_demo', check_config=True, verbosity=0)
+
+    @patch.dict(os.environ, {'DEMO_PASSWORD': 'demo-test-password'})
+    def test_existing_readiness_marker_is_not_overwritten(self):
+        Group.objects.create(name=DEMO_READY_GROUP)
+        with self.assertRaisesMessage(CommandError, 'empty application database'):
+            call_command('initialize_demo', verbosity=0)
+        self.assertFalse(get_user_model().objects.exists())
+
+    def test_health_database_error_fails_closed(self):
+        with patch('conformity.demo.Group.objects.filter', side_effect=DatabaseError):
+            response = self.client.get(reverse('demo_health'))
+        self.assertEqual(response.status_code, 503)
+        self.assertEqual(response['Cache-Control'], 'no-store')
+
+    @override_settings(DEMO_IMAGE_REF='')
+    def test_health_requires_image_identity(self):
+        Group.objects.create(name=DEMO_READY_GROUP)
+        get_user_model().objects.create_user(username='demo', password='demo-test-password')
+        self.assertEqual(self.client.get(reverse('demo_health')).status_code, 503)
+
+    def test_health_is_get_only(self):
+        self.assertEqual(self.client.post(reverse('demo_health')).status_code, 405)
+
+    @override_settings(OXOMIUM_DEMO_INSTANCE=False)
+    def test_smoke_is_disabled_outside_demo(self):
+        with self.assertRaisesMessage(CommandError, 'disabled'):
+            call_command('smoke_demo', verbosity=0)
+
+    @patch.dict(os.environ, {'DEMO_PASSWORD': ''})
+    def test_smoke_requires_credentials(self):
+        with self.assertRaisesMessage(CommandError, 'explicit host and credentials'):
+            call_command('smoke_demo', verbosity=0)
+
+    @override_settings(ALLOWED_HOSTS=['*'])
+    @patch.dict(os.environ, {'DEMO_PASSWORD': 'demo-test-password'})
+    def test_smoke_requires_explicit_host(self):
+        with self.assertRaisesMessage(CommandError, 'explicit host and credentials'):
+            call_command('smoke_demo', verbosity=0)
+
+    @patch.dict(os.environ, {'DEMO_PASSWORD': 'demo-test-password'})
+    def test_smoke_rejects_incomplete_initialization(self):
+        get_user_model().objects.create_user(username='demo', password='demo-test-password')
+        with self.assertRaisesMessage(CommandError, 'readiness check failed'):
+            call_command('smoke_demo', verbosity=0)
 
     @override_settings(OXOMIUM_DEMO_INSTANCE=False)
     def test_normal_installation_is_unaffected(self):

@@ -140,10 +140,14 @@ jobs:
         if: ${{ env.SONAR_TOKEN != '' }}
         run: |
           coverage run manage.py test
+          coverage run --append -m unittest discover -s deploy/demo/tests
+          coverage report --include='conformity/demo.py,conformity/management/commands/initialize_demo.py,conformity/management/commands/smoke_demo.py' --show-missing
           coverage xml
       - name: SonarCloud Scan
         if: ${{ env.SONAR_TOKEN != '' }}
         uses: SonarSource/sonarqube-scan-action@70bad232163b09d998ea0707ee80c0ec80798c16 # v8
+        with:
+          args: -Dsonar.qualitygate.wait=true -Dsonar.qualitygate.timeout=300
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
@@ -170,7 +174,7 @@ jobs:
           changed_files="$(git diff --name-only "$BASE_SHA" "$HEAD_SHA")"
           printf '%s\n' "$changed_files"
 
-          if printf '%s\n' "$changed_files" | grep -Eq             '^(Dockerfile|\.dockerignore|compose\.ya?ml|\.env\.example|docker/|deploy/)'; then
+          if printf '%s\n' "$changed_files" | grep -Eq             '^(Dockerfile$|\.dockerignore$|compose\.ya?ml$|\.env\.example$|docker/|deploy/|conformity/demo\.py$|conformity/management/commands/(initialize_demo|smoke_demo|loadframeworks)\.py$|conformity/fixtures/|oxomium/(settings|urls)\.py$|\.github/workflows/(ci-pull-request|deploy-demo|release)\.yml$)'; then
             echo "docker=true" >> "$GITHUB_OUTPUT"
           else
             echo "docker=false" >> "$GITHUB_OUTPUT"
@@ -181,7 +185,7 @@ jobs:
     needs: changes
     if: ${{ needs.changes.outputs.docker == 'true' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 30
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -205,3 +209,7 @@ jobs:
             bash -n "$script"
           done
           RUN_REAL_DOCKER_TESTS=1 python3 -m unittest discover -s deploy/demo/tests
+      - name: Build candidate image for demo reconstruction
+        run: docker build --tag oxomium:ci-demo .
+      - name: Rebuild demo twice with real candidate containers and HTTPS
+        run: bash deploy/demo/tests/e2e-rebuild.sh oxomium:ci-demo
