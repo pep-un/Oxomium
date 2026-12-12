@@ -31,31 +31,7 @@
         {% endfor %}
     </nav>
 </div>
-<section class="card border-info mb-3" aria-labelledby="requirement-title">
-    <div class="card-header border-info bg-info bg-opacity-25 d-flex flex-wrap align-items-center justify-content-between gap-2">
-        <h2 class="h4 mb-0" id="requirement-title">Requirement</h2>
-        <span class="badge text-bg-secondary">{{ requirement_count }} Requirements</span>
-    </div>
-    <div class="card-body">
-        <nav class="mb-3 bg-body-tertiary rounded px-3 py-2" aria-label="Requirement hierarchy">
-            <ol class="breadcrumb flex-wrap mb-0">
-                {% for entry in hierarchy %}
-                    <li class="breadcrumb-item text-break">
-                        {% if entry.conformity %}
-                            <a href="{% url 'conformity:conformity_detail' entry.conformity.pk %}">{{ entry.requirement.code }} — {{ entry.requirement.title|default:entry.requirement.name }}</a>
-                        {% else %}
-                            <span>{{ entry.requirement.code }} — {{ entry.requirement.title|default:entry.requirement.name }}</span>
-                        {% endif %}
-                    </li>
-                {% endfor %}
-                <li class="breadcrumb-item active text-break" aria-current="page">{{ conformity.requirement.code }} — {{ conformity.requirement.title|default:conformity.requirement.name }}</li>
-            </ol>
-        </nav>
-
-
-    <p class="mb-0 text-break">{{ conformity.requirement.description|default:"No description provided."|linebreaksbr }}</p>
-    </div>
-</section>
+{% include "conformity/includes/requirement_card.html" with conformity=conformity hierarchy=hierarchy requirement_count=requirement_count only %}
 <div class="row g-3 align-items-start border-top pt-3">
     <div class="col-12 col-lg-8">
         <section aria-labelledby="assessment-title">
