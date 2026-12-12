@@ -589,6 +589,7 @@ class ConformityUpdateView(LoginRequiredMixin, UpdateView):
         ]
         from .services.conformities import applicability_relations
         descendants, ancestors = applicability_relations(self.object)
+        context['has_descendant_assessments'] = descendants.exists()
         context['confirm_exclusion'] = descendants.filter(applicable=True).exists()
         context['confirm_activation'] = (descendants.filter(applicable=False).exists()
                                          or ancestors.filter(applicable=False).exists())
