@@ -187,12 +187,12 @@
 
                     <div>
                         {% if oxomium_demo_instance %}
-                    <div class="alert alert-warning" role="status">
-                        Demonstration instance: all changes are discarded every night at 03:00
-                        server time and on each release. Other visitors can see your changes and uploads.
-                        Do not enter real or sensitive data.
-                    </div>
-                {% endif %}
+                            <div id="demo-notice" class="alert alert-warning">
+                                Demonstration instance: all changes are discarded every night at 03:00
+                                server time and on each release. Other visitors can see your changes and uploads.
+                                Do not enter real or sensitive data.
+                            </div>
+                        {% endif %}
                         {% include "includes/messages.html" %}
 
                         {% block content %}

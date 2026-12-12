@@ -6,11 +6,11 @@ from django.contrib.auth import get_user_model
 from django.contrib.auth.models import Group
 from django.core.management import call_command
 from django.core.management.base import CommandError
-from django.test import TestCase, override_settings
+from django.test import RequestFactory, TestCase, override_settings
 from django.db import DatabaseError
-from django.urls import reverse
+from django.urls import resolve, reverse
 
-from conformity.demo import DEMO_READY_GROUP
+from conformity.demo import DEMO_READY_GROUP, DemoAccountMiddleware
 from conformity.models import Framework, Organization, Requirement
 
 
@@ -89,11 +89,14 @@ class DemoInitializationTests(TestCase):
         self.assertEqual(response.status_code, 200)
         self.assertEqual(response.content.decode(), DEMO_IMAGE)
         self.assertEqual(response['Cache-Control'], 'no-store')
-        self.assertContains(self.client.get(reverse('login')), 'Do not enter real or sensitive data')
-        self.assertContains(self.client.get(reverse('login')), 'Other visitors can see your changes and uploads.')
+        login_page = self.client.get(reverse('login'))
+        self.assertContains(login_page, '<div id="demo-notice" class="alert alert-warning">')
+        self.assertContains(login_page, 'Do not enter real or sensitive data')
+        self.assertContains(login_page, 'Other visitors can see your changes and uploads.')
         self.client.force_login(user)
-        self.assertContains(self.client.get(reverse('conformity:home')),
-                            'Do not enter real or sensitive data')
+        home_page = self.client.get(reverse('conformity:home'))
+        self.assertContains(home_page, '<div id="demo-notice" class="alert alert-warning">')
+        self.assertContains(home_page, 'Do not enter real or sensitive data')
         self.assertEqual(self.client.get(reverse('password_change')).status_code, 403)
         self.assertEqual(self.client.post(reverse('password_change'), {
             'old_password': 'demo-test-password', 'new_password1': 'new-demo-password',
@@ -185,7 +188,26 @@ class DemoInitializationTests(TestCase):
         with self.assertRaisesMessage(CommandError, 'readiness check failed'):
             call_command('smoke_demo', verbosity=0)
 
+    def test_all_password_management_routes_are_blocked(self):
+        user = get_user_model().objects.create_user(username='demo', password='demo-test-password')
+        self.client.force_login(user)
+        for name in ('password_change', 'password_change_done', 'password_reset',
+                     'password_reset_done', 'password_reset_confirm', 'password_reset_complete'):
+            with self.subTest(route=name):
+                kwargs = {'uidb64': 'MQ', 'token': 'invalid'} if name == 'password_reset_confirm' else {}
+                self.assertEqual(self.client.get(reverse(name, kwargs=kwargs)).status_code, 403)
+
+    @override_settings(OXOMIUM_DEMO_INSTANCE=False)
+    def test_middleware_allows_password_management_outside_demo(self):
+        request = RequestFactory().get(reverse('password_change'))
+        match = resolve(request.path)
+        request.resolver_match = match
+        middleware = DemoAccountMiddleware(lambda _request: None)
+        self.assertIsNone(middleware.process_view(request, match.func, match.args, match.kwargs))
+
     @override_settings(OXOMIUM_DEMO_INSTANCE=False)
     def test_normal_installation_is_unaffected(self):
         self.assertEqual(self.client.get(reverse('demo_health')).status_code, 404)
-        self.assertNotContains(self.client.get(reverse('login')), 'Do not enter real or sensitive data')
+        login_page = self.client.get(reverse('login'))
+        self.assertNotContains(login_page, 'id="demo-notice"')
+        self.assertNotContains(login_page, 'Do not enter real or sensitive data')
