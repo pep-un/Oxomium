@@ -1,23 +1,14 @@
-# Hierarchical conformity applicability (#242)
+# Conformity applicability (#242)
 
-N/A is a deliberate business decision. Excluding a conformity excludes all its existing descendants, including intermediate nodes and leaves, in the same organization and requirement tree. Missing intermediate assessments do not break propagation. Newly provisioned descendants of an excluded ancestor inherit N/A. Attempts to reactivate an existing descendant below an excluded ancestor are rejected. Reactivate from the top down; reactivating a parent never implicitly reactivates children. The optional form checkbox copies comments only. Automatic Control/Action evaluation cannot reactivate N/A assessments.
+Two rules apply when the user explicitly changes applicability:
 
-Applicability changes preserve stored leaf scores, comments, responsible users, associations and evidence; N/A scores are not displayed in business exports. Applicable ancestor scores are recomputed from applicable direct children using the existing numerical aggregation; if none have a result, the previous derived score is cleared. Completeness excludes N/A leaves. Propagation and its audit records share the write transaction.
+- Not applicable: mark the selected requirement and every descendant N/A.
+- Applicable: mark the selected requirement, every descendant and every ancestor Applicable. Other branches remain unchanged.
 
-The model save and literal applicability queryset update paths enforce the invariant. Bulk creation and bulk applicability/identity updates are rejected; use individual saves. Existing conformity identities are stable. Raw SQL, raw fixture loading and changes to the requirement tree itself are not covered by the conformity write guard; run the audit command after such operations. Organization row locking serializes normal applicability changes on databases supporting SELECT FOR UPDATE; SQLite uses its database write locking. No schema migration.
+A leaf has no descendants, so the same rules work at all depths. The form's optional checkbox only copies comments; a comment-only edit does not alter applicability. The browser asks for confirmation before submitting a change expected to affect other assessments. The server applies the rules regardless of JavaScript. No new dependency or CSS.
 
-## Existing data
+The existing audited propagation service scopes writes to the selected organization and requirement framework. It retains leaf scores, comments, responsibilities and relationships unless explicitly edited. Applicable ancestor and reactivated subtree aggregates are recomputed from applicable direct children; an empty aggregate is cleared. Completeness excludes N/A leaves, and business exports omit N/A numeric scores. Automatic Control/Action status updates do not reactivate excluded assessments.
 
-Before rollout, back up the database and run:
+No schema migration, model-save override, queryset restriction or bulk data repair. This change targets the application conformity edit workflow and the existing explicit applicability service. Direct ORM writes, admin/import and legacy data are not globally normalized by this change; no existing data is rewritten at deployment. Review pre-existing inconsistent branches separately.
 
-    python manage.py audit_conformity_applicability
-
-It reports IDs of applicable descendants of N/A ancestors, without modifying data. Review the report with the owner. During a maintenance window, explicitly apply the repair:
-
-    python manage.py audit_conformity_applicability --apply
-
-The repair uses the same audited save logic, changes only inconsistent subtrees and recomputes affected ancestor aggregates. Re-run the dry run to confirm zero remaining inconsistencies. No automatic data repair at deployment, because applicability is a business decision. Existing exclusions and audit history are not deleted. A repair can be reverted only by explicit top-down applicability decisions or database restore; no silent automatic reactivation.
-
-## Verification
-
-Run the regression tests for model, form, audit, exports and legacy remediation, then full CI. Manual browser review: exclude a branch without the checkbox, examine root and leaf pages, attempt to reactivate a descendant, reactivate ancestors in order, verify comments, scores and CSV/XLSX. Validate repair on a representative backup before production use.
+Regression tests cover both directions, leaf and node changes, unrelated branches, organization/framework isolation, optional comments, aggregate recalculation, historical values, audit entries, missing intermediate assessments and confirmation metadata. Manual browser review is needed for cancellation/confirmation on Save, Save & Stay and Save & Next.
