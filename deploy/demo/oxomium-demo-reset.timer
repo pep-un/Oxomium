@@ -2,7 +2,7 @@
 Description=Rebuild Oxomium demo every night
 
 [Timer]
-OnCalendar=*-*-* 03:00:00
+OnCalendar=*-*-* 03:00:00 UTC
 AccuracySec=1s
 Persistent=true
 Unit=oxomium-demo-reset.service
