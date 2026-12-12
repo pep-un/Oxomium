@@ -31,6 +31,7 @@ from .tables import ActionTable, AttachmentTable, AuditLogTable, AuditTable, Con
 from .services.attachments import unlink_attachment
 from .services.conformity_associations import associated_queryset, association_tooltip
 from .services.conformity_tree import build_conformity_tree
+from .services.conformity_index import populate_index_counts
 from urllib.parse import urlencode
 from datetime import timedelta, timezone as datetime_timezone
 from django.utils.dateparse import parse_datetime
@@ -413,6 +414,14 @@ class ConformityIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
             "requirement__lft",
             "pk",
         )
+
+
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        table = context['table']
+        rows = table.page.object_list if getattr(table, 'page', None) is not None else table.rows
+        populate_index_counts(row.record for row in rows)
+        return context
 
 
 class ConformityDetailIndexView(LoginRequiredMixin, ListView):

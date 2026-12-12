@@ -278,12 +278,12 @@ class ConformityTable(BaseRichTable):
     )
     requirements = tables.TemplateColumn(
         verbose_name="Requirements",
-        template_code="{{ record.get_leaf|length }}",
+        template_code="{{ record.index_leaf_count }}",
         orderable=False,
         attrs=CENTER,
     )
     completeness = tables.TemplateColumn(
-        template_code="{% include 'conformity/includes/conformity_completeness.html' with conformity=record only %}",
+        template_code="{% if record.index_completeness is None %}N/A{% else %}{{ record.index_completeness }} %{% endif %}",
         orderable=False,
         attrs=CENTER,
     )
