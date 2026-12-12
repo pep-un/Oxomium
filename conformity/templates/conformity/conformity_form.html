@@ -16,7 +16,9 @@
           data-original-applicable="{{ form.initial.applicable|yesno:'true,false' }}"
           data-confirm-exclusion="{{ confirm_exclusion|yesno:'true,false' }}"
           data-confirm-activation="{{ confirm_activation|yesno:'true,false' }}"
-          data-is-leaf="{{ conformity.requirement.is_leaf_node|yesno:'true,false' }}">
+          data-is-leaf="{{ conformity.requirement.is_leaf_node|yesno:'true,false' }}"
+          data-original-responsible="{{ form.initial.responsible|default_if_none:'' }}"
+          data-has-descendants="{{ has_descendant_assessments|yesno:'true,false' }}">
         {% csrf_token %}
         {% bootstrap_form_errors form type='non_fields' %}
 
