@@ -567,7 +567,6 @@ class ConformityUpdateView(LoginRequiredMixin, UpdateView):
             {'requirement': ancestor}
             for ancestor in requirement.get_ancestors().filter(framework_id=requirement.framework_id)
         ]
-        context['requirement_count'] = terminal_requirement_count(requirement)
         return context
 
     def form_valid(self, form):
