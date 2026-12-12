@@ -88,7 +88,7 @@ class ConformityDetailTests(TestCase):
         duplicate_action.associated_findings.add(finding)
         other_action.associated_findings.add(wrong_path_finding)
         response = self.client.get(self.url)
-        self.assertContains(response, "Associated findings")
+        self.assertContains(response, "Findings (1)")
         self.assertContains(response, "Linked through existing actions.")
         for value in ("Linked action", "(Inactive)", "Linked control", "Linked indicator", "Linked finding"):
             self.assertContains(response, value)
@@ -378,7 +378,7 @@ class ConformityDetailTests(TestCase):
         self.assertContains(response, 'class="card mb-3 requirement-card"')
         for category in ("actions", "controls", "indicators", "findings"):
             self.assertContains(
-                response, f'class="btn btn-primary" disabled title="View all {category}"',
+                response, f'class="btn btn-primary" disabled aria-label="View all {category}"',
             )
         self.assertContains(response, 'aria-label="Register a finding (unavailable)"')
         self.assertContains(response, 'Direct attachments unavailable', count=0)
@@ -488,7 +488,8 @@ class ConformityDetailTests(TestCase):
         self.assertIn('class="btn btn-primary" href="%s?conformity_context=%s&amp;association_scope=node"' % (
             reverse("conformity:action_index"), self.conformity.pk,
         ), tree)
-        self.assertIn('class="btn btn-outline-secondary" disabled title="No controls"', tree)
+        self.assertIn('class="btn btn-outline-secondary" disabled aria-label="0 controls"', tree)
+        self.assertIn('title="No associated controls" data-association-tooltip', tree)
         self.assertNotIn('class="btn btn-outline-primary"', tree)
 
     def test_visibility_presets_stay_consistent_across_branches(self):
@@ -510,3 +511,37 @@ class ConformityDetailTests(TestCase):
                 self.assertContains(response, 'data-tree-level="all"' + (' disabled' if depth == 1 else '') + '>')
                 self.assertContains(response, 'data-tree-level="collapse" disabled>')
         self.assertNotContains(self.client.get(self.url), 'aria-label="Tree visibility"')
+
+    def test_association_tooltips_order_scope_and_names(self):
+        action = Action.objects.create(title="Alpha action", organization=self.org)
+        action.associated_conformity.add(self.conformity)
+        second = Action.objects.create(title="Beta action", organization=self.org)
+        second.associated_conformity.add(self.conformity)
+        foreign = Action.objects.create(title="Foreign secret", organization=self.other_org)
+        foreign.associated_conformity.add(self.conformity)
+        audit = Audit.objects.create(organization=self.org, auditor="Auditor")
+        finding = Finding.objects.create(audit=audit, short_description="Shared finding")
+        action.associated_findings.add(finding)
+        second.associated_findings.add(finding)
+        control = Control.objects.create(title="Control <example>", organization=self.org)
+        control.conformity.add(self.conformity)
+        indicator = Indicator.objects.create(name="Indicator example", organization=self.org, responsible=self.user)
+        indicator.conformity.add(self.conformity)
+        url = reverse("conformity:conformity_detail", args=[self.root.pk])
+        response = self.client.get(url, {"association_scope": "subtree"})
+        self.assertEqual(response.context["associated_actions_tooltip"], "2 associated actions\nAlpha action\nBeta action")
+        self.assertEqual(response.context["related_findings_tooltip"], "1 associated finding\nShared finding")
+        row = response.context["tree_rows"][0]
+        self.assertEqual(row["actions_tooltip"], response.context["associated_actions_tooltip"])
+        self.assertEqual(row["findings_tooltip"], response.context["related_findings_tooltip"])
+        self.assertContains(response, "Control &lt;example&gt;")
+        self.assertNotContains(response, "Foreign secret")
+        html = response.content.decode()
+        sidebar = html.split('<aside', 1)[1].split('</aside>', 1)[0]
+        self.assertEqual(sorted(sidebar.index('id="associated-%s"' % key) for key in ("controls", "indicators", "findings", "actions")),
+                         [sidebar.index('id="associated-%s"' % key) for key in ("controls", "indicators", "findings", "actions")])
+        tree = html.split('data-conformity-tree>', 1)[1].split('</section>', 1)[0]
+        positions = [tree.index('aria-label="%s"' % label) for label in ("1 controls", "1 indicators", "1 findings", "2 actions")]
+        self.assertEqual(positions, sorted(positions))
+        empty = self.client.get(url)
+        self.assertEqual(empty.context["associated_actions_tooltip"], "No associated actions")
