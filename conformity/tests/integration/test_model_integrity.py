@@ -54,7 +54,7 @@ class ModelSafetyTests(TestCase):
         self.assertEqual(self.leaf_conf.comment, 'Not applicable')
         propagate_applicable_and_comment(self.root_conf, True, 'Applicable again')
         self.leaf_conf.refresh_from_db()
-        self.assertFalse(self.leaf_conf.applicable)
+        self.assertTrue(self.leaf_conf.applicable)
         self.assertEqual(self.leaf_conf.comment, 'Applicable again')
 
     def test_requirement_codes_are_unique_within_each_sibling_group(self):
