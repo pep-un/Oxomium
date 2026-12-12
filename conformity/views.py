@@ -981,11 +981,15 @@ class IndicatorDetailView(LoginRequiredMixin, DetailView):
 
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
-        indicator = self.get_object()
-
-        context['indicator_point_list'] = IndicatorPoint.objects.filter(
-            indicator=indicator,
-        ).prefetch_related('attachment').order_by('period_start_date')
+        points = list(IndicatorPoint.objects.filter(
+            indicator=self.object,
+        ).select_related('control_user').prefetch_related('attachment').order_by('period_start_date'))
+        today = timezone.localdate()
+        context['indicator_point_list'] = points
+        context['current_point'] = min(
+            (point for point in points if point.period_start_date <= today <= point.period_end_date),
+            key=lambda point: point.pk, default=None,
+        )
         return context
 
 
