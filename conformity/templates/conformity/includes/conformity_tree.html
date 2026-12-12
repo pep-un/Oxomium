@@ -13,7 +13,7 @@
     </div>
     <div class="table-responsive">
         <table class="table table-sm align-middle conformity-tree">
-            <thead><tr><th scope="col">Conformity</th><th scope="col" class="text-center">Completeness</th><th scope="col" class="text-center">Status</th><th scope="col" class="text-center" title="Objects directly associated with this conformity">Associated objects</th><th scope="col">Comment</th></tr></thead>
+            <thead><tr><th scope="col">Conformity</th><th scope="col" class="text-center">Completeness</th><th scope="col" class="text-center">Status</th><th scope="col" class="text-center" title="Objects directly associated with this conformity">Associated objects</th><th scope="col" class="text-center">Notes</th></tr></thead>
             <tbody>
             {% for row in tree_rows %}
                 <tr data-tree-id="{{ row.conformity.pk }}" data-tree-parent="{{ row.parent_id|default_if_none:'' }}" data-tree-depth="{{ row.depth }}"{% if row.depth > 1 %} hidden{% endif %}>
@@ -30,12 +30,21 @@
                     <td class="text-center">{% if not row.conformity.requirement.is_leaf_node %}<span class="badge text-bg-{{ row.completeness|percentage_color }}">{% if row.completeness is None %}N/A{% else %}{{ row.completeness }} %{% endif %}</span>{% else %}<span class="text-body-secondary">–</span>{% endif %}</td>
                     <td class="text-center">{% include "conformity/includes/conformity_status.html" with conformity=row.conformity only %}</td>
                     <td class="text-center text-nowrap">
-                        <span title="Actions" aria-label="{{ row.actions }} actions"><i class="bi bi-arrow-repeat" aria-hidden="true"></i> {{ row.actions }}</span>
-                        <span title="Controls" aria-label="{{ row.controls }} controls"><i class="bi bi-clipboard2-check" aria-hidden="true"></i> {{ row.controls }}</span>
-                        <span title="Indicators" aria-label="{{ row.indicators }} indicators"><i class="bi bi-speedometer" aria-hidden="true"></i> {{ row.indicators }}</span>
-                        <span title="Findings" aria-label="{{ row.findings }} findings"><i class="bi bi-exclamation-diamond" aria-hidden="true"></i> {{ row.findings }}</span>
+                        <div class="btn-group btn-group-sm" role="group" aria-label="Direct associated objects">
+                            {% if row.actions %}<a class="btn btn-outline-primary" href="{% url 'conformity:action_index' %}?conformity_context={{ row.conformity.pk }}&amp;association_scope=node" title="{{ row.actions }} actions" aria-label="{{ row.actions }} actions"><i class="bi bi-arrow-repeat" aria-hidden="true"></i> {{ row.actions }}</a>{% else %}<button type="button" class="btn btn-outline-secondary" disabled title="No actions" aria-label="0 actions"><i class="bi bi-arrow-repeat" aria-hidden="true"></i> 0</button>{% endif %}
+                            {% if row.controls %}<a class="btn btn-outline-primary" href="{% url 'conformity:control_index' %}?conformity_context={{ row.conformity.pk }}&amp;association_scope=node" title="{{ row.controls }} controls" aria-label="{{ row.controls }} controls"><i class="bi bi-clipboard2-check" aria-hidden="true"></i> {{ row.controls }}</a>{% else %}<button type="button" class="btn btn-outline-secondary" disabled title="No controls" aria-label="0 controls"><i class="bi bi-clipboard2-check" aria-hidden="true"></i> 0</button>{% endif %}
+                            {% if row.indicators %}<a class="btn btn-outline-primary" href="{% url 'conformity:indicator_index' %}?conformity_context={{ row.conformity.pk }}&amp;association_scope=node" title="{{ row.indicators }} indicators" aria-label="{{ row.indicators }} indicators"><i class="bi bi-speedometer" aria-hidden="true"></i> {{ row.indicators }}</a>{% else %}<button type="button" class="btn btn-outline-secondary" disabled title="No indicators" aria-label="0 indicators"><i class="bi bi-speedometer" aria-hidden="true"></i> 0</button>{% endif %}
+                            {% if row.findings %}<a class="btn btn-outline-primary" href="{% url 'conformity:finding_index' %}?conformity_context={{ row.conformity.pk }}&amp;association_scope=node" title="{{ row.findings }} findings" aria-label="{{ row.findings }} findings"><i class="bi bi-exclamation-diamond" aria-hidden="true"></i> {{ row.findings }}</a>{% else %}<button type="button" class="btn btn-outline-secondary" disabled title="No findings" aria-label="0 findings"><i class="bi bi-exclamation-diamond" aria-hidden="true"></i> 0</button>{% endif %}
+                        </div>
                     </td>
-                    <td class="small text-break" title="{{ row.conformity.comment }}">{{ row.conformity.comment|truncatechars:100|default:"–" }}</td>
+                    <td class="text-center text-nowrap">
+                        {% if row.conformity.comment %}
+                            <span class="text-primary" tabindex="0" role="img" aria-label="Comment: {{ row.conformity.comment }}" title="{{ row.conformity.comment }}"><i class="bi bi-chat-left-text" aria-hidden="true"></i></span>
+                        {% else %}
+                            <span class="text-body-secondary opacity-50" role="img" aria-label="No comment" title="No comment"><i class="bi bi-chat-left-text" aria-hidden="true"></i></span>
+                        {% endif %}
+                        <span class="text-body-secondary opacity-50 ms-2" role="img" aria-label="Direct attachments unavailable" title="Direct attachments unavailable for conformities"><i class="bi bi-paperclip" aria-hidden="true"></i></span>
+                    </td>
                 </tr>
             {% endfor %}
             </tbody>
