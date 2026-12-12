@@ -355,3 +355,6 @@
     overflow-wrap: anywhere;
     text-align: left;
 }
+
+.conformity-tree th:nth-child(5) { width: 5rem; }
+.conformity-tree th:last-child { width: 6rem; }
