@@ -17,7 +17,7 @@
             </div>
             <ul class="list-group list-group-flush">
                 <li class="list-group-item">
-                    <span>Control </span> <span class="badge text-bg-secondary float-end w-25">{{ control_list.count | default:"-" }} </span>
+                    <span>Control </span> <span class="badge text-bg-secondary float-end w-25">{{ result_total_count | default:"-" }} </span>
                 </li>
                 <li class="list-group-item">
                     <span><i class="bi bi-caret-right-fill"></i> 1st level </span> <span class="badge text-bg-secondary float-end w-25">{{ c1st | default:"-" }} </span>
@@ -26,7 +26,7 @@
                     <span><i class="bi bi-caret-right-fill"></i> 2nd level </span> <span class="badge text-bg-secondary float-end w-25">{{ c2nd | default:"-" }} </span>
                 </li>
                 <li class="list-group-item">
-                    <span>Control Point </span> <span class="badge text-bg-secondary float-end w-25">{{ controlpoint_list.count | default:"-" }} </span>
+                    <span>Control Point </span> <span class="badge text-bg-secondary float-end w-25">{{ controlpoint_total | default:"-" }} </span>
                 </li>
             </ul>
         </div>
@@ -112,7 +112,7 @@
 {% route_url 'conformity:control_export' as export_url %}
 {% include "includes/list_toolbar.html" with create_url=create_url export_url=export_url filter=filter total_count=result_total_count visible_count=result_visible_count is_paginated=result_is_paginated %}
 
-{% if object_list %}
+{% if result_total_count %}
     {% render_table table %}
 {% else %}
     {% include "includes/empty_state.html" with empty_message="No controls have been created yet." create_url=create_url %}

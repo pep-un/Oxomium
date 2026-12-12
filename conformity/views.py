@@ -7,7 +7,7 @@ from django.core.exceptions import PermissionDenied, ValidationError
 from django.contrib.auth.mixins import LoginRequiredMixin
 from django.contrib.contenttypes.models import ContentType
 from django.db import transaction
-from django.db.models import Count, F, Max, Prefetch
+from django.db.models import Count, F, Max, Prefetch, Q
 from django.views.generic import DetailView, ListView, TemplateView
 from django.views.generic.edit import UpdateView, CreateView
 from django_filters import FilterSet
@@ -32,6 +32,7 @@ from .services.attachments import unlink_attachment
 from .services.conformity_associations import associated_queryset, association_tooltip
 from .services.conformity_tree import build_conformity_tree
 from .services.conformity_index import populate_index_counts
+from .services.control_index import populate_control_paths
 from urllib.parse import urlencode
 from datetime import timedelta, timezone as datetime_timezone
 from django.utils.dateparse import parse_datetime
@@ -174,6 +175,20 @@ class AuditIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
 
 class AuditDetailView(LoginRequiredMixin, DetailView):
     model = Audit
+
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        groups = {severity: [] for severity in Finding.Severity.values}
+        for finding in self.object.get_findings():
+            if finding.severity in groups:
+                groups[finding.severity].append(finding)
+        context['critical_findings'] = groups[Finding.Severity.CRITICAL]
+        context['major_findings'] = groups[Finding.Severity.MAJOR]
+        context['minor_findings'] = groups[Finding.Severity.MINOR]
+        context['observation_findings'] = groups[Finding.Severity.OBSERVATION]
+        context['other_findings'] = groups[Finding.Severity.OTHER]
+        context['positive_findings'] = groups[Finding.Severity.POSITIVE]
+        return context
 
 
 class AttachmentUploadViewMixin:
@@ -383,7 +398,9 @@ class FrameworkIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
     template_name = 'conformity/framework_list.html'
 
     def get_queryset(self):
-        return Framework.objects.prefetch_related("requirements").order_by("name", "pk")
+        return Framework.objects.annotate(
+            terminal_count=Count('requirements', filter=Q(requirements__rght=F('requirements__lft') + 1)),
+        ).order_by("name", "pk")
 
 
 class FrameworkDetailView(LoginRequiredMixin, DetailView):
@@ -827,7 +844,7 @@ class ControlIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
             Control.objects
             .select_related("organization")
             .prefetch_related(
-                "conformity__requirement",
+                Prefetch("conformity", queryset=Conformity.objects.select_related("requirement")),
                 Prefetch(
                     "controlpoint_set",
                     queryset=current_points,
@@ -839,19 +856,26 @@ class ControlIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
 
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
+        table = context.get('table')
+        if table is not None:
+            rows = table.page.object_list if getattr(table, 'page', None) is not None else table.rows
+            populate_control_paths(row.record for row in rows)
         if self.request.GET.get('conformity_context'):
             return context  # The scoped list does not display global dashboard counters.
         controls = Control.objects.all()
         points = ControlPoint.objects.all()
         context['controlpoint_list'] = points
-        context['c1st'] = controls.filter(level="1").count()
-        context['c2nd'] = controls.filter(level="2").count()
-        context['cp0x'] = points.filter(status="TOBE").count()
-        context['cp1x'] = points.filter(control__frequency="1").filter(status="TOBE").count()
-        context['cp2x'] = points.filter(control__frequency="2").filter(status="TOBE").count()
-        context['cp4x'] = points.filter(control__frequency="4").filter(status="TOBE").count()
-        context['cp6x'] = points.filter(control__frequency="6").filter(status="TOBE").count()
-        context['cp12x'] = points.filter(control__frequency="12").filter(status="TOBE").count()
+        context.update(controls.aggregate(
+            c1st=Count('pk', filter=Q(level=Control.Level.FIRST)),
+            c2nd=Count('pk', filter=Q(level=Control.Level.SECOND)),
+        ))
+        pending = Q(status=ControlPoint.Status.TOBEEVALUATED)
+        context.update(points.aggregate(
+            controlpoint_total=Count('pk'),
+            cp0x=Count('pk', filter=pending),
+            **{f'cp{frequency.value}x': Count('pk', filter=pending & Q(control__frequency=frequency))
+               for frequency in Control.Frequency},
+        ))
         return context
 
 
@@ -957,11 +981,15 @@ class IndicatorDetailView(LoginRequiredMixin, DetailView):
 
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
-        indicator = self.get_object()
-
-        context['indicator_point_list'] = IndicatorPoint.objects.filter(
-            indicator=indicator,
-        ).prefetch_related('attachment').order_by('period_start_date')
+        points = list(IndicatorPoint.objects.filter(
+            indicator=self.object,
+        ).select_related('control_user').prefetch_related('attachment').order_by('period_start_date'))
+        today = timezone.localdate()
+        context['indicator_point_list'] = points
+        context['current_point'] = min(
+            (point for point in points if point.period_start_date <= today <= point.period_end_date),
+            key=lambda point: point.pk, default=None,
+        )
         return context
 
 
@@ -1128,7 +1156,7 @@ class AuditLogDetailView(LoginRequiredMixin, RichTableMixin, FilterView):
     filterset_class = AuditLogFilter
 
     def get_queryset(self, **kwargs):
-        return LogEntry.objects.all().order_by('-timestamp', '-pk')
+        return LogEntry.objects.select_related('actor', 'content_type').order_by('-timestamp', '-pk')
 
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)

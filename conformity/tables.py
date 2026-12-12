@@ -253,7 +253,7 @@ class FrameworkTable(BaseRichTable):
     publish_by = tables.Column(verbose_name="Published by")
     type = tables.Column(accessor="get_type_display", verbose_name="Type", order_by=("type",))
     requirements = tables.Column(
-        accessor="get_requirements_number",
+        accessor="terminal_count",
         verbose_name="Requirements",
         orderable=False,
         attrs=CENTER,
@@ -358,7 +358,7 @@ class ControlTable(BaseRichTable):
                 {% for conformity in record.conformity.all %}
                     <a href="{% url 'conformity:conformity_detail' conformity.pk %}"
                        class="btn btn-sm btn-outline-secondary w-75 mx-auto"
-                       title="{{ conformity.requirement.title }}">{{ conformity.requirement.full_path }}</a>
+                       title="{{ conformity.requirement.title }}">{{ conformity.requirement.control_index_path }}</a>
                 {% endfor %}
             </div>
         """,
