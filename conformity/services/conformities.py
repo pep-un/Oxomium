@@ -79,42 +79,79 @@ def set_frameworks(organization, frameworks):
             ensure_for_framework(organization, framework_id)
 
 
-def recompute_parent_chain(conformity):
-    """Aggregate this node and its ancestors, one level at a time."""
+def lock_applicability_scope(conformity, using):
+    """Serialize applicability writes within one organization (framework for unowned rows)."""
+    from conformity.models import Framework, Organization, Requirement
+    requirement = Requirement.objects.using(using).get(pk=conformity.requirement_id)
+    if conformity.organization_id is not None:
+        Organization.objects.using(using).select_for_update().get(pk=conformity.organization_id)
+    else:
+        Framework.objects.using(using).select_for_update().get(pk=requirement.framework_id)
+    # Never use cached MPTT coordinates after the requirement tree has changed.
+    conformity.requirement = Requirement.objects.using(using).get(pk=conformity.requirement_id)
+
+
+def subtree_queryset(conformity, using, *, ancestors=False):
+    from conformity.models import Conformity, Requirement
+    req = Requirement.objects.using(using).get(pk=conformity.requirement_id)
+    bounds = ({'requirement__lft__lt': req.lft, 'requirement__rght__gt': req.rght}
+              if ancestors else {'requirement__lft__gt': req.lft, 'requirement__rght__lt': req.rght})
+    return Conformity.objects.using(using).filter(
+        organization_id=conformity.organization_id, requirement__framework_id=req.framework_id,
+        requirement__tree_id=req.tree_id, **bounds,
+    )
+
+
+def has_non_applicable_ancestor(conformity, using=None):
+    if not conformity.requirement_id:
+        return False
+    return subtree_queryset(conformity, using or conformity._state.db or 'default',
+                            ancestors=True).filter(applicable=False).exists()
+
+
+def exclude_descendants(root, using):
+    """Audit the actual N/A transitions only, never touch comments or scores."""
+    return update_with_audit(
+        subtree_queryset(root, using).filter(applicable=True),
+        _validated_applicability=True, applicable=False,
+    )
+
+
+def recompute_parent_chain(conformity, *, applicability_changed=False, using=None):
+    """Aggregate applicable children; clear stale derived results on applicability changes."""
     from conformity.models import Conformity
 
-    with transaction.atomic():
-        current = conformity
-        while current is not None:
-            mean = Conformity.objects.filter(
-                organization=current.organization,
-                requirement__parent=current.requirement,
+    using = using or conformity._state.db or 'default'
+    with transaction.atomic(using=using):
+        ancestors = subtree_queryset(conformity, using, ancestors=True).select_related(
+            'requirement',
+        ).order_by('-requirement__level')
+        for current in [conformity, *ancestors]:
+            if not current.applicable or current.requirement.is_leaf_node():
+                continue
+            mean = Conformity.objects.using(using).filter(
+                organization_id=current.organization_id,
+                requirement__parent_id=current.requirement_id,
                 applicable=True,
                 status__range=(0, 100),
             ).aggregate(mean=models.Avg('status'))['mean']
+            if mean is None and not applicability_changed:
+                continue
+            if applicability_changed and current.status == (int(mean) if mean is not None else None):
+                continue
+            current.status = mean
+            current.status_justification = Conformity.StatusJustification.CONFORMITY
+            current.status_last_update = timezone.now()
+            current.save(using=using, update_fields=['status', 'status_justification', 'status_last_update'])
             if mean is not None:
-                current.status = mean
-                current.status_justification = Conformity.StatusJustification.CONFORMITY
-                current.status_last_update = timezone.now()
-                current.save(update_fields=['status', 'status_justification', 'status_last_update'])
-            current = current.get_parent()
+                current.status = int(mean)
 
 
 def propagate_applicable_and_comment(root, applicable, comment=None):
-    """Apply explicit edits to descendants; re-enable ancestors when needed."""
-    from conformity.models import Conformity
-
-    with transaction.atomic():
-        if not root.requirement.is_leaf_node() and (not applicable or comment is not None):
-            changes = {'applicable': applicable}
-            if comment is not None:
-                changes['comment'] = comment
-            update_with_audit(Conformity.objects.filter(
-                organization=root.organization,
-                requirement__in=root.requirement.get_descendants(),
-            ), **changes)
-        if applicable and root.requirement.is_child_node():
-            update_with_audit(Conformity.objects.filter(
-                organization=root.organization,
-                requirement__in=root.requirement.get_ancestors(),
-            ), applicable=True)
+    """Persist explicit root applicability and optionally copy comments, never reactivate children."""
+    using = root._state.db or 'default'
+    with transaction.atomic(using=using):
+        root.applicable = applicable
+        root.save(using=using, update_fields=['applicable'])
+        if comment is not None:
+            update_with_audit(subtree_queryset(root, using), comment=comment)
