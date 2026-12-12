@@ -7,7 +7,7 @@ from django.core.exceptions import PermissionDenied, ValidationError
 from django.contrib.auth.mixins import LoginRequiredMixin
 from django.contrib.contenttypes.models import ContentType
 from django.db import transaction
-from django.db.models import Count, F, Max, Prefetch
+from django.db.models import Count, F, Max, Prefetch, Q
 from django.views.generic import DetailView, ListView, TemplateView
 from django.views.generic.edit import UpdateView, CreateView
 from django_filters import FilterSet
@@ -863,14 +863,17 @@ class ControlIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
         controls = Control.objects.all()
         points = ControlPoint.objects.all()
         context['controlpoint_list'] = points
-        context['c1st'] = controls.filter(level="1").count()
-        context['c2nd'] = controls.filter(level="2").count()
-        context['cp0x'] = points.filter(status="TOBE").count()
-        context['cp1x'] = points.filter(control__frequency="1").filter(status="TOBE").count()
-        context['cp2x'] = points.filter(control__frequency="2").filter(status="TOBE").count()
-        context['cp4x'] = points.filter(control__frequency="4").filter(status="TOBE").count()
-        context['cp6x'] = points.filter(control__frequency="6").filter(status="TOBE").count()
-        context['cp12x'] = points.filter(control__frequency="12").filter(status="TOBE").count()
+        context.update(controls.aggregate(
+            c1st=Count('pk', filter=Q(level=Control.Level.FIRST)),
+            c2nd=Count('pk', filter=Q(level=Control.Level.SECOND)),
+        ))
+        pending = Q(status=ControlPoint.Status.TOBEEVALUATED)
+        context.update(points.aggregate(
+            controlpoint_total=Count('pk'),
+            cp0x=Count('pk', filter=pending),
+            **{f'cp{frequency.value}x': Count('pk', filter=pending & Q(control__frequency=frequency))
+               for frequency in Control.Frequency},
+        ))
         return context
 
 
