@@ -1,0 +1,30 @@
+{% for event in events %}
+<li class="list-group-item border-0 border-start rounded-0 py-1 px-2">
+    <div class="d-flex flex-wrap align-items-baseline gap-2">
+        <i class="bi bi-{{ event.icon }} text-{{ event.color }}" aria-hidden="true"></i>
+        <span class="fw-semibold">{{ event.type }}</span>
+        <span class="text-body-secondary">{{ event.author }}</span>
+        <time class="text-body-secondary ms-auto" datetime="{{ event.timestamp|date:'c' }}">{{ event.timestamp|date:"d-M-Y H:i T" }}</time>
+    </div>
+    {% for change in event.changes %}
+    <div class="ms-4 text-break">
+        <span class="fw-medium">{{ change.field }}:</span>
+        {% if change.operation %}
+            {{ change.operation }}: {{ change.objects|join:", " }}
+        {% else %}
+            {% if change.before|stringformat:"s"|length > 80 or change.after|stringformat:"s"|length > 80 %}
+            <details class="d-inline">
+                <summary>{{ change.before|default_if_none:"–"|truncatechars:40 }} → {{ change.after|default_if_none:"–"|truncatechars:40 }}</summary>
+                <span class="d-block text-body-secondary">{{ change.before|default_if_none:"–" }}</span>
+                <span class="d-block">{{ change.after|default_if_none:"–" }}</span>
+            </details>
+            {% else %}
+            <span class="text-body-secondary">{{ change.before|default_if_none:"–" }}</span> <span aria-hidden="true">→</span><span class="visually-hidden"> to </span> {{ change.after|default_if_none:"–" }}
+            {% endif %}
+        {% endif %}
+    </div>
+    {% empty %}
+    <div class="ms-4 text-body-secondary">No displayable changes.</div>
+    {% endfor %}
+</li>
+{% endfor %}
