@@ -408,12 +408,15 @@ document.querySelectorAll('[data-audit-timeline]').forEach((timeline) => {
     const content = timeline.querySelector('[data-audit-content]');
     let controller;
     let requestId = 0;
+    let activeParams = new URLSearchParams();
     const load = async (cursor = '') => {
         if (controller) controller.abort();
         controller = new AbortController();
         const current = ++requestId;
         const form = content.querySelector('[data-audit-filters]');
-        const params = new URLSearchParams(form ? new FormData(form) : undefined);
+        // A cursor is bound to the exact filters of the first batch, including
+        // the distinction between omitted filters and explicit all selections.
+        const params = cursor ? new URLSearchParams(activeParams) : new URLSearchParams(form ? new FormData(form) : undefined);
         if (cursor) params.set('cursor', cursor);
         const more = content.querySelector('[data-audit-more]');
         if (more) more.disabled = true;
@@ -438,6 +441,7 @@ document.querySelectorAll('[data-audit-timeline]').forEach((timeline) => {
                 more.disabled = !next.dataset.cursor;
                 status.textContent = next.dataset.cursor ? 'More events loaded.' : 'End of history.';
             } else {
+                activeParams = new URLSearchParams(params);
                 const incomingForm = fragment.content.querySelector('[data-audit-filters]');
                 if (!incomingForm) throw new Error('Invalid history response');
                 if (form) {
@@ -451,8 +455,21 @@ document.querySelectorAll('[data-audit-timeline]').forEach((timeline) => {
         } catch (error) {
             if (error.name === 'AbortError' || current !== requestId) return;
             if (status) {
-                status.textContent = 'Unable to load history. Retry using the button or change filters.';
-                if (more) more.disabled = !more.dataset.cursor;
+                status.textContent = 'Unable to load history.';
+                if (cursor) {
+                    if (more) more.disabled = !more.dataset.cursor;
+                } else {
+                    content.querySelector('[data-audit-events]')?.replaceChildren();
+                    content.querySelector('[data-audit-empty]')?.remove();
+                    if (more) more.disabled = true;
+                    content.querySelector('[data-audit-full]')?.removeAttribute('href');
+                    const retry = document.createElement('button');
+                    retry.type = 'button';
+                    retry.className = 'btn btn-sm btn-outline-secondary ms-2';
+                    retry.dataset.auditRetry = '';
+                    retry.textContent = 'Retry';
+                    status.append(retry);
+                }
             } else {
                 content.innerHTML = '<p class="text-danger">Unable to load history.</p><button type="button" class="btn btn-sm btn-outline-secondary" data-audit-retry>Retry</button>';
             }
