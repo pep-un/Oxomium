@@ -1,0 +1,56 @@
+name: Demo · SSH connectivity
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - issue-158-demo-deployment
+    paths:
+      - '.github/workflows/test-demo-ssh.yml'
+
+permissions: {}
+
+jobs:
+  ssh-probe:
+    name: Verify restricted SSH connection
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    environment: demo
+    env:
+      DEMO_HOST: ${{ vars.DEMO_HOST }}
+      DEMO_SSH_USER: ${{ vars.DEMO_SSH_USER }}
+      DEMO_SSH_PORT: ${{ vars.DEMO_SSH_PORT }}
+    steps:
+      - name: Authenticate and verify forced-command rejection
+        shell: bash
+        env:
+          SSH_PRIVATE_KEY: ${{ secrets.DEMO_SSH_PRIVATE_KEY }}
+          SSH_KNOWN_HOSTS: ${{ secrets.DEMO_SSH_KNOWN_HOSTS }}
+        run: |
+          set -euo pipefail
+          [[ "$DEMO_HOST" =~ ^[A-Za-z0-9][A-Za-z0-9.-]*$ ]]
+          [[ "$DEMO_SSH_USER" == oxomium-demo ]]
+          port="${DEMO_SSH_PORT:-22}"
+          [[ "$port" =~ ^[1-9][0-9]{0,4}$ ]] && (( port <= 65535 ))
+          : "${SSH_PRIVATE_KEY:?Missing deployment key}"
+          : "${SSH_KNOWN_HOSTS:?Missing pinned host key}"
+          umask 077
+          directory="$(mktemp -d)"
+          trap 'rm -rf -- "$directory"' EXIT
+          printf '%s\n' "$SSH_PRIVATE_KEY" > "$directory/key"
+          printf '%s\n' "$SSH_KNOWN_HOSTS" > "$directory/known_hosts"
+          status=0
+          output="$(timeout 35s ssh -T -i "$directory/key" -p "$port" \
+            -o BatchMode=yes -o IdentitiesOnly=yes -o ClearAllForwardings=yes \
+            -o StrictHostKeyChecking=yes -o UserKnownHostsFile="$directory/known_hosts" \
+            -o GlobalKnownHostsFile=/dev/null -o ConnectTimeout=15 \
+            "$DEMO_SSH_USER@$DEMO_HOST" 'id' 2>&1)" || status=$?
+          if [[ "$status" == 1 && "$output" == 'Demo trigger unavailable or rejected' ]]; then
+            echo 'SSH authenticated; arbitrary command rejected by the deployment gateway.'
+          else
+            printf 'SSH probe failed (exit %s).\n' "$status"
+            if [[ "$status" == 255 || "$status" == 124 ]]; then
+              printf '%s\n' "$output"
+            fi
+            exit 1
+          fi

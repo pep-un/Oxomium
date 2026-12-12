@@ -118,18 +118,22 @@ jobs:
         if: ${{ env.SONAR_TOKEN != '' }}
         run: |
           coverage run manage.py test
+          coverage run --append -m unittest discover -s deploy/demo/tests
+          coverage report --include='conformity/demo.py,conformity/management/commands/initialize_demo.py,conformity/management/commands/smoke_demo.py' --show-missing
           coverage xml
       - name: SonarCloud Scan
         if: ${{ env.SONAR_TOKEN != '' }}
         uses: SonarSource/sonarqube-scan-action@70bad232163b09d998ea0707ee80c0ec80798c16 # v8
+        with:
+          args: -Dsonar.qualitygate.wait=true -Dsonar.qualitygate.timeout=300
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
 
-  docker_validation:
-    name: Docker Validation
+  docker_lint:
+    name: Docker Lint
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 10
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -145,6 +149,36 @@ jobs:
           docker compose config --quiet
           docker compose --project-directory . -f deploy/docker/system-nginx.yaml config --quiet
           docker compose --project-directory . -f deploy/docker/integrated-nginx.yaml config --quiet
+          cp deploy/demo/env.example deploy/demo/.env
+          docker compose --env-file deploy/demo/.env -f deploy/demo/compose.yaml config --quiet
+          rm deploy/demo/.env
+
+  demo_unit_tests:
+    name: Demo Unit Tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - name: Check deployment script syntax
+        run: |
+          bash -n deploy/demo/rebuild-demo.sh
+          bash -n deploy/demo/tests/e2e-rebuild.sh
+          for script in scripts/validate_release_tag.sh deploy/demo/demo-ssh-gate.sh; do
+            bash -n "$script"
+          done
+      - name: Run deployment unit and Docker guard tests
+        run: RUN_REAL_DOCKER_TESTS=1 python3 -m unittest discover -s deploy/demo/tests
+
+  docker_validation:
+    name: Docker Validation
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - name: Prepare Compose environment
+        run: cp .env.example .env
       - name: Build Compose web image
         run: docker compose --project-name oxomium-ci build web
       - name: Tag validated image

@@ -1,0 +1,29 @@
+# Add these two directives once in the Nginx http context:
+# limit_req_zone $binary_remote_addr zone=oxomium_demo_rate:10m rate=10r/s;
+# limit_conn_zone $binary_remote_addr zone=oxomium_demo_conn:10m;
+# Integrate these locations in the host's existing HTTPS virtual host.
+# HTTP-to-HTTPS redirection and TLS certificates remain host-managed.
+# Gunicorn uses a filesystem Unix socket; the container has no IP network.
+# Add to the HTTPS server block: add_header Strict-Transport-Security "max-age=31536000" always;
+location /static/ {
+    alias /var/opt/oxomium-demo/storage/staticfiles/;
+    disable_symlinks on from=/var/opt/oxomium-demo/storage/staticfiles/;
+    access_log off;
+    expires 1h;
+}
+
+location / {
+    proxy_pass http://unix:/var/opt/oxomium-demo/storage/run/gunicorn.sock;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $remote_addr;
+    # Set (never trust or append) the header from the client.
+    proxy_set_header X-Forwarded-Proto $scheme;
+    proxy_redirect off;
+    proxy_hide_header Strict-Transport-Security;
+    client_max_body_size 25m;
+    limit_req zone=oxomium_demo_rate burst=30 nodelay;
+    limit_req_status 429;
+    limit_conn oxomium_demo_conn 10;
+    limit_conn_status 429;
+}

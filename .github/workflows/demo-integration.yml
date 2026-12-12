@@ -1,0 +1,51 @@
+name: Demo · Integration
+
+on:
+  workflow_dispatch:
+  pull_request:
+    branches:
+      - main
+    types: [labeled, synchronize, reopened]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: demo-integration-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+env:
+  SECRET_KEY: ci-only-not-for-production
+
+jobs:
+  demo_integration:
+    name: Demo Integration
+    if: ${{ github.event_name == 'workflow_dispatch' || contains(github.event.pull_request.labels.*.name, 'demo-integration') }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - name: Install host-matched Docker for disposable integration runner
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_ACTIONS" == true && "$RUNNER_ENVIRONMENT" == github-hosted ]]
+          . /etc/os-release
+          [[ "$ID" == ubuntu && "$VERSION_CODENAME" == noble ]]
+          sudo install -d -m 755 /etc/apt/keyrings
+          sudo curl --fail --silent --show-error --proto '=https' https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker-ci.asc
+          sudo chmod a+r /etc/apt/keyrings/docker-ci.asc
+          if ! grep -Rqs 'download.docker.com/linux/ubuntu' /etc/apt/sources.list /etc/apt/sources.list.d; then
+            printf 'deb [arch=%s signed-by=/etc/apt/keyrings/docker-ci.asc] https://download.docker.com/linux/ubuntu noble stable\n' "$(dpkg --print-architecture)" | sudo tee /etc/apt/sources.list.d/docker-ci.list >/dev/null
+          fi
+          sudo apt-get update -qq
+          version='5:29.10.2-1~ubuntu.24.04~noble'
+          sudo apt-get install -y --no-install-recommends --no-remove docker-ce="$version" docker-ce-cli="$version" docker-ce-rootless-extras="$version" containerd.io docker-compose-plugin=5.8.1-1~ubuntu.24.04~noble docker-buildx-plugin uidmap slirp4netns dbus-user-session
+          sudo systemctl start docker.service
+          [[ "$(docker --host unix:///var/run/docker.sock version --format '{{.Server.Version}}')" == 29.10.2 ]]
+          docker compose version
+          command -v dockerd-rootless-setuptool.sh
+      - name: Build candidate image
+        run: docker build --tag oxomium:ci-demo .
+      - name: Exercise initial, nightly and second-digest reconstruction
+        run: bash deploy/demo/tests/e2e-rebuild.sh oxomium:ci-demo
