@@ -199,6 +199,7 @@ class AttachmentFilter(FilterSet):
 
 
 class AuditLogFilter(FilterSet):
+    timeline = CharFilter(method='filter_timeline', widget=forms.HiddenInput, label='Timeline context')
     object_repr = CharFilter(
         lookup_expr='icontains',
         label='Object',
@@ -237,6 +238,9 @@ class AuditLogFilter(FilterSet):
             'object_repr', 'object_pk', 'content_type', 'action', 'actor',
             'remote_addr', 'timestamp_after', 'timestamp_before',
         ]
+
+    def filter_timeline(self, queryset, name, value):
+        return queryset  # Validated and applied together with object scope in qs.
 
     def filter_action(self, queryset, name, values):
         if not values:
