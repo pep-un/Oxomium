@@ -71,10 +71,29 @@ trap 'exit 130' INT
 trap 'exit 143' TERM
 # Keep the root-owned sticky workspace writable for the trusted CI runner.
 # Provision a second daemon ONLY on this ephemeral runner. Never stop the main daemon.
-if ! command -v dockerd-rootless-setuptool.sh >/dev/null || ! command -v newuidmap >/dev/null || ! command -v slirp4netns >/dev/null; then
-    sudo apt-get update -qq
-    sudo apt-get install -y --no-install-recommends docker-ce-rootless-extras uidmap slirp4netns dbus-user-session
+# The hosted runner can ship Docker CE without its rootless extras or APT source.
+# Use the official signed repository on the pinned Ubuntu CI runner only.
+sudo apt-get update -qq
+sudo apt-get install -y --no-install-recommends uidmap slirp4netns dbus-user-session
+if ! command -v dockerd-rootless-setuptool.sh >/dev/null; then
+    if ! apt-cache show docker-ce-rootless-extras >/dev/null 2>&1; then
+        . /etc/os-release
+        [[ "$ID" == ubuntu && "$VERSION_CODENAME" == noble ]] || exit 1
+        sudo install -d -m 755 /etc/apt/keyrings
+        sudo curl --fail --silent --show-error --proto '=https' \
+            https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker-ci.asc
+        sudo chmod a+r /etc/apt/keyrings/docker-ci.asc
+        printf 'deb [arch=%s signed-by=/etc/apt/keyrings/docker-ci.asc] https://download.docker.com/linux/ubuntu noble stable\n' \
+            "$(dpkg --print-architecture)" | sudo tee /etc/apt/sources.list.d/docker-ci.list >/dev/null
+        sudo apt-get update -qq
+    fi
+    # Match the installed engine rather than upgrading/replacing the witness daemon.
+    version="$(dpkg-query -W -f='${Version}' docker-ce)"
+    sudo apt-get install -y --no-install-recommends --no-remove --no-upgrade \
+        "docker-ce-rootless-extras=$version"
 fi
+command -v dockerd-rootless-setuptool.sh
+command -v rootlesskit
 # Ubuntu runner AppArmor policy can prevent user namespaces. This CI-only
 # adjustment is not an installation recommendation for Debian.
 if [[ -e /proc/sys/kernel/apparmor_restrict_unprivileged_userns ]]; then
