@@ -24,3 +24,15 @@ def associated_queryset(queryset, conformity, subtree=False):
         actions = Action.objects.filter(organization_id=org, associated_conformity__in=nodes)
         return queryset.filter(audit__organization_id=org, actions__in=actions).distinct()
     raise ValueError("Unsupported conformity association model")
+
+
+def association_tooltip(category, names):
+    """Plain-text tooltip with a count followed by one object name per line."""
+    singular = {'controls': 'control', 'indicators': 'indicator',
+                'findings': 'finding', 'actions': 'action'}[category]
+    if not names:
+        return f'No associated {category}'
+    label = singular if len(names) == 1 else category
+    return '\n'.join([f'{len(names)} associated {label}', *(
+        ' '.join(str(name).split()) for name in names
+    )])
