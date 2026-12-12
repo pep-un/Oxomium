@@ -126,8 +126,9 @@
             {% endif %}
         </nav>
         </div>
-        <div class="card mb-2 association-card">
-    <div class="card-header d-flex align-items-center gap-1 py-1 px-2">
+        <div class="list-group association-group">
+        <div class="list-group-item p-0 association-group-item">
+    <div class="d-flex align-items-center gap-1 py-1 px-2">
         <button type="button" class="btn btn-sm text-start flex-grow-1 fw-semibold association-toggle px-0" data-bs-toggle="collapse" data-bs-target="#associated-controls" aria-controls="associated-controls" aria-expanded="{% if associated_controls_count %}true{% else %}false{% endif %}">
             <i class="bi bi-chevron-down me-1" aria-hidden="true"></i><i class="bi bi-clipboard2-check me-1" aria-hidden="true"></i>Controls ({{ associated_controls_count }})
         </button>
@@ -137,9 +138,9 @@
         </div>
     </div>
     <div id="associated-controls" class="collapse{% if associated_controls_count %} show{% endif %}">
-        <div class="card-body p-2 small">
+        <div class="border-top small">
             
-            <div class="list-group">
+            <div class="list-group list-group-flush">
                 {% for control in associated_controls %}
                     <a class="list-group-item py-1 px-2 list-group-item-action text-break" href="{% url 'conformity:control_detail' control.pk %}">{{ control.title }}</a>
                 {% empty %}
@@ -150,8 +151,8 @@
     </div>
 </div>
 
-        <div class="card mb-2 association-card">
-    <div class="card-header d-flex align-items-center gap-1 py-1 px-2">
+        <div class="list-group-item p-0 association-group-item">
+    <div class="d-flex align-items-center gap-1 py-1 px-2">
         <button type="button" class="btn btn-sm text-start flex-grow-1 fw-semibold association-toggle px-0" data-bs-toggle="collapse" data-bs-target="#associated-indicators" aria-controls="associated-indicators" aria-expanded="{% if associated_indicators_count %}true{% else %}false{% endif %}">
             <i class="bi bi-chevron-down me-1" aria-hidden="true"></i><i class="bi bi-speedometer me-1" aria-hidden="true"></i>Indicators ({{ associated_indicators_count }})
         </button>
@@ -161,9 +162,9 @@
         </div>
     </div>
     <div id="associated-indicators" class="collapse{% if associated_indicators_count %} show{% endif %}">
-        <div class="card-body p-2 small">
+        <div class="border-top small">
             
-            <div class="list-group">
+            <div class="list-group list-group-flush">
                 {% for indicator in associated_indicators %}
                     <a class="list-group-item py-1 px-2 list-group-item-action text-break" href="{% url 'conformity:indicator_detail' indicator.pk %}">{{ indicator.name }}</a>
                 {% empty %}
@@ -174,8 +175,8 @@
     </div>
 </div>
 
-        <div class="card mb-2 association-card">
-    <div class="card-header d-flex align-items-center gap-1 py-1 px-2">
+        <div class="list-group-item p-0 association-group-item">
+    <div class="d-flex align-items-center gap-1 py-1 px-2">
         <button type="button" class="btn btn-sm text-start flex-grow-1 fw-semibold association-toggle px-0" data-bs-toggle="collapse" data-bs-target="#associated-findings" aria-controls="associated-findings" aria-expanded="{% if related_findings_count %}true{% else %}false{% endif %}">
             <i class="bi bi-chevron-down me-1" aria-hidden="true"></i><i class="bi bi-exclamation-diamond me-1" aria-hidden="true"></i>Findings ({{ related_findings_count }})
         </button>
@@ -186,10 +187,10 @@
         </div>
     </div>
     <div id="associated-findings" class="collapse{% if related_findings_count %} show{% endif %}">
-        <div class="card-body p-2 small">
+        <div class="border-top small">
             
-                <p class="text-body-secondary mb-2">Linked through existing actions.</p>
-            <div class="list-group">
+                <p class="text-body-secondary px-2 pt-2 mb-1">Linked through existing actions.</p>
+            <div class="list-group list-group-flush">
                 {% for finding in related_findings %}
                     <a class="list-group-item py-1 px-2 list-group-item-action d-flex flex-wrap justify-content-between align-items-center gap-2" href="{% url 'conformity:finding_detail' finding.pk %}">
                         <span class="text-break">{{ finding.short_description }}{% if finding.archived %} <span class="text-body-secondary">(Archived)</span>{% endif %}</span>
@@ -203,8 +204,8 @@
     </div>
 </div>
 
-        <div class="card mb-2 association-card">
-    <div class="card-header d-flex align-items-center gap-1 py-1 px-2">
+        <div class="list-group-item p-0 association-group-item">
+    <div class="d-flex align-items-center gap-1 py-1 px-2">
         <button type="button" class="btn btn-sm text-start flex-grow-1 fw-semibold association-toggle px-0" data-bs-toggle="collapse" data-bs-target="#associated-actions" aria-controls="associated-actions" aria-expanded="{% if associated_actions_count %}true{% else %}false{% endif %}">
             <i class="bi bi-chevron-down me-1" aria-hidden="true"></i><i class="bi bi-arrow-repeat me-1" aria-hidden="true"></i>Actions ({{ associated_actions_count }})
         </button>
@@ -214,9 +215,9 @@
         </div>
     </div>
     <div id="associated-actions" class="collapse{% if associated_actions_count %} show{% endif %}">
-        <div class="card-body p-2 small">
+        <div class="border-top small">
             
-            <div class="list-group">
+            <div class="list-group list-group-flush">
                 {% for action in associated_actions %}
                     <a class="list-group-item py-1 px-2 list-group-item-action d-flex flex-wrap justify-content-between align-items-center gap-2" href="{% url 'conformity:action_form' action.pk %}">
                         <span class="text-break">{{ action.title }}{% if not action.active %} <span class="text-body-secondary">(Inactive)</span>{% endif %}</span>
@@ -229,6 +230,7 @@
         </div>
     </div>
 </div>
+        </div>
     </aside>
 
 </div>
