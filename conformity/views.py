@@ -7,7 +7,7 @@ from django.core.exceptions import PermissionDenied, ValidationError
 from django.contrib.auth.mixins import LoginRequiredMixin
 from django.contrib.contenttypes.models import ContentType
 from django.db import transaction
-from django.db.models import Count, F, Prefetch
+from django.db.models import Count, F, Max, Prefetch
 from django.views.generic import DetailView, ListView, TemplateView
 from django.views.generic.edit import UpdateView, CreateView
 from django_filters import FilterSet
@@ -473,6 +473,14 @@ class ConformityDetailView(LoginRequiredMixin, DetailView):
         scope = 'subtree' if subtree else 'node'
         context.update(self.get_hierarchy_context())
         tree_rows, tree_levels = build_conformity_tree(conformity, include_associations=True)
+        # Keep the visibility toolbar stable across all branches of the framework.
+        max_tree_depth = max(tree_levels, default=0)
+        framework_depth = 0
+        if tree_rows:
+            framework_depth = Requirement.objects.filter(
+                framework_id=conformity.requirement.framework_id,
+            ).aggregate(max_depth=Max('level'))['max_depth'] or 0
+        visibility_levels = range(1, max(framework_depth, max_tree_depth) + 1)
         # Root-level rows already aggregate every available descendant leaf once.
         completion_total = sum(row['total'] for row in tree_rows if row['parent_id'] is None)
         completion_evaluated = sum(row['evaluated'] for row in tree_rows if row['parent_id'] is None)
@@ -502,6 +510,8 @@ class ConformityDetailView(LoginRequiredMixin, DetailView):
             last_status_entry=last_status_entry,
             tree_rows=tree_rows,
             tree_levels=tree_levels,
+            visibility_levels=visibility_levels,
+            max_tree_depth=max_tree_depth,
             completion_total=completion_total,
             completion_evaluated=completion_evaluated,
             association_scope=scope,
