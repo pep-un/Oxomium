@@ -13,7 +13,7 @@ def update_with_audit(queryset, *, _validated_applicability=False, **changes):
     if queryset.model._meta.label_lower == 'conformity.conformity' and 'applicable' in changes and not _validated_applicability:
         return queryset.update(**changes)
     with transaction.atomic(using=queryset.db):
-        instances = list(queryset.select_for_update())
+        instances = list(queryset.order_by('pk').select_for_update())
         if not instances:
             return 0
         selected = queryset.model.objects.using(queryset.db).filter(
