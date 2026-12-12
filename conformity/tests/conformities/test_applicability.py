@@ -152,3 +152,48 @@ class HierarchicalApplicabilityTests(TestCase):
         response = self.client.get(reverse('conformity:conformity_form', args=[self.first.pk]))
         self.assertContains(response, 'data-confirm-activation="true"')
         self.assertContains(response, 'data-original-applicable="false"')
+
+    def test_assignment_strictly_downward_and_removal(self):
+        new_owner = get_user_model().objects.create_user(username='new-responsible')
+        outside = (self.root, self.sibling, self.other_leaf, self.other_org, self.other_framework)
+        for node in outside:
+            Conformity.objects.filter(pk=node.pk).update(responsible=self.user)
+        self.refresh()
+        self.save_applicability(self.first, False)
+        self.save_applicability(self.branch, True, responsible=new_owner.pk)
+        for node in (self.branch, self.first, self.second):
+            self.assertEqual(node.responsible, new_owner)
+        for node in outside:
+            self.assertEqual(node.responsible, self.user)
+        self.assertFalse(self.first.applicable)
+        self.assertTrue(LogEntry.objects.get_for_object(self.first).filter(
+            actor=self.user, changes__has_key='responsible',
+        ).exists())
+        self.save_applicability(self.branch, True, responsible='')
+        for node in (self.branch, self.first, self.second):
+            self.assertIsNone(node.responsible)
+        for node in outside:
+            self.assertEqual(node.responsible, self.user)
+
+    def test_leaf_assignment_never_changes_ancestors_or_siblings(self):
+        new_owner = get_user_model().objects.create_user(username='leaf-responsible')
+        self.save_applicability(self.branch, True, responsible=self.user.pk)
+        self.save_applicability(self.first, True, responsible=new_owner.pk)
+        self.assertEqual(self.first.responsible, new_owner)
+        self.assertEqual(self.branch.responsible, self.user)
+        self.assertEqual(self.second.responsible, self.user)
+        self.assertIsNone(self.root.responsible)
+        self.save_applicability(self.first, True, responsible='')
+        self.assertIsNone(self.first.responsible)
+        self.assertEqual(self.branch.responsible, self.user)
+        self.assertEqual(self.second.responsible, self.user)
+
+    def test_reactivation_does_not_copy_unchanged_assignment(self):
+        self.save_applicability(self.branch, True, responsible=self.user.pk)
+        self.save_applicability(self.first, True, responsible='')
+        self.save_applicability(self.branch, False)
+        self.save_applicability(self.branch, True)
+        self.assertTrue(self.first.applicable)
+        self.assertIsNone(self.first.responsible)
+        self.assertEqual(self.branch.responsible, self.user)
+        self.assertEqual(self.second.responsible, self.user)
