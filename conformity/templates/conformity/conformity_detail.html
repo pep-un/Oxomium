@@ -2,10 +2,10 @@
 {% load ui_tags %}
 
 {% block header %}
-    {% url 'conformity:conformity_detail_index' conformity.organization_id conformity.requirement.framework_id as back_url %}
+    {% url 'conformity:conformity_index' as back_url %}
     {% url 'conformity:conformity_form' conformity.pk as edit_url %}
     {% with detail_title=conformity.requirement.full_path|add:" — "|add:conformity.requirement.title %}
-        {% include "includes/detail_header.html" with back_url=back_url back_label="Back to conformity review" detail_title=detail_title %}
+        {% include "includes/detail_header.html" with back_url=back_url back_label="Back to conformities" detail_title=detail_title %}
     {% endwith %}
 {% endblock %}
 
@@ -30,6 +30,26 @@
             {% endif %}
         {% endfor %}
     </nav>
+    <div class="dropdown">
+        <button type="button" class="btn btn-sm btn-secondary dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="bi bi-file-earmark-arrow-down-fill" aria-hidden="true"></i> Export
+        </button>
+        {% url 'conformity:conformity_node_export' conformity.pk as export_url %}
+        <ul class="dropdown-menu dropdown-menu-end">
+            <li><h6 class="dropdown-header">Entire framework</h6></li>
+            <li><a class="dropdown-item" href="{{ export_url }}?scope=framework&amp;format=csv">CSV Format</a></li>
+            <li><a class="dropdown-item" href="{{ export_url }}?scope=framework&amp;format=xlsx">Excel Format</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><h6 class="dropdown-header">Current subtree</h6></li>
+            {% if conformity.requirement.is_root_node %}
+                <li><span class="dropdown-item disabled" aria-disabled="true">CSV Format</span></li>
+                <li><span class="dropdown-item disabled" aria-disabled="true">Excel Format</span></li>
+            {% else %}
+                <li><a class="dropdown-item" href="{{ export_url }}?scope=subtree&amp;format=csv">CSV Format</a></li>
+                <li><a class="dropdown-item" href="{{ export_url }}?scope=subtree&amp;format=xlsx">Excel Format</a></li>
+            {% endif %}
+        </ul>
+    </div>
 </div>
 {% include "conformity/includes/requirement_card.html" with conformity=conformity hierarchy=hierarchy only %}
 <div class="row g-3 align-items-start">
