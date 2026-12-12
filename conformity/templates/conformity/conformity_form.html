@@ -16,28 +16,7 @@
         {% csrf_token %}
         {% bootstrap_form_errors form type='non_fields' %}
 
-        <div class="card border-info">
-            <div class="card-header border-info text-bg-info text-secondary h4">
-                <h6 class="card-subtitle text-body-secondary">
-                    <nav aria-label="breadcrumb">
-                        <ol class="breadcrumb mb-0">
-                            {% for item in conformity.requirement.get_ancestors %}
-                                <li class="breadcrumb-item"> {{ item.title }} </li>
-                            {% endfor %}
-                        </ol>
-                    </nav>
-                </h6>
-            </div>
-            <div class="card-header border-info text-bg-info h4">
-                <h4 class="card-title">
-                    <span class="badge text-bg-secondary" >{{ conformity.requirement.full_path }}</span>
-                    {{ conformity.requirement.title }}
-                </h4>
-            </div>
-            <div class="card-body bg-info bg-opacity-25">
-                <p class="card-text">{{ conformity.requirement.description }}</p>
-            </div>
-        </div>
+        {% include "conformity/includes/requirement_card.html" with conformity=conformity hierarchy=hierarchy requirement_count=requirement_count only %}
 
         <div class="row g-3 justify-content-center">
             <div class="col-12 col-lg-6">
