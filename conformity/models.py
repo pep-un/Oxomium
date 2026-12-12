@@ -341,6 +341,9 @@ class Conformity(models.Model):
     def clean(self):
         super().clean()
         from .services.conformities import has_non_applicable_ancestor
+        if self.pk and type(self).objects.filter(pk=self.pk).exclude(
+                organization_id=self.organization_id, requirement_id=self.requirement_id).exists():
+            raise ValidationError("An existing conformity cannot be moved; create a new assessment instead.")
         if self.applicable and self.requirement_id and has_non_applicable_ancestor(self):
             raise ValidationError({'applicable': "An ancestor is not applicable. Reactivate it first."})
 
@@ -532,29 +535,36 @@ class Conformity(models.Model):
 
     def set_status_from(self, value: int, justification: "Conformity.StatusJustification"):
         """Single point to update status + provenance + timestamp."""
-        # Automated evidence must not override a deliberate N/A decision.
-        from .services.conformities import has_non_applicable_ancestor
-        if not self.applicable or has_non_applicable_ancestor(self):
-            return False
-        changed = (self.status != value) or (self.status_justification != justification)
-        if not changed:
-            return False
-
-        if justification == Conformity.StatusJustification.EXPERT and not self.requirement.is_leaf_node():
-            return False
-
-        if justification in [Conformity.StatusJustification.ACTION, Conformity.StatusJustification.CONTROL]:
-            negatives_exist = bool(self.get_related(negative_only=True))
-            if value == 0 and not negatives_exist:
+        # Re-read applicability under the same lock as explicit changes.
+        from .services.conformities import has_non_applicable_ancestor, lock_applicability_scope
+        using = self._state.db or router.db_for_write(type(self), instance=self)
+        with transaction.atomic(using=using):
+            lock_applicability_scope(self, using)
+            current = type(self).objects.using(using).get(pk=self.pk)
+            if not current.applicable or has_non_applicable_ancestor(current, using=using):
                 return False
-            if value == 100 and negatives_exist:
+            self.status = current.status
+            self.status_justification = current.status_justification
+            self.applicable = current.applicable
+            changed = (self.status != value) or (self.status_justification != justification)
+            if not changed:
                 return False
 
-        self.status = value
-        self.status_justification = justification
-        self.status_last_update = timezone.now()
-        self.save(update_fields=['status', 'status_justification', 'status_last_update'])
-        return True
+            if justification == Conformity.StatusJustification.EXPERT and not self.requirement.is_leaf_node():
+                return False
+
+            if justification in [Conformity.StatusJustification.ACTION, Conformity.StatusJustification.CONTROL]:
+                negatives_exist = bool(self.get_related(negative_only=True))
+                if value == 0 and not negatives_exist:
+                    return False
+                if value == 100 and negatives_exist:
+                    return False
+
+            self.status = value
+            self.status_justification = justification
+            self.status_last_update = timezone.now()
+            self.save(update_fields=['status', 'status_justification', 'status_last_update'])
+            return True
 
 
 class AuditManager(models.Manager):
