@@ -31,6 +31,10 @@ from .tables import ActionTable, AttachmentTable, AuditLogTable, AuditTable, Con
 from .services.attachments import unlink_attachment
 from .services.conformity_associations import associated_queryset, association_tooltip
 from .services.conformity_tree import build_conformity_tree
+from .services.audit_history import (
+    EVENT_TYPES, author_choices, can_view_history, eligible_model, full_history_url,
+    history_queryset, page_events, parse_filters,
+)
 from urllib.parse import urlencode
 from datetime import timedelta, timezone as datetime_timezone
 from django.utils.dateparse import parse_datetime
@@ -38,7 +42,7 @@ from django.urls import reverse
 
 from django.views import View
 from django.http import FileResponse, HttpResponse, Http404, HttpResponseRedirect, JsonResponse
-from django.shortcuts import get_object_or_404, redirect
+from django.shortcuts import get_object_or_404, redirect, render
 import os
 
 class SaveStayMixin:
@@ -1095,6 +1099,39 @@ class AttachmentUnlinkView(LoginRequiredMixin, View):
 #
 # AuditLog
 #
+
+
+class AuditTimelineView(LoginRequiredMixin, View):
+    """Render one bounded, authorized fragment for an audited business object."""
+
+    def get(self, request, content_type_id, object_pk):
+        if not can_view_history(request.user):
+            raise PermissionDenied
+        content_type = get_object_or_404(ContentType, pk=content_type_id)
+        model = content_type.model_class()
+        if not eligible_model(model):
+            raise Http404("Unsupported audit history object.")
+        get_object_or_404(model, pk=object_pk)
+        queryset = history_queryset(content_type, object_pk)
+        choices = author_choices(queryset)
+        try:
+            types, authors = parse_filters(request.GET, choices)
+            cursor = request.GET.get('cursor', '')
+            events, next_cursor = page_events(
+                queryset, types, authors, cursor, [content_type.pk, str(object_pk)],
+            )
+        except ValidationError:
+            return HttpResponse("Invalid history filters or cursor.", status=400)
+        response = render(request, 'includes/audit_timeline_page.html', {
+            'events': events, 'next_cursor': next_cursor, 'append': bool(cursor),
+            'type_options': [(value, label, types is None or value in types)
+                             for value, label in EVENT_TYPES],
+            'author_options': [(value, label, authors is None or value in authors)
+                               for value, label in choices],
+            'full_url': full_history_url(content_type, object_pk, types, authors),
+        })
+        response['Cache-Control'] = 'private, no-store'
+        return response
 
 
 class AuditLogDetailView(LoginRequiredMixin, RichTableMixin, FilterView):
