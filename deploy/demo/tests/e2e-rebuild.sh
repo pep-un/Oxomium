@@ -9,7 +9,9 @@ set -Eeuo pipefail
 [[ $# == 1 && "$1" =~ ^oxomium:ci(-demo)?$ ]] || exit 1
 candidate="$1"
 source_root="$(cd "$(dirname "$0")/../../.." && pwd)"
-workspace="$(mktemp -d /tmp/oxomium-demo-ci.XXXXXXXX)"
+workspace="$(sudo mktemp -d /opt/oxomium-demo-ci.XXXXXXXX)"
+sudo chown root:"$(id -gn)" "$workspace"
+sudo chmod 1775 "$workspace"
 project="oxomium-e2e-$(basename "$workspace" | cut -d. -f2 | tr '[:upper:]' '[:lower:]')"
 root="$workspace/install"
 registry="$project-registry"
@@ -19,7 +21,8 @@ other_witness="${project}_media"
 other_container="$project-web-1"
 registry_repo=127.0.0.1:5000/oxomium
 rootless_repo=10.0.2.2:5000/oxomium
-runtime_user=oxomium-demo
+runtime_user=docker-rootless
+trigger_user=oxomium-demo
 runtime_uid=''
 socket=''
 mounted=false
@@ -38,6 +41,7 @@ cleanup() {
     local rc=$?
     trap - EXIT
     if [[ -n "$sshd_pid" ]]; then sudo kill "$sshd_pid" 2>/dev/null || true; fi
+    sudo systemctl stop oxomium-demo-deploy.socket oxomium-demo-reset.timer 2>/dev/null || true
     if [[ -n "$image" && -f "$root/compose.yaml" ]]; then
         if (( rc != 0 )); then
             as_demo env OXOMIUM_IMAGE_REF="$image" docker --host "unix://$socket" compose --project-name "$project" \
@@ -54,14 +58,14 @@ cleanup() {
         as_demo systemctl --user stop docker.service || true
         sudo loginctl disable-linger "$runtime_user" || true
     fi
-    if [[ "$mounted" == true ]]; then sudo umount "$root" || return "$rc"; fi
+    if [[ "$mounted" == true ]]; then sudo umount "$root/storage" || return "$rc"; fi
     sudo rm -rf -- "$workspace"
     exit "$rc"
 }
 trap cleanup EXIT
 trap 'exit 130' INT
 trap 'exit 143' TERM
-chmod 755 "$workspace"
+# Keep the root-owned sticky workspace writable for the trusted CI runner.
 # Provision a second daemon ONLY on this ephemeral runner. Never stop the main daemon.
 if ! command -v dockerd-rootless-setuptool.sh >/dev/null || ! command -v newuidmap >/dev/null || ! command -v slirp4netns >/dev/null; then
     sudo apt-get update -qq
@@ -76,16 +80,20 @@ if id "$runtime_user" >/dev/null 2>&1; then
     echo 'Unexpected existing test identity' >&2; exit 1
 fi
 sudo useradd --create-home --shell /bin/bash "$runtime_user"
+sudo useradd --create-home --shell /bin/sh "$trigger_user"
 runtime_uid="$(id -u "$runtime_user")"
 socket="/run/user/$runtime_uid/docker.sock"
 sudo install -d -o root -g root -m 755 "$root"
-truncate -s 8G "$workspace/demo-filesystem.img"
+truncate -s 4G "$workspace/demo-filesystem.img"
 mkfs.ext4 -q -F "$workspace/demo-filesystem.img"
-sudo mount -o loop,nodev,nosuid "$workspace/demo-filesystem.img" "$root"
+sudo install -d -o root -g root -m 000 "$root/storage"
+sudo mount -o loop,nodev,nosuid,noexec "$workspace/demo-filesystem.img" "$root/storage"
 mounted=true
-sudo chmod 755 "$root"
+sudo chmod 755 "$root/storage"
+printf '%s\n' "$project" | sudo tee "$root/storage/.demo-storage" >/dev/null
+sudo chmod 644 "$root/storage/.demo-storage"
 sudo install -d -o "$runtime_user" -g "$runtime_user" -m 700 "$root/state" "$root/docker-data" "$root/docker-data/engine"
-sudo install -d -o "$runtime_user" -g "$runtime_user" -m 755 "$root/staticfiles"
+sudo install -d -o "$runtime_user" -g "$runtime_user" -m 755 "$root/storage/"{data,media,staticfiles}
 sudo install -d -m 755 "/etc/systemd/system/user-$runtime_uid.slice.d" "/etc/systemd/system/user@$runtime_uid.service.d"
 sudo install -m 644 "$source_root/deploy/demo/user-slice.conf.example" "/etc/systemd/system/user-$runtime_uid.slice.d/oxomium.conf"
 printf '[Service]\nDelegate=cpu cpuset io memory pids\n' | sudo tee "/etc/systemd/system/user@$runtime_uid.service.d/oxomium-ci.conf" >/dev/null
@@ -114,7 +122,7 @@ sudo systemctl show "user-$runtime_uid.slice" -p MemoryMax -p TasksMax -p CPUQuo
 [[ "$(sudo systemctl show "user-$runtime_uid.slice" -p TasksMax --value)" == 512 ]]
 
 sudo install -o root -g root -m 644 "$source_root/deploy/demo/compose.yaml" "$root/compose.yaml"
-sudo sed -i "s/oxomium-demo/$project/g" "$root/compose.yaml"
+sudo sed -i -e "s@/var/opt/oxomium-demo/storage@$root/storage@g" -e "s/^name: oxomium-demo$/name: $project/" "$root/compose.yaml"
 printf '%s\n' "$project" | sudo tee "$root/.demo-instance" >/dev/null
 printf '%s/demo-health/\n' "$url" | sudo tee "$root/health-url" >/dev/null
 sudo install -o root -g "$runtime_user" -m 640 "$source_root/deploy/demo/env.example" "$root/.env"
@@ -157,9 +165,11 @@ second="$(publish_local "$registry_repo:second")"
 # Set the static directory owner in the actual user namespace, not to the
 # unmapped numeric container UID on the host.
 rootless_docker pull "$first"
-rootless_docker run --rm --network none --user 0 -v "$root/staticfiles:/static" \
-    --entrypoint chown "$first" "$uid:$gid" /static
-[[ "$(stat -c %u "$root/staticfiles")" != "$uid" ]]
+for name in data media staticfiles; do
+    rootless_docker run --rm --network none --user 0 -v "$root/storage/$name:/target" \
+        --entrypoint chown "$first" "$uid:$gid" /target
+    [[ "$(stat -c %u "$root/storage/$name")" != "$uid" ]]
+done
 # Use a synthetic certificate with an IP SAN, not insecure curl options.
 openssl req -x509 -nodes -newkey rsa:2048 -days 1 -subj '/CN=127.0.0.1' \
     -addext 'subjectAltName=IP:127.0.0.1' \
@@ -172,13 +182,13 @@ chmod 644 "$workspace/cert.pem"
     printf '%s\n' 'server {' 'listen 127.0.0.1:443 ssl;' 'server_name 127.0.0.1;' \
         'ssl_certificate /test/cert.pem;' 'ssl_certificate_key /test/key.pem;' \
         'add_header Strict-Transport-Security "max-age=31536000" always;'
-    sed "s@/opt/oxomium-demo/staticfiles/@$root/staticfiles/@g" "$source_root/deploy/demo/nginx.conf.example"
+    sed "s@/var/opt/oxomium-demo/storage/staticfiles/@$root/storage/staticfiles/@g" "$source_root/deploy/demo/nginx.conf.example"
     printf '%s\n' '}' '}'
 } > "$workspace/nginx.conf"
 main_docker run -d --name "$proxy" --network host \
     -v "$workspace/nginx.conf:/etc/nginx/nginx.conf:ro" \
     -v "$workspace/cert.pem:/test/cert.pem:ro" -v "$workspace/key.pem:/test/key.pem:ro" \
-    -v "$root/staticfiles:$root/staticfiles:ro" nginx:alpine >/dev/null
+    -v "$root/storage/staticfiles:$root/storage/staticfiles:ro" nginx:alpine >/dev/null
 # Same project and volume names on the main daemon must survive every rebuild.
 for name in "$witness" "$other_witness"; do
     role="${name##*_}"
@@ -249,20 +259,38 @@ ssh-keygen -q -t ed25519 -N '' -f "$workspace/host-key"
     cat "$workspace/client-key.pub"
 } > "$workspace/authorized_keys"
 sudo install -d -o root -g root -m 755 /etc/ssh/authorized_keys
-sudo install -o root -g root -m 644 "$workspace/authorized_keys" "/etc/ssh/authorized_keys/$runtime_user"
-python3 - "$source_root/deploy/demo/demo-ssh-gate.sh" "$root" "$workspace/cert.pem" <<'PY' > "$workspace/gate.sh"
+sudo install -o root -g root -m 644 "$workspace/authorized_keys" "/etc/ssh/authorized_keys/$trigger_user"
+# Exercise the real socket service with distinct SSH and runtime identities.
+# Adapt only test paths, registry namespace, UID and synthetic trust anchor.
+sudo sed -e "s@/usr/local/libexec/oxomium-demo/trigger_socket.py@$root/trigger_socket.py@" \
+    "$source_root/deploy/demo/demo-ssh-gate.sh" | sudo tee "$root/ci-ssh-gate.sh" >/dev/null
+sudo chmod 755 "$root/ci-ssh-gate.sh"
+python3 - "$source_root/deploy/demo/trigger_socket.py" "$root" <<'PY' > "$workspace/trigger.py"
 from pathlib import Path
-import shlex
 import sys
 source = Path(sys.argv[1]).read_text()
-assert source.count("/opt/oxomium-demo/rebuild-demo.sh") == 1
+assert source.count("/opt/docker/rootless/oxomium-demo/scripts/rebuild-demo.sh") == 1
 assert source.count(r"docker\.io/pepun/oxomium@sha256:") == 1
 source = source.replace(r"docker\.io/pepun/oxomium@sha256:", r"10\.0\.2\.2:5000/oxomium@sha256:")
-source = source.replace("/opt/oxomium-demo/rebuild-demo.sh", shlex.quote(sys.argv[2] + "/rebuild-demo.sh"))
-source = source.replace("export PATH=", "export CURL_CA_BUNDLE=" + shlex.quote(sys.argv[3]) + "\nexport PATH=", 1)
+source = source.replace("/opt/docker/rootless/oxomium-demo/scripts/rebuild-demo.sh", sys.argv[2] + "/rebuild-demo.sh")
 print(source, end="")
 PY
-sudo install -o root -g root -m 755 "$workspace/gate.sh" "$root/ci-ssh-gate.sh"
+sudo install -m 644 "$workspace/trigger.py" "$root/trigger_socket.py"
+sudo install -m 644 "$source_root/deploy/demo/oxomium-demo-deploy.socket" /etc/systemd/system/
+sed -e "s@/opt/docker/rootless/oxomium-demo@$root@g" \
+    -e "s@/var/opt/oxomium-demo/storage@$root/storage@g" \
+    -e "s@/var/opt/oxomium-demo/state@$root/state@g" \
+    -e "s@/usr/local/libexec/oxomium-demo/trigger_socket.py@$root/trigger_socket.py@g" \
+    -e "s/1002/$runtime_uid/g" \
+    -e "/^Environment=HOME=/a Environment=CURL_CA_BUNDLE=$workspace/cert.pem" \
+    "$source_root/deploy/demo/oxomium-demo-deploy@.service" \
+    | sudo tee /etc/systemd/system/oxomium-demo-deploy@.service >/dev/null
+sudo systemctl daemon-reload
+sudo systemctl start oxomium-demo-deploy.socket
+if sudo -u "$trigger_user" docker --host "unix://$socket" info >/dev/null 2>&1 ||
+   sudo -u "$trigger_user" test -w "$root/state"; then
+    echo 'Unexpected direct trigger access' >&2; exit 1
+fi
 sudo install -d -m 755 /run/sshd
 {
     printf '%s\n' 'Port 2222' 'ListenAddress 127.0.0.1' 'UsePAM yes' \
@@ -280,7 +308,7 @@ ssh_demo() {
     ssh -F /dev/null -T -p 2222 -i "$workspace/client-key" -o BatchMode=yes \
         -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o GlobalKnownHostsFile=/dev/null \
         -o UserKnownHostsFile="$workspace/known_hosts" -o ConnectTimeout=10 \
-        "$runtime_user@127.0.0.1" "$@"
+        "$trigger_user@127.0.0.1" "$@"
 }
 for request in '' id sftp 'trigger invalid'; do
     if ssh_demo "$request"; then
@@ -289,7 +317,7 @@ for request in '' id sftp 'trigger invalid'; do
 done
 if ssh -F /dev/null -p 2222 -i "$workspace/client-key" -o BatchMode=yes \
         -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o GlobalKnownHostsFile=/dev/null \
-        -o UserKnownHostsFile="$workspace/known_hosts" -W 127.0.0.1:5000 "$runtime_user@127.0.0.1"; then
+        -o UserKnownHostsFile="$workspace/known_hosts" -W 127.0.0.1:5000 "$trigger_user@127.0.0.1"; then
     echo 'Unexpected SSH forwarding accepted' >&2; exit 1
 fi
 echo 'Initial reconstruction using candidate digest through restricted SSH'
@@ -316,38 +344,39 @@ expected="$(baseline)"
 [[ -n "$expected" ]]
 login "$workspace/old.cookies"
 mutate
-# A foreign container on the dedicated daemon must also block deletion.
+# A foreign container on the shared daemon must also block deletion.
 foreign="$(rootless_docker create --label com.docker.compose.project=foreign \
-    -v "$witness:/witness" --entrypoint true "$first")"
+    --mount "type=bind,src=$root/storage/data,dst=/witness,readonly" --entrypoint true "$first")"
 if rebuild nightly; then
-    echo 'Unexpected rebuild with foreign volume consumer' >&2; exit 1
+    echo 'Unexpected rebuild with foreign bind consumer' >&2; exit 1
 fi
 rootless_docker rm "$foreign" >/dev/null
 [[ "$(https --fail "$url/demo-health/")" == "$image" ]]
-echo 'Nightly reconstruction using the recorded digest through user systemd'
-# Accelerated CI timer; the actual 03:00 calendar is checked but not enabled.
-systemd-analyze calendar '*-*-* 03:00:00'
-sudo install -d -m 755 /etc/systemd/user
-sed "s@/opt/oxomium-demo@$root@g" "$source_root/deploy/demo/oxomium-demo-reset.service" \
-    | sudo tee /etc/systemd/user/oxomium-demo-reset.service >/dev/null
-sudo install -d -m 755 /etc/systemd/user/oxomium-demo-reset.service.d
-printf '[Service]\nEnvironment=CURL_CA_BUNDLE=%s\n' "$workspace/cert.pem" \
-    | sudo tee /etc/systemd/user/oxomium-demo-reset.service.d/ci.conf >/dev/null
+echo 'Nightly reconstruction using the recorded digest through system systemd'
+systemd-analyze calendar '*-*-* 03:00:00 UTC'
+sed -e "s@/opt/docker/rootless/oxomium-demo/scripts/rebuild-demo.sh@$root/rebuild-demo.sh@g" \
+    -e "s@/opt/docker/rootless/oxomium-demo@$root@g" \
+    -e "s@/var/opt/oxomium-demo/storage@$root/storage@g" \
+    -e "s@/var/opt/oxomium-demo/state@$root/state@g" \
+    -e "s/1002/$runtime_uid/g" \
+    -e "/^Environment=HOME=/a Environment=CURL_CA_BUNDLE=$workspace/cert.pem" \
+    "$source_root/deploy/demo/oxomium-demo-reset.service" \
+    | sudo tee /etc/systemd/system/oxomium-demo-reset.service >/dev/null
 printf '[Unit]\nDescription=Disposable demo timer test\n[Timer]\nOnActiveSec=1s\nAccuracySec=1s\nUnit=oxomium-demo-reset.service\n' \
-    | sudo tee /etc/systemd/user/oxomium-demo-reset.timer >/dev/null
-as_demo systemctl --user daemon-reload
-as_demo systemctl --user start oxomium-demo-reset.timer
+    | sudo tee /etc/systemd/system/oxomium-demo-reset.timer >/dev/null
+sudo systemctl daemon-reload
+sudo systemctl start oxomium-demo-reset.timer
 completed=false
 for attempt in {1..120}; do
-    timestamp="$(as_demo systemctl --user show oxomium-demo-reset.service -p ExecMainExitTimestampMonotonic --value)"
+    timestamp="$(sudo systemctl show oxomium-demo-reset.service -p ExecMainExitTimestampMonotonic --value)"
     if [[ "$timestamp" != 0 && -n "$timestamp" ]]; then
-        [[ "$(as_demo systemctl --user show oxomium-demo-reset.service -p Result --value)" == success ]]
+        [[ "$(sudo systemctl show oxomium-demo-reset.service -p Result --value)" == success ]]
         completed=true; break
     fi
     sleep 2
 done
 [[ "$completed" == true ]]
-as_demo systemctl --user stop oxomium-demo-reset.timer
+sudo systemctl stop oxomium-demo-reset.timer
 verify_clean
 login "$workspace/old.cookies"
 mutate
