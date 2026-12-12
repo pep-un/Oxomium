@@ -1,0 +1,83 @@
+name: Bug report
+description: Report unexpected behavior or a regression.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > Describe the unexpected behavior and how to reproduce it. Complete what you know; triage will refine the correction and acceptance criteria. Report exploitable vulnerabilities privately.
+  - type: dropdown
+    id: impact
+    attributes:
+      label: User impact
+      options:
+        - Blocks a workflow
+        - Workflow degraded
+        - Minor or cosmetic
+        - Unknown
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Environment
+      options:
+        - Production
+        - Test / staging
+        - Local development
+        - Unknown
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      placeholder: Release, branch or commit SHA (if known)
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Behavior and reproduction
+      description: Include expected behavior and the shortest reproducible steps.
+      value: |
+        **Observed:**
+
+        **Expected:**
+
+        **Steps to reproduce:**
+        1.
+    validations:
+      required: true
+  - type: checkboxes
+    id: impacts
+    attributes:
+      label: Technical impacts
+      description: Select known impacts. The label in brackets is applied during triage.
+      options:
+        - label: "Data model [Data model]"
+        - label: "Security [Security]"
+        - label: "Technical Architecture [Architecture]"
+        - label: "API or interface [API]"
+        - label: "Performance & scalability [Performance]"
+        - label: "User eXperience / User Interface [UX]"
+        - label: "Pipeline, deployment [CI/CD]"
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Observable outcomes, if known. Refine during triage.
+      placeholder: |
+        - AC-01:
+        - AC-02:
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting evidence
+      description: Optional redacted logs, screenshots, browser details or links.
+  - type: checkboxes
+    id: regression
+    attributes:
+      label: Additional information
+      options:
+        - label: Previously worked (suspected regression)
+        - label: Reproduced more than once

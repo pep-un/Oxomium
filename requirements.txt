@@ -14,3 +14,4 @@ django-mptt
 django-constance
 pycountry
 tablib[xlsx]
+cvss

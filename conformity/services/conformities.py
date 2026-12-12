@@ -79,42 +79,82 @@ def set_frameworks(organization, frameworks):
             ensure_for_framework(organization, framework_id)
 
 
-def recompute_parent_chain(conformity):
-    """Aggregate this node and its ancestors, one level at a time."""
+def recompute_status(node, *, clear_empty=False):
+    """Reuse the existing mean of applicable direct children."""
     from conformity.models import Conformity
 
+    if not node.applicable or (clear_empty and node.requirement.is_leaf_node()):
+        return
+    mean = Conformity.objects.filter(
+        organization_id=node.organization_id,
+        requirement__parent_id=node.requirement_id,
+        applicable=True,
+        status__range=(0, 100),
+    ).aggregate(mean=models.Avg('status'))['mean']
+    if mean is None and not clear_empty:
+        return
+    if clear_empty and node.status == (int(mean) if mean is not None else None):
+        return
+    node.status = mean
+    node.status_justification = Conformity.StatusJustification.CONFORMITY
+    node.status_last_update = timezone.now()
+    node.save(update_fields=['status', 'status_justification', 'status_last_update'])
+
+
+def recompute_parent_chain(conformity):
+    """Aggregate this node and its ancestors, one level at a time."""
     with transaction.atomic():
         current = conformity
         while current is not None:
-            mean = Conformity.objects.filter(
-                organization=current.organization,
-                requirement__parent=current.requirement,
-                applicable=True,
-                status__range=(0, 100),
-            ).aggregate(mean=models.Avg('status'))['mean']
-            if mean is not None:
-                current.status = mean
-                current.status_justification = Conformity.StatusJustification.CONFORMITY
-                current.status_last_update = timezone.now()
-                current.save(update_fields=['status', 'status_justification', 'status_last_update'])
+            recompute_status(current)
             current = current.get_parent()
 
 
+def applicability_relations(root):
+    """Scope both directions to the same organization and requirement framework."""
+    from conformity.models import Conformity, Requirement
+
+    requirement = Requirement.objects.get(pk=root.requirement_id)
+    scope = Conformity.objects.filter(
+        organization_id=root.organization_id,
+        requirement__framework_id=requirement.framework_id,
+    )
+    return (scope.filter(requirement__in=requirement.get_descendants()),
+            scope.filter(requirement__in=requirement.get_ancestors()))
+
+
 def propagate_applicable_and_comment(root, applicable, comment=None):
-    """Apply explicit edits to descendants; re-enable ancestors when needed."""
+    """N/A excludes the subtree; Applicable restores subtree and ancestors."""
     from conformity.models import Conformity
 
     with transaction.atomic():
-        if not root.requirement.is_leaf_node() and (not applicable or comment is not None):
-            changes = {'applicable': applicable}
-            if comment is not None:
-                changes['comment'] = comment
-            update_with_audit(Conformity.objects.filter(
-                organization=root.organization,
-                requirement__in=root.requirement.get_descendants(),
-            ), **changes)
-        if applicable and root.requirement.is_child_node():
-            update_with_audit(Conformity.objects.filter(
-                organization=root.organization,
-                requirement__in=root.requirement.get_ancestors(),
-            ), applicable=True)
+        descendants, ancestors = applicability_relations(root)
+        selected = Conformity.objects.filter(pk=root.pk)
+        update_with_audit(selected.exclude(applicable=applicable), applicable=applicable)
+        root.applicable = applicable
+        changes = {'applicable': applicable}
+        if comment is not None:
+            changes['comment'] = comment
+        update_with_audit(descendants, **changes)
+        if applicable:
+            update_with_audit(ancestors.filter(applicable=False), applicable=True)
+        affected = selected | ancestors
+        if applicable:
+            affected = affected | descendants
+        for node in affected.filter(applicable=True).select_related('requirement').order_by(
+                '-requirement__level', 'pk'):
+            recompute_status(node, clear_empty=True)
+        root.refresh_from_db(fields=['status', 'status_justification', 'status_last_update'])
+
+
+def propagate_comment(root, comment):
+    """Explicit comment-only propagation never changes applicability."""
+    descendants, _ = applicability_relations(root)
+    update_with_audit(descendants, comment=comment)
+
+
+def propagate_responsible(root):
+    """Assignment is strictly downward, regardless of applicability."""
+    descendants, _ = applicability_relations(root)
+    update_with_audit(descendants.exclude(responsible_id=root.responsible_id),
+                      responsible=root.responsible)

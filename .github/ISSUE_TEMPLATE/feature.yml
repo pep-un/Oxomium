@@ -1,0 +1,51 @@
+name: Feature or enhancement
+description: Propose a new capability or improve an existing one.
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > Describe the need and expected outcome. Complete what you know; the business analyst will refine the specification before development. Do not include secrets.
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Problem and proposed outcome
+      description: Explain who benefits, why, and what should change.
+      placeholder: "As a ... I want ... so that ..."
+    validations:
+      required: true
+  - type: textarea
+    id: rules
+    attributes:
+      label: Business rules
+      description: Relevant rules, scope, constraints and edge cases, if known.
+      placeholder: |
+        - BR-01:
+        - BR-02:
+  - type: checkboxes
+    id: impacts
+    attributes:
+      label: Technical impacts
+      description: Select known impacts. The label in brackets is applied during triage.
+      options:
+        - label: "Data model [Data model]"
+        - label: "Security [Security]"
+        - label: "Technical Architecture [Architecture]"
+        - label: "API or interface [API]"
+        - label: "Performance & scalability [Performance]"
+        - label: "User eXperience / User Interface [UX]"
+        - label: "Pipeline, deployment [CI/CD]"
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Observable outcomes, if known. Refine during triage.
+      placeholder: |
+        - AC-01:
+        - AC-02:
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Optional constraints, links, screenshots or open questions. Do not include secrets.

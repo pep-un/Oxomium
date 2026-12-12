@@ -30,3 +30,37 @@ def active_filter_count(context):
 @register.simple_tag
 def route_url(route_name, *args):
     return reverse(route_name, args=args)
+
+
+@register.filter
+def point_status_color(status):
+    return {
+        "SCHD": "secondary",
+        "TOBE": "info",
+        "OK": "success",
+        "NOK": "danger",
+        "WARN": "warning",
+        "CRIT": "danger",
+        "MISS": "danger",
+    }.get(status, "secondary")
+
+
+@register.filter
+def conformity_color(conformity):
+    if not conformity.applicable:
+        return "secondary"
+    if conformity.status is None:
+        return "light"
+    return percentage_color(conformity.status)
+
+
+@register.filter
+def percentage_color(value):
+    """Use the shared conformity percentage thresholds, with N/A in gray."""
+    if value is None:
+        return "secondary"
+    if value >= 80:
+        return "success"
+    if value >= 50:
+        return "warning"
+    return "danger"

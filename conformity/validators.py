@@ -6,6 +6,7 @@ from pathlib import Path
 
 from constance import config
 from django.core.exceptions import ValidationError
+from django.db.models.fields.files import FieldFile
 from django.utils.translation import gettext_lazy as _
 from magic import Magic
 
@@ -182,6 +183,21 @@ def calculate_sha256(uploaded_file):
     return inspect_attachment(uploaded_file)[1]
 
 
+def inspect_attachment_once(uploaded_file):
+    """Reuse content metadata on the upload, never the policy decision."""
+    if isinstance(uploaded_file, FieldFile):
+        if uploaded_file._committed:
+            return inspect_attachment(uploaded_file)
+        # Django wraps the original upload when assigning it to a FileField.
+        uploaded_file = uploaded_file.file
+
+    cached = getattr(uploaded_file, "_oxomium_attachment_inspection", None)
+    if cached is None:
+        cached = inspect_attachment(uploaded_file)
+        uploaded_file._oxomium_attachment_inspection = cached
+    return cached
+
+
 def validate_attachment(uploaded_file):
     """Validate one upload and return its detected MIME type and SHA-256."""
     max_bytes = config.ATTACHMENT_MAX_SIZE_MB * 1024 * 1024
@@ -192,7 +208,7 @@ def validate_attachment(uploaded_file):
             params={"size": config.ATTACHMENT_MAX_SIZE_MB},
         )
 
-    detected, checksum = inspect_attachment(uploaded_file)
+    detected, checksum = inspect_attachment_once(uploaded_file)
     allowed, denied = configured_mime_policy()
     if _matches_mime_pattern(detected, denied):
         raise ValidationError(
@@ -216,14 +232,3 @@ def validate_attachment(uploaded_file):
             params={"extension": extension or _("(none)"), "mime": detected},
         )
     return detected, checksum
-
-
-def validate_attachment_once(uploaded_file):
-    """Validate once per uploaded-file object and reuse MIME/checksum metadata."""
-    cached = getattr(uploaded_file, "_oxomium_attachment_validation", None)
-    if cached is not None:
-        return cached
-
-    result = validate_attachment(uploaded_file)
-    uploaded_file._oxomium_attachment_validation = result
-    return result

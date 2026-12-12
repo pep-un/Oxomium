@@ -18,6 +18,8 @@ urlpatterns = [
 
     path('conformity/', views.ConformityIndexView.as_view(), name='conformity_index'),
     path('conformity/export', views.ConformityIndexExportView.as_view(), name='conformity_index_export'),
+    path('conformity/<int:pk>/', views.ConformityDetailView.as_view(), name='conformity_detail'),
+    path('conformity/<int:pk>/export/', views.ConformityNodeExportView.as_view(), name='conformity_node_export'),
     path('conformity/update/<int:pk>', views.ConformityUpdateView.as_view(), name='conformity_form'),
     path('conformity/organization/<int:org>/framework/<int:pol>/', views.ConformityDetailIndexView.as_view(),
          name='conformity_detail_index'),
@@ -26,6 +28,7 @@ urlpatterns = [
 
     path('finding/', views.FindingIndexView.as_view(), name='finding_index'),
     path('finding/<int:pk>', views.FindingDetailView.as_view(), name='finding_detail'),
+    path('finding/cvss/assess', views.FindingCVSSAssessmentView.as_view(), name='finding_cvss_assess'),
     path('finding/create', views.FindingCreateView.as_view(), name='finding_create'),
     path('finding/update/<int:pk>', views.FindingUpdateView.as_view(), name='finding_form'),
     path('finding/export', views.FindingExportView.as_view(), name='finding_export'),

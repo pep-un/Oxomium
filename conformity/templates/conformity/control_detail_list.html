@@ -3,30 +3,27 @@
 {% load render_table from django_tables2 %}
 
 {% block header %}
-    <h1 class="h1 d-flex align-items-center gap-2 position-relative col-7">
-        <a href="{% url 'conformity:control_index' %}" class="header-back-link" aria-label="Back to controls" title="Back to controls">
-            <i class="bi bi-chevron-left" aria-hidden="true"></i>
-        </a>
-        {{ control.title }}
-    </h1>
-    <h2 class="col-5 text-center">
-        {% if control.level == 1 %} <span class="badge mx-2 text-bg-primary">
-        {% elif control.level == 2 %} <span class="badge mx-2 text-bg-success">
-        {%endif %} {{ control.get_level_display }} </span>
-        <span class="badge mx-2 text-bg-secondary"> <i class="bi bi-clock-history"></i> {{ control.get_frequency_display }}</span>
-        <span class="badge mx-2 text-bg-secondary"> <i class="bi bi-building"></i> {{ control.organization }}</span>
-    </h2>
+<div class="w-100">
+    {% url 'conformity:control_index' as back_url %}
+    {% url 'conformity:control_form' control.pk as edit_url %}
+    {% include "includes/detail_header.html" with back_url=back_url back_label="Back to controls" detail_title=control.title %}
+    
+</div>
 {% endblock %}
 
 {% block content %}
 
-<p><strong>Titre : </strong> {{ control.title }} </p>
-<p><strong>Description : </strong> {{ control.description }} </p>
-<p><strong>Control history : </strong> </p>
+<div class="d-inline-grid gap-2 mw-100 mb-3 detail-metadata" style="grid-template-columns: repeat(3, minmax(0, 1fr));">
+        <span class="badge text-bg-secondary text-wrap">{{ control.get_level_display }}</span>
+        <span class="badge text-bg-secondary text-wrap"><i class="bi bi-clock-history"></i> {{ control.get_frequency_display }}</span>
+        <span class="badge text-bg-secondary text-wrap"><i class="bi bi-building"></i> {{ control.organization }}</span>
+    </div>
 
-<div class="container text-center">
-  <div class="row justify-content-md-center">
-<div class="col-8">
+<h2 class="h4">Description</h2>
+<p>{{ control.description|linebreaksbr }}</p>
+<h2 class="h4">Control history</h2>
+
+<div class="table-responsive">
 <table class="table table-striped align-middle">
   <caption class="d-none">List of all controls</caption>
     <thead>
@@ -35,42 +32,42 @@
             <th class="">End Date</th>
             <th class="">Owner</th>
             <th class="">Status</th>
-            <th class="text-center">Edit</th>
+            <th class="text-center"><i class="bi bi-paperclip" aria-hidden="true"></i><span class="visually-hidden">Attachments</span></th>
+            <th class="text-center">Actions</th>
         </tr>
     </thead>
     <tbody>
-    {% for cp in control.get_controlpoint %}
+    {% for cp in control_points %}
         <tr>
-            <td class="col">
+            <td class="text-nowrap">
                 {{ cp.period_start_date | date:'d-M-Y'}}
             </td>
-            <td class="col">
+            <td class="text-nowrap">
                 {{ cp.period_end_date | date:'d-M-Y'}}
             </td>
-            <td class="col">
+            <td class="text-nowrap">
                 {{ cp.control_user| default_if_none:"" }}
             </td>
-            <td class="col">
-                {% include 'conformity/includes/controlpoint_status.html' with controlpoint=cp %}
+            <td class="text-nowrap">
+                {% include 'conformity/includes/controlpoint_status.html' with controlpoint=cp table_badge=True %}
             </td>
-            <td class="col text-center">
-                <a href="{% url 'conformity:controlpoint_form' cp.id %}" >
-                    {% if cp.status == "TOBE" %}
-                    <i class="bi bi-pencil-square"></i>
-                    {% else %}
-                    <i class="bi bi-eye"></i>
-                    {% endif %}
-                </a>
+            <td class="text-center">
+                {% for attachment in cp.attachment.all %}
+                    <a class="d-inline-block px-1" href="{% url 'conformity:attachment_download' attachment.pk %}"
+                       title="{{ attachment }}" aria-label="Download {{ attachment }}">
+                        <i class="bi bi-paperclip" aria-hidden="true"></i>
+                    </a>
+                {% endfor %}
+            </td>
+            <td class="text-center">
+                <a href="{% url 'conformity:controlpoint_form' cp.id %}"
+                   class="btn btn-sm {% if cp.status == 'TOBE' %}btn-warning bi bi-pencil-square{% else %}btn-primary bi bi-eye{% endif %}"
+                   aria-label="{% if cp.status == 'TOBE' %}Edit{% else %}View{% endif %} control point"></a>
             </td>
         </tr>
     {% empty %}
-        <div class="alert alert-info" role="alert">
-            No control recorded.
-        </div>
-        <tr><td colspan="9">No data to display</td></tr>
+        <tr><td colspan="6" class="text-center">No control recorded.</td></tr>
     {% endfor %}
 </table>
-    </div>
-  </div>
 </div>
 {% endblock %}

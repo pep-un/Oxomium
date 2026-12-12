@@ -8,6 +8,9 @@ on:
 permissions:
   contents: read
 
+env:
+  SECRET_KEY: ci-only-not-for-production
+
 jobs:
   python_versions:
     name: Python version configuration
@@ -118,7 +121,7 @@ jobs:
           coverage xml
       - name: SonarCloud Scan
         if: ${{ env.SONAR_TOKEN != '' }}
-        uses: SonarSource/sonarqube-scan-action@4d1dc0c91ee400dcf8a6dddf2f705ac36542e304 # v8
+        uses: SonarSource/sonarqube-scan-action@70bad232163b09d998ea0707ee80c0ec80798c16 # v8
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
@@ -147,7 +150,7 @@ jobs:
       - name: Tag validated image
         run: docker image tag oxomium-ci-web oxomium:ci
       - name: Run Django system checks
-        run: docker run --rm --entrypoint python oxomium:ci manage.py check
+        run: docker run --rm -e SECRET_KEY --entrypoint python oxomium:ci manage.py check
       - name: Scan image for vulnerabilities
         uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
         with:

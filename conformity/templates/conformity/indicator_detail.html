@@ -2,31 +2,33 @@
 {% load ui_tags %}
 
 {% block header %}
-    <h1 class="h1 d-flex align-items-center gap-2">
-        <a href="{% url 'conformity:indicator_index' %}" class="header-back-link" aria-label="Back to indicators" title="Back to indicators">
-            <i class="bi bi-chevron-left" aria-hidden="true"></i>
-        </a>
-        {{ indicator.name }}
-    </h1>
+<div class="w-100">
+    {% url 'conformity:indicator_index' as back_url %}
+    {% url 'conformity:indicator_form' indicator.pk as edit_url %}
+    {% include "includes/detail_header.html" with back_url=back_url back_label="Back to indicators" detail_title=indicator.name %}
+</div>
 {% endblock %}
 
 {% block content %}
 
-<h2>Indicator description</h2>
-<div class="row">
-    <div class="col-9">
+<div class="d-inline-grid gap-2 mw-100 mb-3 detail-metadata" style="grid-template-columns: repeat(3, minmax(0, 1fr));">
+    <span class="badge text-bg-secondary text-wrap"><i class="bi bi-building" aria-hidden="true"></i> {{ indicator.organization|default_if_none:"–" }}</span>
+    <span class="badge text-bg-secondary text-wrap"><i class="bi bi-clock-history" aria-hidden="true"></i> {{ indicator.get_frequency_display }}</span>
+    <span class="badge text-bg-secondary text-wrap"><i class="bi bi-person" aria-hidden="true"></i> {{ indicator.responsible|default_if_none:"–" }}</span>
+</div>
+
+<h2 class="h4">Indicator description</h2>
+<div class="row g-3">
+    <div class="col-12 col-lg-8 col-xl-9">
         <ul>
-            <li><b>Organization:</b> {{ indicator.organization }}</li>
-            <li><b>Responsible:</b> {{ indicator.responsible }}</li>
-            <li><b>Frequency:</b> {{ indicator.get_frequency_display }}</li>
             <li><b>Goal:</b> {{ indicator.goal }}</li>
             <li><b>Source of data:</b> {{ indicator.source }}</li>
             <li><b>Formula or calculation:</b> {{ indicator.formula }}</li>
-            <li><b>Last updated:</b> {{ indicator.get_current_point.control_date }} by {{ indicator.get_current_point.control_user }}</li>
+            <li><b>Last updated:</b> {{ current_point.control_date }} by {{ current_point.control_user }}</li>
         </ul>
     </div>
 
-    <div class="col-3">
+    <div class="col-12 col-lg-4 col-xl-3">
         <div class="card">
             <div class="card-header h5">
                 Thresholds
@@ -51,16 +53,19 @@
     </div>
 </div>
 
-<h2 class="mt-3">Indicator values</h2>
-<table class="table table-striped">
+<h2 class="h4 mt-3">Indicator values</h2>
+<div class="table-responsive">
+<table class="table table-striped align-middle">
     <caption class="d-none">List of the indicator point</caption>
     <thead>
         <tr>
-            <th class="col-2 text-center">Period start</th>
-            <th class="col-2 text-center">Period end</th>
-            <th class="col-1 text-center">Value</th>
-            <th class="col-1 text-center">Status</th>
+            <th class="text-center text-nowrap">Period start</th>
+            <th class="text-center text-nowrap">Period end</th>
+            <th class="text-center text-nowrap">Value</th>
+            <th class="text-center text-nowrap">Status</th>
             <th>Comment</th>
+            <th class="text-center"><i class="bi bi-paperclip" aria-hidden="true"></i><span class="visually-hidden">Attachments</span></th>
+            <th class="text-center">Actions</th>
         </tr>
     </thead>
     <tbody>
@@ -70,23 +75,32 @@
             <td class="text-center">{{ point.period_end_date }}</td>
             <td class="text-center">{{ point.value|default_if_none:"–" }}</td>
             <td class="text-center">
-                {% if point.status == "TOBE" %}
-                    <a class="btn btn-sm btn-primary bi bi-pencil-square"
-                       href="{% url 'conformity:indicatorpoint_form' indicator.get_current_point.pk %}">
-                        {{ point.get_status_display }}
-                    </a>
-                {% else %}
-                    {{ point.get_status_display }}
-                {% endif %}
+                {% include "conformity/includes/point_status.html" with point=point table_badge=True %}
             </td>
             <td>{{ point.comment}}</td>
+            <td class="text-center">
+                {% for attachment in point.attachment.all %}
+                    <a class="d-inline-block px-1" href="{% url 'conformity:attachment_download' attachment.pk %}"
+                       title="{{ attachment }}" aria-label="Download {{ attachment }}">
+                        <i class="bi bi-paperclip" aria-hidden="true"></i>
+                    </a>
+                {% endfor %}
+            </td>
+            <td class="text-center">
+                {% if point.can_evaluate %}
+                    <a class="btn btn-sm btn-warning bi bi-pencil-square"
+                       href="{% url 'conformity:indicatorpoint_form' point.pk %}" aria-label="Edit measurement"></a>
+                {% elif point.value != None or point.status != "SCHD" %}
+                    <a class="btn btn-sm btn-primary bi bi-eye"
+                       href="{% url 'conformity:indicatorpoint_form' point.pk %}" aria-label="View measurement"></a>
+                {% endif %}
+            </td>
         </tr>
         {% empty %}
-            <div class="alert alert-info" role="alert">
-                No indicator point associated to this indicator.
-            </div>
+            <tr><td colspan="7" class="text-center">No indicator point associated to this indicator.</td></tr>
         {% endfor %}
     </tbody>
 </table>
+</div>
 
 {% endblock %}

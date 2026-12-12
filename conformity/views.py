@@ -3,9 +3,11 @@ View of the Conformity Module
 """
 
 from django.contrib import messages
+from django.core.exceptions import PermissionDenied, ValidationError
 from django.contrib.auth.mixins import LoginRequiredMixin
+from django.contrib.contenttypes.models import ContentType
 from django.db import transaction
-from django.db.models import Count, F, Prefetch
+from django.db.models import Count, F, Max, Prefetch, Q
 from django.views.generic import DetailView, ListView, TemplateView
 from django.views.generic.edit import UpdateView, CreateView
 from django_filters import FilterSet
@@ -21,15 +23,23 @@ from mptt.templatetags.mptt_tags import cache_tree_children
 from .filterset import ActionFilter, ControlFilter, ControlPointFilter, FrameworkFilter, OrganizationFilter, \
     ConformityFilter, AuditFilter, FindingFilter, IndicatorFilter, AttachmentFilter, AuditLogFilter
 from .forms import ConformityForm, AuditForm, FindingForm, ActionForm, OrganizationForm, ControlForm, ControlPointForm, \
-    IndicatorForm, IndicatorPointForm
+    IndicatorForm, IndicatorPointForm, ConformityReviewParametersForm
 from .models import Organization, Framework, Conformity, Audit, Action, Finding, Control, ControlPoint, Attachment, \
     Requirement, Indicator, IndicatorPoint
 from .resources import ActionResource, AttachmentResource, AuditLogResource, AuditResource, ConformityResource, ControlPointResource, ControlResource, FindingResource, FrameworkResource, IndicatorResource, OrganizationResource
 from .tables import ActionTable, AttachmentTable, AuditLogTable, AuditTable, ConformityTable, ControlTable, ControlPointTable, FindingTable, FrameworkTable, OrganizationTable
 from .services.attachments import unlink_attachment
+from .services.conformity_associations import associated_queryset, association_tooltip
+from .services.conformity_tree import build_conformity_tree
+from .services.conformity_index import populate_index_counts
+from .services.control_index import populate_control_paths
+from urllib.parse import urlencode
+from datetime import timedelta, timezone as datetime_timezone
+from django.utils.dateparse import parse_datetime
+from django.urls import reverse
 
 from django.views import View
-from django.http import HttpResponse, Http404, HttpResponseRedirect
+from django.http import FileResponse, HttpResponse, Http404, HttpResponseRedirect, JsonResponse
 from django.shortcuts import get_object_or_404, redirect
 import os
 
@@ -122,16 +132,28 @@ class HomeView(LoginRequiredMixin, TemplateView):
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
         user = self.request.user
-        context['organization_list'] = Organization.objects.all()
-        context['framework_list'] = Framework.objects.all()
-        context['conformity_list'] = Conformity.objects.with_related().roots()
-        context['audit_list'] = Audit.objects.all()
-        context['action_list'] = Action.objects.all()
-        context['my_action'] = Action.objects.filter(owner=user).filter(active=True).order_by('status', 'pk')[:constance_config.HOME_ITEMS_LIMIT]
-        context['my_conformity'] = Conformity.objects.with_related().filter(
-            responsible=user
-        ).order_by('status', 'pk')[:50]
-        context['cp_list'] = ControlPoint.objects.filter(status='TOBE').order_by('period_end_date', 'pk')[:constance_config.HOME_ITEMS_LIMIT]
+        limit = constance_config.HOME_ITEMS_LIMIT
+        lists = {
+            'organization_list': Organization.objects.order_by('name', 'pk'),
+            'framework_list': Framework.objects.annotate(
+                organization_count=Count('organization', distinct=True)
+            ).order_by('-organization_count', 'name', 'pk'),
+            'conformity_list': Conformity.objects.with_related().roots(),
+            'audit_list': Audit.objects.order_by('-report_date', '-start_date', 'pk'),
+            'action_list': Action.objects.order_by('status', '-update_date', 'pk'),
+            'my_action': Action.objects.filter(owner=user, active=True).order_by('status', 'pk'),
+            'my_conformity': Conformity.objects.with_related().filter(
+                responsible=user
+            ).order_by('status', 'pk'),
+            'cp_list': ControlPoint.objects.filter(status='TOBE').order_by('period_end_date', 'pk'),
+            'ip_list': IndicatorPoint.objects.filter(
+                status=IndicatorPoint.Status.TOBEEVALUATED, indicator__isnull=False,
+            ).select_related('indicator').order_by('period_end_date', 'pk'),
+        }
+        for name, queryset in lists.items():
+            context[name] = queryset[:limit]
+            if name not in ('conformity_list', 'action_list'):
+                context[f'{name}_total'] = queryset.count()
 
         return context
 
@@ -154,9 +176,33 @@ class AuditIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
 class AuditDetailView(LoginRequiredMixin, DetailView):
     model = Audit
 
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        groups = {severity: [] for severity in Finding.Severity.values}
+        for finding in self.object.get_findings():
+            if finding.severity in groups:
+                groups[finding.severity].append(finding)
+        context['critical_findings'] = groups[Finding.Severity.CRITICAL]
+        context['major_findings'] = groups[Finding.Severity.MAJOR]
+        context['minor_findings'] = groups[Finding.Severity.MINOR]
+        context['observation_findings'] = groups[Finding.Severity.OBSERVATION]
+        context['other_findings'] = groups[Finding.Severity.OTHER]
+        context['positive_findings'] = groups[Finding.Severity.POSITIVE]
+        return context
+
 
 class AttachmentUploadViewMixin:
-    """Surface attachment validation errors from the shared upload forms."""
+    """Persist validated uploads and surface shared form errors."""
+
+    def save_attachments(self, form):
+        for uploaded_file in form.cleaned_data.get('attachments', ()):
+            attachment, _created = Attachment.get_or_create_for_upload(uploaded_file)
+            self.object.attachment.add(attachment)
+
+    def form_valid(self, form):
+        response = super().form_valid(form)
+        self.save_attachments(form)
+        return response
 
     def form_invalid(self, form):
         for error in form.errors.get('attachments', ()):
@@ -173,28 +219,12 @@ class AuditUpdateView(AttachmentUploadViewMixin, LoginRequiredMixin, SaveStayMix
     model = Audit
     form_class = AuditForm
 
-    def form_valid(self, form):
-        response = super().form_valid(form)
-        attachments = self.request.FILES.getlist('attachments')
-        for file in attachments:
-            attachment = Attachment.get_or_create_for_upload(file)[0]
-            self.object.attachment.add(attachment)
-        return response
-
-
 
 class AuditCreateView(AttachmentUploadViewMixin, LoginRequiredMixin, SaveStayMixin, CreateView):
     stay_url_name = "conformity:audit_form"
     model = Audit
     form_class = AuditForm
 
-    def form_valid(self, form):
-        response = super().form_valid(form)
-        attachments = self.request.FILES.getlist('attachments')
-        for file in attachments:
-            attachment = Attachment.get_or_create_for_upload(file)[0]
-            self.object.attachment.add(attachment)
-        return response
 
 
 class AuditExportView(LoginRequiredMixin, FilteredExportMixin, View):
@@ -203,7 +233,7 @@ class AuditExportView(LoginRequiredMixin, FilteredExportMixin, View):
     filename = "audits"
 
     def get_export_queryset(self, request):
-        return Audit.objects.all()
+        return Audit.objects.prefetch_related('finding_set')
 
 
 
@@ -223,12 +253,31 @@ class FindingIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
             .select_related("audit")
             .annotate(actions_count=Count("actions", distinct=True))
         )
-        if not (self.request.GET.get("audit") or self.request.GET.get("action")):
+        if not (self.request.GET.get("audit") or self.request.GET.get("action") or self.request.GET.get("conformity_context")):
             queryset = queryset.filter(
                 severity__in=["CRT", "MAJ", "MIN", "OBS"],
                 archived=False,
             )
         return queryset.order_by("severity", "pk")
+
+
+class FindingCVSSAssessmentView(LoginRequiredMixin, View):
+    """Calculate an unsaved vector locally, using the same engine as Finding.save."""
+    def post(self, request, *args, **kwargs):
+        from .services.finding_assessment import assess_vector, severity_from_score
+
+        vector = request.POST.get("vector", "")
+        if not vector or len(vector) > Finding._meta.get_field("cvss_descriptor").max_length:
+            return JsonResponse({"error": "Enter a valid CVSS vector."}, status=400)
+        try:
+            version, score = assess_vector(vector)
+        except ValidationError as exc:
+            return JsonResponse({"error": " ".join(exc.messages)}, status=400)
+        return JsonResponse({
+            "version": version,
+            "score": format(score, ".1f"),
+            "severity": severity_from_score(score),
+        })
 
 
 class FindingCreateView(LoginRequiredMixin, SaveStayMixin, CreateView):
@@ -259,6 +308,16 @@ class FindingUpdateView(LoginRequiredMixin, SaveStayMixin, UpdateView):
     model = Finding
     form_class = FindingForm
 
+    @transaction.atomic
+    def post(self, request, *args, **kwargs):
+        self.object = get_object_or_404(Finding.objects.select_for_update(), pk=kwargs['pk'])
+        if self.object.archived:
+            form = self.form_class(instance=self.object)
+            return self.render_to_response(self.get_context_data(
+                form=form, readonly_conflict="This finding is archived and cannot be updated. Your changes were not saved.",
+            ), status=403)
+        return super().post(request, *args, **kwargs)
+
 
 class FindingExportView(LoginRequiredMixin, FilteredExportMixin, View):
     resource_class = FindingResource
@@ -266,11 +325,11 @@ class FindingExportView(LoginRequiredMixin, FilteredExportMixin, View):
     filename = "findings"
 
     def get_export_queryset(self, request):
-        return Finding.objects.all()
+        return Finding.objects.select_related('audit').prefetch_related('actions')
 
     def get_selection_queryset(self, request):
-        queryset = Finding.objects.all()
-        if request.GET.get("audit") or request.GET.get("action"):
+        queryset = self.get_export_queryset(request)
+        if request.GET.get("audit") or request.GET.get("action") or request.GET.get("conformity_context"):
             return queryset
         return queryset.filter(
             severity__in=["CRT", "MAJ", "MIN", "OBS"],
@@ -291,9 +350,11 @@ class OrganizationIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
     template_name = "conformity/organization_list.html"
 
     def get_queryset(self):
-        return Organization.objects.prefetch_related("applicable_frameworks").order_by(
-            "name", "pk"
-        )
+        return Organization.objects.prefetch_related(
+            "applicable_frameworks",
+            Prefetch("conformities", queryset=Conformity.objects.roots().select_related("requirement"),
+                     to_attr="prefetched_conformity_roots"),
+        ).order_by("name", "pk")
 
 
 class OrganizationDetailView(LoginRequiredMixin, DetailView):
@@ -310,9 +371,7 @@ class OrganizationFrameworkFormMixin(AttachmentUploadViewMixin):
             self.object = form.save(commit=False)
             self.object.save()
             set_frameworks(self.object, form.cleaned_data['applicable_frameworks'])
-            for file in self.request.FILES.getlist('attachments'):
-                attachment = Attachment.get_or_create_for_upload(file)[0]
-                self.object.attachment.add(attachment)
+            self.save_attachments(form)
         return HttpResponseRedirect(self.get_success_url())
 
 
@@ -339,7 +398,9 @@ class FrameworkIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
     template_name = 'conformity/framework_list.html'
 
     def get_queryset(self):
-        return Framework.objects.prefetch_related("requirements").order_by("name", "pk")
+        return Framework.objects.annotate(
+            terminal_count=Count('requirements', filter=Q(requirements__rght=F('requirements__lft') + 1)),
+        ).order_by("name", "pk")
 
 
 class FrameworkDetailView(LoginRequiredMixin, DetailView):
@@ -372,19 +433,37 @@ class ConformityIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
         )
 
 
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        table = context['table']
+        rows = table.page.object_list if getattr(table, 'page', None) is not None else table.rows
+        populate_index_counts(row.record for row in rows)
+        return context
+
+
 class ConformityDetailIndexView(LoginRequiredMixin, ListView):
     model = Conformity
     template_name = 'conformity/conformity_detail_list.html'
 
     def get_queryset(self, **kwargs):
-        root_id = self.request.GET.get('root_id')
+        form = ConformityReviewParametersForm({
+            'org': self.kwargs['org'],
+            'pol': self.kwargs['pol'],
+            'root_id': self.request.GET.get('root_id'),
+        })
+        if not form.is_valid():
+            raise Http404("Invalid conformity review parameters.")
 
-        if root_id:
-            root = Conformity.objects.filter(id=root_id)
+        params = form.cleaned_data
+        root = Conformity.objects.filter(
+            organization_id=params['org'],
+            requirement__framework_id=params['pol'],
+        )
+
+        if params['root_id'] is not None:
+            root = root.filter(pk=params['root_id'])
         else:
-            root = Conformity.objects.filter(organization__id=self.kwargs['org']) \
-                .filter(requirement__framework__id=self.kwargs['pol']) \
-                .filter(requirement__level=0)
+            root = root.filter(requirement__level=0)
 
         if not root.exists():
             raise Http404("No conformity review exists for this organization and framework.")
@@ -392,23 +471,171 @@ class ConformityDetailIndexView(LoginRequiredMixin, ListView):
         return root
 
 
+def terminal_requirement_count(requirement):
+    """Count terminal requirements consistently in detail and assessment views."""
+    if requirement.is_leaf_node():
+        return 1
+    return requirement.get_descendants().filter(
+        framework_id=requirement.framework_id,
+        rght=F('lft') + 1,
+    ).count()
+
+
+class ConformityDetailView(LoginRequiredMixin, DetailView):
+    """Consult a single assessment without changing the existing evaluation workflow."""
+    model = Conformity
+    context_object_name = 'conformity'
+    template_name = 'conformity/conformity_detail.html'
+
+    def get_queryset(self):
+        return Conformity.objects.with_related().select_related('responsible').filter(
+            organization__isnull=False,
+        )
+
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        conformity = self.object
+        is_leaf = conformity.requirement.is_leaf_node()
+        scope = self.request.GET.get('association_scope', 'node')
+        subtree = not is_leaf and scope == 'subtree'
+        scope = 'subtree' if subtree else 'node'
+        context.update(self.get_hierarchy_context())
+        tree_rows, tree_levels = build_conformity_tree(conformity, include_associations=True)
+        # Keep the visibility toolbar stable across all branches of the framework.
+        max_tree_depth = max(tree_levels, default=0)
+        framework_depth = 0
+        if tree_rows:
+            framework_depth = Requirement.objects.filter(
+                framework_id=conformity.requirement.framework_id,
+            ).aggregate(max_depth=Max('level'))['max_depth'] or 0
+        visibility_levels = range(1, max(framework_depth, max_tree_depth) + 1)
+        # Root-level rows already aggregate every available descendant leaf once.
+        completion_total = sum(row['total'] for row in tree_rows if row['parent_id'] is None)
+        completion_evaluated = sum(row['evaluated'] for row in tree_rows if row['parent_id'] is None)
+        content_type = ContentType.objects.get_for_model(Conformity)
+        last_status_entry = None
+        if conformity.status_last_update:
+            # Match the recorded status timestamp, not unrelated subsequent edits.
+            entries = LogEntry.objects.filter(
+                content_type=content_type, object_pk=str(conformity.pk),
+                action__in=(LogEntry.Action.CREATE, LogEntry.Action.UPDATE),
+                timestamp__gte=conformity.status_last_update - timedelta(seconds=5),
+                timestamp__lte=conformity.status_last_update + timedelta(seconds=5),
+            ).select_related('actor').order_by('-timestamp')
+            for entry in entries:
+                change = entry.changes_dict.get('status_last_update')
+                if isinstance(change, (list, tuple)) and len(change) == 2:
+                    try:
+                        recorded = parse_datetime(str(change[1]))
+                        if recorded and timezone.is_naive(recorded):
+                            recorded = timezone.make_aware(recorded, datetime_timezone.utc)
+                        if recorded and abs((recorded - conformity.status_last_update).total_seconds()) < 1:
+                            last_status_entry = entry
+                            break
+                    except (ValueError, TypeError):
+                        continue
+        context.update(
+            last_status_entry=last_status_entry,
+            tree_rows=tree_rows,
+            tree_levels=tree_levels,
+            visibility_levels=visibility_levels,
+            max_tree_depth=max_tree_depth,
+            completion_total=completion_total,
+            completion_evaluated=completion_evaluated,
+            association_scope=scope,
+            is_leaf=is_leaf,
+            requirement_count=terminal_requirement_count(conformity.requirement),
+            conformity_content_type_id=content_type.pk,
+        )
+        params = urlencode({'conformity_context': conformity.pk, 'association_scope': scope})
+        for key, category, route, name_field, queryset in (
+            ('associated_controls', 'controls', 'control_index', 'title', Control.objects.order_by('title', 'pk')),
+            ('associated_indicators', 'indicators', 'indicator_index', 'name', Indicator.objects.order_by('name', 'pk')),
+            ('related_findings', 'findings', 'finding_index', 'short_description', Finding.objects.order_by('archived', 'severity', 'short_description', 'pk')),
+            ('associated_actions', 'actions', 'action_index', 'title', Action.objects.order_by('-active', 'status', '-update_date', 'pk')),
+        ):
+            matches = associated_queryset(queryset, conformity, subtree)
+            context[key] = list(matches[:5])
+            # Replace the count query with a lightweight distinct ID/name query.
+            names = [name for _, name in matches.order_by(name_field, 'pk').values_list('pk', name_field)]
+            context[key + '_count'] = len(names)
+            context[key + '_tooltip'] = association_tooltip(category, names)
+            context[key + '_url'] = f"{reverse('conformity:' + route)}?{params}"
+        return context
+
+    def get_hierarchy_context(self):
+        """Resolve tree navigation within the current organization and framework."""
+        requirement = self.object.requirement
+        scope = Conformity.objects.filter(
+            organization_id=self.object.organization_id,
+            requirement__framework_id=requirement.framework_id,
+        ).select_related('requirement')
+        ancestors = list(requirement.get_ancestors().filter(framework_id=requirement.framework_id))
+        children = list(requirement.get_children().filter(framework_id=requirement.framework_id))
+        related = {
+            item.requirement_id: item
+            for item in scope.filter(requirement_id__in=[node.pk for node in ancestors + children])
+        }
+        hierarchy = [
+            {'requirement': node, 'conformity': related.get(node.pk)}
+            for node in ancestors
+        ]
+        child_nodes = [
+            {'requirement': node, 'conformity': related.get(node.pk)}
+            for node in children
+        ]
+
+        siblings = scope.filter(requirement__parent_id=requirement.parent_id)
+        position = 'requirement__tree_id' if requirement.parent_id is None else 'requirement__lft'
+        current = requirement.tree_id if requirement.parent_id is None else requirement.lft
+        previous = siblings.filter(**{f'{position}__lt': current}).order_by(f'-{position}').first()
+        following = siblings.filter(**{f'{position}__gt': current}).order_by(position).first()
+
+        navigation = [
+            {'label': 'Previous', 'icon': 'bi-arrow-left', 'target': previous},
+            {'label': 'Parent', 'icon': 'bi-arrow-up', 'target': related.get(requirement.parent_id)},
+            {'label': 'Child', 'icon': 'bi-arrow-down', 'target': next(
+                (entry['conformity'] for entry in child_nodes if entry['conformity']), None,
+            )},
+            {'label': 'Next', 'icon': 'bi-arrow-right', 'target': following},
+        ]
+        return {'hierarchy': hierarchy, 'child_nodes': child_nodes, 'tree_navigation': navigation}
+
+
 class ConformityUpdateView(LoginRequiredMixin, UpdateView):
     model = Conformity
     form_class = ConformityForm
 
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        requirement = self.object.requirement
+        context['hierarchy'] = [
+            {'requirement': ancestor}
+            for ancestor in requirement.get_ancestors().filter(framework_id=requirement.framework_id)
+        ]
+        from .services.conformities import applicability_relations
+        descendants, ancestors = applicability_relations(self.object)
+        context['has_descendant_assessments'] = descendants.exists()
+        context['confirm_exclusion'] = descendants.filter(applicable=True).exists()
+        context['confirm_activation'] = (descendants.filter(applicable=False).exists()
+                                         or ancestors.filter(applicable=False).exists())
+        return context
+
+    @transaction.atomic
     def form_valid(self, form):
-        # starting point of the set_status and status tree update logic
+        from .services.conformities import propagate_applicable_and_comment, propagate_comment
         self.object = form.save()
 
-        # Child propagation is an explicit form action.
-        if form.cleaned_data['propagate_to_children']:
-            from .services.conformities import propagate_applicable_and_comment
+        copy_comment = form.cleaned_data['propagate_to_children']
+        if 'applicable' in form.changed_data:
             propagate_applicable_and_comment(
-                self.object, self.object.applicable, self.object.comment
+                self.object, self.object.applicable, self.object.comment if copy_comment else None,
             )
+        elif copy_comment:
+            propagate_comment(self.object, self.object.comment)
         if "responsible" in form.changed_data:
             self.object.update_responsible()
-        if "status" in form.changed_data:
+        if "status" in form.changed_data and "applicable" not in form.changed_data:
             self.object.update_status()
 
         # Manage Save&Next and Save&Stay submitting to allow easy filling of the conformity
@@ -427,7 +654,7 @@ class ConformityUpdateView(LoginRequiredMixin, UpdateView):
         elif self.request.POST.get("action") == "save_stay":
             return redirect("conformity:conformity_form", self.object.pk)
 
-        return super().form_valid(form)
+        return HttpResponseRedirect(self.get_success_url())
 
 
 class ConformityExportView(LoginRequiredMixin, View):
@@ -437,7 +664,8 @@ class ConformityExportView(LoginRequiredMixin, View):
 
         qs = (
             Conformity.objects.filter(requirement__framework=framework, organization=organization)
-            .select_related("requirement__framework", "organization")
+            .select_related("requirement__framework", "organization", "responsible")
+            .prefetch_related("actions", "controls")
         )
         dataset = ConformityResource().export(qs)
 
@@ -452,6 +680,41 @@ class ConformityExportView(LoginRequiredMixin, View):
 
         response = HttpResponse(data, content_type=content_type)
         response["Content-Disposition"] = f'attachment; filename="{filename}"'
+        return response
+
+
+class ConformityNodeExportView(LoginRequiredMixin, View):
+    """Export a whole framework or the current node including its descendants."""
+
+    def get(self, request, pk):
+        node = get_object_or_404(
+            Conformity.objects.with_related().filter(organization__isnull=False), pk=pk,
+        )
+        scope = request.GET.get('scope', 'framework')
+        file_format = request.GET.get('format', 'xlsx')
+        if scope not in ('framework', 'subtree') or file_format not in ('csv', 'xlsx'):
+            raise Http404("Invalid conformity export parameters.")
+        requirement = node.requirement
+        if scope == 'framework':
+            try:
+                requirement = Requirement.objects.roots().get(framework_id=requirement.framework_id)
+            except (Requirement.DoesNotExist, Requirement.MultipleObjectsReturned) as exc:
+                raise Http404("Framework must have exactly one root requirement.") from exc
+            get_object_or_404(Conformity, organization_id=node.organization_id, requirement=requirement)
+        qs = Conformity.objects.filter(
+            organization_id=node.organization_id,
+            requirement__framework_id=requirement.framework_id,
+            requirement__tree_id=requirement.tree_id,
+            requirement__lft__gte=requirement.lft,
+            requirement__rght__lte=requirement.rght,
+        ).with_related().select_related('responsible').prefetch_related(
+            Prefetch('actions', queryset=Action.objects.filter(organization_id=node.organization_id)),
+            Prefetch('controls', queryset=Control.objects.filter(organization_id=node.organization_id)),
+        ).order_by('requirement__tree_id', 'requirement__lft', 'pk')
+        dataset = ConformityResource().export(qs)
+        export_format = base_formats.CSV() if file_format == 'csv' else base_formats.XLSX()
+        response = HttpResponse(export_format.export_data(dataset), content_type=export_format.get_content_type())
+        response['Content-Disposition'] = f'attachment; filename="conformity-{node.pk}-{scope}.{export_format.get_extension()}"'
         return response
 
 
@@ -505,7 +768,7 @@ class ActionIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
                 controlpoints_count=Count("associated_controlPoints", distinct=True),
             )
         )
-        if not self.request.GET.get('status'):
+        if not (self.request.GET.get('status') or self.request.GET.get('conformity_context')):
             queryset = queryset.exclude(
                 status__in=[Action.Status.ENDED, Action.Status.CANCELED]
             )
@@ -529,11 +792,11 @@ class ActionExportView(LoginRequiredMixin, FilteredExportMixin, View):
     filename = "actions"
 
     def get_export_queryset(self, request):
-        return Action.objects.all()
+        return Action.objects.select_related('organization', 'owner')
 
     def get_selection_queryset(self, request):
-        queryset = Action.objects.all()
-        if not request.GET.get("status"):
+        queryset = self.get_export_queryset(request)
+        if not (request.GET.get("status") or request.GET.get("conformity_context")):
             queryset = queryset.exclude(
                 status__in=[Action.Status.ENDED, Action.Status.CANCELED]
             )
@@ -581,7 +844,7 @@ class ControlIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
             Control.objects
             .select_related("organization")
             .prefetch_related(
-                "conformity__requirement",
+                Prefetch("conformity", queryset=Conformity.objects.select_related("requirement")),
                 Prefetch(
                     "controlpoint_set",
                     queryset=current_points,
@@ -593,15 +856,26 @@ class ControlIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
 
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
-        context['controlpoint_list'] = ControlPoint.objects.all()
-        context['c1st'] = Control.objects.filter(level="1").count()
-        context['c2nd'] = Control.objects.filter(level="2").count()
-        context['cp0x'] = ControlPoint.objects.filter(status="TOBE").count()
-        context['cp1x'] = ControlPoint.objects.filter(control__frequency="1").filter(status="TOBE").count()
-        context['cp2x'] = ControlPoint.objects.filter(control__frequency="2").filter(status="TOBE").count()
-        context['cp4x'] = ControlPoint.objects.filter(control__frequency="4").filter(status="TOBE").count()
-        context['cp6x'] = ControlPoint.objects.filter(control__frequency="6").filter(status="TOBE").count()
-        context['cp12x'] = ControlPoint.objects.filter(control__frequency="12").filter(status="TOBE").count()
+        table = context.get('table')
+        if table is not None:
+            rows = table.page.object_list if getattr(table, 'page', None) is not None else table.rows
+            populate_control_paths(row.record for row in rows)
+        if self.request.GET.get('conformity_context'):
+            return context  # The scoped list does not display global dashboard counters.
+        controls = Control.objects.all()
+        points = ControlPoint.objects.all()
+        context['controlpoint_list'] = points
+        context.update(controls.aggregate(
+            c1st=Count('pk', filter=Q(level=Control.Level.FIRST)),
+            c2nd=Count('pk', filter=Q(level=Control.Level.SECOND)),
+        ))
+        pending = Q(status=ControlPoint.Status.TOBEEVALUATED)
+        context.update(points.aggregate(
+            controlpoint_total=Count('pk'),
+            cp0x=Count('pk', filter=pending),
+            **{f'cp{frequency.value}x': Count('pk', filter=pending & Q(control__frequency=frequency))
+               for frequency in Control.Frequency},
+        ))
         return context
 
 
@@ -614,6 +888,11 @@ class ControlUpdateView(LoginRequiredMixin, SaveStayMixin, UpdateView):
 class ControlDetailView(LoginRequiredMixin, DetailView):
     model = Control
     template_name = 'conformity/control_detail_list.html'
+
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        context['control_points'] = self.object.get_controlpoint().prefetch_related('attachment')
+        return context
 
 
 class ControlPointIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
@@ -633,18 +912,30 @@ class ControlPointUpdateView(AttachmentUploadViewMixin, LoginRequiredMixin, Save
     model = ControlPoint
     form_class = ControlPointForm
 
+    @transaction.atomic
+    def post(self, request, *args, **kwargs):
+        self.object = get_object_or_404(ControlPoint.objects.select_for_update(), pk=kwargs['pk'])
+        if self.object.status != ControlPoint.Status.TOBEEVALUATED:
+            # The evidence panel remains editable, but stale evaluation fields must not be silently ignored.
+            if any(field in request.POST for field in ('status', 'comment', 'control_date', 'control_user')):
+                form = self.form_class(instance=self.object, user=request.user)
+                return self.render_to_response(self.get_context_data(
+                    form=form, readonly_conflict="This control result is read-only and cannot be updated. Your changes were not saved.",
+                ), status=403)
+            form = self.get_form()
+            if form.is_valid():
+                self.save_attachments(form)
+                if request.POST.get("action") == "save_stay":
+                    return redirect(self.stay_url_name, self.object.pk)
+                return redirect(self.object.get_absolute_url())
+            return self.form_invalid(form)
+        return super().post(request, *args, **kwargs)
+
     def get_form_kwargs(self):
         kwargs = super().get_form_kwargs()
         kwargs['user'] = self.request.user
         return kwargs
 
-    def form_valid(self, form):
-        response = super().form_valid(form)
-        attachments = self.request.FILES.getlist('attachments')
-        for file in attachments:
-            attachment = Attachment.get_or_create_for_upload(file)[0]
-            self.object.attachment.add(attachment)
-        return response
 
 
 class ControlExportView(LoginRequiredMixin, FilteredExportMixin, View):
@@ -653,7 +944,7 @@ class ControlExportView(LoginRequiredMixin, FilteredExportMixin, View):
     filename = "controls"
 
     def get_export_queryset(self, request):
-        return Control.objects.all()
+        return Control.objects.select_related('organization').prefetch_related('conformity__requirement')
 
 
 
@@ -667,6 +958,22 @@ class IndicatorCreateView(LoginRequiredMixin, SaveStayMixin, CreateView):
     model = Indicator
     form_class = IndicatorForm
 
+    def get_initial(self):
+        initial = super().get_initial()
+        conformity_id = self.request.GET.get('conformity')
+        if conformity_id:
+            try:
+                conformity_id = int(conformity_id)
+            except ValueError as exc:
+                raise Http404('Invalid conformity identifier.') from exc
+            conformity = get_object_or_404(
+                Conformity, pk=conformity_id, organization__isnull=False,
+                requirement__isnull=False,
+            )
+            initial['conformity'] = [conformity]
+            initial['organization'] = conformity.organization_id
+        return initial
+
 
 class IndicatorDetailView(LoginRequiredMixin, DetailView):
     model = Indicator
@@ -674,9 +981,15 @@ class IndicatorDetailView(LoginRequiredMixin, DetailView):
 
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
-        indicator = self.get_object()
-
-        context['indicator_point_list'] = IndicatorPoint.objects.filter(indicator=indicator).order_by('period_start_date')
+        points = list(IndicatorPoint.objects.filter(
+            indicator=self.object,
+        ).select_related('control_user').prefetch_related('attachment').order_by('period_start_date'))
+        today = timezone.localdate()
+        context['indicator_point_list'] = points
+        context['current_point'] = min(
+            (point for point in points if point.period_start_date <= today <= point.period_end_date),
+            key=lambda point: point.pk, default=None,
+        )
         return context
 
 
@@ -684,6 +997,23 @@ class IndicatorIndexView(LoginRequiredMixin, FilterView):
     model = Indicator
     filterset_class = IndicatorFilter
     template_name = 'conformity/indicator_list.html'
+
+    def get_queryset(self):
+        today = timezone.localdate()
+        points = IndicatorPoint.objects.select_related('control_user')
+        queryset = super().get_queryset().prefetch_related(Prefetch(
+            'indicatorpoint_set',
+            queryset=points.filter(period_start_date__lte=today, period_end_date__gte=today).order_by('pk'),
+            to_attr='current_measurements',
+        ))
+        status = self.request.GET.get('measurement_status')
+        if status in IndicatorPoint.Status.values:
+            queryset = queryset.prefetch_related(Prefetch(
+                'indicatorpoint_set',
+                queryset=points.filter(status=status).order_by('period_end_date', 'pk'),
+                to_attr='filtered_measurements',
+            ))
+        return queryset
 
 
 class IndicatorUpdateView(LoginRequiredMixin, SaveStayMixin, UpdateView):
@@ -697,13 +1027,28 @@ class IndicatorPointUpdateView(AttachmentUploadViewMixin, LoginRequiredMixin, Sa
     model = IndicatorPoint
     form_class = IndicatorPointForm
 
+    @transaction.atomic
+    def post(self, request, *args, **kwargs):
+        point = get_object_or_404(IndicatorPoint.objects.select_for_update(), pk=kwargs['pk'])
+        if not point.can_evaluate:
+            self.object = point
+            form = self.form_class(instance=point)
+            message = (
+                "This measurement has already been recorded and cannot be updated. "
+                "Your changes were not saved." if point.value is not None else
+                "This measurement is read-only. Your changes were not saved."
+            )
+            return self.render_to_response(
+                self.get_context_data(form=form, readonly_conflict=message), status=403,
+            )
+        return super().post(request, *args, **kwargs)
+
     def form_valid(self, form):
-        response = super().form_valid(form)
-        attachments = self.request.FILES.getlist('attachments')
-        for file in attachments:
-            attachment = Attachment.get_or_create_for_upload(file)[0]
-            self.object.attachment.add(attachment)
-        return response
+        form.instance.control_date = timezone.now()
+        form.instance.control_user = self.request.user
+        return super().form_valid(form)
+
+
 
 class IndicatorExportView(LoginRequiredMixin, FilteredExportMixin, View):
     resource_class = IndicatorResource
@@ -711,7 +1056,7 @@ class IndicatorExportView(LoginRequiredMixin, FilteredExportMixin, View):
     filename = "indicators"
 
     def get_export_queryset(self, request):
-        return Indicator.objects.all()
+        return Indicator.objects.select_related('organization', 'responsible').prefetch_related('conformity__requirement')
 
 
 
@@ -746,15 +1091,13 @@ class AttachmentIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
 
 
 class AttachmentDownloadView(LoginRequiredMixin, View):
-    def get(self, pk):
+    def get(self, request, pk):
         attachment = get_object_or_404(Attachment, id=pk)
-
-        file_path = attachment.file.path
-        file_name = os.path.basename(file_path)
-
-        response = HttpResponse(open(file_path, 'rb'), content_type='application/octet-stream')
-        response['Content-Disposition'] = f'attachment; filename="{file_name}"'
-        return response
+        try:
+            file = attachment.file.open('rb')
+        except FileNotFoundError as error:
+            raise Http404("Attachment file not found") from error
+        return FileResponse(file, as_attachment=True, filename=os.path.basename(attachment.file.name))
 
 
 class AttachmentChecksumView(LoginRequiredMixin, View):
@@ -775,13 +1118,16 @@ class AttachmentUnlinkView(LoginRequiredMixin, View):
         "indicatorpoint": (IndicatorPoint, "conformity:indicatorpoint_form"),
     }
 
+    @transaction.atomic
     def post(self, request, owner_type, owner_pk, attachment_pk):
         owner_config = self.owner_models.get(owner_type)
         if owner_config is None:
             raise Http404("Unsupported attachment owner.")
 
         owner_model, return_route = owner_config
-        owner = get_object_or_404(owner_model, pk=owner_pk)
+        owner = get_object_or_404(owner_model.objects.select_for_update(), pk=owner_pk)
+        if owner_type == 'indicatorpoint' and not owner.can_evaluate:
+            raise PermissionDenied("This measurement is read-only.")
         attachment = get_object_or_404(
             getattr(owner, "attachment").all(),
             pk=attachment_pk,
@@ -810,7 +1156,7 @@ class AuditLogDetailView(LoginRequiredMixin, RichTableMixin, FilterView):
     filterset_class = AuditLogFilter
 
     def get_queryset(self, **kwargs):
-        return LogEntry.objects.all().order_by('-timestamp', '-pk')
+        return LogEntry.objects.select_related('actor', 'content_type').order_by('-timestamp', '-pk')
 
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
@@ -869,10 +1215,10 @@ class ConformityIndexExportView(LoginRequiredMixin, FilteredExportMixin, View):
     filename = "conformities"
 
     def get_export_queryset(self, request):
-        return Conformity.objects.all()
+        return Conformity.objects.with_related().select_related('responsible').prefetch_related('actions', 'controls')
 
     def get_selection_queryset(self, request):
-        return Conformity.objects.with_related().roots()
+        return self.get_export_queryset(request).roots()
 
 
 class ControlPointExportView(LoginRequiredMixin, FilteredExportMixin, View):
@@ -881,7 +1227,7 @@ class ControlPointExportView(LoginRequiredMixin, FilteredExportMixin, View):
     filename = "controlpoints"
 
     def get_export_queryset(self, request):
-        return ControlPoint.objects.all()
+        return ControlPoint.objects.select_related('control__organization', 'control_user')
 
 
 class AttachmentExportView(LoginRequiredMixin, FilteredExportMixin, View):
@@ -899,4 +1245,4 @@ class AuditLogExportView(LoginRequiredMixin, FilteredExportMixin, View):
     filename = "audit-log"
 
     def get_export_queryset(self, request):
-        return LogEntry.objects.all().order_by("-timestamp")
+        return LogEntry.objects.select_related("actor", "content_type").order_by("-timestamp")

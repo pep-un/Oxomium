@@ -1,0 +1,28 @@
+<section class="card mb-3 requirement-card" aria-labelledby="requirement-title">
+    <div class="card-header bg-body-tertiary">
+        {% if hierarchy %}
+            <nav class="mb-2 small" aria-label="Requirement hierarchy">
+                <ol class="breadcrumb flex-wrap mb-0">
+                    {% for entry in hierarchy %}
+                        <li class="breadcrumb-item text-break">
+                            {% if entry.conformity %}
+                                <a href="{% url 'conformity:conformity_detail' entry.conformity.pk %}">{{ entry.requirement.code }} — {{ entry.requirement.title|default:entry.requirement.name }}</a>
+                            {% else %}
+                                <span>{{ entry.requirement.code }} — {{ entry.requirement.title|default:entry.requirement.name }}</span>
+                            {% endif %}
+                        </li>
+                    {% endfor %}
+                </ol>
+            </nav>
+        {% endif %}
+        <div class="d-flex flex-wrap align-items-center gap-2">
+            <h2 class="h5 mb-0 d-flex flex-wrap align-items-center gap-2 flex-grow-1 text-break ms-2" id="requirement-title">
+                <span class="badge text-bg-secondary text-wrap text-start">{{ conformity.requirement.full_path }}</span>
+                <span>{{ conformity.requirement.title|default:conformity.requirement.name }}</span>
+            </h2>
+        </div>
+    </div>
+    <div class="card-body">
+        <p class="card-text mb-0 text-break">{{ conformity.requirement.description|default:"No description provided."|linebreaksbr }}</p>
+    </div>
+</section>

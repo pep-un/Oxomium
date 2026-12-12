@@ -3,8 +3,7 @@ Conformity module manage all the manual declarative aspect of conformity managem
 It's Organized around Organization, Framework, Requirement and Conformity classes.
 """
 # Standard library
-from calendar import monthrange
-from datetime import date, timedelta
+from datetime import date
 from typing import List, Literal, Tuple
 
 # Django (third-party)
@@ -12,7 +11,7 @@ from django.conf import settings
 from django.contrib.auth import get_user_model
 from django.core.exceptions import ValidationError
 from django.core.validators import MaxValueValidator, MinValueValidator
-from django.db import models
+from django.db import models, transaction
 from django.db.models import Count, Q
 from django.urls import reverse
 from django.utils import timezone
@@ -137,6 +136,20 @@ class Organization(models.Model):
     def get_frameworks(self):
         """return all Framework applicable to the Organization"""
         return self.applicable_frameworks.all()
+
+    def get_framework_conformity_links(self):
+        """One canonical root link per applied framework; never choose an ambiguous root."""
+        roots = getattr(self, 'prefetched_conformity_roots', None)
+        if roots is None:
+            roots = Conformity.objects.roots().filter(organization_id=self.pk).select_related('requirement')
+        by_framework = {}
+        for root in roots:
+            framework_id = root.requirement.framework_id
+            by_framework[framework_id] = root if framework_id not in by_framework else None
+        return [
+            {'framework': framework, 'root': by_framework.get(framework.pk)}
+            for framework in self.get_frameworks()
+        ]
 
     def remove_conformity(self, framework):
         """Explicitly remove a framework and its assessments."""
@@ -265,7 +278,7 @@ class Conformity(models.Model):
 
     objects = ConformityManager()
     organization = models.ForeignKey(Organization, on_delete=models.CASCADE, null=True, related_name='conformities')
-    requirement = models.ForeignKey(Requirement, on_delete=models.CASCADE, null=True, related_name='conformities')
+    requirement = models.ForeignKey(Requirement, on_delete=models.CASCADE, related_name='conformities')
     applicable = models.BooleanField(default=True)
     responsible = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL, null=True, blank=True)
     comment = models.TextField(max_length=4096, blank=True)
@@ -296,28 +309,33 @@ class Conformity(models.Model):
     def natural_key(self):
         return (
             self.organization.name if self.organization_id else None,
-            self.requirement.name if self.requirement_id else None,
+            self.requirement.name,
         )
 
     natural_key.dependencies = ['conformity.framework', 'conformity.requirement', 'conformity.organization']
 
     def get_leaf(self):
-        """Get all leaf from a node"""
-        return [n for n in self.get_descendants() if n.requirement.is_leaf_node()]
+        """Return all descendant leaves, excluding the current conformity."""
+        return [
+            node for node in self.get_descendants().select_related('requirement')
+            if node.requirement.is_leaf_node()
+        ]
 
     def get_completeness(self):
-        leaves = self.get_leaf() or []
-        total = len(leaves)
-        if total == 0:
-            return 0
+        """Return evaluated applicable leaf coverage, or None when not applicable."""
+        if not self.applicable:
+            return None
+        terminal_nodes = [self] if self.requirement.is_leaf_node() else self.get_leaf()
+        leaves = [node for node in terminal_nodes if node.applicable]
+        if not leaves:
+            return None
 
         complete = sum(1 for conformity in leaves if conformity.status is not None)
-        return round((complete / total) * 100)
+        return round((complete / len(leaves)) * 100)
 
     def get_absolute_url(self):
-        """Return the absolute URL of the class for Form, probably not the best way to do it"""
-        return reverse('conformity:conformity_detail_index',
-                       kwargs={'org': self.organization.id, 'pol': self.requirement.framework.id})
+        """Canonical individual conformity detail, including after Save."""
+        return reverse('conformity:conformity_detail', kwargs={'pk': self.pk})
 
     def get_descendants(self):
         """Return all children Conformity based on Requirement hierarchy"""
@@ -434,12 +452,9 @@ class Conformity(models.Model):
         return items
 
     def update_responsible(self):
-        """Update the responsible in the descendants when added"""
-        from .services.audit import update_with_audit
-        update_with_audit(Conformity.objects.filter(
-            organization=self.organization,
-            requirement__in=self.requirement.get_descendants()
-        ), responsible=self.responsible)
+        """Copy the explicit assignment (including None) strictly to descendants."""
+        from .services.conformities import propagate_responsible
+        propagate_responsible(self)
 
     def update_status(self):
         """Update this node's conformity status and propagate update to its parent."""
@@ -447,12 +462,15 @@ class Conformity(models.Model):
         recompute_parent_chain(self)
 
     def update_applicable(self):
-        """Explicit API for callers that intentionally propagate applicability."""
+        """Apply an explicit applicability change to the related requirements."""
         from .services.conformities import propagate_applicable_and_comment
         propagate_applicable_and_comment(self, self.applicable)
 
     def set_status_from(self, value: int, justification: "Conformity.StatusJustification"):
         """Single point to update status + provenance + timestamp."""
+        # Evaluation must not override a deliberate applicability decision.
+        if not self.applicable:
+            return False
         changed = (self.status != value) or (self.status_justification != justification)
         if not changed:
             return False
@@ -467,11 +485,10 @@ class Conformity(models.Model):
             if value == 100 and negatives_exist:
                 return False
 
-        self.applicable = True
         self.status = value
         self.status_justification = justification
         self.status_last_update = timezone.now()
-        self.save()
+        self.save(update_fields=['status', 'status_justification', 'status_last_update'])
         return True
 
 
@@ -637,9 +654,22 @@ class Finding(models.Model):
         ordering = ['severity']
 
     def clean(self):
-        if self.cvss is not None and (self.cvss < 0.1 or self.cvss > 10.0):
-            raise ValidationError('CVSS must be between 0.1 and 10.0.')
+        from .services.finding_assessment import resolve_assessment
+
+        self.cvss, self.severity = resolve_assessment(
+            self.cvss_descriptor, self.cvss, self.severity
+        )
         super().clean()
+
+    def save(self, *args, **kwargs):
+        # Archiving is a technical update, not a reassessment of historical data.
+        fields = kwargs.get("update_fields")
+        assessment_fields = {"cvss", "cvss_descriptor", "severity"}
+        if fields is None or assessment_fields.intersection(fields):
+            self.clean()
+            if fields is not None:
+                kwargs["update_fields"] = set(fields) | assessment_fields
+        return super().save(*args, **kwargs)
 
     def __str__(self):
         return str(self.short_description)
@@ -748,10 +778,14 @@ class Control(models.Model):
         """return the absolute URL for Forms, could probably do better"""
         return reverse('conformity:control_index')
 
+    def save(self, *args, **kwargs):
+        with transaction.atomic(using=kwargs.get('using') or self._state.db):
+            return super().save(*args, **kwargs)
+
     @staticmethod
-    def controlpoint_bootstrap(instance):
+    def controlpoint_bootstrap(instance, *, resize_current=True):
         from .services.controls import generate_controlpoints
-        generate_controlpoints(instance, year=date.today().year)
+        generate_controlpoints(instance, today=date.today(), resize_current=resize_current)
 
 
     def get_controlpoint(self):
@@ -1038,26 +1072,28 @@ class Attachment(models.Model):
         ordering = ['-create_date', 'file']
 
     def __str__(self):
-        return self.file.name.split("/")[1]
+        return self.file.name.rsplit("/", 1)[-1]
 
     def clean(self):
         super().clean()
-        if self.file and not self.sha256:
-            from .validators import validate_attachment_once
-            self.mime_type, self.sha256 = validate_attachment_once(self.file)
+        if self.file and (self._state.adding or not self.file._committed or not self.sha256):
+            from .validators import validate_attachment
+            self.mime_type, self.sha256 = validate_attachment(self.file)
 
     def save(self, *args, **kwargs):
         # Enforce the upload policy for every Attachment persistence path,
         # including direct ORM creation outside ModelForms.
         self.full_clean()
+        if kwargs.get("update_fields") is not None and "file" in kwargs["update_fields"]:
+            kwargs["update_fields"] = set(kwargs["update_fields"]) | {"mime_type", "sha256"}
         return super().save(*args, **kwargs)
 
     @classmethod
     def get_or_create_for_upload(cls, uploaded_file):
         """Validate an upload and reuse an existing identical attachment when possible."""
-        from .validators import validate_attachment_once
+        from .validators import validate_attachment
 
-        mime_type, checksum = validate_attachment_once(uploaded_file)
+        mime_type, checksum = validate_attachment(uploaded_file)
         existing = cls.objects.filter(sha256=checksum).first()
         if existing:
             return existing, False
@@ -1071,9 +1107,9 @@ class Attachment(models.Model):
         if self.sha256:
             return self, False
 
-        from .validators import validate_attachment_once
+        from .validators import validate_attachment
 
-        mime_type, checksum = validate_attachment_once(self.file)
+        mime_type, checksum = validate_attachment(self.file)
         existing = type(self).objects.filter(sha256=checksum).exclude(pk=self.pk).first()
         if not existing:
             self.mime_type = mime_type
@@ -1220,30 +1256,16 @@ class Indicator (models.Model):
     def save(self, *args, **kwargs):
         # ModelForm/admin call clean(); direct model writes need the same guard.
         self.validate_thresholds()
-        return super().save(*args, **kwargs)
+        with transaction.atomic(using=kwargs.get('using') or self._state.db):
+            return super().save(*args, **kwargs)
 
-    def indicator_point_init(self):
-        IndicatorPoint.objects.filter(indicator=self).filter(Q(status='SCHD') | Q(status='TOBE')).delete()
+    def indicator_point_init(self, *, resize_current=True):
+        from .services.indicators import generate_indicatorpoints
 
-        num_cp = self.frequency
-        today = date.today()
-        start_date = date(today.year, 1, 1)
-        delta = timedelta(days=365 // num_cp - 2)
-        end_date = start_date + delta
-        for _ in range(num_cp):
-            period_start_date = date(start_date.year, start_date.month, 1)
-            period_end_date = date(end_date.year, end_date.month, monthrange(end_date.year, end_date.month)[1])
-            if not IndicatorPoint.objects.filter(indicator=self, period_start_date=period_start_date, period_end_date=period_end_date).exists() :
-                IndicatorPoint.objects.create(
-                    indicator=self,
-                    period_start_date=period_start_date,
-                    period_end_date=period_end_date,
-                )
-            start_date = period_end_date + timedelta(days=1)
-            end_date = start_date + delta - timedelta(days=1)
+        generate_indicatorpoints(self, resize_current=resize_current)
 
     def get_current_point(self):
-        today = timezone.now().date()
+        today = timezone.localdate()
         return (
             IndicatorPoint.objects
             .filter(indicator=self, period_start_date__lte=today, period_end_date__gte=today)
@@ -1278,9 +1300,24 @@ class IndicatorPoint(models.Model):
         """return the absolute URL for Forms, could probably do better"""
         return reverse('conformity:indicator_index')
 
+    @property
+    def can_evaluate(self):
+        return self.value is None and (
+            self.status == self.Status.TOBEEVALUATED
+            or (self.status == self.Status.SCHEDULED
+                and self.period_start_date is not None and self.period_end_date is not None
+                and self.period_start_date <= timezone.localdate() <= self.period_end_date)
+        )
+
+    def measurement_changed(self):
+        if self._state.adding:
+            return True
+        previous = type(self).objects.filter(pk=self.pk).values_list('value', 'indicator_id').first()
+        return previous != (self.value, self.indicator_id)
+
     def validate_value_bounds(self):
-        if self.value is None:
-            # Automatically generated periods have no measurement yet.
+        if self.value is None or not self.measurement_changed():
+            # Historical measurements are not validated against newer thresholds.
             return
         try:
             self.value = self._meta.get_field('value').clean(self.value, self)
@@ -1301,11 +1338,18 @@ class IndicatorPoint(models.Model):
 
     def save(self, force_insert=False, force_update=False, using=None, update_fields=None):
         # Validate and derive status before auditlog's pre_save receiver.
-        self.validate_value_bounds()
-        self.status_update()
         if update_fields is not None:
             update_fields = set(update_fields)
-            if update_fields & {'value', 'indicator', 'indicator_id'}:
+        changed = (update_fields is None or bool(update_fields & {'value', 'indicator', 'indicator_id'})) and self.measurement_changed()
+        if changed:
+            self.validate_value_bounds()
+            if self.value is None and not self._state.adding:
+                today = timezone.localdate()
+                self.status = (self.Status.MISSED if self.period_end_date < today else
+                               self.Status.TOBEEVALUATED if self.period_start_date <= today else self.Status.SCHEDULED)
+            else:
+                self.status_update()
+            if update_fields is not None:
                 update_fields.add('status')
         return super().save(
             force_insert=force_insert, force_update=force_update,

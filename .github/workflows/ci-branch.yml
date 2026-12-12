@@ -12,6 +12,9 @@ concurrency:
   group: ci-branch-${{ github.ref }}
   cancel-in-progress: true
 
+env:
+  SECRET_KEY: ci-only-not-for-production
+
 jobs:
   python_versions:
     name: Python version configuration
