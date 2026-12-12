@@ -298,7 +298,7 @@ sudo install -d -m 755 /run/sshd
         'PermitUserEnvironment no' 'AuthenticationMethods publickey' \
         'DisableForwarding yes' 'PermitTTY no' 'PermitUserRC no' 'AllowUsers oxomium-demo'
     printf 'HostKey %s\nPidFile %s\nAuthorizedKeysFile %s\nForceCommand %s\n' \
-        "$workspace/host-key" "$workspace/sshd.pid" "/etc/ssh/authorized_keys/$runtime_user" "$root/ci-ssh-gate.sh"
+        "$workspace/host-key" "$workspace/sshd.pid" "/etc/ssh/authorized_keys/$trigger_user" "$root/ci-ssh-gate.sh"
 } > "$workspace/sshd.conf"
 sudo /usr/sbin/sshd -t -f "$workspace/sshd.conf"
 sudo /usr/sbin/sshd -f "$workspace/sshd.conf" -E "$workspace/sshd.log"
@@ -399,4 +399,4 @@ if rebuild nightly; then
 fi
 as_demo test ! -e "$root/state/rebuild-pending"
 verify_witness
-echo 'End-to-end rootless reconstruction passed: actual images, migrations, fixtures, login, reset, media, sessions, HTTPS, limits and independent same-name witnesses.'
+echo 'End-to-end rootless reconstruction passed: real socket activation, separate identities, bounded bind reset, HTTPS and rootful witnesses.'
