@@ -66,32 +66,48 @@
                     {% if conformity.status_last_update %}Last update {{ conformity.status_last_update|timesince }} ago{% if last_status_entry.actor %} by {{ last_status_entry.actor.get_username }}{% endif %}{% else %}Last update not recorded{% endif %}
                 </a>
             </div>
-            <div class="d-flex flex-wrap gap-2 mb-3 conformity-summary">
-                {% include "conformity/includes/conformity_completeness.html" with conformity=conformity show_badge=True only %}
-            </div>
             <div class="row g-2 mb-3">
                 <div class="col-12 col-sm-6">
                     <div class="assessment-tile bg-body-tertiary rounded p-3 h-100">
-                        <div><div class="fw-semibold">{% if conformity.applicable %}Applicable{% else %}Not applicable{% endif %}</div></div>
+                        <i class="bi {% if conformity.applicable %}bi-check-circle text-success{% else %}bi-dash-circle text-secondary{% endif %} fs-4" aria-hidden="true"></i>
+                        <div class="fw-semibold">{% if conformity.applicable %}Applicable{% else %}Not applicable{% endif %}</div>
                     </div>
                 </div>
                 <div class="col-12 col-sm-6">
                     <div class="assessment-tile bg-body-tertiary rounded p-3 h-100">
-                        <div><div class="small text-body-secondary">Responsible</div><div class="fw-semibold text-break">{{ conformity.responsible|default_if_none:"Unassigned" }}</div></div>
+                        <i class="bi bi-person-circle fs-4 text-secondary" aria-hidden="true"></i>
+                        <div class="fw-semibold text-break"><span class="visually-hidden">Responsible: </span>{{ conformity.responsible|default_if_none:"Not assignated" }}</div>
                     </div>
                 </div>
                 <div class="col-12">
-                    <div class="assessment-tile border rounded p-3">
-                        <div class="flex-grow-1">
-                            <div class="small text-body-secondary">Recorded result source</div>
-                            <div class="fw-semibold">{% if conformity.applicable and conformity.status is not None %}{{ conformity.get_status_justification_display|default:"Not recorded" }}{% else %}–{% endif %}</div>
-                            {% if conformity.applicable and conformity.status is not None %}
-                                <div class="progress mt-2" role="progressbar" aria-label="Conformity" aria-valuenow="{{ conformity.status }}" aria-valuemin="0" aria-valuemax="100">
-                                    <div class="progress-bar bg-{{ conformity|conformity_color }}" style="width: {{ conformity.status }}%"></div>
+                    <div class="border rounded p-3 h-100">
+                        <div class="small fw-semibold mb-1">Completeness</div>
+                        {% with completeness=conformity.get_completeness %}
+                            {% if conformity.applicable and completeness is not None %}
+                                <div class="progress assessment-progress position-relative" role="progressbar" aria-label="Completeness: {{ completeness }} %" aria-valuenow="{{ completeness }}" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar bg-{{ completeness|percentage_color }}" style="width: {{ completeness }}%"></div>
+                                    <span class="assessment-progress-label" aria-hidden="true">{{ completeness }} %</span>
                                 </div>
+                            {% else %}
+                                <div class="assessment-progress rounded bg-body-tertiary d-flex align-items-center justify-content-center small text-body-secondary" aria-label="Completeness: N/A">N/A</div>
                             {% endif %}
-                        </div>
-                        {% include "conformity/includes/conformity_status.html" with conformity=conformity show_label=True only %}
+                        {% endwith %}
+                    </div>
+                </div>
+                <div class="col-12">
+                    <div class="border rounded p-3 h-100">
+                        <div class="small fw-semibold mb-1">Conformity</div>
+                        {% if conformity.applicable and conformity.status is not None %}
+                            <div class="progress assessment-progress position-relative" role="progressbar" aria-label="Conformity: {{ conformity.status }} %" aria-valuenow="{{ conformity.status }}" aria-valuemin="0" aria-valuemax="100">
+                                <div class="progress-bar bg-{{ conformity|conformity_color }}" style="width: {{ conformity.status }}%"></div>
+                                <span class="assessment-progress-label" aria-hidden="true">{{ conformity.status }} %</span>
+                            </div>
+                            <div class="small text-body-secondary mt-2 text-truncate" title="{{ conformity.get_status_justification_display|default:'Not recorded' }}">{{ conformity.get_status_justification_display|default:"Not recorded" }}</div>
+                        {% elif not conformity.applicable %}
+                            <div class="assessment-progress rounded bg-body-tertiary d-flex align-items-center justify-content-center small text-body-secondary" aria-label="Conformity: Not applicable">Not applicable</div>
+                        {% else %}
+                            <div class="assessment-progress rounded bg-body-tertiary d-flex align-items-center justify-content-center small text-body-secondary" aria-label="Conformity: Not evaluated">Not evaluated</div>
+                        {% endif %}
                     </div>
                 </div>
             </div>
