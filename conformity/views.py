@@ -587,26 +587,28 @@ class ConformityUpdateView(LoginRequiredMixin, UpdateView):
             {'requirement': ancestor}
             for ancestor in requirement.get_ancestors().filter(framework_id=requirement.framework_id)
         ]
+        from .services.conformities import applicability_relations
+        descendants, ancestors = applicability_relations(self.object)
+        context['confirm_exclusion'] = descendants.filter(applicable=True).exists()
+        context['confirm_activation'] = (descendants.filter(applicable=False).exists()
+                                         or ancestors.filter(applicable=False).exists())
         return context
 
     @transaction.atomic
     def form_valid(self, form):
-        try:
-            with transaction.atomic():
-                self.object = form.save()
-        except ValidationError as exc:
-            form.add_error(None, exc.messages)
-            return self.form_invalid(form)
+        from .services.conformities import propagate_applicable_and_comment, propagate_comment
+        self.object = form.save()
 
-        # Applicability is enforced by the model; comment propagation is optional.
-        if form.cleaned_data['propagate_to_children']:
-            from .services.conformities import propagate_applicable_and_comment
+        copy_comment = form.cleaned_data['propagate_to_children']
+        if 'applicable' in form.changed_data:
             propagate_applicable_and_comment(
-                self.object, self.object.applicable, self.object.comment
+                self.object, self.object.applicable, self.object.comment if copy_comment else None,
             )
+        elif copy_comment:
+            propagate_comment(self.object, self.object.comment)
         if "responsible" in form.changed_data:
             self.object.update_responsible()
-        if "status" in form.changed_data:
+        if "status" in form.changed_data and "applicable" not in form.changed_data:
             self.object.update_status()
 
         # Manage Save&Next and Save&Stay submitting to allow easy filling of the conformity
