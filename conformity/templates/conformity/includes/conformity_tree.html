@@ -7,11 +7,11 @@
         </div>
         <div class="btn-group btn-group-sm flex-wrap" role="group" aria-label="Tree visibility">
             <button type="button" class="btn btn-secondary" disabled>Visibility</button>
-            {% for level in tree_levels %}
-                <button type="button" class="btn btn-sm btn-outline-secondary" data-tree-level="{{ level }}">Level {{ level }}</button>
+            {% for level in visibility_levels %}
+                <button type="button" class="btn btn-sm {% if level == 1 %}btn-primary{% else %}btn-outline-secondary{% endif %}" data-tree-level="{{ level }}" aria-pressed="{% if level == 1 %}true{% else %}false{% endif %}"{% if level > max_tree_depth %} disabled{% endif %}>Level {{ level }}</button>
             {% endfor %}
-            <button type="button" class="btn btn-sm btn-outline-secondary" data-tree-level="all">Expand all</button>
-            <button type="button" class="btn btn-sm btn-outline-secondary" data-tree-level="1">Collapse all</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary" data-tree-level="all"{% if max_tree_depth <= 1 %} disabled{% endif %}>Expand all</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary" data-tree-level="collapse" disabled>Collapse all</button>
         </div>
     </div>
     <div class="table-responsive">
