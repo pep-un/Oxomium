@@ -401,3 +401,78 @@ if (document.querySelector('[data-association-tooltip]') && typeof bootstrap !==
         trigger: 'hover focus',
     });
 }
+
+
+// Server-rendered audit history: keep filters in place, append only the next batch.
+document.querySelectorAll('[data-audit-timeline]').forEach((timeline) => {
+    const content = timeline.querySelector('[data-audit-content]');
+    let controller;
+    let requestId = 0;
+    const load = async (cursor = '') => {
+        if (controller) controller.abort();
+        controller = new AbortController();
+        const current = ++requestId;
+        const form = content.querySelector('[data-audit-filters]');
+        const params = new URLSearchParams(form ? new FormData(form) : undefined);
+        if (cursor) params.set('cursor', cursor);
+        const more = content.querySelector('[data-audit-more]');
+        if (more) more.disabled = true;
+        const status = content.querySelector('[data-audit-status]');
+        if (status) status.textContent = 'Loading history…';
+        content.setAttribute('aria-busy', 'true');
+        try {
+            const response = await fetch(timeline.dataset.url + '?' + params.toString(), {
+                credentials: 'same-origin', signal: controller.signal,
+                headers: {'X-Requested-With': 'XMLHttpRequest'},
+            });
+            if (!response.ok || response.redirected) throw new Error('History unavailable');
+            const fragment = document.createElement('template');
+            fragment.innerHTML = await response.text();
+            if (current !== requestId) return;
+            if (cursor) {
+                const batch = fragment.content.querySelector('[data-audit-batch]');
+                const next = fragment.content.querySelector('[data-audit-next]');
+                if (!batch || !next) throw new Error('Invalid history response');
+                content.querySelector('[data-audit-events]').append(batch.content);
+                more.dataset.cursor = next.dataset.cursor;
+                more.disabled = !next.dataset.cursor;
+                status.textContent = next.dataset.cursor ? 'More events loaded.' : 'End of history.';
+            } else {
+                const incomingForm = fragment.content.querySelector('[data-audit-filters]');
+                if (!incomingForm) throw new Error('Invalid history response');
+                if (form) {
+                    incomingForm.remove();
+                    Array.from(content.children).filter(node => node !== form).forEach(node => node.remove());
+                    content.append(fragment.content);
+                } else {
+                    content.replaceChildren(fragment.content);
+                }
+            }
+        } catch (error) {
+            if (error.name === 'AbortError' || current !== requestId) return;
+            if (status) {
+                status.textContent = 'Unable to load history. Retry using the button or change filters.';
+                if (more) more.disabled = !more.dataset.cursor;
+            } else {
+                content.innerHTML = '<p class="text-danger">Unable to load history.</p><button type="button" class="btn btn-sm btn-outline-secondary" data-audit-retry>Retry</button>';
+            }
+        } finally {
+            if (current === requestId) content.setAttribute('aria-busy', 'false');
+        }
+    };
+    content.addEventListener('change', event => {
+        if (event.target.matches('[data-audit-filters] input[type="checkbox"]')) load();
+    });
+    content.addEventListener('input', event => {
+        if (!event.target.matches('[data-audit-author-search]')) return;
+        const term = event.target.value.toLowerCase();
+        content.querySelectorAll('[data-audit-author]').forEach(label => {
+            label.hidden = !label.textContent.toLowerCase().includes(term);
+        });
+    });
+    content.addEventListener('click', event => {
+        const button = event.target.closest('[data-audit-more], [data-audit-retry]');
+        if (button && !button.disabled) load(button.dataset.cursor || '');
+    });
+    load();
+});
