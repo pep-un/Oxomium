@@ -347,3 +347,11 @@
 .association-scope .btn { font-size: .75rem; padding: .2rem .4rem; }
 .conformity-tree th:last-child { width: 5rem; }
 .conformity-tree th:nth-child(4) { width: auto; }
+
+
+.association-tooltip .tooltip-inner {
+    max-width: min(28rem, calc(100vw - 2rem));
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+    text-align: left;
+}
