@@ -334,9 +334,11 @@ class OrganizationIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
     template_name = "conformity/organization_list.html"
 
     def get_queryset(self):
-        return Organization.objects.prefetch_related("applicable_frameworks").order_by(
-            "name", "pk"
-        )
+        return Organization.objects.prefetch_related(
+            "applicable_frameworks",
+            Prefetch("conformities", queryset=Conformity.objects.roots().select_related("requirement"),
+                     to_attr="prefetched_conformity_roots"),
+        ).order_by("name", "pk")
 
 
 class OrganizationDetailView(LoginRequiredMixin, DetailView):
@@ -643,6 +645,41 @@ class ConformityExportView(LoginRequiredMixin, View):
 
         response = HttpResponse(data, content_type=content_type)
         response["Content-Disposition"] = f'attachment; filename="{filename}"'
+        return response
+
+
+class ConformityNodeExportView(LoginRequiredMixin, View):
+    """Export a whole framework or the current node including its descendants."""
+
+    def get(self, request, pk):
+        node = get_object_or_404(
+            Conformity.objects.with_related().filter(organization__isnull=False), pk=pk,
+        )
+        scope = request.GET.get('scope', 'framework')
+        file_format = request.GET.get('format', 'xlsx')
+        if scope not in ('framework', 'subtree') or file_format not in ('csv', 'xlsx'):
+            raise Http404("Invalid conformity export parameters.")
+        requirement = node.requirement
+        if scope == 'framework':
+            try:
+                requirement = Requirement.objects.roots().get(framework_id=requirement.framework_id)
+            except (Requirement.DoesNotExist, Requirement.MultipleObjectsReturned) as exc:
+                raise Http404("Framework must have exactly one root requirement.") from exc
+            get_object_or_404(Conformity, organization_id=node.organization_id, requirement=requirement)
+        qs = Conformity.objects.filter(
+            organization_id=node.organization_id,
+            requirement__framework_id=requirement.framework_id,
+            requirement__tree_id=requirement.tree_id,
+            requirement__lft__gte=requirement.lft,
+            requirement__rght__lte=requirement.rght,
+        ).with_related().select_related('responsible').prefetch_related(
+            Prefetch('actions', queryset=Action.objects.filter(organization_id=node.organization_id)),
+            Prefetch('controls', queryset=Control.objects.filter(organization_id=node.organization_id)),
+        ).order_by('requirement__tree_id', 'requirement__lft', 'pk')
+        dataset = ConformityResource().export(qs)
+        export_format = base_formats.CSV() if file_format == 'csv' else base_formats.XLSX()
+        response = HttpResponse(export_format.export_data(dataset), content_type=export_format.get_content_type())
+        response['Content-Disposition'] = f'attachment; filename="conformity-{node.pk}-{scope}.{export_format.get_extension()}"'
         return response
 
 
