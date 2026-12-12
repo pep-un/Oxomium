@@ -6,15 +6,18 @@ from django.contrib.auth import get_user_model
 from django.contrib.contenttypes.models import ContentType
 from django.db.models import Q
 from django import forms
-from django_filters import FilterSet, CharFilter, DateFilter, ModelChoiceFilter, ChoiceFilter
+from django_filters import FilterSet, CharFilter, DateFilter, ModelChoiceFilter, ChoiceFilter, MultipleChoiceFilter
 from .models import Action, Attachment, Control, ControlPoint, Conformity, Finding, Requirement, Framework, Organization, Audit, \
     Indicator, IndicatorPoint
 from .services.conformity_associations import associated_queryset
+from .services.audit_history import can_view_history, eligible_model, filter_event_types
 
 
 def audit_actor_choices():
     return [
         ('system', 'Oxomium'),
+        ('unknown', 'Unknown author'),
+        ('none', 'No authors'),
         *(
             (str(user.pk), user.get_username())
             for user in get_user_model().objects.order_by('username')
@@ -205,11 +208,12 @@ class AuditLogFilter(FilterSet):
         queryset=ContentType.objects.order_by('app_label', 'model'),
         label='Object type',
     )
-    action = ChoiceFilter(choices=LogEntry.Action.choices, label='Action')
-    actor = ChoiceFilter(
-        choices=audit_actor_choices,
-        method='filter_actor',
-        label='User',
+    action = MultipleChoiceFilter(
+        choices=(*LogEntry.Action.choices, ('none', 'No event types')),
+        method='filter_action', label='Action', distinct=False,
+    )
+    actor = MultipleChoiceFilter(
+        choices=audit_actor_choices, method='filter_actor', label='User', distinct=False,
     )
     remote_addr = CharFilter(lookup_expr='icontains', label='IP address')
     timestamp_after = DateFilter(
@@ -234,7 +238,44 @@ class AuditLogFilter(FilterSet):
             'remote_addr', 'timestamp_after', 'timestamp_before',
         ]
 
-    def filter_actor(self, queryset, name, value):
-        if value == 'system':
-            return queryset.filter(Q(actor__isnull=True) | Q(actor_email='system'))
-        return queryset.filter(actor_id=value)
+    def filter_action(self, queryset, name, values):
+        if not values:
+            return queryset
+        if 'none' in values:
+            return queryset.none()
+        if self.data.get('timeline') == '1':
+            # Apply logical event type after object/author scoping in qs.
+            return queryset
+        return queryset.filter(action__in=values)
+
+    def filter_actor(self, queryset, name, values):
+        if not values:
+            return queryset
+        if 'none' in values:
+            return queryset.none()
+        condition = Q(actor_id__in=[value for value in values if value not in ('system', 'unknown')])
+        if 'unknown' in values or 'system' in values:
+            condition |= Q(actor__isnull=True)
+        if 'system' in values:
+            condition |= Q(actor_email='system')
+        return queryset.filter(condition)
+
+    @property
+    def qs(self):
+        if not self.is_bound:
+            return super().qs
+        if not self.form.is_valid():
+            return self.queryset.none()
+        if self.data.get('timeline') != '1':
+            return super().qs
+        content_type = self.form.cleaned_data.get('content_type')
+        object_pk = self.form.cleaned_data.get('object_pk')
+        if (self.request is None or not can_view_history(self.request.user)
+                or not content_type or not eligible_model(content_type.model_class())
+                or not object_pk or not object_pk.isdecimal()):
+            return self.queryset.none()
+        scoped = super().qs.filter(action__in=(0, 1, 2))
+        values = self.form.cleaned_data.get('action') or ['0', '1', '2']
+        if 'none' in values or any(str(value) not in ('0', '1', '2') for value in values):
+            return scoped.none()
+        return filter_event_types(scoped, [int(value) for value in values])
