@@ -2,7 +2,7 @@ from datetime import date, timedelta
 
 from django.contrib.auth import get_user_model
 from django.test import TestCase
-from django.urls import NoReverseMatch
+from django.urls import NoReverseMatch, reverse
 from django.utils import timezone
 
 from conformity.models import (
@@ -95,10 +95,9 @@ class ConformityHierarchyAndGuardTests(TestCase):
         try:
             url = self.c1.get_absolute_url()
             self.assertIsInstance(url, str)
-            self.assertIn(str(self.org.id), url)
-            self.assertIn(str(self.r_child1.framework.id), url)
+            self.assertEqual(url, reverse("conformity:conformity_detail", args=[self.c1.pk]))
         except NoReverseMatch:
-            self.skipTest("Route 'conformity:conformity_detail_index' not configured; skipping.")
+            self.skipTest("Route 'conformity:conformity_detail' not configured; skipping.")
 
     def test_tree_navigation_helpers(self):
         self.assertIsNone(self.c_root.get_parent())
