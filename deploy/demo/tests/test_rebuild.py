@@ -112,6 +112,9 @@ class RebuildSafetyTests(unittest.TestCase):
             f'readonly STORAGE={self.storage} STATE={self.state}')
         content = content.replace('readonly DATA_ROOT=/var/lib/docker-rootless',
                                   f'readonly DATA_ROOT={self.data_root}')
+        content = content.replace(
+            '[[ "$(stat -c \'%u\' "$(dirname "$ROOT")")" == "$TRUSTED_UID" ]]',
+            '[[ "$TRUSTED_UID" == "$EUID" ]]')
         # All identity substitutions are confined to the fake-daemon harness.
         content = content.replace('"$EUID" != 0', '"$EUID" == "$EUID"', 1)
         content = content.replace('readonly SOCKET="/run/user/$EUID/docker.sock"',
@@ -299,9 +302,10 @@ class RebuildSafetyTests(unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stderr)
 
     def test_missing_read_only_or_auto_created_bind_is_rejected(self):
+        baseline = self.config.read_text()
         for kind in ('rootfs', 'bind'):
             with self.subTest(kind=kind):
-                config = json.loads(self.config.read_text())
+                config = json.loads(baseline)
                 if kind == 'rootfs':
                     config['services']['web']['read_only'] = False
                 else:
