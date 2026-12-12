@@ -31,6 +31,7 @@ from .tables import ActionTable, AttachmentTable, AuditLogTable, AuditTable, Con
 from .services.attachments import unlink_attachment
 from .services.conformity_associations import associated_queryset, association_tooltip
 from .services.conformity_tree import build_conformity_tree
+from .services.conformity_index import populate_index_counts
 from urllib.parse import urlencode
 from datetime import timedelta, timezone as datetime_timezone
 from django.utils.dateparse import parse_datetime
@@ -217,7 +218,7 @@ class AuditExportView(LoginRequiredMixin, FilteredExportMixin, View):
     filename = "audits"
 
     def get_export_queryset(self, request):
-        return Audit.objects.all()
+        return Audit.objects.prefetch_related('finding_set')
 
 
 
@@ -309,10 +310,10 @@ class FindingExportView(LoginRequiredMixin, FilteredExportMixin, View):
     filename = "findings"
 
     def get_export_queryset(self, request):
-        return Finding.objects.all()
+        return Finding.objects.select_related('audit').prefetch_related('actions')
 
     def get_selection_queryset(self, request):
-        queryset = Finding.objects.all()
+        queryset = self.get_export_queryset(request)
         if request.GET.get("audit") or request.GET.get("action") or request.GET.get("conformity_context"):
             return queryset
         return queryset.filter(
@@ -413,6 +414,14 @@ class ConformityIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
             "requirement__lft",
             "pk",
         )
+
+
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        table = context['table']
+        rows = table.page.object_list if getattr(table, 'page', None) is not None else table.rows
+        populate_index_counts(row.record for row in rows)
+        return context
 
 
 class ConformityDetailIndexView(LoginRequiredMixin, ListView):
@@ -638,7 +647,8 @@ class ConformityExportView(LoginRequiredMixin, View):
 
         qs = (
             Conformity.objects.filter(requirement__framework=framework, organization=organization)
-            .select_related("requirement__framework", "organization")
+            .select_related("requirement__framework", "organization", "responsible")
+            .prefetch_related("actions", "controls")
         )
         dataset = ConformityResource().export(qs)
 
@@ -765,10 +775,10 @@ class ActionExportView(LoginRequiredMixin, FilteredExportMixin, View):
     filename = "actions"
 
     def get_export_queryset(self, request):
-        return Action.objects.all()
+        return Action.objects.select_related('organization', 'owner')
 
     def get_selection_queryset(self, request):
-        queryset = Action.objects.all()
+        queryset = self.get_export_queryset(request)
         if not (request.GET.get("status") or request.GET.get("conformity_context")):
             queryset = queryset.exclude(
                 status__in=[Action.Status.ENDED, Action.Status.CANCELED]
@@ -910,7 +920,7 @@ class ControlExportView(LoginRequiredMixin, FilteredExportMixin, View):
     filename = "controls"
 
     def get_export_queryset(self, request):
-        return Control.objects.all()
+        return Control.objects.select_related('organization').prefetch_related('conformity__requirement')
 
 
 
@@ -961,12 +971,18 @@ class IndicatorIndexView(LoginRequiredMixin, FilterView):
     template_name = 'conformity/indicator_list.html'
 
     def get_queryset(self):
-        queryset = super().get_queryset()
+        today = timezone.localdate()
+        points = IndicatorPoint.objects.select_related('control_user')
+        queryset = super().get_queryset().prefetch_related(Prefetch(
+            'indicatorpoint_set',
+            queryset=points.filter(period_start_date__lte=today, period_end_date__gte=today).order_by('pk'),
+            to_attr='current_measurements',
+        ))
         status = self.request.GET.get('measurement_status')
         if status in IndicatorPoint.Status.values:
             queryset = queryset.prefetch_related(Prefetch(
                 'indicatorpoint_set',
-                queryset=IndicatorPoint.objects.filter(status=status).order_by('period_end_date', 'pk'),
+                queryset=points.filter(status=status).order_by('period_end_date', 'pk'),
                 to_attr='filtered_measurements',
             ))
         return queryset
@@ -1012,7 +1028,7 @@ class IndicatorExportView(LoginRequiredMixin, FilteredExportMixin, View):
     filename = "indicators"
 
     def get_export_queryset(self, request):
-        return Indicator.objects.all()
+        return Indicator.objects.select_related('organization', 'responsible').prefetch_related('conformity__requirement')
 
 
 
@@ -1171,10 +1187,10 @@ class ConformityIndexExportView(LoginRequiredMixin, FilteredExportMixin, View):
     filename = "conformities"
 
     def get_export_queryset(self, request):
-        return Conformity.objects.all()
+        return Conformity.objects.with_related().select_related('responsible').prefetch_related('actions', 'controls')
 
     def get_selection_queryset(self, request):
-        return Conformity.objects.with_related().roots()
+        return self.get_export_queryset(request).roots()
 
 
 class ControlPointExportView(LoginRequiredMixin, FilteredExportMixin, View):
@@ -1183,7 +1199,7 @@ class ControlPointExportView(LoginRequiredMixin, FilteredExportMixin, View):
     filename = "controlpoints"
 
     def get_export_queryset(self, request):
-        return ControlPoint.objects.all()
+        return ControlPoint.objects.select_related('control__organization', 'control_user')
 
 
 class AttachmentExportView(LoginRequiredMixin, FilteredExportMixin, View):
@@ -1201,4 +1217,4 @@ class AuditLogExportView(LoginRequiredMixin, FilteredExportMixin, View):
     filename = "audit-log"
 
     def get_export_queryset(self, request):
-        return LogEntry.objects.all().order_by("-timestamp")
+        return LogEntry.objects.select_related("actor", "content_type").order_by("-timestamp")
