@@ -7,6 +7,9 @@ services:
     cpus: 2.0
     mem_limit: 1g
     pids_limit: 128
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,nodev,size=64m,mode=1777
     cap_drop: [ALL]
     security_opt: [no-new-privileges:true]
     logging:
@@ -21,25 +24,30 @@ services:
       DB_NAME: data/demo.sqlite3
       MEDIA_ROOT: /app/media
       STATIC_ROOT: /app/staticfiles
+      PYTHONDONTWRITEBYTECODE: "1"
       DEMO_IMAGE_REF: ${OXOMIUM_IMAGE_REF:?An image digest is required}
     volumes:
-      - data:/app/data
-      - media:/app/media
-      - ./staticfiles:/app/staticfiles
+      - type: bind
+        source: /var/opt/oxomium-demo/storage/data
+        target: /app/data
+        bind:
+          create_host_path: false
+      - type: bind
+        source: /var/opt/oxomium-demo/storage/media
+        target: /app/media
+        bind:
+          create_host_path: false
+      - type: bind
+        source: /var/opt/oxomium-demo/storage/staticfiles
+        target: /app/staticfiles
+        bind:
+          create_host_path: false
     healthcheck:
       test: ["CMD", "python", "manage.py", "check"]
       interval: 10s
       timeout: 5s
       retries: 5
       start_period: 15s
-
-volumes:
-  data:
-    labels:
-      oxomium.demo.disposable: "true"
-  media:
-    labels:
-      oxomium.demo.disposable: "true"
 
 networks:
   default:
