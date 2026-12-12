@@ -268,8 +268,11 @@ class ConformityDetailTests(TestCase):
         self.assertEqual(leaf.context["requirement_count"], 1)
 
     def test_detail_completeness_not_applicable(self):
+        Conformity.objects.filter(pk=self.root.pk).update(applicable=False)
+        response = self.client.get(reverse("conformity:conformity_detail", args=[self.root.pk]))
+        self.assertContains(response, "Completeness: N/A")
         Conformity.objects.filter(pk=self.conformity.pk).update(applicable=False)
-        self.assertContains(self.client.get(self.url), "Completeness: N/A")
+        self.assertNotContains(self.client.get(self.url), "Completeness:")
 
     def test_subtree_all_categories_and_filtered_lists(self):
         action = Action.objects.create(title="Subtree action", organization=self.org)
@@ -401,9 +404,10 @@ class ConformityDetailTests(TestCase):
         self.assertContains(response, 'bi-person-circle')
         self.assertContains(response, 'bi-check-circle')
         self.assertContains(response, 'aria-label="Conformity: 0 %"')
-        self.assertContains(response, 'aria-label="Completeness: 100 %"')
+        self.assertNotContains(response, 'aria-label="Completeness:')
         self.assertContains(response, 'class="assessment-progress-label" aria-hidden="true">0 %')
-        self.assertContains(response, 'class="assessment-progress-label" aria-hidden="true">100 %')
+        root = self.client.get(reverse("conformity:conformity_detail", args=[self.root.pk]))
+        self.assertContains(root, 'aria-label="Completeness: 100 %"')
 
     def test_non_applicable_branch_hides_tree_completeness(self):
         branch = Requirement.objects.create(framework=self.framework, parent=self.root.requirement,
@@ -420,14 +424,13 @@ class ConformityDetailTests(TestCase):
         self.assertEqual(row.count('rounded-pill'), 1)
 
     def test_requirement_card_shared_between_detail_and_update(self):
-        for obj, count in ((self.conformity, 1), (self.root, 1)):
+        for obj in (self.conformity, self.root):
             with self.subTest(conformity=obj.pk):
                 detail = self.client.get(reverse("conformity:conformity_detail", args=[obj.pk]))
                 update = self.client.get(reverse("conformity:conformity_form", args=[obj.pk]))
                 for response in (detail, update):
                     self.assertEqual(response.status_code, 200)
                     self.assertTemplateUsed(response, "conformity/includes/requirement_card.html")
-                    self.assertEqual(response.context["requirement_count"], count)
                     self.assertContains(response, 'class="card mb-3 requirement-card"')
                     self.assertContains(response, 'class="card-header bg-body-tertiary"')
                     self.assertContains(response, obj.requirement.full_path)
@@ -442,3 +445,16 @@ class ConformityDetailTests(TestCase):
         self.assertNotIn(f'href="{parent_url}"', update_card)
         detail_card = detail.content.decode().split('class="card mb-3 requirement-card"', 1)[1].split('</section>', 1)[0]
         self.assertIn(f'href="{parent_url}"', detail_card)
+
+    def test_requirement_count_only_in_child_conformities_header(self):
+        extra = Requirement.objects.create(framework=self.framework, parent=self.root.requirement,
+                                           code="EXTRA", title="Extra requirement")
+        Conformity.objects.create(organization=self.org, requirement=extra)
+        root = self.client.get(reverse("conformity:conformity_detail", args=[self.root.pk]))
+        self.assertEqual(root.context["requirement_count"], 2)
+        header = root.content.decode().split('id="children-title"', 1)[1].split('aria-label="Tree visibility"', 1)[0]
+        self.assertIn('2 Requirements', header)
+        self.assertContains(root, '2 Requirements', count=1)
+        self.assertNotContains(self.client.get(self.url), '>1 Requirement</span>')
+        update = self.client.get(reverse("conformity:conformity_form", args=[self.root.pk]))
+        self.assertNotContains(update, '>2 Requirements</span>')
