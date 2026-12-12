@@ -1,5 +1,5 @@
 {% load django_bootstrap5 %}
-{% load static %}
+{% load static audit_tags %}
 {% load l10n %}
 {% load render_table from django_tables2 %}
 
@@ -190,6 +190,7 @@
 
                         {% block content %}
                         {% endblock %}
+                        {% audit_timeline %}
                     </div>
                 </main>
             </div>
