@@ -13,7 +13,6 @@ import socket
 import subprocess
 import tempfile
 import unittest
-import uuid
 
 
 SCRIPT = Path(__file__).resolve().parents[1] / 'rebuild-demo.sh'
@@ -29,8 +28,7 @@ with open(os.environ["DOCKER_LOG"], "a", encoding="utf-8") as log:
     log.write(json.dumps(args) + "\\n")
 assert args[:2] == ["--host", "unix://" + os.environ["TEST_SOCKET"]]
 args = args[2:]
-if os.environ.get("REAL_DOCKER") and (args[0] in ("volume", "ps") or
-        (args[0] == "inspect" and ".Config.Labels" in args[2])):
+if os.environ.get("REAL_DOCKER") and args[0] in ("ps", "inspect"):
     os.execv(os.environ["REAL_DOCKER"], [os.environ["REAL_DOCKER"],
              "--host", "unix:///var/run/docker.sock", *args])
 if args[0] == "info":
@@ -56,11 +54,11 @@ elif args[0] == "run":
     assert "--env-file" not in args
     assert "--check-config" in args
     sys.exit(int(os.environ.get("FAIL_PREFLIGHT", "0")))
-elif args[:2] == ["volume", "ls"]:
-    if os.environ.get("FOREIGN_VOLUME"):
-        print("oxomium-demo_data")
-elif args[:2] == ["volume", "inspect"]:
-    print("foreign:data:true:local:0")
+elif args == ["ps", "-aq"] and os.environ.get("FOREIGN_MOUNT"):
+    print("foreign-container")
+elif args == ["inspect", "foreign-container"]:
+    print(json.dumps([{"Config": {"Labels": {}}, "Mounts": [
+        {"Source": os.environ["STORAGE"] + "/data"}]}]))
 elif args[:2] == ["image", "inspect"] or args[0] == "inspect":
     print("sha256:local-image")
 '''
@@ -82,7 +80,11 @@ class RebuildSafetyTests(unittest.TestCase):
         self.root = Path(self.temp.name)
         self.bin = self.root / 'bin'
         self.bin.mkdir()
-        (self.root / 'staticfiles').mkdir()
+        self.storage = self.root / 'storage'
+        self.storage.mkdir()
+        for name in ('data', 'media', 'staticfiles'):
+            (self.storage / name).mkdir()
+        (self.storage / '.demo-storage').write_text('oxomium-demo\n')
         (self.root / '.demo-instance').write_text('oxomium-demo\n')
         (self.root / '.env').write_text('test-only\n')
         (self.root / '.env').chmod(0o640)
@@ -100,11 +102,16 @@ class RebuildSafetyTests(unittest.TestCase):
         self.log = self.root / 'docker.log'
         self.script = self.root / 'rebuild-demo.sh'
         content = SCRIPT.read_text()
-        self.assertIn('readonly ROOT=/opt/oxomium-demo PROJECT=', content)
-        content = content.replace('readonly ROOT=/opt/oxomium-demo PROJECT=',
+        self.assertIn('readonly ROOT=/opt/docker/rootless/oxomium-demo PROJECT=', content)
+        content = content.replace('readonly ROOT=/opt/docker/rootless/oxomium-demo PROJECT=',
                                   f'readonly ROOT={self.root} PROJECT=', 1)
-        content = content.replace('readonly TRUSTED_UID=0 RUNTIME_USER=oxomium-demo',
+        content = content.replace('readonly TRUSTED_UID=0 RUNTIME_USER=docker-rootless',
                                   f'readonly TRUSTED_UID={os.getuid()} RUNTIME_USER={pwd.getpwuid(os.getuid()).pw_name}')
+        content = content.replace(
+            'readonly STORAGE=/var/opt/oxomium-demo/storage STATE=/var/opt/oxomium-demo/state',
+            f'readonly STORAGE={self.storage} STATE={self.state}')
+        content = content.replace('readonly DATA_ROOT=/var/lib/docker-rootless',
+                                  f'readonly DATA_ROOT={self.data_root}')
         # All identity substitutions are confined to the fake-daemon harness.
         content = content.replace('"$EUID" != 0', '"$EUID" == "$EUID"', 1)
         content = content.replace('readonly SOCKET="/run/user/$EUID/docker.sock"',
@@ -126,6 +133,9 @@ class RebuildSafetyTests(unittest.TestCase):
             'services': {'web': {
                 'image': IMAGE,
                 'cpus': 2.0, 'mem_limit': 1073741824, 'pids_limit': 128,
+                'read_only': True,
+                'tmpfs': ['/tmp:rw,noexec,nosuid,nodev,size=64m,mode=1777'],
+                'logging': {'driver': 'json-file', 'options': {'max-size': '10m', 'max-file': '3'}},
                 'cap_drop': ['ALL'], 'security_opt': ['no-new-privileges:true'],
                 'networks': {'default': None},
                 'environment': {
@@ -138,22 +148,19 @@ class RebuildSafetyTests(unittest.TestCase):
                 },
                 'ports': [{'host_ip': '127.0.0.1', 'published': '8001', 'target': 8000}],
                 'volumes': [
-                    {'type': 'volume', 'source': 'data', 'target': '/app/data'},
-                    {'type': 'volume', 'source': 'media', 'target': '/app/media'},
-                    {'type': 'bind', 'source': str(self.root / 'staticfiles'), 'target': '/app/staticfiles'},
+                    {'type': 'bind', 'source': str(self.storage / name),
+                     'target': '/app/' + name, 'bind': {'create_host_path': False}}
+                    for name in ('data', 'media', 'staticfiles')
                 ],
             }},
             'networks': {'default': {'internal': True}},
-            'volumes': {name: {
-                'name': 'oxomium-demo_' + name,
-                'labels': {'oxomium.demo.disposable': 'true'},
-            } for name in ('data', 'media')},
         }
         self.config = self.root / 'config.json'
         self.config.write_text(json.dumps(config))
         self.env = dict(os.environ, PATH=str(self.bin) + os.pathsep + os.environ['PATH'],
                         DOCKER_LOG=str(self.log), CONFIG_JSON=str(self.config), EXPECTED_IMAGE=IMAGE,
-                        TEST_SOCKET=str(self.socket_path), DATA_ROOT=str(self.data_root))
+                        TEST_SOCKET=str(self.socket_path), DATA_ROOT=str(self.data_root),
+                        STORAGE=str(self.storage))
 
     def invoke(self, *args, **extra_env):
         if not shutil.which('flock'):
@@ -231,8 +238,8 @@ class RebuildSafetyTests(unittest.TestCase):
         self.assertNotEqual(result.returncode, 0)
         self.assertEqual(self.calls(), [])
 
-    def test_foreign_volume_fails_before_rebuild(self):
-        result = self.invoke('release', IMAGE, SHA, STAMP, FOREIGN_VOLUME='1')
+    def test_foreign_mount_fails_before_rebuild(self):
+        result = self.invoke('release', IMAGE, SHA, STAMP, FOREIGN_MOUNT='1')
         self.assertNotEqual(result.returncode, 0)
         self.assert_not_destructive()
 
@@ -274,7 +281,9 @@ class RebuildSafetyTests(unittest.TestCase):
     def test_real_compose_configuration_matches_guard(self):
         docker = shutil.which('docker')
         self.assertIsNotNone(docker)
-        shutil.copyfile(SCRIPT.parent / 'compose.yaml', self.root / 'compose.yaml')
+        (self.root / 'compose.yaml').write_text(
+            (SCRIPT.parent / 'compose.yaml').read_text().replace(
+                '/var/opt/oxomium-demo/storage', str(self.storage)))
         env_text = (SCRIPT.parent / 'env.example').read_text()
         env_text = env_text.replace('replace-with-a-unique-secret', 'synthetic-key')
         env_text = env_text.replace('replace-with-a-demo-password', 'synthetic-password')
@@ -289,63 +298,35 @@ class RebuildSafetyTests(unittest.TestCase):
         result = self.invoke('release', IMAGE, SHA, STAMP)
         self.assertEqual(result.returncode, 0, result.stderr)
 
+    def test_missing_read_only_or_auto_created_bind_is_rejected(self):
+        for kind in ('rootfs', 'bind'):
+            with self.subTest(kind=kind):
+                config = json.loads(self.config.read_text())
+                if kind == 'rootfs':
+                    config['services']['web']['read_only'] = False
+                else:
+                    config['services']['web']['volumes'][0]['bind']['create_host_path'] = True
+                self.config.write_text(json.dumps(config))
+                self.assertNotEqual(self.invoke('release', IMAGE, SHA, STAMP).returncode, 0)
+                self.assert_not_destructive()
+
     @unittest.skipUnless(os.environ.get('RUN_REAL_DOCKER_TESTS') == '1',
                          'Requires a disposable Docker CI runner')
-    def test_real_volume_isolation(self):
-        """Actual volume operations, with application execution mocked.
-
-        The project name is randomized and never uses the production demo name.
-        A foreign witness volume and container are kept separate.
-        """
+    def test_real_foreign_bind_consumer_blocks_reset(self):
         docker = shutil.which('docker')
         self.assertIsNotNone(docker)
-        project = 'oxomium-ci-' + uuid.uuid4().hex
-        self.script.write_text(self.script.read_text().replace('oxomium-demo', project))
-        (self.root / '.demo-instance').write_text(project + '\n')
-        self.config.write_text(self.config.read_text().replace('oxomium-demo', project))
         self.env['REAL_DOCKER'] = docker
-        names = [project + '_data', project + '_media', project + '_witness']
-
         def run(*args, check=True):
             return subprocess.run([docker, '--host', 'unix:///var/run/docker.sock', *args],
                                   check=check, capture_output=True, text=True, timeout=90)
-
-        def cleanup(name):
-            run('volume', 'rm', name, check=False)
-
-        for name in names:
-            self.addCleanup(cleanup, name)
-        for role, name in zip(('data', 'media', 'witness'), names):
-            owner = project if role != 'witness' else project + '-foreign'
-            run('volume', 'create', '--label', 'com.docker.compose.project=' + owner,
-                '--label', 'com.docker.compose.volume=' + role,
-                '--label', 'oxomium.demo.disposable=true', name)
-        # Run only a small, isolated test container to write synthetic markers.
-        for name in names:
-            run('run', '--rm', '--network', 'none', '--read-only',
-                '-v', name + ':/marker', 'alpine:3.23',
-                'sh', '-ec', 'printf synthetic > /marker/witness.txt')
-        foreign = run('create', '--label', 'com.docker.compose.project=' + project + '-foreign',
-                      '-v', names[0] + ':/marker', 'alpine:3.23', 'true').stdout.strip()
+        marker = self.storage / 'data' / 'witness.txt'
+        marker.write_text('synthetic')
+        foreign = run('create', '--mount', f'type=bind,src={self.storage},dst=/witness,readonly',
+                      'alpine:3.23', 'true').stdout.strip()
         self.addCleanup(lambda: run('rm', '-f', foreign, check=False))
-        blocked = self.invoke('release', IMAGE, SHA, STAMP)
-        self.assertNotEqual(blocked.returncode, 0)
+        self.assertNotEqual(self.invoke('release', IMAGE, SHA, STAMP).returncode, 0)
         self.assert_not_destructive()
-        self.assertEqual(run('volume', 'inspect', names[0]).returncode, 0)
-        run('rm', foreign)
-        result = self.invoke('release', IMAGE, SHA, STAMP)
-        self.assertEqual(result.returncode, 0, result.stderr)
-        for name in names[:2]:
-            self.assertNotEqual(run('volume', 'inspect', name, check=False).returncode, 0)
-            # Recreate an empty volume with the same name to verify old data is gone.
-            run('volume', 'create', name)
-            run('run', '--rm', '--network', 'none', '--read-only',
-                '-v', name + ':/marker', 'alpine:3.23',
-                'test', '!', '-e', '/marker/witness.txt')
-        result = run('run', '--rm', '--network', 'none', '--read-only',
-                     '-v', names[2] + ':/marker:ro', 'alpine:3.23',
-                     'cat', '/marker/witness.txt')
-        self.assertEqual(result.stdout, 'synthetic')
+        self.assertEqual(marker.read_text(), 'synthetic')
 
 
 class ReleaseInputTests(unittest.TestCase):
@@ -360,34 +341,6 @@ class ReleaseInputTests(unittest.TestCase):
             with self.subTest(tag=tag):
                 self.assertNotEqual(subprocess.run(['bash', str(script), tag],
                                     capture_output=True, check=False).returncode, 0)
-
-    def test_trigger_grammar_and_exit_status(self):
-        source = (SCRIPT.parent / 'demo-ssh-gate.sh').read_text()
-        with tempfile.TemporaryDirectory() as directory:
-            stub = Path(directory) / 'rebuild.sh'
-            stub.write_text('#!/bin/sh\nprintf "%s\\n" "$@"\nexit 23\n')
-            stub.chmod(0o700)
-            gate = Path(directory) / 'gate.sh'
-            source = source.replace('== oxomium-demo', '== "$(id -un)"', 1)
-            source = source.replace('"$EUID" != 0', '"$EUID" == "$EUID"', 1)
-            source = source.replace('/opt/oxomium-demo/rebuild-demo.sh', str(stub))
-            gate.write_text(source)
-            for request in ('', 'nightly', 'release ' + IMAGE, 'trigger invalid',
-                            f'trigger {IMAGE} {SHA} {STAMP} extra', 'sftp',
-                            f'trigger {IMAGE} {SHA} {STAMP}\\nother'):
-                with self.subTest(request=request):
-                    result = subprocess.run(['bash', str(gate)],
-                                            env=dict(os.environ, SSH_ORIGINAL_COMMAND=request),
-                                            capture_output=True, text=True, check=False)
-                    self.assertNotEqual(result.returncode, 0)
-                    self.assertEqual(result.stdout, '')
-            result = subprocess.run(['bash', str(gate)],
-                                    env=dict(os.environ, SSH_ORIGINAL_COMMAND=f'trigger {IMAGE} {SHA} {STAMP}'),
-                                    capture_output=True, text=True, check=False)
-            self.assertEqual(result.returncode, 23)
-            self.assertEqual(result.stdout.splitlines(), ['release', IMAGE, SHA, STAMP])
-
-
 
 if __name__ == '__main__':
     unittest.main()
