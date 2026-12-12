@@ -31,7 +31,7 @@
         {% endfor %}
     </nav>
 </div>
-{% include "conformity/includes/requirement_card.html" with conformity=conformity hierarchy=hierarchy requirement_count=requirement_count only %}
+{% include "conformity/includes/requirement_card.html" with conformity=conformity hierarchy=hierarchy only %}
 <div class="row g-3 align-items-start">
     <div class="col-12 col-lg-8">
         <section aria-labelledby="assessment-title">
@@ -55,21 +55,23 @@
                         <div class="fw-semibold text-break"><span class="visually-hidden">Responsible: </span>{{ conformity.responsible|default_if_none:"Not assignated" }}</div>
                     </div>
                 </div>
-                <div class="col-12">
-                    <div class="border rounded p-3 h-100">
-                        <div class="small fw-semibold mb-1">Completeness</div>
-                        {% with completeness=conformity.get_completeness %}
-                            {% if conformity.applicable and completeness is not None %}
-                                <div class="progress assessment-progress position-relative" role="progressbar" aria-label="Completeness: {{ completeness }} %" aria-valuenow="{{ completeness }}" aria-valuemin="0" aria-valuemax="100">
-                                    <div class="progress-bar bg-{{ completeness|percentage_color }}" style="width: {{ completeness }}%"></div>
-                                    <span class="assessment-progress-label" aria-hidden="true">{{ completeness }} %</span>
-                                </div>
-                            {% else %}
-                                <div class="assessment-progress rounded bg-body-tertiary d-flex align-items-center justify-content-center small text-body-secondary" aria-label="Completeness: N/A">N/A</div>
-                            {% endif %}
-                        {% endwith %}
+                {% if not is_leaf %}
+                    <div class="col-12">
+                        <div class="border rounded p-3 h-100">
+                            <div class="small fw-semibold mb-1">Completeness</div>
+                            {% with completeness=conformity.get_completeness %}
+                                {% if conformity.applicable and completeness is not None %}
+                                    <div class="progress assessment-progress position-relative" role="progressbar" aria-label="Completeness: {{ completeness }} %" aria-valuenow="{{ completeness }}" aria-valuemin="0" aria-valuemax="100">
+                                        <div class="progress-bar bg-{{ completeness|percentage_color }}" style="width: {{ completeness }}%"></div>
+                                        <span class="assessment-progress-label" aria-hidden="true">{{ completeness }} %</span>
+                                    </div>
+                                {% else %}
+                                    <div class="assessment-progress rounded bg-body-tertiary d-flex align-items-center justify-content-center small text-body-secondary" aria-label="Completeness: N/A">N/A</div>
+                                {% endif %}
+                            {% endwith %}
+                        </div>
                     </div>
-                </div>
+                {% endif %}
                 <div class="col-12">
                     <div class="border rounded p-3 h-100">
                         <div class="small fw-semibold mb-1">Conformity</div>
