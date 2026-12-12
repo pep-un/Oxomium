@@ -2,8 +2,10 @@
 # Only the explicitly provisioned demo installation may use this script.
 set -Eeuo pipefail
 umask 077
-readonly ROOT=/opt/oxomium-demo PROJECT=oxomium-demo
-readonly TRUSTED_UID=0 RUNTIME_USER=oxomium-demo
+readonly ROOT=/opt/docker/rootless/oxomium-demo PROJECT=oxomium-demo
+readonly STORAGE=/var/opt/oxomium-demo/storage STATE=/var/opt/oxomium-demo/state
+readonly DATA_ROOT=/var/lib/docker-rootless
+readonly TRUSTED_UID=0 RUNTIME_USER=docker-rootless
 export PATH=/usr/sbin:/usr/bin:/sbin:/bin
 readonly IMAGE_PATTERN='^docker\.io/pepun/oxomium@sha256:[0-9a-f]{64}$'
 readonly SHA_PATTERN='^[0-9a-f]{40}$'
@@ -13,8 +15,6 @@ log() { printf '[%s] %s\n' "$(date -u +%FT%TZ)" "$*"; }
 
 # Never accept a caller-controlled Compose project, directory or Docker context.
 [[ "$EUID" != 0 && "$(id -un)" == "$RUNTIME_USER" ]] || fail 'Expected unprivileged demo account'
-readonly STATE="$ROOT/state" DATA_ROOT="$ROOT/docker-data/engine"
-readonly CGROUP="/sys/fs/cgroup/user.slice/user-$EUID.slice"
 readonly SOCKET="/run/user/$EUID/docker.sock"
 [[ -d "$ROOT" && "$(realpath -e "$ROOT")" == "$ROOT" ]] || fail 'Unexpected installation directory'
 trusted_file() {
@@ -32,12 +32,14 @@ for file in .demo-instance .env compose.yaml health-url; do
 done
 [[ "$(stat -c '%a:%g' .env)" == "640:$(id -g)" ]] || fail 'Expected root-owned configuration mode 0640 and dedicated group'
 [[ "$(cat .demo-instance)" == "$PROJECT" ]] || fail 'Demo marker does not match'
-[[ -d staticfiles && ! -L staticfiles && "$(realpath -e staticfiles)" == "$ROOT/staticfiles" ]] || fail 'Unexpected static directory'
-for directory in "$STATE" "$ROOT/docker-data"; do
+for directory in "$STATE"; do
     [[ -d "$directory" && ! -L "$directory" && "$(realpath -e "$directory")" == "$directory" ]] || fail 'Unexpected runtime directory'
     [[ "$(stat -c '%u:%a' "$directory")" == "$EUID:700" ]] || fail 'Unsafe runtime directory owner/mode'
 done
 [[ -d "$DATA_ROOT" && ! -L "$DATA_ROOT" && "$(realpath -e "$DATA_ROOT")" == "$DATA_ROOT" && "$(stat -c '%u' "$DATA_ROOT")" == "$EUID" ]] || fail 'Unexpected engine storage'
+# Protect the installation path against renames by the runtime group.
+[[ "$(stat -c '%u' "$(dirname "$ROOT")")" == "$TRUSTED_UID" ]] || fail 'Untrusted installation parent'
+if [[ -w "$(dirname "$ROOT")" && ! -k "$(dirname "$ROOT")" ]]; then fail 'Writable installation parent without sticky bit'; fi
 cd "$STATE"
 for file in .rebuild.lock deployed-release rebuild-pending; do
     [[ ! -L "$file" ]] || fail "Unsafe $file"
@@ -53,7 +55,7 @@ unset COMPOSE_PATH_SEPARATOR COMPOSE_DISABLE_ENV_FILE COMPOSE_PARALLEL_LIMIT
 unset COMPOSE_FILE COMPOSE_PROJECT_NAME COMPOSE_PROFILES COMPOSE_ENV_FILES
 docker_local() { docker --host "unix://$SOCKET" "$@"; }
 check_daemon() {
-    [[ -S "$SOCKET" && ! -L "$SOCKET" && "$(realpath -e "$SOCKET")" == "$SOCKET" ]] || fail 'Dedicated rootless socket unavailable'
+    [[ -S "$SOCKET" && ! -L "$SOCKET" && "$(realpath -e "$SOCKET")" == "$SOCKET" ]] || fail 'Shared rootless socket unavailable'
     [[ "$(stat -c '%u' "$SOCKET")" == "$EUID" ]] || fail 'Unexpected socket owner'
     docker_local info --format '{{json .}}' | python3 -c '
 import json, sys
@@ -103,32 +105,30 @@ health_url="$(cat "$ROOT/health-url")"
 [[ "$health_url" =~ ^https://[A-Za-z0-9.-]+(:[0-9]+)?/demo-health/$ ]] || fail 'Invalid HTTPS health endpoint'
 
 check_host_bounds() {
-    # The complete demo installation must be on its own bounded filesystem.
-    [[ "$(findmnt --mountpoint "$ROOT" -n -o TARGET)" == "$ROOT" ]] || fail 'Dedicated demo filesystem not mounted'
+    # Never use the underlying directory when the bounded mount is absent.
+    [[ -d "$STORAGE" && ! -L "$STORAGE" && "$(realpath -e "$STORAGE")" == "$STORAGE" ]] || fail 'Unsafe storage path'
+    [[ "$(findmnt --mountpoint "$STORAGE" -n -o TARGET,FSTYPE)" == "$STORAGE ext4" ]] || fail 'Bounded ext4 mount unavailable'
+    [[ "$(stat -c '%u' "$STORAGE")" == "$TRUSTED_UID" && ! -w "$STORAGE" ]] || fail 'Untrusted storage mount root'
+    [[ -f "$STORAGE/.demo-storage" && ! -L "$STORAGE/.demo-storage" ]] || fail 'Missing storage identity marker'
+    trusted_file "$STORAGE/.demo-storage"
+    [[ "$(cat "$STORAGE/.demo-storage")" == "$PROJECT" ]] || fail 'Wrong storage identity'
     local device
-    device="$(stat -c '%d' "$ROOT")"
-    [[ "$device" != "$(stat -c '%d' /)" ]] || fail 'Demo shares the host root filesystem'
-    for path in "$STATE" "$DATA_ROOT" "$ROOT/staticfiles"; do
-        [[ "$(stat -c '%d' "$path")" == "$device" ]] || fail 'Demo storage outside bounded filesystem'
+    device="$(stat -c '%d' "$STORAGE")"
+    [[ "$device" != "$(stat -c '%d' "$(dirname "$STORAGE")")" ]] || fail 'Storage is not a separate filesystem'
+    for name in data media staticfiles; do
+        [[ -d "$STORAGE/$name" && ! -L "$STORAGE/$name" && "$(realpath -e "$STORAGE/$name")" == "$STORAGE/$name" ]] || fail 'Unsafe application directory'
+        [[ "$(stat -c '%d' "$STORAGE/$name")" == "$device" ]] || fail 'Unexpected application filesystem'
     done
-    python3 - "$ROOT" "$CGROUP" <<'PY'
+    [[ "$(findmnt -R -n -o TARGET "$STORAGE" | wc -l)" == 1 ]] || fail 'Nested storage mount'
+    python3 - "$STORAGE" "$DATA_ROOT" <<'PY'
 import os
-from pathlib import Path
 import sys
-
-root, cg = Path(sys.argv[1]), Path(sys.argv[2])
-fs = os.statvfs(root)
-if not 0 < fs.f_blocks * fs.f_frsize <= 20 * 1024**3:
-    raise SystemExit("Demo filesystem exceeds the 20 GiB budget")
-quota, period = (cg / "cpu.max").read_text().split()
-if quota == "max" or not 0 < int(quota) / int(period) <= 3:
-    raise SystemExit("Demo user slice CPU limit missing")
-if not 0 < int((cg / "memory.max").read_text()) <= 3 * 1024**3:
-    raise SystemExit("Demo user slice memory limit missing")
-if not 0 < int((cg / "pids.max").read_text()) <= 512:
-    raise SystemExit("Demo user slice PID limit missing")
-if not Path("/proc/self/cgroup").read_text().split("::", 1)[-1].startswith("/user.slice/" + cg.name + "/"):
-    raise SystemExit("Rebuild is not running inside the dedicated user slice")
+fs = os.statvfs(sys.argv[1])
+if not 0 < fs.f_blocks * fs.f_frsize <= 4 * 1024**3:
+    raise SystemExit("Demo filesystem exceeds the 4 GiB budget")
+shared = os.statvfs(sys.argv[2])
+if shared.f_bavail * shared.f_frsize < 2 * 1024**3:
+    raise SystemExit("Shared Docker storage below 2 GiB free")
 PY
 }
 check_host_bounds || fail 'Host resource boundary verification failed'
@@ -149,6 +149,10 @@ require(not w.get("privileged") and not w.get("network_mode") and not w.get("dev
         and not w.get("cap_add") and not w.get("volumes_from") and not w.get("pid")
         and not w.get("ipc") and not w.get("userns_mode") and not w.get("entrypoint")
         and not w.get("command") and not w.get("user"))
+require(w.get("read_only") is True)
+require(w.get("tmpfs") == ["/tmp:rw,noexec,nosuid,nodev,size=64m,mode=1777"])
+require(w.get("logging", {}).get("driver") == "json-file"
+        and w["logging"].get("options") == {"max-size": "10m", "max-file": "3"})
 require("ALL" in w.get("cap_drop", []) and "no-new-privileges:true" in w.get("security_opt", []))
 require(0 < float(w.get("cpus", 0)) <= 2 and 0 < int(w.get("mem_limit", 0)) <= 1073741824
         and 0 < int(w.get("pids_limit", 0)) <= 128)
@@ -170,32 +174,39 @@ require(bool(e.get("SECRET_KEY")) and bool(e.get("DEMO_PASSWORD"))
 ports = w.get("ports", [])
 require(len(ports) == 1 and ports[0].get("host_ip") == "127.0.0.1"
         and str(ports[0].get("published")) == "8001" and ports[0].get("target") == 8000)
-mounts = {(v.get("type"), v.get("source"), v.get("target")) for v in w.get("volumes", [])}
-require(mounts == {("volume", "data", "/app/data"), ("volume", "media", "/app/media"),
-                   ("bind", sys.argv[1] + "/staticfiles", "/app/staticfiles")})
-require(set(c.get("volumes", {})) == {"data", "media"})
-for name, v in c["volumes"].items():
-    require(v.get("name") == "oxomium-demo_" + name and not v.get("external")
-            and not v.get("driver_opts") and v.get("driver", "local") == "local"
-            and v.get("labels", {}).get("oxomium.demo.disposable") == "true")
-' "$ROOT" "$image"
+mounts = w.get("volumes", [])
+require(len(mounts) == 3 and not c.get("volumes"))
+require({(v.get("type"), v.get("source"), v.get("target")) for v in mounts} ==
+        {("bind", sys.argv[1] + "/" + name, "/app/" + name)
+         for name in ("data", "media", "staticfiles")})
+require(all(v.get("bind", {}).get("create_host_path") is False
+            and not v.get("bind", {}).get("propagation") and not v.get("read_only") for v in mounts))
+' "$STORAGE" "$image"
 
-check_volumes() {
-    local existing name volume actual attached id owner
-    existing="$(docker_local volume ls --format '{{.Name}}')"
-    for name in data media; do
-        volume="${PROJECT}_$name"
-        if grep -Fxq "$volume" <<< "$existing"; then
-            actual="$(docker_local volume inspect --format '{{ index .Labels "com.docker.compose.project" }}:{{ index .Labels "com.docker.compose.volume" }}:{{ index .Labels "oxomium.demo.disposable" }}:{{ .Driver }}:{{ len .Options }}' "$volume")"
-            [[ "$actual" == "$PROJECT:$name:true:local:0" ]] || fail "Unexpected ownership or driver of $volume"
-            attached="$(docker_local ps -aq --filter "volume=$volume")"
-            while IFS= read -r id; do
-                [[ -n "$id" ]] || continue
-                owner="$(docker_local inspect --format '{{ index .Config.Labels "com.docker.compose.project" }}:{{ index .Config.Labels "com.docker.compose.service" }}' "$id")"
-                [[ "$owner" == "$PROJECT:web" ]] || fail "Volume $volume is shared with another container"
-            done <<< "$attached"
-        fi
-    done
+check_foreign_mounts() {
+    # Check every container on the shared daemon, including stopped consumers.
+    local ids id details
+    ids="$(docker_local ps -aq)"
+    while IFS= read -r id; do
+        [[ -n "$id" ]] || continue
+        details="$(docker_local inspect "$id")"
+        python3 -c '
+import json, os, sys
+c = json.load(sys.stdin)[0]
+labels = c["Config"].get("Labels") or {}
+if labels.get("com.docker.compose.project") == sys.argv[2]:
+    raise SystemExit(0)  # separately verified by check_project_containers
+root = sys.argv[1]
+for m in c.get("Mounts", []):
+    source = m.get("Source")
+    if source and os.path.isabs(source):
+        source = os.path.realpath(source)
+        if os.path.commonpath([root, source]) in (root, source):
+            raise SystemExit("Foreign container has access to demo storage")
+if sys.argv[2] + "_default" in (c.get("NetworkSettings", {}).get("Networks") or {}):
+    raise SystemExit("Foreign container attached to demo network")
+' "$STORAGE" "$PROJECT" <<< "$details" || fail 'Foreign storage or network consumer'
+    done <<< "$ids"
 }
 check_project_containers() {
     local ids id ownership
@@ -207,7 +218,7 @@ check_project_containers() {
     done <<< "$ids"
 }
 check_project_containers
-check_volumes
+check_foreign_mounts
 # Candidate preflight uses no production or demo mounts, no network and dummy credentials.
 log "Preparing $mode revision=$revision image=$image"
 docker_local pull "$image"
@@ -217,8 +228,18 @@ docker_local run --rm --network none --read-only --cap-drop ALL --security-opt n
     -e DEMO_USERNAME=preflight -e DEMO_PASSWORD=preflight-only \
     --entrypoint python "$image" manage.py initialize_demo --check-config
 check_daemon
+check_host_bounds
 check_project_containers
-check_volumes
+check_foreign_mounts
+# Probe the actual daemon's mount namespace and candidate UID before deletion.
+device="$(stat -c '%d' "$STORAGE")"
+compose run --rm --no-deps -T --entrypoint python web -c '
+import os, sys
+for name in ("data", "media", "staticfiles"):
+    path = "/app/" + name
+    if os.stat(path).st_dev != int(sys.argv[1]) or not os.access(path, os.W_OK | os.X_OK):
+        raise SystemExit("Demo mount not visible or candidate UID cannot write")
+' "$device"
 
 # The pending marker prevents an unattended nightly rollback after a failed release.
 # It is written before stopping any application processes.
@@ -240,15 +261,30 @@ trap 'exit 130' INT
 trap 'exit 143' TERM
 log 'Stopping demo containers'
 compose down
-check_volumes
-existing="$(docker_local volume ls --format '{{.Name}}')"
-for name in data media; do
-    volume="${PROJECT}_$name"
-    if grep -Fxq "$volume" <<< "$existing"; then
-        log "Recreating $volume"
-        docker_local volume rm "$volume"
-    fi
-done
+check_foreign_mounts
+check_host_bounds
+# The application identity deletes only the contents of the three fixed bind
+# mounts, never their roots or any host-selected path. Symlinks are unlinked.
+log 'Clearing bounded demo data, media and static files'
+compose run --rm --no-deps -T --entrypoint python web -c '
+import os, shutil, sys
+if not shutil.rmtree.avoids_symlink_attacks:
+    raise SystemExit("Symlink-safe removal unavailable")
+device = int(sys.argv[1])
+for name in ("data", "media", "staticfiles"):
+    root = "/app/" + name
+    if os.stat(root).st_dev != device:
+        raise SystemExit("Unexpected demo mount")
+    for base, directories, files in os.walk(root, followlinks=False):
+        for entry in directories + files:
+            if os.lstat(os.path.join(base, entry)).st_dev != device:
+                raise SystemExit("Nested filesystem in demo storage")
+    for entry in os.scandir(root):
+        if entry.is_dir(follow_symlinks=False):
+            shutil.rmtree(entry.path)
+        else:
+            os.unlink(entry.path)
+' "$device"
 
 log 'Migrating, loading released fixtures, provisioning demo account and refreshing static files'
 compose run --rm --no-deps -T --entrypoint /bin/sh web -ec \
