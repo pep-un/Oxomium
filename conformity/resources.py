@@ -49,14 +49,10 @@ class ConformityResource(resources.ModelResource):
 
     def dehydrate_actions(self, obj):
         actions = obj.actions.all()
-        if not actions.exists():
-            return ""
         return ", ".join(f"{action.title}" for action in actions)
 
     def dehydrate_controls(self, obj):
         controls = obj.controls.all()
-        if not controls.exists():
-            return ""
         return ", ".join(f"{control.title}" for control in controls)
 
 
@@ -72,8 +68,6 @@ class ControlResource(resources.ModelResource):
 
     def dehydrate_conformity(self, obj):
         conformities = obj.conformity.all()
-        if not conformities.exists():
-            return ""
         return ", ".join(f"{conformity.requirement.name}" for conformity in conformities)
 
 
@@ -92,8 +86,6 @@ class FindingResource(resources.ModelResource):
 
     def dehydrate_actions(self, obj):
         actions = obj.actions.all()
-        if not actions.exists():
-            return ""
         return ", ".join(f"{action.title}" for action in actions)
 
 
@@ -150,8 +142,6 @@ class IndicatorResource(resources.ModelResource):
 
     def dehydrate_conformity(self, obj):
         conformities = obj.conformity.all()
-        if not conformities.exists():
-            return ""
         return ", ".join(f"{conformity.requirement.name}" for conformity in conformities)
 
 
@@ -168,10 +158,8 @@ class AuditResource(resources.ModelResource):
         return getattr(obj, "type", "")
 
     def dehydrate_finding(self, obj):
-        finding_list = Finding.objects.filter(audit=obj)
-        if not finding_list.exists():
-            return "None"
-        return ", ".join(f"[{finding.severity}] {finding.name}" for finding in finding_list)
+        finding_list = obj.finding_set.all()
+        return ", ".join(f"[{finding.severity}] {finding.name}" for finding in finding_list) or "None"
 
 
 class AttachmentResource(resources.ModelResource):
