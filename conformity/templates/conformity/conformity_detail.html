@@ -10,21 +10,13 @@
 {% endblock %}
 
 {% block content %}
-        <div class="d-flex flex-wrap gap-2 mb-3 detail-metadata">
+        <div class="d-flex flex-wrap align-items-center gap-2 mb-3 detail-metadata">
             <a class="btn btn-sm btn-outline-secondary text-break" href="{% url 'conformity:organization_detail' conformity.organization_id %}">
                 <i class="bi bi-building" aria-hidden="true"></i> {{ conformity.organization }}
             </a>
             <a class="btn btn-sm btn-outline-secondary text-break" href="{% url 'conformity:framework_detail' conformity.requirement.framework_id %}">
-                {{ conformity.requirement.framework }}
+                <i class="bi bi-card-checklist" aria-hidden="true"></i> {{ conformity.requirement.framework }}
             </a>
-        </div>
-
-<div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
-    <div class="d-flex flex-wrap align-items-center gap-2 conformity-summary">
-        <span class="badge text-bg-secondary">{{ requirement_count }} Requirements</span>
-        {% include "conformity/includes/conformity_completeness.html" with conformity=conformity show_badge=True only %}
-        {% include "conformity/includes/conformity_status.html" with conformity=conformity show_label=True %}
-    </div>
     <nav class="btn-group btn-group-sm ms-auto" aria-label="Requirement tree navigation">
         {% for item in tree_navigation %}
             {% if item.target %}
@@ -39,8 +31,12 @@
         {% endfor %}
     </nav>
 </div>
-<section class="border-top pt-3 mb-3" aria-labelledby="requirement-title">
-    <h2 class="h4" id="requirement-title">Requirement</h2>
+<section class="card border-info mb-3" aria-labelledby="requirement-title">
+    <div class="card-header border-info bg-info bg-opacity-25 d-flex flex-wrap align-items-center justify-content-between gap-2">
+        <h2 class="h4 mb-0" id="requirement-title">Requirement</h2>
+        <span class="badge text-bg-secondary">{{ requirement_count }} Requirements</span>
+    </div>
+    <div class="card-body">
         <nav class="mb-3 bg-body-tertiary rounded px-3 py-2" aria-label="Requirement hierarchy">
             <ol class="breadcrumb flex-wrap mb-0">
                 {% for entry in hierarchy %}
@@ -57,34 +53,35 @@
         </nav>
 
 
-    <p class="mb-0">{{ conformity.requirement.description|default:"No description provided."|linebreaksbr }}</p>
+    <p class="mb-0 text-break">{{ conformity.requirement.description|default:"No description provided."|linebreaksbr }}</p>
+    </div>
 </section>
 <div class="row g-3 align-items-start border-top pt-3">
     <div class="col-12 col-lg-8">
         <section aria-labelledby="assessment-title">
             <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
                 <h2 class="h4 mb-0" id="assessment-title">Assessment</h2>
-                <a class="badge rounded-pill text-bg-light border text-decoration-none text-wrap text-start" href="{% url 'conformity:auditlog_index' %}?content_type={{ conformity_content_type_id }}&amp;object_pk={{ conformity.pk }}" title="{% if conformity.status_last_update %}{{ conformity.status_last_update|date:'d-M-Y H:i' }}{% else %}View audit history{% endif %}">
+                <a class="badge rounded-pill text-bg-light border text-decoration-none text-wrap text-start ms-auto" href="{% url 'conformity:auditlog_index' %}?content_type={{ conformity_content_type_id }}&amp;object_pk={{ conformity.pk }}" title="{% if conformity.status_last_update %}{{ conformity.status_last_update|date:'d-M-Y H:i' }}{% else %}View audit history{% endif %}">
                     <i class="bi bi-clock-history" aria-hidden="true"></i>
                     {% if conformity.status_last_update %}Last update {{ conformity.status_last_update|timesince }} ago{% if last_status_entry.actor %} by {{ last_status_entry.actor.get_username }}{% endif %}{% else %}Last update not recorded{% endif %}
                 </a>
             </div>
+            <div class="d-flex flex-wrap gap-2 mb-3 conformity-summary">
+                {% include "conformity/includes/conformity_completeness.html" with conformity=conformity show_badge=True only %}
+            </div>
             <div class="row g-2 mb-3">
                 <div class="col-12 col-sm-6">
                     <div class="assessment-tile bg-body-tertiary rounded p-3 h-100">
-                        <i class="bi {% if conformity.applicable %}bi-check-circle text-success{% else %}bi-dash-circle text-secondary{% endif %} fs-4" aria-hidden="true"></i>
-                        <div><div class="small text-body-secondary">Applicability</div><div class="fw-semibold">{% if conformity.applicable %}Applicable{% else %}Not applicable{% endif %}</div></div>
+                        <div><div class="fw-semibold">{% if conformity.applicable %}Applicable{% else %}Not applicable{% endif %}</div></div>
                     </div>
                 </div>
                 <div class="col-12 col-sm-6">
                     <div class="assessment-tile bg-body-tertiary rounded p-3 h-100">
-                        <i class="bi bi-person-circle fs-4 text-secondary" aria-hidden="true"></i>
                         <div><div class="small text-body-secondary">Responsible</div><div class="fw-semibold text-break">{{ conformity.responsible|default_if_none:"Unassigned" }}</div></div>
                     </div>
                 </div>
                 <div class="col-12">
                     <div class="assessment-tile border rounded p-3">
-                        <i class="bi bi-clipboard-check fs-4 text-secondary" aria-hidden="true"></i>
                         <div class="flex-grow-1">
                             <div class="small text-body-secondary">Recorded result source</div>
                             <div class="fw-semibold">{% if conformity.applicable and conformity.status is not None %}{{ conformity.get_status_justification_display|default:"Not recorded" }}{% else %}–{% endif %}</div>
@@ -94,12 +91,16 @@
                                 </div>
                             {% endif %}
                         </div>
-                        {% include "conformity/includes/conformity_status.html" with conformity=conformity only %}
+                        {% include "conformity/includes/conformity_status.html" with conformity=conformity show_label=True only %}
                     </div>
                 </div>
             </div>
-            <h3 class="h6">Comment</h3>
-            <p class="text-break">{{ conformity.comment|default:"No comment."|linebreaksbr }}</p>
+            <div class="card mb-3">
+                <h3 class="card-header h6 mb-0"><i class="bi bi-chat-left-text me-1" aria-hidden="true"></i>Comment</h3>
+                <div class="card-body">
+                    <p class="mb-0 text-break{% if not conformity.comment %} text-body-secondary{% endif %}">{{ conformity.comment|default:"No comment."|linebreaksbr }}</p>
+                </div>
+            </div>
             {% if is_leaf %}
                 <a class="btn btn-primary btn-lg w-100" href="{% url 'conformity:conformity_form' conformity.pk %}"><i class="bi bi-clipboard-check" aria-hidden="true"></i> Evaluate</a>
             {% else %}
@@ -126,7 +127,7 @@
             <i class="bi bi-chevron-down me-1" aria-hidden="true"></i>Associated actions ({{ associated_actions_count }})
         </button>
         <div class="btn-group btn-group-sm flex-shrink-0" role="group" aria-label="actions actions">
-            <a class="btn btn-outline-secondary" href="{{ associated_actions_url }}" title="View all actions" aria-label="View all actions"><i class="bi bi-list-ul" aria-hidden="true"></i></a>
+            {% if associated_actions_count %}<a class="btn btn-primary" href="{{ associated_actions_url }}" title="View all actions" aria-label="View all actions"><i class="bi bi-list-ul" aria-hidden="true"></i></a>{% else %}<button type="button" class="btn btn-primary" disabled title="View all actions" aria-label="View all actions"><i class="bi bi-list-ul" aria-hidden="true"></i></button>{% endif %}
             <a class="btn btn-success btn-sm" href="{% url 'conformity:action_create' %}?conformity={{ conformity.pk }}" title="Register a corrective action"><i class="bi bi-plus-circle" aria-hidden="true"></i><span class="visually-hidden">Register a corrective action</span></a>
         </div>
     </div>
@@ -153,7 +154,7 @@
             <i class="bi bi-chevron-down me-1" aria-hidden="true"></i>Associated controls ({{ associated_controls_count }})
         </button>
         <div class="btn-group btn-group-sm flex-shrink-0" role="group" aria-label="controls actions">
-            <a class="btn btn-outline-secondary" href="{{ associated_controls_url }}" title="View all controls" aria-label="View all controls"><i class="bi bi-list-ul" aria-hidden="true"></i></a>
+            {% if associated_controls_count %}<a class="btn btn-primary" href="{{ associated_controls_url }}" title="View all controls" aria-label="View all controls"><i class="bi bi-list-ul" aria-hidden="true"></i></a>{% else %}<button type="button" class="btn btn-primary" disabled title="View all controls" aria-label="View all controls"><i class="bi bi-list-ul" aria-hidden="true"></i></button>{% endif %}
             <a class="btn btn-success btn-sm" href="{% url 'conformity:control_create' %}?conformity={{ conformity.pk }}" title="Register a control"><i class="bi bi-plus-circle" aria-hidden="true"></i><span class="visually-hidden">Register a control</span></a>
         </div>
     </div>
@@ -177,7 +178,7 @@
             <i class="bi bi-chevron-down me-1" aria-hidden="true"></i>Associated indicators ({{ associated_indicators_count }})
         </button>
         <div class="btn-group btn-group-sm flex-shrink-0" role="group" aria-label="indicators actions">
-            <a class="btn btn-outline-secondary" href="{{ associated_indicators_url }}" title="View all indicators" aria-label="View all indicators"><i class="bi bi-list-ul" aria-hidden="true"></i></a>
+            {% if associated_indicators_count %}<a class="btn btn-primary" href="{{ associated_indicators_url }}" title="View all indicators" aria-label="View all indicators"><i class="bi bi-list-ul" aria-hidden="true"></i></a>{% else %}<button type="button" class="btn btn-primary" disabled title="View all indicators" aria-label="View all indicators"><i class="bi bi-list-ul" aria-hidden="true"></i></button>{% endif %}
             <a class="btn btn-success btn-sm" href="{% url 'conformity:indicator_create' %}?conformity={{ conformity.pk }}" title="Register an indicator"><i class="bi bi-plus-circle" aria-hidden="true"></i><span class="visually-hidden">Register an indicator</span></a>
         </div>
     </div>
@@ -201,7 +202,8 @@
             <i class="bi bi-chevron-down me-1" aria-hidden="true"></i>Associated findings ({{ related_findings_count }})
         </button>
         <div class="btn-group btn-group-sm flex-shrink-0" role="group" aria-label="findings actions">
-            <a class="btn btn-outline-secondary" href="{{ related_findings_url }}" title="View all findings" aria-label="View all findings"><i class="bi bi-list-ul" aria-hidden="true"></i></a>
+            {% if related_findings_count %}<a class="btn btn-primary" href="{{ related_findings_url }}" title="View all findings" aria-label="View all findings"><i class="bi bi-list-ul" aria-hidden="true"></i></a>{% else %}<button type="button" class="btn btn-primary" disabled title="View all findings" aria-label="View all findings"><i class="bi bi-list-ul" aria-hidden="true"></i></button>{% endif %}
+            <button type="button" class="btn btn-success btn-sm" disabled title="Direct finding registration is not available" aria-label="Register a finding (unavailable)"><i class="bi bi-plus-circle" aria-hidden="true"></i></button>
             
         </div>
     </div>
