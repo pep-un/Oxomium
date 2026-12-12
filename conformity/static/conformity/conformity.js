@@ -388,3 +388,16 @@ document.querySelectorAll('[data-conformity-tree]').forEach((tree) => {
     });
     refresh();
 });
+
+
+// Delegated Bootstrap tooltips for association icons, including disabled wrappers.
+// Text-only content preserves line breaks without interpreting object names as HTML.
+if (document.querySelector('[data-association-tooltip]') && typeof bootstrap !== 'undefined') {
+    new bootstrap.Tooltip(document.body, {
+        selector: '[data-association-tooltip]',
+        container: 'body',
+        customClass: 'association-tooltip',
+        html: false,
+        trigger: 'hover focus',
+    });
+}
