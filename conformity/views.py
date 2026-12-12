@@ -32,6 +32,7 @@ from .services.attachments import unlink_attachment
 from .services.conformity_associations import associated_queryset, association_tooltip
 from .services.conformity_tree import build_conformity_tree
 from .services.conformity_index import populate_index_counts
+from .services.control_index import populate_control_paths
 from urllib.parse import urlencode
 from datetime import timedelta, timezone as datetime_timezone
 from django.utils.dateparse import parse_datetime
@@ -827,7 +828,7 @@ class ControlIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
             Control.objects
             .select_related("organization")
             .prefetch_related(
-                "conformity__requirement",
+                Prefetch("conformity", queryset=Conformity.objects.select_related("requirement")),
                 Prefetch(
                     "controlpoint_set",
                     queryset=current_points,
@@ -839,6 +840,10 @@ class ControlIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
 
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
+        table = context.get('table')
+        if table is not None:
+            rows = table.page.object_list if getattr(table, 'page', None) is not None else table.rows
+            populate_control_paths(row.record for row in rows)
         if self.request.GET.get('conformity_context'):
             return context  # The scoped list does not display global dashboard counters.
         controls = Control.objects.all()

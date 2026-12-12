@@ -358,7 +358,7 @@ class ControlTable(BaseRichTable):
                 {% for conformity in record.conformity.all %}
                     <a href="{% url 'conformity:conformity_detail' conformity.pk %}"
                        class="btn btn-sm btn-outline-secondary w-75 mx-auto"
-                       title="{{ conformity.requirement.title }}">{{ conformity.requirement.full_path }}</a>
+                       title="{{ conformity.requirement.title }}">{{ conformity.requirement.control_index_path }}</a>
                 {% endfor %}
             </div>
         """,
