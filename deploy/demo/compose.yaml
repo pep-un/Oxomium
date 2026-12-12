@@ -17,8 +17,8 @@ services:
       options:
         max-size: "10m"
         max-file: "3"
-    ports:
-      - "127.0.0.1:8001:8000"
+    network_mode: none
+    command: ["gunicorn", "--bind", "unix:/app/run/gunicorn.sock", "--umask", "0", "oxomium.wsgi:application"]
     env_file: [.env]
     environment:
       DB_NAME: data/demo.sqlite3
@@ -42,13 +42,15 @@ services:
         target: /app/staticfiles
         bind:
           create_host_path: false
+      - type: bind
+        source: /var/opt/oxomium-demo/storage/run
+        target: /app/run
+        bind:
+          create_host_path: false
     healthcheck:
-      test: ["CMD", "python", "manage.py", "check"]
+      test: ["CMD-SHELL", "test -S /app/run/gunicorn.sock && python manage.py check"]
       interval: 10s
       timeout: 5s
       retries: 5
       start_period: 15s
 
-networks:
-  default:
-    internal: true
