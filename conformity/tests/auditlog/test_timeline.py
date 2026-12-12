@@ -1,6 +1,7 @@
 from datetime import timedelta
 from html import unescape
 from urllib.parse import parse_qs, urlsplit
+from unittest.mock import patch
 
 from auditlog.models import LogEntry
 from constance.test import override_config
@@ -178,8 +179,8 @@ class AuditTimelineTests(TestCase):
         self.assertEqual(self.client.get(self.url, {'types_present': '1', 'action': '3'}).status_code, 400)
         self.assertEqual(self.client.get(self.url, {'authors_present': '1', 'actor': '999999'}).status_code, 400)
         queryset = history_queryset(self.ct, self.org.pk)
-        # Warm Constance; one snapshot query, one group query, one batched entry query.
-        page_events(queryset, None, None, '', self.identity)
-        with self.assertNumQueries(3):
-            events, _ = page_events(queryset, None, None, '', self.identity)
+        # Exclude configuration lookup; one snapshot, one group, one entry query.
+        with patch('conformity.services.audit_history.batch_size', return_value=10):
+            with self.assertNumQueries(3):
+                events, _ = page_events(queryset, None, None, '', self.identity)
         self.assertEqual(len(events), 1)
