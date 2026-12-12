@@ -332,6 +332,8 @@ document.addEventListener('paste', (event) => {
 // Relative-depth expansion for the conformity tree. All rows are loaded in one query.
 document.querySelectorAll('[data-conformity-tree]').forEach((tree) => {
     const rows = Array.from(tree.querySelectorAll('[data-tree-id]'));
+    const controls = Array.from(tree.querySelectorAll('[data-tree-level]'));
+    const maxDepth = rows.reduce((depth, row) => Math.max(depth, Number(row.dataset.treeDepth)), 0);
     const expanded = new Set();
     const refresh = () => {
         const visible = new Set();
@@ -346,14 +348,32 @@ document.querySelectorAll('[data-conformity-tree]').forEach((tree) => {
                 toggle.querySelector('i').className = open ? 'bi bi-chevron-down' : 'bi bi-chevron-right';
             }
         });
+        // A preset is selected only when every row matches its visibility rule.
+        const fullyExpanded = rows.every((row) => !row.hidden);
+        const fullyCollapsed = rows.every((row) => row.hidden === (Number(row.dataset.treeDepth) > 1));
+        controls.forEach((button) => {
+            const value = button.dataset.treeLevel;
+            if (value === 'all' || value === 'collapse') {
+                button.disabled = value === 'all' ? fullyExpanded : fullyCollapsed;
+                return;
+            }
+            const depth = Number(value);
+            button.disabled = depth > maxDepth;
+            const selected = !button.disabled && rows.every((row) => row.hidden === (Number(row.dataset.treeDepth) > depth));
+            button.classList.toggle('btn-primary', selected);
+            button.classList.toggle('btn-outline-secondary', !selected);
+            button.setAttribute('aria-pressed', String(selected));
+        });
     };
     tree.addEventListener('click', (event) => {
         const level = event.target.closest('[data-tree-level]');
         const toggle = event.target.closest('[data-tree-toggle]');
         if (level) {
+            if (level.disabled) return;
             expanded.clear();
             rows.forEach((row) => {
-                if (level.dataset.treeLevel === 'all' || Number(row.dataset.treeDepth) < Number(level.dataset.treeLevel)) {
+                const value = level.dataset.treeLevel;
+                if (value === 'all' || (value !== 'collapse' && Number(row.dataset.treeDepth) < Number(value))) {
                     expanded.add(row.dataset.treeId);
                 }
             });
