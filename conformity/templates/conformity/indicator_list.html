@@ -31,7 +31,7 @@
                 </div>
             </div>
             <div class="card-body">
-            {% with point=indicator.filtered_measurements.0|default:indicator.get_current_point %}
+            {% with point=indicator.filtered_measurements.0|default:indicator.current_measurements.0 %}
             {% if indicator.filtered_measurements %}
                 <p class="small text-body-secondary mb-2">{{ point.period_start_date|date:"d-M-Y" }} – {{ point.period_end_date|date:"d-M-Y" }}</p>
             {% endif %}

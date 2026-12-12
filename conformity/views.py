@@ -970,12 +970,18 @@ class IndicatorIndexView(LoginRequiredMixin, FilterView):
     template_name = 'conformity/indicator_list.html'
 
     def get_queryset(self):
-        queryset = super().get_queryset()
+        today = timezone.localdate()
+        points = IndicatorPoint.objects.select_related('control_user')
+        queryset = super().get_queryset().prefetch_related(Prefetch(
+            'indicatorpoint_set',
+            queryset=points.filter(period_start_date__lte=today, period_end_date__gte=today).order_by('pk'),
+            to_attr='current_measurements',
+        ))
         status = self.request.GET.get('measurement_status')
         if status in IndicatorPoint.Status.values:
             queryset = queryset.prefetch_related(Prefetch(
                 'indicatorpoint_set',
-                queryset=IndicatorPoint.objects.filter(status=status).order_by('period_end_date', 'pk'),
+                queryset=points.filter(status=status).order_by('period_end_date', 'pk'),
                 to_attr='filtered_measurements',
             ))
         return queryset
