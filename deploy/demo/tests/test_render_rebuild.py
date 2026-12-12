@@ -28,20 +28,22 @@ class RenderRebuildTests(unittest.TestCase):
         result = self.render()
         self.assertEqual(result.returncode, 0, result.stderr)
         expected = {
-            'readonly ROOT=/opt/oxomium-demo PROJECT=oxomium-demo':
+            'readonly ROOT=/opt/docker/rootless/oxomium-demo PROJECT=oxomium-demo':
                 f'readonly ROOT={self.root} PROJECT={PROJECT}',
             r"readonly IMAGE_PATTERN='^docker\.io/pepun/oxomium@sha256:[0-9a-f]{64}$'":
                 r"readonly IMAGE_PATTERN='^10\.0\.2\.2:5000/oxomium@sha256:[0-9a-f]{64}$'",
             'require(c.get("name") == "oxomium-demo")':
                 f'require(c.get("name") == "{PROJECT}")',
-            '    require(v.get("name") == "oxomium-demo_" + name and not v.get("external")':
-                f'    require(v.get("name") == "{PROJECT}_" + name and not v.get("external")',
+            'readonly STORAGE=/var/opt/oxomium-demo/storage STATE=/var/opt/oxomium-demo/state':
+                f'readonly STORAGE={self.root}/storage STATE={self.root}/state',
+            'readonly DATA_ROOT=/var/lib/docker-rootless':
+                f'readonly DATA_ROOT={self.root}/docker-data/engine',
         }
         original_lines = original.splitlines()
         actual_lines = result.stdout.splitlines()
         self.assertEqual(len(original_lines), len(actual_lines))
         self.assertEqual(actual_lines, [expected.get(line, line) for line in original_lines])
-        self.assertEqual(sum(a != b for a, b in zip(original_lines, actual_lines)), 4)
+        self.assertEqual(sum(a != b for a, b in zip(original_lines, actual_lines)), 5)
         self.assertIn('oxomium-demo-ci.', str(self.root))
         self.assertEqual(SOURCE.read_text(encoding='utf-8'), original)
         syntax = subprocess.run(['bash', '-n'], input=result.stdout,
@@ -51,7 +53,7 @@ class RenderRebuildTests(unittest.TestCase):
     def test_changed_production_contract_fails_closed(self):
         altered = self.root / 'changed.sh'
         altered.write_text(SOURCE.read_text(encoding='utf-8').replace(
-            'readonly ROOT=/opt/oxomium-demo PROJECT=oxomium-demo',
+            'readonly ROOT=/opt/docker/rootless/oxomium-demo PROJECT=oxomium-demo',
             'readonly ROOT=/unexpected PROJECT=oxomium-demo',
         ), encoding='utf-8')
         result = self.render(source=altered)
