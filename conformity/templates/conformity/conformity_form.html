@@ -4,9 +4,9 @@
 {% load mptt_tags %}
 
 {% block header %}
-{% url 'conformity:conformity_detail_index' conformity.organization.pk conformity.requirement.framework.pk as back_url %}
+{% url 'conformity:conformity_detail' conformity.pk as back_url %}
 {% with object_name=conformity.requirement.full_path|add:" — "|add:conformity.organization.name %}
-    {% include "includes/form_header.html" with back_url=back_url back_label="Back to conformity review" editing=True object_name=object_name %}
+    {% include "includes/form_header.html" with back_url=back_url back_label="Back to conformity detail" editing=True object_name=object_name %}
 {% endwith %}
 {% endblock %}
 
@@ -83,7 +83,7 @@
         </div>
 
 
-        {% url 'conformity:conformity_detail_index' conformity.organization.pk conformity.requirement.framework.pk as cancel_url %}
+        {% url 'conformity:conformity_detail' conformity.pk as cancel_url %}
         {% if conformity.requirement.get_next_sibling and conformity.requirement.is_leaf_node %}
             {% include "includes/form_toolbar.html" with cancel_url=cancel_url show_save_next=True save_next_enabled=True %}
         {% else %}
