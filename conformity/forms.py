@@ -68,7 +68,7 @@ class ConformityReviewParametersForm(Form):
 
 class ConformityForm(ModelForm):
     propagate_to_children = BooleanField(
-        required=False, label='Apply applicability and comment to child requirements'
+        required=False, label='Apply comment to child requirements'
     )
 
     class Meta:
@@ -77,8 +77,13 @@ class ConformityForm(ModelForm):
 
     def __init__(self, *args, **kwargs):
         super(ConformityForm, self).__init__(*args, **kwargs)
-        if self.instance.get_descendants().exists():
+        if not self.instance.requirement.is_leaf_node():
             self.fields['status'].disabled = True
+        if self.is_bound and not self.fields['applicable'].widget.value_from_datadict(
+                self.data, self.files, self.add_prefix('applicable')):
+            # Browser-disabled fields are omitted from POST: keep historical values.
+            self.fields['status'].disabled = True
+            self.fields['responsible'].disabled = True
 
 
 class OrganizationForm(AttachmentUploadFormMixin, ModelForm):
