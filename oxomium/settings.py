@@ -67,6 +67,7 @@ MIDDLEWARE = [
     'django.contrib.auth.middleware.AuthenticationMiddleware',
     'django.contrib.messages.middleware.MessageMiddleware',
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
+    'conformity.audit_correlation.BusinessAuditCorrelationMiddleware',
     'auditlog.middleware.AuditlogMiddleware',
     'conformity.middleware.SanityCheckMiddleware',
 ]
@@ -149,6 +150,7 @@ LOGOUT_REDIRECT_URL = config('LOGOUT_REDIRECT_URL', default='/')
 
 # AuditLog configuration
 AUDITLOG_INCLUDE_ALL_MODELS = True
+AUDITLOG_CID_GETTER = 'conformity.audit_correlation.get_cid'
 # Scalar changes use auditlog's model signals. Business M2M relations are
 # registered in ConformityConfig to log exact clear/remove and reverse changes.
 AUDITLOG_INCLUDE_TRACKING_MODELS = ('conformity',)
@@ -212,6 +214,10 @@ CONSTANCE_CONFIG = {
     'TABLE_PAGE_SIZE': (
         20,
         "Number of rows displayed per page in rich tables",
+        int),
+    'AUDIT_TIMELINE_PAGE_SIZE': (
+        10,
+        "Number of logical audit events loaded per batch (positive integer)",
         int),
     'HOME_ITEMS_LIMIT': (
         10,
