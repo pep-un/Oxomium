@@ -151,3 +151,10 @@ def propagate_comment(root, comment):
     """Explicit comment-only propagation never changes applicability."""
     descendants, _ = applicability_relations(root)
     update_with_audit(descendants, comment=comment)
+
+
+def propagate_responsible(root):
+    """Assignment is strictly downward, regardless of applicability."""
+    descendants, _ = applicability_relations(root)
+    update_with_audit(descendants.exclude(responsible_id=root.responsible_id),
+                      responsible=root.responsible)
