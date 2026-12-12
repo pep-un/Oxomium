@@ -346,7 +346,7 @@ class ConformityDetailTests(TestCase):
         self.assertContains(response, "Evaluate")
         self.assertContains(response, 'aria-expanded="false"')
         self.assertContains(response, "View all actions")
-        self.assertContains(response, 'bg-body-tertiary rounded px-3 py-2')
+        self.assertContains(response, 'class="card-header bg-body-tertiary"')
         self.assertContains(response, "Last update not recorded")
         root = self.client.get(reverse("conformity:conformity_detail", args=[self.root.pk]))
         self.assertContains(root, "Visibility")
@@ -372,7 +372,7 @@ class ConformityDetailTests(TestCase):
     def test_detail_toolbar_and_empty_association_buttons(self):
         response = self.client.get(self.url)
         self.assertContains(response, 'bi-card-checklist')
-        self.assertContains(response, 'class="card border-info mb-3"')
+        self.assertContains(response, 'class="card mb-3 requirement-card"')
         for category in ("actions", "controls", "indicators", "findings"):
             self.assertContains(
                 response, f'class="btn btn-primary" disabled title="View all {category}"',
@@ -418,3 +418,27 @@ class ConformityDetailTests(TestCase):
         self.assertIn('<td class="text-center"><span class="text-body-secondary">–</span></td>', row)
         self.assertIn('Not applicable', row)
         self.assertEqual(row.count('rounded-pill'), 1)
+
+    def test_requirement_card_shared_between_detail_and_update(self):
+        for obj, count in ((self.conformity, 1), (self.root, 1)):
+            with self.subTest(conformity=obj.pk):
+                detail = self.client.get(reverse("conformity:conformity_detail", args=[obj.pk]))
+                update = self.client.get(reverse("conformity:conformity_form", args=[obj.pk]))
+                for response in (detail, update):
+                    self.assertEqual(response.status_code, 200)
+                    self.assertTemplateUsed(response, "conformity/includes/requirement_card.html")
+                    self.assertEqual(response.context["requirement_count"], count)
+                    self.assertContains(response, 'class="card mb-3 requirement-card"')
+                    self.assertContains(response, 'class="card-header bg-body-tertiary"')
+                    self.assertContains(response, obj.requirement.full_path)
+                    self.assertContains(response, obj.requirement.title)
+        parent_url = reverse("conformity:conformity_detail", args=[self.root.pk])
+        detail = self.client.get(self.url)
+        update = self.client.get(reverse("conformity:conformity_form", args=[self.conformity.pk]))
+        for response in (detail, update):
+            self.assertContains(response, "Requirement description")
+            self.assertContains(response, 'aria-label="Requirement hierarchy"')
+        update_card = update.content.decode().split('class="card mb-3 requirement-card"', 1)[1].split('</section>', 1)[0]
+        self.assertNotIn(f'href="{parent_url}"', update_card)
+        detail_card = detail.content.decode().split('class="card mb-3 requirement-card"', 1)[1].split('</section>', 1)[0]
+        self.assertIn(f'href="{parent_url}"', detail_card)
