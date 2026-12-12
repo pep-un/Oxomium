@@ -137,6 +137,20 @@ class Organization(models.Model):
         """return all Framework applicable to the Organization"""
         return self.applicable_frameworks.all()
 
+    def get_framework_conformity_links(self):
+        """One canonical root link per applied framework; never choose an ambiguous root."""
+        roots = getattr(self, 'prefetched_conformity_roots', None)
+        if roots is None:
+            roots = self.conformities.roots().select_related('requirement')
+        by_framework = {}
+        for root in roots:
+            framework_id = root.requirement.framework_id
+            by_framework[framework_id] = root if framework_id not in by_framework else None
+        return [
+            {'framework': framework, 'root': by_framework.get(framework.pk)}
+            for framework in self.get_frameworks()
+        ]
+
     def remove_conformity(self, framework):
         """Explicitly remove a framework and its assessments."""
         from .services.conformities import unapply_framework
@@ -318,9 +332,8 @@ class Conformity(models.Model):
         return round((complete / len(leaves)) * 100)
 
     def get_absolute_url(self):
-        """Return the absolute URL of the class for Form, probably not the best way to do it"""
-        return reverse('conformity:conformity_detail_index',
-                       kwargs={'org': self.organization.id, 'pol': self.requirement.framework.id})
+        """Canonical individual conformity detail, including after Save."""
+        return reverse('conformity:conformity_detail', kwargs={'pk': self.pk})
 
     def get_descendants(self):
         """Return all children Conformity based on Requirement hierarchy"""
