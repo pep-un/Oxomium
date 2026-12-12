@@ -11,7 +11,7 @@ from django.conf import settings
 from django.contrib.auth import get_user_model
 from django.core.exceptions import ValidationError
 from django.core.validators import MaxValueValidator, MinValueValidator
-from django.db import models, transaction
+from django.db import models, router, transaction
 from django.db.models import Count, Q
 from django.urls import reverse
 from django.utils import timezone
@@ -239,6 +239,30 @@ class Requirement(MPTTModel):
 class ConformityQuerySet(models.QuerySet):
     """Common conformity queries for the dashboard and framework views."""
 
+    def update(self, **kwargs):
+        if {'organization', 'organization_id', 'requirement', 'requirement_id'} & kwargs.keys():
+            raise ValidationError("Move conformities through individual model saves.")
+        if 'applicable' not in kwargs:
+            return super().update(**kwargs)
+        if not isinstance(kwargs['applicable'], bool) or any(
+                hasattr(value, 'resolve_expression') for value in kwargs.values()):
+            raise ValidationError("Applicability updates require literal values.")
+        with transaction.atomic(using=self.db):
+            items = list(self.order_by('organization_id', 'requirement__level', 'pk'))
+            for item in items:
+                for field, value in kwargs.items():
+                    setattr(item, field, value)
+                item.save(using=self.db, update_fields=list(kwargs))
+            return len(items)
+
+    def bulk_create(self, objs, **kwargs):
+        raise ValidationError("Create conformities individually to enforce applicability.")
+
+    def bulk_update(self, objs, fields, batch_size=None):
+        if {'applicable', 'organization', 'organization_id', 'requirement', 'requirement_id'} & set(fields):
+            raise ValidationError("Save applicability and conformity identity individually.")
+        return super().bulk_update(objs, fields, batch_size=batch_size)
+
     def applicable(self):
         return self.filter(applicable=True)
 
@@ -314,6 +338,43 @@ class Conformity(models.Model):
 
     natural_key.dependencies = ['conformity.framework', 'conformity.requirement', 'conformity.organization']
 
+    def clean(self):
+        super().clean()
+        from .services.conformities import has_non_applicable_ancestor
+        if self.applicable and self.requirement_id and has_non_applicable_ancestor(self):
+            raise ValidationError({'applicable': "An ancestor is not applicable. Reactivate it first."})
+
+    def save(self, *args, **kwargs):
+        """Keep applicability consistent for forms, admin, imports and direct saves."""
+        from .services.conformities import (
+            exclude_descendants, has_non_applicable_ancestor, lock_applicability_scope,
+            recompute_parent_chain,
+        )
+        using = kwargs.get('using') or router.db_for_write(type(self), instance=self)
+        fields = kwargs.get('update_fields')
+        if fields is not None and not {'applicable', 'organization', 'organization_id',
+                                      'requirement', 'requirement_id'} & set(fields):
+            return super().save(*args, **kwargs)
+        with transaction.atomic(using=using):
+            lock_applicability_scope(self, using)
+            previous = type(self).objects.using(using).filter(pk=self.pk).values(
+                'applicable', 'organization_id', 'requirement_id',
+            ).first() if self.pk else None
+            if previous and (previous['organization_id'] != self.organization_id
+                             or previous['requirement_id'] != self.requirement_id):
+                raise ValidationError("An existing conformity cannot be moved; create a new assessment instead.")
+            if self.applicable and has_non_applicable_ancestor(self, using=using):
+                if previous is None:
+                    self.applicable = False
+                else:
+                    raise ValidationError({'applicable': "An ancestor is not applicable. Reactivate it first."})
+            super().save(*args, **kwargs)
+            if not self.applicable:
+                exclude_descendants(self, using=using)
+            if (previous is not None and previous['applicable'] != self.applicable
+                    or previous is None and not self.applicable):
+                recompute_parent_chain(self, applicability_changed=True, using=using)
+
     def get_leaf(self):
         """Return all descendant leaves, excluding the current conformity."""
         return [
@@ -323,6 +384,8 @@ class Conformity(models.Model):
 
     def get_completeness(self):
         """Return evaluated applicable leaf coverage, or None when not applicable."""
+        if not self.applicable:
+            return None
         terminal_nodes = [self] if self.requirement.is_leaf_node() else self.get_leaf()
         leaves = [node for node in terminal_nodes if node.applicable]
         if not leaves:
@@ -463,12 +526,16 @@ class Conformity(models.Model):
         recompute_parent_chain(self)
 
     def update_applicable(self):
-        """Explicit API for callers that intentionally propagate applicability."""
+        """Persist explicit applicability; N/A cascades, reactivation does not."""
         from .services.conformities import propagate_applicable_and_comment
         propagate_applicable_and_comment(self, self.applicable)
 
     def set_status_from(self, value: int, justification: "Conformity.StatusJustification"):
         """Single point to update status + provenance + timestamp."""
+        # Automated evidence must not override a deliberate N/A decision.
+        from .services.conformities import has_non_applicable_ancestor
+        if not self.applicable or has_non_applicable_ancestor(self):
+            return False
         changed = (self.status != value) or (self.status_justification != justification)
         if not changed:
             return False
@@ -483,11 +550,10 @@ class Conformity(models.Model):
             if value == 100 and negatives_exist:
                 return False
 
-        self.applicable = True
         self.status = value
         self.status_justification = justification
         self.status_last_update = timezone.now()
-        self.save()
+        self.save(update_fields=['status', 'status_justification', 'status_last_update'])
         return True
 
 
