@@ -141,7 +141,7 @@ class Organization(models.Model):
         """One canonical root link per applied framework; never choose an ambiguous root."""
         roots = getattr(self, 'prefetched_conformity_roots', None)
         if roots is None:
-            roots = self.conformities.roots().select_related('requirement')
+            roots = Conformity.objects.roots().filter(organization_id=self.pk).select_related('requirement')
         by_framework = {}
         for root in roots:
             framework_id = root.requirement.framework_id
