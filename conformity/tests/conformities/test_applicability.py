@@ -29,7 +29,7 @@ class HierarchicalApplicabilityTests(TestCase):
         cls.other_leaf = Conformity.objects.create(organization=cls.org, requirement=other_leaf, status=20)
         cls.other_org = Conformity.objects.create(organization=cls.other, requirement=first, status=90)
         other_framework = Framework.objects.create(name='Other applicability framework')
-        other_root = Requirement.objects.create(framework=other_framework, code='B')
+        other_root = Requirement.objects.create(framework=other_framework, code='OTHER-ROOT')
         cls.other_framework = Conformity.objects.create(organization=cls.org, requirement=other_root)
         cls.branch.update_status()
         cls.sibling.update_status()
