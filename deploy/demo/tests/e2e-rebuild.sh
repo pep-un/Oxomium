@@ -56,16 +56,8 @@ sudo sed -i \
     "$root/.env"
 # Only substitute test-specific constants in a disposable copy. The real guards,
 # locking, pull, volume deletion, initialization, start and health logic run.
-python3 - "$source_root/deploy/demo/rebuild-demo.sh" "$root" "$project" <<'PY' > "$workspace/rebuild-demo.sh"
-import pathlib
-import sys
-text = pathlib.Path(sys.argv[1]).read_text()
-assert "readonly ROOT=/opt/oxomium-demo PROJECT=oxomium-demo" in text
-assert r"docker\.io/pepun/oxomium@sha256:" in text
-print(text.replace("/opt/oxomium-demo", sys.argv[2])
-      .replace("oxomium-demo", sys.argv[3])
-      .replace(r"docker\.io/pepun/oxomium@sha256:", r"127\.0\.0\.1:5000/oxomium@sha256:"), end="")
-PY
+python3 "$source_root/deploy/demo/tests/render_rebuild.py" \
+    "$source_root/deploy/demo/rebuild-demo.sh" "$root" "$project" > "$workspace/rebuild-demo.sh"
 sudo install -o root -g root -m 755 "$workspace/rebuild-demo.sh" "$root/rebuild-demo.sh"
 uid="$(docker run --rm --entrypoint id "$candidate" -u)"
 gid="$(docker run --rm --entrypoint id "$candidate" -g)"
