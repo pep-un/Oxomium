@@ -62,19 +62,21 @@
                     </div>
                 </div>
                 <div class="col-12">
-                    <div class="border rounded p-3 h-100">
-                        <div class="small fw-semibold mb-1">Conformity</div>
-                        {% if conformity.applicable and conformity.status is not None %}
-                            <div class="progress assessment-progress position-relative" role="progressbar" aria-label="Conformity: {{ conformity.status }} %" aria-valuenow="{{ conformity.status }}" aria-valuemin="0" aria-valuemax="100">
-                                <div class="progress-bar bg-{{ conformity|conformity_color }}" style="width: {{ conformity.status }}%"></div>
-                                <span class="assessment-progress-label" aria-hidden="true">{{ conformity.status }} %</span>
-                            </div>
-                            <div class="small text-body-secondary mt-2 text-truncate" title="{{ conformity.get_status_justification_display|default:'Not recorded' }}">{{ conformity.get_status_justification_display|default:"Not recorded" }}</div>
-                        {% elif not conformity.applicable %}
-                            <div class="assessment-progress rounded bg-body-tertiary d-flex align-items-center justify-content-center small text-body-secondary" aria-label="Conformity: Not applicable">Not applicable</div>
-                        {% else %}
-                            <div class="assessment-progress rounded bg-body-tertiary d-flex align-items-center justify-content-center small text-body-secondary" aria-label="Conformity: Not evaluated">Not evaluated</div>
-                        {% endif %}
+                    <div class="card h-100">
+                        <h3 class="card-header h6 mb-0"><i class="bi bi-shield-shaded me-1" aria-hidden="true"></i>Conformity</h3>
+                        <div class="card-body">
+                            {% if conformity.applicable and conformity.status is not None %}
+                                <div class="progress assessment-progress position-relative" role="progressbar" aria-label="Conformity: {{ conformity.status }} %" aria-valuenow="{{ conformity.status }}" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar bg-{{ conformity|conformity_color }}" style="width: {{ conformity.status }}%"></div>
+                                    <span class="assessment-progress-label" aria-hidden="true">{{ conformity.status }} %</span>
+                                </div>
+                                <div class="small text-body-secondary mt-2 text-truncate" title="{{ conformity.get_status_justification_display|default:'Not recorded' }}">{{ conformity.get_status_justification_display|default:"Not recorded" }}</div>
+                            {% elif not conformity.applicable %}
+                                <div class="assessment-progress rounded bg-body-tertiary d-flex align-items-center justify-content-center small text-body-secondary" aria-label="Conformity: Not applicable">Not applicable</div>
+                            {% else %}
+                                <div class="assessment-progress rounded bg-body-tertiary d-flex align-items-center justify-content-center small text-body-secondary" aria-label="Conformity: Not evaluated">Not evaluated</div>
+                            {% endif %}
+                        </div>
                     </div>
                 </div>
             </div>
