@@ -130,7 +130,7 @@ sudo systemctl start "user@$runtime_uid.service"
 as_demo mkdir -p "/home/$runtime_user/.config/docker" "/home/$runtime_user/.config/systemd/user/docker.service.d"
 # The local registry is on the other daemon; allow host loopback ONLY in
 # this test daemon to reach its synthetic registry through slirp's gateway.
-printf '{"data-root":"%s","features":{"containerd-snapshotter":true},"insecure-registries":["10.0.2.2:5000"]}\n' "$root/docker-data/engine" \
+printf '{"data-root":"%s","features":{"containerd-snapshotter":true},"insecure-registries":["10.0.2.2:5000","127.0.0.1:5000"]}\n' "$root/docker-data/engine" \
     | as_demo tee "/home/$runtime_user/.config/docker/daemon.json" >/dev/null
 sudo install -o "$runtime_user" -g "$runtime_user" -m 644 "$source_root/deploy/demo/rootless-docker.service.d/override.conf" "/home/$runtime_user/.config/systemd/user/docker.service.d/override.conf"
 as_demo sed -i 's/DISABLE_HOST_LOOPBACK=true/DISABLE_HOST_LOOPBACK=false/' "/home/$runtime_user/.config/systemd/user/docker.service.d/override.conf"
