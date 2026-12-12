@@ -12,6 +12,7 @@ import socket
 import struct
 import subprocess
 import sys
+import time
 
 SOCKET_PATH = "/run/oxomium-demo/deploy.sock"
 REBUILD = "/opt/docker/rootless/oxomium-demo/scripts/rebuild-demo.sh"
@@ -31,10 +32,15 @@ def parse_request(data):
     return [part.decode("ascii") for part in match.groups()]
 
 
-def read_bounded(connection, limit):
+def read_bounded(connection, limit, deadline=None):
     """Read exactly one EOF-terminated message with a strict size bound."""
     data = bytearray()
     while len(data) <= limit:
+        if deadline is not None:
+            remaining = deadline - time.monotonic()
+            if remaining <= 0:
+                raise TimeoutError("Demo request timed out")
+            connection.settimeout(remaining)
         chunk = connection.recv(limit + 1 - len(data))
         if not chunk:
             return bytes(data)
@@ -74,7 +80,7 @@ def server():
             _, uid, _ = struct.unpack("3i", credentials)
             if uid != pwd.getpwnam("oxomium-demo").pw_uid:
                 raise PermissionError("Unexpected trigger peer")
-            arguments = parse_request(read_bounded(connection, REQUEST_LIMIT))
+            arguments = parse_request(read_bounded(connection, REQUEST_LIMIT, time.monotonic() + 5))
             # Never pass request text to a shell. Keep operational logs in the journal.
             result = subprocess.run([REBUILD, "release", *arguments], check=False,
                                     stdin=subprocess.DEVNULL, stdout=sys.stderr,
