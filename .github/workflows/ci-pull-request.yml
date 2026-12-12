@@ -154,6 +154,7 @@ jobs:
     timeout-minutes: 5
     outputs:
       docker: ${{ steps.filter.outputs.docker }}
+      oci: ${{ steps.filter.outputs.oci }}
     steps:
       - name: Checkout history
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -174,6 +175,12 @@ jobs:
             echo "docker=true" >> "$GITHUB_OUTPUT"
           else
             echo "docker=false" >> "$GITHUB_OUTPUT"
+          fi
+
+          if printf '%s\n' "$changed_files" | grep -Eq '^(Dockerfile|\.dockerignore|requirements\.txt|docker/|\.github/workflows/(release|docker-publish|ci-pull-request)\.yml$)'; then
+            echo "oci=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "oci=false" >> "$GITHUB_OUTPUT"
           fi
 
   docker_lint:
@@ -197,3 +204,62 @@ jobs:
           docker compose config --quiet
           docker compose --project-directory . -f deploy/docker/system-nginx.yaml config --quiet
           docker compose --project-directory . -f deploy/docker/integrated-nginx.yaml config --quiet
+
+  oci_validation:
+    name: OCI Publication Validation
+    needs: changes
+    if: ${{ needs.changes.outputs.oci == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
+      - name: Build OCI image locally
+        uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
+        with:
+          context: .
+          file: Dockerfile
+          outputs: type=oci,dest=${{ runner.temp }}/oxomium-oci,tar=false,oci-mediatypes=true
+          provenance: false
+          sbom: false
+          tags: oxomium:ci
+      - name: Validate manifest and digest-preserving copy
+        shell: bash
+        run: |
+          set -euo pipefail
+          if ! command -v skopeo >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y --no-install-recommends skopeo
+          fi
+          manifest="$RUNNER_TEMP/oxomium-manifest.json"
+          skopeo inspect --raw "oci:$RUNNER_TEMP/oxomium-oci" > "$manifest"
+          jq -e '.mediaType == "application/vnd.oci.image.manifest.v1+json"
+            and .config.mediaType == "application/vnd.oci.image.config.v1+json"
+            and (.layers | length > 0)
+            and all(.layers[]; .mediaType | startswith("application/vnd.oci.image.layer."))' "$manifest"
+          skopeo copy --preserve-digests "oci:$RUNNER_TEMP/oxomium-oci" "oci:$RUNNER_TEMP/oxomium-copy:ci"
+          skopeo inspect --raw "oci:$RUNNER_TEMP/oxomium-copy:ci" | cmp - "$manifest"
+      - name: Verify Trivy can scan the OCI layout
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
+        with:
+          input: ${{ runner.temp }}/oxomium-oci
+          format: json
+          output: trivy-oci-report.json
+          severity: CRITICAL,HIGH
+          exit-code: 0
+      - name: Verify Syft can generate an OCI image SBOM
+        uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56 # v0.24.4
+        with:
+          image: oci-dir:${{ runner.temp }}/oxomium-oci
+          format: cyclonedx-json
+          output-file: oxomium-ci.sbom.cdx.json
+          upload-artifact: false
+          upload-release-assets: false
+      - name: Check scan and SBOM output
+        shell: bash
+        run: |
+          set -euo pipefail
+          jq -e '.Results | type == "array" and length > 0' trivy-oci-report.json
+          jq -e '.bomFormat == "CycloneDX" and (.components | length > 0)' oxomium-ci.sbom.cdx.json
