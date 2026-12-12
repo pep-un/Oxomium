@@ -1,6 +1,6 @@
 """Render an isolated CI copy of the demo rebuild script.
 
-Only the four known environment-specific lines may change; fail if the
+Only the five known environment-specific lines may change; fail if the
 production script no longer matches the expected contract.
 """
 import argparse
@@ -17,14 +17,16 @@ def render_rebuild(source, root, project):
     if not root.is_absolute() or root.resolve(strict=True) != root or not root.is_dir():
         raise ValueError('Test installation root must be an existing canonical directory')
     changes = {
-        'readonly ROOT=/opt/oxomium-demo PROJECT=oxomium-demo':
+        'readonly ROOT=/opt/docker/rootless/oxomium-demo PROJECT=oxomium-demo':
             f'readonly ROOT={shlex.quote(str(root))} PROJECT={project}',
         r"readonly IMAGE_PATTERN='^docker\.io/pepun/oxomium@sha256:[0-9a-f]{64}$'":
             r"readonly IMAGE_PATTERN='^10\.0\.2\.2:5000/oxomium@sha256:[0-9a-f]{64}$'",
         'require(c.get("name") == "oxomium-demo")':
             f'require(c.get("name") == "{project}")',
-        '    require(v.get("name") == "oxomium-demo_" + name and not v.get("external")':
-            f'    require(v.get("name") == "{project}_" + name and not v.get("external")',
+        'readonly STORAGE=/var/opt/oxomium-demo/storage STATE=/var/opt/oxomium-demo/state':
+            f'readonly STORAGE={shlex.quote(str(root / "storage"))} STATE={shlex.quote(str(root / "state"))}',
+        'readonly DATA_ROOT=/var/lib/docker-rootless':
+            f'readonly DATA_ROOT={shlex.quote(str(root / "docker-data" / "engine"))}',
     }
     lines = source.splitlines(keepends=True)
     for original in changes:
