@@ -1133,7 +1133,7 @@ class AuditLogDetailView(LoginRequiredMixin, RichTableMixin, FilterView):
     filterset_class = AuditLogFilter
 
     def get_queryset(self, **kwargs):
-        return LogEntry.objects.all().order_by('-timestamp', '-pk')
+        return LogEntry.objects.select_related('actor', 'content_type').order_by('-timestamp', '-pk')
 
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
