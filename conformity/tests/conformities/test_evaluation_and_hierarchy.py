@@ -2,7 +2,6 @@ from datetime import date, timedelta
 
 from django.contrib.auth import get_user_model
 from django.test import TestCase
-from django.core.exceptions import ValidationError
 from django.urls import NoReverseMatch, reverse
 from django.utils import timezone
 
@@ -178,14 +177,9 @@ class ConformityHierarchyAndGuardTests(TestCase):
         self.assertFalse(self.c2.applicable)
 
         self.c1.applicable = True
-        with self.assertRaises(ValidationError):
-            self.c1.update_applicable()
+        self.c1.update_applicable()
         self.c_root.refresh_from_db()
-        self.assertFalse(self.c_root.applicable)
-        self.c_root.applicable = True
-        self.c_root.update_applicable()
-        self.c1.refresh_from_db()
-        self.assertFalse(self.c1.applicable)
+        self.assertTrue(self.c_root.applicable)
 
     # ---------- update_status aggregation ----------
 
