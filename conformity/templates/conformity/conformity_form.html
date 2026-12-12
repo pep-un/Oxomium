@@ -12,7 +12,11 @@
 
 {% block content %}
 
-    <form class="form" method="post" action="">
+    <form class="form" method="post" action="" data-conformity-applicability
+          data-original-applicable="{{ form.initial.applicable|yesno:'true,false' }}"
+          data-confirm-exclusion="{{ confirm_exclusion|yesno:'true,false' }}"
+          data-confirm-activation="{{ confirm_activation|yesno:'true,false' }}"
+          data-is-leaf="{{ conformity.requirement.is_leaf_node|yesno:'true,false' }}">
         {% csrf_token %}
         {% bootstrap_form_errors form type='non_fields' %}
 
@@ -29,13 +33,12 @@
                            aria-checked="false"
                         {% endif %}
                     >
-                    {% for error in form.applicable.errors %}<div class="text-danger small">{{ error }}</div>{% endfor %}
-                    <div class="form-text">Not applicable excludes all descendants. Reactivating this requirement does not reactivate its children.</div>
+                    <div class="form-text">Changing applicability automatically updates descendant requirements and, when reactivating, their ancestors.</div>
                 </div>
                 {% bootstrap_field form.responsible %}
                 {% bootstrap_field form.status %}
                 {% bootstrap_field form.comment %}
-                {% bootstrap_field form.propagate_to_children %}
+                {% if not conformity.requirement.is_leaf_node %}{% bootstrap_field form.propagate_to_children %}{% endif %}
             </div>
 
             <div class="col-12 col-lg-6">
@@ -92,22 +95,5 @@
             {% include "includes/form_toolbar.html" with cancel_url=cancel_url show_save_next=True save_next_enabled=False %}
         {% endif %}
 
-        <script>
-            function applicable() {
-                if ( ! document.getElementById('id_applicable').checked ){
-                    document.getElementById('id_responsible').disabled = true;
-                    document.getElementById('id_status').disabled = true;
-                    document.getElementById('id_status').required = false;
-                    document.getElementById('id_comment').required = true;
-                } else {
-                    document.getElementById('id_responsible').disabled = false;
-                    document.getElementById('id_status').disabled = {% if conformity.requirement.is_leaf_node %}false{% else %}true{% endif %};
-                    document.getElementById('id_status').required = false;
-                    document.getElementById('id_comment').required = false;
-                }
-            }
-            document.getElementById('id_applicable').addEventListener("click", applicable);
-            applicable();
-        </script>
     </form>
 {% endblock %}
