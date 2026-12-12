@@ -115,7 +115,7 @@ check_host_bounds() {
     local device
     device="$(stat -c '%d' "$STORAGE")"
     [[ "$device" != "$(stat -c '%d' "$(dirname "$STORAGE")")" ]] || fail 'Storage is not a separate filesystem'
-    for name in data media staticfiles; do
+    for name in data media staticfiles run; do
         [[ -d "$STORAGE/$name" && ! -L "$STORAGE/$name" && "$(realpath -e "$STORAGE/$name")" == "$STORAGE/$name" ]] || fail 'Unsafe application directory'
         [[ "$(stat -c '%d' "$STORAGE/$name")" == "$device" ]] || fail 'Unexpected application filesystem'
     done
@@ -145,10 +145,11 @@ require(c.get("name") == "oxomium-demo")
 require(set(c.get("services", {})) == {"web"})
 w = c["services"]["web"]
 require(w.get("image") == sys.argv[2] and not w.get("build"))
-require(not w.get("privileged") and not w.get("network_mode") and not w.get("devices")
+require(not w.get("privileged") and w.get("network_mode") == "none" and not w.get("devices")
         and not w.get("cap_add") and not w.get("volumes_from") and not w.get("pid")
         and not w.get("ipc") and not w.get("userns_mode") and not w.get("entrypoint")
-        and not w.get("command") and not w.get("user"))
+        and not w.get("user"))
+require(w.get("command") == ["gunicorn", "--bind", "unix:/app/run/gunicorn.sock", "--umask", "0", "oxomium.wsgi:application"])
 require(w.get("read_only") is True)
 require(w.get("tmpfs") == ["/tmp:rw,noexec,nosuid,nodev,size=64m,mode=1777"])
 require(w.get("logging", {}).get("driver") == "json-file"
@@ -156,9 +157,7 @@ require(w.get("logging", {}).get("driver") == "json-file"
 require("ALL" in w.get("cap_drop", []) and "no-new-privileges:true" in w.get("security_opt", []))
 require(0 < float(w.get("cpus", 0)) <= 2 and 0 < int(w.get("mem_limit", 0)) <= 1073741824
         and 0 < int(w.get("pids_limit", 0)) <= 128)
-require(set(w.get("networks", {})) == {"default"})
-require(set(c.get("networks", {})) == {"default"} and c["networks"]["default"].get("internal") is True
-        and not c["networks"]["default"].get("external") and not c["networks"]["default"].get("driver_opts"))
+require(not w.get("networks") and not c.get("networks"))
 e = w.get("environment", {})
 require(str(e.get("OXOMIUM_DEMO_INSTANCE", "")).lower() == "true")
 require(str(e.get("DEBUG", "")).lower() == "false")
@@ -171,14 +170,12 @@ require(int(e.get("SECURE_HSTS_SECONDS", 0)) >= 31536000)
 require(bool(e.get("SECRET_KEY")) and bool(e.get("DEMO_PASSWORD"))
         and e.get("SECRET_KEY") != "replace-with-a-unique-secret"
         and e.get("DEMO_PASSWORD") != "replace-with-a-demo-password")
-ports = w.get("ports", [])
-require(len(ports) == 1 and ports[0].get("host_ip") == "127.0.0.1"
-        and str(ports[0].get("published")) == "8001" and ports[0].get("target") == 8000)
+require(not w.get("ports"))
 mounts = w.get("volumes", [])
-require(len(mounts) == 3 and not c.get("volumes"))
+require(len(mounts) == 4 and not c.get("volumes"))
 require({(v.get("type"), v.get("source"), v.get("target")) for v in mounts} ==
         {("bind", sys.argv[1] + "/" + name, "/app/" + name)
-         for name in ("data", "media", "staticfiles")})
+         for name in ("data", "media", "staticfiles", "run")})
 require(all(v.get("bind", {}).get("create_host_path", False) is False
             and v.get("bind", {}).get("propagation", "rprivate") in ("", "private", "rprivate") and not v.get("read_only") for v in mounts))
 ' "$STORAGE" "$image"
@@ -203,9 +200,7 @@ for m in c.get("Mounts", []):
         source = os.path.realpath(source)
         if os.path.commonpath([root, source]) in (root, source):
             raise SystemExit("Foreign container has access to demo storage")
-if sys.argv[2] + "_default" in (c.get("NetworkSettings", {}).get("Networks") or {}):
-    raise SystemExit("Foreign container attached to demo network")
-' "$STORAGE" "$PROJECT" <<< "$details" || fail 'Foreign storage or network consumer'
+' "$STORAGE" "$PROJECT" <<< "$details" || fail 'Foreign storage consumer'
     done <<< "$ids"
 }
 check_project_containers() {
@@ -235,7 +230,7 @@ check_foreign_mounts
 device="$(stat -c '%d' "$STORAGE")"
 compose run --rm --no-deps -T --entrypoint python web -c '
 import os, sys
-for name in ("data", "media", "staticfiles"):
+for name in ("data", "media", "staticfiles", "run"):
     path = "/app/" + name
     if os.stat(path).st_dev != int(sys.argv[1]) or not os.access(path, os.W_OK | os.X_OK):
         raise SystemExit("Demo mount not visible or candidate UID cannot write")
@@ -264,15 +259,15 @@ compose down
 [[ -z "$(docker_local ps -aq --filter "label=com.docker.compose.project=$PROJECT")" ]] || fail 'Demo containers remain after shutdown'
 check_foreign_mounts
 check_host_bounds
-# The application identity deletes only the contents of the three fixed bind
+# The application identity deletes only the contents of the four fixed bind
 # mounts, never their roots or any host-selected path. Symlinks are unlinked.
-log 'Clearing bounded demo data, media and static files'
+log 'Clearing bounded demo data, media, static files and socket directory'
 compose run --rm --no-deps -T --entrypoint python web -c '
 import os, shutil, sys
 if not shutil.rmtree.avoids_symlink_attacks:
     raise SystemExit("Symlink-safe removal unavailable")
 device = int(sys.argv[1])
-for name in ("data", "media", "staticfiles"):
+for name in ("data", "media", "staticfiles", "run"):
     root = "/app/" + name
     if os.stat(root).st_dev != device:
         raise SystemExit("Unexpected demo mount")
@@ -300,8 +295,15 @@ container="$(compose ps -q web)"
 
 # Verify effective kernel limits rather than only Docker configuration.
 compose exec -T web python -c '
+import os
+import stat
 from pathlib import Path
 cg = Path("/sys/fs/cgroup")
+if not os.statvfs("/app").f_flag & os.ST_RDONLY or not stat.S_ISSOCK(os.stat("/app/run/gunicorn.sock").st_mode):
+    raise SystemExit("Read-only rootfs or application socket missing")
+tmp = os.statvfs("/tmp")
+if not 0 < tmp.f_blocks * tmp.f_frsize <= 64 * 1024**2:
+    raise SystemExit("Temporary storage limit missing")
 quota, period = (cg / "cpu.max").read_text().split()
 if quota == "max" or not 0 < int(quota) / int(period) <= 2:
     raise SystemExit("CPU limit missing")
