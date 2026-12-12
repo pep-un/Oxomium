@@ -1,0 +1,35 @@
+{% if not append %}
+<form data-audit-filters class="d-flex flex-wrap gap-2 mb-2" aria-label="Audit history filters">
+    <input type="hidden" name="types_present" value="1">
+    <input type="hidden" name="authors_present" value="1">
+    <div class="dropdown">
+        <button class="btn btn-sm btn-outline-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" data-bs-auto-close="outside">Event type</button>
+        <div class="dropdown-menu p-2">
+            {% for value, label, checked in type_options %}
+            <label class="form-check text-nowrap"><input class="form-check-input" type="checkbox" name="action" value="{{ value }}"{% if checked %} checked{% endif %}> {{ label }}</label>
+            {% endfor %}
+        </div>
+    </div>
+    <div class="dropdown">
+        <button class="btn btn-sm btn-outline-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" data-bs-auto-close="outside">Authors</button>
+        <div class="dropdown-menu p-2 overflow-auto">
+            <input type="search" class="form-control form-control-sm mb-2" placeholder="Search authors" aria-label="Search authors" data-audit-author-search>
+            {% for value, label, checked in author_options %}
+            <label class="form-check text-nowrap" data-audit-author><input class="form-check-input" type="checkbox" name="actor" value="{{ value }}"{% if checked %} checked{% endif %}> {{ label }}</label>
+            {% empty %}<span class="text-body-secondary">No authors</span>{% endfor %}
+        </div>
+    </div>
+</form>
+<ul class="list-group list-group-flush" data-audit-events aria-label="Audit events">
+    {% include "includes/audit_timeline_events.html" %}
+</ul>
+{% if not events %}<p class="text-body-secondary mb-2" data-audit-empty>No matching history.</p>{% endif %}
+<div class="d-flex flex-wrap align-items-center gap-2 border-top pt-2 mt-2" data-audit-footer>
+    <button type="button" class="btn btn-sm btn-outline-secondary" data-audit-more data-cursor="{{ next_cursor }}"{% if not next_cursor %} disabled{% endif %}>Load more</button>
+    <a class="small ms-auto" href="{{ full_url }}" data-audit-full>View full history <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
+</div>
+<p class="text-body-secondary mb-0 mt-1" role="status" data-audit-status></p>
+{% else %}
+<template data-audit-batch>{% include "includes/audit_timeline_events.html" %}</template>
+<span data-audit-next data-cursor="{{ next_cursor }}"></span>
+{% endif %}
