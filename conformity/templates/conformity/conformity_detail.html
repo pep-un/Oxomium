@@ -109,7 +109,7 @@
         <div class="card mb-2 association-card">
     <div class="card-header d-flex align-items-center gap-1 py-1 px-2">
         <button type="button" class="btn btn-sm text-start flex-grow-1 fw-semibold association-toggle px-0" data-bs-toggle="collapse" data-bs-target="#associated-controls" aria-controls="associated-controls" aria-expanded="{% if associated_controls_count %}true{% else %}false{% endif %}">
-            <i class="bi bi-chevron-down me-1" aria-hidden="true"></i>Controls ({{ associated_controls_count }})
+            <i class="bi bi-chevron-down me-1" aria-hidden="true"></i><i class="bi bi-clipboard2-check me-1" aria-hidden="true"></i>Controls ({{ associated_controls_count }})
         </button>
         <div class="btn-group btn-group-sm flex-shrink-0" role="group" aria-label="Controls commands">
             {% if associated_controls_count %}<a class="btn btn-primary" href="{{ associated_controls_url }}" title="View all controls&#10;{{ associated_controls_tooltip }}" data-association-tooltip aria-label="View all controls"><i class="bi bi-list-ul" aria-hidden="true"></i></a>{% else %}<span class="btn-group btn-group-sm" tabindex="0" data-association-tooltip title="View all controls&#10;{{ associated_controls_tooltip }}" aria-label="View all controls: no associated controls"><button type="button" class="btn btn-primary" disabled aria-label="View all controls"><i class="bi bi-list-ul" aria-hidden="true"></i></button></span>{% endif %}
@@ -133,7 +133,7 @@
         <div class="card mb-2 association-card">
     <div class="card-header d-flex align-items-center gap-1 py-1 px-2">
         <button type="button" class="btn btn-sm text-start flex-grow-1 fw-semibold association-toggle px-0" data-bs-toggle="collapse" data-bs-target="#associated-indicators" aria-controls="associated-indicators" aria-expanded="{% if associated_indicators_count %}true{% else %}false{% endif %}">
-            <i class="bi bi-chevron-down me-1" aria-hidden="true"></i>Indicators ({{ associated_indicators_count }})
+            <i class="bi bi-chevron-down me-1" aria-hidden="true"></i><i class="bi bi-speedometer me-1" aria-hidden="true"></i>Indicators ({{ associated_indicators_count }})
         </button>
         <div class="btn-group btn-group-sm flex-shrink-0" role="group" aria-label="Indicators commands">
             {% if associated_indicators_count %}<a class="btn btn-primary" href="{{ associated_indicators_url }}" title="View all indicators&#10;{{ associated_indicators_tooltip }}" data-association-tooltip aria-label="View all indicators"><i class="bi bi-list-ul" aria-hidden="true"></i></a>{% else %}<span class="btn-group btn-group-sm" tabindex="0" data-association-tooltip title="View all indicators&#10;{{ associated_indicators_tooltip }}" aria-label="View all indicators: no associated indicators"><button type="button" class="btn btn-primary" disabled aria-label="View all indicators"><i class="bi bi-list-ul" aria-hidden="true"></i></button></span>{% endif %}
@@ -157,7 +157,7 @@
         <div class="card mb-2 association-card">
     <div class="card-header d-flex align-items-center gap-1 py-1 px-2">
         <button type="button" class="btn btn-sm text-start flex-grow-1 fw-semibold association-toggle px-0" data-bs-toggle="collapse" data-bs-target="#associated-findings" aria-controls="associated-findings" aria-expanded="{% if related_findings_count %}true{% else %}false{% endif %}">
-            <i class="bi bi-chevron-down me-1" aria-hidden="true"></i>Findings ({{ related_findings_count }})
+            <i class="bi bi-chevron-down me-1" aria-hidden="true"></i><i class="bi bi-exclamation-diamond me-1" aria-hidden="true"></i>Findings ({{ related_findings_count }})
         </button>
         <div class="btn-group btn-group-sm flex-shrink-0" role="group" aria-label="Findings commands">
             {% if related_findings_count %}<a class="btn btn-primary" href="{{ related_findings_url }}" title="View all findings&#10;{{ related_findings_tooltip }}" data-association-tooltip aria-label="View all findings"><i class="bi bi-list-ul" aria-hidden="true"></i></a>{% else %}<span class="btn-group btn-group-sm" tabindex="0" data-association-tooltip title="View all findings&#10;{{ related_findings_tooltip }}" aria-label="View all findings: no associated findings"><button type="button" class="btn btn-primary" disabled aria-label="View all findings"><i class="bi bi-list-ul" aria-hidden="true"></i></button></span>{% endif %}
@@ -186,7 +186,7 @@
         <div class="card mb-2 association-card">
     <div class="card-header d-flex align-items-center gap-1 py-1 px-2">
         <button type="button" class="btn btn-sm text-start flex-grow-1 fw-semibold association-toggle px-0" data-bs-toggle="collapse" data-bs-target="#associated-actions" aria-controls="associated-actions" aria-expanded="{% if associated_actions_count %}true{% else %}false{% endif %}">
-            <i class="bi bi-chevron-down me-1" aria-hidden="true"></i>Actions ({{ associated_actions_count }})
+            <i class="bi bi-chevron-down me-1" aria-hidden="true"></i><i class="bi bi-arrow-repeat me-1" aria-hidden="true"></i>Actions ({{ associated_actions_count }})
         </button>
         <div class="btn-group btn-group-sm flex-shrink-0" role="group" aria-label="Actions commands">
             {% if associated_actions_count %}<a class="btn btn-primary" href="{{ associated_actions_url }}" title="View all actions&#10;{{ associated_actions_tooltip }}" data-association-tooltip aria-label="View all actions"><i class="bi bi-list-ul" aria-hidden="true"></i></a>{% else %}<span class="btn-group btn-group-sm" tabindex="0" data-association-tooltip title="View all actions&#10;{{ associated_actions_tooltip }}" aria-label="View all actions: no associated actions"><button type="button" class="btn btn-primary" disabled aria-label="View all actions"><i class="bi bi-list-ul" aria-hidden="true"></i></button></span>{% endif %}
