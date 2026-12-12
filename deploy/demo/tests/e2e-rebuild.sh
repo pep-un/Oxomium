@@ -35,7 +35,10 @@ password='synthetic-ci-demo-password'
 url=https://127.0.0.1
 main_docker() { docker --host unix:///var/run/docker.sock "$@"; }
 as_demo() {
-    sudo -u "$runtime_user" env HOME="/home/$runtime_user" XDG_RUNTIME_DIR="/run/user/$runtime_uid" \
+    sudo -H -u "$runtime_user" env -i HOME="/home/$runtime_user" USER="$runtime_user" LOGNAME="$runtime_user" \
+        PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin \
+        XDG_CONFIG_HOME="/home/$runtime_user/.config" XDG_DATA_HOME="/home/$runtime_user/.local/share" \
+        XDG_RUNTIME_DIR="/run/user/$runtime_uid" \
         DBUS_SESSION_BUS_ADDRESS="unix:path=/run/user/$runtime_uid/bus" "$@"
 }
 rootless_docker() { as_demo docker --host "unix://$socket" "$@"; }
@@ -57,6 +60,11 @@ cleanup() {
     main_docker rm -f "$other_container" >/dev/null 2>&1 || true
     main_docker volume rm "$witness" "$other_witness" >/dev/null 2>&1 || true
     if [[ -n "$runtime_uid" ]]; then
+        if (( rc != 0 )); then
+            sudo journalctl -u "user@$runtime_uid.service" --no-pager -n 60 >&2 || true
+            sudo journalctl -u "oxomium-demo-deploy@*.service" -u oxomium-demo-reset.service --no-pager -n 80 >&2 || true
+            as_demo journalctl --user -u docker.service --no-pager -n 60 >&2 || true
+        fi
         rootless_docker rm -f "$shared_container" >/dev/null 2>&1 || true
         rootless_docker volume rm "$shared_witness" >/dev/null 2>&1 || true
         as_demo systemctl --user stop docker.service || true
@@ -111,6 +119,8 @@ printf '{"data-root":"%s","features":{"containerd-snapshotter":true},"insecure-r
     | as_demo tee "/home/$runtime_user/.config/docker/daemon.json" >/dev/null
 sudo install -o "$runtime_user" -g "$runtime_user" -m 644 "$source_root/deploy/demo/rootless-docker.service.d/override.conf" "/home/$runtime_user/.config/systemd/user/docker.service.d/override.conf"
 as_demo sed -i 's/DISABLE_HOST_LOOPBACK=true/DISABLE_HOST_LOOPBACK=false/' "/home/$runtime_user/.config/systemd/user/docker.service.d/override.conf"
+echo "Installing rootless daemon with isolated user environment"
+as_demo systemctl --user unset-environment XDG_CONFIG_HOME XDG_DATA_HOME DOCKER_CONFIG DOCKER_HOST DOCKER_CONTEXT
 as_demo dockerd-rootless-setuptool.sh install --force
 as_demo systemctl --user is-active docker.service
 if as_demo docker --host unix:///var/run/docker.sock info >/dev/null 2>&1 || as_demo sudo -n true 2>/dev/null; then
