@@ -43,7 +43,11 @@ elif args[0] == "compose":
     if args[:2] == ["config", "--format"]:
         print(Path(os.environ["CONFIG_JSON"]).read_text())
     elif args[0] == "run":
-        sys.exit(int(os.environ.get("FAIL_INIT", "0")))
+        if "--entrypoint" in args and args[args.index("--entrypoint") + 1] == "python":
+            failure = "FAIL_CLEAR" if "shutil.rmtree" in args[-2] else "FAIL_PROBE"
+        else:
+            failure = "FAIL_INIT"
+        sys.exit(int(os.environ.get(failure, "0")))
     elif args[0] == "down":
         pass
     elif args[:2] == ["ps", "-q"]:
@@ -252,6 +256,18 @@ class RebuildSafetyTests(unittest.TestCase):
         self.assertNotEqual(result.returncode, 0)
         self.assert_not_destructive()
         self.assertFalse((self.state / 'rebuild-pending').exists())
+
+    def test_daemon_mount_probe_failure_preserves_instance(self):
+        result = self.invoke('release', IMAGE, SHA, STAMP, FAIL_PROBE='1')
+        self.assertNotEqual(result.returncode, 0)
+        self.assert_not_destructive()
+        self.assertFalse((self.state / 'rebuild-pending').exists())
+
+    def test_failed_storage_clear_never_starts_web(self):
+        result = self.invoke('release', IMAGE, SHA, STAMP, FAIL_CLEAR='1')
+        self.assertNotEqual(result.returncode, 0)
+        self.assertTrue((self.state / 'rebuild-pending').exists())
+        self.assertFalse(any('up' in call for call in self.calls()))
 
     def test_failed_initialization_never_starts_web(self):
         result = self.invoke('release', IMAGE, SHA, STAMP, FAIL_INIT='1')
