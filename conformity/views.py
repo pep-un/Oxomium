@@ -473,6 +473,9 @@ class ConformityDetailView(LoginRequiredMixin, DetailView):
         scope = 'subtree' if subtree else 'node'
         context.update(self.get_hierarchy_context())
         tree_rows, tree_levels = build_conformity_tree(conformity, include_associations=True)
+        # Root-level rows already aggregate every available descendant leaf once.
+        completion_total = sum(row['total'] for row in tree_rows if row['parent_id'] is None)
+        completion_evaluated = sum(row['evaluated'] for row in tree_rows if row['parent_id'] is None)
         content_type = ContentType.objects.get_for_model(Conformity)
         last_status_entry = None
         if conformity.status_last_update:
@@ -499,6 +502,8 @@ class ConformityDetailView(LoginRequiredMixin, DetailView):
             last_status_entry=last_status_entry,
             tree_rows=tree_rows,
             tree_levels=tree_levels,
+            completion_total=completion_total,
+            completion_evaluated=completion_evaluated,
             association_scope=scope,
             is_leaf=is_leaf,
             requirement_count=terminal_requirement_count(conformity.requirement),
