@@ -71,27 +71,8 @@ trap 'exit 130' INT
 trap 'exit 143' TERM
 # Keep the root-owned sticky workspace writable for the trusted CI runner.
 # Provision a second daemon ONLY on this ephemeral runner. Never stop the main daemon.
-# The hosted runner can ship Docker CE without its rootless extras or APT source.
-# Use the official signed repository on the pinned Ubuntu CI runner only.
-sudo apt-get update -qq
-sudo apt-get install -y --no-install-recommends uidmap slirp4netns dbus-user-session
-if ! command -v dockerd-rootless-setuptool.sh >/dev/null; then
-    if ! apt-cache show docker-ce-rootless-extras >/dev/null 2>&1; then
-        . /etc/os-release
-        [[ "$ID" == ubuntu && "$VERSION_CODENAME" == noble ]] || exit 1
-        sudo install -d -m 755 /etc/apt/keyrings
-        sudo curl --fail --silent --show-error --proto '=https' \
-            https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker-ci.asc
-        sudo chmod a+r /etc/apt/keyrings/docker-ci.asc
-        printf 'deb [arch=%s signed-by=/etc/apt/keyrings/docker-ci.asc] https://download.docker.com/linux/ubuntu noble stable\n' \
-            "$(dpkg --print-architecture)" | sudo tee /etc/apt/sources.list.d/docker-ci.list >/dev/null
-        sudo apt-get update -qq
-    fi
-    # Match the installed engine rather than upgrading/replacing the witness daemon.
-    version="$(dpkg-query -W -f='${Version}' docker-ce)"
-    sudo apt-get install -y --no-install-recommends --no-remove --no-upgrade \
-        "docker-ce-rootless-extras=$version"
-fi
+# The preceding CI step installs the host-matched engine and rootless extras.
+[[ "$(main_docker version --format '{{.Server.Version}}')" == 29.10.2 ]]
 command -v dockerd-rootless-setuptool.sh
 command -v rootlesskit
 # Ubuntu runner AppArmor policy can prevent user namespaces. This CI-only
@@ -126,7 +107,7 @@ sudo systemctl start "user@$runtime_uid.service"
 as_demo mkdir -p "/home/$runtime_user/.config/docker" "/home/$runtime_user/.config/systemd/user/docker.service.d"
 # The local registry is on the other daemon; allow host loopback ONLY in
 # this test daemon to reach its synthetic registry through slirp's gateway.
-printf '{"data-root":"%s","features":{"containerd-snapshotter":false},"insecure-registries":["10.0.2.2:5000"]}\n' "$root/docker-data/engine" \
+printf '{"data-root":"%s","features":{"containerd-snapshotter":true},"insecure-registries":["10.0.2.2:5000"]}\n' "$root/docker-data/engine" \
     | as_demo tee "/home/$runtime_user/.config/docker/daemon.json" >/dev/null
 sudo install -o "$runtime_user" -g "$runtime_user" -m 644 "$source_root/deploy/demo/rootless-docker.service.d/override.conf" "/home/$runtime_user/.config/systemd/user/docker.service.d/override.conf"
 as_demo sed -i 's/DISABLE_HOST_LOOPBACK=true/DISABLE_HOST_LOOPBACK=false/' "/home/$runtime_user/.config/systemd/user/docker.service.d/override.conf"
