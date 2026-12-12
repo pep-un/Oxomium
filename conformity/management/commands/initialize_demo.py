@@ -5,6 +5,8 @@ from pathlib import Path
 from django.apps import apps
 from django.conf import settings
 from django.contrib.auth import get_user_model
+from django.contrib.auth.models import Group
+from conformity.demo import DEMO_READY_GROUP
 from django.core.management import call_command
 from django.core.management.base import BaseCommand, CommandError
 from django.db import transaction
@@ -38,7 +40,7 @@ class Command(BaseCommand):
 
         with transaction.atomic():
             users = get_user_model().objects
-            if users.exists() or any(
+            if users.exists() or Group.objects.filter(name=DEMO_READY_GROUP).exists() or any(
                 model._default_manager.exists()
                 for model in apps.get_app_config('conformity').get_models()
             ):
@@ -48,4 +50,5 @@ class Command(BaseCommand):
                          verbosity=options['verbosity'])
             users.create_user(username=username, password=password,
                               is_staff=False, is_superuser=False)
+            Group.objects.create(name=DEMO_READY_GROUP)
         self.stdout.write(self.style.SUCCESS('Demo initialization completed.'))

@@ -1,0 +1,13 @@
+# Install the actual public key in a root-controlled authorized keys file.
+# Set PermitUserEnvironment no in the global configuration.
+# Verify with sshd -t and sshd -T -C user=oxomium-demo,host=localhost,addr=127.0.0.1.
+Match User oxomium-demo
+    AuthorizedKeysFile /etc/ssh/authorized_keys/%u
+    AuthenticationMethods publickey
+    ForceCommand /usr/local/libexec/oxomium-demo-ssh
+    DisableForwarding yes
+    PermitTTY no
+    PermitUserRC no
+    PasswordAuthentication no
+    KbdInteractiveAuthentication no
+Match all

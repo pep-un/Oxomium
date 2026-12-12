@@ -89,7 +89,7 @@ The pull-request Docker job runs only:
 2. copy `.env.example` to the temporary CI `.env`;
 3. validate the root `compose.yaml`;
 4. validate both deployment Compose files under `deploy/docker/`;
-5. validate the demo Compose definition and reconstruction script syntax.
+5. validate the demo Compose definition, shell syntax and isolated demo regression tests (including real disposable test volumes on the ephemeral CI runner; no application image build or deployment).
 
 The purpose is to catch Dockerfile style/errors and invalid Compose configuration cheaply before merge. Runtime integration, image vulnerability scanning and HTTP smoke testing are deliberately deferred to the canonical `main` commit.
 

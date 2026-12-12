@@ -4,6 +4,16 @@ services:
   web:
     image: ${OXOMIUM_IMAGE_REF:?An image digest is required}
     restart: unless-stopped
+    cpus: 2.0
+    mem_limit: 1g
+    pids_limit: 128
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
     ports:
       - "127.0.0.1:8001:8000"
     env_file: [.env]

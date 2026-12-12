@@ -3,11 +3,13 @@ import os
 from unittest.mock import patch
 
 from django.contrib.auth import get_user_model
+from django.contrib.auth.models import Group
 from django.core.management import call_command
 from django.core.management.base import CommandError
 from django.test import TestCase, override_settings
 from django.urls import reverse
 
+from conformity.demo import DEMO_READY_GROUP
 from conformity.models import Framework, Organization, Requirement
 
 
@@ -28,6 +30,8 @@ class DemoInitializationTests(TestCase):
         call_command('initialize_demo', verbosity=0)
         account = get_user_model().objects.get(username='demo')
         self.assertTrue(account.check_password('demo-test-password'))
+        self.assertTrue(Group.objects.filter(name=DEMO_READY_GROUP).exists())
+        call_command('smoke_demo', verbosity=0)
         self.assertFalse(account.is_staff)
         self.assertFalse(account.is_superuser)
         self.assertGreater(Framework.objects.count(), 1)
@@ -72,16 +76,20 @@ class DemoInitializationTests(TestCase):
                 call_command('initialize_demo', verbosity=0)
         self.assertFalse(Organization.objects.exists())
         self.assertFalse(get_user_model().objects.exists())
+        self.assertFalse(Group.objects.filter(name=DEMO_READY_GROUP).exists())
 
     def test_health_and_user_notice(self):
         response = self.client.get(reverse('demo_health'))
         self.assertEqual(response.status_code, 503)
         user = get_user_model().objects.create_user(username='demo', password='demo-test-password')
+        self.assertEqual(self.client.get(reverse('demo_health')).status_code, 503)
+        Group.objects.create(name=DEMO_READY_GROUP)
         response = self.client.get(reverse('demo_health'))
         self.assertEqual(response.status_code, 200)
         self.assertEqual(response.content.decode(), DEMO_IMAGE)
         self.assertEqual(response['Cache-Control'], 'no-store')
         self.assertContains(self.client.get(reverse('login')), 'Do not enter real or sensitive data')
+        self.assertContains(self.client.get(reverse('login')), 'Other visitors can see your changes and uploads.')
         self.client.force_login(user)
         self.assertContains(self.client.get(reverse('conformity:home')),
                             'Do not enter real or sensitive data')
@@ -93,6 +101,19 @@ class DemoInitializationTests(TestCase):
         self.assertEqual(self.client.get(reverse('password_reset')).status_code, 403)
         user.refresh_from_db()
         self.assertTrue(user.check_password('demo-test-password'))
+
+    @patch.dict(os.environ, {'DEMO_PASSWORD': 'incorrect-password'})
+    def test_smoke_test_rejects_bad_credentials(self):
+        get_user_model().objects.create_user(username='demo', password='demo-test-password')
+        Group.objects.create(name=DEMO_READY_GROUP)
+        with self.assertRaisesMessage(CommandError, 'Demo authentication failed'):
+            call_command('smoke_demo', verbosity=0)
+
+    def test_readiness_rejects_privileged_demo_user(self):
+        get_user_model().objects.create_user(username='demo', password='demo-test-password',
+                                            is_staff=True)
+        Group.objects.create(name=DEMO_READY_GROUP)
+        self.assertEqual(self.client.get(reverse('demo_health')).status_code, 503)
 
     @override_settings(OXOMIUM_DEMO_INSTANCE=False)
     def test_normal_installation_is_unaffected(self):

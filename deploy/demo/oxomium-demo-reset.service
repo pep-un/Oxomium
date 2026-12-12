@@ -6,8 +6,13 @@ Wants=network-online.target
 
 [Service]
 Type=oneshot
-User=oxomium-demo
-Group=oxomium-demo
+User=root
+Group=root
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/oxomium-demo
 WorkingDirectory=/opt/oxomium-demo
 ExecStart=/opt/oxomium-demo/rebuild-demo.sh nightly
 TimeoutStartSec=30min

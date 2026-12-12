@@ -1,8 +1,13 @@
 """Demo-only UI context, shared-account protection and readiness endpoint."""
 from django.conf import settings
 from django.contrib.auth import get_user_model
+from django.contrib.auth.models import Group
+from django.db import DatabaseError
 from django.http import Http404, HttpResponse
 from django.views.decorators.http import require_GET
+
+
+DEMO_READY_GROUP = '__oxomium_demo_initialized__'
 
 
 def demo_context(request):
@@ -35,12 +40,18 @@ def demo_health(request):
     """Check database readiness and identify the configured deployed image."""
     if not settings.OXOMIUM_DEMO_INSTANCE:
         raise Http404
-    ready = get_user_model().objects.filter(
-        username=settings.DEMO_USERNAME, is_active=True,
-        is_staff=False, is_superuser=False,
-    ).exists()
+    try:
+        ready = (Group.objects.filter(name=DEMO_READY_GROUP).exists()
+                 and get_user_model().objects.filter(
+                     username=settings.DEMO_USERNAME, is_active=True,
+                     is_staff=False, is_superuser=False,
+                 ).exists())
+    except DatabaseError:
+        ready = False
     if not ready or not settings.DEMO_IMAGE_REF:
-        return HttpResponse('Not ready', status=503, content_type='text/plain')
+        response = HttpResponse('Not ready', status=503, content_type='text/plain')
+        response['Cache-Control'] = 'no-store'
+        return response
     response = HttpResponse(settings.DEMO_IMAGE_REF, content_type='text/plain')
     response['Cache-Control'] = 'no-store'
     return response

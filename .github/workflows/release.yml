@@ -4,12 +4,13 @@ on:
   release:
     types: [published]
 
-permissions:
-  contents: write
+permissions: {}
 
 jobs:
   release:
     name: Release
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     outputs:
       image_ref: ${{ steps.push.outputs.image_ref }}
@@ -22,8 +23,9 @@ jobs:
       - name: Checkout released tag
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
-          ref: ${{ github.event.release.tag_name }}
+          ref: ${{ github.sha }}
           fetch-depth: 0
+          persist-credentials: false
 
       - name: Record released revision
         id: revision
@@ -35,15 +37,9 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          if [[ "$RELEASE_TAG" != v* ]]; then
-            echo "::error::Release tag must follow the existing v<semver> convention: $RELEASE_TAG"
-            exit 1
-          fi
+          bash scripts/validate_release_tag.sh "$RELEASE_TAG"
+          [[ "$(git rev-parse --verify "refs/tags/$RELEASE_TAG^{commit}")" == "$(git rev-parse HEAD)" ]]
           version="${RELEASE_TAG#v}"
-          if [ -z "$version" ]; then
-            echo "::error::Unable to derive a release version from $RELEASE_TAG"
-            exit 1
-          fi
           echo "version=$version" >> "$GITHUB_OUTPUT"
           echo "tarball=oxomium-$version.tar.gz" >> "$GITHUB_OUTPUT"
           echo "tarball_sbom=oxomium-$version.sbom.cdx.json" >> "$GITHUB_OUTPUT"
@@ -51,9 +47,12 @@ jobs:
 
       - name: Build source tarball from released commit
         shell: bash
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+          TARBALL: ${{ steps.version.outputs.tarball }}
         run: |
           set -euo pipefail
-          git archive             --format=tar.gz             --prefix="oxomium-${{ steps.version.outputs.version }}/"             --output="${{ steps.version.outputs.tarball }}"             "${RELEASE_TAG}^{commit}"
+          git archive --format=tar.gz --prefix="oxomium-$VERSION/" --output="$TARBALL" HEAD
 
       - name: Generate tarball SBOM
         uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56 # v0.24.4
@@ -120,9 +119,13 @@ jobs:
 
       - name: Generate SHA-256 checksums
         shell: bash
+        env:
+          TARBALL: ${{ steps.version.outputs.tarball }}
+          TARBALL_SBOM: ${{ steps.version.outputs.tarball_sbom }}
+          DOCKER_SBOM: ${{ steps.version.outputs.docker_sbom }}
         run: |
           set -euo pipefail
-          sha256sum             "${{ steps.version.outputs.tarball }}"             "${{ steps.version.outputs.tarball_sbom }}"             "${{ steps.version.outputs.docker_sbom }}"             > SHA256SUMS
+          sha256sum -- "$TARBALL" "$TARBALL_SBOM" "$DOCKER_SBOM" > SHA256SUMS
 
       - name: Log in to Docker Hub
         uses: docker/login-action@81c6f93d4bc991e510b342a00b419b3bb4efc5c6 # v4.7.0

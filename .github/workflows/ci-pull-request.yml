@@ -201,4 +201,7 @@ jobs:
           docker compose --env-file deploy/demo/.env -f deploy/demo/compose.yaml config --quiet
           rm deploy/demo/.env
           bash -n deploy/demo/rebuild-demo.sh
-          python3 -m unittest discover -s deploy/demo/tests
+          for script in scripts/validate_release_tag.sh deploy/demo/demo-ssh-gate.sh deploy/demo/demo-dispatch.sh; do
+            bash -n "$script"
+          done
+          RUN_REAL_DOCKER_TESTS=1 python3 -m unittest discover -s deploy/demo/tests

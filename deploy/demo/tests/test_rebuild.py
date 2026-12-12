@@ -3,6 +3,7 @@
 No Docker daemon, SSH connection, real demo directory or destructive host
 operation is used. Only the hard-coded installation root is substituted.
 """
+import fcntl
 import json
 import os
 from pathlib import Path
@@ -10,6 +11,7 @@ import shutil
 import subprocess
 import tempfile
 import unittest
+import uuid
 
 
 SCRIPT = Path(__file__).resolve().parents[1] / 'rebuild-demo.sh'
@@ -25,16 +27,26 @@ with open(os.environ["DOCKER_LOG"], "a", encoding="utf-8") as log:
     log.write(json.dumps(args) + "\\n")
 assert args[:2] == ["--host", "unix:///var/run/docker.sock"]
 args = args[2:]
+if os.environ.get("REAL_DOCKER") and (args[0] in ("volume", "ps") or
+        (args[0] == "inspect" and ".Config.Labels" in args[2])):
+    os.execv(os.environ["REAL_DOCKER"], [os.environ["REAL_DOCKER"],
+             "--host", "unix:///var/run/docker.sock", *args])
 if args[0] == "compose":
     args = args[args.index("-f") + 2:]
     if args[:2] == ["config", "--format"]:
         print(Path(os.environ["CONFIG_JSON"]).read_text())
     elif args[0] == "run":
-        if "initialize_demo" in args and "--check-config" in args:
-            sys.exit(int(os.environ.get("FAIL_PREFLIGHT", "0")))
         sys.exit(int(os.environ.get("FAIL_INIT", "0")))
+    elif args[0] == "down":
+        pass
     elif args[:2] == ["ps", "-q"]:
         print("demo-container")
+elif args[0] == "run":
+    assert "--network" in args and "none" in args and "--read-only" in args
+    assert "-v" not in args and "--volume" not in args and "--mount" not in args
+    assert "--env-file" not in args
+    assert "--check-config" in args
+    sys.exit(int(os.environ.get("FAIL_PREFLIGHT", "0")))
 elif args[:2] == ["volume", "ls"]:
     if os.environ.get("FOREIGN_VOLUME"):
         print("oxomium-demo_data")
@@ -47,10 +59,10 @@ CURL = '''#!/usr/bin/env python3
 import os, sys
 from pathlib import Path
 args = sys.argv[1:]
-assert "--proto" in args and "=https" in args
+assert args[0] == "-q" and "--proto" in args and "=https" in args
 assert "--location" not in args and "-k" not in args
-Path(args[args.index("--output") + 1]).write_text(os.environ["EXPECTED_IMAGE"])
-print("200", end="")
+Path(args[args.index("--output") + 1]).write_text(os.environ.get("HEALTH_BODY", os.environ["EXPECTED_IMAGE"]))
+print(os.environ.get("HEALTH_STATUS", "200"), end="")
 '''
 
 
@@ -64,27 +76,38 @@ class RebuildSafetyTests(unittest.TestCase):
         (self.root / 'staticfiles').mkdir()
         (self.root / '.demo-instance').write_text('oxomium-demo\n')
         (self.root / '.env').write_text('test-only\n')
+        (self.root / '.env').chmod(0o600)
         (self.root / 'compose.yaml').write_text('test-only\n')
         (self.root / 'health-url').write_text('https://demo.example.org/demo-health/\n')
         self.log = self.root / 'docker.log'
         self.script = self.root / 'rebuild-demo.sh'
         content = SCRIPT.read_text()
         self.assertIn('readonly ROOT=/opt/oxomium-demo PROJECT=', content)
-        self.script.write_text(content.replace('readonly ROOT=/opt/oxomium-demo PROJECT=',
-                                               f'readonly ROOT={self.root} PROJECT=', 1))
+        content = content.replace('readonly ROOT=/opt/oxomium-demo PROJECT=',
+                                  f'readonly ROOT={self.root} PROJECT=', 1)
+        content = content.replace('readonly TRUSTED_UID=0', f'readonly TRUSTED_UID={os.getuid()}')
+        content = content.replace('export PATH=/usr/sbin:/usr/bin:/sbin:/bin',
+                                  f'export PATH={self.bin}:/usr/sbin:/usr/bin:/sbin:/bin')
+        content = content.replace('flock -w 120', 'flock -w 1')
+        self.script.write_text(content)
         for name, source in [('docker', DOCKER), ('curl', CURL)]:
             path = self.bin / name
             path.write_text(source)
             path.chmod(0o700)
+        (self.bin / 'sleep').write_text('#!/bin/sh\nexit 0\n')
+        (self.bin / 'sleep').chmod(0o700)
         config = {
             'name': 'oxomium-demo',
             'services': {'web': {
                 'image': IMAGE,
+                'cpus': 2.0, 'mem_limit': 1073741824, 'pids_limit': 128,
+                'cap_drop': ['ALL'], 'security_opt': ['no-new-privileges:true'],
                 'environment': {
                     'OXOMIUM_DEMO_INSTANCE': 'true', 'DEBUG': 'False',
                     'DB_NAME': 'data/demo.sqlite3', 'MEDIA_ROOT': '/app/media',
                     'STATIC_ROOT': '/app/staticfiles', 'DEMO_IMAGE_REF': IMAGE,
                     'SESSION_COOKIE_SECURE': 'True', 'SECURE_SSL_REDIRECT': 'True',
+                    'SESSION_COOKIE_HTTPONLY': 'True', 'SECURE_HSTS_SECONDS': '31536000',
                     'SECRET_KEY': 'test-only-key', 'DEMO_PASSWORD': 'test-only-password',
                 },
                 'ports': [{'host_ip': '127.0.0.1', 'published': '8001', 'target': 8000}],
@@ -116,6 +139,39 @@ class RebuildSafetyTests(unittest.TestCase):
 
     def assert_not_destructive(self):
         self.assertFalse(any('down' in call or 'rm' in call[2:4] for call in self.calls()))
+
+    def test_lock_contention_fails_before_docker(self):
+        with (self.root / '.rebuild.lock').open('w') as handle:
+            fcntl.flock(handle, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            result = self.invoke('release', IMAGE, SHA, STAMP)
+        self.assertNotEqual(result.returncode, 0)
+        self.assertEqual(self.calls(), [])
+
+    def test_insecure_configuration_fails_before_rebuild(self):
+        config = json.loads(self.config.read_text())
+        config['services']['web']['privileged'] = True
+        self.config.write_text(json.dumps(config))
+        result = self.invoke('release', IMAGE, SHA, STAMP)
+        self.assertNotEqual(result.returncode, 0)
+        self.assert_not_destructive()
+
+    def test_world_writable_config_is_rejected(self):
+        (self.root / 'compose.yaml').chmod(0o666)
+        result = self.invoke('release', IMAGE, SHA, STAMP)
+        self.assertNotEqual(result.returncode, 0)
+        self.assertEqual(self.calls(), [])
+
+    def test_failed_https_stops_web_and_preserves_pending_marker(self):
+        result = self.invoke('release', IMAGE, SHA, STAMP, HEALTH_STATUS='302')
+        self.assertNotEqual(result.returncode, 0)
+        self.assertTrue((self.root / 'rebuild-pending').exists())
+        self.assertFalse((self.root / 'deployed-release').exists())
+        self.assertTrue(any('stop' in call for call in self.calls()))
+
+    def test_wrong_digest_fails_https(self):
+        result = self.invoke('release', IMAGE, SHA, STAMP, HEALTH_BODY='different-image')
+        self.assertNotEqual(result.returncode, 0)
+        self.assertFalse((self.root / 'deployed-release').exists())
 
     def test_bad_marker_fails_before_docker(self):
         (self.root / '.demo-instance').write_text('other-project\n')
@@ -158,6 +214,109 @@ class RebuildSafetyTests(unittest.TestCase):
         result = self.invoke('release', IMAGE, SHA, '2026-12-11T12:00:00Z')
         self.assertNotEqual(result.returncode, 0)
         self.assertEqual(self.calls(), [])
+
+
+    @unittest.skipUnless(os.environ.get('RUN_REAL_DOCKER_TESTS') == '1',
+                         'Requires a disposable Docker CI runner')
+    def test_real_compose_configuration_matches_guard(self):
+        docker = shutil.which('docker')
+        self.assertIsNotNone(docker)
+        shutil.copyfile(SCRIPT.parent / 'compose.yaml', self.root / 'compose.yaml')
+        env_text = (SCRIPT.parent / 'env.example').read_text()
+        env_text = env_text.replace('replace-with-a-unique-secret', 'synthetic-key')
+        env_text = env_text.replace('replace-with-a-demo-password', 'synthetic-password')
+        (self.root / '.env').write_text(env_text)
+        result = subprocess.run([docker, 'compose', '--project-name', 'oxomium-demo',
+                                 '--project-directory', str(self.root),
+                                 '--env-file', str(self.root / '.env'),
+                                 '-f', str(self.root / 'compose.yaml'), 'config', '--format', 'json'],
+                                env=dict(os.environ, OXOMIUM_IMAGE_REF=IMAGE),
+                                capture_output=True, text=True, timeout=30, check=True)
+        self.config.write_text(result.stdout)
+        result = self.invoke('release', IMAGE, SHA, STAMP)
+        self.assertEqual(result.returncode, 0, result.stderr)
+
+    @unittest.skipUnless(os.environ.get('RUN_REAL_DOCKER_TESTS') == '1',
+                         'Requires a disposable Docker CI runner')
+    def test_real_volume_isolation(self):
+        """Actual volume operations, with application execution mocked.
+
+        The project name is randomized and never uses the production demo name.
+        A foreign witness volume and container are kept separate.
+        """
+        docker = shutil.which('docker')
+        self.assertIsNotNone(docker)
+        project = 'oxomium-ci-' + uuid.uuid4().hex
+        self.script.write_text(self.script.read_text().replace('oxomium-demo', project))
+        (self.root / '.demo-instance').write_text(project + '\n')
+        self.config.write_text(self.config.read_text().replace('oxomium-demo', project))
+        self.env['REAL_DOCKER'] = docker
+        names = [project + '_data', project + '_media', project + '_witness']
+
+        def run(*args, check=True):
+            return subprocess.run([docker, '--host', 'unix:///var/run/docker.sock', *args],
+                                  check=check, capture_output=True, text=True, timeout=90)
+
+        def cleanup(name):
+            run('volume', 'rm', name, check=False)
+
+        for name in names:
+            self.addCleanup(cleanup, name)
+        for role, name in zip(('data', 'media', 'witness'), names):
+            owner = project if role != 'witness' else project + '-foreign'
+            run('volume', 'create', '--label', 'com.docker.compose.project=' + owner,
+                '--label', 'com.docker.compose.volume=' + role,
+                '--label', 'oxomium.demo.disposable=true', name)
+        # Run only a small, isolated test container to write synthetic markers.
+        for name in names:
+            run('run', '--rm', '--network', 'none', '--read-only',
+                '-v', name + ':/marker', 'alpine:3.23',
+                'sh', '-ec', 'printf synthetic > /marker/witness.txt')
+        foreign = run('create', '--label', 'com.docker.compose.project=' + project + '-foreign',
+                      '-v', names[0] + ':/marker', 'alpine:3.23', 'true').stdout.strip()
+        self.addCleanup(lambda: run('rm', '-f', foreign, check=False))
+        blocked = self.invoke('release', IMAGE, SHA, STAMP)
+        self.assertNotEqual(blocked.returncode, 0)
+        self.assert_not_destructive()
+        self.assertEqual(run('volume', 'inspect', names[0]).returncode, 0)
+        run('rm', foreign)
+        result = self.invoke('release', IMAGE, SHA, STAMP)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        for name in names[:2]:
+            self.assertNotEqual(run('volume', 'inspect', name, check=False).returncode, 0)
+            # Recreate an empty volume with the same name to verify old data is gone.
+            run('volume', 'create', name)
+            run('run', '--rm', '--network', 'none', '--read-only',
+                '-v', name + ':/marker', 'alpine:3.23',
+                'test', '!', '-e', '/marker/witness.txt')
+        result = run('run', '--rm', '--network', 'none', '--read-only',
+                     '-v', names[2] + ':/marker:ro', 'alpine:3.23',
+                     'cat', '/marker/witness.txt')
+        self.assertEqual(result.stdout, 'synthetic')
+
+
+class ReleaseInputTests(unittest.TestCase):
+    def test_release_tag_validation(self):
+        script = SCRIPT.parents[2] / 'scripts' / 'validate_release_tag.sh'
+        for tag in ('v3.8', 'v3.9.0', 'v3.9.0-beta.1', 'v0.0.0-rc.2'):
+            with self.subTest(tag=tag):
+                self.assertEqual(subprocess.run(['bash', str(script), tag],
+                                 capture_output=True, check=False).returncode, 0)
+        for tag in ('latest', 'v03.9.0', 'v3.9.0-01', 'v3.9.0+build',
+                    'v3.9.0-beta..1', 'v3.9.0 beta', 'v3.9.0;echo'):
+            with self.subTest(tag=tag):
+                self.assertNotEqual(subprocess.run(['bash', str(script), tag],
+                                    capture_output=True, check=False).returncode, 0)
+
+    def test_dispatcher_rejects_non_release_requests(self):
+        script = SCRIPT.parent / 'demo-dispatch.sh'
+        for request in ('', 'nightly', 'recover ' + IMAGE, 'release invalid',
+                        f'release {IMAGE} {SHA} {STAMP} extra'):
+            with self.subTest(request=request):
+                result = subprocess.run(['bash', str(script)], input=request + '\n',
+                                        text=True, capture_output=True, check=False)
+                self.assertNotEqual(result.returncode, 0)
+
 
 
 if __name__ == '__main__':
