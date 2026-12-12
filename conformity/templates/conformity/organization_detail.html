@@ -17,8 +17,12 @@
 
     <h2 class="h4">Applicable policy : </h2>
     <div class="d-flex flex-wrap gap-2 mb-3">
-        {% for item in organization.get_frameworks %}
-            <a href="{% url 'conformity:conformity_detail_index' organization.id item.id %}" class="btn btn-sm btn-outline-secondary">{{ item }}</a>
+        {% for item in organization.get_framework_conformity_links %}
+            {% if item.root %}
+                <a href="{% url 'conformity:conformity_detail' item.root.pk %}" class="btn btn-sm btn-outline-secondary">{{ item.framework }}</a>
+            {% else %}
+                <span class="btn btn-sm btn-outline-secondary disabled" aria-disabled="true" title="Conformity root unavailable">{{ item.framework }}</span>
+            {% endif %}
         {% endfor %}
     </div>
 
