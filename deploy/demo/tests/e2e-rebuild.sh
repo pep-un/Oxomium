@@ -106,9 +106,18 @@ printf '%s\n' "$project" | sudo tee "$root/storage/.demo-storage" >/dev/null
 sudo chmod 644 "$root/storage/.demo-storage"
 sudo install -d -o "$runtime_user" -g "$runtime_user" -m 700 "$root/state" "$root/docker-data" "$root/docker-data/engine"
 sudo install -d -o "$runtime_user" -g "$runtime_user" -m 755 "$root/storage/"{data,media,staticfiles,run}
+# Hosted images may publish the runner's desktop/session variables through
+# PAM and environment.d. Remove only session-specific assignments on this
+# disposable VM, before starting the new user's manager. Never print values.
+for environment_file in /etc/environment /etc/environment.d/*.conf; do
+    if [[ -f "$environment_file" ]]; then
+        sudo sed -i -E '/^[[:space:]]*(export[[:space:]]+)?(HOME|XDG_RUNTIME_DIR|XDG_CONFIG_HOME|XDG_DATA_HOME|DBUS_SESSION_BUS_ADDRESS|DOCKER_CONFIG|DOCKER_HOST|DOCKER_CONTEXT)=/d' "$environment_file"
+    fi
+done
+sudo systemctl unset-environment HOME XDG_RUNTIME_DIR XDG_CONFIG_HOME XDG_DATA_HOME DBUS_SESSION_BUS_ADDRESS DOCKER_CONFIG DOCKER_HOST DOCKER_CONTEXT
 sudo install -d -m 755 "/etc/systemd/system/user-$runtime_uid.slice.d" "/etc/systemd/system/user@$runtime_uid.service.d"
 sudo install -m 644 "$source_root/deploy/demo/user-slice.conf.example" "/etc/systemd/system/user-$runtime_uid.slice.d/oxomium.conf"
-printf '[Service]\nDelegate=cpu cpuset io memory pids\nEnvironment=HOME=/home/%s\nEnvironment=XDG_RUNTIME_DIR=/run/user/%s\nEnvironment=XDG_CONFIG_HOME=/home/%s/.config\nEnvironment=XDG_DATA_HOME=/home/%s/.local/share\nEnvironment=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/%s/bus\n' "$runtime_user" "$runtime_uid" "$runtime_user" "$runtime_user" "$runtime_uid" | sudo tee "/etc/systemd/system/user@$runtime_uid.service.d/oxomium-ci.conf" >/dev/null
+printf '[Service]\nDelegate=cpu cpuset io memory pids\nEnvironment=HOME=/home/%s\nEnvironment=XDG_RUNTIME_DIR=/run/user/%s\nEnvironment=XDG_CONFIG_HOME=/home/%s/.config\nEnvironment=XDG_DATA_HOME=/home/%s/.local/share\nUnsetEnvironment=DBUS_SESSION_BUS_ADDRESS\n' "$runtime_user" "$runtime_uid" "$runtime_user" "$runtime_user" | sudo tee "/etc/systemd/system/user@$runtime_uid.service.d/oxomium-ci.conf" >/dev/null
 # The runner's GnuPG SSH agent is unrelated to Docker; its socket's
 # ExecStartPost invokes systemctl during user-manager startup and can deadlock
 # when the hosted runner exports another user's session bus.
