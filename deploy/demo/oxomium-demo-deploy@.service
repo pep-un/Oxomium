@@ -1,0 +1,22 @@
+[Unit]
+Description=Handle one restricted Oxomium demo deployment request
+
+[Service]
+Type=exec
+User=docker-rootless
+Group=docker-rootless
+Environment=HOME=/home/docker-rootless
+Environment=XDG_RUNTIME_DIR=/run/user/1002
+WorkingDirectory=/opt/docker/rootless/oxomium-demo
+ExecStart=/usr/bin/python3 -I /usr/local/libexec/oxomium-demo/trigger_socket.py server
+StandardInput=socket
+StandardOutput=journal
+StandardError=journal
+RuntimeMaxSec=30min
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=/var/opt/oxomium-demo/state
+CollectMode=inactive-or-failed
