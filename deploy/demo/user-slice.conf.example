@@ -1,0 +1,5 @@
+# Install for the numeric dedicated UID only, under user-UID.slice.d.
+[Slice]
+CPUQuota=300%
+MemoryMax=3G
+TasksMax=512

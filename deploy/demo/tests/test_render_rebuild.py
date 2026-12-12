@@ -31,7 +31,7 @@ class RenderRebuildTests(unittest.TestCase):
             'readonly ROOT=/opt/oxomium-demo PROJECT=oxomium-demo':
                 f'readonly ROOT={self.root} PROJECT={PROJECT}',
             r"readonly IMAGE_PATTERN='^docker\.io/pepun/oxomium@sha256:[0-9a-f]{64}$'":
-                r"readonly IMAGE_PATTERN='^127\.0\.0\.1:5000/oxomium@sha256:[0-9a-f]{64}$'",
+                r"readonly IMAGE_PATTERN='^10\.0\.2\.2:5000/oxomium@sha256:[0-9a-f]{64}$'",
             'require(c.get("name") == "oxomium-demo")':
                 f'require(c.get("name") == "{PROJECT}")',
             '    require(v.get("name") == "oxomium-demo_" + name and not v.get("external")':

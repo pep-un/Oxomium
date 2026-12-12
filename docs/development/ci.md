@@ -91,9 +91,9 @@ The pull-request Docker job runs:
 3. validate the root `compose.yaml`;
 4. validate both deployment Compose files under `deploy/docker/`;
 5. validate the demo Compose definition, shell syntax and isolated demo regression tests (including real disposable volumes);
-6. build one candidate image and exercise complete initial deployment, nightly reconstruction and a second release identity using a loopback-only registry and HTTPS proxy on the disposable GitHub-hosted runner.
+6. build one candidate image and exercise complete initial deployment, nightly reconstruction and a second release identity using a local registry and HTTPS proxy on the disposable GitHub-hosted runner with an independent rootless daemon, bounded filesystem and main-daemon witnesses.
 
-This targeted runtime check is an exception to the former lint-only PR policy, approved for #158. The canonical `main` build and image vulnerability scan remain mandatory. No remote host or Docker Hub publication is involved.
+This targeted runtime check is an exception to the former lint-only PR policy, approved for #158. The canonical `main` build and image vulnerability scan remain mandatory. No remote host or Docker Hub publication is involved. The ADR-09 integration job provisions a second rootless daemon only on the ephemeral runner, verifies real cgroup limits and same-name main-daemon volumes/container preservation. CI-only local registry connectivity and runner user-namespace prerequisites must not be copied to the production host.
 
 Application-only changes and dependency-only changes do not run Docker checks in the pull request unless the change detector explicitly identifies a demo runtime dependency. The existing required check names are preserved.
 

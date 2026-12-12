@@ -40,3 +40,7 @@ volumes:
   media:
     labels:
       oxomium.demo.disposable: "true"
+
+networks:
+  default:
+    internal: true

@@ -6,8 +6,10 @@ operation is used. Only the hard-coded installation root is substituted.
 import fcntl
 import json
 import os
+import pwd
 from pathlib import Path
 import shutil
+import socket
 import subprocess
 import tempfile
 import unittest
@@ -25,13 +27,20 @@ from pathlib import Path
 args = sys.argv[1:]
 with open(os.environ["DOCKER_LOG"], "a", encoding="utf-8") as log:
     log.write(json.dumps(args) + "\\n")
-assert args[:2] == ["--host", "unix:///var/run/docker.sock"]
+assert args[:2] == ["--host", "unix://" + os.environ["TEST_SOCKET"]]
 args = args[2:]
 if os.environ.get("REAL_DOCKER") and (args[0] in ("volume", "ps") or
         (args[0] == "inspect" and ".Config.Labels" in args[2])):
     os.execv(os.environ["REAL_DOCKER"], [os.environ["REAL_DOCKER"],
              "--host", "unix:///var/run/docker.sock", *args])
-if args[0] == "compose":
+if args[0] == "info":
+    if os.environ.get("DAEMON_UNAVAILABLE"):
+        sys.exit(1)
+    print(json.dumps({"SecurityOptions": ["name=seccomp"] if os.environ.get("ROOTFUL_DAEMON") else ["name=rootless"],
+                      "DockerRootDir": os.environ.get("WRONG_DATA_ROOT", os.environ["DATA_ROOT"]),
+                      "CgroupDriver": "systemd", "CgroupVersion": "2", "MemoryLimit": True,
+                      "CpuCfsQuota": True, "PidsLimit": not bool(os.environ.get("MISSING_CGROUP"))}))
+elif args[0] == "compose":
     args = args[args.index("-f") + 2:]
     if args[:2] == ["config", "--format"]:
         print(Path(os.environ["CONFIG_JSON"]).read_text())
@@ -76,7 +85,16 @@ class RebuildSafetyTests(unittest.TestCase):
         (self.root / 'staticfiles').mkdir()
         (self.root / '.demo-instance').write_text('oxomium-demo\n')
         (self.root / '.env').write_text('test-only\n')
-        (self.root / '.env').chmod(0o600)
+        (self.root / '.env').chmod(0o640)
+        self.state = self.root / 'state'
+        self.data_root = self.root / 'docker-data' / 'engine'
+        self.state.mkdir(mode=0o700)
+        self.data_root.parent.mkdir(mode=0o700)
+        self.data_root.mkdir(mode=0o700)
+        self.socket_path = self.root / 'docker.sock'
+        sock = socket.socket(socket.AF_UNIX)
+        sock.bind(str(self.socket_path))
+        self.addCleanup(sock.close)
         (self.root / 'compose.yaml').write_text('test-only\n')
         (self.root / 'health-url').write_text('https://demo.example.org/demo-health/\n')
         self.log = self.root / 'docker.log'
@@ -85,10 +103,17 @@ class RebuildSafetyTests(unittest.TestCase):
         self.assertIn('readonly ROOT=/opt/oxomium-demo PROJECT=', content)
         content = content.replace('readonly ROOT=/opt/oxomium-demo PROJECT=',
                                   f'readonly ROOT={self.root} PROJECT=', 1)
-        content = content.replace('readonly TRUSTED_UID=0', f'readonly TRUSTED_UID={os.getuid()}')
+        content = content.replace('readonly TRUSTED_UID=0 RUNTIME_USER=oxomium-demo',
+                                  f'readonly TRUSTED_UID={os.getuid()} RUNTIME_USER={pwd.getpwuid(os.getuid()).pw_name}')
+        # All identity substitutions are confined to the fake-daemon harness.
+        content = content.replace('"$EUID" != 0', '"$EUID" == "$EUID"', 1)
+        content = content.replace('readonly SOCKET="/run/user/$EUID/docker.sock"',
+                                  f'readonly SOCKET="{self.socket_path}"')
         content = content.replace('export PATH=/usr/sbin:/usr/bin:/sbin:/bin',
                                   f'export PATH={self.bin}:/usr/sbin:/usr/bin:/sbin:/bin')
         content = content.replace('flock -w 120', 'flock -w 1')
+        # Host boundary checks are exercised on the real dual-daemon runner.
+        content = content.replace("check_host_bounds || fail 'Host resource boundary verification failed'", 'true', 1)
         self.script.write_text(content)
         for name, source in [('docker', DOCKER), ('curl', CURL)]:
             path = self.bin / name
@@ -102,6 +127,7 @@ class RebuildSafetyTests(unittest.TestCase):
                 'image': IMAGE,
                 'cpus': 2.0, 'mem_limit': 1073741824, 'pids_limit': 128,
                 'cap_drop': ['ALL'], 'security_opt': ['no-new-privileges:true'],
+                'networks': {'default': None},
                 'environment': {
                     'OXOMIUM_DEMO_INSTANCE': 'true', 'DEBUG': 'False',
                     'DB_NAME': 'data/demo.sqlite3', 'MEDIA_ROOT': '/app/media',
@@ -117,6 +143,7 @@ class RebuildSafetyTests(unittest.TestCase):
                     {'type': 'bind', 'source': str(self.root / 'staticfiles'), 'target': '/app/staticfiles'},
                 ],
             }},
+            'networks': {'default': {'internal': True}},
             'volumes': {name: {
                 'name': 'oxomium-demo_' + name,
                 'labels': {'oxomium.demo.disposable': 'true'},
@@ -125,7 +152,8 @@ class RebuildSafetyTests(unittest.TestCase):
         self.config = self.root / 'config.json'
         self.config.write_text(json.dumps(config))
         self.env = dict(os.environ, PATH=str(self.bin) + os.pathsep + os.environ['PATH'],
-                        DOCKER_LOG=str(self.log), CONFIG_JSON=str(self.config), EXPECTED_IMAGE=IMAGE)
+                        DOCKER_LOG=str(self.log), CONFIG_JSON=str(self.config), EXPECTED_IMAGE=IMAGE,
+                        TEST_SOCKET=str(self.socket_path), DATA_ROOT=str(self.data_root))
 
     def invoke(self, *args, **extra_env):
         if not shutil.which('flock'):
@@ -141,7 +169,8 @@ class RebuildSafetyTests(unittest.TestCase):
         self.assertFalse(any('down' in call or 'rm' in call[2:4] for call in self.calls()))
 
     def test_lock_contention_fails_before_docker(self):
-        with (self.root / '.rebuild.lock').open('w') as handle:
+        with (self.state / '.rebuild.lock').open('w') as handle:
+            (self.state / '.rebuild.lock').chmod(0o600)
             fcntl.flock(handle, fcntl.LOCK_EX | fcntl.LOCK_NB)
             result = self.invoke('release', IMAGE, SHA, STAMP)
         self.assertNotEqual(result.returncode, 0)
@@ -164,14 +193,37 @@ class RebuildSafetyTests(unittest.TestCase):
     def test_failed_https_stops_web_and_preserves_pending_marker(self):
         result = self.invoke('release', IMAGE, SHA, STAMP, HEALTH_STATUS='302')
         self.assertNotEqual(result.returncode, 0)
-        self.assertTrue((self.root / 'rebuild-pending').exists())
-        self.assertFalse((self.root / 'deployed-release').exists())
+        self.assertTrue((self.state / 'rebuild-pending').exists())
+        self.assertFalse((self.state / 'deployed-release').exists())
         self.assertTrue(any('stop' in call for call in self.calls()))
 
     def test_wrong_digest_fails_https(self):
         result = self.invoke('release', IMAGE, SHA, STAMP, HEALTH_BODY='different-image')
         self.assertNotEqual(result.returncode, 0)
-        self.assertFalse((self.root / 'deployed-release').exists())
+        self.assertFalse((self.state / 'deployed-release').exists())
+
+    def test_daemon_guard_rejects_rootful_wrong_storage_and_missing_limits(self):
+        for env in ({'ROOTFUL_DAEMON': '1'}, {'WRONG_DATA_ROOT': '/var/lib/docker'},
+                    {'MISSING_CGROUP': '1'}, {'DAEMON_UNAVAILABLE': '1'}):
+            with self.subTest(env=env):
+                result = self.invoke('release', IMAGE, SHA, STAMP, **env)
+                self.assertNotEqual(result.returncode, 0)
+                self.assert_not_destructive()
+                self.assertFalse((self.state / 'rebuild-pending').exists())
+
+    def test_missing_or_symlink_socket_fails_closed(self):
+        self.socket_path.unlink()
+        self.assertNotEqual(self.invoke('release', IMAGE, SHA, STAMP).returncode, 0)
+        self.socket_path.symlink_to('/var/run/docker.sock')
+        self.assertNotEqual(self.invoke('release', IMAGE, SHA, STAMP).returncode, 0)
+        self.assertEqual(self.calls(), [])
+
+    def test_external_network_is_rejected(self):
+        config = json.loads(self.config.read_text())
+        config['networks']['default']['internal'] = False
+        self.config.write_text(json.dumps(config))
+        self.assertNotEqual(self.invoke('release', IMAGE, SHA, STAMP).returncode, 0)
+        self.assert_not_destructive()
 
     def test_bad_marker_fails_before_docker(self):
         (self.root / '.demo-instance').write_text('other-project\n')
@@ -188,29 +240,30 @@ class RebuildSafetyTests(unittest.TestCase):
         result = self.invoke('release', IMAGE, SHA, STAMP, FAIL_PREFLIGHT='1')
         self.assertNotEqual(result.returncode, 0)
         self.assert_not_destructive()
-        self.assertFalse((self.root / 'rebuild-pending').exists())
+        self.assertFalse((self.state / 'rebuild-pending').exists())
 
     def test_failed_initialization_never_starts_web(self):
         result = self.invoke('release', IMAGE, SHA, STAMP, FAIL_INIT='1')
         self.assertNotEqual(result.returncode, 0)
-        self.assertTrue((self.root / 'rebuild-pending').exists())
+        self.assertTrue((self.state / 'rebuild-pending').exists())
         self.assertFalse(any('up' in call for call in self.calls()))
-        self.assertFalse((self.root / 'deployed-release').exists())
+        self.assertFalse((self.state / 'deployed-release').exists())
         self.assertNotEqual(self.invoke('nightly').returncode, 0)
 
     def test_success_and_nightly_use_same_digest(self):
         result = self.invoke('release', IMAGE, SHA, STAMP)
         self.assertEqual(result.returncode, 0, result.stderr)
-        self.assertEqual((self.root / 'deployed-release').read_text().strip(),
+        self.assertEqual((self.state / 'deployed-release').read_text().strip(),
                          f'{IMAGE} {SHA} {STAMP}')
-        self.assertFalse((self.root / 'rebuild-pending').exists())
+        self.assertFalse((self.state / 'rebuild-pending').exists())
         result = self.invoke('nightly')
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertEqual([call[-1] for call in self.calls() if 'pull' in call],
                          [IMAGE, IMAGE])
 
     def test_superseded_release_is_rejected(self):
-        (self.root / 'deployed-release').write_text(f'{IMAGE} {SHA} {STAMP}\n')
+        (self.state / 'deployed-release').write_text(f'{IMAGE} {SHA} {STAMP}\n')
+        (self.state / 'deployed-release').chmod(0o600)
         result = self.invoke('release', IMAGE, SHA, '2026-12-11T12:00:00Z')
         self.assertNotEqual(result.returncode, 0)
         self.assertEqual(self.calls(), [])
@@ -308,14 +361,31 @@ class ReleaseInputTests(unittest.TestCase):
                 self.assertNotEqual(subprocess.run(['bash', str(script), tag],
                                     capture_output=True, check=False).returncode, 0)
 
-    def test_dispatcher_rejects_non_release_requests(self):
-        script = SCRIPT.parent / 'demo-dispatch.sh'
-        for request in ('', 'nightly', 'recover ' + IMAGE, 'release invalid',
-                        f'release {IMAGE} {SHA} {STAMP} extra'):
-            with self.subTest(request=request):
-                result = subprocess.run(['bash', str(script)], input=request + '\n',
-                                        text=True, capture_output=True, check=False)
-                self.assertNotEqual(result.returncode, 0)
+    def test_trigger_grammar_and_exit_status(self):
+        source = (SCRIPT.parent / 'demo-ssh-gate.sh').read_text()
+        with tempfile.TemporaryDirectory() as directory:
+            stub = Path(directory) / 'rebuild.sh'
+            stub.write_text('#!/bin/sh\nprintf "%s\\n" "$@"\nexit 23\n')
+            stub.chmod(0o700)
+            gate = Path(directory) / 'gate.sh'
+            source = source.replace('== oxomium-demo', '== "$(id -un)"', 1)
+            source = source.replace('"$EUID" != 0', '"$EUID" == "$EUID"', 1)
+            source = source.replace('/opt/oxomium-demo/rebuild-demo.sh', str(stub))
+            gate.write_text(source)
+            for request in ('', 'nightly', 'release ' + IMAGE, 'trigger invalid',
+                            f'trigger {IMAGE} {SHA} {STAMP} extra', 'sftp',
+                            f'trigger {IMAGE} {SHA} {STAMP}\\nother'):
+                with self.subTest(request=request):
+                    result = subprocess.run(['bash', str(gate)],
+                                            env=dict(os.environ, SSH_ORIGINAL_COMMAND=request),
+                                            capture_output=True, text=True, check=False)
+                    self.assertNotEqual(result.returncode, 0)
+                    self.assertEqual(result.stdout, '')
+            result = subprocess.run(['bash', str(gate)],
+                                    env=dict(os.environ, SSH_ORIGINAL_COMMAND=f'trigger {IMAGE} {SHA} {STAMP}'),
+                                    capture_output=True, text=True, check=False)
+            self.assertEqual(result.returncode, 23)
+            self.assertEqual(result.stdout.splitlines(), ['release', IMAGE, SHA, STAMP])
 
 
 

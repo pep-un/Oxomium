@@ -20,7 +20,7 @@ def render_rebuild(source, root, project):
         'readonly ROOT=/opt/oxomium-demo PROJECT=oxomium-demo':
             f'readonly ROOT={shlex.quote(str(root))} PROJECT={project}',
         r"readonly IMAGE_PATTERN='^docker\.io/pepun/oxomium@sha256:[0-9a-f]{64}$'":
-            r"readonly IMAGE_PATTERN='^127\.0\.0\.1:5000/oxomium@sha256:[0-9a-f]{64}$'",
+            r"readonly IMAGE_PATTERN='^10\.0\.2\.2:5000/oxomium@sha256:[0-9a-f]{64}$'",
         'require(c.get("name") == "oxomium-demo")':
             f'require(c.get("name") == "{project}")',
         '    require(v.get("name") == "oxomium-demo_" + name and not v.get("external")':

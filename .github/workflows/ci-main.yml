@@ -133,7 +133,7 @@ jobs:
   docker_validation:
     name: Docker Validation
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -153,7 +153,7 @@ jobs:
           docker compose --env-file deploy/demo/.env -f deploy/demo/compose.yaml config --quiet
           rm deploy/demo/.env
           bash -n deploy/demo/rebuild-demo.sh
-          for script in scripts/validate_release_tag.sh deploy/demo/demo-ssh-gate.sh deploy/demo/demo-dispatch.sh; do
+          for script in scripts/validate_release_tag.sh deploy/demo/demo-ssh-gate.sh; do
             bash -n "$script"
           done
           RUN_REAL_DOCKER_TESTS=1 python3 -m unittest discover -s deploy/demo/tests
@@ -191,7 +191,7 @@ jobs:
             }' trivy-report.json
             exit 1
           fi
-      - name: Verify complete demo reconstruction with the already built image
+      - name: Verify complete rootless demo reconstruction with the already built image
         run: bash deploy/demo/tests/e2e-rebuild.sh oxomium:ci
       - name: Start Compose services and smoke test
         run: |

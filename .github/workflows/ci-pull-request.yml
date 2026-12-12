@@ -185,7 +185,7 @@ jobs:
     needs: changes
     if: ${{ needs.changes.outputs.docker == 'true' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -205,11 +205,11 @@ jobs:
           docker compose --env-file deploy/demo/.env -f deploy/demo/compose.yaml config --quiet
           rm deploy/demo/.env
           bash -n deploy/demo/rebuild-demo.sh
-          for script in scripts/validate_release_tag.sh deploy/demo/demo-ssh-gate.sh deploy/demo/demo-dispatch.sh; do
+          for script in scripts/validate_release_tag.sh deploy/demo/demo-ssh-gate.sh; do
             bash -n "$script"
           done
           RUN_REAL_DOCKER_TESTS=1 python3 -m unittest discover -s deploy/demo/tests
       - name: Build candidate image for demo reconstruction
         run: docker build --tag oxomium:ci-demo .
-      - name: Rebuild demo twice with real candidate containers and HTTPS
+      - name: Rebuild demo twice with real rootless containers and HTTPS
         run: bash deploy/demo/tests/e2e-rebuild.sh oxomium:ci-demo

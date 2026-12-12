@@ -14,26 +14,47 @@ project="oxomium-e2e-$(basename "$workspace" | cut -d. -f2 | tr '[:upper:]' '[:l
 root="$workspace/install"
 registry="$project-registry"
 proxy="$project-proxy"
-witness="$project-witness"
+witness="${project}_data"
+other_witness="${project}_media"
+other_container="$project-web-1"
 registry_repo=127.0.0.1:5000/oxomium
+rootless_repo=10.0.2.2:5000/oxomium
+runtime_user=oxomium-demo
+runtime_uid=''
+socket=''
+mounted=false
+sshd_pid=''
 image=''
 second_container=''
 password='synthetic-ci-demo-password'
 url=https://127.0.0.1
+main_docker() { docker --host unix:///var/run/docker.sock "$@"; }
+as_demo() {
+    sudo -u "$runtime_user" env HOME="/home/$runtime_user" XDG_RUNTIME_DIR="/run/user/$runtime_uid" \
+        DBUS_SESSION_BUS_ADDRESS="unix:path=/run/user/$runtime_uid/bus" "$@"
+}
+rootless_docker() { as_demo docker --host "unix://$socket" "$@"; }
 cleanup() {
     local rc=$?
     trap - EXIT
+    if [[ -n "$sshd_pid" ]]; then sudo kill "$sshd_pid" 2>/dev/null || true; fi
     if [[ -n "$image" && -f "$root/compose.yaml" ]]; then
         if (( rc != 0 )); then
-            sudo env OXOMIUM_IMAGE_REF="$image" docker compose --project-name "$project" \
+            as_demo env OXOMIUM_IMAGE_REF="$image" docker --host "unix://$socket" compose --project-name "$project" \
                 --project-directory "$root" --env-file "$root/.env" -f "$root/compose.yaml" logs --tail 80 >&2 || true
         fi
-        sudo env OXOMIUM_IMAGE_REF="$image" docker compose --project-name "$project" \
+        as_demo env OXOMIUM_IMAGE_REF="$image" docker --host "unix://$socket" compose --project-name "$project" \
             --project-directory "$root" --env-file "$root/.env" -f "$root/compose.yaml" down --volumes || true
     fi
-    if [[ -n "$second_container" ]]; then docker rm -f "$second_container" >/dev/null 2>&1 || true; fi
-    docker rm -f "$proxy" "$registry" >/dev/null 2>&1 || true
-    docker volume rm "$witness" >/dev/null 2>&1 || true
+    if [[ -n "$second_container" ]]; then main_docker rm -f "$second_container" >/dev/null 2>&1 || true; fi
+    main_docker rm -f "$proxy" "$registry" >/dev/null 2>&1 || true
+    main_docker rm -f "$other_container" >/dev/null 2>&1 || true
+    main_docker volume rm "$witness" "$other_witness" >/dev/null 2>&1 || true
+    if [[ -n "$runtime_uid" ]]; then
+        as_demo systemctl --user stop docker.service || true
+        sudo loginctl disable-linger "$runtime_user" || true
+    fi
+    if [[ "$mounted" == true ]]; then sudo umount "$root" || return "$rc"; fi
     sudo rm -rf -- "$workspace"
     exit "$rc"
 }
@@ -41,13 +62,62 @@ trap cleanup EXIT
 trap 'exit 130' INT
 trap 'exit 143' TERM
 chmod 755 "$workspace"
-# The test names and paths are unique; no production installation is opened.
-sudo install -d -o root -g root -m 755 "$root" "$root/staticfiles"
+# Provision a second daemon ONLY on this ephemeral runner. Never stop the main daemon.
+if ! command -v dockerd-rootless-setuptool.sh >/dev/null || ! command -v newuidmap >/dev/null || ! command -v slirp4netns >/dev/null; then
+    sudo apt-get update -qq
+    sudo apt-get install -y --no-install-recommends docker-ce-rootless-extras uidmap slirp4netns dbus-user-session
+fi
+# Ubuntu runner AppArmor policy can prevent user namespaces. This CI-only
+# adjustment is not an installation recommendation for Debian.
+if [[ -e /proc/sys/kernel/apparmor_restrict_unprivileged_userns ]]; then
+    sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+fi
+if id "$runtime_user" >/dev/null 2>&1; then
+    echo 'Unexpected existing test identity' >&2; exit 1
+fi
+sudo useradd --create-home --shell /bin/bash "$runtime_user"
+runtime_uid="$(id -u "$runtime_user")"
+socket="/run/user/$runtime_uid/docker.sock"
+sudo install -d -o root -g root -m 755 "$root"
+truncate -s 8G "$workspace/demo-filesystem.img"
+mkfs.ext4 -q -F "$workspace/demo-filesystem.img"
+sudo mount -o loop,nodev,nosuid "$workspace/demo-filesystem.img" "$root"
+mounted=true
+sudo chmod 755 "$root"
+sudo install -d -o "$runtime_user" -g "$runtime_user" -m 700 "$root/state" "$root/docker-data" "$root/docker-data/engine"
+sudo install -d -o "$runtime_user" -g "$runtime_user" -m 755 "$root/staticfiles"
+sudo install -d -m 755 "/etc/systemd/system/user-$runtime_uid.slice.d" "/etc/systemd/system/user@$runtime_uid.service.d"
+sudo install -m 644 "$source_root/deploy/demo/user-slice.conf.example" "/etc/systemd/system/user-$runtime_uid.slice.d/oxomium.conf"
+printf '[Service]\nDelegate=cpu cpuset io memory pids\n' | sudo tee "/etc/systemd/system/user@$runtime_uid.service.d/oxomium-ci.conf" >/dev/null
+sudo systemctl daemon-reload
+sudo loginctl enable-linger "$runtime_user"
+sudo systemctl start "user@$runtime_uid.service"
+as_demo mkdir -p "/home/$runtime_user/.config/docker" "/home/$runtime_user/.config/systemd/user/docker.service.d"
+# The local registry is on the other daemon; allow host loopback ONLY in
+# this test daemon to reach its synthetic registry through slirp's gateway.
+printf '{"data-root":"%s","features":{"containerd-snapshotter":false},"insecure-registries":["10.0.2.2:5000"]}\n' "$root/docker-data/engine" \
+    | as_demo tee "/home/$runtime_user/.config/docker/daemon.json" >/dev/null
+sudo install -o "$runtime_user" -g "$runtime_user" -m 644 "$source_root/deploy/demo/rootless-docker.service.d/override.conf" "/home/$runtime_user/.config/systemd/user/docker.service.d/override.conf"
+as_demo sed -i 's/DISABLE_HOST_LOOPBACK=true/DISABLE_HOST_LOOPBACK=false/' "/home/$runtime_user/.config/systemd/user/docker.service.d/override.conf"
+as_demo dockerd-rootless-setuptool.sh install --force
+as_demo systemctl --user is-active docker.service
+if as_demo docker --host unix:///var/run/docker.sock info >/dev/null 2>&1 || as_demo sudo -n true 2>/dev/null; then
+    echo 'Unexpected access to main daemon or sudo' >&2; exit 1
+fi
+rootless_docker info --format '{{json .SecurityOptions}}' | grep -q 'name=rootless'
+[[ "$(rootless_docker info --format '{{.DockerRootDir}}')" == "$root/docker-data/engine" ]]
+[[ "$(main_docker info --format '{{.DockerRootDir}}')" != "$root/docker-data/engine" ]]
+# Docker may adjust its own root directory's mode; keep it private.
+as_demo chmod 700 "$root/docker-data"
+sudo systemctl show "user-$runtime_uid.slice" -p MemoryMax -p TasksMax -p CPUQuotaPerSecUSec
+[[ "$(sudo systemctl show "user-$runtime_uid.slice" -p MemoryMax --value)" == 3221225472 ]]
+[[ "$(sudo systemctl show "user-$runtime_uid.slice" -p TasksMax --value)" == 512 ]]
+
 sudo install -o root -g root -m 644 "$source_root/deploy/demo/compose.yaml" "$root/compose.yaml"
 sudo sed -i "s/oxomium-demo/$project/g" "$root/compose.yaml"
 printf '%s\n' "$project" | sudo tee "$root/.demo-instance" >/dev/null
 printf '%s/demo-health/\n' "$url" | sudo tee "$root/health-url" >/dev/null
-sudo install -o root -g root -m 600 "$source_root/deploy/demo/env.example" "$root/.env"
+sudo install -o root -g "$runtime_user" -m 640 "$source_root/deploy/demo/env.example" "$root/.env"
 secret="$(openssl rand -hex 48)"
 sudo sed -i \
     -e "s/replace-with-a-unique-secret/$secret/" \
@@ -59,11 +129,10 @@ sudo sed -i \
 python3 "$source_root/deploy/demo/tests/render_rebuild.py" \
     "$source_root/deploy/demo/rebuild-demo.sh" "$root" "$project" > "$workspace/rebuild-demo.sh"
 sudo install -o root -g root -m 755 "$workspace/rebuild-demo.sh" "$root/rebuild-demo.sh"
-uid="$(docker run --rm --entrypoint id "$candidate" -u)"
-gid="$(docker run --rm --entrypoint id "$candidate" -g)"
-sudo chown "$uid:$gid" "$root/staticfiles"
+uid="$(main_docker run --rm --entrypoint id "$candidate" -u)"
+gid="$(main_docker run --rm --entrypoint id "$candidate" -g)"
 # Bind the registry exclusively to loopback; Docker permits the local registry.
-docker run -d --name "$registry" -p 127.0.0.1:5000:5000 registry:3 >/dev/null
+main_docker run -d --name "$registry" -p 127.0.0.1:5000:5000 registry:3 >/dev/null
 for attempt in {1..20}; do
     if curl -q --fail --silent http://127.0.0.1:5000/v2/ >/dev/null; then break; fi
     sleep 1
@@ -71,20 +140,26 @@ done
 curl -q --fail --silent --show-error http://127.0.0.1:5000/v2/ >/dev/null
 publish_local() {
     local tag="$1" digest
-    docker push "$tag" > "$workspace/push.log"
+    main_docker push "$tag" > "$workspace/push.log"
     digest="$(sed -nE 's/.*digest: (sha256:[0-9a-f]{64}).*/\1/p' "$workspace/push.log" | tail -n 1)"
     [[ "$digest" =~ ^sha256:[0-9a-f]{64}$ ]]
-    printf '%s@%s' "$registry_repo" "$digest"
+    printf '%s@%s' "$rootless_repo" "$digest"
 }
-docker tag "$candidate" "$registry_repo:first"
+main_docker tag "$candidate" "$registry_repo:first"
 first="$(publish_local "$registry_repo:first")"
 # Distinct image configuration, same application filesystem, to exercise digest handoff.
-second_container="$(docker create "$candidate")"
-docker commit --change 'LABEL org.oxomium.ci.revision=second' "$second_container" "$registry_repo:second" >/dev/null
-docker rm "$second_container" >/dev/null
+second_container="$(main_docker create "$candidate")"
+main_docker commit --change 'LABEL org.oxomium.ci.revision=second' "$second_container" "$registry_repo:second" >/dev/null
+main_docker rm "$second_container" >/dev/null
 second_container=''
 second="$(publish_local "$registry_repo:second")"
 [[ "$first" != "$second" ]]
+# Set the static directory owner in the actual user namespace, not to the
+# unmapped numeric container UID on the host.
+rootless_docker pull "$first"
+rootless_docker run --rm --network none --user 0 -v "$root/staticfiles:/static" \
+    --entrypoint chown "$first" "$uid:$gid" /static
+[[ "$(stat -c %u "$root/staticfiles")" != "$uid" ]]
 # Use a synthetic certificate with an IP SAN, not insecure curl options.
 openssl req -x509 -nodes -newkey rsa:2048 -days 1 -subj '/CN=127.0.0.1' \
     -addext 'subjectAltName=IP:127.0.0.1' \
@@ -100,20 +175,28 @@ chmod 644 "$workspace/cert.pem"
     sed "s@/opt/oxomium-demo/staticfiles/@$root/staticfiles/@g" "$source_root/deploy/demo/nginx.conf.example"
     printf '%s\n' '}' '}'
 } > "$workspace/nginx.conf"
-docker run -d --name "$proxy" --network host \
+main_docker run -d --name "$proxy" --network host \
     -v "$workspace/nginx.conf:/etc/nginx/nginx.conf:ro" \
     -v "$workspace/cert.pem:/test/cert.pem:ro" -v "$workspace/key.pem:/test/key.pem:ro" \
     -v "$root/staticfiles:$root/staticfiles:ro" nginx:alpine >/dev/null
-# Foreign volume contains a sentinel which must survive both rebuild modes.
-docker volume create --label "com.docker.compose.project=$project-foreign" "$witness" >/dev/null
-docker run --rm --network none --user 0 -v "$witness:/witness" \
-    --entrypoint sh "$candidate" -ec 'printf untouched >/witness/sentinel'
+# Same project and volume names on the main daemon must survive every rebuild.
+for name in "$witness" "$other_witness"; do
+    role="${name##*_}"
+    main_docker volume create --label "com.docker.compose.project=$project" \
+        --label "com.docker.compose.volume=$role" --label oxomium.demo.disposable=true "$name" >/dev/null
+    main_docker run --rm --network none --user 0 -v "$name:/witness" \
+        --entrypoint sh "$candidate" -ec 'printf untouched >/witness/sentinel'
+done
+witness_id="$(main_docker run -d --name "$other_container" --network none \
+    --label "com.docker.compose.project=$project" --label com.docker.compose.service=web \
+    -v "$witness:/witness:ro" --entrypoint sleep "$candidate" 1800)"
 compose() {
-    sudo env OXOMIUM_IMAGE_REF="$image" docker compose --project-name "$project" \
+    as_demo env OXOMIUM_IMAGE_REF="$image" docker --host "unix://$socket" compose --project-name "$project" \
         --project-directory "$root" --env-file "$root/.env" -f "$root/compose.yaml" "$@"
 }
 rebuild() {
-    sudo env CURL_CA_BUNDLE="$workspace/cert.pem" bash "$root/rebuild-demo.sh" "$@"
+    as_demo systemd-run --user --wait --pipe --collect --quiet \
+        --setenv="CURL_CA_BUNDLE=$workspace/cert.pem" bash "$root/rebuild-demo.sh" "$@"
 }
 https() {
     curl -q --proto '=https' --cacert "$workspace/cert.pem" --silent --show-error --max-time 20 "$@"
@@ -138,6 +221,12 @@ mutate() {
     compose exec -T web python manage.py shell -c \
         'from conformity.models import Organization, Attachment; from django.core.files.base import ContentFile; org=Organization.objects.create(name="CI temporary organization"); assert Organization.objects.exclude(pk=org.pk).update(description="CI altered record") == 3; attachment=Attachment.objects.create(file=ContentFile(b"synthetic upload for reset verification\n",name="ci-temporary.txt")); org.attachment.add(attachment); assert attachment.file.storage.exists(attachment.file.name); assert Attachment.objects.count()==1'
 }
+verify_witness() {
+    [[ "$(main_docker inspect --format '{{.Id}}:{{.State.Running}}' "$other_container")" == "$witness_id:true" ]]
+    for name in "$witness" "$other_witness"; do
+        [[ "$(main_docker run --rm --network none -v "$name:/witness:ro" --entrypoint cat "$candidate" /witness/sentinel)" == untouched ]]
+    done
+}
 verify_clean() {
     [[ "$(baseline)" == "$expected" ]]
     compose exec -T web python manage.py shell -c \
@@ -145,30 +234,140 @@ verify_clean() {
     [[ "$(https -b "$workspace/old.cookies" -o /dev/null -w '%{http_code}' "$url/")" == 302 ]]
     [[ "$(https --fail "$url/demo-health/")" == "$image" ]]
     https --fail "$url/static/admin/css/base.css" >/dev/null
-    [[ "$(docker run --rm --network none -v "$witness:/witness:ro" --entrypoint cat "$candidate" /witness/sentinel)" == untouched ]]
+    verify_witness
 }
 bash -n "$root/rebuild-demo.sh"
-echo 'Initial reconstruction using candidate digest'
+# Real forced-command SSH over loopback, with disposable keys and local test CA.
+if [[ ! -x /usr/sbin/sshd ]]; then
+    sudo apt-get update -qq
+    sudo apt-get install -y --no-install-recommends openssh-server
+fi
+ssh-keygen -q -t ed25519 -N '' -f "$workspace/client-key"
+ssh-keygen -q -t ed25519 -N '' -f "$workspace/host-key"
+{
+    printf 'restrict,command="%s" ' "$root/ci-ssh-gate.sh"
+    cat "$workspace/client-key.pub"
+} > "$workspace/authorized_keys"
+sudo install -d -o root -g root -m 755 /etc/ssh/authorized_keys
+sudo install -o root -g root -m 644 "$workspace/authorized_keys" "/etc/ssh/authorized_keys/$runtime_user"
+python3 - "$source_root/deploy/demo/demo-ssh-gate.sh" "$root" "$workspace/cert.pem" <<'PY' > "$workspace/gate.sh"
+from pathlib import Path
+import shlex
+import sys
+source = Path(sys.argv[1]).read_text()
+assert source.count("/opt/oxomium-demo/rebuild-demo.sh") == 1
+assert source.count(r"docker\.io/pepun/oxomium@sha256:") == 1
+source = source.replace(r"docker\.io/pepun/oxomium@sha256:", r"10\.0\.2\.2:5000/oxomium@sha256:")
+source = source.replace("/opt/oxomium-demo/rebuild-demo.sh", shlex.quote(sys.argv[2] + "/rebuild-demo.sh"))
+source = source.replace("export PATH=", "export CURL_CA_BUNDLE=" + shlex.quote(sys.argv[3]) + "\nexport PATH=", 1)
+print(source, end="")
+PY
+sudo install -o root -g root -m 755 "$workspace/gate.sh" "$root/ci-ssh-gate.sh"
+sudo install -d -m 755 /run/sshd
+{
+    printf '%s\n' 'Port 2222' 'ListenAddress 127.0.0.1' 'UsePAM yes' \
+        'PermitRootLogin no' 'PasswordAuthentication no' 'KbdInteractiveAuthentication no' \
+        'PermitUserEnvironment no' 'AuthenticationMethods publickey' \
+        'DisableForwarding yes' 'PermitTTY no' 'PermitUserRC no' 'AllowUsers oxomium-demo'
+    printf 'HostKey %s\nPidFile %s\nAuthorizedKeysFile %s\nForceCommand %s\n' \
+        "$workspace/host-key" "$workspace/sshd.pid" "/etc/ssh/authorized_keys/$runtime_user" "$root/ci-ssh-gate.sh"
+} > "$workspace/sshd.conf"
+sudo /usr/sbin/sshd -t -f "$workspace/sshd.conf"
+sudo /usr/sbin/sshd -f "$workspace/sshd.conf" -E "$workspace/sshd.log"
+sshd_pid="$(sudo cat "$workspace/sshd.pid")"
+printf '[127.0.0.1]:2222 %s\n' "$(cut -d' ' -f1,2 "$workspace/host-key.pub")" > "$workspace/known_hosts"
+ssh_demo() {
+    ssh -F /dev/null -T -p 2222 -i "$workspace/client-key" -o BatchMode=yes \
+        -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o GlobalKnownHostsFile=/dev/null \
+        -o UserKnownHostsFile="$workspace/known_hosts" -o ConnectTimeout=10 \
+        "$runtime_user@127.0.0.1" "$@"
+}
+for request in '' id sftp 'trigger invalid'; do
+    if ssh_demo "$request"; then
+        echo 'Unexpected SSH command accepted' >&2; exit 1
+    fi
+done
+if ssh -F /dev/null -p 2222 -i "$workspace/client-key" -o BatchMode=yes \
+        -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o GlobalKnownHostsFile=/dev/null \
+        -o UserKnownHostsFile="$workspace/known_hosts" -W 127.0.0.1:5000 "$runtime_user@127.0.0.1"; then
+    echo 'Unexpected SSH forwarding accepted' >&2; exit 1
+fi
+echo 'Initial reconstruction using candidate digest through restricted SSH'
 image="$first"
-rebuild release "$image" "$GITHUB_SHA" 2026-01-01T00:00:00Z
+ssh_demo "trigger $image $GITHUB_SHA 2026-01-01T00:00:00Z"
 if curl -q --proto '=https' --silent --max-time 10 "$url/demo-health/" >/dev/null; then
     echo 'Unexpectedly trusted synthetic TLS certificate' >&2
     exit 1
 fi
+verify_witness
+# The application cannot access the other daemon's registry, even though
+# the CI rootless daemon itself is allowed to pull from that registry.
+compose exec -T web python -c '
+import socket
+try:
+    connection = socket.create_connection(("10.0.2.2", 5000), timeout=2)
+except OSError:
+    pass
+else:
+    connection.close()
+    raise SystemExit("Unexpected access to host service")
+'
 expected="$(baseline)"
 [[ -n "$expected" ]]
 login "$workspace/old.cookies"
 mutate
-echo 'Nightly reconstruction using the recorded digest'
-rebuild nightly
+# A foreign container on the dedicated daemon must also block deletion.
+foreign="$(rootless_docker create --label com.docker.compose.project=foreign \
+    -v "$witness:/witness" --entrypoint true "$first")"
+if rebuild nightly; then
+    echo 'Unexpected rebuild with foreign volume consumer' >&2; exit 1
+fi
+rootless_docker rm "$foreign" >/dev/null
+[[ "$(https --fail "$url/demo-health/")" == "$image" ]]
+echo 'Nightly reconstruction using the recorded digest through user systemd'
+# Accelerated CI timer; the actual 03:00 calendar is checked but not enabled.
+systemd-analyze calendar '*-*-* 03:00:00'
+sudo install -d -m 755 /etc/systemd/user
+sed "s@/opt/oxomium-demo@$root@g" "$source_root/deploy/demo/oxomium-demo-reset.service" \
+    | sudo tee /etc/systemd/user/oxomium-demo-reset.service >/dev/null
+sudo install -d -m 755 /etc/systemd/user/oxomium-demo-reset.service.d
+printf '[Service]\nEnvironment=CURL_CA_BUNDLE=%s\n' "$workspace/cert.pem" \
+    | sudo tee /etc/systemd/user/oxomium-demo-reset.service.d/ci.conf >/dev/null
+printf '[Unit]\nDescription=Disposable demo timer test\n[Timer]\nOnActiveSec=1s\nAccuracySec=1s\nUnit=oxomium-demo-reset.service\n' \
+    | sudo tee /etc/systemd/user/oxomium-demo-reset.timer >/dev/null
+as_demo systemctl --user daemon-reload
+as_demo systemctl --user start oxomium-demo-reset.timer
+completed=false
+for attempt in {1..120}; do
+    timestamp="$(as_demo systemctl --user show oxomium-demo-reset.service -p ExecMainExitTimestampMonotonic --value)"
+    if [[ "$timestamp" != 0 && -n "$timestamp" ]]; then
+        [[ "$(as_demo systemctl --user show oxomium-demo-reset.service -p Result --value)" == success ]]
+        completed=true; break
+    fi
+    sleep 2
+done
+[[ "$completed" == true ]]
+as_demo systemctl --user stop oxomium-demo-reset.timer
 verify_clean
 login "$workspace/old.cookies"
 mutate
 echo 'Reconstruction using a second release digest'
 image="$second"
-rebuild release "$image" "$GITHUB_SHA" 2026-01-02T00:00:00Z
+ssh_demo "trigger $image $GITHUB_SHA 2026-01-02T00:00:00Z"
 verify_clean
 login "$workspace/new.cookies"
-[[ "$(sudo cat "$root/deployed-release")" == "$second $GITHUB_SHA 2026-01-02T00:00:00Z" ]]
-sudo test ! -e "$root/rebuild-pending"
-echo 'End-to-end demo reconstruction passed: real image, migrations, fixtures, login, reset, media, sessions, HTTPS and witness volume.'
+[[ "$(as_demo cat "$root/state/deployed-release")" == "$second $GITHUB_SHA 2026-01-02T00:00:00Z" ]]
+as_demo test ! -e "$root/state/rebuild-pending"
+# A rootful socket or unavailable rootless daemon must never trigger deletion.
+sed 's@readonly SOCKET="/run/user/\$EUID/docker.sock"@readonly SOCKET="/var/run/docker.sock"@' \
+    "$root/rebuild-demo.sh" > "$workspace/wrong-daemon.sh"
+if as_demo systemd-run --user --wait --pipe --collect --quiet bash "$workspace/wrong-daemon.sh" nightly; then
+    echo 'Unexpected rootful daemon access' >&2; exit 1
+fi
+as_demo systemctl --user stop docker.service
+if rebuild nightly; then
+    echo 'Unexpected rebuild with daemon stopped' >&2; exit 1
+fi
+as_demo test ! -e "$root/state/rebuild-pending"
+verify_witness
+echo 'End-to-end rootless reconstruction passed: actual images, migrations, fixtures, login, reset, media, sessions, HTTPS, limits and independent same-name witnesses.'

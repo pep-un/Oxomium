@@ -1,0 +1,6 @@
+{
+  "data-root": "/opt/oxomium-demo/docker-data/engine",
+  "features": {"containerd-snapshotter": false},
+  "log-driver": "json-file",
+  "log-opts": {"max-size": "10m", "max-file": "3"}
+}

@@ -71,7 +71,7 @@ jobs:
             -o UserKnownHostsFile="$HOME/.ssh/demo_known_hosts" \
             -o GlobalKnownHostsFile=/dev/null -o ConnectTimeout=15 \
             "$DEMO_SSH_USER@$DEMO_HOST" \
-            "release $IMAGE_REF $RELEASE_SHA $PUBLISHED_AT"
+            "trigger $IMAGE_REF $RELEASE_SHA $PUBLISHED_AT"
       - name: Verify published HTTPS application
         shell: bash
         run: |

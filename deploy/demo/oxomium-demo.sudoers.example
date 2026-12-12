@@ -1,4 +1,0 @@
-# Install root:root mode 0440 in /etc/sudoers.d/oxomium-demo after visudo -cf.
-# The account MUST NOT belong to the docker group or have other sudo grants.
-Defaults:oxomium-demo env_reset
-oxomium-demo ALL=(root) NOPASSWD: /usr/local/libexec/oxomium-demo-dispatch ""

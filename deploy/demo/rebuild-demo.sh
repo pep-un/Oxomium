@@ -3,7 +3,7 @@
 set -Eeuo pipefail
 umask 077
 readonly ROOT=/opt/oxomium-demo PROJECT=oxomium-demo
-readonly TRUSTED_UID=0
+readonly TRUSTED_UID=0 RUNTIME_USER=oxomium-demo
 export PATH=/usr/sbin:/usr/bin:/sbin:/bin
 readonly IMAGE_PATTERN='^docker\.io/pepun/oxomium@sha256:[0-9a-f]{64}$'
 readonly SHA_PATTERN='^[0-9a-f]{40}$'
@@ -12,12 +12,17 @@ fail() { printf 'Demo rebuild failed: %s\n' "$*" >&2; exit 1; }
 log() { printf '[%s] %s\n' "$(date -u +%FT%TZ)" "$*"; }
 
 # Never accept a caller-controlled Compose project, directory or Docker context.
+[[ "$EUID" != 0 && "$(id -un)" == "$RUNTIME_USER" ]] || fail 'Expected unprivileged demo account'
+readonly STATE="$ROOT/state" DATA_ROOT="$ROOT/docker-data/engine"
+readonly CGROUP="/sys/fs/cgroup/user.slice/user-$EUID.slice"
+readonly SOCKET="/run/user/$EUID/docker.sock"
 [[ -d "$ROOT" && "$(realpath -e "$ROOT")" == "$ROOT" ]] || fail 'Unexpected installation directory'
 trusted_file() {
     local path="$1" owner mode
     owner="$(stat -c '%u' "$path")"
     mode="$(stat -c '%a' "$path")"
-    [[ "$owner" == "$TRUSTED_UID" ]] && (( (8#$mode & 022) == 0 )) || fail "Untrusted ownership or mode: $path"
+    [[ "$owner" == "$TRUSTED_UID" && "$mode" =~ ^[0-7]{3,4}$ ]] || fail "Untrusted ownership or mode: $path"
+    [[ "$mode" =~ [0145][0145]$ ]] || fail "Writable trusted file: $path"
 }
 trusted_file "$ROOT"
 cd "$ROOT"
@@ -25,14 +30,19 @@ for file in .demo-instance .env compose.yaml health-url; do
     [[ -f "$file" && ! -L "$file" ]] || fail "Missing or unsafe $file"
     trusted_file "$file"
 done
-[[ "$(stat -c '%a' .env)" == 600 ]] || fail 'Demo configuration must have mode 0600'
+[[ "$(stat -c '%a:%g' .env)" == "640:$(id -g)" ]] || fail 'Expected root-owned configuration mode 0640 and dedicated group'
 [[ "$(cat .demo-instance)" == "$PROJECT" ]] || fail 'Demo marker does not match'
 [[ -d staticfiles && ! -L staticfiles && "$(realpath -e staticfiles)" == "$ROOT/staticfiles" ]] || fail 'Unexpected static directory'
+for directory in "$STATE" "$ROOT/docker-data"; do
+    [[ -d "$directory" && ! -L "$directory" && "$(realpath -e "$directory")" == "$directory" ]] || fail 'Unexpected runtime directory'
+    [[ "$(stat -c '%u:%a' "$directory")" == "$EUID:700" ]] || fail 'Unsafe runtime directory owner/mode'
+done
+[[ -d "$DATA_ROOT" && ! -L "$DATA_ROOT" && "$(realpath -e "$DATA_ROOT")" == "$DATA_ROOT" && "$(stat -c '%u' "$DATA_ROOT")" == "$EUID" ]] || fail 'Unexpected engine storage'
+cd "$STATE"
 for file in .rebuild.lock deployed-release rebuild-pending; do
     [[ ! -L "$file" ]] || fail "Unsafe $file"
     if [[ -e "$file" ]]; then
-        [[ -f "$file" ]] || fail "Not a regular file: $file"
-        trusted_file "$file"
+        [[ -f "$file" && "$(stat -c '%u:%a' "$file")" == "$EUID:600" ]] || fail "Unsafe state file: $file"
     fi
 done
 exec 9>.rebuild.lock
@@ -41,7 +51,20 @@ flock -w 120 9 || fail 'Another rebuild holds the lock'
 unset DOCKER_CONTEXT DOCKER_HOST DOCKER_TLS_VERIFY DOCKER_CERT_PATH DOCKER_CONFIG
 unset COMPOSE_PATH_SEPARATOR COMPOSE_DISABLE_ENV_FILE COMPOSE_PARALLEL_LIMIT
 unset COMPOSE_FILE COMPOSE_PROJECT_NAME COMPOSE_PROFILES COMPOSE_ENV_FILES
-docker_local() { docker --host unix:///var/run/docker.sock "$@"; }
+docker_local() { docker --host "unix://$SOCKET" "$@"; }
+check_daemon() {
+    [[ -S "$SOCKET" && ! -L "$SOCKET" && "$(realpath -e "$SOCKET")" == "$SOCKET" ]] || fail 'Dedicated rootless socket unavailable'
+    [[ "$(stat -c '%u' "$SOCKET")" == "$EUID" ]] || fail 'Unexpected socket owner'
+    docker_local info --format '{{json .}}' | python3 -c '
+import json, sys
+info = json.load(sys.stdin)
+if not (any(option.split(",")[0] == "name=rootless" for option in info.get("SecurityOptions", []))
+        and info.get("DockerRootDir") == sys.argv[1]
+        and info.get("CgroupDriver") == "systemd" and str(info.get("CgroupVersion")) == "2"
+        and all(info.get(key) is True for key in ("MemoryLimit", "CpuCfsQuota", "PidsLimit"))):
+    raise SystemExit("Unexpected daemon identity or unavailable cgroup limits")
+' "$DATA_ROOT" || fail 'Rootless daemon verification failed'
+}
 compose() {
     docker_local compose --project-name "$PROJECT" --project-directory "$ROOT" \
         --env-file "$ROOT/.env" -f "$ROOT/compose.yaml" "$@"
@@ -76,9 +99,40 @@ case "$mode" in
     *) fail 'Usage: rebuild-demo.sh nightly | release IMAGE SHA PUBLISHED_AT | recover IMAGE SHA PUBLISHED_AT' ;;
 esac
 export OXOMIUM_IMAGE_REF="$image"
-health_url="$(cat health-url)"
+health_url="$(cat "$ROOT/health-url")"
 [[ "$health_url" =~ ^https://[A-Za-z0-9.-]+(:[0-9]+)?/demo-health/$ ]] || fail 'Invalid HTTPS health endpoint'
 
+check_host_bounds() {
+    # The complete demo installation must be on its own bounded filesystem.
+    [[ "$(findmnt --mountpoint "$ROOT" -n -o TARGET)" == "$ROOT" ]] || fail 'Dedicated demo filesystem not mounted'
+    local device
+    device="$(stat -c '%d' "$ROOT")"
+    [[ "$device" != "$(stat -c '%d' /)" ]] || fail 'Demo shares the host root filesystem'
+    for path in "$STATE" "$DATA_ROOT" "$ROOT/staticfiles"; do
+        [[ "$(stat -c '%d' "$path")" == "$device" ]] || fail 'Demo storage outside bounded filesystem'
+    done
+    python3 - "$ROOT" "$CGROUP" <<'PY'
+import os
+from pathlib import Path
+import sys
+
+root, cg = Path(sys.argv[1]), Path(sys.argv[2])
+fs = os.statvfs(root)
+if not 0 < fs.f_blocks * fs.f_frsize <= 20 * 1024**3:
+    raise SystemExit("Demo filesystem exceeds the 20 GiB budget")
+quota, period = (cg / "cpu.max").read_text().split()
+if quota == "max" or not 0 < int(quota) / int(period) <= 3:
+    raise SystemExit("Demo user slice CPU limit missing")
+if not 0 < int((cg / "memory.max").read_text()) <= 3 * 1024**3:
+    raise SystemExit("Demo user slice memory limit missing")
+if not 0 < int((cg / "pids.max").read_text()) <= 512:
+    raise SystemExit("Demo user slice PID limit missing")
+if not Path("/proc/self/cgroup").read_text().split("::", 1)[-1].startswith("/user.slice/" + cg.name + "/"):
+    raise SystemExit("Rebuild is not running inside the dedicated user slice")
+PY
+}
+check_host_bounds || fail 'Host resource boundary verification failed'
+check_daemon
 # Validate the rendered Compose configuration without writing its secrets to logs.
 # Fixed names and mount destinations are checked before any data is destroyed.
 compose config --format json | python3 -c '
@@ -96,7 +150,11 @@ require(not w.get("privileged") and not w.get("network_mode") and not w.get("dev
         and not w.get("ipc") and not w.get("userns_mode") and not w.get("entrypoint")
         and not w.get("command") and not w.get("user"))
 require("ALL" in w.get("cap_drop", []) and "no-new-privileges:true" in w.get("security_opt", []))
-require(float(w.get("cpus", 0)) > 0 and int(w.get("mem_limit", 0)) > 0 and int(w.get("pids_limit", 0)) > 0)
+require(0 < float(w.get("cpus", 0)) <= 2 and 0 < int(w.get("mem_limit", 0)) <= 1073741824
+        and 0 < int(w.get("pids_limit", 0)) <= 128)
+require(set(w.get("networks", {})) == {"default"})
+require(set(c.get("networks", {})) == {"default"} and c["networks"]["default"].get("internal") is True
+        and not c["networks"]["default"].get("external") and not c["networks"]["default"].get("driver_opts"))
 e = w.get("environment", {})
 require(str(e.get("OXOMIUM_DEMO_INSTANCE", "")).lower() == "true")
 require(str(e.get("DEBUG", "")).lower() == "false")
@@ -158,6 +216,7 @@ docker_local run --rm --network none --read-only --cap-drop ALL --security-opt n
     -e OXOMIUM_DEMO_INSTANCE=true -e DEBUG=False -e SECRET_KEY=preflight-only \
     -e DEMO_USERNAME=preflight -e DEMO_PASSWORD=preflight-only \
     --entrypoint python "$image" manage.py initialize_demo --check-config
+check_daemon
 check_project_containers
 check_volumes
 
@@ -202,6 +261,19 @@ container="$(compose ps -q web)"
 [[ "$(docker_local inspect --format '{{.Image}}' "$container")" == "$(docker_local image inspect --format '{{.Id}}' "$image")" ]] \
     || fail 'Running container image does not match release digest'
 
+# Verify effective kernel limits rather than only Docker configuration.
+compose exec -T web python -c '
+from pathlib import Path
+cg = Path("/sys/fs/cgroup")
+quota, period = (cg / "cpu.max").read_text().split()
+if quota == "max" or not 0 < int(quota) / int(period) <= 2:
+    raise SystemExit("CPU limit missing")
+if not 0 < int((cg / "memory.max").read_text()) <= 1073741824:
+    raise SystemExit("Memory limit missing")
+if not 0 < int((cg / "pids.max").read_text()) <= 128:
+    raise SystemExit("PID limit missing")
+' || fail 'Container resource limits are not effective'
+
 healthy=false
 for attempt in {1..12}; do
     if status="$(curl -q --proto '=https' --silent --show-error --max-time 10 \
@@ -212,7 +284,7 @@ for attempt in {1..12}; do
     sleep 5
 done
 [[ "$healthy" == true ]] || fail 'HTTPS readiness check failed'
-state="$(mktemp "$ROOT/.deployed-release.XXXXXX")"
+state="$(mktemp "$STATE/.deployed-release.XXXXXX")"
 printf '%s %s %s\n' "$image" "$revision" "$published" > "$state"
 mv -T "$state" deployed-release
 rm -f rebuild-pending
