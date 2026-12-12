@@ -320,6 +320,25 @@
 .conformity-tree .tree-toggle { width: 1.8rem; flex: 0 0 1.8rem; }
 .conformity-tree th:not(:first-child) { width: 9rem; }
 .conformity-tree td .badge { white-space: normal; }
+.conformity-tree td:nth-child(2) .badge,
+.conformity-tree td:nth-child(3) .badge {
+    display: inline-block;
+    width: 8rem;
+    max-width: 100%;
+    text-align: center;
+}
+.assessment-progress { height: 1.5rem; }
+.assessment-progress-label {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #111;
+    font-weight: 600;
+    text-shadow: -1px -1px 0 #fff, 1px -1px 0 #fff, -1px 1px 0 #fff, 1px 1px 0 #fff;
+    pointer-events: none;
+}
 .associated-section { min-width: 0; }
 
 .assessment-tile { display: flex; align-items: center; gap: .75rem; min-width: 0; }
