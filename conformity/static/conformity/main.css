@@ -342,7 +342,7 @@
 .associated-section { min-width: 0; }
 
 .assessment-tile { display: flex; align-items: center; gap: .75rem; min-width: 0; }
-.association-card .association-toggle { min-width: 0; white-space: normal; }
+.association-group-item .association-toggle { min-width: 0; white-space: normal; }
 .association-toggle[aria-expanded="false"] .bi-chevron-down { display: inline-block; transform: rotate(-90deg); }
 .association-scope .btn { font-size: .75rem; padding: .2rem .4rem; }
 .conformity-tree th:last-child { width: 5rem; }
