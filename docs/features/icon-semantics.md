@@ -26,6 +26,7 @@ Initial registry of verified Bootstrap Icons used by the navigation, conformity 
 | `bi-arrow-left`, `bi-arrow-up`, `bi-arrow-down`, `bi-arrow-right` | Requirement previous, parent, child, next |
 | `bi-person-fill` | User account |
 | `bi-person-circle` | Responsible person in assessment metadata |
+| `bi-list-check` | Completeness of assessment (evaluated requirements) |
 | `bi-check-circle`, `bi-dash-circle` | Applicable / not applicable in the assessment context |
 | `bi-house-door` | Home |
 | `bi-envelope-fill` | Email |
