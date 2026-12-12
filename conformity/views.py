@@ -176,6 +176,20 @@ class AuditIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
 class AuditDetailView(LoginRequiredMixin, DetailView):
     model = Audit
 
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        groups = {severity: [] for severity in Finding.Severity.values}
+        for finding in self.object.get_findings():
+            if finding.severity in groups:
+                groups[finding.severity].append(finding)
+        context['critical_findings'] = groups[Finding.Severity.CRITICAL]
+        context['major_findings'] = groups[Finding.Severity.MAJOR]
+        context['minor_findings'] = groups[Finding.Severity.MINOR]
+        context['observation_findings'] = groups[Finding.Severity.OBSERVATION]
+        context['other_findings'] = groups[Finding.Severity.OTHER]
+        context['positive_findings'] = groups[Finding.Severity.POSITIVE]
+        return context
+
 
 class AttachmentUploadViewMixin:
     """Persist validated uploads and surface shared form errors."""
