@@ -3,7 +3,7 @@
 # Source copyright: © 2023 Association of International Certified Professional Accountants®
 - model: conformity.framework
   fields:
-    name: SOC2-2017 Trust Services Criteria (revision 2022)
+    name: "AICPA Trust Services Criteria 2017 (2022 revision)"
     version: 2022
     publish_by: AICPA
     type: TECH
@@ -11,10 +11,10 @@
 - model: conformity.requirement
   fields:
     code: "SOC2R22"
-    name: SOC2AC
+    name: "SOC2R22"
     order: 1
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent: null
     title: SOC2-2017 Trust Services Criteria (revision 2022)
     description: 'TSP Section 100
@@ -38,12 +38,12 @@
 - model: conformity.requirement
   fields:
     code: "CC1"
-    name: SOC2AC-CC1
+    name: "SOC2R22-CC1"
     order: 1
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC"
+    - "SOC2R22"
     title: Control Environment
     description: ''
     level: 1
@@ -53,12 +53,12 @@
 - model: conformity.requirement
   fields:
     code: "1"
-    name: SOC2AC-CC1-CC1.1
+    name: "SOC2R22-CC1-1"
     order: 1
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-CC1"
+    - "SOC2R22-CC1"
     title: COSO Principle 1
     description: The entity demonstrates a commitment to integrity and ethical values.
     level: 2
@@ -68,12 +68,12 @@
 - model: conformity.requirement
   fields:
     code: "2"
-    name: SOC2AC-CC1-CC1.2
+    name: "SOC2R22-CC1-2"
     order: 2
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-CC1"
+    - "SOC2R22-CC1"
     title: COSO Principle 2
     description: The board of directors demonstrates independence from management
       and exercises oversight of the development and performance of internal control.
@@ -84,12 +84,12 @@
 - model: conformity.requirement
   fields:
     code: "3"
-    name: SOC2AC-CC1-CC1.3
+    name: "SOC2R22-CC1-3"
     order: 3
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-CC1"
+    - "SOC2R22-CC1"
     title: COSO Principle 3
     description: Management establishes, with board oversight, structures, reporting
       lines, and appropriate authorities and responsibilities in the pursuit of objectives.
@@ -100,12 +100,12 @@
 - model: conformity.requirement
   fields:
     code: "4"
-    name: SOC2AC-CC1-CC1.4
+    name: "SOC2R22-CC1-4"
     order: 4
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-CC1"
+    - "SOC2R22-CC1"
     title: COSO Principle 4
     description: The entity demonstrates a commitment to attract, develop, and retain
       competent individuals in alignment with objectives.
@@ -116,12 +116,12 @@
 - model: conformity.requirement
   fields:
     code: "5"
-    name: SOC2AC-CC1-CC1.5
+    name: "SOC2R22-CC1-5"
     order: 5
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-CC1"
+    - "SOC2R22-CC1"
     title: COSO Principle 5
     description: The entity holds individuals accountable for their internal control
       responsibilities in the pursuit of objectives.
@@ -132,12 +132,12 @@
 - model: conformity.requirement
   fields:
     code: "CC2"
-    name: SOC2AC-CC2
+    name: "SOC2R22-CC2"
     order: 2
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC"
+    - "SOC2R22"
     title: Information & Communication
     description: ''
     level: 1
@@ -147,12 +147,12 @@
 - model: conformity.requirement
   fields:
     code: "1"
-    name: SOC2AC-CC2-CC2.1
+    name: "SOC2R22-CC2-1"
     order: 1
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-CC2"
+    - "SOC2R22-CC2"
     title: COSO Principle 13
     description: The entity obtains or generates and uses relevant, quality information
       to support the functioning of internal control.
@@ -163,12 +163,12 @@
 - model: conformity.requirement
   fields:
     code: "2"
-    name: SOC2AC-CC2-CC2.2
+    name: "SOC2R22-CC2-2"
     order: 2
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-CC2"
+    - "SOC2R22-CC2"
     title: COSO Principle 14
     description: The entity internally communicates information, including objectives
       and responsibilities for internal control, necessary to support the functioning
@@ -180,12 +180,12 @@
 - model: conformity.requirement
   fields:
     code: "3"
-    name: SOC2AC-CC2-CC2.3
+    name: "SOC2R22-CC2-3"
     order: 3
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-CC2"
+    - "SOC2R22-CC2"
     title: COSO Principle 15
     description: The entity communicates with external parties regarding matters affecting
       the functioning of internal control.
@@ -196,12 +196,12 @@
 - model: conformity.requirement
   fields:
     code: "CC3"
-    name: SOC2AC-CC3
+    name: "SOC2R22-CC3"
     order: 3
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC"
+    - "SOC2R22"
     title: Risk Assessment
     description: ''
     level: 1
@@ -211,12 +211,12 @@
 - model: conformity.requirement
   fields:
     code: "1"
-    name: SOC2AC-CC3-CC3.1
+    name: "SOC2R22-CC3-1"
     order: 1
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-CC3"
+    - "SOC2R22-CC3"
     title: COSO Principle 6
     description: The entity specifies objectives with sufficient clarity to enable
       the identification and assessment of risks relating to objectives.
@@ -227,12 +227,12 @@
 - model: conformity.requirement
   fields:
     code: "2"
-    name: SOC2AC-CC3-CC3.2
+    name: "SOC2R22-CC3-2"
     order: 2
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-CC3"
+    - "SOC2R22-CC3"
     title: COSO Principle 7
     description: 'COSO Principle 7: The entity identifies risks to the achievement
       of its objectives across the entity and analyzes risks as a basis for determining
@@ -244,12 +244,12 @@
 - model: conformity.requirement
   fields:
     code: "3"
-    name: SOC2AC-CC3-CC3.3
+    name: "SOC2R22-CC3-3"
     order: 3
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-CC3"
+    - "SOC2R22-CC3"
     title: COSO Principle 8
     description: The entity considers the potential for fraud in assessing risks to
       the achievement of objectives.
@@ -260,12 +260,12 @@
 - model: conformity.requirement
   fields:
     code: "4"
-    name: SOC2AC-CC3-CC3.4
+    name: "SOC2R22-CC3-4"
     order: 4
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-CC3"
+    - "SOC2R22-CC3"
     title: COSO Principle 9
     description: 'COSO Principle 9: The entity identifies and assesses changes that
       could significantly impact the
@@ -278,12 +278,12 @@
 - model: conformity.requirement
   fields:
     code: "CC4"
-    name: SOC2AC-CC4
+    name: "SOC2R22-CC4"
     order: 4
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC"
+    - "SOC2R22"
     title: Monitoring Activities
     description: ''
     level: 1
@@ -293,12 +293,12 @@
 - model: conformity.requirement
   fields:
     code: "1"
-    name: SOC2AC-CC4-CC4.1
+    name: "SOC2R22-CC4-1"
     order: 1
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-CC4"
+    - "SOC2R22-CC4"
     title: COSO Principle 16
     description: The entity selects, develops, and performs ongoing and/or separate
       evaluations to ascertain whether the components of internal control are present
@@ -310,12 +310,12 @@
 - model: conformity.requirement
   fields:
     code: "2"
-    name: SOC2AC-CC4-CC4.2
+    name: "SOC2R22-CC4-2"
     order: 2
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-CC4"
+    - "SOC2R22-CC4"
     title: COSO Principle 17
     description: The entity evaluates and communicates internal control deficiencies
       in a timely manner to those parties responsible for taking corrective action,
@@ -327,12 +327,12 @@
 - model: conformity.requirement
   fields:
     code: "CC5"
-    name: SOC2AC-CC5
+    name: "SOC2R22-CC5"
     order: 5
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC"
+    - "SOC2R22"
     title: Control Activities
     description: ''
     level: 1
@@ -342,12 +342,12 @@
 - model: conformity.requirement
   fields:
     code: "1"
-    name: SOC2AC-CC5-CC5.1
+    name: "SOC2R22-CC5-1"
     order: 1
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-CC5"
+    - "SOC2R22-CC5"
     title: COSO Principle 10
     description: The entity selects and develops control activities that contribute
       to the mitigation of risks to the achievement of objectives to acceptable levels.
@@ -358,12 +358,12 @@
 - model: conformity.requirement
   fields:
     code: "2"
-    name: SOC2AC-CC5-CC5.2
+    name: "SOC2R22-CC5-2"
     order: 2
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-CC5"
+    - "SOC2R22-CC5"
     title: COSO Principle 11
     description: The entity also selects and develops general control activities over
       technology to support the achievement of objectives.
@@ -374,12 +374,12 @@
 - model: conformity.requirement
   fields:
     code: "3"
-    name: SOC2AC-CC5-CC5.3
+    name: "SOC2R22-CC5-3"
     order: 3
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-CC5"
+    - "SOC2R22-CC5"
     title: COSO Principle 12
     description: 'The entity deploys control activities through policies that establish
       what is
@@ -392,12 +392,12 @@
 - model: conformity.requirement
   fields:
     code: "CC6"
-    name: SOC2AC-CC6
+    name: "SOC2R22-CC6"
     order: 6
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC"
+    - "SOC2R22"
     title: Logical and Physical Access Controls
     description: ''
     level: 1
@@ -407,12 +407,12 @@
 - model: conformity.requirement
   fields:
     code: "1"
-    name: SOC2AC-CC6-CC6.1
+    name: "SOC2R22-CC6-1"
     order: 1
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-CC6"
+    - "SOC2R22-CC6"
     title: CC6.1
     description: The entity implements logical access security software, infrastructure,
       and architectures over protected information assets to protect them from security
@@ -424,12 +424,12 @@
 - model: conformity.requirement
   fields:
     code: "2"
-    name: SOC2AC-CC6-CC6.2
+    name: "SOC2R22-CC6-2"
     order: 2
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-CC6"
+    - "SOC2R22-CC6"
     title: CC6.2
     description: Prior to issuing system credentials and granting system access, the
       entity registers and authorizes new internal and external users whose access
@@ -443,12 +443,12 @@
 - model: conformity.requirement
   fields:
     code: "3"
-    name: SOC2AC-CC6-CC6.3
+    name: "SOC2R22-CC6-3"
     order: 3
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-CC6"
+    - "SOC2R22-CC6"
     title: CC6.3
     description: The entity authorizes, modifies, or removes access to data, software,
       functions, and other protected information assets based on roles, responsibilities,
@@ -461,12 +461,12 @@
 - model: conformity.requirement
   fields:
     code: "4"
-    name: SOC2AC-CC6-CC6.4
+    name: "SOC2R22-CC6-4"
     order: 4
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-CC6"
+    - "SOC2R22-CC6"
     title: CC6.4
     description: The entity restricts physical access to facilities and protected
       information assets (for example, data center facilities, backup media storage,
@@ -479,12 +479,12 @@
 - model: conformity.requirement
   fields:
     code: "5"
-    name: SOC2AC-CC6-CC6.5
+    name: "SOC2R22-CC6-5"
     order: 5
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-CC6"
+    - "SOC2R22-CC6"
     title: CC6.5
     description: The entity discontinues logical and physical protections over physical
       assets only after the ability to read or recover data and software from those
@@ -496,12 +496,12 @@
 - model: conformity.requirement
   fields:
     code: "6"
-    name: SOC2AC-CC6-CC6.6
+    name: "SOC2R22-CC6-6"
     order: 6
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-CC6"
+    - "SOC2R22-CC6"
     title: CC6.6
     description: The entity implements logical access security measures to protect
       against threats from sources outside its system boundaries.
@@ -512,12 +512,12 @@
 - model: conformity.requirement
   fields:
     code: "7"
-    name: SOC2AC-CC6-CC6.7
+    name: "SOC2R22-CC6-7"
     order: 7
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-CC6"
+    - "SOC2R22-CC6"
     title: CC6.7
     description: The entity restricts the transmission, movement, and removal of information
       to authorized internal and external users and processes, and protects it during
@@ -529,12 +529,12 @@
 - model: conformity.requirement
   fields:
     code: "8"
-    name: SOC2AC-CC6-CC6.8
+    name: "SOC2R22-CC6-8"
     order: 8
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-CC6"
+    - "SOC2R22-CC6"
     title: CC6.8
     description: The entity implements controls to prevent or detect and act upon
       the introduction of unauthorized or malicious software to meet the entity’s
@@ -546,12 +546,12 @@
 - model: conformity.requirement
   fields:
     code: "CC7"
-    name: SOC2AC-CC7
+    name: "SOC2R22-CC7"
     order: 7
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC"
+    - "SOC2R22"
     title: System Operations
     description: ''
     level: 1
@@ -561,12 +561,12 @@
 - model: conformity.requirement
   fields:
     code: "1"
-    name: SOC2AC-CC7-CC7.1
+    name: "SOC2R22-CC7-1"
     order: 1
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-CC7"
+    - "SOC2R22-CC7"
     title: CC7.1
     description: "To meet its objectives, the entity uses detection and monitoring\
       \ procedures to identify \n(1) changes to configurations that result in the\
@@ -579,12 +579,12 @@
 - model: conformity.requirement
   fields:
     code: "2"
-    name: SOC2AC-CC7-CC7.2
+    name: "SOC2R22-CC7-2"
     order: 2
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-CC7"
+    - "SOC2R22-CC7"
     title: CC7.2
     description: The entity monitors system components and the operation of those
       components for anomalies that are indicative of malicious acts, natural disasters,
@@ -597,12 +597,12 @@
 - model: conformity.requirement
   fields:
     code: "3"
-    name: SOC2AC-CC7-CC7.3
+    name: "SOC2R22-CC7-3"
     order: 3
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-CC7"
+    - "SOC2R22-CC7"
     title: CC7.3
     description: The entity evaluates security events to determine whether they could
       or have resulted in a failure of the entity to meet its objectives (security
@@ -614,12 +614,12 @@
 - model: conformity.requirement
   fields:
     code: "4"
-    name: SOC2AC-CC7-CC7.4
+    name: "SOC2R22-CC7-4"
     order: 4
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-CC7"
+    - "SOC2R22-CC7"
     title: CC7.4
     description: The entity responds to identified security incidents by executing
       a defined incident-response program to understand, contain, remediate, and communicate
@@ -631,12 +631,12 @@
 - model: conformity.requirement
   fields:
     code: "5"
-    name: SOC2AC-CC7-CC7.5
+    name: "SOC2R22-CC7-5"
     order: 5
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-CC7"
+    - "SOC2R22-CC7"
     title: CC7.5
     description: The entity identifies, develops, and implements activities to recover
       from identified security incidents.
@@ -647,12 +647,12 @@
 - model: conformity.requirement
   fields:
     code: "CC8"
-    name: SOC2AC-CC8
+    name: "SOC2R22-CC8"
     order: 8
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC"
+    - "SOC2R22"
     title: Change Management
     description: ''
     level: 1
@@ -662,12 +662,12 @@
 - model: conformity.requirement
   fields:
     code: "1"
-    name: SOC2AC-CC8-CC8.1
+    name: "SOC2R22-CC8-1"
     order: 1
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-CC8"
+    - "SOC2R22-CC8"
     title: CC8.1
     description: The entity authorizes, designs, develops or acquires, configures,
       documents, tests, approves, and implements changes to infrastructure, data,
@@ -679,12 +679,12 @@
 - model: conformity.requirement
   fields:
     code: "CC9"
-    name: SOC2AC-CC9
+    name: "SOC2R22-CC9"
     order: 9
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC"
+    - "SOC2R22"
     title: Risk Mitigation
     description: ''
     level: 1
@@ -694,12 +694,12 @@
 - model: conformity.requirement
   fields:
     code: "1"
-    name: SOC2AC-CC9-CC9.1
+    name: "SOC2R22-CC9-1"
     order: 1
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-CC9"
+    - "SOC2R22-CC9"
     title: CC9.1
     description: The entity identifies, selects, and develops risk mitigation activities
       for risks arising from potential business disruptions.
@@ -710,12 +710,12 @@
 - model: conformity.requirement
   fields:
     code: "2"
-    name: SOC2AC-CC9-CC9.2
+    name: "SOC2R22-CC9-2"
     order: 2
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-CC9"
+    - "SOC2R22-CC9"
     title: CC9.2
     description: The entity assesses and manages risks associated with vendors and
       business partners.
@@ -726,12 +726,12 @@
 - model: conformity.requirement
   fields:
     code: "A"
-    name: SOC2AC-A
+    name: "SOC2R22-A"
     order: 10
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC"
+    - "SOC2R22"
     title: Additional Criteria for Avalability
     description: ''
     level: 1
@@ -741,12 +741,12 @@
 - model: conformity.requirement
   fields:
     code: "A1.1"
-    name: SOC2AC-A-A1.1
+    name: "SOC2R22-A-A1.1"
     order: 1
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-A"
+    - "SOC2R22-A"
     title: A1.1
     description: The entity maintains, monitors, and evaluates current processing
       capacity and use of system components (infrastructure, data, and software) to
@@ -759,12 +759,12 @@
 - model: conformity.requirement
   fields:
     code: "A1.2"
-    name: SOC2AC-A-A1.2
+    name: "SOC2R22-A-A1.2"
     order: 2
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-A"
+    - "SOC2R22-A"
     title: A1.2
     description: The entity authorizes, designs, develops or acquires, implements,
       operates, approves, maintains, and monitors environmental protections, software,
@@ -776,12 +776,12 @@
 - model: conformity.requirement
   fields:
     code: "A1.3"
-    name: SOC2AC-A-A1.3
+    name: "SOC2R22-A-A1.3"
     order: 3
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-A"
+    - "SOC2R22-A"
     title: A1.3
     description: The entity tests recovery plan procedures supporting system recovery
       to meet its objectives.
@@ -792,12 +792,12 @@
 - model: conformity.requirement
   fields:
     code: "C"
-    name: SOC2AC-C
+    name: "SOC2R22-C"
     order: 11
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC"
+    - "SOC2R22"
     title: Additional Criteria for Confidentiality
     description: ''
     level: 1
@@ -807,12 +807,12 @@
 - model: conformity.requirement
   fields:
     code: "C1.1"
-    name: SOC2AC-C-C1.1
+    name: "SOC2R22-C-C1.1"
     order: 1
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-C"
+    - "SOC2R22-C"
     title: C1.1
     description: The entity identifies and maintains confidential information to meet
       the entity’s objectives related to confidentiality.
@@ -823,12 +823,12 @@
 - model: conformity.requirement
   fields:
     code: "C1.2"
-    name: SOC2AC-C-C1.2
+    name: "SOC2R22-C-C1.2"
     order: 2
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-C"
+    - "SOC2R22-C"
     title: C1.2
     description: The entity disposes of confidential information to meet the entity’s
       objectives related to confidentiality.
@@ -839,12 +839,12 @@
 - model: conformity.requirement
   fields:
     code: "PI"
-    name: SOC2AC-PI
+    name: "SOC2R22-PI"
     order: 12
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC"
+    - "SOC2R22"
     title: Additional Criteria for Processing Integrity  (OVER THE PROVISION OF SERVICES
       OR THE PRODUCTION, MANUFACTURING, OR DISTRIBUTION OF GOODS)
     description: ''
@@ -855,12 +855,12 @@
 - model: conformity.requirement
   fields:
     code: "PI1.1"
-    name: SOC2AC-PI-PI1.1
+    name: "SOC2R22-PI-PI1.1"
     order: 1
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-PI"
+    - "SOC2R22-PI"
     title: PI1.1
     description: The entity obtains or generates, uses, and communicates relevant,
       quality information regarding the objectives related to processing, including
@@ -873,12 +873,12 @@
 - model: conformity.requirement
   fields:
     code: "PI1.2"
-    name: SOC2AC-PI-PI1.2
+    name: "SOC2R22-PI-PI1.2"
     order: 2
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-PI"
+    - "SOC2R22-PI"
     title: PI1.2
     description: The entity implements policies and procedures over system inputs,
       including controls over completeness and accuracy, to result in products, services,
@@ -890,12 +890,12 @@
 - model: conformity.requirement
   fields:
     code: "PI1.3"
-    name: SOC2AC-PI-PI1.3
+    name: "SOC2R22-PI-PI1.3"
     order: 3
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-PI"
+    - "SOC2R22-PI"
     title: PI1.3
     description: The entity implements policies and procedures over system processing
       to result in products, services, and reporting to meet the entity’s objectives.
@@ -906,12 +906,12 @@
 - model: conformity.requirement
   fields:
     code: "PI1.4"
-    name: SOC2AC-PI-PI1.4
+    name: "SOC2R22-PI-PI1.4"
     order: 4
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-PI"
+    - "SOC2R22-PI"
     title: PI1.4
     description: The entity implements policies and procedures to make available or
       deliver output completely, accurately, and timely in accordance with specifications
@@ -923,12 +923,12 @@
 - model: conformity.requirement
   fields:
     code: "PI1.5"
-    name: SOC2AC-PI-PI1.5
+    name: "SOC2R22-PI-PI1.5"
     order: 5
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-PI"
+    - "SOC2R22-PI"
     title: PI1.5
     description: The entity implements policies and procedures to store inputs, items
       in processing, and outputs completely, accurately, and timely in accordance
@@ -940,12 +940,12 @@
 - model: conformity.requirement
   fields:
     code: "P"
-    name: SOC2AC-P
+    name: "SOC2R22-P"
     order: 13
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC"
+    - "SOC2R22"
     title: Additional Criteria for Privacity
     description: ''
     level: 1
@@ -955,12 +955,12 @@
 - model: conformity.requirement
   fields:
     code: "P1.0"
-    name: SOC2AC-P-P1.0
+    name: "SOC2R22-P-P1.0"
     order: 1
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-P"
+    - "SOC2R22-P"
     title: P1.0
     description: Privacy Criteria Related to Notice and Communication of Objectives
       Related to Privacy
@@ -971,12 +971,12 @@
 - model: conformity.requirement
   fields:
     code: "1"
-    name: SOC2AC-P-P1.0-P1.1
+    name: "SOC2R22-P-P1.0-1"
     order: 1
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-P-P1.0"
+    - "SOC2R22-P-P1.0"
     title: P1.1
     description: The entity provides notice to data subjects about its privacy practices
       to meet the entity’s objectives related to privacy. The notice is updated and
@@ -990,12 +990,12 @@
 - model: conformity.requirement
   fields:
     code: "P2.0"
-    name: SOC2AC-P-P2.0
+    name: "SOC2R22-P-P2.0"
     order: 2
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-P"
+    - "SOC2R22-P"
     title: P2.0
     description: Privacy Criteria Related to Choice and Consent
     level: 2
@@ -1005,12 +1005,12 @@
 - model: conformity.requirement
   fields:
     code: "1"
-    name: SOC2AC-P-P2.0-P2.1
+    name: "SOC2R22-P-P2.0-1"
     order: 1
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-P-P2.0"
+    - "SOC2R22-P-P2.0"
     title: P2.1
     description: The entity communicates choices available regarding the collection,
       use, retention, disclosure, and disposal of personal information to the data
@@ -1028,12 +1028,12 @@
 - model: conformity.requirement
   fields:
     code: "P3.0"
-    name: SOC2AC-P-P3.0
+    name: "SOC2R22-P-P3.0"
     order: 3
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-P"
+    - "SOC2R22-P"
     title: P3.0
     description: Privacy Criteria Related to Collection
     level: 2
@@ -1043,12 +1043,12 @@
 - model: conformity.requirement
   fields:
     code: "1"
-    name: SOC2AC-P-P3.0-P3.1
+    name: "SOC2R22-P-P3.0-1"
     order: 1
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-P-P3.0"
+    - "SOC2R22-P-P3.0"
     title: P3.1
     description: Personal information is collected consistent with the entity’s objectives
       related to privacy.
@@ -1059,12 +1059,12 @@
 - model: conformity.requirement
   fields:
     code: "2"
-    name: SOC2AC-P-P3.0-P3.2
+    name: "SOC2R22-P-P3.0-2"
     order: 2
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-P-P3.0"
+    - "SOC2R22-P-P3.0"
     title: P3.2
     description: For information requiring explicit consent, the entity communicates
       the need for such consent as well as the consequences of a failure to provide
@@ -1078,12 +1078,12 @@
 - model: conformity.requirement
   fields:
     code: "P4.0"
-    name: SOC2AC-P-P4.0
+    name: "SOC2R22-P-P4.0"
     order: 4
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-P"
+    - "SOC2R22-P"
     title: P4.0
     description: Privacy Criteria Related to Use, Retention, and Disposal
     level: 2
@@ -1093,12 +1093,12 @@
 - model: conformity.requirement
   fields:
     code: "1"
-    name: SOC2AC-P-P4.0-P4.1
+    name: "SOC2R22-P-P4.0-1"
     order: 1
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-P-P4.0"
+    - "SOC2R22-P-P4.0"
     title: P4.1
     description: 'The entity limits the use of personal information to the purposes
       identified in the entity’s objectives
@@ -1111,12 +1111,12 @@
 - model: conformity.requirement
   fields:
     code: "2"
-    name: SOC2AC-P-P4.0-P4.2
+    name: "SOC2R22-P-P4.0-2"
     order: 2
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-P-P4.0"
+    - "SOC2R22-P-P4.0"
     title: P4.2
     description: The entity retains personal information consistent with the entity’s
       objectives related to privacy.
@@ -1127,12 +1127,12 @@
 - model: conformity.requirement
   fields:
     code: "3"
-    name: SOC2AC-P-P4.0-P4.3
+    name: "SOC2R22-P-P4.0-3"
     order: 3
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-P-P4.0"
+    - "SOC2R22-P-P4.0"
     title: P4.3
     description: The entity securely disposes of personal information to meet the
       entity’s objectives related to privacy.
@@ -1143,12 +1143,12 @@
 - model: conformity.requirement
   fields:
     code: "P5.0"
-    name: SOC2AC-P-P5.0
+    name: "SOC2R22-P-P5.0"
     order: 5
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-P"
+    - "SOC2R22-P"
     title: P5.0
     description: Privacy Criteria Related to Access
     level: 2
@@ -1158,12 +1158,12 @@
 - model: conformity.requirement
   fields:
     code: "1"
-    name: SOC2AC-P-P5.0-P5.1
+    name: "SOC2R22-P-P5.0-1"
     order: 1
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-P-P5.0"
+    - "SOC2R22-P-P5.0"
     title: P5.1
     description: The entity grants identified and authenticated data subjects the
       ability to access their stored personal information for review and, upon request,
@@ -1178,12 +1178,12 @@
 - model: conformity.requirement
   fields:
     code: "2"
-    name: SOC2AC-P-P5.0-P5.2
+    name: "SOC2R22-P-P5.0-2"
     order: 2
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-P-P5.0"
+    - "SOC2R22-P-P5.0"
     title: P5.2
     description: The entity corrects, amends, or appends personal information based
       on information provided by data subjects and communicates such information to
@@ -1198,12 +1198,12 @@
 - model: conformity.requirement
   fields:
     code: "P6.0"
-    name: SOC2AC-P-P6.0
+    name: "SOC2R22-P-P6.0"
     order: 6
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-P"
+    - "SOC2R22-P"
     title: P6.0
     description: Privacy Criteria Related to Disclosure and Notification
     level: 2
@@ -1213,12 +1213,12 @@
 - model: conformity.requirement
   fields:
     code: "1"
-    name: SOC2AC-P-P6.0-P6.1
+    name: "SOC2R22-P-P6.0-1"
     order: 1
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-P-P6.0"
+    - "SOC2R22-P-P6.0"
     title: P6.1
     description: The entity discloses personal information to third parties with the
       explicit consent of data subjects and such consent is obtained prior to disclosure
@@ -1230,12 +1230,12 @@
 - model: conformity.requirement
   fields:
     code: "2"
-    name: SOC2AC-P-P6.0-P6.2
+    name: "SOC2R22-P-P6.0-2"
     order: 2
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-P-P6.0"
+    - "SOC2R22-P-P6.0"
     title: P6.2
     description: The entity creates and retains a complete, accurate, and timely record
       of authorized disclosures of personal information to meet the entity’s objectives
@@ -1247,12 +1247,12 @@
 - model: conformity.requirement
   fields:
     code: "3"
-    name: SOC2AC-P-P6.0-P6.3
+    name: "SOC2R22-P-P6.0-3"
     order: 3
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-P-P6.0"
+    - "SOC2R22-P-P6.0"
     title: P6.3
     description: The entity creates and retains a complete, accurate, and timely record
       of detected or reported unauthorized disclosures (including breaches) of personal
@@ -1264,12 +1264,12 @@
 - model: conformity.requirement
   fields:
     code: "4"
-    name: SOC2AC-P-P6.0-P6.4
+    name: "SOC2R22-P-P6.0-4"
     order: 4
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-P-P6.0"
+    - "SOC2R22-P-P6.0"
     title: P6.4
     description: The entity obtains privacy commitments from vendors and other third
       parties who have access to personal information to meet the entity’s objectives
@@ -1282,12 +1282,12 @@
 - model: conformity.requirement
   fields:
     code: "5"
-    name: SOC2AC-P-P6.0-P6.5
+    name: "SOC2R22-P-P6.0-5"
     order: 5
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-P-P6.0"
+    - "SOC2R22-P-P6.0"
     title: P6.5
     description: The entity obtains commitments from vendors and other third parties
       with access to personal information to notify the entity in the event of actual
@@ -1301,12 +1301,12 @@
 - model: conformity.requirement
   fields:
     code: "6"
-    name: SOC2AC-P-P6.0-P6.6
+    name: "SOC2R22-P-P6.0-6"
     order: 6
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-P-P6.0"
+    - "SOC2R22-P-P6.0"
     title: P6.6
     description: The entity provides notification of breaches and incidents to affected
       data subjects, regulators, and others to meet the entity’s objectives related
@@ -1318,12 +1318,12 @@
 - model: conformity.requirement
   fields:
     code: "7"
-    name: SOC2AC-P-P6.0-P6.7
+    name: "SOC2R22-P-P6.0-7"
     order: 7
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-P-P6.0"
+    - "SOC2R22-P-P6.0"
     title: P6.7
     description: The entity provides data subjects with an accounting of the personal
       information held and disclosure of the data subjects’ personal information,
@@ -1336,12 +1336,12 @@
 - model: conformity.requirement
   fields:
     code: "P7.0"
-    name: SOC2AC-P-P7.0
+    name: "SOC2R22-P-P7.0"
     order: 7
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-P"
+    - "SOC2R22-P"
     title: P7.0
     description: Privacy Criteria Related to Quality
     level: 2
@@ -1351,12 +1351,12 @@
 - model: conformity.requirement
   fields:
     code: "1"
-    name: SOC2AC-P-P7.0-P7.1
+    name: "SOC2R22-P-P7.0-1"
     order: 1
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-P-P7.0"
+    - "SOC2R22-P-P7.0"
     title: P7.1
     description: The entity collects and maintains accurate, up-to-date, complete,
       and relevant personal information to meet the entity’s objectives related to
@@ -1368,12 +1368,12 @@
 - model: conformity.requirement
   fields:
     code: "P8.0"
-    name: SOC2AC-P-P8.0
+    name: "SOC2R22-P-P8.0"
     order: 8
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-P"
+    - "SOC2R22-P"
     title: P8.0
     description: Privacy Criteria Related to Monitoring and Enforcement
     level: 2
@@ -1383,12 +1383,12 @@
 - model: conformity.requirement
   fields:
     code: "1"
-    name: SOC2AC-P-P8.0-P8.1
+    name: "SOC2R22-P-P8.0-1"
     order: 1
     framework:
-    - SOC2-2017 Trust Services Criteria (revision 2022)
+    - "AICPA Trust Services Criteria 2017 (2022 revision)"
     parent:
-    - "SOC2AC-P-P8.0"
+    - "SOC2R22-P-P8.0"
     title: P8.1
     description: The entity implements a process for receiving, addressing, resolving,
       and communicating the resolution of inquiries, complaints, and disputes from
