@@ -8,6 +8,7 @@
     publish_by: "ISO/IEC"
     type: INT
     language: en
+    source_url: "https://www.iso.org/standard/42001"
 - model: conformity.requirement
   fields:
     code: "ISO42001"
