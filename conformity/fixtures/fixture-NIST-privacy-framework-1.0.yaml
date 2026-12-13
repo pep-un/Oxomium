@@ -10,7 +10,7 @@
     language: en
 - model: conformity.requirement
   fields:
-    code: NIST62
+    code: "NISTPF"
     name: NIST62
     order: 1
     framework:
@@ -40,7 +40,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.IM-P
+    code: "IM-P"
     name: NIST62-ID-P-ID.IM-P
     order: 1
     framework:
@@ -56,7 +56,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.IM-P1
+    code: "1"
     name: NIST62-ID-P-ID.IM-P-ID.IM-P1
     order: 1
     framework:
@@ -71,7 +71,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.IM-P2
+    code: "2"
     name: NIST62-ID-P-ID.IM-P-ID.IM-P2
     order: 2
     framework:
@@ -89,7 +89,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.IM-P3
+    code: "3"
     name: NIST62-ID-P-ID.IM-P-ID.IM-P3
     order: 3
     framework:
@@ -105,7 +105,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.IM-P4
+    code: "4"
     name: NIST62-ID-P-ID.IM-P-ID.IM-P4
     order: 4
     framework:
@@ -120,7 +120,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.IM-P5
+    code: "5"
     name: NIST62-ID-P-ID.IM-P-ID.IM-P5
     order: 5
     framework:
@@ -135,7 +135,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.IM-P6
+    code: "6"
     name: NIST62-ID-P-ID.IM-P-ID.IM-P6
     order: 6
     framework:
@@ -150,7 +150,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.IM-P7
+    code: "7"
     name: NIST62-ID-P-ID.IM-P-ID.IM-P7
     order: 7
     framework:
@@ -166,7 +166,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.IM-P8
+    code: "8"
     name: NIST62-ID-P-ID.IM-P-ID.IM-P8
     order: 8
     framework:
@@ -184,7 +184,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.BE-P
+    code: "BE-P"
     name: NIST62-ID-P-ID.BE-P
     order: 2
     framework:
@@ -201,7 +201,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.BE-P1
+    code: "1"
     name: NIST62-ID-P-ID.BE-P-ID.BE-P1
     order: 1
     framework:
@@ -217,7 +217,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.BE-P2
+    code: "2"
     name: NIST62-ID-P-ID.BE-P-ID.BE-P2
     order: 2
     framework:
@@ -233,7 +233,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.BE-P3
+    code: "3"
     name: NIST62-ID-P-ID.BE-P-ID.BE-P3
     order: 3
     framework:
@@ -249,7 +249,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.RA-P
+    code: "RA-P"
     name: NIST62-ID-P-ID.RA-P
     order: 3
     framework:
@@ -267,7 +267,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.RA-P1
+    code: "1"
     name: NIST62-ID-P-ID.RA-P-ID.RA-P1
     order: 1
     framework:
@@ -285,7 +285,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.RA-P2
+    code: "2"
     name: NIST62-ID-P-ID.RA-P-ID.RA-P2
     order: 2
     framework:
@@ -301,7 +301,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.RA-P3
+    code: "3"
     name: NIST62-ID-P-ID.RA-P-ID.RA-P3
     order: 3
     framework:
@@ -316,7 +316,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.RA-P4
+    code: "4"
     name: NIST62-ID-P-ID.RA-P-ID.RA-P4
     order: 4
     framework:
@@ -332,7 +332,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.RA-P5
+    code: "5"
     name: NIST62-ID-P-ID.RA-P-ID.RA-P5
     order: 5
     framework:
@@ -347,7 +347,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.DE-P
+    code: "DE-P"
     name: NIST62-ID-P-ID.DE-P
     order: 4
     framework:
@@ -366,7 +366,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.DE-P1
+    code: "1"
     name: NIST62-ID-P-ID.DE-P-ID.DE-P1
     order: 1
     framework:
@@ -383,7 +383,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.DE-P2
+    code: "2"
     name: NIST62-ID-P-ID.DE-P-ID.DE-P2
     order: 2
     framework:
@@ -400,7 +400,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.DE-P3
+    code: "3"
     name: NIST62-ID-P-ID.DE-P-ID.DE-P3
     order: 3
     framework:
@@ -417,7 +417,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.DE-P4
+    code: "4"
     name: NIST62-ID-P-ID.DE-P-ID.DE-P4
     order: 4
     framework:
@@ -433,7 +433,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.DE-P5
+    code: "5"
     name: NIST62-ID-P-ID.DE-P-ID.DE-P5
     order: 5
     framework:
@@ -467,7 +467,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.PO-P
+    code: "PO-P"
     name: NIST62-GV-P-GV.PO-P
     order: 1
     framework:
@@ -484,7 +484,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.PO-P1
+    code: "1"
     name: NIST62-GV-P-GV.PO-P-GV.PO-P1
     order: 1
     framework:
@@ -501,7 +501,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.PO-P2
+    code: "2"
     name: NIST62-GV-P-GV.PO-P-GV.PO-P2
     order: 2
     framework:
@@ -517,7 +517,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.PO-P3
+    code: "3"
     name: NIST62-GV-P-GV.PO-P-GV.PO-P3
     order: 3
     framework:
@@ -533,7 +533,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.PO-P4
+    code: "4"
     name: NIST62-GV-P-GV.PO-P-GV.PO-P4
     order: 4
     framework:
@@ -549,7 +549,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.PO-P5
+    code: "5"
     name: NIST62-GV-P-GV.PO-P-GV.PO-P5
     order: 5
     framework:
@@ -565,7 +565,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.PO-P6
+    code: "6"
     name: NIST62-GV-P-GV.PO-P-GV.PO-P6
     order: 6
     framework:
@@ -581,7 +581,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.RM-P
+    code: "RM-P"
     name: NIST62-GV-P-GV.RM-P
     order: 2
     framework:
@@ -597,7 +597,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.RM-P1
+    code: "1"
     name: NIST62-GV-P-GV.RM-P-GV.RM-P1
     order: 1
     framework:
@@ -613,7 +613,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.RM-P2
+    code: "2"
     name: NIST62-GV-P-GV.RM-P-GV.RM-P2
     order: 2
     framework:
@@ -628,7 +628,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.RM-P3
+    code: "3"
     name: NIST62-GV-P-GV.RM-P-GV.RM-P3
     order: 3
     framework:
@@ -644,7 +644,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.AT-P
+    code: "AT-P"
     name: NIST62-GV-P-GV.AT-P
     order: 3
     framework:
@@ -662,7 +662,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.AT-P1
+    code: "1"
     name: NIST62-GV-P-GV.AT-P-GV.AT-P1
     order: 1
     framework:
@@ -677,7 +677,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.AT-P2
+    code: "2"
     name: NIST62-GV-P-GV.AT-P-GV.AT-P2
     order: 2
     framework:
@@ -692,7 +692,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.AT-P3
+    code: "3"
     name: NIST62-GV-P-GV.AT-P-GV.AT-P3
     order: 3
     framework:
@@ -707,7 +707,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.AT-P4
+    code: "4"
     name: NIST62-GV-P-GV.AT-P-GV.AT-P4
     order: 4
     framework:
@@ -723,7 +723,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.MT-P
+    code: "MT-P"
     name: NIST62-GV-P-GV.MT-P
     order: 4
     framework:
@@ -740,7 +740,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.MT-P1
+    code: "1"
     name: NIST62-GV-P-GV.MT-P-GV.MT-P1
     order: 1
     framework:
@@ -758,7 +758,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.MT-P2
+    code: "2"
     name: NIST62-GV-P-GV.MT-P-GV.MT-P2
     order: 2
     framework:
@@ -774,7 +774,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.MT-P3
+    code: "3"
     name: NIST62-GV-P-GV.MT-P-GV.MT-P3
     order: 3
     framework:
@@ -790,7 +790,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.MT-P4
+    code: "4"
     name: NIST62-GV-P-GV.MT-P-GV.MT-P4
     order: 4
     framework:
@@ -806,7 +806,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.MT-P5
+    code: "5"
     name: NIST62-GV-P-GV.MT-P-GV.MT-P5
     order: 5
     framework:
@@ -824,7 +824,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.MT-P6
+    code: "6"
     name: NIST62-GV-P-GV.MT-P-GV.MT-P6
     order: 6
     framework:
@@ -840,7 +840,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.MT-P7
+    code: "7"
     name: NIST62-GV-P-GV.MT-P-GV.MT-P7
     order: 7
     framework:
@@ -874,7 +874,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.PO-P
+    code: "PO-P"
     name: NIST62-CT-P-CT.PO-P
     order: 1
     framework:
@@ -892,7 +892,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.PO-P1
+    code: "1"
     name: NIST62-CT-P-CT.PO-P-CT.PO-P1
     order: 1
     framework:
@@ -909,7 +909,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.PO-P2
+    code: "2"
     name: NIST62-CT-P-CT.PO-P-CT.PO-P2
     order: 2
     framework:
@@ -926,7 +926,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.PO-P3
+    code: "3"
     name: NIST62-CT-P-CT.PO-P-CT.PO-P3
     order: 3
     framework:
@@ -942,7 +942,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.PO-P4
+    code: "4"
     name: NIST62-CT-P-CT.PO-P-CT.PO-P4
     order: 4
     framework:
@@ -958,7 +958,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.DM-P
+    code: "DM-P"
     name: NIST62-CT-P-CT.DM-P
     order: 2
     framework:
@@ -975,7 +975,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.DM-P1
+    code: "1"
     name: NIST62-CT-P-CT.DM-P-CT.DM-P1
     order: 1
     framework:
@@ -990,7 +990,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.DM-P2
+    code: "2"
     name: NIST62-CT-P-CT.DM-P-CT.DM-P2
     order: 2
     framework:
@@ -1005,7 +1005,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.DM-P3
+    code: "3"
     name: NIST62-CT-P-CT.DM-P-CT.DM-P3
     order: 3
     framework:
@@ -1020,7 +1020,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.DM-P4
+    code: "4"
     name: NIST62-CT-P-CT.DM-P-CT.DM-P4
     order: 4
     framework:
@@ -1035,7 +1035,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.DM-P5
+    code: "5"
     name: NIST62-CT-P-CT.DM-P-CT.DM-P5
     order: 5
     framework:
@@ -1050,7 +1050,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.DM-P6
+    code: "6"
     name: NIST62-CT-P-CT.DM-P-CT.DM-P6
     order: 6
     framework:
@@ -1065,7 +1065,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.DM-P7
+    code: "7"
     name: NIST62-CT-P-CT.DM-P-CT.DM-P7
     order: 7
     framework:
@@ -1081,7 +1081,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.DM-P8
+    code: "8"
     name: NIST62-CT-P-CT.DM-P-CT.DM-P8
     order: 8
     framework:
@@ -1097,7 +1097,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.DM-P9
+    code: "9"
     name: NIST62-CT-P-CT.DM-P-CT.DM-P9
     order: 9
     framework:
@@ -1113,7 +1113,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.DM-P10
+    code: "10"
     name: NIST62-CT-P-CT.DM-P-CT.DM-P10
     order: 10
     framework:
@@ -1129,7 +1129,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.DP-P
+    code: "DP-P"
     name: NIST62-CT-P-CT.DP-P
     order: 3
     framework:
@@ -1146,7 +1146,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.DP-P1
+    code: "1"
     name: NIST62-CT-P-CT.DP-P-CT.DP-P1
     order: 1
     framework:
@@ -1162,7 +1162,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.DP-P2
+    code: "2"
     name: NIST62-CT-P-CT.DP-P-CT.DP-P2
     order: 2
     framework:
@@ -1178,7 +1178,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.DP-P3
+    code: "3"
     name: NIST62-CT-P-CT.DP-P-CT.DP-P3
     order: 3
     framework:
@@ -1195,7 +1195,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.DP-P4
+    code: "4"
     name: NIST62-CT-P-CT.DP-P-CT.DP-P4
     order: 4
     framework:
@@ -1211,7 +1211,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.DP-P5
+    code: "5"
     name: NIST62-CT-P-CT.DP-P-CT.DP-P5
     order: 5
     framework:
@@ -1243,7 +1243,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM.PO-P
+    code: "PO-P"
     name: NIST62-CM-P-CM.PO-P
     order: 1
     framework:
@@ -1261,7 +1261,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM.PO-P1
+    code: "1"
     name: NIST62-CM-P-CM.PO-P-CM.PO-P1
     order: 1
     framework:
@@ -1278,7 +1278,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM.PO-P2
+    code: "2"
     name: NIST62-CM-P-CM.PO-P-CM.PO-P2
     order: 2
     framework:
@@ -1294,7 +1294,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM.AW-P
+    code: "AW-P"
     name: NIST62-CM-P-CM.AW-P
     order: 2
     framework:
@@ -1312,7 +1312,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM.AW-P1
+    code: "1"
     name: NIST62-CM-P-CM.AW-P-CM.AW-P1
     order: 1
     framework:
@@ -1330,7 +1330,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM.AW-P2
+    code: "2"
     name: NIST62-CM-P-CM.AW-P-CM.AW-P2
     order: 2
     framework:
@@ -1347,7 +1347,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM.AW-P3
+    code: "3"
     name: NIST62-CM-P-CM.AW-P-CM.AW-P3
     order: 3
     framework:
@@ -1362,7 +1362,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM.AW-P4
+    code: "4"
     name: NIST62-CM-P-CM.AW-P-CM.AW-P4
     order: 4
     framework:
@@ -1378,7 +1378,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM.AW-P5
+    code: "5"
     name: NIST62-CM-P-CM.AW-P-CM.AW-P5
     order: 5
     framework:
@@ -1394,7 +1394,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM.AW-P6
+    code: "6"
     name: NIST62-CM-P-CM.AW-P-CM.AW-P6
     order: 6
     framework:
@@ -1410,7 +1410,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM.AW-P7
+    code: "7"
     name: NIST62-CM-P-CM.AW-P-CM.AW-P7
     order: 7
     framework:
@@ -1426,7 +1426,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM.AW-P8
+    code: "8"
     name: NIST62-CM-P-CM.AW-P-CM.AW-P8
     order: 8
     framework:
@@ -1458,7 +1458,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.PO-P
+    code: "PO-P"
     name: NIST62-PR-P-PR.PO-P
     order: 1
     framework:
@@ -1475,7 +1475,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.PO-P1
+    code: "1"
     name: NIST62-PR-P-PR.PO-P-PR.PO-P1
     order: 1
     framework:
@@ -1491,7 +1491,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.PO-P2
+    code: "2"
     name: NIST62-PR-P-PR.PO-P-PR.PO-P2
     order: 2
     framework:
@@ -1506,7 +1506,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.PO-P3
+    code: "3"
     name: NIST62-PR-P-PR.PO-P-PR.PO-P3
     order: 3
     framework:
@@ -1521,7 +1521,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.PO-P4
+    code: "4"
     name: NIST62-PR-P-PR.PO-P-PR.PO-P4
     order: 4
     framework:
@@ -1537,7 +1537,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.PO-P5
+    code: "5"
     name: NIST62-PR-P-PR.PO-P-PR.PO-P5
     order: 5
     framework:
@@ -1552,7 +1552,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.PO-P6
+    code: "6"
     name: NIST62-PR-P-PR.PO-P-PR.PO-P6
     order: 6
     framework:
@@ -1567,7 +1567,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.PO-P7
+    code: "7"
     name: NIST62-PR-P-PR.PO-P-PR.PO-P7
     order: 7
     framework:
@@ -1584,7 +1584,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.PO-P8
+    code: "8"
     name: NIST62-PR-P-PR.PO-P-PR.PO-P8
     order: 8
     framework:
@@ -1599,7 +1599,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.PO-P9
+    code: "9"
     name: NIST62-PR-P-PR.PO-P-PR.PO-P9
     order: 9
     framework:
@@ -1615,7 +1615,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.PO-P10
+    code: "10"
     name: NIST62-PR-P-PR.PO-P-PR.PO-P10
     order: 10
     framework:
@@ -1630,7 +1630,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.AC-P
+    code: "AC-P"
     name: NIST62-PR-P-PR.AC-P
     order: 2
     framework:
@@ -1647,7 +1647,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.AC-P1
+    code: "1"
     name: NIST62-PR-P-PR.AC-P-PR.AC-P1
     order: 1
     framework:
@@ -1663,7 +1663,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.AC-P2
+    code: "2"
     name: NIST62-PR-P-PR.AC-P-PR.AC-P2
     order: 2
     framework:
@@ -1678,7 +1678,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.AC-P3
+    code: "3"
     name: NIST62-PR-P-PR.AC-P-PR.AC-P3
     order: 3
     framework:
@@ -1693,7 +1693,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.AC-P4
+    code: "4"
     name: NIST62-PR-P-PR.AC-P-PR.AC-P4
     order: 4
     framework:
@@ -1709,7 +1709,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.AC-P5
+    code: "5"
     name: NIST62-PR-P-PR.AC-P-PR.AC-P5
     order: 5
     framework:
@@ -1725,7 +1725,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.AC-P6
+    code: "6"
     name: NIST62-PR-P-PR.AC-P-PR.AC-P6
     order: 6
     framework:
@@ -1742,7 +1742,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.DS-P
+    code: "DS-P"
     name: NIST62-PR-P-PR.DS-P
     order: 3
     framework:
@@ -1759,7 +1759,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.DS-P1
+    code: "1"
     name: NIST62-PR-P-PR.DS-P-PR.DS-P1
     order: 1
     framework:
@@ -1774,7 +1774,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.DS-P2
+    code: "2"
     name: NIST62-PR-P-PR.DS-P-PR.DS-P2
     order: 2
     framework:
@@ -1789,7 +1789,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.DS-P3
+    code: "3"
     name: NIST62-PR-P-PR.DS-P-PR.DS-P3
     order: 3
     framework:
@@ -1805,7 +1805,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.DS-P4
+    code: "4"
     name: NIST62-PR-P-PR.DS-P-PR.DS-P4
     order: 4
     framework:
@@ -1820,7 +1820,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.DS-P5
+    code: "5"
     name: NIST62-PR-P-PR.DS-P-PR.DS-P5
     order: 5
     framework:
@@ -1835,7 +1835,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.DS-P6
+    code: "6"
     name: NIST62-PR-P-PR.DS-P-PR.DS-P6
     order: 6
     framework:
@@ -1851,7 +1851,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.DS-P7
+    code: "7"
     name: NIST62-PR-P-PR.DS-P-PR.DS-P7
     order: 7
     framework:
@@ -1867,7 +1867,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.DS-P8
+    code: "8"
     name: NIST62-PR-P-PR.DS-P-PR.DS-P8
     order: 8
     framework:
@@ -1882,7 +1882,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.MA-P
+    code: "MA-P"
     name: NIST62-PR-P-PR.MA-P
     order: 4
     framework:
@@ -1898,7 +1898,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.MA-P1
+    code: "1"
     name: NIST62-PR-P-PR.MA-P-PR.MA-P1
     order: 1
     framework:
@@ -1914,7 +1914,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.MA-P2
+    code: "2"
     name: NIST62-PR-P-PR.MA-P-PR.MA-P2
     order: 2
     framework:
@@ -1930,7 +1930,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.PT-P
+    code: "PT-P"
     name: NIST62-PR-P-PR.PT-P
     order: 5
     framework:
@@ -1947,7 +1947,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.PT-P1
+    code: "1"
     name: NIST62-PR-P-PR.PT-P-PR.PT-P1
     order: 1
     framework:
@@ -1963,7 +1963,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.PT-P2
+    code: "2"
     name: NIST62-PR-P-PR.PT-P-PR.PT-P2
     order: 2
     framework:
@@ -1979,7 +1979,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.PT-P3
+    code: "3"
     name: NIST62-PR-P-PR.PT-P-PR.PT-P3
     order: 3
     framework:
@@ -1994,7 +1994,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.PT-P4
+    code: "4"
     name: NIST62-PR-P-PR.PT-P-PR.PT-P4
     order: 4
     framework:
