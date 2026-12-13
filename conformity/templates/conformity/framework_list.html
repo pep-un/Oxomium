@@ -1,8 +1,63 @@
 {% extends "conformity/main.html" %}
-{% load ui_tags %}{% load render_table from django_tables2 %}
+{% load ui_tags %}
 {% block header %}<h1 class="h1 bi bi-card-checklist"> Frameworks</h1>{% endblock %}
 {% block content %}
 {% route_url 'conformity:framework_export' as export_url %}
 {% include "includes/list_toolbar.html" with export_url=export_url filter=filter total_count=result_total_count visible_count=result_visible_count is_paginated=result_is_paginated %}
-{% if object_list %}{% render_table table %}{% else %}{% include "includes/empty_state.html" with empty_message="No frameworks are available." %}{% endif %}
+
+{% if object_list %}
+<div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mb-4" aria-label="Framework cards">
+    {% for framework in table.page.object_list %}
+    <div class="col">
+        <article class="card h-100 shadow-sm">
+            <div class="card-body d-flex flex-column">
+                <h2 class="h5 card-title mb-2">
+                    <a class="stretched-link text-decoration-none" href="{% url 'conformity:framework_detail' framework.pk %}">{{ framework.name }}</a>
+                </h2>
+                <p class="text-muted small mb-2">
+                    {% if framework.publish_by %}Published by {{ framework.publish_by }}{% else %}Publisher not specified{% endif %}
+                </p>
+                <div class="mb-2" aria-label="Framework tags">
+                    {% for tag in framework.tags.all %}
+                    <span class="badge text-bg-light border me-1 mb-1">{{ tag.name }}</span>
+                    {% empty %}
+                    <span class="small text-muted">No tags</span>
+                    {% endfor %}
+                </div>
+                {% if framework.card_summary %}
+                <p class="card-text small text-body-secondary mb-3">{{ framework.card_summary|striptags|truncatechars:220 }}</p>
+                {% else %}
+                <p class="card-text small text-muted mb-3">No overview available for this framework.</p>
+                {% endif %}
+                <div class="mt-auto d-flex flex-wrap gap-2 small text-muted border-top pt-2">
+                    <span>{{ framework.get_type_display }}</span>
+                    <span aria-hidden="true">·</span>
+                    <span>{{ framework.terminal_count }} requirements</span>
+                    {% if framework.version %}<span aria-hidden="true">·</span><span>Version {{ framework.version }}</span>{% endif %}
+                </div>
+            </div>
+        </article>
+    </div>
+    {% endfor %}
+</div>
+{% if table.page.has_other_pages %}
+<nav aria-label="Framework pagination">
+    <ul class="pagination justify-content-center flex-wrap">
+        <li class="page-item{% if not table.page.has_previous %} disabled{% endif %}">
+            {% if table.page.has_previous %}
+            <a class="page-link" href="{% querystring page=table.page.previous_page_number %}">Previous</a>
+            {% else %}<span class="page-link">Previous</span>{% endif %}
+        </li>
+        <li class="page-item disabled"><span class="page-link">Page {{ table.page.number }} of {{ table.paginator.num_pages }}</span></li>
+        <li class="page-item{% if not table.page.has_next %} disabled{% endif %}">
+            {% if table.page.has_next %}
+            <a class="page-link" href="{% querystring page=table.page.next_page_number %}">Next</a>
+            {% else %}<span class="page-link">Next</span>{% endif %}
+        </li>
+    </ul>
+</nav>
+{% endif %}
+{% else %}
+{% include "includes/empty_state.html" with empty_message="No frameworks match the current filters." %}
+{% endif %}
 {% endblock %}
