@@ -1,21 +1,51 @@
-# Curated framework tags. Applied by: python manage.py tagframeworks
-# Only listed framework names are changed; existing unrelated tags are preserved.
+# Curated flat tags for reference frameworks. Apply after loadframeworks with: python manage.py tagframeworks
 tags:
-  cybersecurity: Cybersecurity
-  privacy: Privacy
-  artificial-intelligence: Artificial Intelligence
-  european-union: European Union
-  nist: NIST
-  iso: ISO
-  financial-services: Financial Services
-  compliance: Compliance
-  operational-resilience: Operational Resilience
+  cybersecurity: "Cybersecurity"
+  privacy: "Privacy"
+  artificial-intelligence: "Artificial Intelligence"
+  european-union: "European Union"
+  nist: "NIST"
+  iso: "ISO"
+  financial-services: "Financial Services"
+  healthcare: "Healthcare"
+  compliance: "Compliance"
+  operational-resilience: "Operational Resilience"
 frameworks:
+  "Cbw (NIS2) Control Framework (v1.2)": [cybersecurity, operational-resilience, compliance]
+  "SOC2-2017 Trust Services Criteria (revision 2022)": [cybersecurity, privacy, compliance]
+  "SOC2-2017 Trust Services Criteria": [cybersecurity, privacy, compliance]
+  "Guideline for a healthy IS": [cybersecurity]
+  "RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026": [cybersecurity, compliance]
+  "ITIL 4 Management Practices": [operational-resilience]
+  "BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025": [cybersecurity, operational-resilience, compliance]
+  "ENISA SME Cyber Resilience Maturity Assessment (CRA)": [cybersecurity, european-union, operational-resilience]
   "EU Artificial Intelligence Act (AI Act)": [artificial-intelligence, european-union, compliance]
+  "CER directive (Critical Entities Resilience)": [european-union, operational-resilience, compliance]
+  "Cyber Resilience Act - Annexes (CRA)": [cybersecurity, european-union, compliance]
   "General Data Protection Regulation": [privacy, european-union, compliance]
-  "NIS 2 directive requirements": [cybersecurity, european-union, operational-resilience]
-  "NIST AI RMF 1.0": [artificial-intelligence, nist]
-  "NIST Cybersecurity Framework": [cybersecurity, nist]
-  "ISO 27001": [cybersecurity, iso]
+  "GDPR checklist for data controllers": [privacy, european-union, compliance]
+  "NIS 2 directive requirements": [cybersecurity, european-union, operational-resilience, compliance]
+  "NIS2 - Annex to the Commission Implementing Regulation 2024/2690 with Technical": [cybersecurity, european-union, compliance]
+  "ISO 22301:2019 — Business continuity management systems — Requirements outline": [iso, operational-resilience]
+  "ISO 27001": [iso, cybersecurity]
+  "ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security": [iso, cybersecurity, artificial-intelligence]
+  "ISO 27701-2025 — Privacy information management systems — Requirements and": [iso, privacy]
+  "ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline": [iso, artificial-intelligence]
+  "ISO 9001:2015 — Quality management systems — Requirements outline": [iso, compliance]
+  "International standard ISO/IEC 26585:2026": [iso]
+  "International standard ISO/IEC 27001:2013": [iso, cybersecurity]
+  "International standard ISO/IEC 27001:2022": [iso, cybersecurity]
+  "Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams": [cybersecurity, european-union, compliance]
+  "NIST SP 800-171 Rev. 2": [nist, cybersecurity]
+  "NIST SP 800-171 Rev. 3": [nist, cybersecurity]
+  "NIST AI RMF 1.0": [nist, artificial-intelligence]
+  "NIST CSF v1.1": [nist, cybersecurity]
+  "NIST CSF 2.0 — Journey Threat and Control Library": [nist, cybersecurity]
+  "NIST CSF version 2.0": [nist, cybersecurity]
+  "NIST Cybersecurity Framework": [nist, cybersecurity]
+  "NIST PRIVACY FRAMEWORK 1.0": [nist, privacy]
+  "NIST SP 800-53 revision 5": [nist, cybersecurity, privacy]
+  "NIST SP-800-66 rev2 (HIPAA)": [nist, healthcare, privacy, cybersecurity]
+  "NIST SP 800-82 Annex F": [nist, cybersecurity, operational-resilience]
+  "Secure Software Development Framework (SSDF)": [nist, cybersecurity]
   "Payment Card Industry Data Security Standard (PCI-DSS) 4.0.1": [cybersecurity, financial-services, compliance]
-  "ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline": [artificial-intelligence, iso]
