@@ -42,7 +42,7 @@
     language: en
 - model: conformity.requirement
   fields:
-    code: GDPR
+    code: "GDPRCHK"
     name: GDPR
     order: 1
     framework:
@@ -56,7 +56,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node2
+    code: "LBT"
     name: GDPR-node2
     order: 1
     framework:
@@ -71,7 +71,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node3
+    code: "01"
     name: GDPR-node2-node3
     order: 1
     framework:
@@ -98,7 +98,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node4
+    code: "02"
     name: GDPR-node2-node4
     order: 2
     framework:
@@ -120,7 +120,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node5
+    code: "03"
     name: GDPR-node2-node5
     order: 3
     framework:
@@ -142,7 +142,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node6
+    code: "SEC"
     name: GDPR-node6
     order: 2
     framework:
@@ -157,7 +157,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node7
+    code: "01"
     name: GDPR-node6-node7
     order: 1
     framework:
@@ -181,7 +181,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node8
+    code: "02"
     name: GDPR-node6-node8
     order: 2
     framework:
@@ -199,7 +199,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node9
+    code: "03"
     name: GDPR-node6-node9
     order: 3
     framework:
@@ -220,7 +220,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node10
+    code: "04"
     name: GDPR-node6-node10
     order: 4
     framework:
@@ -243,7 +243,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node11
+    code: "05"
     name: GDPR-node6-node11
     order: 5
     framework:
@@ -267,7 +267,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node12
+    code: "GOV"
     name: GDPR-node12
     order: 3
     framework:
@@ -282,7 +282,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node13
+    code: "01"
     name: GDPR-node12-node13
     order: 1
     framework:
@@ -301,7 +301,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node14
+    code: "02"
     name: GDPR-node12-node14
     order: 2
     framework:
@@ -322,7 +322,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node15
+    code: "03"
     name: GDPR-node12-node15
     order: 3
     framework:
@@ -345,7 +345,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node16
+    code: "04"
     name: GDPR-node12-node16
     order: 4
     framework:
@@ -364,7 +364,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node17
+    code: "RIGHTS"
     name: GDPR-node17
     order: 4
     framework:
@@ -379,7 +379,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node18
+    code: "01"
     name: GDPR-node17-node18
     order: 1
     framework:
@@ -401,7 +401,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node19
+    code: "02"
     name: GDPR-node17-node19
     order: 2
     framework:
@@ -421,7 +421,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node20
+    code: "03"
     name: GDPR-node17-node20
     order: 3
     framework:
@@ -440,7 +440,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node21
+    code: "04"
     name: GDPR-node17-node21
     order: 4
     framework:
@@ -460,7 +460,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node22
+    code: "05"
     name: GDPR-node17-node22
     order: 5
     framework:
@@ -480,7 +480,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node23
+    code: "06"
     name: GDPR-node17-node23
     order: 6
     framework:
@@ -498,7 +498,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node24
+    code: "07"
     name: GDPR-node17-node24
     order: 7
     framework:
