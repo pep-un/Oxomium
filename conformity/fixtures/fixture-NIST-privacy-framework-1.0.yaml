@@ -3,9 +3,9 @@
 # Source copyright: With the exception of material marked as copyrighted, information presented on NIST sites are considered public information and may be distributed or copied.
 - model: conformity.framework
   fields:
-    name: "NIST Privacy Framework 1.0"
-    version: 1
-    publish_by: NIST
+    name: "Privacy Framework"
+    version: "1.0"
+    publish_by: "NIST"
     type: RECO
     language: en
     source_url: "https://doi.org/10.6028/NIST.CSWP.01162020"
@@ -15,7 +15,8 @@
     name: "NISTPF"
     order: 1
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent: null
     title: NIST PRIVACY FRAMEWORK 1.0
     description: NIST Privacy Framework
@@ -29,7 +30,8 @@
     name: "NISTPF-ID-P"
     order: 1
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF"
     title: IDENTIFY-P
@@ -45,7 +47,8 @@
     name: "NISTPF-ID-P-IM-P"
     order: 1
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-ID-P"
     title: Inventory and Mapping
@@ -61,7 +64,8 @@
     name: "NISTPF-ID-P-IM-P-1"
     order: 1
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-ID-P-IM-P"
     title: ID.IM-P1
@@ -76,7 +80,8 @@
     name: "NISTPF-ID-P-IM-P-2"
     order: 2
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-ID-P-IM-P"
     title: ID.IM-P2
@@ -94,7 +99,8 @@
     name: "NISTPF-ID-P-IM-P-3"
     order: 3
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-ID-P-IM-P"
     title: ID.IM-P3
@@ -110,7 +116,8 @@
     name: "NISTPF-ID-P-IM-P-4"
     order: 4
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-ID-P-IM-P"
     title: ID.IM-P4
@@ -125,7 +132,8 @@
     name: "NISTPF-ID-P-IM-P-5"
     order: 5
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-ID-P-IM-P"
     title: ID.IM-P5
@@ -140,7 +148,8 @@
     name: "NISTPF-ID-P-IM-P-6"
     order: 6
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-ID-P-IM-P"
     title: ID.IM-P6
@@ -155,7 +164,8 @@
     name: "NISTPF-ID-P-IM-P-7"
     order: 7
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-ID-P-IM-P"
     title: ID.IM-P7
@@ -171,7 +181,8 @@
     name: "NISTPF-ID-P-IM-P-8"
     order: 8
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-ID-P-IM-P"
     title: ID.IM-P8
@@ -189,7 +200,8 @@
     name: "NISTPF-ID-P-BE-P"
     order: 2
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-ID-P"
     title: Business Environment
@@ -206,7 +218,8 @@
     name: "NISTPF-ID-P-BE-P-1"
     order: 1
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-ID-P-BE-P"
     title: ID.BE-P1
@@ -222,7 +235,8 @@
     name: "NISTPF-ID-P-BE-P-2"
     order: 2
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-ID-P-BE-P"
     title: ID.BE-P2
@@ -238,7 +252,8 @@
     name: "NISTPF-ID-P-BE-P-3"
     order: 3
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-ID-P-BE-P"
     title: ID.BE-P3
@@ -254,7 +269,8 @@
     name: "NISTPF-ID-P-RA-P"
     order: 3
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-ID-P"
     title: Risk Assessment
@@ -272,7 +288,8 @@
     name: "NISTPF-ID-P-RA-P-1"
     order: 1
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-ID-P-RA-P"
     title: ID.RA-P1
@@ -290,7 +307,8 @@
     name: "NISTPF-ID-P-RA-P-2"
     order: 2
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-ID-P-RA-P"
     title: ID.RA-P2
@@ -306,7 +324,8 @@
     name: "NISTPF-ID-P-RA-P-3"
     order: 3
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-ID-P-RA-P"
     title: ID.RA-P3
@@ -321,7 +340,8 @@
     name: "NISTPF-ID-P-RA-P-4"
     order: 4
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-ID-P-RA-P"
     title: ID.RA-P4
@@ -337,7 +357,8 @@
     name: "NISTPF-ID-P-RA-P-5"
     order: 5
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-ID-P-RA-P"
     title: ID.RA-P5
@@ -352,7 +373,8 @@
     name: "NISTPF-ID-P-DE-P"
     order: 4
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-ID-P"
     title: Data Processing Ecosystem Risk Management
@@ -371,7 +393,8 @@
     name: "NISTPF-ID-P-DE-P-1"
     order: 1
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-ID-P-DE-P"
     title: ID.DE-P1
@@ -388,7 +411,8 @@
     name: "NISTPF-ID-P-DE-P-2"
     order: 2
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-ID-P-DE-P"
     title: ID.DE-P2
@@ -405,7 +429,8 @@
     name: "NISTPF-ID-P-DE-P-3"
     order: 3
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-ID-P-DE-P"
     title: ID.DE-P3
@@ -422,7 +447,8 @@
     name: "NISTPF-ID-P-DE-P-4"
     order: 4
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-ID-P-DE-P"
     title: ID.DE-P4
@@ -438,7 +464,8 @@
     name: "NISTPF-ID-P-DE-P-5"
     order: 5
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-ID-P-DE-P"
     title: ID.DE-P5
@@ -455,7 +482,8 @@
     name: "NISTPF-GV-P"
     order: 2
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF"
     title: GOVERN-P
@@ -472,7 +500,8 @@
     name: "NISTPF-GV-P-PO-P"
     order: 1
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-GV-P"
     title: Governance Policies, Processes, and Procedures
@@ -489,7 +518,8 @@
     name: "NISTPF-GV-P-PO-P-1"
     order: 1
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-GV-P-PO-P"
     title: GV.PO-P1
@@ -506,7 +536,8 @@
     name: "NISTPF-GV-P-PO-P-2"
     order: 2
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-GV-P-PO-P"
     title: GV.PO-P2
@@ -522,7 +553,8 @@
     name: "NISTPF-GV-P-PO-P-3"
     order: 3
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-GV-P-PO-P"
     title: GV.PO-P3
@@ -538,7 +570,8 @@
     name: "NISTPF-GV-P-PO-P-4"
     order: 4
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-GV-P-PO-P"
     title: GV.PO-P4
@@ -554,7 +587,8 @@
     name: "NISTPF-GV-P-PO-P-5"
     order: 5
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-GV-P-PO-P"
     title: GV.PO-P5
@@ -570,7 +604,8 @@
     name: "NISTPF-GV-P-PO-P-6"
     order: 6
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-GV-P-PO-P"
     title: GV.PO-P6
@@ -586,7 +621,8 @@
     name: "NISTPF-GV-P-RM-P"
     order: 2
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-GV-P"
     title: Risk Management Strategy
@@ -602,7 +638,8 @@
     name: "NISTPF-GV-P-RM-P-1"
     order: 1
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-GV-P-RM-P"
     title: GV.RM-P1
@@ -618,7 +655,8 @@
     name: "NISTPF-GV-P-RM-P-2"
     order: 2
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-GV-P-RM-P"
     title: GV.RM-P2
@@ -633,7 +671,8 @@
     name: "NISTPF-GV-P-RM-P-3"
     order: 3
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-GV-P-RM-P"
     title: GV.RM-P3
@@ -649,7 +688,8 @@
     name: "NISTPF-GV-P-AT-P"
     order: 3
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-GV-P"
     title: Awareness and Training
@@ -667,7 +707,8 @@
     name: "NISTPF-GV-P-AT-P-1"
     order: 1
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-GV-P-AT-P"
     title: GV.AT-P1
@@ -682,7 +723,8 @@
     name: "NISTPF-GV-P-AT-P-2"
     order: 2
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-GV-P-AT-P"
     title: GV.AT-P2
@@ -697,7 +739,8 @@
     name: "NISTPF-GV-P-AT-P-3"
     order: 3
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-GV-P-AT-P"
     title: GV.AT-P3
@@ -712,7 +755,8 @@
     name: "NISTPF-GV-P-AT-P-4"
     order: 4
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-GV-P-AT-P"
     title: GV.AT-P4
@@ -728,7 +772,8 @@
     name: "NISTPF-GV-P-MT-P"
     order: 4
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-GV-P"
     title: Monitoring and Review
@@ -745,7 +790,8 @@
     name: "NISTPF-GV-P-MT-P-1"
     order: 1
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-GV-P-MT-P"
     title: GV.MT-P1
@@ -763,7 +809,8 @@
     name: "NISTPF-GV-P-MT-P-2"
     order: 2
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-GV-P-MT-P"
     title: GV.MT-P2
@@ -779,7 +826,8 @@
     name: "NISTPF-GV-P-MT-P-3"
     order: 3
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-GV-P-MT-P"
     title: GV.MT-P3
@@ -795,7 +843,8 @@
     name: "NISTPF-GV-P-MT-P-4"
     order: 4
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-GV-P-MT-P"
     title: GV.MT-P4
@@ -811,7 +860,8 @@
     name: "NISTPF-GV-P-MT-P-5"
     order: 5
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-GV-P-MT-P"
     title: GV.MT-P5
@@ -829,7 +879,8 @@
     name: "NISTPF-GV-P-MT-P-6"
     order: 6
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-GV-P-MT-P"
     title: GV.MT-P6
@@ -845,7 +896,8 @@
     name: "NISTPF-GV-P-MT-P-7"
     order: 7
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-GV-P-MT-P"
     title: GV.MT-P7
@@ -862,7 +914,8 @@
     name: "NISTPF-CT-P"
     order: 3
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF"
     title: CONTROL-P
@@ -879,7 +932,8 @@
     name: "NISTPF-CT-P-PO-P"
     order: 1
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-CT-P"
     title: Data Processing Policies, Processes, and Procedures
@@ -897,7 +951,8 @@
     name: "NISTPF-CT-P-PO-P-1"
     order: 1
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-CT-P-PO-P"
     title: CT.PO-P1
@@ -914,7 +969,8 @@
     name: "NISTPF-CT-P-PO-P-2"
     order: 2
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-CT-P-PO-P"
     title: CT.PO-P2
@@ -931,7 +987,8 @@
     name: "NISTPF-CT-P-PO-P-3"
     order: 3
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-CT-P-PO-P"
     title: CT.PO-P3
@@ -947,7 +1004,8 @@
     name: "NISTPF-CT-P-PO-P-4"
     order: 4
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-CT-P-PO-P"
     title: CT.PO-P4
@@ -963,7 +1021,8 @@
     name: "NISTPF-CT-P-DM-P"
     order: 2
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-CT-P"
     title: Data Processing Management
@@ -980,7 +1039,8 @@
     name: "NISTPF-CT-P-DM-P-1"
     order: 1
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-CT-P-DM-P"
     title: CT.DM-P1
@@ -995,7 +1055,8 @@
     name: "NISTPF-CT-P-DM-P-2"
     order: 2
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-CT-P-DM-P"
     title: CT.DM-P2
@@ -1010,7 +1071,8 @@
     name: "NISTPF-CT-P-DM-P-3"
     order: 3
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-CT-P-DM-P"
     title: CT.DM-P3
@@ -1025,7 +1087,8 @@
     name: "NISTPF-CT-P-DM-P-4"
     order: 4
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-CT-P-DM-P"
     title: CT.DM-P4
@@ -1040,7 +1103,8 @@
     name: "NISTPF-CT-P-DM-P-5"
     order: 5
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-CT-P-DM-P"
     title: CT.DM-P5
@@ -1055,7 +1119,8 @@
     name: "NISTPF-CT-P-DM-P-6"
     order: 6
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-CT-P-DM-P"
     title: CT.DM-P6
@@ -1070,7 +1135,8 @@
     name: "NISTPF-CT-P-DM-P-7"
     order: 7
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-CT-P-DM-P"
     title: CT.DM-P7
@@ -1086,7 +1152,8 @@
     name: "NISTPF-CT-P-DM-P-8"
     order: 8
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-CT-P-DM-P"
     title: CT.DM-P8
@@ -1102,7 +1169,8 @@
     name: "NISTPF-CT-P-DM-P-9"
     order: 9
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-CT-P-DM-P"
     title: CT.DM-P9
@@ -1118,7 +1186,8 @@
     name: "NISTPF-CT-P-DM-P-10"
     order: 10
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-CT-P-DM-P"
     title: CT.DM-P10
@@ -1134,7 +1203,8 @@
     name: "NISTPF-CT-P-DP-P"
     order: 3
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-CT-P"
     title: Disassociated Processing
@@ -1151,7 +1221,8 @@
     name: "NISTPF-CT-P-DP-P-1"
     order: 1
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-CT-P-DP-P"
     title: CT.DP-P1
@@ -1167,7 +1238,8 @@
     name: "NISTPF-CT-P-DP-P-2"
     order: 2
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-CT-P-DP-P"
     title: CT.DP-P2
@@ -1183,7 +1255,8 @@
     name: "NISTPF-CT-P-DP-P-3"
     order: 3
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-CT-P-DP-P"
     title: CT.DP-P3
@@ -1200,7 +1273,8 @@
     name: "NISTPF-CT-P-DP-P-4"
     order: 4
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-CT-P-DP-P"
     title: CT.DP-P4
@@ -1216,7 +1290,8 @@
     name: "NISTPF-CT-P-DP-P-5"
     order: 5
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-CT-P-DP-P"
     title: CT.DP-P5
@@ -1231,7 +1306,8 @@
     name: "NISTPF-CM-P"
     order: 4
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF"
     title: COMMUNICATE-P
@@ -1248,7 +1324,8 @@
     name: "NISTPF-CM-P-PO-P"
     order: 1
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-CM-P"
     title: Communication Policies, Processes, and Procedures
@@ -1266,7 +1343,8 @@
     name: "NISTPF-CM-P-PO-P-1"
     order: 1
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-CM-P-PO-P"
     title: CM.PO-P1
@@ -1283,7 +1361,8 @@
     name: "NISTPF-CM-P-PO-P-2"
     order: 2
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-CM-P-PO-P"
     title: CM.PO-P2
@@ -1299,7 +1378,8 @@
     name: "NISTPF-CM-P-AW-P"
     order: 2
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-CM-P"
     title: Data Processing Awareness
@@ -1317,7 +1397,8 @@
     name: "NISTPF-CM-P-AW-P-1"
     order: 1
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-CM-P-AW-P"
     title: CM.AW-P1
@@ -1335,7 +1416,8 @@
     name: "NISTPF-CM-P-AW-P-2"
     order: 2
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-CM-P-AW-P"
     title: CM.AW-P2
@@ -1352,7 +1434,8 @@
     name: "NISTPF-CM-P-AW-P-3"
     order: 3
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-CM-P-AW-P"
     title: CM.AW-P3
@@ -1367,7 +1450,8 @@
     name: "NISTPF-CM-P-AW-P-4"
     order: 4
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-CM-P-AW-P"
     title: CM.AW-P4
@@ -1383,7 +1467,8 @@
     name: "NISTPF-CM-P-AW-P-5"
     order: 5
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-CM-P-AW-P"
     title: CM.AW-P5
@@ -1399,7 +1484,8 @@
     name: "NISTPF-CM-P-AW-P-6"
     order: 6
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-CM-P-AW-P"
     title: CM.AW-P6
@@ -1415,7 +1501,8 @@
     name: "NISTPF-CM-P-AW-P-7"
     order: 7
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-CM-P-AW-P"
     title: CM.AW-P7
@@ -1431,7 +1518,8 @@
     name: "NISTPF-CM-P-AW-P-8"
     order: 8
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-CM-P-AW-P"
     title: CM.AW-P8
@@ -1448,7 +1536,8 @@
     name: "NISTPF-PR-P"
     order: 5
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF"
     title: PROTECT-P
@@ -1463,7 +1552,8 @@
     name: "NISTPF-PR-P-PO-P"
     order: 1
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-PR-P"
     title: Data Protection Policies, Processes, and Procedures
@@ -1480,7 +1570,8 @@
     name: "NISTPF-PR-P-PO-P-1"
     order: 1
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-PR-P-PO-P"
     title: PR.PO-P1
@@ -1496,7 +1587,8 @@
     name: "NISTPF-PR-P-PO-P-2"
     order: 2
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-PR-P-PO-P"
     title: PR.PO-P2
@@ -1511,7 +1603,8 @@
     name: "NISTPF-PR-P-PO-P-3"
     order: 3
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-PR-P-PO-P"
     title: PR.PO-P3
@@ -1526,7 +1619,8 @@
     name: "NISTPF-PR-P-PO-P-4"
     order: 4
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-PR-P-PO-P"
     title: PR.PO-P4
@@ -1542,7 +1636,8 @@
     name: "NISTPF-PR-P-PO-P-5"
     order: 5
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-PR-P-PO-P"
     title: PR.PO-P5
@@ -1557,7 +1652,8 @@
     name: "NISTPF-PR-P-PO-P-6"
     order: 6
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-PR-P-PO-P"
     title: PR.PO-P6
@@ -1572,7 +1668,8 @@
     name: "NISTPF-PR-P-PO-P-7"
     order: 7
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-PR-P-PO-P"
     title: PR.PO-P7
@@ -1589,7 +1686,8 @@
     name: "NISTPF-PR-P-PO-P-8"
     order: 8
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-PR-P-PO-P"
     title: PR.PO-P8
@@ -1604,7 +1702,8 @@
     name: "NISTPF-PR-P-PO-P-9"
     order: 9
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-PR-P-PO-P"
     title: PR.PO-P9
@@ -1620,7 +1719,8 @@
     name: "NISTPF-PR-P-PO-P-10"
     order: 10
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-PR-P-PO-P"
     title: PR.PO-P10
@@ -1635,7 +1735,8 @@
     name: "NISTPF-PR-P-AC-P"
     order: 2
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-PR-P"
     title: Identity Management, Authentication, and Access Control
@@ -1652,7 +1753,8 @@
     name: "NISTPF-PR-P-AC-P-1"
     order: 1
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-PR-P-AC-P"
     title: PR.AC-P1
@@ -1668,7 +1770,8 @@
     name: "NISTPF-PR-P-AC-P-2"
     order: 2
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-PR-P-AC-P"
     title: PR.AC-P2
@@ -1683,7 +1786,8 @@
     name: "NISTPF-PR-P-AC-P-3"
     order: 3
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-PR-P-AC-P"
     title: PR.AC-P3
@@ -1698,7 +1802,8 @@
     name: "NISTPF-PR-P-AC-P-4"
     order: 4
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-PR-P-AC-P"
     title: PR.AC-P4
@@ -1714,7 +1819,8 @@
     name: "NISTPF-PR-P-AC-P-5"
     order: 5
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-PR-P-AC-P"
     title: PR.AC-P5
@@ -1730,7 +1836,8 @@
     name: "NISTPF-PR-P-AC-P-6"
     order: 6
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-PR-P-AC-P"
     title: PR.AC-P6
@@ -1747,7 +1854,8 @@
     name: "NISTPF-PR-P-DS-P"
     order: 3
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-PR-P"
     title: Data Security
@@ -1764,7 +1872,8 @@
     name: "NISTPF-PR-P-DS-P-1"
     order: 1
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-PR-P-DS-P"
     title: PR.DS-P1
@@ -1779,7 +1888,8 @@
     name: "NISTPF-PR-P-DS-P-2"
     order: 2
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-PR-P-DS-P"
     title: PR.DS-P2
@@ -1794,7 +1904,8 @@
     name: "NISTPF-PR-P-DS-P-3"
     order: 3
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-PR-P-DS-P"
     title: PR.DS-P3
@@ -1810,7 +1921,8 @@
     name: "NISTPF-PR-P-DS-P-4"
     order: 4
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-PR-P-DS-P"
     title: PR.DS-P4
@@ -1825,7 +1937,8 @@
     name: "NISTPF-PR-P-DS-P-5"
     order: 5
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-PR-P-DS-P"
     title: PR.DS-P5
@@ -1840,7 +1953,8 @@
     name: "NISTPF-PR-P-DS-P-6"
     order: 6
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-PR-P-DS-P"
     title: PR.DS-P6
@@ -1856,7 +1970,8 @@
     name: "NISTPF-PR-P-DS-P-7"
     order: 7
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-PR-P-DS-P"
     title: PR.DS-P7
@@ -1872,7 +1987,8 @@
     name: "NISTPF-PR-P-DS-P-8"
     order: 8
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-PR-P-DS-P"
     title: PR.DS-P8
@@ -1887,7 +2003,8 @@
     name: "NISTPF-PR-P-MA-P"
     order: 4
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-PR-P"
     title: Maintenance
@@ -1903,7 +2020,8 @@
     name: "NISTPF-PR-P-MA-P-1"
     order: 1
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-PR-P-MA-P"
     title: PR.MA-P1
@@ -1919,7 +2037,8 @@
     name: "NISTPF-PR-P-MA-P-2"
     order: 2
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-PR-P-MA-P"
     title: PR.MA-P2
@@ -1935,7 +2054,8 @@
     name: "NISTPF-PR-P-PT-P"
     order: 5
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-PR-P"
     title: Protective Technology
@@ -1952,7 +2072,8 @@
     name: "NISTPF-PR-P-PT-P-1"
     order: 1
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-PR-P-PT-P"
     title: PR.PT-P1
@@ -1968,7 +2089,8 @@
     name: "NISTPF-PR-P-PT-P-2"
     order: 2
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-PR-P-PT-P"
     title: PR.PT-P2
@@ -1984,7 +2106,8 @@
     name: "NISTPF-PR-P-PT-P-3"
     order: 3
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-PR-P-PT-P"
     title: PR.PT-P3
@@ -1999,7 +2122,8 @@
     name: "NISTPF-PR-P-PT-P-4"
     order: 4
     framework:
-    - "NIST Privacy Framework 1.0"
+    - "Privacy Framework"
+    - "1.0"
     parent:
     - "NISTPF-PR-P-PT-P"
     title: PR.PT-P4
