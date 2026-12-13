@@ -1,9 +1,11 @@
-name: CI · Main Push
+name: CI · Integration Push
 
 on:
   push:
     branches:
       - main
+      - develop
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -87,6 +89,7 @@ jobs:
           $(git ls-files '*.py')
 
   sonarqube:
+    if: github.ref == 'refs/heads/main'
     name: SonarQube
     needs: python_versions
     runs-on: ubuntu-latest
@@ -223,3 +226,12 @@ jobs:
           fi
           curl --fail --silent --show-error http://127.0.0.1:3000/
           curl --fail --silent --show-error             http://127.0.0.1:3000/static/admin/css/base.css             > /dev/null
+
+  release:
+    name: Publish new version
+    if: github.ref == 'refs/heads/main'
+    needs: [python_versions, django, pylint, sonarqube, docker_lint, demo_unit_tests, docker_validation]
+    permissions:
+      contents: write
+    uses: ./.github/workflows/release.yml
+    secrets: inherit
