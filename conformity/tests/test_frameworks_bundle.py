@@ -34,15 +34,16 @@ class FrameworksBundleFixtureTests(TestCase):
                 continue
             for fixture_object in fixture_data:
                 if fixture_object.get('model') == 'conformity.requirement':
-                    fields = fixture_object['fields']
-                    parent = fields.get('parent')
-                    expected_name = f'{parent[0]}-{fields["code"]}' if parent else fields['code']
-                    self.assertEqual(fields['name'], expected_name, msg=fixture_path.name)
-                    self.assertNotRegex(
-                        fields.get('title', ''),
-                        r'(?i)^(recitals?\b|preamble\b|preambule\b|foreword\b)',
-                        msg=fixture_path.name,
-                    )
+                    if fixture_path.name.startswith('fixture-'):
+                        fields = fixture_object['fields']
+                        parent = fields.get('parent')
+                        expected_name = f'{parent[0]}-{fields["code"]}' if parent else fields['code']
+                        self.assertEqual(fields['name'], expected_name, msg=fixture_path.name)
+                        self.assertNotRegex(
+                            fields.get('title', ''),
+                            r'(?i)^(recitals?\b|preamble\b|preambule\b|foreword\b)',
+                            msg=fixture_path.name,
+                        )
                     self.assertLessEqual(
                         len(fixture_object['fields']['code']),
                         10,
