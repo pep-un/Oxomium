@@ -1,0 +1,21 @@
+# Curated framework tags. Applied by: python manage.py tagframeworks
+# Only listed framework names are changed; existing unrelated tags are preserved.
+tags:
+  cybersecurity: Cybersecurity
+  privacy: Privacy
+  artificial-intelligence: Artificial Intelligence
+  european-union: European Union
+  nist: NIST
+  iso: ISO
+  financial-services: Financial Services
+  compliance: Compliance
+  operational-resilience: Operational Resilience
+frameworks:
+  "EU Artificial Intelligence Act (AI Act)": [artificial-intelligence, european-union, compliance]
+  "General Data Protection Regulation": [privacy, european-union, compliance]
+  "NIS 2 directive requirements": [cybersecurity, european-union, operational-resilience]
+  "NIST AI RMF 1.0": [artificial-intelligence, nist]
+  "NIST Cybersecurity Framework": [cybersecurity, nist]
+  "ISO 27001": [cybersecurity, iso]
+  "Payment Card Industry Data Security Standard (PCI-DSS) 4.0.1": [cybersecurity, financial-services, compliance]
+  "ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline": [artificial-intelligence, iso]
