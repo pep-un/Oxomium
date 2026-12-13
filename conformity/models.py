@@ -59,6 +59,7 @@ class Framework(models.Model):
     name = models.CharField(max_length=256, unique=True)
     version = models.IntegerField(default=0)
     publish_by = models.CharField(max_length=256)
+    source_url = models.URLField(max_length=2048, blank=True, default='', verbose_name=_('Original publication URL'))
     type = models.CharField(max_length=5, choices=Type.choices, default=Type.OTHER)
     attachment = models.ManyToManyField('Attachment', blank=True, related_name='frameworks')
     language = models.CharField(max_length=2, choices=language_choices, default='en')
