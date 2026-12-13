@@ -8,6 +8,7 @@
     publish_by: ANSSI
     type: NAT
     language: fr
+    source_url: "https://messervices.cyber.gouv.fr/documents-ressources/20260317_NIS_V2_ReCyF_v2.5.pdf"
 - model: conformity.requirement
   fields:
     code: "RECYF"
