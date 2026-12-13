@@ -3,8 +3,8 @@
 # Source copyright: European Union law
 - model: conformity.framework
   fields:
-    name: "Critical Entities Resilience (CER) — Directive (EU) 2022/2557"
-    version: 2022
+    name: "CER Directive"
+    version: "2022"
     publish_by: "European Union"
     type: LAW
     language: en
@@ -15,7 +15,8 @@
     name: "CER"
     order: 1
     framework:
-    - "Critical Entities Resilience (CER) — Directive (EU) 2022/2557"
+    - "CER Directive"
+    - "2022"
     parent: null
     title: CER directive (Critical Entities Resilience)
     description: 'Entity-facing obligations from Chapter III of Directive (EU) 2022/2557
@@ -37,7 +38,8 @@
     name: "CER-ART12"
     order: 1
     framework:
-    - "Critical Entities Resilience (CER) — Directive (EU) 2022/2557"
+    - "CER Directive"
+    - "2022"
     parent:
     - "CER"
     title: Article 12
@@ -52,7 +54,8 @@
     name: "CER-ART12-1"
     order: 1
     framework:
-    - "Critical Entities Resilience (CER) — Directive (EU) 2022/2557"
+    - "CER Directive"
+    - "2022"
     parent:
     - "CER-ART12"
     title: '12.1'
@@ -73,7 +76,8 @@
     name: "CER-ART12-2"
     order: 2
     framework:
-    - "Critical Entities Resilience (CER) — Directive (EU) 2022/2557"
+    - "CER Directive"
+    - "2022"
     parent:
     - "CER-ART12"
     title: '12.2'
@@ -97,7 +101,8 @@
     name: "CER-ART12-2-sp2"
     order: 1
     framework:
-    - "Critical Entities Resilience (CER) — Directive (EU) 2022/2557"
+    - "CER Directive"
+    - "2022"
     parent:
     - "CER-ART12-2"
     title: 12.2.sp2
@@ -119,7 +124,8 @@
     name: "CER-ART13"
     order: 2
     framework:
-    - "Critical Entities Resilience (CER) — Directive (EU) 2022/2557"
+    - "CER Directive"
+    - "2022"
     parent:
     - "CER"
     title: Article 13
@@ -134,7 +140,8 @@
     name: "CER-ART13-1"
     order: 1
     framework:
-    - "Critical Entities Resilience (CER) — Directive (EU) 2022/2557"
+    - "CER Directive"
+    - "2022"
     parent:
     - "CER-ART13"
     title: '13.1'
@@ -153,7 +160,8 @@
     name: "CER-ART13-1-a"
     order: 1
     framework:
-    - "Critical Entities Resilience (CER) — Directive (EU) 2022/2557"
+    - "CER Directive"
+    - "2022"
     parent:
     - "CER-ART13-1"
     title: 13.1.a
@@ -169,7 +177,8 @@
     name: "CER-ART13-1-b"
     order: 2
     framework:
-    - "Critical Entities Resilience (CER) — Directive (EU) 2022/2557"
+    - "CER Directive"
+    - "2022"
     parent:
     - "CER-ART13-1"
     title: 13.1.b
@@ -186,7 +195,8 @@
     name: "CER-ART13-1-c"
     order: 3
     framework:
-    - "Critical Entities Resilience (CER) — Directive (EU) 2022/2557"
+    - "CER Directive"
+    - "2022"
     parent:
     - "CER-ART13-1"
     title: 13.1.c
@@ -203,7 +213,8 @@
     name: "CER-ART13-1-d"
     order: 4
     framework:
-    - "Critical Entities Resilience (CER) — Directive (EU) 2022/2557"
+    - "CER Directive"
+    - "2022"
     parent:
     - "CER-ART13-1"
     title: 13.1.d
@@ -220,7 +231,8 @@
     name: "CER-ART13-1-e"
     order: 5
     framework:
-    - "Critical Entities Resilience (CER) — Directive (EU) 2022/2557"
+    - "CER Directive"
+    - "2022"
     parent:
     - "CER-ART13-1"
     title: 13.1.e
@@ -241,7 +253,8 @@
     name: "CER-ART13-1-f"
     order: 6
     framework:
-    - "Critical Entities Resilience (CER) — Directive (EU) 2022/2557"
+    - "CER Directive"
+    - "2022"
     parent:
     - "CER-ART13-1"
     title: 13.1.f
@@ -258,7 +271,8 @@
     name: "CER-ART13-1-sp2"
     order: 7
     framework:
-    - "Critical Entities Resilience (CER) — Directive (EU) 2022/2557"
+    - "CER Directive"
+    - "2022"
     parent:
     - "CER-ART13-1"
     title: 13.1.sp2
@@ -276,7 +290,8 @@
     name: "CER-ART13-2"
     order: 2
     framework:
-    - "Critical Entities Resilience (CER) — Directive (EU) 2022/2557"
+    - "CER Directive"
+    - "2022"
     parent:
     - "CER-ART13"
     title: '13.2'
@@ -301,7 +316,8 @@
     name: "CER-ART13-3"
     order: 3
     framework:
-    - "Critical Entities Resilience (CER) — Directive (EU) 2022/2557"
+    - "CER Directive"
+    - "2022"
     parent:
     - "CER-ART13"
     title: '13.3'
@@ -317,7 +333,8 @@
     name: "CER-ART14"
     order: 3
     framework:
-    - "Critical Entities Resilience (CER) — Directive (EU) 2022/2557"
+    - "CER Directive"
+    - "2022"
     parent:
     - "CER"
     title: Article 14
@@ -332,7 +349,8 @@
     name: "CER-ART14-1"
     order: 1
     framework:
-    - "Critical Entities Resilience (CER) — Directive (EU) 2022/2557"
+    - "CER Directive"
+    - "2022"
     parent:
     - "CER-ART14"
     title: '14.1'
@@ -359,7 +377,8 @@
     name: "CER-ART14-2"
     order: 2
     framework:
-    - "Critical Entities Resilience (CER) — Directive (EU) 2022/2557"
+    - "CER Directive"
+    - "2022"
     parent:
     - "CER-ART14"
     title: '14.2'
@@ -380,7 +399,8 @@
     name: "CER-ART14-3"
     order: 3
     framework:
-    - "Critical Entities Resilience (CER) — Directive (EU) 2022/2557"
+    - "CER Directive"
+    - "2022"
     parent:
     - "CER-ART14"
     title: '14.3'
@@ -411,7 +431,8 @@
     name: "CER-ART15"
     order: 4
     framework:
-    - "Critical Entities Resilience (CER) — Directive (EU) 2022/2557"
+    - "CER Directive"
+    - "2022"
     parent:
     - "CER"
     title: Article 15
@@ -426,7 +447,8 @@
     name: "CER-ART15-1"
     order: 1
     framework:
-    - "Critical Entities Resilience (CER) — Directive (EU) 2022/2557"
+    - "CER Directive"
+    - "2022"
     parent:
     - "CER-ART15"
     title: '15.1'
@@ -460,7 +482,8 @@
     name: "CER-ART15-2"
     order: 2
     framework:
-    - "Critical Entities Resilience (CER) — Directive (EU) 2022/2557"
+    - "CER Directive"
+    - "2022"
     parent:
     - "CER-ART15"
     title: '15.2'
@@ -480,7 +503,8 @@
     name: "CER-ART15-3"
     order: 3
     framework:
-    - "Critical Entities Resilience (CER) — Directive (EU) 2022/2557"
+    - "CER Directive"
+    - "2022"
     parent:
     - "CER-ART15"
     title: '15.3'
@@ -504,7 +528,8 @@
     name: "CER-ART15-4"
     order: 4
     framework:
-    - "Critical Entities Resilience (CER) — Directive (EU) 2022/2557"
+    - "CER Directive"
+    - "2022"
     parent:
     - "CER-ART15"
     title: '15.4'
@@ -524,7 +549,8 @@
     name: "CER-ART16"
     order: 5
     framework:
-    - "Critical Entities Resilience (CER) — Directive (EU) 2022/2557"
+    - "CER Directive"
+    - "2022"
     parent:
     - "CER"
     title: Article 16
@@ -539,7 +565,8 @@
     name: "CER-ART16-1"
     order: 1
     framework:
-    - "Critical Entities Resilience (CER) — Directive (EU) 2022/2557"
+    - "CER Directive"
+    - "2022"
     parent:
     - "CER-ART16"
     title: '16.1'
@@ -558,7 +585,8 @@
     name: "CER-ART17"
     order: 6
     framework:
-    - "Critical Entities Resilience (CER) — Directive (EU) 2022/2557"
+    - "CER Directive"
+    - "2022"
     parent:
     - "CER"
     title: Article 17
@@ -573,7 +601,8 @@
     name: "CER-ART17-1"
     order: 1
     framework:
-    - "Critical Entities Resilience (CER) — Directive (EU) 2022/2557"
+    - "CER Directive"
+    - "2022"
     parent:
     - "CER-ART17"
     title: '17.1'
@@ -596,7 +625,8 @@
     name: "CER-ART17-2"
     order: 2
     framework:
-    - "Critical Entities Resilience (CER) — Directive (EU) 2022/2557"
+    - "CER Directive"
+    - "2022"
     parent:
     - "CER-ART17"
     title: '17.2'
@@ -618,7 +648,8 @@
     name: "CER-ART17-3"
     order: 3
     framework:
-    - "Critical Entities Resilience (CER) — Directive (EU) 2022/2557"
+    - "CER Directive"
+    - "2022"
     parent:
     - "CER-ART17"
     title: '17.3'
@@ -642,7 +673,8 @@
     name: "CER-ART17-4"
     order: 4
     framework:
-    - "Critical Entities Resilience (CER) — Directive (EU) 2022/2557"
+    - "CER Directive"
+    - "2022"
     parent:
     - "CER-ART17"
     title: '17.4'
