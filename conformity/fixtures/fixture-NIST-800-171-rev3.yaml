@@ -8,6 +8,7 @@
     publish_by: NIST
     type: NAT
     language: en
+    source_url: "https://csrc.nist.gov/pubs/sp/800/171/r3/final"
 - model: conformity.requirement
   fields:
     code: "800171R3"
