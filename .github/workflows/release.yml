@@ -16,6 +16,7 @@ jobs:
     permissions:
       contents: write
     runs-on: ubuntu-latest
+    timeout-minutes: 45
     outputs:
       image_digest: ${{ steps.push.outputs.image_digest }}
       publish: ${{ steps.version.outputs.publish }}
@@ -43,6 +44,7 @@ jobs:
         run: |
           set -euo pipefail
           RELEASE_TAG="v$(cat VERSION)"
+          [[ "$RELEASE_TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+ ]]
           bash scripts/validate_release_tag.sh "$RELEASE_TAG"
           echo "RELEASE_TAG=$RELEASE_TAG" >> "$GITHUB_ENV"
           if git show-ref --verify --quiet "refs/tags/$RELEASE_TAG"; then
@@ -221,7 +223,12 @@ jobs:
           if [[ "$RELEASE_TAG" == *-* ]]; then
             args+=(--prerelease)
           fi
-          gh release create "$RELEASE_TAG" "${args[@]}" "$TARBALL" "$TARBALL_SBOM" "$DOCKER_SBOM" SHA256SUMS
+          if gh release view "$RELEASE_TAG" --json isDraft,targetCommitish > existing-release.json; then
+            jq -e --arg sha "$RELEASE_SHA" '.isDraft and .targetCommitish == $sha' existing-release.json
+            gh release upload "$RELEASE_TAG" --clobber "$TARBALL" "$TARBALL_SBOM" "$DOCKER_SBOM" SHA256SUMS
+          else
+            gh release create "$RELEASE_TAG" "${args[@]}" "$TARBALL" "$TARBALL_SBOM" "$DOCKER_SBOM" SHA256SUMS
+          fi
           gh release view "$RELEASE_TAG" --json assets,isDraft | jq -e --arg a "$TARBALL" --arg b "$TARBALL_SBOM" --arg c "$DOCKER_SBOM" '.isDraft and ([.assets[].name] | sort == ([$a,$b,$c,"SHA256SUMS"] | sort))'
 
       - name: Publish completed release
@@ -245,6 +252,7 @@ jobs:
     permissions:
       contents: read
     uses: ./.github/workflows/deploy-demo.yml
+    secrets: inherit
     with:
       image_digest: ${{ needs.release.outputs.image_digest }}
       release_sha: ${{ needs.release.outputs.release_sha }}
