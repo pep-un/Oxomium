@@ -3,9 +3,9 @@
 # Source copyright: Lietuvos Respublikos Vyriausybė
 - model: conformity.framework
   fields:
-    name: Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
-    version: 2
-    publish_by: Lietuvos Respublikos Vyriausybė
+    name: "Kibernetinio saugumo reikalavimai (NIS2)"
+    version: "2"
+    publish_by: "Lietuvos Respublikos Vyriausybė"
     type: LAW
     language: lt
 - model: conformity.requirement
@@ -14,7 +14,8 @@
     name: "LTNIS2"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent: null
     title: Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
     description: Kibernetinio saugumo reikalavimai, dalis Lietuvos Respublikos kibernetinio
@@ -29,7 +30,8 @@
     name: "LTNIS2-sec1"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2"
     title: 1 skyrius
@@ -44,7 +46,8 @@
     name: "LTNIS2-sec1-1"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec1"
     title: Reikalavimų aprašas
@@ -60,7 +63,8 @@
     name: "LTNIS2-sec1-2"
     order: 2
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec1"
     title: Naudojami terminai
@@ -79,7 +83,8 @@
     name: "LTNIS2-sec1-3"
     order: 3
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec1"
     title: Subjektas turi teisę dėstyti nuostatas viename arba atskiruose dokumentuose
@@ -97,7 +102,8 @@
     name: "LTNIS2-sec2"
     order: 2
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2"
     title: 2 skyrius
@@ -112,7 +118,8 @@
     name: "LTNIS2-sec2-1S"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2"
     title: 1 skirsnis
@@ -127,7 +134,8 @@
     name: "LTNIS2-sec2-1S-4"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-1S"
     title: Tinklų ir informacinių sistemų kibernetinio saugumo politika
@@ -159,7 +167,8 @@
     name: "LTNIS2-sec2-1S-5"
     order: 2
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-1S"
     title: Tinklų ir informacinių sistemų kibernetinio saugumo politikos pateikimas
@@ -180,7 +189,8 @@
     name: "LTNIS2-sec2-1S-6"
     order: 3
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-1S"
     title: NKSC gali pareikalauti dokumentų
@@ -197,7 +207,8 @@
     name: "LTNIS2-sec2-2S"
     order: 2
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2"
     title: 2 skirsnis
@@ -212,7 +223,8 @@
     name: "LTNIS2-sec2-2S-7"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-2S"
     title: Rizikos vertinimo ir valdymo politika
@@ -238,7 +250,8 @@
     name: "LTNIS2-sec2-2S-8"
     order: 2
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-2S"
     title: Rizikos vertinimo ir valdymo procesas
@@ -260,7 +273,8 @@
     name: "LTNIS2-sec2-2S-9"
     order: 3
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-2S"
     title: Rizikos vertinimo dažnumas
@@ -277,7 +291,8 @@
     name: "LTNIS2-sec2-2S-10"
     order: 4
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-2S"
     title: Rizikos vertinimo ataskaita
@@ -295,7 +310,8 @@
     name: "LTNIS2-sec2-2S-11"
     order: 5
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-2S"
     title: Rizikos vertinimo ataskaitos turinys
@@ -313,7 +329,8 @@
     name: "LTNIS2-sec2-2S-12"
     order: 6
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-2S"
     title: Rizikos valdymo plano turinys
@@ -330,7 +347,8 @@
     name: "LTNIS2-sec2-2S-13"
     order: 7
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-2S"
     title: Rizikos vertinimo ir valdymo ataskaitos
@@ -350,7 +368,8 @@
     name: "LTNIS2-sec2-2S-14"
     order: 8
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-2S"
     title: Rizikos vertinimo ir valdymo ataskaitų saugojimas
@@ -367,7 +386,8 @@
     name: "LTNIS2-sec2-2S-15"
     order: 9
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-2S"
     title: NKSC gali pareikalauti ataskaitų
@@ -386,7 +406,8 @@
     name: "LTNIS2-sec2-3S"
     order: 3
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2"
     title: 3 skirsnis
@@ -402,7 +423,8 @@
     name: "LTNIS2-sec2-3S-16"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-3S"
     title: Asmenų atsakingų už kibernetinį saugumą paskyrimas
@@ -420,7 +442,8 @@
     name: "LTNIS2-sec2-3S-17"
     order: 2
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-3S"
     title: Asmenų paskyrimo informavimas NKSC
@@ -438,7 +461,8 @@
     name: "LTNIS2-sec2-3S-18"
     order: 3
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-3S"
     title: Asmenų paskyrimo informavimas darbuotojus
@@ -454,7 +478,8 @@
     name: "LTNIS2-sec2-3S-19"
     order: 4
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-3S"
     title: Paskirti asmenys negali vykdyti IT administracijos
@@ -472,7 +497,8 @@
     name: "LTNIS2-sec2-3S-20"
     order: 5
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-3S"
     title: Atsakingų asmenų funkcijos
@@ -515,7 +541,8 @@
     name: "LTNIS2-sec2-3S-21"
     order: 6
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-3S"
     title: Asmenų atsakingų už sistemų priežiūrą paskyrimas
@@ -538,7 +565,8 @@
     name: "LTNIS2-sec2-4S"
     order: 4
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2"
     title: 4 skirsnis
@@ -553,7 +581,8 @@
     name: "LTNIS2-sec2-4S-22"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-4S"
     title: Kibernetinių incidentų valdymo planas
@@ -571,7 +600,8 @@
     name: "LTNIS2-sec2-4S-23"
     order: 2
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-4S"
     title: Incidentų valdymo suderinimas su paslaugų tiekėjais
@@ -589,7 +619,8 @@
     name: "LTNIS2-sec2-4S-24"
     order: 3
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-4S"
     title: Incidentų valdymo plano turinys
@@ -623,7 +654,8 @@
     name: "LTNIS2-sec2-4S-25"
     order: 4
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-4S"
     title: Žurnalinių įrašų reikalavimai
@@ -650,7 +682,8 @@
     name: "LTNIS2-sec2-4S-26"
     order: 5
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-4S"
     title: Techniniai reikalavimai
@@ -666,7 +699,8 @@
     name: "LTNIS2-sec2-4S-26-t1"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-4S-26"
     title: 1 lentelė
@@ -681,7 +715,8 @@
     name: "LTNIS2-sec2-4S-26-t1-1"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-4S-26-t1"
     title: Žurnalinių įrašų fiksavimas
@@ -697,7 +732,8 @@
     name: "LTNIS2-sec2-4S-26-t1-1-1"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-4S-26-t1-1"
     title: Komponentų įjungimo įrašai
@@ -714,7 +750,8 @@
     name: "LTNIS2-sec2-4S-26-t1-1-2"
     order: 2
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-4S-26-t1-1"
     title: Autentifikavimo įvykių įrašai
@@ -730,7 +767,8 @@
     name: "LTNIS2-sec2-4S-26-t1-1-3"
     order: 3
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-4S-26-t1-1"
     title: Paskyrų ir prieigų įrašai
@@ -746,7 +784,8 @@
     name: "LTNIS2-sec2-4S-26-t1-1-4"
     order: 4
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-4S-26-t1-1"
     title: Administratorių veiksmų įrašai
@@ -761,7 +800,8 @@
     name: "LTNIS2-sec2-4S-26-t1-1-5"
     order: 5
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-4S-26-t1-1"
     title: Uždavynių įvykių įrašai
@@ -777,7 +817,8 @@
     name: "LTNIS2-sec2-4S-26-t1-1-6"
     order: 6
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-4S-26-t1-1"
     title: Grupinių politikų įrašai
@@ -792,7 +833,8 @@
     name: "LTNIS2-sec2-4S-26-t1-1-7"
     order: 7
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-4S-26-t1-1"
     title: Saugasienių įrašai
@@ -807,7 +849,8 @@
     name: "LTNIS2-sec2-4S-26-t1-1-8"
     order: 8
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-4S-26-t1-1"
     title: Įrašų sistemos įrašai
@@ -823,7 +866,8 @@
     name: "LTNIS2-sec2-4S-26-t1-1-9"
     order: 9
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-4S-26-t1-1"
     title: Laiko ir datos įrašai
@@ -839,7 +883,8 @@
     name: "LTNIS2-sec2-4S-26-t1-1-10"
     order: 10
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-4S-26-t1-1"
     title: Saugumo sistemų įjungimo įrašai
@@ -855,7 +900,8 @@
     name: "LTNIS2-sec2-4S-26-t1-1-11"
     order: 11
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-4S-26-t1-1"
     title: Servisų įrašai
@@ -871,7 +917,8 @@
     name: "LTNIS2-sec2-4S-26-t1-1-12"
     order: 12
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-4S-26-t1-1"
     title: Tinklų ir prietaisų autentifikavimo įvykiai
@@ -887,7 +934,8 @@
     name: "LTNIS2-sec2-4S-26-t1-1-13"
     order: 13
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-4S-26-t1-1"
     title: Įrašių preigos įrašai
@@ -903,7 +951,8 @@
     name: "LTNIS2-sec2-4S-26-t1-2"
     order: 2
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-4S-26-t1"
     title: Laiko šaltiniai
@@ -919,7 +968,8 @@
     name: "LTNIS2-sec2-4S-26-t1-3"
     order: 3
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-4S-26-t1"
     title: Žurnalinių įrašų metaduomenys
@@ -935,7 +985,8 @@
     name: "LTNIS2-sec2-4S-26-t1-3-1"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-4S-26-t1-3"
     title: Įrašų laikas
@@ -950,7 +1001,8 @@
     name: "LTNIS2-sec2-4S-26-t1-3-2"
     order: 2
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-4S-26-t1-3"
     title: Įrašų rūšis
@@ -966,7 +1018,8 @@
     name: "LTNIS2-sec2-4S-26-t1-3-3"
     order: 3
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-4S-26-t1-3"
     title: Identifikavimo duomenys
@@ -983,7 +1036,8 @@
     name: "LTNIS2-sec2-4S-26-t1-3-4"
     order: 4
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-4S-26-t1-3"
     title: Įvykio aprašymas
@@ -998,7 +1052,8 @@
     name: "LTNIS2-sec2-4S-26-t1-4"
     order: 4
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-4S-26-t1"
     title: Duomenų srautų įrašai
@@ -1016,7 +1071,8 @@
     name: "LTNIS2-sec2-4S-26-t1-5"
     order: 5
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-4S-26-t1"
     title: Įrašų saugojimo įranga
@@ -1032,7 +1088,8 @@
     name: "LTNIS2-sec2-4S-26-t1-6"
     order: 6
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-4S-26-t1"
     title: Audito sutrikimo pranešimai
@@ -1050,7 +1107,8 @@
     name: "LTNIS2-sec2-4S-26-t1-7"
     order: 7
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-4S-26-t1"
     title: Įrašų saugojimo trukmė
@@ -1066,7 +1124,8 @@
     name: "LTNIS2-sec2-4S-26-t1-8"
     order: 8
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-4S-26-t1"
     title: Įrašų trinimas
@@ -1082,7 +1141,8 @@
     name: "LTNIS2-sec2-4S-26-t1-9"
     order: 9
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-4S-26-t1"
     title: Įrašų kopijos
@@ -1098,7 +1158,8 @@
     name: "LTNIS2-sec2-4S-26-t1-10"
     order: 10
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-4S-26-t1"
     title: Įrašų naudojimo kontrolė
@@ -1115,7 +1176,8 @@
     name: "LTNIS2-sec2-4S-26-t1-11"
     order: 11
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-4S-26-t1"
     title: Įrašų analizė
@@ -1132,7 +1194,8 @@
     name: "LTNIS2-sec2-4S-26-t1-12"
     order: 12
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-4S-26-t1"
     title: Įsybrovimo aptikimo sistemos
@@ -1149,7 +1212,8 @@
     name: "LTNIS2-sec2-4S-26-t1-13"
     order: 13
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-4S-26-t1"
     title: Neįprasta veikla
@@ -1166,7 +1230,8 @@
     name: "LTNIS2-sec2-4S-26-t1-14"
     order: 14
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-4S-26-t1"
     title: Tinklų atskyrimas
@@ -1182,7 +1247,8 @@
     name: "LTNIS2-sec2-4S-26-t1-15"
     order: 15
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-4S-26-t1"
     title: Saugasienių peržiūra
@@ -1199,7 +1265,8 @@
     name: "LTNIS2-sec2-5S"
     order: 5
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2"
     title: 5 skirsnis
@@ -1214,7 +1281,8 @@
     name: "LTNIS2-sec2-5S-27"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-5S"
     title: Veiklos tęstinumo planas
@@ -1263,7 +1331,8 @@
     name: "LTNIS2-sec2-5S-28"
     order: 2
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-5S"
     title: Atsarginių kopijų reikalavimai
@@ -1282,7 +1351,8 @@
     name: "LTNIS2-sec2-5S-29"
     order: 3
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-5S"
     title: Veiklos tęstinumo plano išbandymo ataskaitos pateikimas
@@ -1300,7 +1370,8 @@
     name: "LTNIS2-sec2-5S-30"
     order: 4
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-5S"
     title: NKSC gali pareikalauti ataskaitų
@@ -1319,7 +1390,8 @@
     name: "LTNIS2-sec2-5S-31"
     order: 5
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-5S"
     title: Techniniai reikalavimai
@@ -1335,7 +1407,8 @@
     name: "LTNIS2-sec2-5S-31-t2"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-5S-31"
     title: 2 lentelė
@@ -1350,7 +1423,8 @@
     name: "LTNIS2-sec2-5S-31-t2-16"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-5S-31-t2"
     title: Sistemų prieinamumas
@@ -1366,7 +1440,8 @@
     name: "LTNIS2-sec2-5S-31-t2-16-1"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-5S-31-t2-16"
     title: 'Sistemų prieinamumas: 96 proc'
@@ -1382,7 +1457,8 @@
     name: "LTNIS2-sec2-5S-31-t2-16-2"
     order: 2
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-5S-31-t2-16"
     title: 'Sistemų prieinamumas: 99 proc'
@@ -1398,7 +1474,8 @@
     name: "LTNIS2-sec2-5S-31-t2-17"
     order: 2
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-5S-31-t2"
     title: Atsarginių kopijų vieta
@@ -1415,7 +1492,8 @@
     name: "LTNIS2-sec2-5S-31-t2-18"
     order: 3
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-5S-31-t2"
     title: Atsarginių kopijų testavimas
@@ -1432,7 +1510,8 @@
     name: "LTNIS2-sec2-5S-31-t2-19"
     order: 4
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-5S-31-t2"
     title: Atsarginės patalpos
@@ -1450,7 +1529,8 @@
     name: "LTNIS2-sec2-5S-31-t2-20"
     order: 5
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-5S-31-t2"
     title: Įrangos dubliavimas
@@ -1467,7 +1547,8 @@
     name: "LTNIS2-sec2-6S"
     order: 6
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2"
     title: 6 skirsnis
@@ -1482,7 +1563,8 @@
     name: "LTNIS2-sec2-6S-32"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-6S"
     title: Tiekimo grandinės saugumo valdymo planas
@@ -1502,7 +1584,8 @@
     name: "LTNIS2-sec2-6S-33"
     order: 2
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-6S"
     title: Tiekėjų atrankos kriterijai
@@ -1525,7 +1608,8 @@
     name: "LTNIS2-sec2-6S-34"
     order: 3
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-6S"
     title: Sutarčių su tiekėjais reikalavimai
@@ -1571,7 +1655,8 @@
     name: "LTNIS2-sec2-6S-35"
     order: 4
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-6S"
     title: Tiekėjų rizikos vertinimo reikalavimai
@@ -1588,7 +1673,8 @@
     name: "LTNIS2-sec2-6S-36"
     order: 5
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-6S"
     title: Esminio subjekto interneto paslaugų sutartis
@@ -1618,7 +1704,8 @@
     name: "LTNIS2-sec2-6S-37"
     order: 6
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-6S"
     title: Svarbaus subjekto interneto paslaugų sutartis
@@ -1643,7 +1730,8 @@
     name: "LTNIS2-sec2-6S-38"
     order: 7
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-6S"
     title: Sutartyje nurodytų reikalavimų kontrolė
@@ -1659,7 +1747,8 @@
     name: "LTNIS2-sec2-6S-39"
     order: 8
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-6S"
     title: Tiekėjų sąrašas
@@ -1676,7 +1765,8 @@
     name: "LTNIS2-sec2-7S"
     order: 7
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2"
     title: 7 skirsnis
@@ -1692,7 +1782,8 @@
     name: "LTNIS2-sec2-7S-40"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-7S"
     title: Įsigijimo, plėtojimo ir priežiūros saugumo užtikrinimo tvarka
@@ -1727,7 +1818,8 @@
     name: "LTNIS2-sec2-7S-41"
     order: 2
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-7S"
     title: Įrangos diegimas
@@ -1744,7 +1836,8 @@
     name: "LTNIS2-sec2-7S-42"
     order: 3
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-7S"
     title: Pokyčių valdymo tvarka
@@ -1762,7 +1855,8 @@
     name: "LTNIS2-sec2-7S-43"
     order: 4
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-7S"
     title: Pokyčių patvirtinimas
@@ -1779,7 +1873,8 @@
     name: "LTNIS2-sec2-7S-44"
     order: 5
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-7S"
     title: Pataisų valdymo politika
@@ -1798,7 +1893,8 @@
     name: "LTNIS2-sec2-7S-45"
     order: 6
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-7S"
     title: Spragų valdymo ir atskleidimo nuostatos
@@ -1835,7 +1931,8 @@
     name: "LTNIS2-sec2-7S-46"
     order: 7
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-7S"
     title: Spragų tvarkymo patvirtinimas
@@ -1851,7 +1948,8 @@
     name: "LTNIS2-sec2-7S-47"
     order: 8
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-7S"
     title: Techniniai reikalavimai
@@ -1867,7 +1965,8 @@
     name: "LTNIS2-sec2-7S-47-t3"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-7S-47"
     title: 3 lentelė
@@ -1882,7 +1981,8 @@
     name: "LTNIS2-sec2-7S-47-t3-21"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-7S-47-t3"
     title: Infrastruktūros schemos
@@ -1899,7 +1999,8 @@
     name: "LTNIS2-sec2-7S-47-t3-22"
     order: 2
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-7S-47-t3"
     title: Įsilaužimo atakų pėdsakai
@@ -1921,7 +2022,8 @@
     name: "LTNIS2-sec2-7S-47-t3-23"
     order: 3
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-7S-47-t3"
     title: Saugasienės
@@ -1938,7 +2040,8 @@
     name: "LTNIS2-sec2-7S-47-t3-24"
     order: 4
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-7S-47-t3"
     title: El laiškų filtravimas
@@ -1954,7 +2057,8 @@
     name: "LTNIS2-sec2-7S-47-t3-25"
     order: 5
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-7S-47-t3"
     title: Konfigūracjų saugojimas
@@ -1972,7 +2076,8 @@
     name: "LTNIS2-sec2-7S-47-t3-26"
     order: 6
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-7S-47-t3"
     title: Belaidžiai tinklai
@@ -1991,7 +2096,8 @@
     name: "LTNIS2-sec2-7S-47-t3-27"
     order: 7
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-7S-47-t3"
     title: Tinklo valdymas
@@ -2006,7 +2112,8 @@
     name: "LTNIS2-sec2-7S-47-t3-28"
     order: 8
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-7S-47-t3"
     title: Pirevadų uždarymas
@@ -2022,7 +2129,8 @@
     name: "LTNIS2-sec2-7S-47-t3-29"
     order: 9
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-7S-47-t3"
     title: P2P funcionalumai
@@ -2039,7 +2147,8 @@
     name: "LTNIS2-sec2-7S-47-t3-30"
     order: 10
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-7S-47-t3"
     title: Atnaujinimų diegimai
@@ -2055,7 +2164,8 @@
     name: "LTNIS2-sec2-7S-47-t3-31"
     order: 11
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-7S-47-t3"
     title: Nepalaikomų versijų įrangos atskyrimas
@@ -2073,7 +2183,8 @@
     name: "LTNIS2-sec2-7S-47-t3-32"
     order: 12
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-7S-47-t3"
     title: Tinklo segmentavimas
@@ -2105,7 +2216,8 @@
     name: "LTNIS2-sec2-7S-47-t3-33"
     order: 13
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-7S-47-t3"
     title: Vykdomojo kodo kontrolės priemonės
@@ -2123,7 +2235,8 @@
     name: "LTNIS2-sec2-7S-47-t3-34"
     order: 14
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-7S-47-t3"
     title: Darbo vietų sistemų atvaizdai ir nustatymai
@@ -2146,7 +2259,8 @@
     name: "LTNIS2-sec2-7S-47-t3-35"
     order: 15
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-7S-47-t3"
     title: Sesijos duomenų saugojimas
@@ -2162,7 +2276,8 @@
     name: "LTNIS2-sec2-7S-47-t3-36"
     order: 16
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-7S-47-t3"
     title: WAF
@@ -2178,7 +2293,8 @@
     name: "LTNIS2-sec2-7S-47-t3-37"
     order: 17
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-7S-47-t3"
     title: OWASP
@@ -2196,7 +2312,8 @@
     name: "LTNIS2-sec2-7S-47-t3-38"
     order: 18
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-7S-47-t3"
     title: Web formų kontrolė
@@ -2212,7 +2329,8 @@
     name: "LTNIS2-sec2-7S-47-t3-39"
     order: 19
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-7S-47-t3"
     title: Klaidų pranešimai naudotojams
@@ -2229,7 +2347,8 @@
     name: "LTNIS2-sec2-7S-47-t3-40"
     order: 20
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-7S-47-t3"
     title: HTTPS metodai
@@ -2246,7 +2365,8 @@
     name: "LTNIS2-sec2-7S-47-t3-41"
     order: 21
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-7S-47-t3"
     title: Kenkimo įrangos aptikimo priemonės
@@ -2263,7 +2383,8 @@
     name: "LTNIS2-sec2-7S-47-t3-42"
     order: 22
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-7S-47-t3"
     title: Legali įranga
@@ -2279,7 +2400,8 @@
     name: "LTNIS2-sec2-7S-47-t3-43"
     order: 23
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-7S-47-t3"
     title: Diskų vietos stebėjimas
@@ -2297,7 +2419,8 @@
     name: "LTNIS2-sec2-8S"
     order: 8
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2"
     title: 8 skirsnis
@@ -2312,7 +2435,8 @@
     name: "LTNIS2-sec2-8S-48"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-8S"
     title: Kibernetinio saugumo reikalavimų veiksmingumo vertinimo tvarka
@@ -2345,7 +2469,8 @@
     name: "LTNIS2-sec2-8S-49"
     order: 2
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-8S"
     title: Kibernetinio saugumo priemonių veiksmingumo vertinimo reikalavimus
@@ -2369,7 +2494,8 @@
     name: "LTNIS2-sec2-8S-50"
     order: 3
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-8S"
     title: NKSC gali pareikalauti ataskaitų
@@ -2389,7 +2515,8 @@
     name: "LTNIS2-sec2-8S-51"
     order: 4
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-8S"
     title: Atitikimo vertinimo siuntimas NKSC
@@ -2406,7 +2533,8 @@
     name: "LTNIS2-sec2-9S"
     order: 9
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2"
     title: 9 skirsnis
@@ -2421,7 +2549,8 @@
     name: "LTNIS2-sec2-9S-52"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-9S"
     title: Kibernetinės higienos mokymų organizavimo ir vykdymo tvarka
@@ -2440,7 +2569,8 @@
     name: "LTNIS2-sec2-9S-53"
     order: 2
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-9S"
     title: Kibernetinio saugumo aktualijos
@@ -2457,7 +2587,8 @@
     name: "LTNIS2-sec2-9S-54"
     order: 3
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-9S"
     title: Mokymų ataskaitos
@@ -2477,7 +2608,8 @@
     name: "LTNIS2-sec2-10S"
     order: 10
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2"
     title: 10 skirsnis
@@ -2492,7 +2624,8 @@
     name: "LTNIS2-sec2-10S-55"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-10S"
     title: Kriptografijos ir šifravimo naudojimo tvarka
@@ -2514,7 +2647,8 @@
     name: "LTNIS2-sec2-10S-56"
     order: 2
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-10S"
     title: Raktų praradimo informavimas
@@ -2529,7 +2663,8 @@
     name: "LTNIS2-sec2-10S-57"
     order: 3
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-10S"
     title: Techniniai reikalavimai
@@ -2545,7 +2680,8 @@
     name: "LTNIS2-sec2-10S-57-t4"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-10S-57"
     title: 4 lentelė
@@ -2560,7 +2696,8 @@
     name: "LTNIS2-sec2-10S-57-t4-44"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-10S-57-t4"
     title: VPN
@@ -2578,7 +2715,8 @@
     name: "LTNIS2-sec2-10S-57-t4-45"
     order: 2
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-10S-57-t4"
     title: Belaidžio ryšio šifravimas
@@ -2596,7 +2734,8 @@
     name: "LTNIS2-sec2-10S-57-t4-46"
     order: 3
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-10S-57-t4"
     title: Duomenų perdavimo šifravimas
@@ -2616,7 +2755,8 @@
     name: "LTNIS2-sec2-10S-57-t4-47"
     order: 4
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-10S-57-t4"
     title: Laikmenų šifravimas
@@ -2632,7 +2772,8 @@
     name: "LTNIS2-sec2-10S-57-t4-48"
     order: 5
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-10S-57-t4"
     title: Kriptografijos reikalavimai
@@ -2647,7 +2788,8 @@
     name: "LTNIS2-sec2-10S-57-t4-48-1"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-10S-57-t4-48"
     title: Raktų ilgis
@@ -2662,7 +2804,8 @@
     name: "LTNIS2-sec2-10S-57-t4-48-2"
     order: 2
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-10S-57-t4-48"
     title: Administravimo ryšio šifravimas
@@ -2677,7 +2820,8 @@
     name: "LTNIS2-sec2-10S-57-t4-48-3"
     order: 3
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-10S-57-t4-48"
     title: Sertifikatų išdavimo tarnybos
@@ -2693,7 +2837,8 @@
     name: "LTNIS2-sec2-10S-57-t4-48-4"
     order: 4
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-10S-57-t4-48"
     title: TLS versijos
@@ -2708,7 +2853,8 @@
     name: "LTNIS2-sec2-10S-57-t4-48-5"
     order: 5
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-10S-57-t4-48"
     title: Kriptografinės funkcijos
@@ -2725,7 +2871,8 @@
     name: "LTNIS2-sec2-10S-57-t4-48-6"
     order: 6
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-10S-57-t4-48"
     title: Kriptografinių modulių trikimas
@@ -2741,7 +2888,8 @@
     name: "LTNIS2-sec2-10S-57-t4-49"
     order: 6
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-10S-57-t4"
     title: Atsarginių kopijų šifravimas
@@ -2758,7 +2906,8 @@
     name: "LTNIS2-sec2-10S-57-t4-50"
     order: 7
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-10S-57-t4"
     title: Audito įrašai
@@ -2774,7 +2923,8 @@
     name: "LTNIS2-sec2-11S"
     order: 11
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2"
     title: 11 skirsnis
@@ -2790,7 +2940,8 @@
     name: "LTNIS2-sec2-11S-58"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-11S"
     title: Žmogiškųjų išteklių saugumo reikalavimai
@@ -2812,7 +2963,8 @@
     name: "LTNIS2-sec2-11S-59"
     order: 2
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-11S"
     title: Tinklų ir sistemų fizinės priegos reikalavimai
@@ -2835,7 +2987,8 @@
     name: "LTNIS2-sec2-11S-60"
     order: 3
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-11S"
     title: Techniniai reikalavimai
@@ -2851,7 +3004,8 @@
     name: "LTNIS2-sec2-11S-60-t5"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-11S-60"
     title: 5 lentelė
@@ -2866,7 +3020,8 @@
     name: "LTNIS2-sec2-11S-60-t5-51"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-11S-60-t5"
     title: Patalpų apsauga
@@ -2883,7 +3038,8 @@
     name: "LTNIS2-sec2-11S-60-t5-52"
     order: 2
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-11S-60-t5"
     title: Atsarginių kopijų patalpų apsauga
@@ -2900,7 +3056,8 @@
     name: "LTNIS2-sec2-11S-61"
     order: 4
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-11S"
     title: Turto valdymo tvarka
@@ -2928,7 +3085,8 @@
     name: "LTNIS2-sec2-11S-62"
     order: 5
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-11S"
     title: Kvalifikuoti įrangos specialistai
@@ -2944,7 +3102,8 @@
     name: "LTNIS2-sec2-11S-63"
     order: 6
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-11S"
     title: Gedimų registracija
@@ -2960,7 +3119,8 @@
     name: "LTNIS2-sec2-11S-64"
     order: 7
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-11S"
     title: Techniniai reikalavimai
@@ -2976,7 +3136,8 @@
     name: "LTNIS2-sec2-11S-64-t6"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-11S-64"
     title: 6 lentelė
@@ -2991,7 +3152,8 @@
     name: "LTNIS2-sec2-11S-64-t6-53"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-11S-64-t6"
     title: Įrangos naudojimo kontrolė
@@ -3009,7 +3171,8 @@
     name: "LTNIS2-sec2-11S-64-t6-54"
     order: 2
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-11S-64-t6"
     title: Mobiliųjų įrenginių valdymas
@@ -3026,7 +3189,8 @@
     name: "LTNIS2-sec2-11S-64-t6-55"
     order: 3
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-11S-64-t6"
     title: Mobiliųjų įrenginių grėsmės
@@ -3042,7 +3206,8 @@
     name: "LTNIS2-sec2-11S-64-t6-56"
     order: 4
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-11S-64-t6"
     title: Mobiliųjų įrenginių duomenų valdymas
@@ -3058,7 +3223,8 @@
     name: "LTNIS2-sec2-11S-64-t6-57"
     order: 5
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-11S-64-t6"
     title: Įrangos ir patalpų reikalavimai
@@ -3074,7 +3240,8 @@
     name: "LTNIS2-sec2-11S-64-t6-57-1"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-11S-64-t6-57"
     title: Svarbios įrangos matinimo šaltiniai
@@ -3091,7 +3258,8 @@
     name: "LTNIS2-sec2-11S-64-t6-57-2"
     order: 2
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-11S-64-t6-57"
     title: Oro kondicionavimo įranga
@@ -3108,7 +3276,8 @@
     name: "LTNIS2-sec2-11S-64-t6-57-3"
     order: 3
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-11S-64-t6-57"
     title: Oro kondicionavimo ir drėgmės kontrolė
@@ -3124,7 +3293,8 @@
     name: "LTNIS2-sec2-11S-64-t6-57-4"
     order: 4
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-11S-64-t6-57"
     title: Gamintojo rekomendacijos
@@ -3140,7 +3310,8 @@
     name: "LTNIS2-sec2-11S-64-t6-57-5"
     order: 5
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-11S-64-t6-57"
     title: Gaisro ir įsilaužimo jutikliai
@@ -3157,7 +3328,8 @@
     name: "LTNIS2-sec2-11S-64-t6-57-6"
     order: 6
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-11S-64-t6-57"
     title: Gaisro ir įsilaužimo jutikliai visose patalpose
@@ -3173,7 +3345,8 @@
     name: "LTNIS2-sec2-11S-64-t6-57-7"
     order: 7
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-11S-64-t6-57"
     title: Kritinių elementų dublikavimas
@@ -3190,7 +3363,8 @@
     name: "LTNIS2-sec2-12S"
     order: 12
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2"
     title: 12 skirsnis
@@ -3205,7 +3379,8 @@
     name: "LTNIS2-sec2-12S-65"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-12S"
     title: Prieigos valdymo tvarka
@@ -3244,7 +3419,8 @@
     name: "LTNIS2-sec2-12S-66"
     order: 2
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-12S"
     title: Administratorių sąrašas
@@ -3263,7 +3439,8 @@
     name: "LTNIS2-sec2-12S-67"
     order: 3
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-12S"
     title: Slaptažodžių šifravimas
@@ -3282,7 +3459,8 @@
     name: "LTNIS2-sec2-12S-68"
     order: 4
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-12S"
     title: MFA
@@ -3300,7 +3478,8 @@
     name: "LTNIS2-sec2-12S-69"
     order: 5
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-12S"
     title: Techniniai reikalavimai
@@ -3316,7 +3495,8 @@
     name: "LTNIS2-sec2-12S-69-t7"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-12S-69"
     title: 7 lentelė
@@ -3331,7 +3511,8 @@
     name: "LTNIS2-sec2-12S-69-t7-58"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-12S-69-t7"
     title: Atskira administrtoriaus paskyra
@@ -3348,7 +3529,8 @@
     name: "LTNIS2-sec2-12S-69-t7-59"
     order: 2
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-12S-69-t7"
     title: Administratoriaus teisės
@@ -3363,7 +3545,8 @@
     name: "LTNIS2-sec2-12S-69-t7-60"
     order: 3
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-12S-69-t7"
     title: Unikalūs naudotojai
@@ -3378,7 +3561,8 @@
     name: "LTNIS2-sec2-12S-69-t7-61"
     order: 4
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-12S-69-t7"
     title: Kelių veiksnių tapatumo nustatymas
@@ -3395,7 +3579,8 @@
     name: "LTNIS2-sec2-12S-69-t7-62"
     order: 5
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-12S-69-t7"
     title: Naudotojo galiojimas 3 mėn.
@@ -3412,7 +3597,8 @@
     name: "LTNIS2-sec2-12S-69-t7-63"
     order: 6
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-12S-69-t7"
     title: Administratoriaus galiojimas 2 mėn.
@@ -3429,7 +3615,8 @@
     name: "LTNIS2-sec2-12S-69-t7-64"
     order: 7
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-12S-69-t7"
     title: Vartotojo nušalinimas
@@ -3448,7 +3635,8 @@
     name: "LTNIS2-sec2-12S-69-t7-65"
     order: 8
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-12S-69-t7"
     title: Paskyrų blokavimas
@@ -3466,7 +3654,8 @@
     name: "LTNIS2-sec2-12S-69-t7-66"
     order: 9
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-12S-69-t7"
     title: Darbo vietos apsauga
@@ -3482,7 +3671,8 @@
     name: "LTNIS2-sec2-12S-69-t7-67"
     order: 10
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-12S-69-t7"
     title: Neaktyvumo režimas
@@ -3499,7 +3689,8 @@
     name: "LTNIS2-sec2-12S-69-t7-68"
     order: 11
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-12S-69-t7"
     title: Slaptažodžių tvarkyklės
@@ -3516,7 +3707,8 @@
     name: "LTNIS2-sec2-12S-69-t7-69"
     order: 12
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-12S-69-t7"
     title: Slaptažodžių sudėtingumas
@@ -3532,7 +3724,8 @@
     name: "LTNIS2-sec2-12S-69-t7-70"
     order: 13
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-12S-69-t7"
     title: Bandymai prisijungti
@@ -3550,7 +3743,8 @@
     name: "LTNIS2-sec2-12S-69-t7-71"
     order: 14
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-12S-69-t7"
     title: Naudotojų slaptažodžių reikalavimai
@@ -3565,7 +3759,8 @@
     name: "LTNIS2-sec2-12S-69-t7-71-1"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-12S-69-t7-71"
     title: Slaptažodžiai keičiami kas 6 mėn
@@ -3580,7 +3775,8 @@
     name: "LTNIS2-sec2-12S-69-t7-71-2"
     order: 2
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-12S-69-t7-71"
     title: 10 simbolių
@@ -3595,7 +3791,8 @@
     name: "LTNIS2-sec2-12S-69-t7-71-3"
     order: 3
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-12S-69-t7-71"
     title: Ne paskutiniai 6 slaptažodžiai
@@ -3611,7 +3808,8 @@
     name: "LTNIS2-sec2-12S-69-t7-71-4"
     order: 4
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-12S-69-t7-71"
     title: Slaptažodžio keitimas pirmą kartą
@@ -3627,7 +3825,8 @@
     name: "LTNIS2-sec2-12S-69-t7-71-5"
     order: 5
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-12S-69-t7-71"
     title: Slaptažodžio keitimas pirmą kartą
@@ -3642,7 +3841,8 @@
     name: "LTNIS2-sec2-12S-69-t7-72"
     order: 15
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-12S-69-t7"
     title: Administratorių slaptažodžių reikalavimai
@@ -3657,7 +3857,8 @@
     name: "LTNIS2-sec2-12S-69-t7-72-1"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-12S-69-t7-72"
     title: Slaptažodžiai keičiami kas 6 mėn
@@ -3673,7 +3874,8 @@
     name: "LTNIS2-sec2-12S-69-t7-72-2"
     order: 2
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-12S-69-t7-72"
     title: 15 simbolių
@@ -3688,7 +3890,8 @@
     name: "LTNIS2-sec2-12S-69-t7-72-3"
     order: 3
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-12S-69-t7-72"
     title: Ne paskutiniai 8 slaptažodžiai
@@ -3704,7 +3907,8 @@
     name: "LTNIS2-sec2-12S-69-t7-73"
     order: 16
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-12S-69-t7"
     title: Administratorių paskyrų kontrolė
@@ -3719,7 +3923,8 @@
     name: "LTNIS2-sec2-12S-69-t7-73-1"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-12S-69-t7-73"
     title: Paskyrų tikrinimas
@@ -3737,7 +3942,8 @@
     name: "LTNIS2-sec2-12S-69-t7-73-2"
     order: 2
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-12S-69-t7-73"
     title: Paskyrų kontrolės priemonės
@@ -3755,7 +3961,8 @@
     name: "LTNIS2-sec2-12S-69-t7-74"
     order: 17
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-12S-69-t7"
     title: Naudotojų paskyrų kontrolė
@@ -3770,7 +3977,8 @@
     name: "LTNIS2-sec2-12S-69-t7-74-1"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-12S-69-t7-74"
     title: Paskyrų tikrinimas
@@ -3787,7 +3995,8 @@
     name: "LTNIS2-sec2-12S-69-t7-74-2"
     order: 2
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-12S-69-t7-74"
     title: Paskyrų kontrolės priemonės
@@ -3804,7 +4013,8 @@
     name: "LTNIS2-sec2-12S-69-t7-75"
     order: 18
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-12S-69-t7"
     title: Lokalios paskyros
@@ -3820,7 +4030,8 @@
     name: "LTNIS2-sec2-12S-69-t7-76"
     order: 19
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-12S-69-t7"
     title: Papildomi reikalavimai
@@ -3837,7 +4048,8 @@
     name: "LTNIS2-sec2-12S-69-t7-76-1"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec2-12S-69-t7-76"
     title: Nesaugoti prisijungimo duomenų programiniame kode
@@ -3855,7 +4067,8 @@
     name: "LTNIS2-sec3"
     order: 3
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2"
     title: 3 skyrius
@@ -3870,7 +4083,8 @@
     name: "LTNIS2-sec3-70"
     order: 1
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec3"
     title: Kiti teisės aktai
@@ -3888,7 +4102,8 @@
     name: "LTNIS2-sec3-71"
     order: 2
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec3"
     title: Organizacinių reikalavimų terminas
@@ -3906,7 +4121,8 @@
     name: "LTNIS2-sec3-72"
     order: 3
     framework:
-    - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams
+    - "Kibernetinio saugumo reikalavimai (NIS2)"
+    - "2"
     parent:
     - "LTNIS2-sec3"
     title: Techninių reikalavimų terminas
