@@ -3,9 +3,9 @@
 # Source copyright: ENISA
 - model: conformity.framework
   fields:
-    name: ENISA SME Cyber Resilience Maturity Assessment (CRA)
-    version: 0
-    publish_by: ENISA
+    name: "CRA - SME Cyber Resilience Maturity Assessment"
+    version: "0"
+    publish_by: "ENISA"
     type: RECO
     language: en
     source_url: "https://www.enisa.europa.eu/publications/sme-cyber-resilience-maturity-assessment-model"
@@ -15,7 +15,8 @@
     name: "ENISACRA"
     order: 1
     framework:
-    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    - "CRA - SME Cyber Resilience Maturity Assessment"
+    - "0"
     parent: null
     title: ENISA SME Cyber Resilience Maturity Assessment (CRA)
     description: 'Based on the ENISA SME Cyber Resilience Maturity Assessment Model
@@ -37,7 +38,8 @@
     name: "ENISACRA-1"
     order: 1
     framework:
-    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    - "CRA - SME Cyber Resilience Maturity Assessment"
+    - "0"
     parent:
     - "ENISACRA"
     title: Governance and Documentation
@@ -52,7 +54,8 @@
     name: "ENISACRA-1-1"
     order: 1
     framework:
-    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    - "CRA - SME Cyber Resilience Maturity Assessment"
+    - "0"
     parent:
     - "ENISACRA-1"
     title: Product security policies
@@ -67,7 +70,8 @@
     name: "ENISACRA-1-2"
     order: 2
     framework:
-    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    - "CRA - SME Cyber Resilience Maturity Assessment"
+    - "0"
     parent:
     - "ENISACRA-1"
     title: Roles and responsibilities
@@ -82,7 +86,8 @@
     name: "ENISACRA-1-3"
     order: 3
     framework:
-    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    - "CRA - SME Cyber Resilience Maturity Assessment"
+    - "0"
     parent:
     - "ENISACRA-1"
     title: Product technical documentation
@@ -97,7 +102,8 @@
     name: "ENISACRA-1-4"
     order: 4
     framework:
-    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    - "CRA - SME Cyber Resilience Maturity Assessment"
+    - "0"
     parent:
     - "ENISACRA-1"
     title: Product security review process
@@ -112,7 +118,8 @@
     name: "ENISACRA-1-5"
     order: 5
     framework:
-    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    - "CRA - SME Cyber Resilience Maturity Assessment"
+    - "0"
     parent:
     - "ENISACRA-1"
     title: Authorities and conformity awareness
@@ -127,7 +134,8 @@
     name: "ENISACRA-2"
     order: 2
     framework:
-    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    - "CRA - SME Cyber Resilience Maturity Assessment"
+    - "0"
     parent:
     - "ENISACRA"
     title: Risk Management and Security by Design and by Default
@@ -142,7 +150,8 @@
     name: "ENISACRA-2-1"
     order: 1
     framework:
-    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    - "CRA - SME Cyber Resilience Maturity Assessment"
+    - "0"
     parent:
     - "ENISACRA-2"
     title: Cybersecurity risk assessments
@@ -157,7 +166,8 @@
     name: "ENISACRA-2-2"
     order: 2
     framework:
-    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    - "CRA - SME Cyber Resilience Maturity Assessment"
+    - "0"
     parent:
     - "ENISACRA-2"
     title: Security by design
@@ -172,7 +182,8 @@
     name: "ENISACRA-2-3"
     order: 3
     framework:
-    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    - "CRA - SME Cyber Resilience Maturity Assessment"
+    - "0"
     parent:
     - "ENISACRA-2"
     title: Secure by default
@@ -187,7 +198,8 @@
     name: "ENISACRA-2-4"
     order: 4
     framework:
-    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    - "CRA - SME Cyber Resilience Maturity Assessment"
+    - "0"
     parent:
     - "ENISACRA-2"
     title: Pre-release security testing
@@ -202,7 +214,8 @@
     name: "ENISACRA-2-5"
     order: 5
     framework:
-    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    - "CRA - SME Cyber Resilience Maturity Assessment"
+    - "0"
     parent:
     - "ENISACRA-2"
     title: Risk and threat review
@@ -217,7 +230,8 @@
     name: "ENISACRA-3"
     order: 3
     framework:
-    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    - "CRA - SME Cyber Resilience Maturity Assessment"
+    - "0"
     parent:
     - "ENISACRA"
     title: Vulnerability and Patch Management
@@ -232,7 +246,8 @@
     name: "ENISACRA-3-1"
     order: 1
     framework:
-    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    - "CRA - SME Cyber Resilience Maturity Assessment"
+    - "0"
     parent:
     - "ENISACRA-3"
     title: Vulnerability intake and tracking
@@ -247,7 +262,8 @@
     name: "ENISACRA-3-2"
     order: 2
     framework:
-    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    - "CRA - SME Cyber Resilience Maturity Assessment"
+    - "0"
     parent:
     - "ENISACRA-3"
     title: Security update process
@@ -262,7 +278,8 @@
     name: "ENISACRA-3-3"
     order: 3
     framework:
-    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    - "CRA - SME Cyber Resilience Maturity Assessment"
+    - "0"
     parent:
     - "ENISACRA-3"
     title: Software Bill of Materials (SBOM)
@@ -277,7 +294,8 @@
     name: "ENISACRA-3-4"
     order: 4
     framework:
-    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    - "CRA - SME Cyber Resilience Maturity Assessment"
+    - "0"
     parent:
     - "ENISACRA-3"
     title: Risk-based prioritisation
@@ -292,7 +310,8 @@
     name: "ENISACRA-3-5"
     order: 5
     framework:
-    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    - "CRA - SME Cyber Resilience Maturity Assessment"
+    - "0"
     parent:
     - "ENISACRA-3"
     title: Fix verification
@@ -307,7 +326,8 @@
     name: "ENISACRA-4"
     order: 4
     framework:
-    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    - "CRA - SME Cyber Resilience Maturity Assessment"
+    - "0"
     parent:
     - "ENISACRA"
     title: Product Lifecycle Management
@@ -322,7 +342,8 @@
     name: "ENISACRA-4-1"
     order: 1
     framework:
-    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    - "CRA - SME Cyber Resilience Maturity Assessment"
+    - "0"
     parent:
     - "ENISACRA-4"
     title: Operational-phase security
@@ -337,7 +358,8 @@
     name: "ENISACRA-4-2"
     order: 2
     framework:
-    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    - "CRA - SME Cyber Resilience Maturity Assessment"
+    - "0"
     parent:
     - "ENISACRA-4"
     title: Support periods and end-of-life
@@ -352,7 +374,8 @@
     name: "ENISACRA-4-3"
     order: 3
     framework:
-    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    - "CRA - SME Cyber Resilience Maturity Assessment"
+    - "0"
     parent:
     - "ENISACRA-4"
     title: Continuous product improvement
@@ -367,7 +390,8 @@
     name: "ENISACRA-4-4"
     order: 4
     framework:
-    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    - "CRA - SME Cyber Resilience Maturity Assessment"
+    - "0"
     parent:
     - "ENISACRA-4"
     title: Structured issue handling
@@ -382,7 +406,8 @@
     name: "ENISACRA-4-5"
     order: 5
     framework:
-    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    - "CRA - SME Cyber Resilience Maturity Assessment"
+    - "0"
     parent:
     - "ENISACRA-4"
     title: Operational monitoring
@@ -397,7 +422,8 @@
     name: "ENISACRA-5"
     order: 5
     framework:
-    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    - "CRA - SME Cyber Resilience Maturity Assessment"
+    - "0"
     parent:
     - "ENISACRA"
     title: Awareness, Competence and Skills
@@ -412,7 +438,8 @@
     name: "ENISACRA-5-1"
     order: 1
     framework:
-    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    - "CRA - SME Cyber Resilience Maturity Assessment"
+    - "0"
     parent:
     - "ENISACRA-5"
     title: Skills availability
@@ -427,7 +454,8 @@
     name: "ENISACRA-5-2"
     order: 2
     framework:
-    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    - "CRA - SME Cyber Resilience Maturity Assessment"
+    - "0"
     parent:
     - "ENISACRA-5"
     title: Role-based training
@@ -442,7 +470,8 @@
     name: "ENISACRA-5-3"
     order: 3
     framework:
-    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    - "CRA - SME Cyber Resilience Maturity Assessment"
+    - "0"
     parent:
     - "ENISACRA-5"
     title: Security culture
@@ -457,7 +486,8 @@
     name: "ENISACRA-5-4"
     order: 4
     framework:
-    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    - "CRA - SME Cyber Resilience Maturity Assessment"
+    - "0"
     parent:
     - "ENISACRA-5"
     title: External security information
@@ -472,7 +502,8 @@
     name: "ENISACRA-5-5"
     order: 5
     framework:
-    - ENISA SME Cyber Resilience Maturity Assessment (CRA)
+    - "CRA - SME Cyber Resilience Maturity Assessment"
+    - "0"
     parent:
     - "ENISACRA-5"
     title: Competence assessment
