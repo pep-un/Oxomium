@@ -141,7 +141,7 @@ class FrameworksBundleFixtureTests(TestCase):
         def loader(command, *args, **kwargs):
             if command == 'loaddata':
                 Framework.objects.create(name='Partial framework')
-            else:
+            elif command == 'tagframeworks':
                 raise CommandError('tag import failed')
 
         with patch('conformity.management.commands.loadframeworks.call_command', side_effect=loader):

@@ -103,6 +103,7 @@ class FrameworkCardListTests(TestCase):
         cls.user = get_user_model().objects.create_user(username="card-list")
         cls.framework = Framework.objects.create(
             name="Framework card test", publish_by="Example publisher",
+            description="A dedicated framework overview for assessing privacy risks.",
         )
         cls.framework.tags.add(Tag.objects.create(name="Privacy"))
 
@@ -119,6 +120,12 @@ class FrameworkCardListTests(TestCase):
         self.assertContains(response, "Framework card test")
         self.assertContains(response, "Example publisher")
         self.assertContains(response, "Privacy")
+        self.assertContains(response, self.framework.description)
+
+    def test_description_on_detail_and_empty_card(self):
+        response = self.client.get(reverse("conformity:framework_detail", args=[self.framework.pk]))
+        self.assertContains(response, self.framework.description)
+        response = self.client.get(reverse("conformity:framework_index"))
         self.assertContains(response, "No overview available for this framework.")
 
     def test_empty_tag_filter_shows_empty_state(self):

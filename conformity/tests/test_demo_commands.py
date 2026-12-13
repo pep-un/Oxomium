@@ -36,6 +36,7 @@ class DemoInitializationTests(TestCase):
         self.assertFalse(account.is_staff)
         self.assertFalse(account.is_superuser)
         self.assertGreater(Framework.objects.count(), 1)
+        self.assertTrue(Framework.objects.get(name='ISO 27001').description)
         self.assertEqual(set(Framework.objects.get(name='ISO 27001').tags.names()),
                          {'ISO', 'Cybersecurity'})
         self.assertEqual(Organization.objects.count(), 3)
@@ -141,6 +142,7 @@ class DemoInitializationTests(TestCase):
             ([False], 'demo fixture is missing'),
             ([True, False], 'reference manifest is missing'),
             ([True, True, False], 'framework tag catalog is missing'),
+            ([True, True, True, False], 'framework description catalog is missing'),
         ):
             with self.subTest(message=message):
                 with patch('pathlib.Path.is_file', side_effect=files):

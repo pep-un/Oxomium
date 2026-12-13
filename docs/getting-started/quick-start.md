@@ -30,7 +30,7 @@ There are two common ways to start with a framework.
 
 The framework fixtures use natural keys, so they can be loaded without relying on database-specific primary keys.
 
-After database migrations, load all bundled reference frameworks and their curated tags at once, without the sample/demo data:
+After database migrations, load all bundled reference frameworks, their editorial descriptions and curated tags at once, without the sample/demo data:
 
 ```shell
 python manage.py loadframeworks
@@ -67,6 +67,8 @@ docker compose exec web python manage.py loadframeworks
 ```
 
 For a database that already contains reference frameworks, or after loading individual fixtures, run `python manage.py tagframeworks` (or `docker compose exec web python manage.py tagframeworks`). This adds curated tags to matching framework names, preserves custom tags and does not reload requirements. The catalog is in `conformity/fixtures/framework-tags.yaml`.
+
+For existing reference frameworks or individual fixture imports, `python manage.py describeframeworks` fills missing descriptions without replacing custom descriptions or reloading requirements. Use the same command through `docker compose exec web` for Docker deployments.
 
 ### Load fictional demonstration data independently
 
