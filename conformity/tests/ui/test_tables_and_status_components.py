@@ -139,6 +139,10 @@ class FrameworkCardListTests(TestCase):
     def test_description_on_detail_and_empty_card(self):
         response = self.client.get(reverse("conformity:framework_detail", args=[self.framework.pk]))
         self.assertContains(response, self.framework.description)
+        self.assertContains(response, 'aria-label="Framework metadata and tags"')
+        for icon in ("bi-building", "bi-translate", "bi-tag", "bi-bookmark"):
+            self.assertContains(response, icon)
+        self.assertContains(response, "Privacy")
         response = self.client.get(reverse("conformity:framework_index"))
         self.assertContains(response, "No overview available for this framework.")
 
