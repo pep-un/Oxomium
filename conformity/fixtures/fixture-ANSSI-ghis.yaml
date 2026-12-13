@@ -18,7 +18,7 @@
     description: ''
     level: 0
     lft: 1
-    rght: 74
+    rght: 64
     tree_id: 1
 - model: conformity.requirement
   fields:
@@ -332,7 +332,7 @@
   fields:
     code: ENC
     name: "GHIS-EP-ENC"
-    order: 1
+    order: 2
     framework:
     - Guideline for a healthy IS
     parent:
@@ -349,7 +349,7 @@
   fields:
     code: USB
     name: "GHIS-EP-USB"
-    order: 2
+    order: 3
     framework:
     - Guideline for a healthy IS
     parent:
@@ -365,7 +365,7 @@
   fields:
     code: MGMT
     name: "GHIS-EP-MGMT"
-    order: 3
+    order: 4
     framework:
     - Guideline for a healthy IS
     parent:
@@ -381,7 +381,7 @@
   fields:
     code: FW
     name: "GHIS-EP-FW"
-    order: 4
+    order: 5
     framework:
     - Guideline for a healthy IS
     parent:
@@ -397,7 +397,7 @@
   fields:
     code: NET
     name: "GHIS-NET"
-    order: 4
+    order: 5
     framework:
     - Guideline for a healthy IS
     parent:
@@ -481,7 +481,7 @@
   fields:
     code: DMZIN
     name: "GHIS-NET-DMZIN"
-    order: 6
+    order: 5
     framework:
     - Guideline for a healthy IS
     parent:
@@ -543,79 +543,4 @@
     level: 2
     lft: 61
     rght: 62
-    tree_id: 1
-- model: conformity.requirement
-  fields:
-    code: ADMIN
-    name: "GHIS-ADMIN"
-    order: 6
-    framework:
-    - Guideline for a healthy IS
-    parent:
-    - "GHIS"
-    title: Guideline for a healthy information system
-    description: ''
-    level: 1
-    lft: 64
-    rght: 65
-    tree_id: 1
-- model: conformity.requirement
-  fields:
-    code: MOB
-    name: "GHIS-MOB"
-    order: 7
-    framework:
-    - Guideline for a healthy IS
-    parent:
-    - "GHIS"
-    title: Manage mobile working
-    description: ''
-    level: 1
-    lft: 66
-    rght: 67
-    tree_id: 1
-- model: conformity.requirement
-  fields:
-    code: UP
-    name: "GHIS-UP"
-    order: 8
-    framework:
-    - Guideline for a healthy IS
-    parent:
-    - "GHIS"
-    title: Keep the information system up to date
-    description: ''
-    level: 1
-    lft: 68
-    rght: 69
-    tree_id: 1
-- model: conformity.requirement
-  fields:
-    code: SAR
-    name: "GHIS-SAR"
-    order: 9
-    framework:
-    - Guideline for a healthy IS
-    parent:
-    - "GHIS"
-    title: Supervise, Audit, React
-    description: ''
-    level: 1
-    lft: 70
-    rght: 71
-    tree_id: 1
-- model: conformity.requirement
-  fields:
-    code: MORE
-    name: "GHIS-MORE"
-    order: 10
-    framework:
-    - Guideline for a healthy IS
-    parent:
-    - "GHIS"
-    title: To go even futher
-    description: ''
-    level: 1
-    lft: 72
-    rght: 73
     tree_id: 1
