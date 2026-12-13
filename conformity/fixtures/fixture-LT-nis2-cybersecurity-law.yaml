@@ -10,7 +10,7 @@
     language: lt
 - model: conformity.requirement
   fields:
-    code: LRKS
+    code: "LTNIS2"
     name: LRKS
     order: 1
     framework:
@@ -662,7 +662,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 26.t1
+    code: "t1"
     name: LRKS-sec2-4S-26-26.t1
     order: 1
     framework:
@@ -677,7 +677,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 26.t1.1
+    code: "1"
     name: LRKS-sec2-4S-26-26.t1-26.t1.1
     order: 1
     framework:
@@ -693,7 +693,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 26.t1.1.1
+    code: "1"
     name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.1
     order: 1
     framework:
@@ -710,7 +710,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 26.t1.1.2
+    code: "2"
     name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.2
     order: 2
     framework:
@@ -726,7 +726,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 26.t1.1.3
+    code: "3"
     name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.3
     order: 3
     framework:
@@ -742,7 +742,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 26.t1.1.4
+    code: "4"
     name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.4
     order: 4
     framework:
@@ -757,7 +757,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 26.t1.1.5
+    code: "5"
     name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.5
     order: 5
     framework:
@@ -773,7 +773,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 26.t1.1.6
+    code: "6"
     name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.6
     order: 6
     framework:
@@ -788,7 +788,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 26.t1.1.7
+    code: "7"
     name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.7
     order: 7
     framework:
@@ -803,7 +803,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 26.t1.1.8
+    code: "8"
     name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.8
     order: 8
     framework:
@@ -819,7 +819,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 26.t1.1.9
+    code: "9"
     name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.9
     order: 9
     framework:
@@ -835,7 +835,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 26.t1.1.10
+    code: "10"
     name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.10
     order: 10
     framework:
@@ -851,7 +851,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 26.t1.1.11
+    code: "11"
     name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.11
     order: 11
     framework:
@@ -867,7 +867,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 26.t1.1.12
+    code: "12"
     name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.12
     order: 12
     framework:
@@ -883,7 +883,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 26.t1.1.13
+    code: "13"
     name: LRKS-sec2-4S-26-26.t1-26.t1.1-26.t1.1.13
     order: 13
     framework:
@@ -899,7 +899,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 26.t1.2
+    code: "2"
     name: LRKS-sec2-4S-26-26.t1-26.t1.2
     order: 2
     framework:
@@ -915,7 +915,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 26.t1.3
+    code: "3"
     name: LRKS-sec2-4S-26-26.t1-26.t1.3
     order: 3
     framework:
@@ -931,7 +931,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 26.t1.3.1
+    code: "1"
     name: LRKS-sec2-4S-26-26.t1-26.t1.3-26.t1.3.1
     order: 1
     framework:
@@ -946,7 +946,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 26.t1.3.2
+    code: "2"
     name: LRKS-sec2-4S-26-26.t1-26.t1.3-26.t1.3.2
     order: 2
     framework:
@@ -962,7 +962,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 26.t1.3.3
+    code: "3"
     name: LRKS-sec2-4S-26-26.t1-26.t1.3-26.t1.3.3
     order: 3
     framework:
@@ -979,7 +979,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 26.t1.3.4
+    code: "4"
     name: LRKS-sec2-4S-26-26.t1-26.t1.3-26.t1.3.4
     order: 4
     framework:
@@ -994,7 +994,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 26.t1.4
+    code: "4"
     name: LRKS-sec2-4S-26-26.t1-26.t1.4
     order: 4
     framework:
@@ -1012,7 +1012,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 26.t1.5
+    code: "5"
     name: LRKS-sec2-4S-26-26.t1-26.t1.5
     order: 5
     framework:
@@ -1028,7 +1028,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 26.t1.6
+    code: "6"
     name: LRKS-sec2-4S-26-26.t1-26.t1.6
     order: 6
     framework:
@@ -1046,7 +1046,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 26.t1.7
+    code: "7"
     name: LRKS-sec2-4S-26-26.t1-26.t1.7
     order: 7
     framework:
@@ -1062,7 +1062,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 26.t1.8
+    code: "8"
     name: LRKS-sec2-4S-26-26.t1-26.t1.8
     order: 8
     framework:
@@ -1078,7 +1078,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 26.t1.9
+    code: "9"
     name: LRKS-sec2-4S-26-26.t1-26.t1.9
     order: 9
     framework:
@@ -1094,7 +1094,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 26.t1.10
+    code: "10"
     name: LRKS-sec2-4S-26-26.t1-26.t1.10
     order: 10
     framework:
@@ -1111,7 +1111,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 26.t1.11
+    code: "11"
     name: LRKS-sec2-4S-26-26.t1-26.t1.11
     order: 11
     framework:
@@ -1128,7 +1128,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 26.t1.12
+    code: "12"
     name: LRKS-sec2-4S-26-26.t1-26.t1.12
     order: 12
     framework:
@@ -1145,7 +1145,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 26.t1.13
+    code: "13"
     name: LRKS-sec2-4S-26-26.t1-26.t1.13
     order: 13
     framework:
@@ -1162,7 +1162,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 26.t1.14
+    code: "14"
     name: LRKS-sec2-4S-26-26.t1-26.t1.14
     order: 14
     framework:
@@ -1178,7 +1178,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 26.t1.15
+    code: "15"
     name: LRKS-sec2-4S-26-26.t1-26.t1.15
     order: 15
     framework:
@@ -1331,7 +1331,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 31.t2
+    code: "t2"
     name: LRKS-sec2-5S-31-31.t2
     order: 1
     framework:
@@ -1346,7 +1346,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 31.t2.16
+    code: "16"
     name: LRKS-sec2-5S-31-31.t2-31.t2.16
     order: 1
     framework:
@@ -1362,7 +1362,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 31.t2.16.1
+    code: "1"
     name: LRKS-sec2-5S-31-31.t2-31.t2.16-31.t2.16.1
     order: 1
     framework:
@@ -1378,7 +1378,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 31.t2.16.2
+    code: "2"
     name: LRKS-sec2-5S-31-31.t2-31.t2.16-31.t2.16.2
     order: 2
     framework:
@@ -1394,7 +1394,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 31.t2.17
+    code: "17"
     name: LRKS-sec2-5S-31-31.t2-31.t2.17
     order: 2
     framework:
@@ -1411,7 +1411,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 31.t2.18
+    code: "18"
     name: LRKS-sec2-5S-31-31.t2-31.t2.18
     order: 3
     framework:
@@ -1428,7 +1428,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 31.t2.19
+    code: "19"
     name: LRKS-sec2-5S-31-31.t2-31.t2.19
     order: 4
     framework:
@@ -1446,7 +1446,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 31.t2.20
+    code: "20"
     name: LRKS-sec2-5S-31-31.t2-31.t2.20
     order: 5
     framework:
@@ -1863,7 +1863,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 47.t3
+    code: "t3"
     name: LRKS-sec2-7S-47-47.t3
     order: 1
     framework:
@@ -1878,7 +1878,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 47.t3.21
+    code: "21"
     name: LRKS-sec2-7S-47-47.t3-47.t3.21
     order: 1
     framework:
@@ -1895,7 +1895,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 47.t3.22
+    code: "22"
     name: LRKS-sec2-7S-47-47.t3-47.t3.22
     order: 2
     framework:
@@ -1917,7 +1917,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 47.t3.23
+    code: "23"
     name: LRKS-sec2-7S-47-47.t3-47.t3.23
     order: 3
     framework:
@@ -1934,7 +1934,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 47.t3.24
+    code: "24"
     name: LRKS-sec2-7S-47-47.t3-47.t3.24
     order: 4
     framework:
@@ -1950,7 +1950,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 47.t3.25
+    code: "25"
     name: LRKS-sec2-7S-47-47.t3-47.t3.25
     order: 5
     framework:
@@ -1968,7 +1968,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 47.t3.26
+    code: "26"
     name: LRKS-sec2-7S-47-47.t3-47.t3.26
     order: 6
     framework:
@@ -1987,7 +1987,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 47.t3.27
+    code: "27"
     name: LRKS-sec2-7S-47-47.t3-47.t3.27
     order: 7
     framework:
@@ -2002,7 +2002,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 47.t3.28
+    code: "28"
     name: LRKS-sec2-7S-47-47.t3-47.t3.28
     order: 8
     framework:
@@ -2018,7 +2018,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 47.t3.29
+    code: "29"
     name: LRKS-sec2-7S-47-47.t3-47.t3.29
     order: 9
     framework:
@@ -2035,7 +2035,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 47.t3.30
+    code: "30"
     name: LRKS-sec2-7S-47-47.t3-47.t3.30
     order: 10
     framework:
@@ -2051,7 +2051,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 47.t3.31
+    code: "31"
     name: LRKS-sec2-7S-47-47.t3-47.t3.31
     order: 11
     framework:
@@ -2069,7 +2069,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 47.t3.32
+    code: "32"
     name: LRKS-sec2-7S-47-47.t3-47.t3.32
     order: 12
     framework:
@@ -2101,7 +2101,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 47.t3.33
+    code: "33"
     name: LRKS-sec2-7S-47-47.t3-47.t3.33
     order: 13
     framework:
@@ -2119,7 +2119,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 47.t3.34
+    code: "34"
     name: LRKS-sec2-7S-47-47.t3-47.t3.34
     order: 14
     framework:
@@ -2142,7 +2142,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 47.t3.35
+    code: "35"
     name: LRKS-sec2-7S-47-47.t3-47.t3.35
     order: 15
     framework:
@@ -2158,7 +2158,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 47.t3.36
+    code: "36"
     name: LRKS-sec2-7S-47-47.t3-47.t3.36
     order: 16
     framework:
@@ -2174,7 +2174,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 47.t3.37
+    code: "37"
     name: LRKS-sec2-7S-47-47.t3-47.t3.37
     order: 17
     framework:
@@ -2192,7 +2192,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 47.t3.38
+    code: "38"
     name: LRKS-sec2-7S-47-47.t3-47.t3.38
     order: 18
     framework:
@@ -2208,7 +2208,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 47.t3.39
+    code: "39"
     name: LRKS-sec2-7S-47-47.t3-47.t3.39
     order: 19
     framework:
@@ -2225,7 +2225,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 47.t3.40
+    code: "40"
     name: LRKS-sec2-7S-47-47.t3-47.t3.40
     order: 20
     framework:
@@ -2242,7 +2242,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 47.t3.41
+    code: "41"
     name: LRKS-sec2-7S-47-47.t3-47.t3.41
     order: 21
     framework:
@@ -2259,7 +2259,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 47.t3.42
+    code: "42"
     name: LRKS-sec2-7S-47-47.t3-47.t3.42
     order: 22
     framework:
@@ -2275,7 +2275,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 47.t3.43
+    code: "43"
     name: LRKS-sec2-7S-47-47.t3-47.t3.43
     order: 23
     framework:
@@ -2541,7 +2541,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 57.t4
+    code: "t4"
     name: LRKS-sec2-10S-57-57.t4
     order: 1
     framework:
@@ -2556,7 +2556,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 57.t4.44
+    code: "44"
     name: LRKS-sec2-10S-57-57.t4-57.t4.44
     order: 1
     framework:
@@ -2574,7 +2574,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 57.t4.45
+    code: "45"
     name: LRKS-sec2-10S-57-57.t4-57.t4.45
     order: 2
     framework:
@@ -2592,7 +2592,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 57.t4.46
+    code: "46"
     name: LRKS-sec2-10S-57-57.t4-57.t4.46
     order: 3
     framework:
@@ -2612,7 +2612,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 57.t4.47
+    code: "47"
     name: LRKS-sec2-10S-57-57.t4-57.t4.47
     order: 4
     framework:
@@ -2628,7 +2628,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 57.t4.48
+    code: "48"
     name: LRKS-sec2-10S-57-57.t4-57.t4.48
     order: 5
     framework:
@@ -2643,7 +2643,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 57.t4.48.1
+    code: "1"
     name: LRKS-sec2-10S-57-57.t4-57.t4.48-57.t4.48.1
     order: 1
     framework:
@@ -2658,7 +2658,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 57.t4.48.2
+    code: "2"
     name: LRKS-sec2-10S-57-57.t4-57.t4.48-57.t4.48.2
     order: 2
     framework:
@@ -2673,7 +2673,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 57.t4.48.3
+    code: "3"
     name: LRKS-sec2-10S-57-57.t4-57.t4.48-57.t4.48.3
     order: 3
     framework:
@@ -2689,7 +2689,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 57.t4.48.4
+    code: "4"
     name: LRKS-sec2-10S-57-57.t4-57.t4.48-57.t4.48.4
     order: 4
     framework:
@@ -2704,7 +2704,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 57.t4.48.5
+    code: "5"
     name: LRKS-sec2-10S-57-57.t4-57.t4.48-57.t4.48.5
     order: 5
     framework:
@@ -2721,7 +2721,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 57.t4.48.6
+    code: "6"
     name: LRKS-sec2-10S-57-57.t4-57.t4.48-57.t4.48.6
     order: 6
     framework:
@@ -2737,7 +2737,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 57.t4.49
+    code: "49"
     name: LRKS-sec2-10S-57-57.t4-57.t4.49
     order: 6
     framework:
@@ -2754,7 +2754,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 57.t4.50
+    code: "50"
     name: LRKS-sec2-10S-57-57.t4-57.t4.50
     order: 7
     framework:
@@ -2847,7 +2847,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 60.t5
+    code: "t5"
     name: LRKS-sec2-11S-60-60.t5
     order: 1
     framework:
@@ -2862,7 +2862,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 60.t5.51
+    code: "51"
     name: LRKS-sec2-11S-60-60.t5-60.t5.51
     order: 1
     framework:
@@ -2879,7 +2879,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 60.t5.52
+    code: "52"
     name: LRKS-sec2-11S-60-60.t5-60.t5.52
     order: 2
     framework:
@@ -2972,7 +2972,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 64.t6
+    code: "t6"
     name: LRKS-sec2-11S-64-64.t6
     order: 1
     framework:
@@ -2987,7 +2987,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 64.t6.53
+    code: "53"
     name: LRKS-sec2-11S-64-64.t6-64.t6.53
     order: 1
     framework:
@@ -3005,7 +3005,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 64.t6.54
+    code: "54"
     name: LRKS-sec2-11S-64-64.t6-64.t6.54
     order: 2
     framework:
@@ -3022,7 +3022,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 64.t6.55
+    code: "55"
     name: LRKS-sec2-11S-64-64.t6-64.t6.55
     order: 3
     framework:
@@ -3038,7 +3038,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 64.t6.56
+    code: "56"
     name: LRKS-sec2-11S-64-64.t6-64.t6.56
     order: 4
     framework:
@@ -3054,7 +3054,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 64.t6.57
+    code: "57"
     name: LRKS-sec2-11S-64-64.t6-64.t6.57
     order: 5
     framework:
@@ -3070,7 +3070,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 64.t6.57.1
+    code: "1"
     name: LRKS-sec2-11S-64-64.t6-64.t6.57-64.t6.57.1
     order: 1
     framework:
@@ -3087,7 +3087,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 64.t6.57.2
+    code: "2"
     name: LRKS-sec2-11S-64-64.t6-64.t6.57-64.t6.57.2
     order: 2
     framework:
@@ -3104,7 +3104,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 64.t6.57.3
+    code: "3"
     name: LRKS-sec2-11S-64-64.t6-64.t6.57-64.t6.57.3
     order: 3
     framework:
@@ -3120,7 +3120,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 64.t6.57.4
+    code: "4"
     name: LRKS-sec2-11S-64-64.t6-64.t6.57-64.t6.57.4
     order: 4
     framework:
@@ -3136,7 +3136,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 64.t6.57.5
+    code: "5"
     name: LRKS-sec2-11S-64-64.t6-64.t6.57-64.t6.57.5
     order: 5
     framework:
@@ -3153,7 +3153,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 64.t6.57.6
+    code: "6"
     name: LRKS-sec2-11S-64-64.t6-64.t6.57-64.t6.57.6
     order: 6
     framework:
@@ -3169,7 +3169,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 64.t6.57.7
+    code: "7"
     name: LRKS-sec2-11S-64-64.t6-64.t6.57-64.t6.57.7
     order: 7
     framework:
@@ -3312,7 +3312,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 69.t7
+    code: "t7"
     name: LRKS-sec2-12S-69-69.t7
     order: 1
     framework:
@@ -3327,7 +3327,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 69.t7.58
+    code: "58"
     name: LRKS-sec2-12S-69-69.t7-69.t7.58
     order: 1
     framework:
@@ -3344,7 +3344,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 69.t7.59
+    code: "59"
     name: LRKS-sec2-12S-69-69.t7-69.t7.59
     order: 2
     framework:
@@ -3359,7 +3359,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 69.t7.60
+    code: "60"
     name: LRKS-sec2-12S-69-69.t7-69.t7.60
     order: 3
     framework:
@@ -3374,7 +3374,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 69.t7.61
+    code: "61"
     name: LRKS-sec2-12S-69-69.t7-69.t7.61
     order: 4
     framework:
@@ -3391,7 +3391,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 69.t7.62
+    code: "62"
     name: LRKS-sec2-12S-69-69.t7-69.t7.62
     order: 5
     framework:
@@ -3408,7 +3408,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 69.t7.63
+    code: "63"
     name: LRKS-sec2-12S-69-69.t7-69.t7.63
     order: 6
     framework:
@@ -3425,7 +3425,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 69.t7.64
+    code: "64"
     name: LRKS-sec2-12S-69-69.t7-69.t7.64
     order: 7
     framework:
@@ -3444,7 +3444,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 69.t7.65
+    code: "65"
     name: LRKS-sec2-12S-69-69.t7-69.t7.65
     order: 8
     framework:
@@ -3462,7 +3462,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 69.t7.66
+    code: "66"
     name: LRKS-sec2-12S-69-69.t7-69.t7.66
     order: 9
     framework:
@@ -3478,7 +3478,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 69.t7.67
+    code: "67"
     name: LRKS-sec2-12S-69-69.t7-69.t7.67
     order: 10
     framework:
@@ -3495,7 +3495,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 69.t7.68
+    code: "68"
     name: LRKS-sec2-12S-69-69.t7-69.t7.68
     order: 11
     framework:
@@ -3512,7 +3512,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 69.t7.69
+    code: "69"
     name: LRKS-sec2-12S-69-69.t7-69.t7.69
     order: 12
     framework:
@@ -3528,7 +3528,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 69.t7.70
+    code: "70"
     name: LRKS-sec2-12S-69-69.t7-69.t7.70
     order: 13
     framework:
@@ -3546,7 +3546,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 69.t7.71
+    code: "71"
     name: LRKS-sec2-12S-69-69.t7-69.t7.71
     order: 14
     framework:
@@ -3561,7 +3561,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 69.t7.71.1
+    code: "1"
     name: LRKS-sec2-12S-69-69.t7-69.t7.71-69.t7.71.1
     order: 1
     framework:
@@ -3576,7 +3576,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 69.t7.71.2
+    code: "2"
     name: LRKS-sec2-12S-69-69.t7-69.t7.71-69.t7.71.2
     order: 2
     framework:
@@ -3591,7 +3591,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 69.t7.71.3
+    code: "3"
     name: LRKS-sec2-12S-69-69.t7-69.t7.71-69.t7.71.3
     order: 3
     framework:
@@ -3607,7 +3607,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 69.t7.71.4
+    code: "4"
     name: LRKS-sec2-12S-69-69.t7-69.t7.71-69.t7.71.4
     order: 4
     framework:
@@ -3623,7 +3623,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 69.t7.71.5
+    code: "5"
     name: LRKS-sec2-12S-69-69.t7-69.t7.71-69.t7.71.5
     order: 5
     framework:
@@ -3638,7 +3638,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 69.t7.72
+    code: "72"
     name: LRKS-sec2-12S-69-69.t7-69.t7.72
     order: 15
     framework:
@@ -3653,7 +3653,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 69.t7.72.1
+    code: "1"
     name: LRKS-sec2-12S-69-69.t7-69.t7.72-69.t7.72.1
     order: 1
     framework:
@@ -3669,7 +3669,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 69.t7.72.2
+    code: "2"
     name: LRKS-sec2-12S-69-69.t7-69.t7.72-69.t7.72.2
     order: 2
     framework:
@@ -3684,7 +3684,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 69.t7.72.3
+    code: "3"
     name: LRKS-sec2-12S-69-69.t7-69.t7.72-69.t7.72.3
     order: 3
     framework:
@@ -3700,7 +3700,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 69.t7.73
+    code: "73"
     name: LRKS-sec2-12S-69-69.t7-69.t7.73
     order: 16
     framework:
@@ -3715,7 +3715,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 69.t7.73.1
+    code: "1"
     name: LRKS-sec2-12S-69-69.t7-69.t7.73-69.t7.73.1
     order: 1
     framework:
@@ -3733,7 +3733,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 69.t7.73.2
+    code: "2"
     name: LRKS-sec2-12S-69-69.t7-69.t7.73-69.t7.73.2
     order: 2
     framework:
@@ -3751,7 +3751,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 69.t7.74
+    code: "74"
     name: LRKS-sec2-12S-69-69.t7-69.t7.74
     order: 17
     framework:
@@ -3766,7 +3766,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 69.t7.74.1
+    code: "1"
     name: LRKS-sec2-12S-69-69.t7-69.t7.74-69.t7.74.1
     order: 1
     framework:
@@ -3783,7 +3783,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 69.t7.74.2
+    code: "2"
     name: LRKS-sec2-12S-69-69.t7-69.t7.74-69.t7.74.2
     order: 2
     framework:
@@ -3800,7 +3800,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 69.t7.75
+    code: "75"
     name: LRKS-sec2-12S-69-69.t7-69.t7.75
     order: 18
     framework:
@@ -3816,7 +3816,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 69.t7.76
+    code: "76"
     name: LRKS-sec2-12S-69-69.t7-69.t7.76
     order: 19
     framework:
@@ -3833,7 +3833,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 69.t7.76.1
+    code: "1"
     name: LRKS-sec2-12S-69-69.t7-69.t7.76-69.t7.76.1
     order: 1
     framework:
