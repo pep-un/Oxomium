@@ -10,7 +10,7 @@
     language: en
 - model: conformity.requirement
   fields:
-    code: CERD
+    code: "CER"
     name: CERD
     order: 1
     framework:
@@ -32,7 +32,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: art12
+    code: "ART12"
     name: CERD-art12
     order: 1
     framework:
@@ -47,7 +47,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '12.1'
+    code: "1"
     name: CERD-art12-12.1
     order: 1
     framework:
@@ -68,7 +68,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '12.2'
+    code: "2"
     name: CERD-art12-12.2
     order: 2
     framework:
@@ -92,7 +92,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.2.sp2
+    code: "sp2"
     name: CERD-art12-12.2-12.2.sp2
     order: 1
     framework:
@@ -114,7 +114,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: art13
+    code: "ART13"
     name: CERD-art13
     order: 2
     framework:
@@ -129,7 +129,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '13.1'
+    code: "1"
     name: CERD-art13-13.1
     order: 1
     framework:
@@ -148,7 +148,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 13.1.a
+    code: "a"
     name: CERD-art13-13.1-13.1.a
     order: 1
     framework:
@@ -164,7 +164,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 13.1.b
+    code: "b"
     name: CERD-art13-13.1-13.1.b
     order: 2
     framework:
@@ -181,7 +181,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 13.1.c
+    code: "c"
     name: CERD-art13-13.1-13.1.c
     order: 3
     framework:
@@ -198,7 +198,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 13.1.d
+    code: "d"
     name: CERD-art13-13.1-13.1.d
     order: 4
     framework:
@@ -215,7 +215,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 13.1.e
+    code: "e"
     name: CERD-art13-13.1-13.1.e
     order: 5
     framework:
@@ -236,7 +236,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 13.1.f
+    code: "f"
     name: CERD-art13-13.1-13.1.f
     order: 6
     framework:
@@ -253,7 +253,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 13.1.sp2
+    code: "sp2"
     name: CERD-art13-13.1-13.1.sp2
     order: 7
     framework:
@@ -271,7 +271,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '13.2'
+    code: "2"
     name: CERD-art13-13.2
     order: 2
     framework:
@@ -296,7 +296,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '13.3'
+    code: "3"
     name: CERD-art13-13.3
     order: 3
     framework:
@@ -312,7 +312,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: art14
+    code: "ART14"
     name: CERD-art14
     order: 3
     framework:
@@ -327,7 +327,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '14.1'
+    code: "1"
     name: CERD-art14-14.1
     order: 1
     framework:
@@ -354,7 +354,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '14.2'
+    code: "2"
     name: CERD-art14-14.2
     order: 2
     framework:
@@ -375,7 +375,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '14.3'
+    code: "3"
     name: CERD-art14-14.3
     order: 3
     framework:
@@ -406,7 +406,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: art15
+    code: "ART15"
     name: CERD-art15
     order: 4
     framework:
@@ -421,7 +421,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '15.1'
+    code: "1"
     name: CERD-art15-15.1
     order: 1
     framework:
@@ -455,7 +455,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '15.2'
+    code: "2"
     name: CERD-art15-15.2
     order: 2
     framework:
@@ -475,7 +475,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '15.3'
+    code: "3"
     name: CERD-art15-15.3
     order: 3
     framework:
@@ -499,7 +499,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '15.4'
+    code: "4"
     name: CERD-art15-15.4
     order: 4
     framework:
@@ -519,7 +519,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: art16
+    code: "ART16"
     name: CERD-art16
     order: 5
     framework:
@@ -534,7 +534,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '16.1'
+    code: "1"
     name: CERD-art16-16.1
     order: 1
     framework:
@@ -553,7 +553,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: art17
+    code: "ART17"
     name: CERD-art17
     order: 6
     framework:
@@ -568,7 +568,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '17.1'
+    code: "1"
     name: CERD-art17-17.1
     order: 1
     framework:
@@ -591,7 +591,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '17.2'
+    code: "2"
     name: CERD-art17-17.2
     order: 2
     framework:
@@ -613,7 +613,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '17.3'
+    code: "3"
     name: CERD-art17-17.3
     order: 3
     framework:
@@ -637,7 +637,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '17.4'
+    code: "4"
     name: CERD-art17-17.4
     order: 4
     framework:
