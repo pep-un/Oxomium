@@ -26,7 +26,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node2
+    code: "ART21"
     name: NIS2-node2
     order: 1
     framework:
@@ -41,7 +41,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '21.1'
+    code: "1"
     name: NIS2-node2-21.1
     order: 1
     framework:
@@ -61,7 +61,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 21.1.sp2
+    code: "sp2"
     name: NIS2-node2-21.1-21.1.sp2
     order: 1
     framework:
@@ -79,7 +79,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '21.2'
+    code: "2"
     name: NIS2-node2-21.2
     order: 2
     framework:
@@ -97,7 +97,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 21.2.a
+    code: "a"
     name: NIS2-node2-21.2-21.2.a
     order: 1
     framework:
@@ -112,7 +112,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 21.2.b
+    code: "b"
     name: NIS2-node2-21.2-21.2.b
     order: 2
     framework:
@@ -127,7 +127,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 21.2.c
+    code: "c"
     name: NIS2-node2-21.2-21.2.c
     order: 3
     framework:
@@ -143,7 +143,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 21.2.d
+    code: "d"
     name: NIS2-node2-21.2-21.2.d
     order: 4
     framework:
@@ -159,7 +159,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 21.2.e
+    code: "e"
     name: NIS2-node2-21.2-21.2.e
     order: 5
     framework:
@@ -175,7 +175,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 21.2.f
+    code: "f"
     name: NIS2-node2-21.2-21.2.f
     order: 6
     framework:
@@ -191,7 +191,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 21.2.g
+    code: "g"
     name: NIS2-node2-21.2-21.2.g
     order: 7
     framework:
@@ -206,7 +206,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 21.2.h
+    code: "h"
     name: NIS2-node2-21.2-21.2.h
     order: 8
     framework:
@@ -222,7 +222,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 21.2.i
+    code: "i"
     name: NIS2-node2-21.2-21.2.i
     order: 9
     framework:
@@ -237,7 +237,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 21.2.j
+    code: "j"
     name: NIS2-node2-21.2-21.2.j
     order: 10
     framework:
@@ -254,7 +254,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '21.3'
+    code: "3"
     name: NIS2-node2-21.3
     order: 3
     framework:
@@ -277,7 +277,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '21.4'
+    code: "4"
     name: NIS2-node2-21.4
     order: 4
     framework:
@@ -294,7 +294,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '21.5'
+    code: "5"
     name: NIS2-node2-21.5
     order: 5
     framework:
