@@ -10,8 +10,8 @@
     language: en
 - model: conformity.requirement
   fields:
-    code: NIS2
-    name: NIS2
+    code: "NIS2"
+    name: "NIS2"
     order: 1
     framework:
     - NIS 2 directive requirements
@@ -26,29 +26,29 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node2
-    name: NIS2-node2
+    code: "art21"
+    name: "NIS2-art21"
     order: 1
     framework:
     - NIS 2 directive requirements
     parent:
-    - NIS2
-    title: Article 21
-    description: Cybersecurity risk-management measures
+    - "NIS2"
+    title: "Cybersecurity risk-management measures"
+    description: ''
     level: 1
     lft: 2
     rght: 35
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '21.1'
-    name: NIS2-node2-21.1
+    code: "1"
+    name: "NIS2-art21-1"
     order: 1
     framework:
     - NIS 2 directive requirements
     parent:
-    - NIS2-node2
-    title: '21.1'
+    - "NIS2-art21"
+    title: "Proportionate cybersecurity risk management"
     description: Member States shall ensure that essential and important entities
       take appropriate and proportionate technical, operational and organisational
       measures to manage the risks posed to the security of network and information
@@ -61,14 +61,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 21.1.sp2
-    name: NIS2-node2-21.1-21.1.sp2
+    code: "sp2"
+    name: "NIS2-art21-1-sp2"
     order: 1
     framework:
     - NIS 2 directive requirements
     parent:
-    - NIS2-node2-21.1
-    title: 21.1.sp2
+    - "NIS2-art21-1"
+    title: "Security appropriate to the risks posed"
     description: Taking into account the state-of-the-art and, where applicable, relevant
       European and international standards, as well as the cost of implementation,
       the measures referred to in the first subparagraph shall ensure a level of security
@@ -79,14 +79,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '21.2'
-    name: NIS2-node2-21.2
+    code: "2"
+    name: "NIS2-art21-2"
     order: 2
     framework:
     - NIS 2 directive requirements
     parent:
-    - NIS2-node2
-    title: '21.2'
+    - "NIS2-art21"
+    title: "All-hazards approach and minimum measures"
     description: 'The measures referred to in paragraph 1 shall be based on an all-hazards
       approach that aims to protect network and information systems and the physical
       environment of those systems from incidents, and shall include at least the
@@ -97,14 +97,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 21.2.a
-    name: NIS2-node2-21.2-21.2.a
+    code: "a"
+    name: "NIS2-art21-2-a"
     order: 1
     framework:
     - NIS 2 directive requirements
     parent:
-    - NIS2-node2-21.2
-    title: 21.2.a
+    - "NIS2-art21-2"
+    title: "Risk analysis and information system security policies"
     description: policies on risk analysis and information system security;
     level: 3
     lft: 8
@@ -112,14 +112,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 21.2.b
-    name: NIS2-node2-21.2-21.2.b
+    code: "b"
+    name: "NIS2-art21-2-b"
     order: 2
     framework:
     - NIS 2 directive requirements
     parent:
-    - NIS2-node2-21.2
-    title: 21.2.b
+    - "NIS2-art21-2"
+    title: "Incident handling"
     description: incident handling;
     level: 3
     lft: 10
@@ -127,14 +127,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 21.2.c
-    name: NIS2-node2-21.2-21.2.c
+    code: "c"
+    name: "NIS2-art21-2-c"
     order: 3
     framework:
     - NIS 2 directive requirements
     parent:
-    - NIS2-node2-21.2
-    title: 21.2.c
+    - "NIS2-art21-2"
+    title: "Business continuity and crisis management"
     description: business continuity, such as backup management and disaster recovery,
       and crisis management;
     level: 3
@@ -143,14 +143,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 21.2.d
-    name: NIS2-node2-21.2-21.2.d
+    code: "d"
+    name: "NIS2-art21-2-d"
     order: 4
     framework:
     - NIS 2 directive requirements
     parent:
-    - NIS2-node2-21.2
-    title: 21.2.d
+    - "NIS2-art21-2"
+    title: "Supply chain security"
     description: supply chain security, including security-related aspects concerning
       the relationships between each entity and its direct suppliers or service providers;
     level: 3
@@ -159,14 +159,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 21.2.e
-    name: NIS2-node2-21.2-21.2.e
+    code: "e"
+    name: "NIS2-art21-2-e"
     order: 5
     framework:
     - NIS 2 directive requirements
     parent:
-    - NIS2-node2-21.2
-    title: 21.2.e
+    - "NIS2-art21-2"
+    title: "Secure acquisition, development and maintenance"
     description: security in network and information systems acquisition, development
       and maintenance, including vulnerability handling and disclosure;
     level: 3
@@ -175,14 +175,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 21.2.f
-    name: NIS2-node2-21.2-21.2.f
+    code: "f"
+    name: "NIS2-art21-2-f"
     order: 6
     framework:
     - NIS 2 directive requirements
     parent:
-    - NIS2-node2-21.2
-    title: 21.2.f
+    - "NIS2-art21-2"
+    title: "Assessment of cybersecurity measures"
     description: policies and procedures to assess the effectiveness of cybersecurity
       risk-management measures;
     level: 3
@@ -191,14 +191,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 21.2.g
-    name: NIS2-node2-21.2-21.2.g
+    code: "g"
+    name: "NIS2-art21-2-g"
     order: 7
     framework:
     - NIS 2 directive requirements
     parent:
-    - NIS2-node2-21.2
-    title: 21.2.g
+    - "NIS2-art21-2"
+    title: "Cyber hygiene and training"
     description: basic cyber hygiene practices and cybersecurity training;
     level: 3
     lft: 20
@@ -206,14 +206,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 21.2.h
-    name: NIS2-node2-21.2-21.2.h
+    code: "h"
+    name: "NIS2-art21-2-h"
     order: 8
     framework:
     - NIS 2 directive requirements
     parent:
-    - NIS2-node2-21.2
-    title: 21.2.h
+    - "NIS2-art21-2"
+    title: "Cryptography and encryption"
     description: policies and procedures regarding the use of cryptography and, where
       appropriate, encryption;
     level: 3
@@ -222,14 +222,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 21.2.i
-    name: NIS2-node2-21.2-21.2.i
+    code: "i"
+    name: "NIS2-art21-2-i"
     order: 9
     framework:
     - NIS 2 directive requirements
     parent:
-    - NIS2-node2-21.2
-    title: 21.2.i
+    - "NIS2-art21-2"
+    title: "Human resources security and access control"
     description: human resources security, access control policies and asset management;
     level: 3
     lft: 24
@@ -237,14 +237,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 21.2.j
-    name: NIS2-node2-21.2-21.2.j
+    code: "j"
+    name: "NIS2-art21-2-j"
     order: 10
     framework:
     - NIS 2 directive requirements
     parent:
-    - NIS2-node2-21.2
-    title: 21.2.j
+    - "NIS2-art21-2"
+    title: "Authentication and secure communications"
     description: the use of multi-factor authentication or continuous authentication
       solutions, secured voice, video and text communications and secured emergency
       communication systems within the entity, where appropriate.
@@ -254,14 +254,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '21.3'
-    name: NIS2-node2-21.3
+    code: "3"
+    name: "NIS2-art21-3"
     order: 3
     framework:
     - NIS 2 directive requirements
     parent:
-    - NIS2-node2
-    title: '21.3'
+    - "NIS2-art21"
+    title: "Supply chain risk assessment"
     description: Member States shall ensure that, when considering which measures
       referred to in paragraph 2, point (d), of this Article are appropriate, entities
       take into account the vulnerabilities specific to each direct supplier and service
@@ -277,14 +277,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '21.4'
-    name: NIS2-node2-21.4
+    code: "4"
+    name: "NIS2-art21-4"
     order: 4
     framework:
     - NIS 2 directive requirements
     parent:
-    - NIS2-node2
-    title: '21.4'
+    - "NIS2-art21"
+    title: "Corrective measures"
     description: Member States shall ensure that an entity that finds that it does
       not comply with the measures provided for in paragraph 2 takes, without undue
       delay, all necessary, appropriate and proportionate corrective measures.
@@ -294,14 +294,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '21.5'
-    name: NIS2-node2-21.5
+    code: "5"
+    name: "NIS2-art21-5"
     order: 5
     framework:
     - NIS 2 directive requirements
     parent:
-    - NIS2-node2
-    title: '21.5'
+    - "NIS2-art21"
+    title: "Implementing acts"
     description: 'By 17 October 2024, the Commission shall adopt implementing acts
       laying down the technical and the methodological requirements of the measures
       referred to in paragraph 2 with regard to DNS service providers, TLD name registries,

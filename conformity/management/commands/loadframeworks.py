@@ -10,7 +10,7 @@ FIXTURE_DIR = Path(__file__).resolve().parents[2] / 'fixtures'
 
 
 class Command(BaseCommand):
-    help = 'Load all bundled reference frameworks and their curated tags.'
+    help = 'Load all bundled reference frameworks, descriptions and curated tags.'
 
     def add_arguments(self, parser):
         parser.add_argument('--database', default='default')
@@ -51,5 +51,7 @@ class Command(BaseCommand):
                 database=options['database'],
                 verbosity=options['verbosity'],
             )
+            call_command('describeframeworks', database=options['database'],
+                         verbosity=options['verbosity'])
             call_command('tagframeworks', database=options['database'],
                          verbosity=options['verbosity'])

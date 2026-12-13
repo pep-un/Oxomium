@@ -97,6 +97,70 @@ class RichTableConfigurationTests(TestCase):
         )
 
 
+class FrameworkCardListTests(TestCase):
+    @classmethod
+    def setUpTestData(cls):
+        cls.user = get_user_model().objects.create_user(username="card-list")
+        cls.framework = Framework.objects.create(
+            name="Framework card test", publish_by="Example publisher",
+            language="fr", version=2025, type=Framework.Type.INTERNATIONAL,
+            description="A dedicated framework overview for assessing privacy risks.",
+        )
+        cls.framework.tags.add(Tag.objects.create(name="Privacy"))
+
+    def setUp(self):
+        self.client.force_login(self.user)
+
+    def test_cards_show_existing_metadata_and_respect_tag_filter(self):
+        response = self.client.get(
+            reverse("conformity:framework_index"),
+            {"tags": str(self.framework.tags.first().pk)},
+        )
+        self.assertEqual(response.status_code, 200)
+        self.assertContains(response, 'aria-label="Framework cards"')
+        self.assertContains(response, "Framework card test")
+        self.assertContains(response, "Example publisher")
+        self.assertContains(response, "French")
+        self.assertContains(response, "Version 2025")
+        self.assertContains(response, "International Standard")
+        self.assertContains(response, "0 requirements")
+        self.assertContains(response, "framework-card-header")
+        self.assertContains(response, "framework-card-avatar text-bg-primary")
+        self.assertContains(response, "Framework identifier: FCT")
+        self.assertContains(response, "btn btn-primary px-4 py-2")
+        self.assertContains(response, "framework-card-description")
+        self.assertContains(response, "framework-card-footer")
+        self.assertContains(response, 'aria-label="Framework metadata"')
+        self.assertContains(response, 'aria-label="Read more about Framework card test"')
+        self.assertContains(response, 'framework-card-read-more')
+        self.assertContains(response, 'href="{}"'.format(
+            reverse("conformity:framework_detail", args=[self.framework.pk])), count=1)
+        self.assertNotContains(response, "stretched-link")
+        self.assertContains(response, "Privacy")
+        self.assertContains(response, self.framework.description)
+
+    def test_description_on_detail_and_empty_card(self):
+        response = self.client.get(reverse("conformity:framework_detail", args=[self.framework.pk]))
+        self.assertContains(response, self.framework.description)
+        self.assertContains(response, 'aria-label="Framework metadata and tags"')
+        for icon in ("bi-building", "bi-translate", "bi-tag", "bi-bookmark"):
+            self.assertContains(response, icon)
+        self.assertContains(response, "Privacy")
+        Framework.objects.create(name="Framework without overview")
+        response = self.client.get(reverse("conformity:framework_index"))
+        self.assertContains(response, "No overview available for this framework.")
+
+    def test_empty_tag_filter_shows_empty_state(self):
+        other_tag = Tag.objects.create(name="Not applicable")
+        response = self.client.get(
+            reverse("conformity:framework_index"),
+            {"tags": str(other_tag.pk)},
+        )
+        self.assertEqual(response.status_code, 200)
+        self.assertNotContains(response, 'aria-label="Framework cards"')
+        self.assertContains(response, "No results match the active filters.")
+
+
 class ActionStatusComponentTests(TestCase):
     def test_action_status_width_matches_table_context(self):
         for status in Action.Status.values:

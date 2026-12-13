@@ -59,6 +59,7 @@ class Framework(models.Model):
     objects = FrameworkManager()
     tags = TaggableManager(blank=True)
     name = models.CharField(max_length=256, unique=True)
+    description = models.TextField(blank=True, default='')
     version = models.IntegerField(default=0)
     publish_by = models.CharField(max_length=256)
     type = models.CharField(max_length=5, choices=Type.choices, default=Type.OTHER)
@@ -83,6 +84,26 @@ class Framework(models.Model):
     @property
     def type_label(self):
         return self.get_type_display()
+
+    @property
+    def card_color(self):
+        return {
+            self.Type.INTERNATIONAL: 'primary',
+            self.Type.LAW: 'warning',
+            self.Type.NATIONAL: 'info',
+            self.Type.TECHNICAL: 'success',
+            self.Type.RECOMMENDATION: 'success',
+            self.Type.POLICY: 'dark',
+        }.get(self.type, 'secondary')
+
+    @property
+    def card_identifier(self):
+        code = getattr(self, 'short_code', None)
+        if code == 'RRFR':
+            return 'ReCyF'
+        if code in ('ISO27001L', 'ISO27001O'):
+            return 'ISO27001'
+        return code or ''.join(word[0].upper() for word in self.name.split() if word)[:8] or 'FW'
 
     def get_requirements(self):
         """return all non-root requirements for this framework"""

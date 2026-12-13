@@ -11,15 +11,21 @@
 
 {% block content %}
 
-<div class="d-inline-grid gap-2 mw-100 mb-3 detail-metadata" style="grid-template-columns: repeat(4, minmax(0, 1fr));">
-    <span class="badge text-bg-secondary text-wrap"> Version: {{ framework.version | default:'-' }} </span>
-    <span class="badge text-bg-secondary text-wrap"> Language: {{ framework.get_language_display | default:'-' }} </span>
-    <span class="badge text-bg-secondary text-wrap"> Published by: {{ framework.publish_by | default:'-' }} </span>
-    <span class="badge text-bg-secondary text-wrap"> Type: {{ framework.get_type | default:'-' }} </span>
+<div class="d-flex flex-wrap align-items-center gap-2 mb-3 detail-metadata" aria-label="Framework metadata and tags">
+    <span class="badge text-bg-secondary text-wrap"><i class="bi bi-building me-1" aria-hidden="true"></i>Published by: {{ framework.publish_by|default:'-' }}</span>
+    <span class="badge text-bg-secondary text-wrap"><i class="bi bi-translate me-1" aria-hidden="true"></i>Language: {{ framework.get_language_display|default:'-' }}</span>
+    <span class="badge text-bg-secondary text-wrap"><i class="bi bi-tag me-1" aria-hidden="true"></i>Version: {{ framework.version|default:'-' }}</span>
+    <span class="badge text-bg-secondary text-wrap"><i class="bi bi-bookmark me-1" aria-hidden="true"></i>Type: {{ framework.get_type_display }}</span>
+    {% for tag in framework.tags.all %}
+    <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis border border-primary-subtle">{{ tag.name }}</span>
+    {% endfor %}
 </div>
-{% with tags=framework.tags.all %}
-{% if tags %}<div class="mb-3" aria-label="Framework tags">{% for tag in tags %}<span class="badge text-bg-light border me-1">{{ tag.name }}</span>{% endfor %}</div>{% endif %}
-{% endwith %}
+{% if framework.description %}
+<section class="mb-4" aria-label="Framework overview">
+    <h2 class="h5">Overview</h2>
+    <p>{{ framework.description|linebreaksbr }}</p>
+</section>
+{% endif %}
 
     {% for requirement in framework.get_requirements %}
             {% if requirement.level == 1 %}

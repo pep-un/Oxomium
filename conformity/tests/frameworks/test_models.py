@@ -18,6 +18,13 @@ class FrameworkModelTest(TestCase):
         self.framework = Framework.objects.create(name='Test Framework', version=1, publish_by='Test Publisher',
                                             type=Framework.Type.INTERNATIONAL)
 
+    def test_description_is_optional_and_persisted(self):
+        self.assertEqual(self.framework.description, '')
+        self.framework.description = 'A risk-based approach for organizations.'
+        self.framework.save()
+        self.framework.refresh_from_db()
+        self.assertEqual(self.framework.description, 'A risk-based approach for organizations.')
+
     def test_str_representation(self):
         """Test the string representation of the Framework model"""
         self.assertEqual(str(self.framework), 'Test Framework')

@@ -83,6 +83,10 @@ docker compose exec web python manage.py tagframeworks
 
 For a new database, use `loadframeworks` instead to import the complete reference bundle including tags. Neither migrations nor ordinary container startup load optional reference data automatically.
 
+## Populate framework descriptions
+
+After upgrading to a release with framework descriptions, run `python manage.py describeframeworks` using the same service account and environment as the application (or `docker compose exec web python manage.py describeframeworks` for Docker). This fills only missing descriptions on matching bundled frameworks and does not reload requirements.
+
 ## Production checks
 
 Run Django's deployment checks using the same production configuration as the deployed application:
