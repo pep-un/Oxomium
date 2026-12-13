@@ -8,6 +8,7 @@
     publish_by: PCI Security Standards Council
     type: TECH
     language: en
+    source_url: "https://www.pcisecuritystandards.org/document_library/?class=pcidss&doc=pci_dss"
 - model: conformity.requirement
   fields:
     code: "PCIDSS"
