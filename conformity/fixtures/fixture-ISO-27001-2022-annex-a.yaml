@@ -1,8 +1,8 @@
 - model: conformity.framework
   fields:
-    name: ISO 27001
-    version: 2022
-    publish_by: ISO/IEC
+    name: "ISO27001 - Information Security Management Systems"
+    version: "2022"
+    publish_by: "ISO/IEC"
     type: INT
     language: en
     source_url: "https://www.iso.org/standard/27001"
@@ -12,7 +12,8 @@
     name: "ISO27S22"
     order: 1
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent: null
     title: ISO/IEC 27001:2022
     description: Information security management systems — Requirements
@@ -26,7 +27,8 @@
     name: "ISO27S22-A"
     order: 9
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22"
     title: Annex A — Information security controls
@@ -41,7 +43,8 @@
     name: "ISO27S22-A-5"
     order: 1
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A"
     title: Organizational controls
@@ -56,7 +59,8 @@
     name: "ISO27S22-A-5-1"
     order: 1
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-5"
     title: Policies for information security
@@ -72,7 +76,8 @@
     name: "ISO27S22-A-5-2"
     order: 2
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-5"
     title: Information security roles and responsibilities
@@ -88,7 +93,8 @@
     name: "ISO27S22-A-5-3"
     order: 3
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-5"
     title: Segregation of duties
@@ -104,7 +110,8 @@
     name: "ISO27S22-A-5-4"
     order: 4
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-5"
     title: Management responsibilities
@@ -120,7 +127,8 @@
     name: "ISO27S22-A-5-5"
     order: 5
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-5"
     title: Contact with authorities
@@ -136,7 +144,8 @@
     name: "ISO27S22-A-5-6"
     order: 6
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-5"
     title: Contact with special interest groups
@@ -152,7 +161,8 @@
     name: "ISO27S22-A-5-7"
     order: 7
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-5"
     title: Threat intelligence
@@ -168,7 +178,8 @@
     name: "ISO27S22-A-5-8"
     order: 8
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-5"
     title: Information security in project management
@@ -184,7 +195,8 @@
     name: "ISO27S22-A-5-9"
     order: 9
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-5"
     title: Inventory of information and other associated assets
@@ -200,7 +212,8 @@
     name: "ISO27S22-A-5-10"
     order: 10
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-5"
     title: Acceptable use of information and other associated assets
@@ -216,7 +229,8 @@
     name: "ISO27S22-A-5-11"
     order: 11
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-5"
     title: Return of assets
@@ -232,7 +246,8 @@
     name: "ISO27S22-A-5-12"
     order: 12
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-5"
     title: Classification of information
@@ -248,7 +263,8 @@
     name: "ISO27S22-A-5-13"
     order: 13
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-5"
     title: Labelling of information
@@ -264,7 +280,8 @@
     name: "ISO27S22-A-5-14"
     order: 14
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-5"
     title: Information transfer
@@ -280,7 +297,8 @@
     name: "ISO27S22-A-5-15"
     order: 15
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-5"
     title: Access control
@@ -296,7 +314,8 @@
     name: "ISO27S22-A-5-16"
     order: 16
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-5"
     title: Identity management
@@ -312,7 +331,8 @@
     name: "ISO27S22-A-5-17"
     order: 17
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-5"
     title: Authentication information
@@ -328,7 +348,8 @@
     name: "ISO27S22-A-5-18"
     order: 18
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-5"
     title: Access rights
@@ -344,7 +365,8 @@
     name: "ISO27S22-A-5-19"
     order: 19
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-5"
     title: Information security in supplier relationships
@@ -360,7 +382,8 @@
     name: "ISO27S22-A-5-20"
     order: 20
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-5"
     title: Addressing information security within supplier agreements
@@ -376,7 +399,8 @@
     name: "ISO27S22-A-5-21"
     order: 21
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-5"
     title: Managing information security in the ICT supply chain
@@ -392,7 +416,8 @@
     name: "ISO27S22-A-5-22"
     order: 22
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-5"
     title: Monitoring, review and change management of supplier services
@@ -408,7 +433,8 @@
     name: "ISO27S22-A-5-23"
     order: 23
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-5"
     title: Information security for use of cloud services
@@ -424,7 +450,8 @@
     name: "ISO27S22-A-5-24"
     order: 24
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-5"
     title: Information security incident management planning and preparation
@@ -440,7 +467,8 @@
     name: "ISO27S22-A-5-25"
     order: 25
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-5"
     title: Assessment and decision on information security events
@@ -456,7 +484,8 @@
     name: "ISO27S22-A-5-26"
     order: 26
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-5"
     title: Response to information security incidents
@@ -472,7 +501,8 @@
     name: "ISO27S22-A-5-27"
     order: 27
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-5"
     title: Learning from information security incidents
@@ -488,7 +518,8 @@
     name: "ISO27S22-A-5-28"
     order: 28
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-5"
     title: Collection of evidence
@@ -504,7 +535,8 @@
     name: "ISO27S22-A-5-29"
     order: 29
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-5"
     title: Information security during disruption
@@ -520,7 +552,8 @@
     name: "ISO27S22-A-5-30"
     order: 30
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-5"
     title: ICT readiness for business continuity
@@ -536,7 +569,8 @@
     name: "ISO27S22-A-5-31"
     order: 31
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-5"
     title: Legal, statutory, regulatory and contractual requirements
@@ -552,7 +586,8 @@
     name: "ISO27S22-A-5-32"
     order: 32
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-5"
     title: Intellectual property rights
@@ -568,7 +603,8 @@
     name: "ISO27S22-A-5-33"
     order: 33
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-5"
     title: Protection of records
@@ -584,7 +620,8 @@
     name: "ISO27S22-A-5-34"
     order: 34
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-5"
     title: Privacy and protection of PII
@@ -600,7 +637,8 @@
     name: "ISO27S22-A-5-35"
     order: 35
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-5"
     title: Independent review of information security
@@ -616,7 +654,8 @@
     name: "ISO27S22-A-5-36"
     order: 36
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-5"
     title: Compliance with policies, rules and standards for information security
@@ -632,7 +671,8 @@
     name: "ISO27S22-A-5-37"
     order: 37
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-5"
     title: Documented operating procedures
@@ -648,7 +688,8 @@
     name: "ISO27S22-A-6"
     order: 2
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A"
     title: People controls
@@ -663,7 +704,8 @@
     name: "ISO27S22-A-6-1"
     order: 1
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-6"
     title: Screening
@@ -680,7 +722,8 @@
     name: "ISO27S22-A-6-2"
     order: 2
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-6"
     title: Terms and conditions of employment
@@ -696,7 +739,8 @@
     name: "ISO27S22-A-6-3"
     order: 3
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-6"
     title: Information security awareness, education and training
@@ -712,7 +756,8 @@
     name: "ISO27S22-A-6-4"
     order: 4
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-6"
     title: Disciplinary process
@@ -728,7 +773,8 @@
     name: "ISO27S22-A-6-5"
     order: 5
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-6"
     title: Responsibilities after termination or change of employment
@@ -745,7 +791,8 @@
     name: "ISO27S22-A-6-6"
     order: 6
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-6"
     title: Confidentiality or non-disclosure agreements
@@ -762,7 +809,8 @@
     name: "ISO27S22-A-6-7"
     order: 7
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-6"
     title: Remote working
@@ -778,7 +826,8 @@
     name: "ISO27S22-A-6-8"
     order: 8
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-6"
     title: Information security event reporting
@@ -794,7 +843,8 @@
     name: "ISO27S22-A-7"
     order: 3
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A"
     title: Physical controls
@@ -809,7 +859,8 @@
     name: "ISO27S22-A-7-1"
     order: 1
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-7"
     title: Physical security perimeters
@@ -825,7 +876,8 @@
     name: "ISO27S22-A-7-2"
     order: 2
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-7"
     title: Physical entry
@@ -841,7 +893,8 @@
     name: "ISO27S22-A-7-3"
     order: 3
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-7"
     title: Securing offices, rooms and facilities
@@ -857,7 +910,8 @@
     name: "ISO27S22-A-7-4"
     order: 4
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-7"
     title: Physical security monitoring
@@ -873,7 +927,8 @@
     name: "ISO27S22-A-7-5"
     order: 5
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-7"
     title: Protecting against physical and environmental threats
@@ -889,7 +944,8 @@
     name: "ISO27S22-A-7-6"
     order: 6
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-7"
     title: Working In secure areas
@@ -905,7 +961,8 @@
     name: "ISO27S22-A-7-7"
     order: 7
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-7"
     title: Clear desk and clear screen
@@ -921,7 +978,8 @@
     name: "ISO27S22-A-7-8"
     order: 8
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-7"
     title: Equipment siting and protection
@@ -937,7 +995,8 @@
     name: "ISO27S22-A-7-9"
     order: 9
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-7"
     title: Security of assets off-premises
@@ -953,7 +1012,8 @@
     name: "ISO27S22-A-7-10"
     order: 10
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-7"
     title: Storage media
@@ -969,7 +1029,8 @@
     name: "ISO27S22-A-7-11"
     order: 11
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-7"
     title: Supporting utilities
@@ -985,7 +1046,8 @@
     name: "ISO27S22-A-7-12"
     order: 12
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-7"
     title: Cabling security
@@ -1001,7 +1063,8 @@
     name: "ISO27S22-A-7-13"
     order: 13
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-7"
     title: Equipment maintenance
@@ -1017,7 +1080,8 @@
     name: "ISO27S22-A-7-14"
     order: 14
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-7"
     title: Secure disposal or re-use of equipment
@@ -1033,7 +1097,8 @@
     name: "ISO27S22-A-8"
     order: 4
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A"
     title: Technological controls
@@ -1048,7 +1113,8 @@
     name: "ISO27S22-A-8-1"
     order: 1
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-8"
     title: User end point devices
@@ -1064,7 +1130,8 @@
     name: "ISO27S22-A-8-2"
     order: 2
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-8"
     title: Privileged access rights
@@ -1080,7 +1147,8 @@
     name: "ISO27S22-A-8-3"
     order: 3
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-8"
     title: Information access restriction
@@ -1096,7 +1164,8 @@
     name: "ISO27S22-A-8-4"
     order: 4
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-8"
     title: Access to source code
@@ -1112,7 +1181,8 @@
     name: "ISO27S22-A-8-5"
     order: 5
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-8"
     title: Secure authentication
@@ -1128,7 +1198,8 @@
     name: "ISO27S22-A-8-6"
     order: 6
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-8"
     title: Capacity management
@@ -1144,7 +1215,8 @@
     name: "ISO27S22-A-8-7"
     order: 7
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-8"
     title: Protection against malware
@@ -1160,7 +1232,8 @@
     name: "ISO27S22-A-8-8"
     order: 8
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-8"
     title: Management of technical vulnerabilities
@@ -1176,7 +1249,8 @@
     name: "ISO27S22-A-8-9"
     order: 9
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-8"
     title: Configuration management
@@ -1192,7 +1266,8 @@
     name: "ISO27S22-A-8-10"
     order: 10
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-8"
     title: Information deletion
@@ -1208,7 +1283,8 @@
     name: "ISO27S22-A-8-11"
     order: 11
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-8"
     title: Data masking
@@ -1224,7 +1300,8 @@
     name: "ISO27S22-A-8-12"
     order: 12
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-8"
     title: Data leakage prevention
@@ -1240,7 +1317,8 @@
     name: "ISO27S22-A-8-13"
     order: 13
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-8"
     title: Information backup
@@ -1256,7 +1334,8 @@
     name: "ISO27S22-A-8-14"
     order: 14
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-8"
     title: Redundancy of information processing facilities
@@ -1272,7 +1351,8 @@
     name: "ISO27S22-A-8-15"
     order: 15
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-8"
     title: Logging
@@ -1288,7 +1368,8 @@
     name: "ISO27S22-A-8-16"
     order: 16
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-8"
     title: Monitoring activities
@@ -1304,7 +1385,8 @@
     name: "ISO27S22-A-8-17"
     order: 17
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-8"
     title: Clock synchronization
@@ -1320,7 +1402,8 @@
     name: "ISO27S22-A-8-18"
     order: 18
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-8"
     title: Use of privileged utility programs
@@ -1336,7 +1419,8 @@
     name: "ISO27S22-A-8-19"
     order: 19
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-8"
     title: Installation of software on operational systems
@@ -1352,7 +1436,8 @@
     name: "ISO27S22-A-8-20"
     order: 20
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-8"
     title: Networks security
@@ -1368,7 +1453,8 @@
     name: "ISO27S22-A-8-21"
     order: 21
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-8"
     title: Security of network services
@@ -1384,7 +1470,8 @@
     name: "ISO27S22-A-8-22"
     order: 22
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-8"
     title: Segregation of networks
@@ -1400,7 +1487,8 @@
     name: "ISO27S22-A-8-23"
     order: 23
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-8"
     title: Web filtering
@@ -1416,7 +1504,8 @@
     name: "ISO27S22-A-8-24"
     order: 24
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-8"
     title: Use of cryptography
@@ -1432,7 +1521,8 @@
     name: "ISO27S22-A-8-25"
     order: 25
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-8"
     title: Secure development life cycle
@@ -1448,7 +1538,8 @@
     name: "ISO27S22-A-8-26"
     order: 26
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-8"
     title: Application security requirements
@@ -1463,7 +1554,8 @@
     name: "ISO27S22-A-8-27"
     order: 27
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-8"
     title: Secure system architecture and engineering principles
@@ -1478,7 +1570,8 @@
     name: "ISO27S22-A-8-28"
     order: 28
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-8"
     title: Secure coding
@@ -1493,7 +1586,8 @@
     name: "ISO27S22-A-8-29"
     order: 29
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-8"
     title: Security testing in development and acceptance
@@ -1508,7 +1602,8 @@
     name: "ISO27S22-A-8-30"
     order: 30
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-8"
     title: Outsourced development
@@ -1524,7 +1619,8 @@
     name: "ISO27S22-A-8-31"
     order: 31
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-8"
     title: Separation of development, test and production environments
@@ -1540,7 +1636,8 @@
     name: "ISO27S22-A-8-32"
     order: 32
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-8"
     title: Change management
@@ -1555,7 +1652,8 @@
     name: "ISO27S22-A-8-33"
     order: 33
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-8"
     title: Test information
@@ -1571,7 +1669,8 @@
     name: "ISO27S22-A-8-34"
     order: 34
     framework:
-    - ISO 27001
+    - "ISO27001 - Information Security Management Systems"
+    - "2022"
     parent:
     - "ISO27S22-A-8"
     title: Protection of information systems during audit testing
