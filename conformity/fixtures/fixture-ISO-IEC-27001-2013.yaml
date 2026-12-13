@@ -8,6 +8,7 @@
     publish_by: ISO/IEC
     type: INT
     language: en
+    source_url: "https://www.iso.org/contents/data/standard/05/45/54534.html"
 - model: conformity.requirement
   fields:
     code: "ISO27V13"
