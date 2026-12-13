@@ -11,7 +11,7 @@
     language: en
 - model: conformity.requirement
   fields:
-    code: NIS2BF
+    code: "NIS2IR"
     name: NIS2BF
     order: 1
     framework:
@@ -67,7 +67,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1.1'
+    code: "1"
     name: NIS2BF-1-1.1
     order: 1
     framework:
@@ -83,7 +83,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 1.1.1
+    code: "1"
     name: NIS2BF-1-1.1-1.1.1
     order: 1
     framework:
@@ -100,7 +100,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 1.1.1.a
+    code: "a"
     name: NIS2BF-1-1.1-1.1.1-1.1.1.a
     order: 1
     framework:
@@ -117,7 +117,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 1.1.1.b
+    code: "b"
     name: NIS2BF-1-1.1-1.1.1-1.1.1.b
     order: 2
     framework:
@@ -134,7 +134,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 1.1.1.c
+    code: "c"
     name: NIS2BF-1-1.1-1.1.1-1.1.1.c
     order: 3
     framework:
@@ -150,7 +150,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 1.1.1.d
+    code: "d"
     name: NIS2BF-1-1.1-1.1.1-1.1.1.d
     order: 4
     framework:
@@ -167,7 +167,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 1.1.1.e
+    code: "e"
     name: NIS2BF-1-1.1-1.1.1-1.1.1.e
     order: 5
     framework:
@@ -185,7 +185,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 1.1.1.f
+    code: "f"
     name: NIS2BF-1-1.1-1.1.1-1.1.1.f
     order: 6
     framework:
@@ -202,7 +202,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 1.1.1.g
+    code: "g"
     name: NIS2BF-1-1.1-1.1.1-1.1.1.g
     order: 7
     framework:
@@ -218,7 +218,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 1.1.1.h
+    code: "h"
     name: NIS2BF-1-1.1-1.1.1-1.1.1.h
     order: 8
     framework:
@@ -235,7 +235,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 1.1.1.i
+    code: "i"
     name: NIS2BF-1-1.1-1.1.1-1.1.1.i
     order: 9
     framework:
@@ -251,7 +251,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 1.1.1.j
+    code: "j"
     name: NIS2BF-1-1.1-1.1.1-1.1.1.j
     order: 10
     framework:
@@ -269,7 +269,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 1.1.1.k
+    code: "k"
     name: NIS2BF-1-1.1-1.1.1-1.1.1.k
     order: 11
     framework:
@@ -286,7 +286,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 1.1.2
+    code: "2"
     name: NIS2BF-1-1.1-1.1.2
     order: 2
     framework:
@@ -305,7 +305,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1.2'
+    code: "2"
     name: NIS2BF-1-1.2
     order: 2
     framework:
@@ -321,7 +321,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 1.2.1
+    code: "1"
     name: NIS2BF-1-1.2-1.2.1
     order: 1
     framework:
@@ -341,7 +341,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 1.2.2
+    code: "2"
     name: NIS2BF-1-1.2-1.2.2
     order: 2
     framework:
@@ -360,7 +360,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 1.2.3
+    code: "3"
     name: NIS2BF-1-1.2-1.2.3
     order: 3
     framework:
@@ -377,7 +377,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 1.2.4
+    code: "4"
     name: NIS2BF-1-1.2-1.2.4
     order: 4
     framework:
@@ -395,7 +395,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 1.2.5
+    code: "5"
     name: NIS2BF-1-1.2-1.2.5
     order: 5
     framework:
@@ -412,7 +412,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 1.2.6
+    code: "6"
     name: NIS2BF-1-1.2-1.2.6
     order: 6
     framework:
@@ -446,7 +446,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2.1'
+    code: "1"
     name: NIS2BF-2-2.1
     order: 1
     framework:
@@ -462,7 +462,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 2.1.1
+    code: "1"
     name: NIS2BF-2-2.1-2.1.1
     order: 1
     framework:
@@ -486,7 +486,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 2.1.2
+    code: "2"
     name: NIS2BF-2-2.1-2.1.2
     order: 2
     framework:
@@ -507,7 +507,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 2.1.2.a
+    code: "a"
     name: NIS2BF-2-2.1-2.1.2-2.1.2.a
     order: 1
     framework:
@@ -523,7 +523,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 2.1.2.b
+    code: "b"
     name: NIS2BF-2-2.1-2.1.2-2.1.2.b
     order: 2
     framework:
@@ -540,7 +540,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 2.1.2.c
+    code: "c"
     name: NIS2BF-2-2.1-2.1.2-2.1.2.c
     order: 3
     framework:
@@ -556,7 +556,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 2.1.2.d
+    code: "d"
     name: NIS2BF-2-2.1-2.1.2-2.1.2.d
     order: 4
     framework:
@@ -576,7 +576,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 2.1.2.e
+    code: "e"
     name: NIS2BF-2-2.1-2.1.2-2.1.2.e
     order: 5
     framework:
@@ -594,7 +594,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 2.1.2.f
+    code: "f"
     name: NIS2BF-2-2.1-2.1.2-2.1.2.f
     order: 6
     framework:
@@ -610,7 +610,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 2.1.2.g
+    code: "g"
     name: NIS2BF-2-2.1-2.1.2-2.1.2.g
     order: 7
     framework:
@@ -626,7 +626,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 2.1.2.h
+    code: "h"
     name: NIS2BF-2-2.1-2.1.2-2.1.2.h
     order: 8
     framework:
@@ -642,7 +642,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 2.1.2.i
+    code: "i"
     name: NIS2BF-2-2.1-2.1.2-2.1.2.i
     order: 9
     framework:
@@ -659,7 +659,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 2.1.2.j
+    code: "j"
     name: NIS2BF-2-2.1-2.1.2-2.1.2.j
     order: 10
     framework:
@@ -677,7 +677,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 2.1.3
+    code: "3"
     name: NIS2BF-2-2.1-2.1.3
     order: 3
     framework:
@@ -698,7 +698,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 2.1.4
+    code: "4"
     name: NIS2BF-2-2.1-2.1.4
     order: 4
     framework:
@@ -717,7 +717,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2.2'
+    code: "2"
     name: NIS2BF-2-2.2
     order: 2
     framework:
@@ -733,7 +733,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 2.2.1
+    code: "1"
     name: NIS2BF-2-2.2-2.2.1
     order: 1
     framework:
@@ -753,7 +753,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 2.2.2
+    code: "2"
     name: NIS2BF-2-2.2-2.2.2
     order: 2
     framework:
@@ -773,7 +773,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 2.2.3
+    code: "3"
     name: NIS2BF-2-2.2-2.2.3
     order: 3
     framework:
@@ -791,7 +791,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2.3'
+    code: "3"
     name: NIS2BF-2-2.3
     order: 3
     framework:
@@ -807,7 +807,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 2.3.1
+    code: "1"
     name: NIS2BF-2-2.3-2.3.1
     order: 1
     framework:
@@ -825,7 +825,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 2.3.2
+    code: "2"
     name: NIS2BF-2-2.3-2.3.2
     order: 2
     framework:
@@ -848,7 +848,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 2.3.3
+    code: "3"
     name: NIS2BF-2-2.3-2.3.3
     order: 3
     framework:
@@ -868,7 +868,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 2.3.4
+    code: "4"
     name: NIS2BF-2-2.3-2.3.4
     order: 4
     framework:
@@ -901,7 +901,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3.1'
+    code: "1"
     name: NIS2BF-3-3.1
     order: 1
     framework:
@@ -917,7 +917,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.1.1
+    code: "1"
     name: NIS2BF-3-3.1-3.1.1
     order: 1
     framework:
@@ -937,7 +937,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.1.2
+    code: "2"
     name: NIS2BF-3-3.1-3.1.2
     order: 2
     framework:
@@ -955,7 +955,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.1.2.a
+    code: "a"
     name: NIS2BF-3-3.1-3.1.2-3.1.2.a
     order: 1
     framework:
@@ -972,7 +972,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.1.2.b
+    code: "b"
     name: NIS2BF-3-3.1-3.1.2-3.1.2.b
     order: 2
     framework:
@@ -988,7 +988,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.1.2.c
+    code: "c"
     name: NIS2BF-3-3.1-3.1.2-3.1.2.c
     order: 3
     framework:
@@ -1005,7 +1005,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.1.2.d
+    code: "d"
     name: NIS2BF-3-3.1-3.1.2-3.1.2.d
     order: 4
     framework:
@@ -1022,7 +1022,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.1.3
+    code: "3"
     name: NIS2BF-3-3.1-3.1.3
     order: 3
     framework:
@@ -1040,7 +1040,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3.2'
+    code: "2"
     name: NIS2BF-3-3.2
     order: 2
     framework:
@@ -1056,7 +1056,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.2.1
+    code: "1"
     name: NIS2BF-3-3.2-3.2.1
     order: 1
     framework:
@@ -1075,7 +1075,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.2.2
+    code: "2"
     name: NIS2BF-3-3.2-3.2.2
     order: 2
     framework:
@@ -1094,7 +1094,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.2.3
+    code: "3"
     name: NIS2BF-3-3.2-3.2.3
     order: 3
     framework:
@@ -1114,7 +1114,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.2.3.a
+    code: "a"
     name: NIS2BF-3-3.2-3.2.3-3.2.3.a
     order: 1
     framework:
@@ -1130,7 +1130,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.2.3.b
+    code: "b"
     name: NIS2BF-3-3.2-3.2.3-3.2.3.b
     order: 2
     framework:
@@ -1147,7 +1147,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.2.3.c
+    code: "c"
     name: NIS2BF-3-3.2-3.2.3-3.2.3.c
     order: 3
     framework:
@@ -1163,7 +1163,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.2.3.d
+    code: "d"
     name: NIS2BF-3-3.2-3.2.3-3.2.3.d
     order: 4
     framework:
@@ -1179,7 +1179,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.2.3.e
+    code: "e"
     name: NIS2BF-3-3.2-3.2.3-3.2.3.e
     order: 5
     framework:
@@ -1196,7 +1196,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.2.3.f
+    code: "f"
     name: NIS2BF-3-3.2-3.2.3-3.2.3.f
     order: 6
     framework:
@@ -1212,7 +1212,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.2.3.g
+    code: "g"
     name: NIS2BF-3-3.2-3.2.3-3.2.3.g
     order: 7
     framework:
@@ -1229,7 +1229,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.2.3.h
+    code: "h"
     name: NIS2BF-3-3.2-3.2.3-3.2.3.h
     order: 8
     framework:
@@ -1245,7 +1245,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.2.3.i
+    code: "i"
     name: NIS2BF-3-3.2-3.2.3-3.2.3.i
     order: 9
     framework:
@@ -1261,7 +1261,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.2.3.j
+    code: "j"
     name: NIS2BF-3-3.2-3.2.3-3.2.3.j
     order: 10
     framework:
@@ -1277,7 +1277,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.2.3.k
+    code: "k"
     name: NIS2BF-3-3.2-3.2.3-3.2.3.k
     order: 11
     framework:
@@ -1293,7 +1293,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.2.3.l
+    code: "l"
     name: NIS2BF-3-3.2-3.2.3-3.2.3.l
     order: 12
     framework:
@@ -1309,7 +1309,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.2.4
+    code: "4"
     name: NIS2BF-3-3.2-3.2.4
     order: 4
     framework:
@@ -1330,7 +1330,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.2.5
+    code: "5"
     name: NIS2BF-3-3.2-3.2.5
     order: 5
     framework:
@@ -1347,7 +1347,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.2.6
+    code: "6"
     name: NIS2BF-3-3.2-3.2.6
     order: 6
     framework:
@@ -1368,7 +1368,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.2.7
+    code: "7"
     name: NIS2BF-3-3.2-3.2.7
     order: 7
     framework:
@@ -1386,7 +1386,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3.3'
+    code: "3"
     name: NIS2BF-3-3.3
     order: 3
     framework:
@@ -1402,7 +1402,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.3.1
+    code: "1"
     name: NIS2BF-3-3.3-3.3.1
     order: 1
     framework:
@@ -1419,7 +1419,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.3.2
+    code: "2"
     name: NIS2BF-3-3.3-3.3.2
     order: 2
     framework:
@@ -1437,7 +1437,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3.4'
+    code: "4"
     name: NIS2BF-3-3.4
     order: 4
     framework:
@@ -1453,7 +1453,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.4.1
+    code: "1"
     name: NIS2BF-3-3.4-3.4.1
     order: 1
     framework:
@@ -1470,7 +1470,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.4.2
+    code: "2"
     name: NIS2BF-3-3.4-3.4.2
     order: 2
     framework:
@@ -1487,7 +1487,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.4.2.a
+    code: "a"
     name: NIS2BF-3-3.4-3.4.2-3.4.2.a
     order: 1
     framework:
@@ -1505,7 +1505,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.4.2.b
+    code: "b"
     name: NIS2BF-3-3.4-3.4.2-3.4.2.b
     order: 2
     framework:
@@ -1522,7 +1522,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.4.2.c
+    code: "c"
     name: NIS2BF-3-3.4-3.4.2-3.4.2.c
     order: 3
     framework:
@@ -1539,7 +1539,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.4.2.d
+    code: "d"
     name: NIS2BF-3-3.4-3.4.2-3.4.2.d
     order: 4
     framework:
@@ -1555,7 +1555,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.4.2.e
+    code: "e"
     name: NIS2BF-3-3.4-3.4.2-3.4.2.e
     order: 5
     framework:
@@ -1572,7 +1572,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3.5'
+    code: "5"
     name: NIS2BF-3-3.5
     order: 5
     framework:
@@ -1588,7 +1588,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.5.1
+    code: "1"
     name: NIS2BF-3-3.5-3.5.1
     order: 1
     framework:
@@ -1605,7 +1605,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.5.2
+    code: "2"
     name: NIS2BF-3-3.5-3.5.2
     order: 2
     framework:
@@ -1621,7 +1621,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.5.2.a
+    code: "a"
     name: NIS2BF-3-3.5-3.5.2-3.5.2.a
     order: 1
     framework:
@@ -1638,7 +1638,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.5.2.b
+    code: "b"
     name: NIS2BF-3-3.5-3.5.2-3.5.2.b
     order: 2
     framework:
@@ -1654,7 +1654,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.5.2.c
+    code: "c"
     name: NIS2BF-3-3.5-3.5.2-3.5.2.c
     order: 3
     framework:
@@ -1670,7 +1670,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.5.3
+    code: "3"
     name: NIS2BF-3-3.5-3.5.3
     order: 3
     framework:
@@ -1686,7 +1686,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.5.3.a
+    code: "a"
     name: NIS2BF-3-3.5-3.5.3-3.5.3.a
     order: 1
     framework:
@@ -1703,7 +1703,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.5.3.b
+    code: "b"
     name: NIS2BF-3-3.5-3.5.3-3.5.3.b
     order: 2
     framework:
@@ -1720,7 +1720,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.5.4
+    code: "4"
     name: NIS2BF-3-3.5-3.5.4
     order: 4
     framework:
@@ -1737,7 +1737,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.5.5
+    code: "5"
     name: NIS2BF-3-3.5-3.5.5
     order: 5
     framework:
@@ -1754,7 +1754,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3.6'
+    code: "6"
     name: NIS2BF-3-3.6
     order: 6
     framework:
@@ -1770,7 +1770,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.6.1
+    code: "1"
     name: NIS2BF-3-3.6-3.6.1
     order: 1
     framework:
@@ -1789,7 +1789,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.6.2
+    code: "2"
     name: NIS2BF-3-3.6-3.6.2
     order: 2
     framework:
@@ -1807,7 +1807,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.6.3
+    code: "3"
     name: NIS2BF-3-3.6-3.6.3
     order: 3
     framework:
@@ -1841,7 +1841,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4.1'
+    code: "1"
     name: NIS2BF-4-4.1
     order: 1
     framework:
@@ -1857,7 +1857,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.1.1
+    code: "1"
     name: NIS2BF-4-4.1-4.1.1
     order: 1
     framework:
@@ -1875,7 +1875,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.1.2
+    code: "2"
     name: NIS2BF-4-4.1-4.1.2
     order: 2
     framework:
@@ -1894,7 +1894,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.1.2.a
+    code: "a"
     name: NIS2BF-4-4.1-4.1.2-4.1.2.a
     order: 1
     framework:
@@ -1910,7 +1910,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.1.2.b
+    code: "b"
     name: NIS2BF-4-4.1-4.1.2-4.1.2.b
     order: 2
     framework:
@@ -1926,7 +1926,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.1.2.c
+    code: "c"
     name: NIS2BF-4-4.1-4.1.2-4.1.2.c
     order: 3
     framework:
@@ -1942,7 +1942,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.1.2.d
+    code: "d"
     name: NIS2BF-4-4.1-4.1.2-4.1.2.d
     order: 4
     framework:
@@ -1958,7 +1958,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.1.2.e
+    code: "e"
     name: NIS2BF-4-4.1-4.1.2-4.1.2.e
     order: 5
     framework:
@@ -1974,7 +1974,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.1.2.f
+    code: "f"
     name: NIS2BF-4-4.1-4.1.2-4.1.2.f
     order: 6
     framework:
@@ -1990,7 +1990,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.1.2.g
+    code: "g"
     name: NIS2BF-4-4.1-4.1.2-4.1.2.g
     order: 7
     framework:
@@ -2006,7 +2006,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.1.2.h
+    code: "h"
     name: NIS2BF-4-4.1-4.1.2-4.1.2.h
     order: 8
     framework:
@@ -2022,7 +2022,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.1.3
+    code: "3"
     name: NIS2BF-4-4.1-4.1.3
     order: 3
     framework:
@@ -2041,7 +2041,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.1.4
+    code: "4"
     name: NIS2BF-4-4.1-4.1.4
     order: 4
     framework:
@@ -2060,7 +2060,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4.2'
+    code: "2"
     name: NIS2BF-4-4.2
     order: 2
     framework:
@@ -2076,7 +2076,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.2.1
+    code: "1"
     name: NIS2BF-4-4.2-4.2.1
     order: 1
     framework:
@@ -2094,7 +2094,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.2.2
+    code: "2"
     name: NIS2BF-4-4.2-4.2.2
     order: 2
     framework:
@@ -2112,7 +2112,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.2.2.a
+    code: "a"
     name: NIS2BF-4-4.2-4.2.2-4.2.2.a
     order: 1
     framework:
@@ -2128,7 +2128,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.2.2.b
+    code: "b"
     name: NIS2BF-4-4.2-4.2.2-4.2.2.b
     order: 2
     framework:
@@ -2145,7 +2145,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.2.2.c
+    code: "c"
     name: NIS2BF-4-4.2-4.2.2-4.2.2.c
     order: 3
     framework:
@@ -2163,7 +2163,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.2.2.d
+    code: "d"
     name: NIS2BF-4-4.2-4.2.2-4.2.2.d
     order: 4
     framework:
@@ -2180,7 +2180,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.2.2.e
+    code: "e"
     name: NIS2BF-4-4.2-4.2.2-4.2.2.e
     order: 5
     framework:
@@ -2196,7 +2196,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.2.2.f
+    code: "f"
     name: NIS2BF-4-4.2-4.2.2-4.2.2.f
     order: 6
     framework:
@@ -2212,7 +2212,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.2.3
+    code: "3"
     name: NIS2BF-4-4.2-4.2.3
     order: 3
     framework:
@@ -2229,7 +2229,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.2.4
+    code: "4"
     name: NIS2BF-4-4.2-4.2.4
     order: 4
     framework:
@@ -2247,7 +2247,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.2.4.a
+    code: "a"
     name: NIS2BF-4-4.2-4.2.4-4.2.4.a
     order: 1
     framework:
@@ -2263,7 +2263,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.2.4.b
+    code: "b"
     name: NIS2BF-4-4.2-4.2.4-4.2.4.b
     order: 2
     framework:
@@ -2279,7 +2279,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.2.4.c
+    code: "c"
     name: NIS2BF-4-4.2-4.2.4-4.2.4.c
     order: 3
     framework:
@@ -2295,7 +2295,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.2.4.d
+    code: "d"
     name: NIS2BF-4-4.2-4.2.4-4.2.4.d
     order: 4
     framework:
@@ -2311,7 +2311,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.2.5
+    code: "5"
     name: NIS2BF-4-4.2-4.2.5
     order: 5
     framework:
@@ -2329,7 +2329,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.2.6
+    code: "6"
     name: NIS2BF-4-4.2-4.2.6
     order: 6
     framework:
@@ -2349,7 +2349,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4.3'
+    code: "3"
     name: NIS2BF-4-4.3
     order: 3
     framework:
@@ -2365,7 +2365,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.3.1
+    code: "1"
     name: NIS2BF-4-4.3-4.3.1
     order: 1
     framework:
@@ -2381,7 +2381,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.3.2
+    code: "2"
     name: NIS2BF-4-4.3-4.3.2
     order: 2
     framework:
@@ -2398,7 +2398,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.3.2.a
+    code: "a"
     name: NIS2BF-4-4.3-4.3.2-4.3.2.a
     order: 1
     framework:
@@ -2416,7 +2416,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.3.2.b
+    code: "b"
     name: NIS2BF-4-4.3-4.3.2-4.3.2.b
     order: 2
     framework:
@@ -2433,7 +2433,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.3.2.c
+    code: "c"
     name: NIS2BF-4-4.3-4.3.2-4.3.2.c
     order: 3
     framework:
@@ -2469,7 +2469,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.3.3
+    code: "3"
     name: NIS2BF-4-4.3-4.3.3
     order: 3
     framework:
@@ -2488,7 +2488,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.3.4
+    code: "4"
     name: NIS2BF-4-4.3-4.3.4
     order: 4
     framework:
@@ -2522,7 +2522,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5.1'
+    code: "1"
     name: NIS2BF-5-5.1
     order: 1
     framework:
@@ -2538,7 +2538,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 5.1.1
+    code: "1"
     name: NIS2BF-5-5.1-5.1.1
     order: 1
     framework:
@@ -2560,7 +2560,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 5.1.2
+    code: "2"
     name: NIS2BF-5-5.1-5.1.2
     order: 2
     framework:
@@ -2578,7 +2578,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 5.1.2.a
+    code: "a"
     name: NIS2BF-5-5.1-5.1.2-5.1.2.a
     order: 1
     framework:
@@ -2595,7 +2595,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 5.1.2.b
+    code: "b"
     name: NIS2BF-5-5.1-5.1.2-5.1.2.b
     order: 2
     framework:
@@ -2612,7 +2612,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 5.1.2.c
+    code: "c"
     name: NIS2BF-5-5.1-5.1.2-5.1.2.c
     order: 3
     framework:
@@ -2630,7 +2630,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 5.1.2.d
+    code: "d"
     name: NIS2BF-5-5.1-5.1.2-5.1.2.d
     order: 4
     framework:
@@ -2648,7 +2648,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 5.1.3
+    code: "3"
     name: NIS2BF-5-5.1-5.1.3
     order: 3
     framework:
@@ -2667,7 +2667,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 5.1.4
+    code: "4"
     name: NIS2BF-5-5.1-5.1.4
     order: 4
     framework:
@@ -2687,7 +2687,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 5.1.4.a
+    code: "a"
     name: NIS2BF-5-5.1-5.1.4-5.1.4.a
     order: 1
     framework:
@@ -2705,7 +2705,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 5.1.4.b
+    code: "b"
     name: NIS2BF-5-5.1-5.1.4-5.1.4.b
     order: 2
     framework:
@@ -2723,7 +2723,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 5.1.4.c
+    code: "c"
     name: NIS2BF-5-5.1-5.1.4-5.1.4.c
     order: 3
     framework:
@@ -2740,7 +2740,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 5.1.4.d
+    code: "d"
     name: NIS2BF-5-5.1-5.1.4-5.1.4.d
     order: 4
     framework:
@@ -2758,7 +2758,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 5.1.4.e
+    code: "e"
     name: NIS2BF-5-5.1-5.1.4-5.1.4.e
     order: 5
     framework:
@@ -2774,7 +2774,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 5.1.4.f
+    code: "f"
     name: NIS2BF-5-5.1-5.1.4-5.1.4.f
     order: 6
     framework:
@@ -2792,7 +2792,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 5.1.4.g
+    code: "g"
     name: NIS2BF-5-5.1-5.1.4-5.1.4.g
     order: 7
     framework:
@@ -2810,7 +2810,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 5.1.4.h
+    code: "h"
     name: NIS2BF-5-5.1-5.1.4-5.1.4.h
     order: 8
     framework:
@@ -2828,7 +2828,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 5.1.5
+    code: "5"
     name: NIS2BF-5-5.1-5.1.5
     order: 5
     framework:
@@ -2847,7 +2847,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 5.1.6
+    code: "6"
     name: NIS2BF-5-5.1-5.1.6
     order: 6
     framework:
@@ -2868,7 +2868,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 5.1.7
+    code: "7"
     name: NIS2BF-5-5.1-5.1.7
     order: 7
     framework:
@@ -2884,7 +2884,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 5.1.7.a
+    code: "a"
     name: NIS2BF-5-5.1-5.1.7-5.1.7.a
     order: 1
     framework:
@@ -2901,7 +2901,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 5.1.7.b
+    code: "b"
     name: NIS2BF-5-5.1-5.1.7-5.1.7.b
     order: 2
     framework:
@@ -2918,7 +2918,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 5.1.7.c
+    code: "c"
     name: NIS2BF-5-5.1-5.1.7-5.1.7.c
     order: 3
     framework:
@@ -2935,7 +2935,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 5.1.7.d
+    code: "d"
     name: NIS2BF-5-5.1-5.1.7-5.1.7.d
     order: 4
     framework:
@@ -2953,7 +2953,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5.2'
+    code: "2"
     name: NIS2BF-5-5.2
     order: 2
     framework:
@@ -3036,7 +3036,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6.1'
+    code: "1"
     name: NIS2BF-6-6.1
     order: 1
     framework:
@@ -3052,7 +3052,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.1.1
+    code: "1"
     name: NIS2BF-6-6.1-6.1.1
     order: 1
     framework:
@@ -3073,7 +3073,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.1.2
+    code: "2"
     name: NIS2BF-6-6.1-6.1.2
     order: 2
     framework:
@@ -3090,7 +3090,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.1.2.a
+    code: "a"
     name: NIS2BF-6-6.1-6.1.2-6.1.2.a
     order: 1
     framework:
@@ -3107,7 +3107,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.1.2.b
+    code: "b"
     name: NIS2BF-6-6.1-6.1.2-6.1.2.b
     order: 2
     framework:
@@ -3125,7 +3125,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.1.2.c
+    code: "c"
     name: NIS2BF-6-6.1-6.1.2-6.1.2.c
     order: 3
     framework:
@@ -3142,7 +3142,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.1.2.d
+    code: "d"
     name: NIS2BF-6-6.1-6.1.2-6.1.2.d
     order: 4
     framework:
@@ -3160,7 +3160,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.1.2.e
+    code: "e"
     name: NIS2BF-6-6.1-6.1.2-6.1.2.e
     order: 5
     framework:
@@ -3177,7 +3177,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.1.2.f
+    code: "f"
     name: NIS2BF-6-6.1-6.1.2-6.1.2.f
     order: 6
     framework:
@@ -3195,7 +3195,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.1.3
+    code: "3"
     name: NIS2BF-6-6.1-6.1.3
     order: 3
     framework:
@@ -3212,7 +3212,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6.2'
+    code: "2"
     name: NIS2BF-6-6.2
     order: 2
     framework:
@@ -3228,7 +3228,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.2.1
+    code: "1"
     name: NIS2BF-6-6.2-6.2.1
     order: 1
     framework:
@@ -3249,7 +3249,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.2.2
+    code: "2"
     name: NIS2BF-6-6.2-6.2.2
     order: 2
     framework:
@@ -3265,7 +3265,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.2.2.a
+    code: "a"
     name: NIS2BF-6-6.2-6.2.2-6.2.2.a
     order: 1
     framework:
@@ -3283,7 +3283,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.2.2.b
+    code: "b"
     name: NIS2BF-6-6.2-6.2.2-6.2.2.b
     order: 2
     framework:
@@ -3301,7 +3301,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.2.2.c
+    code: "c"
     name: NIS2BF-6-6.2-6.2.2-6.2.2.c
     order: 3
     framework:
@@ -3317,7 +3317,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.2.2.d
+    code: "d"
     name: NIS2BF-6-6.2-6.2.2-6.2.2.d
     order: 4
     framework:
@@ -3334,7 +3334,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.2.2.e
+    code: "e"
     name: NIS2BF-6-6.2-6.2.2-6.2.2.e
     order: 5
     framework:
@@ -3350,7 +3350,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.2.2.f
+    code: "f"
     name: NIS2BF-6-6.2-6.2.2-6.2.2.f
     order: 6
     framework:
@@ -3367,7 +3367,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.2.3
+    code: "3"
     name: NIS2BF-6-6.2-6.2.3
     order: 3
     framework:
@@ -3385,7 +3385,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.2.4
+    code: "4"
     name: NIS2BF-6-6.2-6.2.4
     order: 4
     framework:
@@ -3402,7 +3402,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6.3'
+    code: "3"
     name: NIS2BF-6-6.3
     order: 3
     framework:
@@ -3418,7 +3418,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.3.1
+    code: "1"
     name: NIS2BF-6-6.3-6.3.1
     order: 1
     framework:
@@ -3436,7 +3436,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.3.2
+    code: "2"
     name: NIS2BF-6-6.3-6.3.2
     order: 2
     framework:
@@ -3452,7 +3452,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.3.2.a
+    code: "a"
     name: NIS2BF-6-6.3-6.3.2-6.3.2.a
     order: 1
     framework:
@@ -3469,7 +3469,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.3.2.b
+    code: "b"
     name: NIS2BF-6-6.3-6.3.2-6.3.2.b
     order: 2
     framework:
@@ -3487,7 +3487,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.3.3
+    code: "3"
     name: NIS2BF-6-6.3-6.3.3
     order: 3
     framework:
@@ -3505,7 +3505,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6.4'
+    code: "4"
     name: NIS2BF-6-6.4
     order: 4
     framework:
@@ -3521,7 +3521,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.4.1
+    code: "1"
     name: NIS2BF-6-6.4-6.4.1
     order: 1
     framework:
@@ -3540,7 +3540,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.4.2
+    code: "2"
     name: NIS2BF-6-6.4-6.4.2
     order: 2
     framework:
@@ -3560,7 +3560,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.4.3
+    code: "3"
     name: NIS2BF-6-6.4-6.4.3
     order: 3
     framework:
@@ -3579,7 +3579,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.4.4
+    code: "4"
     name: NIS2BF-6-6.4-6.4.4
     order: 4
     framework:
@@ -3597,7 +3597,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6.5'
+    code: "5"
     name: NIS2BF-6-6.5
     order: 5
     framework:
@@ -3613,7 +3613,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.5.1
+    code: "1"
     name: NIS2BF-6-6.5-6.5.1
     order: 1
     framework:
@@ -3630,7 +3630,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.5.2
+    code: "2"
     name: NIS2BF-6-6.5-6.5.2
     order: 2
     framework:
@@ -3646,7 +3646,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.5.2.a
+    code: "a"
     name: NIS2BF-6-6.5-6.5.2-6.5.2.a
     order: 1
     framework:
@@ -3663,7 +3663,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.5.2.b
+    code: "b"
     name: NIS2BF-6-6.5-6.5.2-6.5.2.b
     order: 2
     framework:
@@ -3681,7 +3681,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.5.2.c
+    code: "c"
     name: NIS2BF-6-6.5-6.5.2-6.5.2.c
     order: 3
     framework:
@@ -3698,7 +3698,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.5.2.d
+    code: "d"
     name: NIS2BF-6-6.5-6.5.2-6.5.2.d
     order: 4
     framework:
@@ -3714,7 +3714,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.5.3
+    code: "3"
     name: NIS2BF-6-6.5-6.5.3
     order: 3
     framework:
@@ -3731,7 +3731,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6.6'
+    code: "6"
     name: NIS2BF-6-6.6
     order: 6
     framework:
@@ -3747,7 +3747,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.6.1
+    code: "1"
     name: NIS2BF-6-6.6-6.6.1
     order: 1
     framework:
@@ -3766,7 +3766,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.6.1.a
+    code: "a"
     name: NIS2BF-6-6.6-6.6.1-6.6.1.a
     order: 1
     framework:
@@ -3783,7 +3783,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.6.1.b
+    code: "b"
     name: NIS2BF-6-6.6-6.6.1-6.6.1.b
     order: 2
     framework:
@@ -3799,7 +3799,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.6.1.c
+    code: "c"
     name: NIS2BF-6-6.6-6.6.1-6.6.1.c
     order: 3
     framework:
@@ -3815,7 +3815,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.6.1.d
+    code: "d"
     name: NIS2BF-6-6.6-6.6.1-6.6.1.d
     order: 4
     framework:
@@ -3832,7 +3832,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.6.2
+    code: "2"
     name: NIS2BF-6-6.6-6.6.2
     order: 2
     framework:
@@ -3851,7 +3851,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6.7'
+    code: "7"
     name: NIS2BF-6-6.7
     order: 7
     framework:
@@ -3867,7 +3867,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.7.1
+    code: "1"
     name: NIS2BF-6-6.7-6.7.1
     order: 1
     framework:
@@ -3884,7 +3884,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.7.2
+    code: "2"
     name: NIS2BF-6-6.7-6.7.2
     order: 2
     framework:
@@ -3900,7 +3900,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.7.2.a
+    code: "a"
     name: NIS2BF-6-6.7-6.7.2-6.7.2.a
     order: 1
     framework:
@@ -3917,7 +3917,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.7.2.b
+    code: "b"
     name: NIS2BF-6-6.7-6.7.2-6.7.2.b
     order: 2
     framework:
@@ -3934,7 +3934,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.7.2.c
+    code: "c"
     name: NIS2BF-6-6.7-6.7.2-6.7.2.c
     order: 3
     framework:
@@ -3951,7 +3951,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.7.2.d
+    code: "d"
     name: NIS2BF-6-6.7-6.7.2-6.7.2.d
     order: 4
     framework:
@@ -3968,7 +3968,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.7.2.e
+    code: "e"
     name: NIS2BF-6-6.7-6.7.2-6.7.2.e
     order: 5
     framework:
@@ -3985,7 +3985,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.7.2.f
+    code: "f"
     name: NIS2BF-6-6.7-6.7.2-6.7.2.f
     order: 6
     framework:
@@ -4001,7 +4001,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.7.2.g
+    code: "g"
     name: NIS2BF-6-6.7-6.7.2-6.7.2.g
     order: 7
     framework:
@@ -4018,7 +4018,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.7.2.h
+    code: "h"
     name: NIS2BF-6-6.7-6.7.2-6.7.2.h
     order: 8
     framework:
@@ -4035,7 +4035,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.7.2.i
+    code: "i"
     name: NIS2BF-6-6.7-6.7.2-6.7.2.i
     order: 9
     framework:
@@ -4054,7 +4054,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.7.2.j
+    code: "j"
     name: NIS2BF-6-6.7-6.7.2-6.7.2.j
     order: 10
     framework:
@@ -4072,7 +4072,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.7.2.k
+    code: "k"
     name: NIS2BF-6-6.7-6.7.2-6.7.2.k
     order: 11
     framework:
@@ -4091,7 +4091,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.7.2.l
+    code: "l"
     name: NIS2BF-6-6.7-6.7.2-6.7.2.l
     order: 12
     framework:
@@ -4109,7 +4109,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.7.3
+    code: "3"
     name: NIS2BF-6-6.7-6.7.3
     order: 3
     framework:
@@ -4127,7 +4127,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6.8'
+    code: "8"
     name: NIS2BF-6-6.8
     order: 8
     framework:
@@ -4143,7 +4143,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.8.1
+    code: "1"
     name: NIS2BF-6-6.8-6.8.1
     order: 1
     framework:
@@ -4162,7 +4162,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.8.2
+    code: "2"
     name: NIS2BF-6-6.8-6.8.2
     order: 2
     framework:
@@ -4178,7 +4178,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.8.2.a
+    code: "a"
     name: NIS2BF-6-6.8-6.8.2-6.8.2.a
     order: 1
     framework:
@@ -4195,7 +4195,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.8.2.b
+    code: "b"
     name: NIS2BF-6-6.8-6.8.2-6.8.2.b
     order: 2
     framework:
@@ -4212,7 +4212,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.8.2.c
+    code: "c"
     name: NIS2BF-6-6.8-6.8.2-6.8.2.c
     order: 3
     framework:
@@ -4229,7 +4229,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.8.2.d
+    code: "d"
     name: NIS2BF-6-6.8-6.8.2-6.8.2.d
     order: 4
     framework:
@@ -4246,7 +4246,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.8.2.e
+    code: "e"
     name: NIS2BF-6-6.8-6.8.2-6.8.2.e
     order: 5
     framework:
@@ -4263,7 +4263,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.8.2.f
+    code: "f"
     name: NIS2BF-6-6.8-6.8.2-6.8.2.f
     order: 6
     framework:
@@ -4280,7 +4280,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.8.2.g
+    code: "g"
     name: NIS2BF-6-6.8-6.8.2-6.8.2.g
     order: 7
     framework:
@@ -4296,7 +4296,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.8.2.h
+    code: "h"
     name: NIS2BF-6-6.8-6.8.2-6.8.2.h
     order: 8
     framework:
@@ -4313,7 +4313,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.8.3
+    code: "3"
     name: NIS2BF-6-6.8-6.8.3
     order: 3
     framework:
@@ -4331,7 +4331,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6.9'
+    code: "9"
     name: NIS2BF-6-6.9
     order: 9
     framework:
@@ -4347,7 +4347,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.9.1
+    code: "1"
     name: NIS2BF-6-6.9-6.9.1
     order: 1
     framework:
@@ -4364,7 +4364,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.9.2
+    code: "2"
     name: NIS2BF-6-6.9-6.9.2
     order: 2
     framework:
@@ -4385,7 +4385,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6.10'
+    code: "10"
     name: NIS2BF-6-6.10
     order: 10
     framework:
@@ -4401,7 +4401,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.10.1
+    code: "1"
     name: NIS2BF-6-6.10-6.10.1
     order: 1
     framework:
@@ -4419,7 +4419,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.10.2
+    code: "2"
     name: NIS2BF-6-6.10-6.10.2
     order: 2
     framework:
@@ -4435,7 +4435,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.10.2.a
+    code: "a"
     name: NIS2BF-6-6.10-6.10.2-6.10.2.a
     order: 1
     framework:
@@ -4453,7 +4453,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.10.2.b
+    code: "b"
     name: NIS2BF-6-6.10-6.10.2-6.10.2.b
     order: 2
     framework:
@@ -4470,7 +4470,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.10.2.c
+    code: "c"
     name: NIS2BF-6-6.10-6.10.2-6.10.2.c
     order: 3
     framework:
@@ -4487,7 +4487,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.10.2.d
+    code: "d"
     name: NIS2BF-6-6.10-6.10.2-6.10.2.d
     order: 4
     framework:
@@ -4506,7 +4506,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.10.2.e
+    code: "e"
     name: NIS2BF-6-6.10-6.10.2-6.10.2.e
     order: 5
     framework:
@@ -4523,7 +4523,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.10.3
+    code: "3"
     name: NIS2BF-6-6.10-6.10.3
     order: 3
     framework:
@@ -4542,7 +4542,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.10.4
+    code: "4"
     name: NIS2BF-6-6.10-6.10.4
     order: 4
     framework:
@@ -4576,7 +4576,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '7.1'
+    code: "1"
     name: NIS2BF-7-7.1
     order: 1
     framework:
@@ -4595,7 +4595,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '7.2'
+    code: "2"
     name: NIS2BF-7-7.2
     order: 2
     framework:
@@ -4613,7 +4613,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 7.2.a
+    code: "a"
     name: NIS2BF-7-7.2-7.2.a
     order: 1
     framework:
@@ -4630,7 +4630,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 7.2.b
+    code: "b"
     name: NIS2BF-7-7.2-7.2.b
     order: 2
     framework:
@@ -4647,7 +4647,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 7.2.c
+    code: "c"
     name: NIS2BF-7-7.2-7.2.c
     order: 3
     framework:
@@ -4663,7 +4663,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 7.2.d
+    code: "d"
     name: NIS2BF-7-7.2-7.2.d
     order: 4
     framework:
@@ -4680,7 +4680,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 7.2.e
+    code: "e"
     name: NIS2BF-7-7.2-7.2.e
     order: 5
     framework:
@@ -4697,7 +4697,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 7.2.f
+    code: "f"
     name: NIS2BF-7-7.2-7.2.f
     order: 6
     framework:
@@ -4713,7 +4713,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '7.3'
+    code: "3"
     name: NIS2BF-7-7.3
     order: 3
     framework:
@@ -4748,7 +4748,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '8.1'
+    code: "1"
     name: NIS2BF-8-8.1
     order: 1
     framework:
@@ -4764,7 +4764,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.1.1
+    code: "1"
     name: NIS2BF-8-8.1-8.1.1
     order: 1
     framework:
@@ -4784,7 +4784,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.1.2
+    code: "2"
     name: NIS2BF-8-8.1-8.1.2
     order: 2
     framework:
@@ -4803,7 +4803,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.1.2.a
+    code: "a"
     name: NIS2BF-8-8.1-8.1.2-8.1.2.a
     order: 1
     framework:
@@ -4820,7 +4820,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.1.2.b
+    code: "b"
     name: NIS2BF-8-8.1-8.1.2-8.1.2.b
     order: 2
     framework:
@@ -4838,7 +4838,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.1.2.c
+    code: "c"
     name: NIS2BF-8-8.1-8.1.2-8.1.2.c
     order: 3
     framework:
@@ -4856,7 +4856,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.1.3
+    code: "3"
     name: NIS2BF-8-8.1-8.1.3
     order: 3
     framework:
@@ -4876,7 +4876,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '8.2'
+    code: "2"
     name: NIS2BF-8-8.2
     order: 2
     framework:
@@ -4892,7 +4892,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.2.1
+    code: "1"
     name: NIS2BF-8-8.2-8.2.1
     order: 1
     framework:
@@ -4910,7 +4910,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.2.2
+    code: "2"
     name: NIS2BF-8-8.2-8.2.2
     order: 2
     framework:
@@ -4929,7 +4929,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.2.3
+    code: "3"
     name: NIS2BF-8-8.2-8.2.3
     order: 3
     framework:
@@ -4947,7 +4947,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.2.3.a
+    code: "a"
     name: NIS2BF-8-8.2-8.2.3-8.2.3.a
     order: 1
     framework:
@@ -4964,7 +4964,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.2.3.b
+    code: "b"
     name: NIS2BF-8-8.2-8.2.3-8.2.3.b
     order: 2
     framework:
@@ -4980,7 +4980,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.2.3.c
+    code: "c"
     name: NIS2BF-8-8.2-8.2.3-8.2.3.c
     order: 3
     framework:
@@ -4996,7 +4996,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.2.4
+    code: "4"
     name: NIS2BF-8-8.2-8.2.4
     order: 4
     framework:
@@ -5013,7 +5013,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.2.5
+    code: "5"
     name: NIS2BF-8-8.2-8.2.5
     order: 5
     framework:
@@ -5047,7 +5047,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '9.1'
+    code: "1"
     name: NIS2BF-9-9.1
     order: 1
     framework:
@@ -5068,7 +5068,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '9.2'
+    code: "2"
     name: NIS2BF-9-9.2
     order: 2
     framework:
@@ -5084,7 +5084,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.2.a
+    code: "a"
     name: NIS2BF-9-9.2-9.2.a
     order: 1
     framework:
@@ -5102,7 +5102,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.2.b
+    code: "b"
     name: NIS2BF-9-9.2-9.2.b
     order: 2
     framework:
@@ -5121,7 +5121,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.2.c
+    code: "c"
     name: NIS2BF-9-9.2-9.2.c
     order: 3
     framework:
@@ -5138,7 +5138,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.2.c.i
+    code: "i"
     name: NIS2BF-9-9.2-9.2.c-9.2.c.i
     order: 1
     framework:
@@ -5154,7 +5154,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.2.c.ii
+    code: "ii"
     name: NIS2BF-9-9.2-9.2.c-9.2.c.ii
     order: 2
     framework:
@@ -5170,7 +5170,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.2.c.iii
+    code: "iii"
     name: NIS2BF-9-9.2-9.2.c-9.2.c.iii
     order: 3
     framework:
@@ -5187,7 +5187,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.2.c.iv
+    code: "iv"
     name: NIS2BF-9-9.2-9.2.c-9.2.c.iv
     order: 4
     framework:
@@ -5203,7 +5203,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.2.c.v
+    code: "v"
     name: NIS2BF-9-9.2-9.2.c-9.2.c.v
     order: 5
     framework:
@@ -5220,7 +5220,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.2.c.vi
+    code: "vi"
     name: NIS2BF-9-9.2-9.2.c-9.2.c.vi
     order: 6
     framework:
@@ -5236,7 +5236,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.2.c.vii
+    code: "vii"
     name: NIS2BF-9-9.2-9.2.c-9.2.c.vii
     order: 7
     framework:
@@ -5252,7 +5252,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.2.c.viii
+    code: "viii"
     name: NIS2BF-9-9.2-9.2.c-9.2.c.viii
     order: 8
     framework:
@@ -5268,7 +5268,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.2.c.ix
+    code: "ix"
     name: NIS2BF-9-9.2-9.2.c-9.2.c.ix
     order: 9
     framework:
@@ -5284,7 +5284,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.2.c.x
+    code: "x"
     name: NIS2BF-9-9.2-9.2.c-9.2.c.x
     order: 10
     framework:
@@ -5300,7 +5300,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.2.c.xi
+    code: "xi"
     name: NIS2BF-9-9.2-9.2.c-9.2.c.xi
     order: 11
     framework:
@@ -5316,7 +5316,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.2.c.xii
+    code: "xii"
     name: NIS2BF-9-9.2-9.2.c-9.2.c.xii
     order: 12
     framework:
@@ -5334,7 +5334,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '9.3'
+    code: "3"
     name: NIS2BF-9-9.3
     order: 3
     framework:
@@ -5368,7 +5368,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '10.1'
+    code: "1"
     name: NIS2BF-10-10.1
     order: 1
     framework:
@@ -5384,7 +5384,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.1.1
+    code: "1"
     name: NIS2BF-10-10.1-10.1.1
     order: 1
     framework:
@@ -5405,7 +5405,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.1.2
+    code: "2"
     name: NIS2BF-10-10.1-10.1.2
     order: 2
     framework:
@@ -5421,7 +5421,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.1.2.a
+    code: "a"
     name: NIS2BF-10-10.1-10.1.2-10.1.2.a
     order: 1
     framework:
@@ -5439,7 +5439,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.1.2.b
+    code: "b"
     name: NIS2BF-10-10.1-10.1.2-10.1.2.b
     order: 2
     framework:
@@ -5457,7 +5457,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.1.2.c
+    code: "c"
     name: NIS2BF-10-10.1-10.1.2-10.1.2.c
     order: 3
     framework:
@@ -5475,7 +5475,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.1.2.d
+    code: "d"
     name: NIS2BF-10-10.1-10.1.2-10.1.2.d
     order: 4
     framework:
@@ -5493,7 +5493,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.1.3
+    code: "3"
     name: NIS2BF-10-10.1-10.1.3
     order: 3
     framework:
@@ -5512,7 +5512,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '10.2'
+    code: "2"
     name: NIS2BF-10-10.2
     order: 2
     framework:
@@ -5528,7 +5528,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.2.1
+    code: "1"
     name: NIS2BF-10-10.2-10.2.1
     order: 1
     framework:
@@ -5547,7 +5547,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.2.2
+    code: "2"
     name: NIS2BF-10-10.2-10.2.2
     order: 2
     framework:
@@ -5563,7 +5563,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.2.2.a
+    code: "a"
     name: NIS2BF-10-10.2-10.2.2-10.2.2.a
     order: 1
     framework:
@@ -5581,7 +5581,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.2.2.b
+    code: "b"
     name: NIS2BF-10-10.2-10.2.2-10.2.2.b
     order: 2
     framework:
@@ -5602,7 +5602,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.2.3
+    code: "3"
     name: NIS2BF-10-10.2-10.2.3
     order: 3
     framework:
@@ -5619,7 +5619,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '10.3'
+    code: "3"
     name: NIS2BF-10-10.3
     order: 3
     framework:
@@ -5635,7 +5635,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.3.1
+    code: "1"
     name: NIS2BF-10-10.3-10.3.1
     order: 1
     framework:
@@ -5653,7 +5653,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.3.2
+    code: "2"
     name: NIS2BF-10-10.3-10.3.2
     order: 2
     framework:
@@ -5672,7 +5672,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '10.4'
+    code: "4"
     name: NIS2BF-10-10.4
     order: 4
     framework:
@@ -5688,7 +5688,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.4.1
+    code: "1"
     name: NIS2BF-10-10.4-10.4.1
     order: 1
     framework:
@@ -5707,7 +5707,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.4.2
+    code: "2"
     name: NIS2BF-10-10.4-10.4.2
     order: 2
     framework:
@@ -5741,7 +5741,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '11.1'
+    code: "1"
     name: NIS2BF-11-11.1
     order: 1
     framework:
@@ -5757,7 +5757,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.1.1
+    code: "1"
     name: NIS2BF-11-11.1-11.1.1
     order: 1
     framework:
@@ -5777,7 +5777,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.1.2
+    code: "2"
     name: NIS2BF-11-11.1-11.1.2
     order: 2
     framework:
@@ -5793,7 +5793,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.1.2.a
+    code: "a"
     name: NIS2BF-11-11.1-11.1.2-11.1.2.a
     order: 1
     framework:
@@ -5810,7 +5810,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.1.2.b
+    code: "b"
     name: NIS2BF-11-11.1-11.1.2-11.1.2.b
     order: 2
     framework:
@@ -5826,7 +5826,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.1.2.c
+    code: "c"
     name: NIS2BF-11-11.1-11.1.2-11.1.2.c
     order: 3
     framework:
@@ -5843,7 +5843,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.1.3
+    code: "3"
     name: NIS2BF-11-11.1-11.1.3
     order: 3
     framework:
@@ -5861,7 +5861,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '11.2'
+    code: "2"
     name: NIS2BF-11-11.2
     order: 2
     framework:
@@ -5877,7 +5877,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.2.1
+    code: "1"
     name: NIS2BF-11-11.2-11.2.1
     order: 1
     framework:
@@ -5895,7 +5895,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.2.2
+    code: "2"
     name: NIS2BF-11-11.2-11.2.2
     order: 2
     framework:
@@ -5911,7 +5911,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.2.2.a
+    code: "a"
     name: NIS2BF-11-11.2-11.2.2-11.2.2.a
     order: 1
     framework:
@@ -5929,7 +5929,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.2.2.b
+    code: "b"
     name: NIS2BF-11-11.2-11.2.2-11.2.2.b
     order: 2
     framework:
@@ -5946,7 +5946,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.2.2.c
+    code: "c"
     name: NIS2BF-11-11.2-11.2.2-11.2.2.c
     order: 3
     framework:
@@ -5963,7 +5963,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.2.2.d
+    code: "d"
     name: NIS2BF-11-11.2-11.2.2-11.2.2.d
     order: 4
     framework:
@@ -5981,7 +5981,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.2.2.e
+    code: "e"
     name: NIS2BF-11-11.2-11.2.2-11.2.2.e
     order: 5
     framework:
@@ -5997,7 +5997,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.2.2.f
+    code: "f"
     name: NIS2BF-11-11.2-11.2.2-11.2.2.f
     order: 6
     framework:
@@ -6013,7 +6013,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.2.3
+    code: "3"
     name: NIS2BF-11-11.2-11.2.3
     order: 3
     framework:
@@ -6032,7 +6032,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '11.3'
+    code: "3"
     name: NIS2BF-11-11.3
     order: 3
     framework:
@@ -6048,7 +6048,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.3.1
+    code: "1"
     name: NIS2BF-11-11.3-11.3.1
     order: 1
     framework:
@@ -6066,7 +6066,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.3.2
+    code: "2"
     name: NIS2BF-11-11.3-11.3.2
     order: 2
     framework:
@@ -6082,7 +6082,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.3.2.a
+    code: "a"
     name: NIS2BF-11-11.3-11.3.2-11.3.2.a
     order: 1
     framework:
@@ -6100,7 +6100,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.3.2.b
+    code: "b"
     name: NIS2BF-11-11.3-11.3.2-11.3.2.b
     order: 2
     framework:
@@ -6117,7 +6117,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.3.2.c
+    code: "c"
     name: NIS2BF-11-11.3-11.3.2-11.3.2.c
     order: 3
     framework:
@@ -6134,7 +6134,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.3.2.d
+    code: "d"
     name: NIS2BF-11-11.3-11.3.2-11.3.2.d
     order: 4
     framework:
@@ -6151,7 +6151,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.3.3
+    code: "3"
     name: NIS2BF-11-11.3-11.3.3
     order: 3
     framework:
@@ -6170,7 +6170,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '11.4'
+    code: "4"
     name: NIS2BF-11-11.4
     order: 4
     framework:
@@ -6186,7 +6186,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.4.1
+    code: "1"
     name: NIS2BF-11-11.4-11.4.1
     order: 1
     framework:
@@ -6204,7 +6204,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.4.2
+    code: "2"
     name: NIS2BF-11-11.4-11.4.2
     order: 2
     framework:
@@ -6220,7 +6220,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.4.2.a
+    code: "a"
     name: NIS2BF-11-11.4-11.4.2-11.4.2.a
     order: 1
     framework:
@@ -6237,7 +6237,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.4.2.b
+    code: "b"
     name: NIS2BF-11-11.4-11.4.2-11.4.2.b
     order: 2
     framework:
@@ -6254,7 +6254,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.4.2.c
+    code: "c"
     name: NIS2BF-11-11.4-11.4.2-11.4.2.c
     order: 3
     framework:
@@ -6271,7 +6271,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '11.5'
+    code: "5"
     name: NIS2BF-11-11.5
     order: 5
     framework:
@@ -6287,7 +6287,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.5.1
+    code: "1"
     name: NIS2BF-11-11.5-11.5.1
     order: 1
     framework:
@@ -6304,7 +6304,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.5.2
+    code: "2"
     name: NIS2BF-11-11.5-11.5.2
     order: 2
     framework:
@@ -6320,7 +6320,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.5.2.a
+    code: "a"
     name: NIS2BF-11-11.5-11.5.2-11.5.2.a
     order: 1
     framework:
@@ -6337,7 +6337,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.5.2.b
+    code: "b"
     name: NIS2BF-11-11.5-11.5.2-11.5.2.b
     order: 2
     framework:
@@ -6353,7 +6353,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.5.2.c
+    code: "c"
     name: NIS2BF-11-11.5-11.5.2-11.5.2.c
     order: 3
     framework:
@@ -6369,7 +6369,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.5.2.d
+    code: "d"
     name: NIS2BF-11-11.5-11.5.2-11.5.2.d
     order: 4
     framework:
@@ -6385,7 +6385,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.5.3
+    code: "3"
     name: NIS2BF-11-11.5-11.5.3
     order: 3
     framework:
@@ -6406,7 +6406,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.5.4
+    code: "4"
     name: NIS2BF-11-11.5-11.5.4
     order: 4
     framework:
@@ -6424,7 +6424,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '11.6'
+    code: "6"
     name: NIS2BF-11-11.6
     order: 6
     framework:
@@ -6440,7 +6440,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.6.1
+    code: "1"
     name: NIS2BF-11-11.6-11.6.1
     order: 1
     framework:
@@ -6457,7 +6457,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.6.2
+    code: "2"
     name: NIS2BF-11-11.6-11.6.2
     order: 2
     framework:
@@ -6473,7 +6473,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.6.2.a
+    code: "a"
     name: NIS2BF-11-11.6-11.6.2-11.6.2.a
     order: 1
     framework:
@@ -6490,7 +6490,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.6.2.b
+    code: "b"
     name: NIS2BF-11-11.6-11.6.2-11.6.2.b
     order: 2
     framework:
@@ -6508,7 +6508,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.6.2.c
+    code: "c"
     name: NIS2BF-11-11.6-11.6.2-11.6.2.c
     order: 3
     framework:
@@ -6525,7 +6525,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.6.2.d
+    code: "d"
     name: NIS2BF-11-11.6-11.6.2-11.6.2.d
     order: 4
     framework:
@@ -6542,7 +6542,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.6.2.e
+    code: "e"
     name: NIS2BF-11-11.6-11.6.2-11.6.2.e
     order: 5
     framework:
@@ -6559,7 +6559,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.6.2.f
+    code: "f"
     name: NIS2BF-11-11.6-11.6.2-11.6.2.f
     order: 6
     framework:
@@ -6576,7 +6576,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.6.3
+    code: "3"
     name: NIS2BF-11-11.6-11.6.3
     order: 3
     framework:
@@ -6594,7 +6594,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.6.4
+    code: "4"
     name: NIS2BF-11-11.6-11.6.4
     order: 4
     framework:
@@ -6611,7 +6611,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '11.7'
+    code: "7"
     name: NIS2BF-11-11.7
     order: 7
     framework:
@@ -6627,7 +6627,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.7.1
+    code: "1"
     name: NIS2BF-11-11.7-11.7.1
     order: 1
     framework:
@@ -6646,7 +6646,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.7.2
+    code: "2"
     name: NIS2BF-11-11.7-11.7.2
     order: 2
     framework:
@@ -6679,7 +6679,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '12.1'
+    code: "1"
     name: NIS2BF-12-12.1
     order: 1
     framework:
@@ -6695,7 +6695,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.1.1
+    code: "1"
     name: NIS2BF-12-12.1-12.1.1
     order: 1
     framework:
@@ -6714,7 +6714,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.1.2
+    code: "2"
     name: NIS2BF-12-12.1-12.1.2
     order: 2
     framework:
@@ -6730,7 +6730,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.1.2.a
+    code: "a"
     name: NIS2BF-12-12.1-12.1.2-12.1.2.a
     order: 1
     framework:
@@ -6746,7 +6746,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.1.2.b
+    code: "b"
     name: NIS2BF-12-12.1-12.1.2-12.1.2.b
     order: 2
     framework:
@@ -6764,7 +6764,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.1.2.c
+    code: "c"
     name: NIS2BF-12-12.1-12.1.2-12.1.2.c
     order: 3
     framework:
@@ -6782,7 +6782,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.1.3
+    code: "3"
     name: NIS2BF-12-12.1-12.1.3
     order: 3
     framework:
@@ -6799,7 +6799,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '12.2'
+    code: "2"
     name: NIS2BF-12-12.2
     order: 2
     framework:
@@ -6815,7 +6815,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.2.1
+    code: "1"
     name: NIS2BF-12-12.2-12.2.1
     order: 1
     framework:
@@ -6834,7 +6834,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.2.2
+    code: "2"
     name: NIS2BF-12-12.2-12.2.2
     order: 2
     framework:
@@ -6850,7 +6850,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.2.2.a
+    code: "a"
     name: NIS2BF-12-12.2-12.2.2-12.2.2.a
     order: 1
     framework:
@@ -6867,7 +6867,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.2.2.b
+    code: "b"
     name: NIS2BF-12-12.2-12.2.2-12.2.2.b
     order: 2
     framework:
@@ -6884,7 +6884,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.2.2.c
+    code: "c"
     name: NIS2BF-12-12.2-12.2.2-12.2.2.c
     order: 3
     framework:
@@ -6901,7 +6901,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.2.3
+    code: "3"
     name: NIS2BF-12-12.2-12.2.3
     order: 3
     framework:
@@ -6919,7 +6919,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '12.3'
+    code: "3"
     name: NIS2BF-12-12.3
     order: 3
     framework:
@@ -6935,7 +6935,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.3.1
+    code: "1"
     name: NIS2BF-12-12.3-12.3.1
     order: 1
     framework:
@@ -6955,7 +6955,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.3.2
+    code: "2"
     name: NIS2BF-12-12.3-12.3.2
     order: 2
     framework:
@@ -6971,7 +6971,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.3.2.a
+    code: "a"
     name: NIS2BF-12-12.3-12.3.2-12.3.2.a
     order: 1
     framework:
@@ -6988,7 +6988,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.3.2.b
+    code: "b"
     name: NIS2BF-12-12.3-12.3.2-12.3.2.b
     order: 2
     framework:
@@ -7006,7 +7006,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.3.2.c
+    code: "c"
     name: NIS2BF-12-12.3-12.3.2-12.3.2.c
     order: 3
     framework:
@@ -7023,7 +7023,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.3.2.d
+    code: "d"
     name: NIS2BF-12-12.3-12.3.2-12.3.2.d
     order: 4
     framework:
@@ -7040,7 +7040,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.3.3
+    code: "3"
     name: NIS2BF-12-12.3-12.3.3
     order: 3
     framework:
@@ -7058,7 +7058,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '12.4'
+    code: "4"
     name: NIS2BF-12-12.4
     order: 4
     framework:
@@ -7074,7 +7074,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.4.1
+    code: "1"
     name: NIS2BF-12-12.4-12.4.1
     order: 1
     framework:
@@ -7092,7 +7092,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.4.2
+    code: "2"
     name: NIS2BF-12-12.4-12.4.2
     order: 2
     framework:
@@ -7110,7 +7110,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.4.2.a
+    code: "a"
     name: NIS2BF-12-12.4-12.4.2-12.4.2.a
     order: 1
     framework:
@@ -7126,7 +7126,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.4.2.b
+    code: "b"
     name: NIS2BF-12-12.4-12.4.2-12.4.2.b
     order: 2
     framework:
@@ -7143,7 +7143,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.4.3
+    code: "3"
     name: NIS2BF-12-12.4-12.4.3
     order: 3
     framework:
@@ -7160,7 +7160,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '12.5'
+    code: "5"
     name: NIS2BF-12-12.5
     order: 5
     framework:
@@ -7176,7 +7176,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.5.1
+    code: "1"
     name: NIS2BF-12-12.5-12.5.1
     order: 1
     framework:
@@ -7215,7 +7215,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '13.1'
+    code: "1"
     name: NIS2BF-13-13.1
     order: 1
     framework:
@@ -7231,7 +7231,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 13.1.1
+    code: "1"
     name: NIS2BF-13-13.1-13.1.1
     order: 1
     framework:
@@ -7250,7 +7250,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 13.1.2
+    code: "2"
     name: NIS2BF-13-13.1-13.1.2
     order: 2
     framework:
@@ -7266,7 +7266,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 13.1.2.a
+    code: "a"
     name: NIS2BF-13-13.1-13.1.2-13.1.2.a
     order: 1
     framework:
@@ -7284,7 +7284,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 13.1.2.b
+    code: "b"
     name: NIS2BF-13-13.1-13.1.2-13.1.2.b
     order: 2
     framework:
@@ -7300,7 +7300,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 13.1.2.c
+    code: "c"
     name: NIS2BF-13-13.1-13.1.2-13.1.2.c
     order: 3
     framework:
@@ -7318,7 +7318,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 13.1.2.d
+    code: "d"
     name: NIS2BF-13-13.1-13.1.2-13.1.2.d
     order: 4
     framework:
@@ -7337,7 +7337,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 13.1.2.e
+    code: "e"
     name: NIS2BF-13-13.1-13.1.2-13.1.2.e
     order: 5
     framework:
@@ -7354,7 +7354,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 13.1.2.f
+    code: "f"
     name: NIS2BF-13-13.1-13.1.2-13.1.2.f
     order: 6
     framework:
@@ -7373,7 +7373,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 13.1.3
+    code: "3"
     name: NIS2BF-13-13.1-13.1.3
     order: 3
     framework:
@@ -7391,7 +7391,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '13.2'
+    code: "2"
     name: NIS2BF-13-13.2
     order: 2
     framework:
@@ -7407,7 +7407,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 13.2.1
+    code: "1"
     name: NIS2BF-13-13.2-13.2.1
     order: 1
     framework:
@@ -7427,7 +7427,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 13.2.2
+    code: "2"
     name: NIS2BF-13-13.2-13.2.2
     order: 2
     framework:
@@ -7443,7 +7443,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 13.2.2.a
+    code: "a"
     name: NIS2BF-13-13.2-13.2.2-13.2.2.a
     order: 1
     framework:
@@ -7460,7 +7460,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 13.2.2.b
+    code: "b"
     name: NIS2BF-13-13.2-13.2.2-13.2.2.b
     order: 2
     framework:
@@ -7477,7 +7477,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 13.2.2.c
+    code: "c"
     name: NIS2BF-13-13.2-13.2.2-13.2.2.c
     order: 3
     framework:
@@ -7495,7 +7495,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 13.2.3
+    code: "3"
     name: NIS2BF-13-13.2-13.2.3
     order: 3
     framework:
@@ -7514,7 +7514,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '13.3'
+    code: "3"
     name: NIS2BF-13-13.3
     order: 3
     framework:
@@ -7530,7 +7530,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 13.3.1
+    code: "1"
     name: NIS2BF-13-13.3-13.3.1
     order: 1
     framework:
@@ -7548,7 +7548,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 13.3.2
+    code: "2"
     name: NIS2BF-13-13.3-13.3.2
     order: 2
     framework:
@@ -7564,7 +7564,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 13.3.2.a
+    code: "a"
     name: NIS2BF-13-13.3-13.3.2-13.3.2.a
     order: 1
     framework:
@@ -7582,7 +7582,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 13.3.2.b
+    code: "b"
     name: NIS2BF-13-13.3-13.3.2-13.3.2.b
     order: 2
     framework:
@@ -7599,7 +7599,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 13.3.2.c
+    code: "c"
     name: NIS2BF-13-13.3-13.3.2-13.3.2.c
     order: 3
     framework:
@@ -7615,7 +7615,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 13.3.2.d
+    code: "d"
     name: NIS2BF-13-13.3-13.3.2-13.3.2.d
     order: 4
     framework:
@@ -7631,7 +7631,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 13.3.3
+    code: "3"
     name: NIS2BF-13-13.3-13.3.3
     order: 3
     framework:
