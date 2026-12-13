@@ -3,9 +3,9 @@
 # Source copyright: © 2023 Association of International Certified Professional Accountants®
 - model: conformity.framework
   fields:
-    name: "AICPA Trust Services Criteria 2017"
-    version: 2017
-    publish_by: AICPA
+    name: "SOC 2 - Trust Services Criteria"
+    version: "2017"
+    publish_by: "AICPA"
     type: TECH
     language: en
 - model: conformity.requirement
@@ -14,7 +14,8 @@
     name: "SOC2"
     order: 1
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent: null
     title: SOC2-2017 Trust Services Criteria
     description: Trust Services Criteria for Security, Availability, Processing Integrity, Confidentiality and Privacy.
@@ -28,7 +29,8 @@
     name: "SOC2-CC1"
     order: 1
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2"
     title: Control Environment
@@ -43,7 +45,8 @@
     name: "SOC2-CC1-1"
     order: 1
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-CC1"
     title: COSO Principle 1
@@ -58,7 +61,8 @@
     name: "SOC2-CC1-2"
     order: 2
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-CC1"
     title: COSO Principle 2
@@ -74,7 +78,8 @@
     name: "SOC2-CC1-3"
     order: 3
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-CC1"
     title: COSO Principle 3
@@ -90,7 +95,8 @@
     name: "SOC2-CC1-4"
     order: 4
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-CC1"
     title: COSO Principle 4
@@ -106,7 +112,8 @@
     name: "SOC2-CC1-5"
     order: 5
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-CC1"
     title: COSO Principle 5
@@ -122,7 +129,8 @@
     name: "SOC2-CC2"
     order: 2
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2"
     title: Communication and Information
@@ -137,7 +145,8 @@
     name: "SOC2-CC2-1"
     order: 1
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-CC2"
     title: COSO Principle 13
@@ -153,7 +162,8 @@
     name: "SOC2-CC2-2"
     order: 2
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-CC2"
     title: COSO Principle 14
@@ -170,7 +180,8 @@
     name: "SOC2-CC2-3"
     order: 3
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-CC2"
     title: COSO Principle 15
@@ -186,7 +197,8 @@
     name: "SOC2-CC3"
     order: 3
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2"
     title: Risk Assessment
@@ -201,7 +213,8 @@
     name: "SOC2-CC3-1"
     order: 1
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-CC3"
     title: COSO Principle 6
@@ -217,7 +230,8 @@
     name: "SOC2-CC3-2"
     order: 2
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-CC3"
     title: COSO Principle 7
@@ -234,7 +248,8 @@
     name: "SOC2-CC3-3"
     order: 3
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-CC3"
     title: COSO Principle 8
@@ -250,7 +265,8 @@
     name: "SOC2-CC3-4"
     order: 4
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-CC3"
     title: COSO Principle 9
@@ -266,7 +282,8 @@
     name: "SOC2-CC4"
     order: 4
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2"
     title: Monitoring Activities
@@ -281,7 +298,8 @@
     name: "SOC2-CC4-1"
     order: 1
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-CC4"
     title: COSO Principle 16
@@ -298,7 +316,8 @@
     name: "SOC2-CC4-2"
     order: 2
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-CC4"
     title: COSO Principle 17
@@ -315,7 +334,8 @@
     name: "SOC2-CC5"
     order: 5
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2"
     title: Control Activities
@@ -330,7 +350,8 @@
     name: "SOC2-CC5-1"
     order: 1
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-CC5"
     title: COSO Principle 10
@@ -346,7 +367,8 @@
     name: "SOC2-CC5-2"
     order: 2
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-CC5"
     title: COSO Principle 11
@@ -362,7 +384,8 @@
     name: "SOC2-CC5-3"
     order: 3
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-CC5"
     title: COSO Principle 12
@@ -378,7 +401,8 @@
     name: "SOC2-CC6"
     order: 6
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2"
     title: Logical and Physical Access Controls
@@ -393,7 +417,8 @@
     name: "SOC2-CC6-1"
     order: 1
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-CC6"
     title: CC6.1
@@ -410,7 +435,8 @@
     name: "SOC2-CC6-2"
     order: 2
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-CC6"
     title: CC6.2
@@ -429,7 +455,8 @@
     name: "SOC2-CC6-3"
     order: 3
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-CC6"
     title: CC6.3
@@ -447,7 +474,8 @@
     name: "SOC2-CC6-4"
     order: 4
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-CC6"
     title: CC6.4
@@ -465,7 +493,8 @@
     name: "SOC2-CC6-5"
     order: 5
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-CC6"
     title: CC6.5
@@ -482,7 +511,8 @@
     name: "SOC2-CC6-6"
     order: 6
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-CC6"
     title: CC6.6
@@ -498,7 +528,8 @@
     name: "SOC2-CC6-7"
     order: 7
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-CC6"
     title: CC6.7
@@ -515,7 +546,8 @@
     name: "SOC2-CC6-8"
     order: 8
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-CC6"
     title: CC6.8
@@ -532,7 +564,8 @@
     name: "SOC2-CC7"
     order: 7
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2"
     title: System Operations
@@ -547,7 +580,8 @@
     name: "SOC2-CC7-1"
     order: 1
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-CC7"
     title: CC7.1
@@ -564,7 +598,8 @@
     name: "SOC2-CC7-2"
     order: 2
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-CC7"
     title: CC7.2
@@ -582,7 +617,8 @@
     name: "SOC2-CC7-3"
     order: 3
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-CC7"
     title: CC7.3
@@ -599,7 +635,8 @@
     name: "SOC2-CC7-4"
     order: 4
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-CC7"
     title: CC7.4
@@ -616,7 +653,8 @@
     name: "SOC2-CC7-5"
     order: 5
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-CC7"
     title: CC7.5
@@ -632,7 +670,8 @@
     name: "SOC2-CC8"
     order: 8
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2"
     title: Change Management
@@ -647,7 +686,8 @@
     name: "SOC2-CC8-1"
     order: 1
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-CC8"
     title: CC8.1
@@ -664,7 +704,8 @@
     name: "SOC2-CC9"
     order: 9
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2"
     title: Risk Mitigation
@@ -679,7 +720,8 @@
     name: "SOC2-CC9-1"
     order: 1
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-CC9"
     title: CC9.1
@@ -695,7 +737,8 @@
     name: "SOC2-CC9-2"
     order: 2
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-CC9"
     title: CC9.2
@@ -711,7 +754,8 @@
     name: "SOC2-A"
     order: 10
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2"
     title: Additional Criteria for Availability
@@ -726,7 +770,8 @@
     name: "SOC2-A-A1.1"
     order: 1
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-A"
     title: A1.1
@@ -744,7 +789,8 @@
     name: "SOC2-A-A1.2"
     order: 2
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-A"
     title: A1.2
@@ -761,7 +807,8 @@
     name: "SOC2-A-A1.3"
     order: 3
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-A"
     title: A1.3
@@ -777,7 +824,8 @@
     name: "SOC2-C"
     order: 11
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2"
     title: Additional Criteria for Confidentiality
@@ -792,7 +840,8 @@
     name: "SOC2-C-C1.1"
     order: 1
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-C"
     title: C1.1
@@ -808,7 +857,8 @@
     name: "SOC2-C-C1.2"
     order: 2
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-C"
     title: C1.2
@@ -824,7 +874,8 @@
     name: "SOC2-PI1"
     order: 12
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2"
     title: Additional Criteria for Processing Integrity
@@ -839,7 +890,8 @@
     name: "SOC2-PI1-1"
     order: 1
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-PI1"
     title: PI1.1
@@ -857,7 +909,8 @@
     name: "SOC2-PI1-2"
     order: 2
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-PI1"
     title: PI1.2
@@ -874,7 +927,8 @@
     name: "SOC2-PI1-3"
     order: 3
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-PI1"
     title: PI1.3
@@ -890,7 +944,8 @@
     name: "SOC2-PI1-4"
     order: 4
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-PI1"
     title: PI1.4
@@ -907,7 +962,8 @@
     name: "SOC2-PI1-5"
     order: 5
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-PI1"
     title: PI1.5
@@ -924,7 +980,8 @@
     name: "SOC2-P"
     order: 13
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2"
     title: Additional Criteria for Privacy
@@ -939,7 +996,8 @@
     name: "SOC2-P-P1.1"
     order: 1
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-P"
     title: P1.1
@@ -958,7 +1016,8 @@
     name: "SOC2-P-P2.1"
     order: 2
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-P"
     title: P2.1
@@ -981,7 +1040,8 @@
     name: "SOC2-P-P3.1"
     order: 3
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-P"
     title: P3.1
@@ -997,7 +1057,8 @@
     name: "SOC2-P-P3.2"
     order: 4
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-P"
     title: P3.2
@@ -1016,7 +1077,8 @@
     name: "SOC2-P-P4.1"
     order: 5
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-P"
     title: P4.1
@@ -1032,7 +1094,8 @@
     name: "SOC2-P-P4.2"
     order: 6
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-P"
     title: P4.2
@@ -1048,7 +1111,8 @@
     name: "SOC2-P-P4.3"
     order: 7
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-P"
     title: P4.3
@@ -1064,7 +1128,8 @@
     name: "SOC2-P-P5.1"
     order: 8
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-P"
     title: P5.1
@@ -1084,7 +1149,8 @@
     name: "SOC2-P-P5.2"
     order: 9
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-P"
     title: P5.2
@@ -1104,7 +1170,8 @@
     name: "SOC2-P-P6.1"
     order: 10
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-P"
     title: P6.1
@@ -1121,7 +1188,8 @@
     name: "SOC2-P-P6.2"
     order: 11
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-P"
     title: P6.2
@@ -1138,7 +1206,8 @@
     name: "SOC2-P-P6.3"
     order: 12
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-P"
     title: P6.3
@@ -1155,7 +1224,8 @@
     name: "SOC2-P-P6.4"
     order: 13
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-P"
     title: P6.4
@@ -1173,7 +1243,8 @@
     name: "SOC2-P-P6.5"
     order: 14
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-P"
     title: P6.5
@@ -1192,7 +1263,8 @@
     name: "SOC2-P-P6.6"
     order: 15
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-P"
     title: P6.6
@@ -1209,7 +1281,8 @@
     name: "SOC2-P-P6.7"
     order: 16
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-P"
     title: P6.7
@@ -1227,7 +1300,8 @@
     name: "SOC2-P-P7.1"
     order: 17
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-P"
     title: P7.1
@@ -1244,7 +1318,8 @@
     name: "SOC2-P-P8.1"
     order: 18
     framework:
-    - "AICPA Trust Services Criteria 2017"
+    - "SOC 2 - Trust Services Criteria"
+    - "2017"
     parent:
     - "SOC2-P"
     title: P8.1
