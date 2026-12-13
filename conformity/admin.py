@@ -3,6 +3,7 @@ Customize Django Admin Site to manage my Models instances
 """
 
 from django.contrib import admin
+from taggit.models import Tag
 from django import forms
 from django.db import transaction
 from import_export import resources
@@ -47,6 +48,7 @@ class FrameworkResources(resources.ModelResource):
 
 class FrameworkAdmin(ImportExportModelAdmin):
     ressource_class = Framework
+    list_filter = ('tags',)
 
 
 class RequirementResources(resources.ModelResource):
