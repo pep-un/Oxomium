@@ -11,6 +11,7 @@ from django.conf import settings
 from django.contrib.auth import get_user_model
 from django.core.exceptions import ValidationError
 from django.core.validators import MaxValueValidator, MinValueValidator
+from taggit.managers import TaggableManager
 from django.db import models, transaction
 from django.db.models import Count, Q
 from django.urls import reverse
@@ -56,6 +57,7 @@ class Framework(models.Model):
             return language_choices()
 
     objects = FrameworkManager()
+    tags = TaggableManager(blank=True)
     name = models.CharField(max_length=256, unique=True)
     version = models.IntegerField(default=0)
     publish_by = models.CharField(max_length=256)
