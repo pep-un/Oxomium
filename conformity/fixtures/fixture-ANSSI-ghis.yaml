@@ -5,6 +5,7 @@
     publish_by: ANSSI
     type: RECO
     language: en
+    source_url: "https://messervices.cyber.gouv.fr/guides/guide-dhygiene-informatique"
 - model: conformity.requirement
   fields:
     code: GHIS
