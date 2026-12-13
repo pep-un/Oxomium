@@ -3,8 +3,8 @@
 # Source copyright: EUROPEAN COMMISSION + ENISA
 - model: conformity.framework
   fields:
-    name: "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
-    version: 2024
+    name: "NIS2 - Implementing Regulation (Annex and Guidance)"
+    version: "2024"
     publish_by: "European Commission / ENISA"
     type: LAW
     language: en
@@ -15,7 +15,8 @@
     name: "NIS2IR"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent: null
     title: NIS2 - Annex to the Commission Implementing Regulation 2024/2690 with Technical
       Implementation Guidance by ENISA
@@ -53,7 +54,8 @@
     name: "NIS2IR-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR"
     title: POLICY ON THE SECURITY OF NETWORK AND INFORMATION SYSTEMS (ARTICLE 21(2),
@@ -69,7 +71,8 @@
     name: "NIS2IR-1-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-1"
     title: Policy on the security of network and information systems
@@ -84,7 +87,8 @@
     name: "NIS2IR-1-1-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-1-1"
     title: Required content of the security policy
@@ -100,7 +104,8 @@
     name: "NIS2IR-1-1-1-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-1-1-1"
     title: Approach to managing network and information system security
@@ -116,7 +121,8 @@
     name: "NIS2IR-1-1-1-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-1-1-1"
     title: Alignment with business strategy and objectives
@@ -132,7 +138,8 @@
     name: "NIS2IR-1-1-1-c"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-1-1-1"
     title: Network and information security objectives
@@ -147,7 +154,8 @@
     name: "NIS2IR-1-1-1-d"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-1-1-1"
     title: Commitment to continual improvement
@@ -163,7 +171,8 @@
     name: "NIS2IR-1-1-1-e"
     order: 5
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-1-1-1"
     title: Commitment to provide necessary resources
@@ -180,7 +189,8 @@
     name: "NIS2IR-1-1-1-f"
     order: 6
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-1-1-1"
     title: Communication to employees and interested parties
@@ -196,7 +206,8 @@
     name: "NIS2IR-1-1-1-g"
     order: 7
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-1-1-1"
     title: Roles and responsibilities
@@ -211,7 +222,8 @@
     name: "NIS2IR-1-1-1-h"
     order: 8
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-1-1-1"
     title: Documentation and retention periods
@@ -227,7 +239,8 @@
     name: "NIS2IR-1-1-1-i"
     order: 9
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-1-1-1"
     title: List of topic-specific policies
@@ -242,7 +255,8 @@
     name: "NIS2IR-1-1-1-j"
     order: 10
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-1-1-1"
     title: Indicators to monitor implementation and maturity
@@ -259,7 +273,8 @@
     name: "NIS2IR-1-1-1-k"
     order: 11
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-1-1-1"
     title: Date of formal approval by management bodies
@@ -275,7 +290,8 @@
     name: "NIS2IR-1-1-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-1-1"
     title: Annual review of the security policy
@@ -293,7 +309,8 @@
     name: "NIS2IR-1-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-1"
     title: Roles, responsibilities and authorities
@@ -308,7 +325,8 @@
     name: "NIS2IR-1-2-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-1-2"
     title: Assignment of security responsibilities and authorities
@@ -327,7 +345,8 @@
     name: "NIS2IR-1-2-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-1-2"
     title: Application of security policies by personnel and third parties
@@ -345,7 +364,8 @@
     name: "NIS2IR-1-2-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-1-2"
     title: Direct reporting to management bodies
@@ -361,7 +381,8 @@
     name: "NIS2IR-1-2-4"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-1-2"
     title: Dedicated or combined security roles
@@ -378,7 +399,8 @@
     name: "NIS2IR-1-2-5"
     order: 5
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-1-2"
     title: Segregation of conflicting duties
@@ -394,7 +416,8 @@
     name: "NIS2IR-1-2-6"
     order: 6
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-1-2"
     title: Review of roles and responsibilities
@@ -411,7 +434,8 @@
     name: "NIS2IR-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR"
     title: RISK MANAGEMENT POLICY (ARTICLE 21(2), POINT (A) OF DIRECTIVE (EU) 2022/2555)
@@ -426,7 +450,8 @@
     name: "NIS2IR-2-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-2"
     title: Risk management framework
@@ -441,7 +466,8 @@
     name: "NIS2IR-2-1-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-2-1"
     title: Risk assessment, risk treatment plan and acceptance of residual risks
@@ -464,7 +490,8 @@
     name: "NIS2IR-2-1-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-2-1"
     title: Cybersecurity risk management process
@@ -484,7 +511,8 @@
     name: "NIS2IR-2-1-2-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-2-1-2"
     title: Risk management methodology
@@ -499,7 +527,8 @@
     name: "NIS2IR-2-1-2-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-2-1-2"
     title: Risk tolerance level in line with risk appetite
@@ -515,7 +544,8 @@
     name: "NIS2IR-2-1-2-c"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-2-1-2"
     title: Risk criteria
@@ -530,7 +560,8 @@
     name: "NIS2IR-2-1-2-d"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-2-1-2"
     title: Risk identification using an all-hazards approach
@@ -549,7 +580,8 @@
     name: "NIS2IR-2-1-2-e"
     order: 5
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-2-1-2"
     title: Risk analysis
@@ -566,7 +598,8 @@
     name: "NIS2IR-2-1-2-f"
     order: 6
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-2-1-2"
     title: Risk evaluation against risk criteria
@@ -581,7 +614,8 @@
     name: "NIS2IR-2-1-2-g"
     order: 7
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-2-1-2"
     title: Identification and prioritisation of risk treatment options
@@ -596,7 +630,8 @@
     name: "NIS2IR-2-1-2-h"
     order: 8
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-2-1-2"
     title: Monitoring of risk treatment implementation
@@ -611,7 +646,8 @@
     name: "NIS2IR-2-1-2-i"
     order: 9
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-2-1-2"
     title: Responsibilities and timelines for risk treatment
@@ -627,7 +663,8 @@
     name: "NIS2IR-2-1-2-j"
     order: 10
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-2-1-2"
     title: Risk treatment plan and justification of residual risks
@@ -644,7 +681,8 @@
     name: "NIS2IR-2-1-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-2-1"
     title: Factors for prioritising risk treatment
@@ -664,7 +702,8 @@
     name: "NIS2IR-2-1-4"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-2-1"
     title: Review of risk assessment and risk treatment plan
@@ -682,7 +721,8 @@
     name: "NIS2IR-2-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-2"
     title: Compliance monitoring
@@ -697,7 +737,8 @@
     name: "NIS2IR-2-2-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-2-2"
     title: Regular compliance reviews and reporting to management bodies
@@ -716,7 +757,8 @@
     name: "NIS2IR-2-2-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-2-2"
     title: Compliance reporting system
@@ -735,7 +777,8 @@
     name: "NIS2IR-2-2-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-2-2"
     title: Frequency of compliance monitoring
@@ -752,7 +795,8 @@
     name: "NIS2IR-2-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-2"
     title: Independent review of information and network security
@@ -767,7 +811,8 @@
     name: "NIS2IR-2-3-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-2-3"
     title: Independent review of security management
@@ -784,7 +829,8 @@
     name: "NIS2IR-2-3-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-2-3"
     title: Competence and impartiality of independent reviewers
@@ -806,7 +852,8 @@
     name: "NIS2IR-2-3-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-2-3"
     title: Reporting and follow-up of independent review results
@@ -825,7 +872,8 @@
     name: "NIS2IR-2-3-4"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-2-3"
     title: Frequency of independent reviews
@@ -841,7 +889,8 @@
     name: "NIS2IR-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR"
     title: INCIDENT HANDLING (ARTICLE 21(2), POINT (B), OF DIRECTIVE (EU) 2022/2555)
@@ -856,7 +905,8 @@
     name: "NIS2IR-3-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3"
     title: Incident handling policy
@@ -871,7 +921,8 @@
     name: "NIS2IR-3-1-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-1"
     title: Establishment of the incident handling policy
@@ -890,7 +941,8 @@
     name: "NIS2IR-3-1-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-1"
     title: Required content of the incident handling policy
@@ -907,7 +959,8 @@
     name: "NIS2IR-3-1-2-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-1-2"
     title: Incident categorisation system
@@ -923,7 +976,8 @@
     name: "NIS2IR-3-1-2-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-1-2"
     title: Communication plans for escalation and reporting
@@ -938,7 +992,8 @@
     name: "NIS2IR-3-1-2-c"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-1-2"
     title: Assignment of incident detection and response roles
@@ -954,7 +1009,8 @@
     name: "NIS2IR-3-1-2-d"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-1-2"
     title: Incident response documentation and templates
@@ -970,7 +1026,8 @@
     name: "NIS2IR-3-1-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-1"
     title: Testing and review of the incident handling policy
@@ -987,7 +1044,8 @@
     name: "NIS2IR-3-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3"
     title: Monitoring and logging
@@ -1002,7 +1060,8 @@
     name: "NIS2IR-3-2-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-2"
     title: Monitoring and logging procedures and tools
@@ -1020,7 +1079,8 @@
     name: "NIS2IR-3-2-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-2"
     title: Automated monitoring and minimisation of false positives and negatives
@@ -1038,7 +1098,8 @@
     name: "NIS2IR-3-2-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-2"
     title: Log maintenance and scope of logging
@@ -1057,7 +1118,8 @@
     name: "NIS2IR-3-2-3-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-2-3"
     title: Logging of inbound and outbound network traffic
@@ -1072,7 +1134,8 @@
     name: "NIS2IR-3-2-3-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-2-3"
     title: Logging of user account changes and extension of permissions
@@ -1088,7 +1151,8 @@
     name: "NIS2IR-3-2-3-c"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-2-3"
     title: Logging of access to systems and applications
@@ -1103,7 +1167,8 @@
     name: "NIS2IR-3-2-3-d"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-2-3"
     title: Logging of authentication-related events
@@ -1118,7 +1183,8 @@
     name: "NIS2IR-3-2-3-e"
     order: 5
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-2-3"
     title: Logging of privileged access and administrative account activity
@@ -1134,7 +1200,8 @@
     name: "NIS2IR-3-2-3-f"
     order: 6
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-2-3"
     title: Logging of access to critical configuration and backup files
@@ -1149,7 +1216,8 @@
     name: "NIS2IR-3-2-3-g"
     order: 7
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-2-3"
     title: Event logs and security tool logs
@@ -1165,7 +1233,8 @@
     name: "NIS2IR-3-2-3-h"
     order: 8
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-2-3"
     title: Logging of system resource use and performance
@@ -1180,7 +1249,8 @@
     name: "NIS2IR-3-2-3-i"
     order: 9
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-2-3"
     title: Logging of physical access to facilities
@@ -1195,7 +1265,8 @@
     name: "NIS2IR-3-2-3-j"
     order: 10
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-2-3"
     title: Logging of access to and use of network equipment and devices
@@ -1210,7 +1281,8 @@
     name: "NIS2IR-3-2-3-k"
     order: 11
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-2-3"
     title: Logging of activation, stopping and pausing of logs
@@ -1225,7 +1297,8 @@
     name: "NIS2IR-3-2-3-l"
     order: 12
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-2-3"
     title: Logging of environmental events
@@ -1240,7 +1313,8 @@
     name: "NIS2IR-3-2-4"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-2"
     title: Log review and alarm thresholds
@@ -1260,7 +1334,8 @@
     name: "NIS2IR-3-2-5"
     order: 5
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-2"
     title: Log retention, backup and protection
@@ -1276,7 +1351,8 @@
     name: "NIS2IR-3-2-6"
     order: 6
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-2"
     title: Time synchronisation and redundancy of logging systems
@@ -1296,7 +1372,8 @@
     name: "NIS2IR-3-2-7"
     order: 7
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-2"
     title: Review of logging procedures and logged assets
@@ -1313,7 +1390,8 @@
     name: "NIS2IR-3-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3"
     title: Event reporting
@@ -1328,7 +1406,8 @@
     name: "NIS2IR-3-3-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-3"
     title: Mechanism for reporting suspicious events
@@ -1344,7 +1423,8 @@
     name: "NIS2IR-3-3-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-3"
     title: Communication of and training on the reporting mechanism
@@ -1361,7 +1441,8 @@
     name: "NIS2IR-3-4"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3"
     title: Event assessment and classification
@@ -1376,7 +1457,8 @@
     name: "NIS2IR-3-4-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-4"
     title: Assessment of suspicious events
@@ -1392,7 +1474,8 @@
     name: "NIS2IR-3-4-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-4"
     title: Event assessment activities
@@ -1408,7 +1491,8 @@
     name: "NIS2IR-3-4-2-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-4-2"
     title: Assessment based on predefined criteria and triage
@@ -1425,7 +1509,8 @@
     name: "NIS2IR-3-4-2-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-4-2"
     title: Quarterly assessment of recurring incidents
@@ -1441,7 +1526,8 @@
     name: "NIS2IR-3-4-2-c"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-4-2"
     title: Log review for event assessment
@@ -1457,7 +1543,8 @@
     name: "NIS2IR-3-4-2-d"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-4-2"
     title: Log correlation and analysis
@@ -1472,7 +1559,8 @@
     name: "NIS2IR-3-4-2-e"
     order: 5
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-4-2"
     title: Reassessment and reclassification of events
@@ -1488,7 +1576,8 @@
     name: "NIS2IR-3-5"
     order: 5
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3"
     title: Incident response
@@ -1503,7 +1592,8 @@
     name: "NIS2IR-3-5-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-5"
     title: Timely incident response according to documented procedures
@@ -1519,7 +1609,8 @@
     name: "NIS2IR-3-5-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-5"
     title: Stages of incident response procedures
@@ -1534,7 +1625,8 @@
     name: "NIS2IR-3-5-2-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-5-2"
     title: Incident containment
@@ -1550,7 +1642,8 @@
     name: "NIS2IR-3-5-2-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-5-2"
     title: Incident eradication
@@ -1565,7 +1658,8 @@
     name: "NIS2IR-3-5-2-c"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-5-2"
     title: Recovery from incidents
@@ -1580,7 +1674,8 @@
     name: "NIS2IR-3-5-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-5"
     title: Incident communication plans
@@ -1595,7 +1690,8 @@
     name: "NIS2IR-3-5-3-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-5-3"
     title: Communication with CSIRTs and competent authorities
@@ -1611,7 +1707,8 @@
     name: "NIS2IR-3-5-3-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-5-3"
     title: Communication with staff and external stakeholders
@@ -1627,7 +1724,8 @@
     name: "NIS2IR-3-5-4"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-5"
     title: Logging of incident response activities and evidence
@@ -1643,7 +1741,8 @@
     name: "NIS2IR-3-5-5"
     order: 5
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-5"
     title: Testing of incident response procedures
@@ -1659,7 +1758,8 @@
     name: "NIS2IR-3-6"
     order: 6
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3"
     title: Post-incident reviews
@@ -1674,7 +1774,8 @@
     name: "NIS2IR-3-6-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-6"
     title: Post-incident reviews and root cause analysis
@@ -1692,7 +1793,8 @@
     name: "NIS2IR-3-6-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-6"
     title: Use of post-incident reviews for improvement
@@ -1709,7 +1811,8 @@
     name: "NIS2IR-3-6-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-3-6"
     title: Review of whether incidents led to post-incident reviews
@@ -1725,7 +1828,8 @@
     name: "NIS2IR-4"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR"
     title: BUSINESS CONTINUITY AND CRISIS MANAGEMENT (ARTICLE 21(2), POINT (C), OF
@@ -1741,7 +1845,8 @@
     name: "NIS2IR-4-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4"
     title: Business continuity and disaster recovery plan
@@ -1756,7 +1861,8 @@
     name: "NIS2IR-4-1-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4-1"
     title: Establishment of a business continuity and disaster recovery plan
@@ -1773,7 +1879,8 @@
     name: "NIS2IR-4-1-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4-1"
     title: Restoration of operations and content of the plan
@@ -1791,7 +1898,8 @@
     name: "NIS2IR-4-1-2-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4-1-2"
     title: Purpose, scope and audience of the plan
@@ -1806,7 +1914,8 @@
     name: "NIS2IR-4-1-2-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4-1-2"
     title: Continuity roles and responsibilities
@@ -1821,7 +1930,8 @@
     name: "NIS2IR-4-1-2-c"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4-1-2"
     title: Key contacts and communication channels
@@ -1836,7 +1946,8 @@
     name: "NIS2IR-4-1-2-d"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4-1-2"
     title: Conditions for plan activation and deactivation
@@ -1851,7 +1962,8 @@
     name: "NIS2IR-4-1-2-e"
     order: 5
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4-1-2"
     title: Order of recovery for operations
@@ -1866,7 +1978,8 @@
     name: "NIS2IR-4-1-2-f"
     order: 6
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4-1-2"
     title: Recovery plans and objectives for specific operations
@@ -1881,7 +1994,8 @@
     name: "NIS2IR-4-1-2-g"
     order: 7
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4-1-2"
     title: Required resources, including backups and redundancies
@@ -1896,7 +2010,8 @@
     name: "NIS2IR-4-1-2-h"
     order: 8
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4-1-2"
     title: Restoring and resuming activities from temporary measures
@@ -1911,7 +2026,8 @@
     name: "NIS2IR-4-1-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4-1"
     title: Business impact analysis and continuity requirements
@@ -1929,7 +2045,8 @@
     name: "NIS2IR-4-1-4"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4-1"
     title: Testing and review of continuity and recovery plans
@@ -1947,7 +2064,8 @@
     name: "NIS2IR-4-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4"
     title: Backup and redundancy management
@@ -1962,7 +2080,8 @@
     name: "NIS2IR-4-2-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4-2"
     title: Backup copies and resources for redundancy
@@ -1979,7 +2098,8 @@
     name: "NIS2IR-4-2-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4-2"
     title: Backup plans
@@ -1996,7 +2116,8 @@
     name: "NIS2IR-4-2-2-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4-2-2"
     title: 'Backup plans: recovery times'
@@ -2011,7 +2132,8 @@
     name: "NIS2IR-4-2-2-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4-2-2"
     title: 'Backup plans: completeness and accuracy of backup copies'
@@ -2027,7 +2149,8 @@
     name: "NIS2IR-4-2-2-c"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4-2-2"
     title: 'Backup plans: safe and separate storage of backup copies'
@@ -2044,7 +2167,8 @@
     name: "NIS2IR-4-2-2-d"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4-2-2"
     title: 'Backup plans: access controls for backup copies'
@@ -2060,7 +2184,8 @@
     name: "NIS2IR-4-2-2-e"
     order: 5
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4-2-2"
     title: 'Backup plans: restoring data from backup copies'
@@ -2075,7 +2200,8 @@
     name: "NIS2IR-4-2-2-f"
     order: 6
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4-2-2"
     title: 'Backup plans: retention periods'
@@ -2090,7 +2216,8 @@
     name: "NIS2IR-4-2-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4-2"
     title: Integrity checks of backup copies
@@ -2106,7 +2233,8 @@
     name: "NIS2IR-4-2-4"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4-2"
     title: Redundancy of resources
@@ -2123,7 +2251,8 @@
     name: "NIS2IR-4-2-4-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4-2-4"
     title: Redundancy of network and information systems
@@ -2138,7 +2267,8 @@
     name: "NIS2IR-4-2-4-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4-2-4"
     title: Redundancy of assets, including facilities, equipment and supplies
@@ -2153,7 +2283,8 @@
     name: "NIS2IR-4-2-4-c"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4-2-4"
     title: Redundancy of personnel
@@ -2168,7 +2299,8 @@
     name: "NIS2IR-4-2-4-d"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4-2-4"
     title: Redundancy of communication channels
@@ -2183,7 +2315,8 @@
     name: "NIS2IR-4-2-5"
     order: 5
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4-2"
     title: Resource monitoring informed by backup and redundancy requirements
@@ -2200,7 +2333,8 @@
     name: "NIS2IR-4-2-6"
     order: 6
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4-2"
     title: Testing of backup recovery and redundancies
@@ -2219,7 +2353,8 @@
     name: "NIS2IR-4-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4"
     title: Crisis management
@@ -2234,7 +2369,8 @@
     name: "NIS2IR-4-3-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4-3"
     title: Establishment of a crisis management process
@@ -2249,7 +2385,8 @@
     name: "NIS2IR-4-3-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4-3"
     title: Required elements of the crisis management process
@@ -2265,7 +2402,8 @@
     name: "NIS2IR-4-3-2-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4-3-2"
     title: Crisis roles and responsibilities
@@ -2282,7 +2420,8 @@
     name: "NIS2IR-4-3-2-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4-3-2"
     title: Communication with competent authorities in crisis situations
@@ -2298,7 +2437,8 @@
     name: "NIS2IR-4-3-2-c"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4-3-2"
     title: Maintaining security in crisis situations
@@ -2314,7 +2454,8 @@
     name: "NIS2IR-4-3-2-1"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4-3-2"
     title: Information flow with competent authorities
@@ -2332,7 +2473,8 @@
     name: "NIS2IR-4-3-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4-3"
     title: Use of information from CSIRTs and competent authorities
@@ -2350,7 +2492,8 @@
     name: "NIS2IR-4-3-4"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-4-3"
     title: Testing and review of the crisis management plan
@@ -2367,7 +2510,8 @@
     name: "NIS2IR-5"
     order: 5
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR"
     title: SUPPLY CHAIN SECURITY (ARTICLE 21(2), POINT (D), OF DIRECTIVE (EU) 2022/2555)
@@ -2382,7 +2526,8 @@
     name: "NIS2IR-5-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-5"
     title: Supply chain security policy
@@ -2397,7 +2542,8 @@
     name: "NIS2IR-5-1-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-5-1"
     title: Establishment of the supply chain security policy
@@ -2418,7 +2564,8 @@
     name: "NIS2IR-5-1-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-5-1"
     title: Criteria for selecting and contracting suppliers
@@ -2435,7 +2582,8 @@
     name: "NIS2IR-5-1-2-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-5-1-2"
     title: 'Supplier criteria: cybersecurity practices and secure development'
@@ -2451,7 +2599,8 @@
     name: "NIS2IR-5-1-2-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-5-1-2"
     title: 'Supplier criteria: ability to meet cybersecurity specifications'
@@ -2467,7 +2616,8 @@
     name: "NIS2IR-5-1-2-c"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-5-1-2"
     title: 'Supplier criteria: quality and resilience of ICT products and services'
@@ -2484,7 +2634,8 @@
     name: "NIS2IR-5-1-2-d"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-5-1-2"
     title: 'Supplier criteria: diversification of supply and limitation of vendor
@@ -2501,7 +2652,8 @@
     name: "NIS2IR-5-1-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-5-1"
     title: Consideration of coordinated risk assessments of critical supply chains
@@ -2519,7 +2671,8 @@
     name: "NIS2IR-5-1-4"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-5-1"
     title: Contractual security requirements for suppliers
@@ -2538,7 +2691,8 @@
     name: "NIS2IR-5-1-4-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-5-1-4"
     title: 'Supplier contracts: cybersecurity requirements'
@@ -2555,7 +2709,8 @@
     name: "NIS2IR-5-1-4-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-5-1-4"
     title: 'Supplier contracts: awareness, skills, training and certifications'
@@ -2572,7 +2727,8 @@
     name: "NIS2IR-5-1-4-c"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-5-1-4"
     title: 'Supplier contracts: background verification of supplier employees'
@@ -2588,7 +2744,8 @@
     name: "NIS2IR-5-1-4-d"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-5-1-4"
     title: 'Supplier contracts: incident notification obligation'
@@ -2605,7 +2762,8 @@
     name: "NIS2IR-5-1-4-e"
     order: 5
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-5-1-4"
     title: 'Supplier contracts: right to audit or to receive audit reports'
@@ -2620,7 +2778,8 @@
     name: "NIS2IR-5-1-4-f"
     order: 6
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-5-1-4"
     title: 'Supplier contracts: vulnerability handling obligation'
@@ -2637,7 +2796,8 @@
     name: "NIS2IR-5-1-4-g"
     order: 7
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-5-1-4"
     title: 'Supplier contracts: subcontracting requirements'
@@ -2654,7 +2814,8 @@
     name: "NIS2IR-5-1-4-h"
     order: 8
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-5-1-4"
     title: 'Supplier contracts: obligations at contract termination'
@@ -2671,7 +2832,8 @@
     name: "NIS2IR-5-1-5"
     order: 5
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-5-1"
     title: Application of supplier criteria in selection and procurement
@@ -2689,7 +2851,8 @@
     name: "NIS2IR-5-1-6"
     order: 6
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-5-1"
     title: Review of the policy and monitoring of supplier security practices
@@ -2709,7 +2872,8 @@
     name: "NIS2IR-5-1-7"
     order: 7
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-5-1"
     title: Supplier monitoring activities
@@ -2724,7 +2888,8 @@
     name: "NIS2IR-5-1-7-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-5-1-7"
     title: Monitoring of service level agreement reports
@@ -2740,7 +2905,8 @@
     name: "NIS2IR-5-1-7-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-5-1-7"
     title: Review of supplier-related incidents
@@ -2756,7 +2922,8 @@
     name: "NIS2IR-5-1-7-c"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-5-1-7"
     title: Unscheduled supplier reviews
@@ -2772,7 +2939,8 @@
     name: "NIS2IR-5-1-7-d"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-5-1-7"
     title: Risk analysis of changes to supplier ICT products and services
@@ -2789,7 +2957,8 @@
     name: "NIS2IR-5-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-5"
     title: Directory of suppliers and service providers
@@ -2804,7 +2973,8 @@
     name: "NIS2IR-5-2-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-5-2"
     title: Registry of direct suppliers and service providers
@@ -2820,7 +2990,8 @@
     name: "NIS2IR-5-2-1-5.2.a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-5-2-1"
     title: 'Supplier registry: contact points'
@@ -2835,7 +3006,8 @@
     name: "NIS2IR-5-2-1-5.2.b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-5-2-1"
     title: 'Supplier registry: ICT products, services and processes provided'
@@ -2851,7 +3023,8 @@
     name: "NIS2IR-6"
     order: 6
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR"
     title: SECURITY IN NETWORK AND INFORMATION SYSTEMS ACQUISITION, DEVELOPMENT AND
@@ -2867,7 +3040,8 @@
     name: "NIS2IR-6-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6"
     title: Security in acquisition of ICT services or ICT products
@@ -2882,7 +3056,8 @@
     name: "NIS2IR-6-1-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-1"
     title: Risk management in acquisition of ICT services and products
@@ -2902,7 +3077,8 @@
     name: "NIS2IR-6-1-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-1"
     title: Content of ICT acquisition processes
@@ -2918,7 +3094,8 @@
     name: "NIS2IR-6-1-2-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-1-2"
     title: 'Acquisition: security requirements'
@@ -2934,7 +3111,8 @@
     name: "NIS2IR-6-1-2-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-1-2"
     title: 'Acquisition: security updates throughout the lifetime'
@@ -2951,7 +3129,8 @@
     name: "NIS2IR-6-1-2-c"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-1-2"
     title: 'Acquisition: description of hardware and software components'
@@ -2967,7 +3146,8 @@
     name: "NIS2IR-6-1-2-d"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-1-2"
     title: 'Acquisition: cybersecurity functions and secure configuration'
@@ -2984,7 +3164,8 @@
     name: "NIS2IR-6-1-2-e"
     order: 5
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-1-2"
     title: 'Acquisition: assurance of compliance with security requirements'
@@ -3000,7 +3181,8 @@
     name: "NIS2IR-6-1-2-f"
     order: 6
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-1-2"
     title: 'Acquisition: validation of compliance with security requirements'
@@ -3017,7 +3199,8 @@
     name: "NIS2IR-6-1-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-1"
     title: Review of ICT acquisition processes
@@ -3033,7 +3216,8 @@
     name: "NIS2IR-6-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6"
     title: Secure development life cycle
@@ -3048,7 +3232,8 @@
     name: "NIS2IR-6-2-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-2"
     title: Rules for secure development
@@ -3068,7 +3253,8 @@
     name: "NIS2IR-6-2-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-2"
     title: Secure development activities
@@ -3083,7 +3269,8 @@
     name: "NIS2IR-6-2-2-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-2-2"
     title: Security requirements analysis in specification and design
@@ -3100,7 +3287,8 @@
     name: "NIS2IR-6-2-2-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-2-2"
     title: Secure engineering and secure coding principles
@@ -3117,7 +3305,8 @@
     name: "NIS2IR-6-2-2-c"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-2-2"
     title: Security requirements for development environments
@@ -3132,7 +3321,8 @@
     name: "NIS2IR-6-2-2-d"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-2-2"
     title: Security testing in the development life cycle
@@ -3148,7 +3338,8 @@
     name: "NIS2IR-6-2-2-e"
     order: 5
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-2-2"
     title: Selection, protection and management of security test data
@@ -3163,7 +3354,8 @@
     name: "NIS2IR-6-2-2-f"
     order: 6
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-2-2"
     title: Sanitisation and anonymisation of test data
@@ -3179,7 +3371,8 @@
     name: "NIS2IR-6-2-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-2"
     title: Security requirements for outsourced development
@@ -3196,7 +3389,8 @@
     name: "NIS2IR-6-2-4"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-2"
     title: Review of secure development rules
@@ -3212,7 +3406,8 @@
     name: "NIS2IR-6-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6"
     title: Configuration management
@@ -3227,7 +3422,8 @@
     name: "NIS2IR-6-3-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-3"
     title: Configuration management measures
@@ -3244,7 +3440,8 @@
     name: "NIS2IR-6-3-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-3"
     title: Secure configuration activities
@@ -3259,7 +3456,8 @@
     name: "NIS2IR-6-3-2-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-3-2"
     title: Secure configurations for hardware, software, services and networks
@@ -3275,7 +3473,8 @@
     name: "NIS2IR-6-3-2-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-3-2"
     title: Enforcement of secure configurations
@@ -3292,7 +3491,8 @@
     name: "NIS2IR-6-3-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-3"
     title: Review of configurations
@@ -3309,7 +3509,8 @@
     name: "NIS2IR-6-4"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6"
     title: Change management, repairs and maintenance
@@ -3324,7 +3525,8 @@
     name: "NIS2IR-6-4-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-4"
     title: Application of change management procedures
@@ -3342,7 +3544,8 @@
     name: "NIS2IR-6-4-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-4"
     title: Scope, documentation and testing of changes
@@ -3361,7 +3564,8 @@
     name: "NIS2IR-6-4-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-4"
     title: Documentation of emergency changes
@@ -3379,7 +3583,8 @@
     name: "NIS2IR-6-4-4"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-4"
     title: Review of change management procedures
@@ -3396,7 +3601,8 @@
     name: "NIS2IR-6-5"
     order: 5
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6"
     title: Security testing
@@ -3411,7 +3617,8 @@
     name: "NIS2IR-6-5-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-5"
     title: Security testing policy and procedures
@@ -3427,7 +3634,8 @@
     name: "NIS2IR-6-5-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-5"
     title: Security testing activities
@@ -3442,7 +3650,8 @@
     name: "NIS2IR-6-5-2-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-5-2"
     title: Risk-based need, scope, frequency and type of security tests
@@ -3458,7 +3667,8 @@
     name: "NIS2IR-6-5-2-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-5-2"
     title: Security testing according to a documented methodology
@@ -3475,7 +3685,8 @@
     name: "NIS2IR-6-5-2-c"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-5-2"
     title: Documentation of security test results
@@ -3491,7 +3702,8 @@
     name: "NIS2IR-6-5-2-d"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-5-2"
     title: Mitigation of critical findings
@@ -3506,7 +3718,8 @@
     name: "NIS2IR-6-5-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-5"
     title: Review of security testing policies
@@ -3522,7 +3735,8 @@
     name: "NIS2IR-6-6"
     order: 6
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6"
     title: Security patch management
@@ -3537,7 +3751,8 @@
     name: "NIS2IR-6-6-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-6"
     title: Security patch management procedures
@@ -3555,7 +3770,8 @@
     name: "NIS2IR-6-6-1-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-6-1"
     title: Timely application of security patches
@@ -3571,7 +3787,8 @@
     name: "NIS2IR-6-6-1-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-6-1"
     title: Testing of security patches before production
@@ -3586,7 +3803,8 @@
     name: "NIS2IR-6-6-1-c"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-6-1"
     title: Trusted sources and integrity checks of security patches
@@ -3601,7 +3819,8 @@
     name: "NIS2IR-6-6-1-d"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-6-1"
     title: Additional measures where patches are not available or not applied
@@ -3617,7 +3836,8 @@
     name: "NIS2IR-6-6-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-6"
     title: Documented decisions not to apply security patches
@@ -3635,7 +3855,8 @@
     name: "NIS2IR-6-7"
     order: 7
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6"
     title: Network security
@@ -3650,7 +3871,8 @@
     name: "NIS2IR-6-7-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-7"
     title: Protection of network and information systems from cyber threats
@@ -3666,7 +3888,8 @@
     name: "NIS2IR-6-7-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-7"
     title: Network security measures
@@ -3681,7 +3904,8 @@
     name: "NIS2IR-6-7-2-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-7-2"
     title: Documentation of network architecture
@@ -3697,7 +3921,8 @@
     name: "NIS2IR-6-7-2-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-7-2"
     title: Protection of internal network domains from unauthorised access
@@ -3713,7 +3938,8 @@
     name: "NIS2IR-6-7-2-c"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-7-2"
     title: Prevention of unnecessary access and network communication
@@ -3729,7 +3955,8 @@
     name: "NIS2IR-6-7-2-d"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-7-2"
     title: Controls for remote access, including by service providers
@@ -3745,7 +3972,8 @@
     name: "NIS2IR-6-7-2-e"
     order: 5
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-7-2"
     title: Dedicated systems for security policy administration
@@ -3761,7 +3989,8 @@
     name: "NIS2IR-6-7-2-f"
     order: 6
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-7-2"
     title: Deactivation of unneeded connections and services
@@ -3776,7 +4005,8 @@
     name: "NIS2IR-6-7-2-g"
     order: 7
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-7-2"
     title: Restriction of access to authorised devices
@@ -3792,7 +4022,8 @@
     name: "NIS2IR-6-7-2-h"
     order: 8
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-7-2"
     title: Time-limited, authorised connections for service providers
@@ -3808,7 +4039,8 @@
     name: "NIS2IR-6-7-2-i"
     order: 9
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-7-2"
     title: Trusted and isolated communication channels between systems
@@ -3826,7 +4058,8 @@
     name: "NIS2IR-6-7-2-j"
     order: 10
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-7-2"
     title: Transition to latest generation network layer protocols
@@ -3843,7 +4076,8 @@
     name: "NIS2IR-6-7-2-k"
     order: 11
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-7-2"
     title: Deployment of modern e-mail security standards
@@ -3861,7 +4095,8 @@
     name: "NIS2IR-6-7-2-l"
     order: 12
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-7-2"
     title: DNS security and Internet routing security
@@ -3878,7 +4113,8 @@
     name: "NIS2IR-6-7-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-7"
     title: Review of network security measures
@@ -3895,7 +4131,8 @@
     name: "NIS2IR-6-8"
     order: 8
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6"
     title: Network segmentation
@@ -3910,7 +4147,8 @@
     name: "NIS2IR-6-8-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-8"
     title: Segmentation of systems and networks
@@ -3928,7 +4166,8 @@
     name: "NIS2IR-6-8-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-8"
     title: Network segmentation measures
@@ -3943,7 +4182,8 @@
     name: "NIS2IR-6-8-2-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-8-2"
     title: Consideration of relationships between trustworthy systems and services
@@ -3959,7 +4199,8 @@
     name: "NIS2IR-6-8-2-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-8-2"
     title: Access to zones based on security requirements
@@ -3975,7 +4216,8 @@
     name: "NIS2IR-6-8-2-c"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-8-2"
     title: Critical systems in secured zones
@@ -3991,7 +4233,8 @@
     name: "NIS2IR-6-8-2-d"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-8-2"
     title: Demilitarised zone
@@ -4007,7 +4250,8 @@
     name: "NIS2IR-6-8-2-e"
     order: 5
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-8-2"
     title: Restriction of communication between and within zones
@@ -4023,7 +4267,8 @@
     name: "NIS2IR-6-8-2-f"
     order: 6
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-8-2"
     title: Separate network for system administration
@@ -4039,7 +4284,8 @@
     name: "NIS2IR-6-8-2-g"
     order: 7
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-8-2"
     title: Segregation of network administration channels
@@ -4054,7 +4300,8 @@
     name: "NIS2IR-6-8-2-h"
     order: 8
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-8-2"
     title: Separation of production from development and testing
@@ -4070,7 +4317,8 @@
     name: "NIS2IR-6-8-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-8"
     title: Review of network segmentation
@@ -4087,7 +4335,8 @@
     name: "NIS2IR-6-9"
     order: 9
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6"
     title: Protection against malicious and unauthorised software
@@ -4102,7 +4351,8 @@
     name: "NIS2IR-6-9-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-9"
     title: Protection of systems against malicious and unauthorised software
@@ -4118,7 +4368,8 @@
     name: "NIS2IR-6-9-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-9"
     title: Detection and prevention of malicious and unauthorised software
@@ -4138,7 +4389,8 @@
     name: "NIS2IR-6-10"
     order: 10
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6"
     title: Vulnerability handling and disclosure
@@ -4153,7 +4405,8 @@
     name: "NIS2IR-6-10-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-10"
     title: Management of technical vulnerabilities
@@ -4170,7 +4423,8 @@
     name: "NIS2IR-6-10-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-10"
     title: Vulnerability handling activities
@@ -4185,7 +4439,8 @@
     name: "NIS2IR-6-10-2-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-10-2"
     title: Monitoring of vulnerability information
@@ -4202,7 +4457,8 @@
     name: "NIS2IR-6-10-2-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-10-2"
     title: Vulnerability scanning
@@ -4218,7 +4474,8 @@
     name: "NIS2IR-6-10-2-c"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-10-2"
     title: Remediation of critical vulnerabilities without undue delay
@@ -4234,7 +4491,8 @@
     name: "NIS2IR-6-10-2-d"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-10-2"
     title: Alignment of vulnerability handling with change, patch, risk and incident
@@ -4252,7 +4510,8 @@
     name: "NIS2IR-6-10-2-e"
     order: 5
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-10-2"
     title: Coordinated vulnerability disclosure procedure
@@ -4268,7 +4527,8 @@
     name: "NIS2IR-6-10-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-10"
     title: Vulnerability mitigation plans and justified exceptions
@@ -4286,7 +4546,8 @@
     name: "NIS2IR-6-10-4"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-6-10"
     title: Review of vulnerability information channels
@@ -4302,7 +4563,8 @@
     name: "NIS2IR-7"
     order: 7
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR"
     title: POLICIES AND PROCEDURES TO ASSESS THE EFFECTIVENESS OF CYBERSECURITY RISK-MANAGEMENT
@@ -4318,7 +4580,8 @@
     name: "NIS2IR-7-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-7"
     title: Policy and procedures to assess effectiveness
@@ -4336,7 +4599,8 @@
     name: "NIS2IR-7-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-7"
     title: Scope of the effectiveness assessment
@@ -4353,7 +4617,8 @@
     name: "NIS2IR-7-2-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-7-2"
     title: Measures to be monitored and measured
@@ -4369,7 +4634,8 @@
     name: "NIS2IR-7-2-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-7-2"
     title: Methods for monitoring, measurement, analysis and evaluation
@@ -4385,7 +4651,8 @@
     name: "NIS2IR-7-2-c"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-7-2"
     title: Timing of monitoring and measurement
@@ -4400,7 +4667,8 @@
     name: "NIS2IR-7-2-d"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-7-2"
     title: Responsibility for monitoring and measurement
@@ -4416,7 +4684,8 @@
     name: "NIS2IR-7-2-e"
     order: 5
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-7-2"
     title: Timing of analysis and evaluation of results
@@ -4432,7 +4701,8 @@
     name: "NIS2IR-7-2-f"
     order: 6
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-7-2"
     title: Responsibility for analysis and evaluation of results
@@ -4447,7 +4717,8 @@
     name: "NIS2IR-7-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-7"
     title: Review of effectiveness assessment policy and procedures
@@ -4464,7 +4735,8 @@
     name: "NIS2IR-8"
     order: 8
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR"
     title: BASIC CYBER HYGIENE PRACTICES AND SECURITY TRAINING (ARTICLE 21(2), POINT
@@ -4480,7 +4752,8 @@
     name: "NIS2IR-8-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-8"
     title: Awareness raising and basic cyber hygiene practices
@@ -4495,7 +4768,8 @@
     name: "NIS2IR-8-1-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-8-1"
     title: Cybersecurity awareness and cyber hygiene
@@ -4514,7 +4788,8 @@
     name: "NIS2IR-8-1-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-8-1"
     title: Awareness raising programme
@@ -4532,7 +4807,8 @@
     name: "NIS2IR-8-1-2-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-8-1-2"
     title: Recurring awareness activities, including for new employees
@@ -4548,7 +4824,8 @@
     name: "NIS2IR-8-1-2-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-8-1-2"
     title: Alignment of the awareness programme with security policies
@@ -4565,7 +4842,8 @@
     name: "NIS2IR-8-1-2-c"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-8-1-2"
     title: Content of the awareness programme
@@ -4582,7 +4860,8 @@
     name: "NIS2IR-8-1-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-8-1"
     title: Effectiveness testing and updating of the awareness programme
@@ -4601,7 +4880,8 @@
     name: "NIS2IR-8-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-8"
     title: Security training
@@ -4616,7 +4896,8 @@
     name: "NIS2IR-8-2-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-8-2"
     title: Regular security training for roles requiring security skills
@@ -4633,7 +4914,8 @@
     name: "NIS2IR-8-2-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-8-2"
     title: Security training programme
@@ -4651,7 +4933,8 @@
     name: "NIS2IR-8-2-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-8-2"
     title: Relevance and content of security training
@@ -4668,7 +4951,8 @@
     name: "NIS2IR-8-2-3-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-8-2-3"
     title: 'Training: secure configuration and operation of systems'
@@ -4684,7 +4968,8 @@
     name: "NIS2IR-8-2-3-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-8-2-3"
     title: 'Training: known cyber threats'
@@ -4699,7 +4984,8 @@
     name: "NIS2IR-8-2-3-c"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-8-2-3"
     title: 'Training: behaviour when security-relevant events occur'
@@ -4714,7 +5000,8 @@
     name: "NIS2IR-8-2-4"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-8-2"
     title: Training for staff transferring to new roles
@@ -4730,7 +5017,8 @@
     name: "NIS2IR-8-2-5"
     order: 5
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-8-2"
     title: Periodic update of the training programme
@@ -4747,7 +5035,8 @@
     name: "NIS2IR-9"
     order: 9
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR"
     title: CRYPTOGRAPHY (ARTICLE 21(2), POINT (H), OF DIRECTIVE (EU) 2022/2555)
@@ -4762,7 +5051,8 @@
     name: "NIS2IR-9-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-9"
     title: Cryptography policy and procedures
@@ -4782,7 +5072,8 @@
     name: "NIS2IR-9-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-9"
     title: Content of the cryptography policy
@@ -4797,7 +5088,8 @@
     name: "NIS2IR-9-2-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-9-2"
     title: Type, strength and quality of cryptographic measures
@@ -4814,7 +5106,8 @@
     name: "NIS2IR-9-2-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-9-2"
     title: Approved protocols, algorithms and cryptographic solutions
@@ -4832,7 +5125,8 @@
     name: "NIS2IR-9-2-c"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-9-2"
     title: Key management approach
@@ -4848,7 +5142,8 @@
     name: "NIS2IR-9-2-c-i"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-9-2-c"
     title: 'Key management: key generation'
@@ -4863,7 +5158,8 @@
     name: "NIS2IR-9-2-c-ii"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-9-2-c"
     title: 'Key management: issuing and obtaining public key certificates'
@@ -4878,7 +5174,8 @@
     name: "NIS2IR-9-2-c-iii"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-9-2-c"
     title: 'Key management: key distribution and activation'
@@ -4894,7 +5191,8 @@
     name: "NIS2IR-9-2-c-iv"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-9-2-c"
     title: 'Key management: key storage and access'
@@ -4909,7 +5207,8 @@
     name: "NIS2IR-9-2-c-v"
     order: 5
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-9-2-c"
     title: 'Key management: changing and updating keys'
@@ -4925,7 +5224,8 @@
     name: "NIS2IR-9-2-c-vi"
     order: 6
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-9-2-c"
     title: 'Key management: compromised keys'
@@ -4940,7 +5240,8 @@
     name: "NIS2IR-9-2-c-vii"
     order: 7
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-9-2-c"
     title: 'Key management: key revocation'
@@ -4955,7 +5256,8 @@
     name: "NIS2IR-9-2-c-viii"
     order: 8
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-9-2-c"
     title: 'Key management: recovery of lost or corrupted keys'
@@ -4970,7 +5272,8 @@
     name: "NIS2IR-9-2-c-ix"
     order: 9
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-9-2-c"
     title: 'Key management: key backup and archiving'
@@ -4985,7 +5288,8 @@
     name: "NIS2IR-9-2-c-x"
     order: 10
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-9-2-c"
     title: 'Key management: key destruction'
@@ -5000,7 +5304,8 @@
     name: "NIS2IR-9-2-c-xi"
     order: 11
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-9-2-c"
     title: 'Key management: logging and auditing'
@@ -5015,7 +5320,8 @@
     name: "NIS2IR-9-2-c-xii"
     order: 12
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-9-2-c"
     title: 'Key management: activation and deactivation dates'
@@ -5032,7 +5338,8 @@
     name: "NIS2IR-9-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-9"
     title: Review of cryptography policy and procedures
@@ -5049,7 +5356,8 @@
     name: "NIS2IR-10"
     order: 10
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR"
     title: HUMAN RESOURCES SECURITY (ARTICLE 21(2), POINT (I), OF DIRECTIVE (EU) 2022/2555)
@@ -5064,7 +5372,8 @@
     name: "NIS2IR-10-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-10"
     title: Human resources security
@@ -5079,7 +5388,8 @@
     name: "NIS2IR-10-1-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-10-1"
     title: Understanding of and commitment to security responsibilities
@@ -5099,7 +5409,8 @@
     name: "NIS2IR-10-1-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-10-1"
     title: Human resources security mechanisms
@@ -5114,7 +5425,8 @@
     name: "NIS2IR-10-1-2-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-10-1-2"
     title: Mechanisms for applying cyber hygiene practices
@@ -5131,7 +5443,8 @@
     name: "NIS2IR-10-1-2-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-10-1-2"
     title: Mechanisms for privileged users' awareness of their roles
@@ -5148,7 +5461,8 @@
     name: "NIS2IR-10-1-2-c"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-10-1-2"
     title: Mechanisms for management bodies' awareness of their roles
@@ -5165,7 +5479,8 @@
     name: "NIS2IR-10-1-2-d"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-10-1-2"
     title: Mechanisms for hiring qualified personnel
@@ -5182,7 +5497,8 @@
     name: "NIS2IR-10-1-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-10-1"
     title: Annual review of the assignment of personnel to roles
@@ -5200,7 +5516,8 @@
     name: "NIS2IR-10-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-10"
     title: Verification of background
@@ -5215,7 +5532,8 @@
     name: "NIS2IR-10-2-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-10-2"
     title: Background verification of employees and suppliers
@@ -5233,7 +5551,8 @@
     name: "NIS2IR-10-2-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-10-2"
     title: Background verification activities
@@ -5248,7 +5567,8 @@
     name: "NIS2IR-10-2-2-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-10-2-2"
     title: Criteria for roles requiring background verification
@@ -5265,7 +5585,8 @@
     name: "NIS2IR-10-2-2-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-10-2-2"
     title: Background verification before assuming roles
@@ -5285,7 +5606,8 @@
     name: "NIS2IR-10-2-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-10-2"
     title: Review of the background verification policy
@@ -5301,7 +5623,8 @@
     name: "NIS2IR-10-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-10"
     title: Termination or change of employment procedures
@@ -5316,7 +5639,8 @@
     name: "NIS2IR-10-3-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-10-3"
     title: Security responsibilities after termination or change of employment
@@ -5333,7 +5657,8 @@
     name: "NIS2IR-10-3-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-10-3"
     title: Post-employment duties in terms and conditions of employment
@@ -5351,7 +5676,8 @@
     name: "NIS2IR-10-4"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-10"
     title: Disciplinary process
@@ -5366,7 +5692,8 @@
     name: "NIS2IR-10-4-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-10-4"
     title: Disciplinary process for security policy violations
@@ -5384,7 +5711,8 @@
     name: "NIS2IR-10-4-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-10-4"
     title: Review of the disciplinary process
@@ -5401,7 +5729,8 @@
     name: "NIS2IR-11"
     order: 11
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR"
     title: ACCESS CONTROL (ARTICLE 21(2), POINTS (I) AND (J), OF DIRECTIVE (EU) 2022/2555)
@@ -5416,7 +5745,8 @@
     name: "NIS2IR-11-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11"
     title: Access control policy
@@ -5431,7 +5761,8 @@
     name: "NIS2IR-11-1-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-1"
     title: Logical and physical access control policies
@@ -5450,7 +5781,8 @@
     name: "NIS2IR-11-1-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-1"
     title: Scope of access control policies
@@ -5465,7 +5797,8 @@
     name: "NIS2IR-11-1-2-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-1-2"
     title: Access by persons, including visitors and suppliers
@@ -5481,7 +5814,8 @@
     name: "NIS2IR-11-1-2-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-1-2"
     title: Access by network and information systems
@@ -5496,7 +5830,8 @@
     name: "NIS2IR-11-1-2-c"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-1-2"
     title: Access only for adequately authenticated users
@@ -5512,7 +5847,8 @@
     name: "NIS2IR-11-1-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-1"
     title: Review of access control policies
@@ -5529,7 +5865,8 @@
     name: "NIS2IR-11-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11"
     title: Management of access rights
@@ -5544,7 +5881,8 @@
     name: "NIS2IR-11-2-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-2"
     title: Provision, modification and removal of access rights
@@ -5561,7 +5899,8 @@
     name: "NIS2IR-11-2-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-2"
     title: Access rights management activities
@@ -5576,7 +5915,8 @@
     name: "NIS2IR-11-2-2-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-2-2"
     title: Access rights based on need-to-know, least privilege and separation of
@@ -5593,7 +5933,8 @@
     name: "NIS2IR-11-2-2-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-2-2"
     title: Modification of access rights upon termination or change of employment
@@ -5609,7 +5950,8 @@
     name: "NIS2IR-11-2-2-c"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-2-2"
     title: Authorisation of access
@@ -5625,7 +5967,8 @@
     name: "NIS2IR-11-2-2-d"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-2-2"
     title: Limitation of third-party access rights in scope and duration
@@ -5642,7 +5985,8 @@
     name: "NIS2IR-11-2-2-e"
     order: 5
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-2-2"
     title: Register of granted access rights
@@ -5657,7 +6001,8 @@
     name: "NIS2IR-11-2-2-f"
     order: 6
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-2-2"
     title: Logging of access rights management
@@ -5672,7 +6017,8 @@
     name: "NIS2IR-11-2-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-2"
     title: Review of access rights
@@ -5690,7 +6036,8 @@
     name: "NIS2IR-11-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11"
     title: Privileged accounts and system administration accounts
@@ -5705,7 +6052,8 @@
     name: "NIS2IR-11-3-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-3"
     title: Policies for privileged and system administration accounts
@@ -5722,7 +6070,8 @@
     name: "NIS2IR-11-3-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-3"
     title: Content of privileged account policies
@@ -5737,7 +6086,8 @@
     name: "NIS2IR-11-3-2-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-3-2"
     title: Strong authentication and authorisation for privileged accounts
@@ -5754,7 +6104,8 @@
     name: "NIS2IR-11-3-2-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-3-2"
     title: Dedicated accounts for system administration
@@ -5770,7 +6121,8 @@
     name: "NIS2IR-11-3-2-c"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-3-2"
     title: Individualised and restricted administration privileges
@@ -5786,7 +6138,8 @@
     name: "NIS2IR-11-3-2-d"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-3-2"
     title: Exclusive use of administration accounts for administration systems
@@ -5802,7 +6155,8 @@
     name: "NIS2IR-11-3-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-3"
     title: Review of privileged account access rights
@@ -5820,7 +6174,8 @@
     name: "NIS2IR-11-4"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11"
     title: Administration systems
@@ -5835,7 +6190,8 @@
     name: "NIS2IR-11-4-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-4"
     title: Restriction and control of system administration systems
@@ -5852,7 +6208,8 @@
     name: "NIS2IR-11-4-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-4"
     title: Administration system measures
@@ -5867,7 +6224,8 @@
     name: "NIS2IR-11-4-2-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-4-2"
     title: Exclusive use of administration systems for administration purposes
@@ -5883,7 +6241,8 @@
     name: "NIS2IR-11-4-2-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-4-2"
     title: Logical separation of administration systems
@@ -5899,7 +6258,8 @@
     name: "NIS2IR-11-4-2-c"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-4-2"
     title: Authentication and encryption for administration system access
@@ -5915,7 +6275,8 @@
     name: "NIS2IR-11-5"
     order: 5
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11"
     title: Identification
@@ -5930,7 +6291,8 @@
     name: "NIS2IR-11-5-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-5"
     title: Identity life cycle management
@@ -5946,7 +6308,8 @@
     name: "NIS2IR-11-5-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-5"
     title: Identity management activities
@@ -5961,7 +6324,8 @@
     name: "NIS2IR-11-5-2-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-5-2"
     title: Unique identities for systems and users
@@ -5977,7 +6341,8 @@
     name: "NIS2IR-11-5-2-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-5-2"
     title: Linking of user identities to a single person
@@ -5992,7 +6357,8 @@
     name: "NIS2IR-11-5-2-c"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-5-2"
     title: Oversight of system identities
@@ -6007,7 +6373,8 @@
     name: "NIS2IR-11-5-2-d"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-5-2"
     title: Logging of identity management
@@ -6022,7 +6389,8 @@
     name: "NIS2IR-11-5-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-5"
     title: Approval and documentation of shared identities
@@ -6042,7 +6410,8 @@
     name: "NIS2IR-11-5-4"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-5"
     title: Review and deactivation of identities
@@ -6059,7 +6428,8 @@
     name: "NIS2IR-11-6"
     order: 6
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11"
     title: Authentication
@@ -6074,7 +6444,8 @@
     name: "NIS2IR-11-6-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-6"
     title: Secure authentication procedures and technologies
@@ -6090,7 +6461,8 @@
     name: "NIS2IR-11-6-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-6"
     title: Authentication measures
@@ -6105,7 +6477,8 @@
     name: "NIS2IR-11-6-2-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-6-2"
     title: Authentication strength appropriate to asset classification
@@ -6121,7 +6494,8 @@
     name: "NIS2IR-11-6-2-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-6-2"
     title: Management of secret authentication information
@@ -6138,7 +6512,8 @@
     name: "NIS2IR-11-6-2-c"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-6-2"
     title: Change of authentication credentials
@@ -6154,7 +6529,8 @@
     name: "NIS2IR-11-6-2-d"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-6-2"
     title: Blocking after unsuccessful log-in attempts
@@ -6170,7 +6546,8 @@
     name: "NIS2IR-11-6-2-e"
     order: 5
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-6-2"
     title: Termination of inactive sessions
@@ -6186,7 +6563,8 @@
     name: "NIS2IR-11-6-2-f"
     order: 6
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-6-2"
     title: Separate credentials for privileged and administrative accounts
@@ -6202,7 +6580,8 @@
     name: "NIS2IR-11-6-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-6"
     title: State-of-the-art authentication methods
@@ -6219,7 +6598,8 @@
     name: "NIS2IR-11-6-4"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-6"
     title: Review of authentication procedures and technologies
@@ -6235,7 +6615,8 @@
     name: "NIS2IR-11-7"
     order: 7
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11"
     title: Multi-factor authentication
@@ -6250,7 +6631,8 @@
     name: "NIS2IR-11-7-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-7"
     title: Multi-factor or continuous authentication
@@ -6268,7 +6650,8 @@
     name: "NIS2IR-11-7-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-11-7"
     title: Multi-factor authentication strength appropriate to asset classification
@@ -6284,7 +6667,8 @@
     name: "NIS2IR-12"
     order: 12
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR"
     title: ASSET MANAGEMENT (ARTICLE 21(2), POINT (I), OF DIRECTIVE (EU) 2022/2555)
@@ -6299,7 +6683,8 @@
     name: "NIS2IR-12-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-12"
     title: Asset classification
@@ -6314,7 +6699,8 @@
     name: "NIS2IR-12-1-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-12-1"
     title: Classification levels for all assets
@@ -6332,7 +6718,8 @@
     name: "NIS2IR-12-1-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-12-1"
     title: Asset classification activities
@@ -6347,7 +6734,8 @@
     name: "NIS2IR-12-1-2-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-12-1-2"
     title: System of classification levels
@@ -6362,7 +6750,8 @@
     name: "NIS2IR-12-1-2-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-12-1-2"
     title: Classification of all assets
@@ -6379,7 +6768,8 @@
     name: "NIS2IR-12-1-2-c"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-12-1-2"
     title: Alignment of availability requirements with continuity objectives
@@ -6396,7 +6786,8 @@
     name: "NIS2IR-12-1-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-12-1"
     title: Review of asset classification levels
@@ -6412,7 +6803,8 @@
     name: "NIS2IR-12-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-12"
     title: Handling of assets
@@ -6427,7 +6819,8 @@
     name: "NIS2IR-12-2-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-12-2"
     title: Establishment of the asset handling policy
@@ -6445,7 +6838,8 @@
     name: "NIS2IR-12-2-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-12-2"
     title: Content of the asset handling policy
@@ -6460,7 +6854,8 @@
     name: "NIS2IR-12-2-2-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-12-2-2"
     title: Asset handling across the entire life cycle
@@ -6476,7 +6871,8 @@
     name: "NIS2IR-12-2-2-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-12-2-2"
     title: Safe use, storage, transport, deletion and destruction of assets
@@ -6492,7 +6888,8 @@
     name: "NIS2IR-12-2-2-c"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-12-2-2"
     title: Secure transfer of assets
@@ -6508,7 +6905,8 @@
     name: "NIS2IR-12-2-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-12-2"
     title: Review of the asset handling policy
@@ -6525,7 +6923,8 @@
     name: "NIS2IR-12-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-12"
     title: Removable media policy
@@ -6540,7 +6939,8 @@
     name: "NIS2IR-12-3-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-12-3"
     title: Establishment of the removable media policy
@@ -6559,7 +6959,8 @@
     name: "NIS2IR-12-3-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-12-3"
     title: Content of the removable media policy
@@ -6574,7 +6975,8 @@
     name: "NIS2IR-12-3-2-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-12-3-2"
     title: Technical prohibition of removable media unless justified
@@ -6590,7 +6992,8 @@
     name: "NIS2IR-12-3-2-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-12-3-2"
     title: Disabling self-execution and scanning of removable media
@@ -6607,7 +7010,8 @@
     name: "NIS2IR-12-3-2-c"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-12-3-2"
     title: Protection of portable storage devices in transit and storage
@@ -6623,7 +7027,8 @@
     name: "NIS2IR-12-3-2-d"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-12-3-2"
     title: Encryption of removable storage media
@@ -6639,7 +7044,8 @@
     name: "NIS2IR-12-3-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-12-3"
     title: Review of the removable media policy
@@ -6656,7 +7062,8 @@
     name: "NIS2IR-12-4"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-12"
     title: Asset inventory
@@ -6671,7 +7078,8 @@
     name: "NIS2IR-12-4-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-12-4"
     title: Complete and up-to-date asset inventory
@@ -6688,7 +7096,8 @@
     name: "NIS2IR-12-4-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-12-4"
     title: Granularity and content of the asset inventory
@@ -6705,7 +7114,8 @@
     name: "NIS2IR-12-4-2-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-12-4-2"
     title: 'Inventory: operations and services'
@@ -6720,7 +7130,8 @@
     name: "NIS2IR-12-4-2-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-12-4-2"
     title: 'Inventory: network and information systems and supporting assets'
@@ -6736,7 +7147,8 @@
     name: "NIS2IR-12-4-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-12-4"
     title: Review and update of the asset inventory
@@ -6752,7 +7164,8 @@
     name: "NIS2IR-12-5"
     order: 5
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-12"
     title: Deposit, return or deletion of assets upon termination of employment
@@ -6767,7 +7180,8 @@
     name: "NIS2IR-12-5-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-12-5"
     title: Procedures for deposit, return or deletion of assets
@@ -6788,7 +7202,8 @@
     name: "NIS2IR-13"
     order: 13
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR"
     title: ENVIRONMENTAL AND PHYSICAL SECURITY (ARTICLE 21(2), POINTS (C), (E) AND
@@ -6804,7 +7219,8 @@
     name: "NIS2IR-13-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-13"
     title: Supporting utilities
@@ -6819,7 +7235,8 @@
     name: "NIS2IR-13-1-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-13-1"
     title: Protection against failure of supporting utilities
@@ -6837,7 +7254,8 @@
     name: "NIS2IR-13-1-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-13-1"
     title: Supporting utility measures
@@ -6852,7 +7270,8 @@
     name: "NIS2IR-13-1-2-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-13-1-2"
     title: Protection against power failures and utility disruptions
@@ -6869,7 +7288,8 @@
     name: "NIS2IR-13-1-2-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-13-1-2"
     title: Redundancy in utility services
@@ -6884,7 +7304,8 @@
     name: "NIS2IR-13-1-2-c"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-13-1-2"
     title: Protection of utility services against interception and damage
@@ -6901,7 +7322,8 @@
     name: "NIS2IR-13-1-2-d"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-13-1-2"
     title: Monitoring of utility services and reporting of threshold events
@@ -6919,7 +7341,8 @@
     name: "NIS2IR-13-1-2-e"
     order: 5
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-13-1-2"
     title: Contracts for emergency supply
@@ -6935,7 +7358,8 @@
     name: "NIS2IR-13-1-2-f"
     order: 6
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-13-1-2"
     title: Monitoring, maintenance and testing of essential supplies
@@ -6953,7 +7377,8 @@
     name: "NIS2IR-13-1-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-13-1"
     title: Testing and review of utility protection measures
@@ -6970,7 +7395,8 @@
     name: "NIS2IR-13-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-13"
     title: Protection against physical and environmental threats
@@ -6985,7 +7411,8 @@
     name: "NIS2IR-13-2-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-13-2"
     title: Reduction of consequences of physical and environmental threats
@@ -7004,7 +7431,8 @@
     name: "NIS2IR-13-2-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-13-2"
     title: Physical and environmental protection measures
@@ -7019,7 +7447,8 @@
     name: "NIS2IR-13-2-2-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-13-2-2"
     title: Protection measures against physical and environmental threats
@@ -7035,7 +7464,8 @@
     name: "NIS2IR-13-2-2-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-13-2-2"
     title: Control thresholds for physical and environmental threats
@@ -7051,7 +7481,8 @@
     name: "NIS2IR-13-2-2-c"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-13-2-2"
     title: Monitoring of environmental parameters and reporting of threshold events
@@ -7068,7 +7499,8 @@
     name: "NIS2IR-13-2-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-13-2"
     title: Testing and review of physical and environmental protection
@@ -7086,7 +7518,8 @@
     name: "NIS2IR-13-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-13"
     title: Perimeter and physical access control
@@ -7101,7 +7534,8 @@
     name: "NIS2IR-13-3-1"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-13-3"
     title: Prevention and monitoring of unauthorised physical access
@@ -7118,7 +7552,8 @@
     name: "NIS2IR-13-3-2"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-13-3"
     title: Physical access control measures
@@ -7133,7 +7568,8 @@
     name: "NIS2IR-13-3-2-a"
     order: 1
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-13-3-2"
     title: Security perimeters
@@ -7150,7 +7586,8 @@
     name: "NIS2IR-13-3-2-b"
     order: 2
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-13-3-2"
     title: Entry controls and access points
@@ -7166,7 +7603,8 @@
     name: "NIS2IR-13-3-2-c"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-13-3-2"
     title: Physical security for offices, rooms and facilities
@@ -7181,7 +7619,8 @@
     name: "NIS2IR-13-3-2-d"
     order: 4
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-13-3-2"
     title: Continuous monitoring for unauthorised physical access
@@ -7196,7 +7635,8 @@
     name: "NIS2IR-13-3-3"
     order: 3
     framework:
-    - "NIS2 — Implementing Regulation (EU) 2024/2690 (Annex) and ENISA guidance"
+    - "NIS2 - Implementing Regulation (Annex and Guidance)"
+    - "2024"
     parent:
     - "NIS2IR-13-3"
     title: Testing and review of physical access control measures
