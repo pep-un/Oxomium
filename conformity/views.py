@@ -400,7 +400,7 @@ class FrameworkIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
     def get_queryset(self):
         return Framework.objects.annotate(
             terminal_count=Count('requirements', filter=Q(requirements__rght=F('requirements__lft') + 1)),
-        ).order_by("name", "pk")
+        ).prefetch_related("tags").order_by("name", "pk")
 
 
 class FrameworkDetailView(LoginRequiredMixin, DetailView):
