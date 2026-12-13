@@ -74,7 +74,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1.1'
+    code: "1"
     name: CNIS-ZA21-1-1.1
     order: 1
     framework:
@@ -113,7 +113,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2.1'
+    code: "1"
     name: CNIS-ZA21-2-2.1
     order: 1
     framework:
@@ -152,7 +152,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3.1'
+    code: "1"
     name: CNIS-ZA21-3-3.1
     order: 1
     framework:
@@ -185,7 +185,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4.1'
+    code: "1"
     name: CNIS-ZA21-4-4.1
     order: 1
     framework:
@@ -202,7 +202,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4.2'
+    code: "2"
     name: CNIS-ZA21-4-4.2
     order: 2
     framework:
@@ -238,7 +238,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5.1'
+    code: "1"
     name: CNIS-ZA21-5-5.1
     order: 1
     framework:
@@ -254,7 +254,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5.2'
+    code: "2"
     name: CNIS-ZA21-5-5.2
     order: 2
     framework:
@@ -270,7 +270,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5.3'
+    code: "3"
     name: CNIS-ZA21-5-5.3
     order: 3
     framework:
@@ -301,7 +301,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6.1'
+    code: "1"
     name: CNIS-ZA21-6-6.1
     order: 1
     framework:
@@ -319,7 +319,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6.2'
+    code: "2"
     name: CNIS-ZA21-6-6.2
     order: 2
     framework:
@@ -335,7 +335,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6.3'
+    code: "3"
     name: CNIS-ZA21-6-6.3
     order: 3
     framework:
@@ -368,7 +368,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '7.1'
+    code: "1"
     name: CNIS-ZA21-7-7.1
     order: 1
     framework:
@@ -386,7 +386,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '7.2'
+    code: "2"
     name: CNIS-ZA21-7-7.2
     order: 2
     framework:
@@ -404,7 +404,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '7.3'
+    code: "3"
     name: CNIS-ZA21-7-7.3
     order: 3
     framework:
@@ -437,7 +437,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '8.1'
+    code: "1"
     name: CNIS-ZA21-8-8.1
     order: 1
     framework:
@@ -455,7 +455,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '8.2'
+    code: "2"
     name: CNIS-ZA21-8-8.2
     order: 2
     framework:
@@ -489,7 +489,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '9.1'
+    code: "1"
     name: CNIS-ZA21-9-9.1
     order: 1
     framework:
@@ -521,7 +521,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '10.1'
+    code: "1"
     name: CNIS-ZA21-10-10.1
     order: 1
     framework:
@@ -559,7 +559,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '11.1'
+    code: "1"
     name: CNIS-ZA21-11-11.1
     order: 1
     framework:
@@ -595,7 +595,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '12.1'
+    code: "1"
     name: CNIS-ZA21-12-12.1
     order: 1
     framework:
@@ -612,7 +612,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '12.2'
+    code: "2"
     name: CNIS-ZA21-12-12.2
     order: 2
     framework:
@@ -643,7 +643,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '13.1'
+    code: "1"
     name: CNIS-ZA21-13-13.1
     order: 1
     framework:
