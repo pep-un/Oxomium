@@ -3,9 +3,9 @@
 # Source copyright: With the exception of material marked as copyrighted, information presented on NIST sites are considered public information and may be distributed or copied.
 - model: conformity.framework
   fields:
-    name: "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
-    version: 1
-    publish_by: NIST
+    name: "SP 800-218 - Secure Software Development Framework (SSDF)"
+    version: "1.1"
+    publish_by: "NIST"
     type: RECO
     language: en
     source_url: "https://csrc.nist.gov/pubs/sp/800/218/final"
@@ -15,7 +15,8 @@
     name: "SSDF"
     order: 1
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent: null
     title: Secure Software Development Framework (SSDF)
     description: The Secure Software Development Framework (SSDF), SP 800-218, is
@@ -32,7 +33,8 @@
     name: "SSDF-PO"
     order: 1
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF"
     title: Prepare the Organization
@@ -50,7 +52,8 @@
     name: "SSDF-PO-1"
     order: 1
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PO"
     title: Define Security Requirements for Software Development
@@ -70,7 +73,8 @@
     name: "SSDF-PO-1-1"
     order: 1
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PO-1"
     title: PO.1.1
@@ -87,7 +91,8 @@
     name: "SSDF-PO-1-2"
     order: 2
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PO-1"
     title: PO.1.2
@@ -103,7 +108,8 @@
     name: "SSDF-PO-1-3"
     order: 3
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PO-1"
     title: PO.1.3
@@ -120,7 +126,8 @@
     name: "SSDF-PO-2"
     order: 2
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PO"
     title: Implement Roles and Responsibilities
@@ -137,7 +144,8 @@
     name: "SSDF-PO-2-1"
     order: 1
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PO-2"
     title: PO.2.1
@@ -154,7 +162,8 @@
     name: "SSDF-PO-2-2"
     order: 2
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PO-2"
     title: PO.2.2
@@ -171,7 +180,8 @@
     name: "SSDF-PO-2-3"
     order: 3
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PO-2"
     title: PO.2.3
@@ -188,7 +198,8 @@
     name: "SSDF-PO-3"
     order: 3
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PO"
     title: Implement Supporting Toolchains
@@ -208,7 +219,8 @@
     name: "SSDF-PO-3-1"
     order: 1
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PO-3"
     title: PO.3.1
@@ -225,7 +237,8 @@
     name: "SSDF-PO-3-2"
     order: 2
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PO-3"
     title: PO.3.2
@@ -241,7 +254,8 @@
     name: "SSDF-PO-3-3"
     order: 3
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PO-3"
     title: PO.3.3
@@ -257,7 +271,8 @@
     name: "SSDF-PO-4"
     order: 4
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PO"
     title: Define and Use Criteria for Software Security Checks
@@ -274,7 +289,8 @@
     name: "SSDF-PO-4-1"
     order: 1
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PO-4"
     title: PO.4.1
@@ -290,7 +306,8 @@
     name: "SSDF-PO-4-2"
     order: 2
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PO-4"
     title: PO.4.2
@@ -306,7 +323,8 @@
     name: "SSDF-PO-5"
     order: 5
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PO"
     title: Implement and Maintain Secure Environments for Software Development
@@ -325,7 +343,8 @@
     name: "SSDF-PO-5-1"
     order: 1
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PO-5"
     title: PO.5.1
@@ -340,7 +359,8 @@
     name: "SSDF-PO-5-2"
     order: 2
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PO-5"
     title: PO.5.2
@@ -357,7 +377,8 @@
     name: "SSDF-PS"
     order: 2
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF"
     title: Protect the Software
@@ -373,7 +394,8 @@
     name: "SSDF-PS-1"
     order: 1
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PS"
     title: Protect All Forms of Code from Unauthorized Access and Tampering
@@ -392,7 +414,8 @@
     name: "SSDF-PS-1-1"
     order: 1
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PS-1"
     title: PS.1.1
@@ -409,7 +432,8 @@
     name: "SSDF-PS-2"
     order: 2
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PS"
     title: Provide a Mechanism for Verifying Software Release Integrity
@@ -425,7 +449,8 @@
     name: "SSDF-PS-2-1"
     order: 1
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PS-2"
     title: PS.2.1
@@ -441,7 +466,8 @@
     name: "SSDF-PS-3"
     order: 3
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PS"
     title: Archive and Protect Each Software Release
@@ -457,7 +483,8 @@
     name: "SSDF-PS-3-1"
     order: 1
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PS-3"
     title: PS.3.1
@@ -474,7 +501,8 @@
     name: "SSDF-PS-3-2"
     order: 2
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PS-3"
     title: PS.3.2
@@ -490,7 +518,8 @@
     name: "SSDF-PW"
     order: 3
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF"
     title: Produce Well-Secured Software
@@ -506,7 +535,8 @@
     name: "SSDF-PW-1"
     order: 1
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PW"
     title: Design Software to Meet Security Requirements and Mitigate Security Risks
@@ -527,7 +557,8 @@
     name: "SSDF-PW-1-1"
     order: 1
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PW-1"
     title: PW.1.1
@@ -543,7 +574,8 @@
     name: "SSDF-PW-1-2"
     order: 2
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PW-1"
     title: PW.1.2
@@ -559,7 +591,8 @@
     name: "SSDF-PW-1-3"
     order: 3
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PW-1"
     title: PW.1.3
@@ -578,7 +611,8 @@
     name: "SSDF-PW-2"
     order: 2
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PW"
     title: Review the Software Design to Verify Compliance with Security Requirements
@@ -595,7 +629,8 @@
     name: "SSDF-PW-2-1"
     order: 1
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PW-2"
     title: PW.2.1
@@ -613,7 +648,8 @@
     name: "SSDF-PW-4"
     order: 3
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PW"
     title: Reuse Existing, Well-Secured Software When Feasible Instead of Duplicating
@@ -633,7 +669,8 @@
     name: "SSDF-PW-4-1"
     order: 1
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PW-4"
     title: PW.4.1
@@ -650,7 +687,8 @@
     name: "SSDF-PW-4-2"
     order: 2
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PW-4"
     title: PW.4.2
@@ -667,7 +705,8 @@
     name: "SSDF-PW-4-4"
     order: 3
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PW-4"
     title: PW.4.4
@@ -684,7 +723,8 @@
     name: "SSDF-PW-5"
     order: 4
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PW"
     title: Create Source Code by Adhering to Secure Coding Practices
@@ -701,7 +741,8 @@
     name: "SSDF-PW-5-1"
     order: 1
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PW-5"
     title: PW.5.1
@@ -717,7 +758,8 @@
     name: "SSDF-PW-6"
     order: 5
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PW"
     title: Configure the Compilation, Interpreter, and Build Processes to Improve
@@ -734,7 +776,8 @@
     name: "SSDF-PW-6-1"
     order: 1
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PW-6"
     title: PW.6.1
@@ -750,7 +793,8 @@
     name: "SSDF-PW-6-2"
     order: 2
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PW-6"
     title: PW.6.2
@@ -767,7 +811,8 @@
     name: "SSDF-PW-7"
     order: 6
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PW"
     title: Review and/or Analyze Human-Readable Code to Identify Vulnerabilities and
@@ -787,7 +832,8 @@
     name: "SSDF-PW-7-1"
     order: 1
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PW-7"
     title: PW.7.1
@@ -805,7 +851,8 @@
     name: "SSDF-PW-7-2"
     order: 2
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PW-7"
     title: PW.7.2
@@ -822,7 +869,8 @@
     name: "SSDF-PW-8"
     order: 7
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PW"
     title: Test Executable Code to Identify Vulnerabilities and Verify Compliance
@@ -843,7 +891,8 @@
     name: "SSDF-PW-8-1"
     order: 1
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PW-8"
     title: PW.8.1
@@ -860,7 +909,8 @@
     name: "SSDF-PW-8-2"
     order: 2
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PW-8"
     title: PW.8.2
@@ -877,7 +927,8 @@
     name: "SSDF-PW-9"
     order: 8
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PW"
     title: Configure Software to Have Secure Settings by Default
@@ -894,7 +945,8 @@
     name: "SSDF-PW-9-1"
     order: 1
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PW-9"
     title: PW.9.1
@@ -912,7 +964,8 @@
     name: "SSDF-PW-9-2"
     order: 2
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-PW-9"
     title: PW.9.2
@@ -928,7 +981,8 @@
     name: "SSDF-RV"
     order: 4
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF"
     title: Respond to Vulnerabilities
@@ -945,7 +999,8 @@
     name: "SSDF-RV-1"
     order: 1
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-RV"
     title: Identify and Confirm Vulnerabilities on an Ongoing Basis
@@ -962,7 +1017,8 @@
     name: "SSDF-RV-1-1"
     order: 1
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-RV-1"
     title: RV.1.1
@@ -979,7 +1035,8 @@
     name: "SSDF-RV-1-2"
     order: 2
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-RV-1"
     title: RV.1.2
@@ -995,7 +1052,8 @@
     name: "SSDF-RV-1-3"
     order: 3
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-RV-1"
     title: RV.1.3
@@ -1012,7 +1070,8 @@
     name: "SSDF-RV-2"
     order: 2
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-RV"
     title: Assess, Prioritize, and Remediate Vulnerabilities
@@ -1028,7 +1087,8 @@
     name: "SSDF-RV-2-1"
     order: 1
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-RV-2"
     title: RV.2.1
@@ -1044,7 +1104,8 @@
     name: "SSDF-RV-2-2"
     order: 2
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-RV-2"
     title: RV.2.2
@@ -1059,7 +1120,8 @@
     name: "SSDF-RV-3"
     order: 3
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-RV"
     title: Analyze Vulnerabilities to Identify Their Root Causes
@@ -1074,7 +1136,8 @@
     name: "SSDF-RV-3-1"
     order: 1
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-RV-3"
     title: RV.3.1
@@ -1089,7 +1152,8 @@
     name: "SSDF-RV-3-2"
     order: 2
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-RV-3"
     title: RV.3.2
@@ -1105,7 +1169,8 @@
     name: "SSDF-RV-3-3"
     order: 3
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-RV-3"
     title: RV.3.3
@@ -1122,7 +1187,8 @@
     name: "SSDF-RV-3-4"
     order: 4
     framework:
-    - "NIST SP 800-218 — Secure Software Development Framework (SSDF) 1.1"
+    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "1.1"
     parent:
     - "SSDF-RV-3"
     title: RV.3.4
