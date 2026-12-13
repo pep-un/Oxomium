@@ -3,9 +3,9 @@
 # Source copyright: ISO - You can purchase the standard for full details.
 - model: conformity.framework
   fields:
-    name: "ISO 22301:2019 — Business continuity management systems (outline)"
-    version: 2019
-    publish_by: ISO
+    name: "ISO22301 - Business Continuity Management Systems"
+    version: "2019"
+    publish_by: "ISO"
     type: INT
     language: en
     source_url: "https://www.iso.org/standard/75106.html"
@@ -15,7 +15,8 @@
     name: "ISO22301"
     order: 1
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent: null
     title: ISO 22301:2019 — Business continuity management systems — Requirements
       outline
@@ -33,7 +34,8 @@
     name: "ISO22301-4"
     order: 1
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301"
     title: Context of the organization
@@ -48,7 +50,8 @@
     name: "ISO22301-4-1"
     order: 1
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-4"
     title: Understanding the organization and its context
@@ -64,7 +67,8 @@
     name: "ISO22301-4-2"
     order: 2
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-4"
     title: Understanding the needs and expectations of interested parties
@@ -80,7 +84,8 @@
     name: "ISO22301-4-2-1"
     order: 1
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-4-2"
     title: General
@@ -96,7 +101,8 @@
     name: "ISO22301-4-2-2"
     order: 2
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-4-2"
     title: Legal and regulatory requirements
@@ -112,7 +118,8 @@
     name: "ISO22301-4-3"
     order: 3
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-4"
     title: Determining the scope of the business continuity management system
@@ -127,7 +134,8 @@
     name: "ISO22301-4-3-1"
     order: 1
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-4-3"
     title: General
@@ -143,7 +151,8 @@
     name: "ISO22301-4-3-2"
     order: 2
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-4-3"
     title: Scope of the business continuity management system
@@ -158,7 +167,8 @@
     name: "ISO22301-4-4"
     order: 4
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-4"
     title: Business continuity management system
@@ -173,7 +183,8 @@
     name: "ISO22301-5"
     order: 2
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301"
     title: Leadership
@@ -188,7 +199,8 @@
     name: "ISO22301-5-1"
     order: 1
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-5"
     title: Leadership and commitment
@@ -204,7 +216,8 @@
     name: "ISO22301-5-2"
     order: 2
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-5"
     title: Policy
@@ -219,7 +232,8 @@
     name: "ISO22301-5-2-1"
     order: 1
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-5-2"
     title: Establishing the business continuity policy
@@ -234,7 +248,8 @@
     name: "ISO22301-5-2-2"
     order: 2
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-5-2"
     title: Communicating the business continuity policy
@@ -250,7 +265,8 @@
     name: "ISO22301-5-3"
     order: 3
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-5"
     title: Roles, responsibilities and authorities
@@ -265,7 +281,8 @@
     name: "ISO22301-6"
     order: 3
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301"
     title: Planning
@@ -280,7 +297,8 @@
     name: "ISO22301-6-1"
     order: 1
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-6"
     title: Actions to address risks and opportunities
@@ -295,7 +313,8 @@
     name: "ISO22301-6-1-1"
     order: 1
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-6-1"
     title: Determining risks and opportunities
@@ -311,7 +330,8 @@
     name: "ISO22301-6-1-2"
     order: 2
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-6-1"
     title: Addressing risks and opportunities
@@ -326,7 +346,8 @@
     name: "ISO22301-6-2"
     order: 2
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-6"
     title: Business continuity objectives and planning to achieve them
@@ -341,7 +362,8 @@
     name: "ISO22301-6-2-1"
     order: 1
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-6-2"
     title: Establishing business continuity objectives
@@ -357,7 +379,8 @@
     name: "ISO22301-6-2-2"
     order: 2
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-6-2"
     title: Determining business continuity objectives
@@ -372,7 +395,8 @@
     name: "ISO22301-6-3"
     order: 3
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-6"
     title: Planning changes to the business continuity management system
@@ -387,7 +411,8 @@
     name: "ISO22301-7"
     order: 4
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301"
     title: Support
@@ -402,7 +427,8 @@
     name: "ISO22301-7-1"
     order: 1
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-7"
     title: Resources
@@ -417,7 +443,8 @@
     name: "ISO22301-7-2"
     order: 2
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-7"
     title: Competence
@@ -433,7 +460,8 @@
     name: "ISO22301-7-3"
     order: 3
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-7"
     title: Awareness
@@ -448,7 +476,8 @@
     name: "ISO22301-7-4"
     order: 4
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-7"
     title: Communication
@@ -463,7 +492,8 @@
     name: "ISO22301-7-5"
     order: 5
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-7"
     title: Documented information
@@ -478,7 +508,8 @@
     name: "ISO22301-7-5-1"
     order: 1
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-7-5"
     title: General
@@ -493,7 +524,8 @@
     name: "ISO22301-7-5-2"
     order: 2
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-7-5"
     title: Creating and updating
@@ -508,7 +540,8 @@
     name: "ISO22301-7-5-3"
     order: 3
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-7-5"
     title: Control of documented information
@@ -523,7 +556,8 @@
     name: "ISO22301-8"
     order: 5
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301"
     title: Operation
@@ -538,7 +572,8 @@
     name: "ISO22301-8-1"
     order: 1
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-8"
     title: Operational planning and control
@@ -553,7 +588,8 @@
     name: "ISO22301-8-2"
     order: 2
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-8"
     title: Business impact analysis and risk assessment
@@ -568,7 +604,8 @@
     name: "ISO22301-8-2-1"
     order: 1
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-8-2"
     title: General
@@ -583,7 +620,8 @@
     name: "ISO22301-8-2-2"
     order: 2
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-8-2"
     title: Business impact analysis
@@ -598,7 +636,8 @@
     name: "ISO22301-8-2-3"
     order: 3
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-8-2"
     title: Risk assessment
@@ -613,7 +652,8 @@
     name: "ISO22301-8-3"
     order: 3
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-8"
     title: Business continuity strategies and solutions
@@ -628,7 +668,8 @@
     name: "ISO22301-8-3-1"
     order: 1
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-8-3"
     title: General
@@ -643,7 +684,8 @@
     name: "ISO22301-8-3-2"
     order: 2
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-8-3"
     title: Identification of strategies and solutions
@@ -658,7 +700,8 @@
     name: "ISO22301-8-3-3"
     order: 3
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-8-3"
     title: Selection of strategies and solutions
@@ -673,7 +716,8 @@
     name: "ISO22301-8-3-4"
     order: 4
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-8-3"
     title: Resource requirements
@@ -688,7 +732,8 @@
     name: "ISO22301-8-3-5"
     order: 5
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-8-3"
     title: Implementation of solutions
@@ -703,7 +748,8 @@
     name: "ISO22301-8-4"
     order: 4
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-8"
     title: Business continuity plans and procedures
@@ -718,7 +764,8 @@
     name: "ISO22301-8-4-1"
     order: 1
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-8-4"
     title: General
@@ -733,7 +780,8 @@
     name: "ISO22301-8-4-2"
     order: 2
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-8-4"
     title: Response structure
@@ -748,7 +796,8 @@
     name: "ISO22301-8-4-3"
     order: 3
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-8-4"
     title: Warning and communication
@@ -763,7 +812,8 @@
     name: "ISO22301-8-4-4"
     order: 4
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-8-4"
     title: Business continuity plans
@@ -779,7 +829,8 @@
     name: "ISO22301-8-4-5"
     order: 5
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-8-4"
     title: Recovery
@@ -795,7 +846,8 @@
     name: "ISO22301-8-5"
     order: 5
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-8"
     title: Exercise programme
@@ -810,7 +862,8 @@
     name: "ISO22301-8-6"
     order: 6
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-8"
     title: Evaluation of business continuity documentation and capabilities
@@ -825,7 +878,8 @@
     name: "ISO22301-9"
     order: 6
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301"
     title: Performance evaluation
@@ -840,7 +894,8 @@
     name: "ISO22301-9-1"
     order: 1
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-9"
     title: Monitoring, measurement, analysis and evaluation
@@ -855,7 +910,8 @@
     name: "ISO22301-9-2"
     order: 2
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-9"
     title: Internal audit
@@ -870,7 +926,8 @@
     name: "ISO22301-9-2-1"
     order: 1
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-9-2"
     title: General
@@ -885,7 +942,8 @@
     name: "ISO22301-9-2-2"
     order: 2
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-9-2"
     title: Audit programme(s)
@@ -900,7 +958,8 @@
     name: "ISO22301-9-3"
     order: 3
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-9"
     title: Management review
@@ -915,7 +974,8 @@
     name: "ISO22301-9-3-1"
     order: 1
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-9-3"
     title: General
@@ -930,7 +990,8 @@
     name: "ISO22301-9-3-2"
     order: 2
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-9-3"
     title: Management review input
@@ -945,7 +1006,8 @@
     name: "ISO22301-9-3-3"
     order: 3
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-9-3"
     title: Management review outputs
@@ -960,7 +1022,8 @@
     name: "ISO22301-10"
     order: 7
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301"
     title: Improvement
@@ -975,7 +1038,8 @@
     name: "ISO22301-10-1"
     order: 1
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-10"
     title: Nonconformity and corrective action
@@ -990,7 +1054,8 @@
     name: "ISO22301-10-2"
     order: 2
     framework:
-    - "ISO 22301:2019 — Business continuity management systems (outline)"
+    - "ISO22301 - Business Continuity Management Systems"
+    - "2019"
     parent:
     - "ISO22301-10"
     title: Continual improvement
