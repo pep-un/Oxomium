@@ -175,7 +175,7 @@
                             </li>
                         </ul>
                         <div class="px-3 py-0 text-muted small d-flex align-items-center flex-wrap">
-                            <p>Oxomium v3.8</p>
+                            <p>Oxomium {% if oxomium_version %}v{{ oxomium_version }}{% else %}—{% endif %}</p>
                         </div>
                     </div>
                 </nav>
@@ -186,6 +186,13 @@
                     </div>
 
                     <div>
+                        {% if oxomium_demo_instance %}
+                            <div id="demo-notice" class="alert alert-warning">
+                                Demonstration instance: all changes are discarded every night at 03:00
+                                server time and on each release. Other visitors can see your changes and uploads.
+                                Do not enter real or sensitive data.
+                            </div>
+                        {% endif %}
                         {% include "includes/messages.html" %}
 
                         {% block content %}

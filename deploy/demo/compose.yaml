@@ -1,0 +1,56 @@
+name: oxomium-demo
+
+services:
+  web:
+    image: ${OXOMIUM_IMAGE_REF:?An image digest is required}
+    restart: unless-stopped
+    cpus: 2.0
+    mem_limit: 1g
+    pids_limit: 128
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,nodev,size=64m,mode=1777
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    network_mode: none
+    command: ["gunicorn", "--bind", "unix:/app/run/gunicorn.sock", "--umask", "0", "oxomium.wsgi:application"]
+    env_file: [.env]
+    environment:
+      DB_NAME: data/demo.sqlite3
+      MEDIA_ROOT: /app/media
+      STATIC_ROOT: /app/staticfiles
+      PYTHONDONTWRITEBYTECODE: "1"
+      DEMO_IMAGE_REF: ${OXOMIUM_IMAGE_REF:?An image digest is required}
+    volumes:
+      - type: bind
+        source: /var/opt/oxomium-demo/storage/data
+        target: /app/data
+        bind:
+          create_host_path: false
+      - type: bind
+        source: /var/opt/oxomium-demo/storage/media
+        target: /app/media
+        bind:
+          create_host_path: false
+      - type: bind
+        source: /var/opt/oxomium-demo/storage/staticfiles
+        target: /app/staticfiles
+        bind:
+          create_host_path: false
+      - type: bind
+        source: /var/opt/oxomium-demo/storage/run
+        target: /app/run
+        bind:
+          create_host_path: false
+    healthcheck:
+      test: ["CMD-SHELL", "test -S /app/run/gunicorn.sock && python manage.py check"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
+

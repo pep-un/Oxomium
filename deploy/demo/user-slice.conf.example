@@ -1,0 +1,5 @@
+# CI-only disposable-daemon fixture. Do not apply to a shared runtime account.
+[Slice]
+CPUQuota=300%
+MemoryMax=3G
+TasksMax=512

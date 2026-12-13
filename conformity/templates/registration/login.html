@@ -40,6 +40,13 @@
                 <i class="bi bi-hexagon-fill text-warning animated fadeIn2"></i>
                 <i class="bi bi-hexagon-fill text-success animated fadeIn3"></i>
             </h1>
+            {% if oxomium_demo_instance %}
+                <div id="demo-notice" class="alert alert-warning">
+                    Demonstration instance: all changes are discarded every night at 03:00
+                    server time and on each release. Other visitors can see your changes and uploads.
+                    Do not enter real or sensitive data.
+                </div>
+            {% endif %}
             {% csrf_token %}
             <input type="hidden" name="next" value="{{ next }}" />
             <div class="d-grid gap-2">
