@@ -10,7 +10,7 @@
     language: fr
 - model: conformity.requirement
   fields:
-    code: ITIL
+    code: "ITIL4"
     name: ITIL
     order: 1
     framework:
@@ -25,7 +25,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ITIL4-ROOT
+    code: "ROOT"
     name: ITIL-ITIL4-ROOT
     order: 1
     framework:
@@ -40,7 +40,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ITIL4-GEN
+    code: "GEN"
     name: ITIL-ITIL4-ROOT-ITIL4-GEN
     order: 1
     framework:
@@ -55,7 +55,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ITIL4GEN01
+    code: "01"
     name: ITIL-ITIL4-ROOT-ITIL4-GEN-ITIL4GEN01
     order: 1
     framework:
@@ -71,7 +71,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ITIL4GEN02
+    code: "02"
     name: ITIL-ITIL4-ROOT-ITIL4-GEN-ITIL4GEN02
     order: 2
     framework:
@@ -87,7 +87,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ITIL4GEN03
+    code: "03"
     name: ITIL-ITIL4-ROOT-ITIL4-GEN-ITIL4GEN03
     order: 3
     framework:
@@ -103,7 +103,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ITIL4GEN04
+    code: "04"
     name: ITIL-ITIL4-ROOT-ITIL4-GEN-ITIL4GEN04
     order: 4
     framework:
@@ -119,7 +119,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ITIL4GEN05
+    code: "05"
     name: ITIL-ITIL4-ROOT-ITIL4-GEN-ITIL4GEN05
     order: 5
     framework:
@@ -134,7 +134,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ITIL4GEN06
+    code: "06"
     name: ITIL-ITIL4-ROOT-ITIL4-GEN-ITIL4GEN06
     order: 6
     framework:
@@ -150,7 +150,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ITIL4GEN07
+    code: "07"
     name: ITIL-ITIL4-ROOT-ITIL4-GEN-ITIL4GEN07
     order: 7
     framework:
@@ -165,7 +165,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ITIL4GEN08
+    code: "08"
     name: ITIL-ITIL4-ROOT-ITIL4-GEN-ITIL4GEN08
     order: 8
     framework:
@@ -180,7 +180,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ITIL4GEN09
+    code: "09"
     name: ITIL-ITIL4-ROOT-ITIL4-GEN-ITIL4GEN09
     order: 9
     framework:
@@ -195,7 +195,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ITIL4GEN10
+    code: "10"
     name: ITIL-ITIL4-ROOT-ITIL4-GEN-ITIL4GEN10
     order: 10
     framework:
@@ -210,7 +210,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ITIL4GEN11
+    code: "11"
     name: ITIL-ITIL4-ROOT-ITIL4-GEN-ITIL4GEN11
     order: 11
     framework:
@@ -225,7 +225,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ITIL4GEN12
+    code: "12"
     name: ITIL-ITIL4-ROOT-ITIL4-GEN-ITIL4GEN12
     order: 12
     framework:
@@ -240,7 +240,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ITIL4GEN13
+    code: "13"
     name: ITIL-ITIL4-ROOT-ITIL4-GEN-ITIL4GEN13
     order: 13
     framework:
@@ -255,7 +255,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ITIL4GEN14
+    code: "14"
     name: ITIL-ITIL4-ROOT-ITIL4-GEN-ITIL4GEN14
     order: 14
     framework:
@@ -270,7 +270,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ITIL4-SVC
+    code: "SVC"
     name: ITIL-ITIL4-ROOT-ITIL4-SVC
     order: 2
     framework:
@@ -286,7 +286,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ITIL4SVC01
+    code: "01"
     name: ITIL-ITIL4-ROOT-ITIL4-SVC-ITIL4SVC01
     order: 1
     framework:
@@ -302,7 +302,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ITIL4SVC02
+    code: "02"
     name: ITIL-ITIL4-ROOT-ITIL4-SVC-ITIL4SVC02
     order: 2
     framework:
@@ -317,7 +317,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ITIL4SVC03
+    code: "03"
     name: ITIL-ITIL4-ROOT-ITIL4-SVC-ITIL4SVC03
     order: 3
     framework:
@@ -333,7 +333,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ITIL4SVC04
+    code: "04"
     name: ITIL-ITIL4-ROOT-ITIL4-SVC-ITIL4SVC04
     order: 4
     framework:
@@ -348,7 +348,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ITIL4SVC05
+    code: "05"
     name: ITIL-ITIL4-ROOT-ITIL4-SVC-ITIL4SVC05
     order: 5
     framework:
@@ -363,7 +363,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ITIL4SVC06
+    code: "06"
     name: ITIL-ITIL4-ROOT-ITIL4-SVC-ITIL4SVC06
     order: 6
     framework:
@@ -378,7 +378,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ITIL4SVC07
+    code: "07"
     name: ITIL-ITIL4-ROOT-ITIL4-SVC-ITIL4SVC07
     order: 7
     framework:
@@ -393,7 +393,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ITIL4SVC08
+    code: "08"
     name: ITIL-ITIL4-ROOT-ITIL4-SVC-ITIL4SVC08
     order: 8
     framework:
@@ -408,7 +408,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ITIL4SVC09
+    code: "09"
     name: ITIL-ITIL4-ROOT-ITIL4-SVC-ITIL4SVC09
     order: 9
     framework:
@@ -424,7 +424,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ITIL4SVC10
+    code: "10"
     name: ITIL-ITIL4-ROOT-ITIL4-SVC-ITIL4SVC10
     order: 10
     framework:
@@ -439,7 +439,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ITIL4SVC11
+    code: "11"
     name: ITIL-ITIL4-ROOT-ITIL4-SVC-ITIL4SVC11
     order: 11
     framework:
@@ -454,7 +454,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ITIL4SVC12
+    code: "12"
     name: ITIL-ITIL4-ROOT-ITIL4-SVC-ITIL4SVC12
     order: 12
     framework:
@@ -469,7 +469,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ITIL4SVC13
+    code: "13"
     name: ITIL-ITIL4-ROOT-ITIL4-SVC-ITIL4SVC13
     order: 13
     framework:
@@ -484,7 +484,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ITIL4SVC14
+    code: "14"
     name: ITIL-ITIL4-ROOT-ITIL4-SVC-ITIL4SVC14
     order: 14
     framework:
@@ -499,7 +499,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ITIL4SVC15
+    code: "15"
     name: ITIL-ITIL4-ROOT-ITIL4-SVC-ITIL4SVC15
     order: 15
     framework:
@@ -514,7 +514,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ITIL4SVC16
+    code: "16"
     name: ITIL-ITIL4-ROOT-ITIL4-SVC-ITIL4SVC16
     order: 16
     framework:
@@ -529,7 +529,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ITIL4SVC17
+    code: "17"
     name: ITIL-ITIL4-ROOT-ITIL4-SVC-ITIL4SVC17
     order: 17
     framework:
@@ -544,7 +544,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ITIL4-TECH
+    code: "TECH"
     name: ITIL-ITIL4-ROOT-ITIL4-TECH
     order: 3
     framework:
