@@ -10,7 +10,7 @@
     language: en
 - model: conformity.requirement
   fields:
-    code: NIST78
+    code: "80082F"
     name: NIST78
     order: 1
     framework:
@@ -52,7 +52,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AC-1
+    code: "1"
     name: NIST78-AC-AC-1
     order: 1
     framework:
@@ -70,7 +70,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AC-2
+    code: "2"
     name: NIST78-AC-AC-2
     order: 2
     framework:
@@ -87,7 +87,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AC-3
+    code: "3"
     name: NIST78-AC-AC-3
     order: 3
     framework:
@@ -104,7 +104,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AC-4
+    code: "4"
     name: NIST78-AC-AC-4
     order: 4
     framework:
@@ -121,7 +121,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AC-5
+    code: "5"
     name: NIST78-AC-AC-5
     order: 5
     framework:
@@ -138,7 +138,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AC-6
+    code: "6"
     name: NIST78-AC-AC-6
     order: 6
     framework:
@@ -155,7 +155,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AC-7
+    code: "7"
     name: NIST78-AC-AC-7
     order: 7
     framework:
@@ -171,7 +171,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AC-8
+    code: "8"
     name: NIST78-AC-AC-8
     order: 8
     framework:
@@ -188,7 +188,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AC-10
+    code: "10"
     name: NIST78-AC-AC-10
     order: 9
     framework:
@@ -204,7 +204,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AC-11
+    code: "11"
     name: NIST78-AC-AC-11
     order: 10
     framework:
@@ -220,7 +220,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AC-12
+    code: "12"
     name: NIST78-AC-AC-12
     order: 11
     framework:
@@ -236,7 +236,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AC-14
+    code: "14"
     name: NIST78-AC-AC-14
     order: 12
     framework:
@@ -253,7 +253,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AC-17
+    code: "17"
     name: NIST78-AC-AC-17
     order: 13
     framework:
@@ -269,7 +269,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AC-18
+    code: "18"
     name: NIST78-AC-AC-18
     order: 14
     framework:
@@ -285,7 +285,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AC-19
+    code: "19"
     name: NIST78-AC-AC-19
     order: 15
     framework:
@@ -301,7 +301,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AC-20
+    code: "20"
     name: NIST78-AC-AC-20
     order: 16
     framework:
@@ -317,7 +317,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AC-21
+    code: "21"
     name: NIST78-AC-AC-21
     order: 17
     framework:
@@ -334,7 +334,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AC-22
+    code: "22"
     name: NIST78-AC-AC-22
     order: 18
     framework:
@@ -366,7 +366,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AT-1
+    code: "1"
     name: NIST78-AT-AT-1
     order: 1
     framework:
@@ -385,7 +385,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AT-2
+    code: "2"
     name: NIST78-AT-AT-2
     order: 2
     framework:
@@ -405,7 +405,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AT-2(2)
+    code: "2(2)"
     name: NIST78-AT-AT-2(2)
     order: 3
     framework:
@@ -420,7 +420,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AT-2(3)
+    code: "2(3)"
     name: NIST78-AT-AT-2(3)
     order: 4
     framework:
@@ -435,7 +435,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AT-2(4)
+    code: "2(4)"
     name: NIST78-AT-AT-2(4)
     order: 5
     framework:
@@ -453,7 +453,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AT-3
+    code: "3"
     name: NIST78-AT-AT-3
     order: 6
     framework:
@@ -472,7 +472,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AT-4
+    code: "4"
     name: NIST78-AT-AT-4
     order: 7
     framework:
@@ -505,7 +505,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AU-1
+    code: "1"
     name: NIST78-AU-AU-1
     order: 1
     framework:
@@ -523,7 +523,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AU-2
+    code: "2"
     name: NIST78-AU-AU-2
     order: 2
     framework:
@@ -541,7 +541,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AU-3
+    code: "3"
     name: NIST78-AU-AU-3
     order: 3
     framework:
@@ -558,7 +558,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AU-4
+    code: "4"
     name: NIST78-AU-AU-4
     order: 4
     framework:
@@ -575,7 +575,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AU-5
+    code: "5"
     name: NIST78-AU-AU-5
     order: 5
     framework:
@@ -592,7 +592,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AU-6
+    code: "6"
     name: NIST78-AU-AU-6
     order: 6
     framework:
@@ -610,7 +610,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AU-7
+    code: "7"
     name: NIST78-AU-AU-7
     order: 7
     framework:
@@ -627,7 +627,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AU-8
+    code: "8"
     name: NIST78-AU-AU-8
     order: 8
     framework:
@@ -644,7 +644,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AU-9
+    code: "9"
     name: NIST78-AU-AU-9
     order: 9
     framework:
@@ -661,7 +661,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AU-10
+    code: "10"
     name: NIST78-AU-AU-10
     order: 10
     framework:
@@ -678,7 +678,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AU-11
+    code: "11"
     name: NIST78-AU-AU-11
     order: 11
     framework:
@@ -696,7 +696,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AU-12
+    code: "12"
     name: NIST78-AU-AU-12
     order: 12
     framework:
@@ -728,7 +728,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CA-1
+    code: "1"
     name: NIST78-CA-CA-1
     order: 1
     framework:
@@ -747,7 +747,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CA-2
+    code: "2"
     name: NIST78-CA-CA-2
     order: 2
     framework:
@@ -767,7 +767,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CA-3
+    code: "3"
     name: NIST78-CA-CA-3
     order: 3
     framework:
@@ -787,7 +787,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CA-5
+    code: "5"
     name: NIST78-CA-CA-5
     order: 4
     framework:
@@ -806,7 +806,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CA-6
+    code: "6"
     name: NIST78-CA-CA-6
     order: 5
     framework:
@@ -825,7 +825,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CA-7
+    code: "7"
     name: NIST78-CA-CA-7
     order: 6
     framework:
@@ -844,7 +844,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CA-8
+    code: "8"
     name: NIST78-CA-CA-8
     order: 7
     framework:
@@ -863,7 +863,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CA-9
+    code: "9"
     name: NIST78-CA-CA-9
     order: 8
     framework:
@@ -896,7 +896,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM-1
+    code: "1"
     name: NIST78-CM-CM-1
     order: 1
     framework:
@@ -915,7 +915,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM-2
+    code: "2"
     name: NIST78-CM-CM-2
     order: 2
     framework:
@@ -933,7 +933,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM-3
+    code: "3"
     name: NIST78-CM-CM-3
     order: 3
     framework:
@@ -951,7 +951,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM-4
+    code: "4"
     name: NIST78-CM-CM-4
     order: 4
     framework:
@@ -969,7 +969,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM-5
+    code: "5"
     name: NIST78-CM-CM-5
     order: 5
     framework:
@@ -987,7 +987,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM-6
+    code: "6"
     name: NIST78-CM-CM-6
     order: 6
     framework:
@@ -1005,7 +1005,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM-7
+    code: "7"
     name: NIST78-CM-CM-7
     order: 7
     framework:
@@ -1023,7 +1023,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM-8
+    code: "8"
     name: NIST78-CM-CM-8
     order: 8
     framework:
@@ -1041,7 +1041,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM-9
+    code: "9"
     name: NIST78-CM-CM-9
     order: 9
     framework:
@@ -1074,7 +1074,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CP-1
+    code: "1"
     name: NIST78-CP-CP-1
     order: 1
     framework:
@@ -1093,7 +1093,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CP-2
+    code: "2"
     name: NIST78-CP-CP-2
     order: 2
     framework:
@@ -1113,7 +1113,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CP-3
+    code: "3"
     name: NIST78-CP-CP-3
     order: 3
     framework:
@@ -1131,7 +1131,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CP-4
+    code: "4"
     name: NIST78-CP-CP-4
     order: 4
     framework:
@@ -1149,7 +1149,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CP-6
+    code: "6"
     name: NIST78-CP-CP-6
     order: 5
     framework:
@@ -1168,7 +1168,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CP-7
+    code: "7"
     name: NIST78-CP-CP-7
     order: 6
     framework:
@@ -1187,7 +1187,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CP-8
+    code: "8"
     name: NIST78-CP-CP-8
     order: 7
     framework:
@@ -1206,7 +1206,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CP-9
+    code: "9"
     name: NIST78-CP-CP-9
     order: 8
     framework:
@@ -1224,7 +1224,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CP-10
+    code: "10"
     name: NIST78-CP-CP-10
     order: 9
     framework:
@@ -1242,7 +1242,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CP-12
+    code: "12"
     name: NIST78-CP-CP-12
     order: 10
     framework:
@@ -1277,7 +1277,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-1
+    code: "1"
     name: NIST78-IA-IA-1
     order: 1
     framework:
@@ -1295,7 +1295,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-2
+    code: "2"
     name: NIST78-IA-IA-2
     order: 2
     framework:
@@ -1313,7 +1313,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-2(1)
+    code: "2(1)"
     name: NIST78-IA-IA-2(1)
     order: 3
     framework:
@@ -1328,7 +1328,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-2(2)
+    code: "2(2)"
     name: NIST78-IA-IA-2(2)
     order: 4
     framework:
@@ -1343,7 +1343,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-2(5)
+    code: "2(5)"
     name: NIST78-IA-IA-2(5)
     order: 5
     framework:
@@ -1359,7 +1359,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-2(8)
+    code: "2(8)"
     name: NIST78-IA-IA-2(8)
     order: 6
     framework:
@@ -1374,7 +1374,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-2(12)
+    code: "2(12)"
     name: NIST78-IA-IA-2(12)
     order: 7
     framework:
@@ -1389,7 +1389,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-3
+    code: "3"
     name: NIST78-IA-IA-3
     order: 8
     framework:
@@ -1407,7 +1407,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-3(1)
+    code: "3(1)"
     name: NIST78-IA-IA-3(1)
     order: 9
     framework:
@@ -1422,7 +1422,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-3(4)
+    code: "3(4)"
     name: NIST78-IA-IA-3(4)
     order: 10
     framework:
@@ -1437,7 +1437,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-4
+    code: "4"
     name: NIST78-IA-IA-4
     order: 11
     framework:
@@ -1454,7 +1454,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-4(4)
+    code: "4(4)"
     name: NIST78-IA-IA-4(4)
     order: 12
     framework:
@@ -1469,7 +1469,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-5
+    code: "5"
     name: NIST78-IA-IA-5
     order: 13
     framework:
@@ -1487,7 +1487,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-5(1)
+    code: "5(1)"
     name: NIST78-IA-IA-5(1)
     order: 14
     framework:
@@ -1502,7 +1502,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-5(2)
+    code: "5(2)"
     name: NIST78-IA-IA-5(2)
     order: 15
     framework:
@@ -1517,7 +1517,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-5(6)
+    code: "5(6)"
     name: NIST78-IA-IA-5(6)
     order: 16
     framework:
@@ -1532,7 +1532,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-6
+    code: "6"
     name: NIST78-IA-IA-6
     order: 17
     framework:
@@ -1549,7 +1549,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-7
+    code: "7"
     name: NIST78-IA-IA-7
     order: 18
     framework:
@@ -1567,7 +1567,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-8
+    code: "8"
     name: NIST78-IA-IA-8
     order: 19
     framework:
@@ -1584,7 +1584,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-8(1)
+    code: "8(1)"
     name: NIST78-IA-IA-8(1)
     order: 20
     framework:
@@ -1599,7 +1599,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-8(2)
+    code: "8(2)"
     name: NIST78-IA-IA-8(2)
     order: 21
     framework:
@@ -1614,7 +1614,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-8(4)
+    code: "8(4)"
     name: NIST78-IA-IA-8(4)
     order: 22
     framework:
@@ -1629,7 +1629,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-11
+    code: "11"
     name: NIST78-IA-IA-11
     order: 23
     framework:
@@ -1646,7 +1646,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-12
+    code: "12"
     name: NIST78-IA-IA-12
     order: 24
     framework:
@@ -1678,7 +1678,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IR-1
+    code: "1"
     name: NIST78-IR-IR-1
     order: 1
     framework:
@@ -1696,7 +1696,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IR-2
+    code: "2"
     name: NIST78-IR-IR-2
     order: 2
     framework:
@@ -1713,7 +1713,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IR-3
+    code: "3"
     name: NIST78-IR-IR-3
     order: 3
     framework:
@@ -1731,7 +1731,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IR-4
+    code: "4"
     name: NIST78-IR-IR-4
     order: 4
     framework:
@@ -1750,7 +1750,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IR-5
+    code: "5"
     name: NIST78-IR-IR-5
     order: 5
     framework:
@@ -1768,7 +1768,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IR-6
+    code: "6"
     name: NIST78-IR-IR-6
     order: 6
     framework:
@@ -1787,7 +1787,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IR-7
+    code: "7"
     name: NIST78-IR-IR-7
     order: 7
     framework:
@@ -1805,7 +1805,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IR-8
+    code: "8"
     name: NIST78-IR-IR-8
     order: 8
     framework:
@@ -1838,7 +1838,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MA-1
+    code: "1"
     name: NIST78-MA-MA-1
     order: 1
     framework:
@@ -1857,7 +1857,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MA-2
+    code: "2"
     name: NIST78-MA-MA-2
     order: 2
     framework:
@@ -1876,7 +1876,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MA-3
+    code: "3"
     name: NIST78-MA-MA-3
     order: 3
     framework:
@@ -1895,7 +1895,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MA-4
+    code: "4"
     name: NIST78-MA-MA-4
     order: 4
     framework:
@@ -1914,7 +1914,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MA-5
+    code: "5"
     name: NIST78-MA-MA-5
     order: 5
     framework:
@@ -1933,7 +1933,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MA-6
+    code: "6"
     name: NIST78-MA-MA-6
     order: 6
     framework:
@@ -1953,7 +1953,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MA-7
+    code: "7"
     name: NIST78-MA-MA-7
     order: 7
     framework:
@@ -1988,7 +1988,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MP-1
+    code: "1"
     name: NIST78-MP-MP-1
     order: 1
     framework:
@@ -2007,7 +2007,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MP-2
+    code: "2"
     name: NIST78-MP-MP-2
     order: 2
     framework:
@@ -2024,7 +2024,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MP-3
+    code: "3"
     name: NIST78-MP-MP-3
     order: 3
     framework:
@@ -2043,7 +2043,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MP-4
+    code: "4"
     name: NIST78-MP-MP-4
     order: 4
     framework:
@@ -2061,7 +2061,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MP-5
+    code: "5"
     name: NIST78-MP-MP-5
     order: 5
     framework:
@@ -2079,7 +2079,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MP-6
+    code: "6"
     name: NIST78-MP-MP-6
     order: 6
     framework:
@@ -2098,7 +2098,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MP-7
+    code: "7"
     name: NIST78-MP-MP-7
     order: 7
     framework:
@@ -2131,7 +2131,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PE-1
+    code: "1"
     name: NIST78-PE-PE-1
     order: 1
     framework:
@@ -2151,7 +2151,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PE-2
+    code: "2"
     name: NIST78-PE-PE-2
     order: 2
     framework:
@@ -2169,7 +2169,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PE-3
+    code: "3"
     name: NIST78-PE-PE-3
     order: 3
     framework:
@@ -2187,7 +2187,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PE-6
+    code: "6"
     name: NIST78-PE-PE-6
     order: 4
     framework:
@@ -2204,7 +2204,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PE-8
+    code: "8"
     name: NIST78-PE-PE-8
     order: 5
     framework:
@@ -2221,7 +2221,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PE-9
+    code: "9"
     name: NIST78-PE-PE-9
     order: 6
     framework:
@@ -2239,7 +2239,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PE-10
+    code: "10"
     name: NIST78-PE-PE-10
     order: 7
     framework:
@@ -2257,7 +2257,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PE-11
+    code: "11"
     name: NIST78-PE-PE-11
     order: 8
     framework:
@@ -2274,7 +2274,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PE-12
+    code: "12"
     name: NIST78-PE-PE-12
     order: 9
     framework:
@@ -2292,7 +2292,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PE-13
+    code: "13"
     name: NIST78-PE-PE-13
     order: 10
     framework:
@@ -2310,7 +2310,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PE-14
+    code: "14"
     name: NIST78-PE-PE-14
     order: 11
     framework:
@@ -2328,7 +2328,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PE-15
+    code: "15"
     name: NIST78-PE-PE-15
     order: 12
     framework:
@@ -2360,7 +2360,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PL-1
+    code: "1"
     name: NIST78-PL-PL-1
     order: 1
     framework:
@@ -2380,7 +2380,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PL-2
+    code: "2"
     name: NIST78-PL-PL-2
     order: 2
     framework:
@@ -2400,7 +2400,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PL-4
+    code: "4"
     name: NIST78-PL-PL-4
     order: 3
     framework:
@@ -2418,7 +2418,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PL-7
+    code: "7"
     name: NIST78-PL-PL-7
     order: 4
     framework:
@@ -2436,7 +2436,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PL-8
+    code: "8"
     name: NIST78-PL-PL-8
     order: 5
     framework:
@@ -2454,7 +2454,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PL-9
+    code: "9"
     name: NIST78-PL-PL-9
     order: 6
     framework:
@@ -2472,7 +2472,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PL-10
+    code: "10"
     name: NIST78-PL-PL-10
     order: 7
     framework:
@@ -2505,7 +2505,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PM-1
+    code: "1"
     name: NIST78-PM-PM-1
     order: 1
     framework:
@@ -2526,7 +2526,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PM-2
+    code: "2"
     name: NIST78-PM-PM-2
     order: 2
     framework:
@@ -2544,7 +2544,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PM-3
+    code: "3"
     name: NIST78-PM-PM-3
     order: 3
     framework:
@@ -2563,7 +2563,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PM-4
+    code: "4"
     name: NIST78-PM-PM-4
     order: 4
     framework:
@@ -2581,7 +2581,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PM-5
+    code: "5"
     name: NIST78-PM-PM-5
     order: 5
     framework:
@@ -2599,7 +2599,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PM-6
+    code: "6"
     name: NIST78-PM-PM-6
     order: 6
     framework:
@@ -2633,7 +2633,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PS-1
+    code: "1"
     name: NIST78-PS-PS-1
     order: 1
     framework:
@@ -2652,7 +2652,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PS-2
+    code: "2"
     name: NIST78-PS-PS-2
     order: 2
     framework:
@@ -2671,7 +2671,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PS-3
+    code: "3"
     name: NIST78-PS-PS-3
     order: 3
     framework:
@@ -2689,7 +2689,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PS-4
+    code: "4"
     name: NIST78-PS-PS-4
     order: 4
     framework:
@@ -2708,7 +2708,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PS-5
+    code: "5"
     name: NIST78-PS-PS-5
     order: 5
     framework:
@@ -2726,7 +2726,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PS-6
+    code: "6"
     name: NIST78-PS-PS-6
     order: 6
     framework:
@@ -2745,7 +2745,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PS-7
+    code: "7"
     name: NIST78-PS-PS-7
     order: 7
     framework:
@@ -2763,7 +2763,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PS-8
+    code: "8"
     name: NIST78-PS-PS-8
     order: 8
     framework:
@@ -2781,7 +2781,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PS-9
+    code: "9"
     name: NIST78-PS-PS-9
     order: 9
     framework:
@@ -2815,7 +2815,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: RA-1
+    code: "1"
     name: NIST78-RA-RA-1
     order: 1
     framework:
@@ -2834,7 +2834,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: RA-2
+    code: "2"
     name: NIST78-RA-RA-2
     order: 2
     framework:
@@ -2853,7 +2853,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: RA-3
+    code: "3"
     name: NIST78-RA-RA-3
     order: 3
     framework:
@@ -2872,7 +2872,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: RA-5
+    code: "5"
     name: NIST78-RA-RA-5
     order: 4
     framework:
@@ -2892,7 +2892,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: RA-9
+    code: "9"
     name: NIST78-RA-RA-9
     order: 5
     framework:
@@ -2926,7 +2926,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SA-1
+    code: "1"
     name: NIST78-SA-SA-1
     order: 1
     framework:
@@ -2944,7 +2944,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SA-2
+    code: "2"
     name: NIST78-SA-SA-2
     order: 2
     framework:
@@ -2963,7 +2963,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SA-3
+    code: "3"
     name: NIST78-SA-SA-3
     order: 3
     framework:
@@ -2982,7 +2982,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SA-4
+    code: "4"
     name: NIST78-SA-SA-4
     order: 4
     framework:
@@ -3001,7 +3001,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SA-5
+    code: "5"
     name: NIST78-SA-SA-5
     order: 5
     framework:
@@ -3035,7 +3035,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SC-1
+    code: "1"
     name: NIST78-SC-SC-1
     order: 1
     framework:
@@ -3054,7 +3054,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SC-2
+    code: "2"
     name: NIST78-SC-SC-2
     order: 2
     framework:
@@ -3073,7 +3073,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SC-3
+    code: "3"
     name: NIST78-SC-SC-3
     order: 3
     framework:
@@ -3092,7 +3092,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SC-4
+    code: "4"
     name: NIST78-SC-SC-4
     order: 4
     framework:
@@ -3111,7 +3111,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SC-5
+    code: "5"
     name: NIST78-SC-SC-5
     order: 5
     framework:
@@ -3130,7 +3130,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SC-7
+    code: "7"
     name: NIST78-SC-SC-7
     order: 6
     framework:
@@ -3148,7 +3148,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SC-8
+    code: "8"
     name: NIST78-SC-SC-8
     order: 7
     framework:
@@ -3166,7 +3166,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SC-10
+    code: "10"
     name: NIST78-SC-SC-10
     order: 8
     framework:
@@ -3184,7 +3184,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SC-12
+    code: "12"
     name: NIST78-SC-SC-12
     order: 9
     framework:
@@ -3203,7 +3203,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SC-15
+    code: "15"
     name: NIST78-SC-SC-15
     order: 10
     framework:
@@ -3222,7 +3222,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SC-28
+    code: "28"
     name: NIST78-SC-SC-28
     order: 11
     framework:
@@ -3240,7 +3240,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SC-45
+    code: "45"
     name: NIST78-SC-SC-45
     order: 12
     framework:
@@ -3259,7 +3259,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SC-47
+    code: "47"
     name: NIST78-SC-SC-47
     order: 13
     framework:
@@ -3293,7 +3293,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SI-1
+    code: "1"
     name: NIST78-SI-SI-1
     order: 1
     framework:
@@ -3312,7 +3312,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SI-2
+    code: "2"
     name: NIST78-SI-SI-2
     order: 2
     framework:
@@ -3332,7 +3332,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SI-3
+    code: "3"
     name: NIST78-SI-SI-3
     order: 3
     framework:
@@ -3351,7 +3351,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SI-4
+    code: "4"
     name: NIST78-SI-SI-4
     order: 4
     framework:
@@ -3370,7 +3370,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SI-5
+    code: "5"
     name: NIST78-SI-SI-5
     order: 5
     framework:
@@ -3389,7 +3389,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SI-6
+    code: "6"
     name: NIST78-SI-SI-6
     order: 6
     framework:
@@ -3407,7 +3407,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SI-7
+    code: "7"
     name: NIST78-SI-SI-7
     order: 7
     framework:
@@ -3425,7 +3425,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SI-8
+    code: "8"
     name: NIST78-SI-SI-8
     order: 8
     framework:
@@ -3443,7 +3443,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SI-10
+    code: "10"
     name: NIST78-SI-SI-10
     order: 9
     framework:
@@ -3462,7 +3462,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SI-11
+    code: "11"
     name: NIST78-SI-SI-11
     order: 10
     framework:
@@ -3480,7 +3480,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SI-12
+    code: "12"
     name: NIST78-SI-SI-12
     order: 11
     framework:
@@ -3498,7 +3498,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SI-13
+    code: "13"
     name: NIST78-SI-SI-13
     order: 12
     framework:
@@ -3531,7 +3531,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SR-1
+    code: "1"
     name: NIST78-SR-SR-1
     order: 1
     framework:
@@ -3549,7 +3549,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SR-2
+    code: "2"
     name: NIST78-SR-SR-2
     order: 2
     framework:
@@ -3568,7 +3568,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SR-3
+    code: "3"
     name: NIST78-SR-SR-3
     order: 3
     framework:
@@ -3586,7 +3586,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SR-5
+    code: "5"
     name: NIST78-SR-SR-5
     order: 4
     framework:
@@ -3605,7 +3605,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SR-6
+    code: "6"
     name: NIST78-SR-SR-6
     order: 5
     framework:
@@ -3623,7 +3623,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SR-8
+    code: "8"
     name: NIST78-SR-SR-8
     order: 6
     framework:
@@ -3643,7 +3643,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SR-9
+    code: "9"
     name: NIST78-SR-SR-9
     order: 7
     framework:
@@ -3662,7 +3662,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SR-10
+    code: "10"
     name: NIST78-SR-SR-10
     order: 8
     framework:
@@ -3681,7 +3681,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SR-11
+    code: "11"
     name: NIST78-SR-SR-11
     order: 9
     framework:
@@ -3700,7 +3700,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SR-12
+    code: "12"
     name: NIST78-SR-SR-12
     order: 10
     framework:
