@@ -3,9 +3,9 @@
 # Source copyright: With the exception of material marked as copyrighted, information presented on NIST sites are considered public information and may be distributed or copied.
 - model: conformity.framework
   fields:
-    name: "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
-    version: 2
-    publish_by: NIST
+    name: "SP 800-66 - HIPAA Security Rule"
+    version: "2"
+    publish_by: "NIST"
     type: RECO
     language: en
     source_url: "https://doi.org/10.6028/NIST.SP.800-66r2"
@@ -15,7 +15,8 @@
     name: "80066R2"
     order: 1
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent: null
     title: NIST SP-800-66 rev2 (HIPAA)
     description: 'Implementing the Health Insurance Portability and Accountability
@@ -32,7 +33,8 @@
     name: "80066R2-HIPAA"
     order: 1
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2"
     title: NIST SP-800-66 rev2 (HIPAA)
@@ -50,7 +52,8 @@
     name: "80066R2-HIPAA-164.308"
     order: 1
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA"
     title: '164.308'
@@ -71,7 +74,8 @@
     name: "80066R2-HIPAA-164.308-A1"
     order: 1
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308"
     title: 164.308(a)(1)
@@ -89,7 +93,8 @@
     name: "80066R2-HIPAA-164.308-A1-ACT1"
     order: 1
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A1"
     title: 1. Identify all ePHI and Relevant Information Systems
@@ -123,7 +128,8 @@
     name: "80066R2-HIPAA-164.308-A1-ACT2"
     order: 2
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A1"
     title: 2. Conduct Risk Assessment
@@ -140,7 +146,8 @@
     name: "80066R2-HIPAA-164.308-A1-SPEC3"
     order: 3
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A1"
     title: Implementation Specification (Required)
@@ -157,7 +164,8 @@
     name: "80066R2-HIPAA-164.308-A1-ACT3"
     order: 4
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A1"
     title: 3. Implement a Risk Management Program
@@ -189,7 +197,8 @@
     name: "80066R2-HIPAA-164.308-A1-SPEC5"
     order: 5
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A1"
     title: Implementation Specification (Required)
@@ -205,7 +214,8 @@
     name: "80066R2-HIPAA-164.308-A1-ACT4"
     order: 6
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A1"
     title: 4. Acquire IT Systems and Services
@@ -228,7 +238,8 @@
     name: "80066R2-HIPAA-164.308-A1-ACT5"
     order: 7
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A1"
     title: 5. Create and Deploy Policies and Procedures
@@ -255,7 +266,8 @@
     name: "80066R2-HIPAA-164.308-A1-ACT6"
     order: 8
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A1"
     title: 6. Develop and Implement a Sanction Policy
@@ -279,7 +291,8 @@
     name: "80066R2-HIPAA-164.308-A1-SPEC9"
     order: 9
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A1"
     title: Implementation Specification (Required)
@@ -296,7 +309,8 @@
     name: "80066R2-HIPAA-164.308-A1-ACT7"
     order: 10
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A1"
     title: 7. Develop and Deploy the Information System Activity Review Process
@@ -317,7 +331,8 @@
     name: "80066R2-HIPAA-164.308-A1-SPEC11"
     order: 11
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A1"
     title: Implementation Specification (Required)
@@ -334,7 +349,8 @@
     name: "80066R2-HIPAA-164.308-A1-ACT8"
     order: 12
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A1"
     title: 8. Develop Appropriate Standard Operating Procedures
@@ -350,7 +366,8 @@
     name: "80066R2-HIPAA-164.308-A1-ACT9"
     order: 13
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A1"
     title: 9. Implement the Information System Activity Review and Audit Process
@@ -368,7 +385,8 @@
     name: "80066R2-HIPAA-164.308-A2"
     order: 2
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308"
     title: 164.308(a)(2)
@@ -387,7 +405,8 @@
     name: "80066R2-HIPAA-164.308-A2-ACT1"
     order: 1
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A2"
     title: 1. Select a Security Official to be Assigned Responsibility for HIPAA Security
@@ -406,7 +425,8 @@
     name: "80066R2-HIPAA-164.308-A2-ACT2"
     order: 2
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A2"
     title: 2. Assign and Document the Individual’s Responsibility
@@ -425,7 +445,8 @@
     name: "80066R2-HIPAA-164.308-A3"
     order: 3
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308"
     title: 164.308(a)(3)
@@ -446,7 +467,8 @@
     name: "80066R2-HIPAA-164.308-A3-ACT1"
     order: 1
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A3"
     title: 1. Implement Policies and Procedures for Authorization and/or Supervision
@@ -462,7 +484,8 @@
     name: "80066R2-HIPAA-164.308-A3-SPEC2"
     order: 2
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A3"
     title: Implementation Specification (Addressable)
@@ -478,7 +501,8 @@
     name: "80066R2-HIPAA-164.308-A3-ACT2"
     order: 3
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A3"
     title: 2. Establish Clear Job Descriptions and Responsibilities
@@ -501,7 +525,8 @@
     name: "80066R2-HIPAA-164.308-A3-ACT3"
     order: 4
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A3"
     title: 3. Establish Criteria and Procedures for Hiring and Assigning Tasks
@@ -522,7 +547,8 @@
     name: "80066R2-HIPAA-164.308-A3-ACT4"
     order: 5
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A3"
     title: 4. Establish a Workforce Clearance Procedure
@@ -545,7 +571,8 @@
     name: "80066R2-HIPAA-164.308-A3-SPEC6"
     order: 6
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A3"
     title: Implementation Specification (Addressable)
@@ -561,7 +588,8 @@
     name: "80066R2-HIPAA-164.308-A3-ACT5"
     order: 7
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A3"
     title: 5. Establish Termination Procedures
@@ -587,7 +615,8 @@
     name: "80066R2-HIPAA-164.308-A3-SPEC8"
     order: 8
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A3"
     title: Implementation Specification (Addressable)
@@ -604,7 +633,8 @@
     name: "80066R2-HIPAA-164.308-A4"
     order: 4
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308"
     title: 164.308(a)(4)
@@ -623,7 +653,8 @@
     name: "80066R2-HIPAA-164.308-A4-ACT1"
     order: 1
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A4"
     title: 1. Isolate Healthcare Clearinghouse Functions
@@ -649,7 +680,8 @@
     name: "80066R2-HIPAA-164.308-A4-SPEC2"
     order: 2
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A4"
     title: Implementation Specification (Required)
@@ -666,7 +698,8 @@
     name: "80066R2-HIPAA-164.308-A4-ACT2"
     order: 3
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A4"
     title: 2. Implement Policies and Procedures for Authorizing Access
@@ -714,7 +747,8 @@
     name: "80066R2-HIPAA-164.308-A4-SPEC4"
     order: 4
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A4"
     title: Implementation Specification (Addressable)
@@ -731,7 +765,8 @@
     name: "80066R2-HIPAA-164.308-A4-ACT3"
     order: 5
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A4"
     title: 3. Implement Policies and Procedures for Access Establishment and Modification
@@ -763,7 +798,8 @@
     name: "80066R2-HIPAA-164.308-A4-SPEC6"
     order: 6
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A4"
     title: Implementation Specification (Addressable)
@@ -781,7 +817,8 @@
     name: "80066R2-HIPAA-164.308-A4-ACT4"
     order: 7
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A4"
     title: 4. Evaluate Existing Security Measures Related to Access Controls
@@ -803,7 +840,8 @@
     name: "80066R2-HIPAA-164.308-A5"
     order: 5
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308"
     title: 164.308(a)(5)
@@ -821,7 +859,8 @@
     name: "80066R2-HIPAA-164.308-A5-ACT1"
     order: 1
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A5"
     title: 1. Conduct a Training Needs Assessment
@@ -846,7 +885,8 @@
     name: "80066R2-HIPAA-164.308-A5-ACT2"
     order: 2
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A5"
     title: 2. Develop and Approve a Training Strategy and a Plan
@@ -870,7 +910,8 @@
     name: "80066R2-HIPAA-164.308-A5-ACT3"
     order: 3
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A5"
     title: 3. Protection from Malicious Software, Login Monitoring, and Password Management
@@ -891,7 +932,8 @@
     name: "80066R2-HIPAA-164.308-A5-SPEC4"
     order: 4
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A5"
     title: Implementation Specification (Protection from Malicious Software)
@@ -907,7 +949,8 @@
     name: "80066R2-HIPAA-164.308-A5-SPEC5"
     order: 5
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A5"
     title: Implementation Specification (Log-in Monitoring)
@@ -923,7 +966,8 @@
     name: "80066R2-HIPAA-164.308-A5-SPEC6"
     order: 6
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A5"
     title: Implementation Specification (Password Management)
@@ -939,7 +983,8 @@
     name: "80066R2-HIPAA-164.308-A5-ACT4"
     order: 7
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A5"
     title: 4. Develop Appropriate Awareness and Training Content, Materials, and Methods
@@ -969,7 +1014,8 @@
     name: "80066R2-HIPAA-164.308-A5-ACT5"
     order: 8
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A5"
     title: 5. Implement the Training
@@ -989,7 +1035,8 @@
     name: "80066R2-HIPAA-164.308-A5-ACT6"
     order: 9
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A5"
     title: 6. Implement Security Reminders
@@ -1011,7 +1058,8 @@
     name: "80066R2-HIPAA-164.308-A5-SPEC10"
     order: 10
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A5"
     title: Implementation Specification (Addressable)
@@ -1026,7 +1074,8 @@
     name: "80066R2-HIPAA-164.308-A5-ACT7"
     order: 11
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A5"
     title: 7. Monitor and Evaluate the Training Plan
@@ -1055,7 +1104,8 @@
     name: "80066R2-HIPAA-164.308-A6"
     order: 6
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308"
     title: 164.308(a)(6)
@@ -1072,7 +1122,8 @@
     name: "80066R2-HIPAA-164.308-A6-ACT1"
     order: 1
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A6"
     title: 1. Determine the Goals of Incident Response
@@ -1106,7 +1157,8 @@
     name: "80066R2-HIPAA-164.308-A6-ACT2"
     order: 2
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A6"
     title: 2. Develop and Deploy an Incident Response Team or Other Reasonable and
@@ -1133,7 +1185,8 @@
     name: "80066R2-HIPAA-164.308-A6-ACT3"
     order: 3
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A6"
     title: 3. Develop and Implement Policy and Procedures to Respond to and Report
@@ -1172,7 +1225,8 @@
     name: "80066R2-HIPAA-164.308-A6-SPEC4"
     order: 4
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A6"
     title: Implementation Specification (Required)
@@ -1190,7 +1244,8 @@
     name: "80066R2-HIPAA-164.308-A6-ACT4"
     order: 5
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A6"
     title: 4. Incorporate Post-Incident Analysis into Updates and Revisions
@@ -1215,7 +1270,8 @@
     name: "80066R2-HIPAA-164.308-A7"
     order: 7
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308"
     title: 164.308(a)(7)
@@ -1235,7 +1291,8 @@
     name: "80066R2-HIPAA-164.308-A7-ACT1"
     order: 1
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A7"
     title: 1. Develop a Contingency Planning Policy
@@ -1258,7 +1315,8 @@
     name: "80066R2-HIPAA-164.308-A7-ACT2"
     order: 2
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A7"
     title: 2. Conduct an Applications and Data Criticality Analysis
@@ -1299,7 +1357,8 @@
     name: "80066R2-HIPAA-164.308-A7-SPEC3"
     order: 3
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A7"
     title: Implementation Specification (Addressable)
@@ -1315,7 +1374,8 @@
     name: "80066R2-HIPAA-164.308-A7-ACT3"
     order: 4
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A7"
     title: 3. Identify Preventive Measures
@@ -1335,7 +1395,8 @@
     name: "80066R2-HIPAA-164.308-A7-ACT4"
     order: 5
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A7"
     title: 4. Develop Recovery Strategy
@@ -1357,7 +1418,8 @@
     name: "80066R2-HIPAA-164.308-A7-ACT5"
     order: 6
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A7"
     title: 5. Data Backup Plan and Disaster Recovery Plan
@@ -1376,7 +1438,8 @@
     name: "80066R2-HIPAA-164.308-A7-SPEC7"
     order: 7
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A7"
     title: Implementation Specification (Required)
@@ -1392,7 +1455,8 @@
     name: "80066R2-HIPAA-164.308-A7-SPEC8"
     order: 8
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A7"
     title: Implementation Specification (Required)
@@ -1408,7 +1472,8 @@
     name: "80066R2-HIPAA-164.308-A7-ACT6"
     order: 9
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A7"
     title: 6. Develop and Implement an Emergency Mode Operation Plan
@@ -1430,7 +1495,8 @@
     name: "80066R2-HIPAA-164.308-A7-SPEC10"
     order: 10
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A7"
     title: Implementation Specification (Required)
@@ -1447,7 +1513,8 @@
     name: "80066R2-HIPAA-164.308-A7-ACT7"
     order: 11
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A7"
     title: 7. Testing and Revision Procedure
@@ -1482,7 +1549,8 @@
     name: "80066R2-HIPAA-164.308-A7-SPEC12"
     order: 12
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A7"
     title: Implementation Specification (Addressable)
@@ -1498,7 +1566,8 @@
     name: "80066R2-HIPAA-164.308-A8"
     order: 8
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308"
     title: 164.308(a)(8)
@@ -1520,7 +1589,8 @@
     name: "80066R2-HIPAA-164.308-A8-ACT1"
     order: 1
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A8"
     title: 1. Determine Whether Internal or External Evaluation is Most Appropriate
@@ -1545,7 +1615,8 @@
     name: "80066R2-HIPAA-164.308-A8-ACT2"
     order: 2
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A8"
     title: 2. Develop Standards and Measurements for Reviewing All Standards and Implementation
@@ -1589,7 +1660,8 @@
     name: "80066R2-HIPAA-164.308-A8-ACT3"
     order: 3
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A8"
     title: 3. Conduct Evaluation
@@ -1632,7 +1704,8 @@
     name: "80066R2-HIPAA-164.308-A8-ACT4"
     order: 4
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A8"
     title: 4. Document Results
@@ -1663,7 +1736,8 @@
     name: "80066R2-HIPAA-164.308-A8-ACT5"
     order: 5
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-A8"
     title: 5. Repeat Evaluations Periodically
@@ -1687,7 +1761,8 @@
     name: "80066R2-HIPAA-164.308-B1"
     order: 9
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308"
     title: 164.308(b)(1)
@@ -1709,7 +1784,8 @@
     name: "80066R2-HIPAA-164.308-B1-ACT1"
     order: 1
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-B1"
     title: 1. Identify Entities that are Business Associates Under the HIPAA Security
@@ -1738,7 +1814,8 @@
     name: "80066R2-HIPAA-164.308-B1-ACT2"
     order: 2
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-B1"
     title: 2. Establish a Process for Measuring Contract Performance and Terminating
@@ -1758,7 +1835,8 @@
     name: "80066R2-HIPAA-164.308-B1-ACT3"
     order: 3
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-B1"
     title: 3. Written Contract or Other Arrangement
@@ -1791,7 +1869,8 @@
     name: "80066R2-HIPAA-164.308-B1-SPEC4"
     order: 4
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.308-B1"
     title: Implementation Specification (Required)
@@ -1810,7 +1889,8 @@
     name: "80066R2-HIPAA-164.310"
     order: 2
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA"
     title: '164.310'
@@ -1829,7 +1909,8 @@
     name: "80066R2-HIPAA-164.310-A"
     order: 1
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.310"
     title: 164.310(a)
@@ -1848,7 +1929,8 @@
     name: "80066R2-HIPAA-164.310-A-ACT1"
     order: 1
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.310-A"
     title: 1. Conduct an Analysis of Existing Physical Security Vulnerabilities
@@ -1872,7 +1954,8 @@
     name: "80066R2-HIPAA-164.310-A-ACT2"
     order: 2
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.310-A"
     title: 2. Identify Corrective Measures
@@ -1894,7 +1977,8 @@
     name: "80066R2-HIPAA-164.310-A-ACT3"
     order: 3
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.310-A"
     title: 3. Develop a Facility Security Plan
@@ -1921,7 +2005,8 @@
     name: "80066R2-HIPAA-164.310-A-SPEC4"
     order: 4
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.310-A"
     title: Implementation Specification (Addressable)
@@ -1937,7 +2022,8 @@
     name: "80066R2-HIPAA-164.310-A-ACT4"
     order: 5
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.310-A"
     title: 4. Develop Access Control and Validation Procedures
@@ -1958,7 +2044,8 @@
     name: "80066R2-HIPAA-164.310-A-SPEC6"
     order: 6
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.310-A"
     title: Implementation Specification (Addressable)
@@ -1975,7 +2062,8 @@
     name: "80066R2-HIPAA-164.310-A-ACT5"
     order: 7
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.310-A"
     title: 5. Establish Contingency Operations Procedures
@@ -1992,7 +2080,8 @@
     name: "80066R2-HIPAA-164.310-A-SPEC8"
     order: 8
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.310-A"
     title: Implementation Specification (Addressable)
@@ -2009,7 +2098,8 @@
     name: "80066R2-HIPAA-164.310-A-ACT6"
     order: 9
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.310-A"
     title: 6. Maintain Maintenance Records
@@ -2026,7 +2116,8 @@
     name: "80066R2-HIPAA-164.310-A-SPEC10"
     order: 10
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.310-A"
     title: Implementation Specification (Addressable)
@@ -2043,7 +2134,8 @@
     name: "80066R2-HIPAA-164.310-B"
     order: 2
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.310"
     title: 164.310(b)
@@ -2063,7 +2155,8 @@
     name: "80066R2-HIPAA-164.310-B-ACT1"
     order: 1
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.310-B"
     title: 1. Identify Workstation and Device Types and Functions or Uses
@@ -2094,7 +2187,8 @@
     name: "80066R2-HIPAA-164.310-B-ACT2"
     order: 2
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.310-B"
     title: 2. Identify the Expected Performance of Each Type of Workstation and Device
@@ -2110,7 +2204,8 @@
     name: "80066R2-HIPAA-164.310-B-ACT3"
     order: 3
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.310-B"
     title: 3. Analyze Physical Surroundings for Physical Attributes
@@ -2131,7 +2226,8 @@
     name: "80066R2-HIPAA-164.310-C"
     order: 3
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.310"
     title: 164.310(c)
@@ -2149,7 +2245,8 @@
     name: "80066R2-HIPAA-164.310-C-ACT1"
     order: 1
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.310-C"
     title: 1. Identify All Methods of Physical Access to Workstations and Devices
@@ -2171,7 +2268,8 @@
     name: "80066R2-HIPAA-164.310-C-ACT2"
     order: 2
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.310-C"
     title: 2. Analyze the Risks Associated with Each Type of Access
@@ -2187,7 +2285,8 @@
     name: "80066R2-HIPAA-164.310-C-ACT3"
     order: 3
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.310-C"
     title: 3. Identify and Implement Physical Safeguards for Workstations and Devices
@@ -2208,7 +2307,8 @@
     name: "80066R2-HIPAA-164.310-D"
     order: 4
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.310"
     title: 164.310(d)
@@ -2228,7 +2328,8 @@
     name: "80066R2-HIPAA-164.310-D-ACT1"
     order: 1
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.310-D"
     title: 1. Implement Methods for the Final Disposal of ePHI
@@ -2251,7 +2352,8 @@
     name: "80066R2-HIPAA-164.310-D-SPEC2"
     order: 2
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.310-D"
     title: Implementation Specification (Required)
@@ -2267,7 +2369,8 @@
     name: "80066R2-HIPAA-164.310-D-ACT2"
     order: 3
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.310-D"
     title: 2. Develop and Implement Procedures for the Reuse of Electronic Media
@@ -2294,7 +2397,8 @@
     name: "80066R2-HIPAA-164.310-D-SPEC4"
     order: 4
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.310-D"
     title: Implementation Specification (Required)
@@ -2310,7 +2414,8 @@
     name: "80066R2-HIPAA-164.310-D-ACT3"
     order: 5
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.310-D"
     title: 3. Maintain Accountability for Hardware and Electronic Media
@@ -2334,7 +2439,8 @@
     name: "80066R2-HIPAA-164.310-D-SPEC6"
     order: 6
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.310-D"
     title: Implementation Specification (Addressable)
@@ -2350,7 +2456,8 @@
     name: "80066R2-HIPAA-164.310-D-ACT4"
     order: 7
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.310-D"
     title: 4. Develop Data Backup and Storage Procedures
@@ -2370,7 +2477,8 @@
     name: "80066R2-HIPAA-164.310-D-SPEC8"
     order: 8
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.310-D"
     title: Implementation Specification (Addressable)
@@ -2386,7 +2494,8 @@
     name: "80066R2-HIPAA-164.312"
     order: 3
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA"
     title: '164.312'
@@ -2404,7 +2513,8 @@
     name: "80066R2-HIPAA-164.312-A"
     order: 1
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312"
     title: 164.312(a)
@@ -2424,7 +2534,8 @@
     name: "80066R2-HIPAA-164.312-A-ACT1"
     order: 1
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312-A"
     title: 1. Analyze Workloads and Operations to Identify the Access Needs of All
@@ -2447,7 +2558,8 @@
     name: "80066R2-HIPAA-164.312-A-ACT2"
     order: 2
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312-A"
     title: 2. Identify Technical Access Control Capabilities
@@ -2471,7 +2583,8 @@
     name: "80066R2-HIPAA-164.312-A-ACT3"
     order: 3
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312-A"
     title: 3. Ensure that All System Users Have Been Assigned a Unique Identifier
@@ -2494,7 +2607,8 @@
     name: "80066R2-HIPAA-164.312-A-SPEC4"
     order: 4
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312-A"
     title: Implementation Specification (Required)
@@ -2510,7 +2624,8 @@
     name: "80066R2-HIPAA-164.312-A-ACT4"
     order: 5
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312-A"
     title: 4. Develop Access Control Policy  and Procedures
@@ -2529,7 +2644,8 @@
     name: "80066R2-HIPAA-164.312-A-ACT5"
     order: 6
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312-A"
     title: 5. Implement Access Control Procedures Using Selected Hardware and Software
@@ -2545,7 +2661,8 @@
     name: "80066R2-HIPAA-164.312-A-ACT6"
     order: 7
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312-A"
     title: 6. Review and Update Access for Users and Processes
@@ -2572,7 +2689,8 @@
     name: "80066R2-HIPAA-164.312-A-ACT7"
     order: 8
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312-A"
     title: 7. Establish an Emergency Access Procedure
@@ -2592,7 +2710,8 @@
     name: "80066R2-HIPAA-164.312-A-SPEC9"
     order: 9
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312-A"
     title: Implementation Specification (Required)
@@ -2608,7 +2727,8 @@
     name: "80066R2-HIPAA-164.312-A-ACT8"
     order: 10
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312-A"
     title: 8. Automatic Logoff and Encryption and Decryption
@@ -2624,7 +2744,8 @@
     name: "80066R2-HIPAA-164.312-A-SPEC11"
     order: 11
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312-A"
     title: Implementation Specification (Automatic Logoff)
@@ -2640,7 +2761,8 @@
     name: "80066R2-HIPAA-164.312-A-SPEC12"
     order: 12
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312-A"
     title: Implementation Specification (Encryption and Decryption)
@@ -2656,7 +2778,8 @@
     name: "80066R2-HIPAA-164.312-A-ACT9"
     order: 13
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312-A"
     title: 9. Terminate Access if it is No Longer Required
@@ -2676,7 +2799,8 @@
     name: "80066R2-HIPAA-164.312-B"
     order: 2
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312"
     title: 164.312(b)
@@ -2695,7 +2819,8 @@
     name: "80066R2-HIPAA-164.312-B-ACT1"
     order: 1
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312-B"
     title: 1. Determine the Activities that Will Be Tracked or Audited
@@ -2716,7 +2841,8 @@
     name: "80066R2-HIPAA-164.312-B-ACT2"
     order: 2
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312-B"
     title: 2. Select the Tools that Will Be Deployed for Auditing and System Activity
@@ -2733,7 +2859,8 @@
     name: "80066R2-HIPAA-164.312-B-ACT3"
     order: 3
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312-B"
     title: 3. Develop and Deploy the Information System Activity Review/Audit Policy
@@ -2749,7 +2876,8 @@
     name: "80066R2-HIPAA-164.312-B-ACT4"
     order: 4
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312-B"
     title: 4. Develop Appropriate Standard Operating Procedures
@@ -2769,7 +2897,8 @@
     name: "80066R2-HIPAA-164.312-B-ACT5"
     order: 5
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312-B"
     title: 5. Implement the Audit/System Activity Review Process
@@ -2786,7 +2915,8 @@
     name: "80066R2-HIPAA-164.312-C"
     order: 3
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312"
     title: 164.312(c)
@@ -2804,7 +2934,8 @@
     name: "80066R2-HIPAA-164.312-C-ACT1"
     order: 1
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312-C"
     title: 1. Identify All Users Who Have Been Authorized to Access ePHI
@@ -2824,7 +2955,8 @@
     name: "80066R2-HIPAA-164.312-C-ACT2"
     order: 2
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312-C"
     title: 2. Identify Any Possible Unauthorized Sources that May Be Able to Intercept
@@ -2848,7 +2980,8 @@
     name: "80066R2-HIPAA-164.312-C-ACT3"
     order: 3
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312-C"
     title: 3. Develop the Integrity Policy and Requirements
@@ -2864,7 +2997,8 @@
     name: "80066R2-HIPAA-164.312-C-ACT4"
     order: 4
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312-C"
     title: 4. Implement Procedures to Address These Requirements
@@ -2884,7 +3018,8 @@
     name: "80066R2-HIPAA-164.312-C-ACT5"
     order: 5
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312-C"
     title: 5. Implement a Mechanism to Authenticate ePHI
@@ -2903,7 +3038,8 @@
     name: "80066R2-HIPAA-164.312-C-SPEC6"
     order: 6
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312-C"
     title: Implementation Specification (Addressable)
@@ -2919,7 +3055,8 @@
     name: "80066R2-HIPAA-164.312-C-ACT6"
     order: 7
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312-C"
     title: 6. Establish a Monitoring Process to Assess How the Implemented Process
@@ -2940,7 +3077,8 @@
     name: "80066R2-HIPAA-164.312-D"
     order: 4
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312"
     title: 164.312(d)
@@ -2958,7 +3096,8 @@
     name: "80066R2-HIPAA-164.312-D-ACT1"
     order: 1
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312-D"
     title: 1. Determine Authentication Applicability to Current Systems/Applications
@@ -2986,7 +3125,8 @@
     name: "80066R2-HIPAA-164.312-D-ACT2"
     order: 2
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312-D"
     title: 2. Evaluate Available Authentication Options
@@ -3011,7 +3151,8 @@
     name: "80066R2-HIPAA-164.312-D-ACT3"
     order: 3
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312-D"
     title: 3. Select and Implement   Authentication Options
@@ -3031,7 +3172,8 @@
     name: "80066R2-HIPAA-164.312-E1"
     order: 5
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312"
     title: 164.312(e)(1)
@@ -3050,7 +3192,8 @@
     name: "80066R2-HIPAA-164.312-E1-ACT1"
     order: 1
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312-E1"
     title: 1. Identify Any Possible Unauthorized Sources that May Be Able to Intercept
@@ -3075,7 +3218,8 @@
     name: "80066R2-HIPAA-164.312-E1-ACT2"
     order: 2
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312-E1"
     title: 2. Develop and Implement Transmission Security Policy and Procedures
@@ -3102,7 +3246,8 @@
     name: "80066R2-HIPAA-164.312-E1-ACT3"
     order: 3
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312-E1"
     title: 3. Implement Integrity Controls
@@ -3118,7 +3263,8 @@
     name: "80066R2-HIPAA-164.312-E1-SPEC4"
     order: 4
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312-E1"
     title: Implementation Specification (Addressable)
@@ -3134,7 +3280,8 @@
     name: "80066R2-HIPAA-164.312-E1-ACT4"
     order: 5
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312-E1"
     title: 4. Implement Encryption
@@ -3149,7 +3296,8 @@
     name: "80066R2-HIPAA-164.312-E1-SPEC6"
     order: 6
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.312-E1"
     title: Implementation Specification (Addressable)
@@ -3164,7 +3312,8 @@
     name: "80066R2-HIPAA-164.314"
     order: 4
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA"
     title: '164.314'
@@ -3183,7 +3332,8 @@
     name: "80066R2-HIPAA-164.314-A"
     order: 1
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.314"
     title: 164.314(a)
@@ -3209,7 +3359,8 @@
     name: "80066R2-HIPAA-164.314-A-ACT1"
     order: 1
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.314-A"
     title: 1. Contract Must Provide that Business Associates Will Comply with the
@@ -3233,7 +3384,8 @@
     name: "80066R2-HIPAA-164.314-A-SPEC2"
     order: 2
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.314-A"
     title: Implementation Specification (Required)
@@ -3252,7 +3404,8 @@
     name: "80066R2-HIPAA-164.314-A-ACT2"
     order: 3
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.314-A"
     title: 2. Contract Must Provide that the Business Associates Enter into Contracts
@@ -3271,7 +3424,8 @@
     name: "80066R2-HIPAA-164.314-A-SPEC4"
     order: 4
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.314-A"
     title: Implementation Specification (Required)
@@ -3289,7 +3443,8 @@
     name: "80066R2-HIPAA-164.314-A-ACT3"
     order: 5
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.314-A"
     title: 3. Contract Must Provide that Business Associates will Report Security
@@ -3314,7 +3469,8 @@
     name: "80066R2-HIPAA-164.314-A-SPEC6"
     order: 6
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.314-A"
     title: Implementation Specification (Required)
@@ -3330,7 +3486,8 @@
     name: "80066R2-HIPAA-164.314-A-ACT4"
     order: 7
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.314-A"
     title: 4. Other Arrangements
@@ -3346,7 +3503,8 @@
     name: "80066R2-HIPAA-164.314-A-SPEC8"
     order: 8
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.314-A"
     title: Implementation Specification (Required)
@@ -3362,7 +3520,8 @@
     name: "80066R2-HIPAA-164.314-A-ACT5"
     order: 9
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.314-A"
     title: 5. Business Associate Contracts with Subcontractors
@@ -3380,7 +3539,8 @@
     name: "80066R2-HIPAA-164.314-A-SPEC10"
     order: 10
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.314-A"
     title: Implementation Specification (Required)
@@ -3398,7 +3558,8 @@
     name: "80066R2-HIPAA-164.314-B"
     order: 2
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.314"
     title: 164.314(b)
@@ -3420,7 +3581,8 @@
     name: "80066R2-HIPAA-164.314-B-ACT1"
     order: 1
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.314-B"
     title: 1. Amend Plan Documents of the Group Health Plan to Address the Plan Sponsor’s
@@ -3440,7 +3602,8 @@
     name: "80066R2-HIPAA-164.314-B-SPEC2"
     order: 2
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.314-B"
     title: Implementation Specification (Required)
@@ -3459,7 +3622,8 @@
     name: "80066R2-HIPAA-164.314-B-ACT2"
     order: 3
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.314-B"
     title: 2. Amend Plan Documents of the Group Health Plan to Address Adequate Separation
@@ -3477,7 +3641,8 @@
     name: "80066R2-HIPAA-164.314-B-SPEC4"
     order: 4
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.314-B"
     title: Implementation Specification (Required)
@@ -3495,7 +3660,8 @@
     name: "80066R2-HIPAA-164.314-B-ACT3"
     order: 5
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.314-B"
     title: 3. Amend Plan Documents of the Group Health Plan to Address the Security
@@ -3513,7 +3679,8 @@
     name: "80066R2-HIPAA-164.314-B-SPEC6"
     order: 6
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.314-B"
     title: Implementation Specification (Required)
@@ -3530,7 +3697,8 @@
     name: "80066R2-HIPAA-164.314-B-ACT4"
     order: 7
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.314-B"
     title: 4. Amend Plan Documents of Group Health Plans to Address the Reporting
@@ -3555,7 +3723,8 @@
     name: "80066R2-HIPAA-164.314-B-SPEC8"
     order: 8
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.314-B"
     title: Implementation Specification (Required)
@@ -3572,7 +3741,8 @@
     name: "80066R2-HIPAA-164.316"
     order: 5
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA"
     title: '164.316'
@@ -3594,7 +3764,8 @@
     name: "80066R2-HIPAA-164.316-A"
     order: 1
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.316"
     title: 164.316(a)
@@ -3618,7 +3789,8 @@
     name: "80066R2-HIPAA-164.316-A-ACT1"
     order: 1
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.316-A"
     title: 1. Create and Deploy Policies and Procedures
@@ -3642,7 +3814,8 @@
     name: "80066R2-HIPAA-164.316-A-ACT2"
     order: 2
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.316-A"
     title: 2. Update the Documentation of the Policy and Procedures
@@ -3659,7 +3832,8 @@
     name: "80066R2-HIPAA-164.316-B"
     order: 2
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.316"
     title: 164.316(b)
@@ -3680,7 +3854,8 @@
     name: "80066R2-HIPAA-164.316-B-ACT1"
     order: 1
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.316-B"
     title: 1. Draft, Maintain, and Update Required Documentation
@@ -3709,7 +3884,8 @@
     name: "80066R2-HIPAA-164.316-B-ACT2"
     order: 2
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.316-B"
     title: 2. Retain Documentation for at Least Six Years
@@ -3726,7 +3902,8 @@
     name: "80066R2-HIPAA-164.316-B-SPEC3"
     order: 3
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.316-B"
     title: Implementation Specification (Required)
@@ -3743,7 +3920,8 @@
     name: "80066R2-HIPAA-164.316-B-ACT3"
     order: 4
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.316-B"
     title: 3. Ensure that Documentation is Available to Those Responsible for Implementation
@@ -3759,7 +3937,8 @@
     name: "80066R2-HIPAA-164.316-B-SPEC5"
     order: 5
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.316-B"
     title: Implementation Specification (Required)
@@ -3775,7 +3954,8 @@
     name: "80066R2-HIPAA-164.316-B-ACT4"
     order: 6
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.316-B"
     title: 4. Update Documentation as Required
@@ -3791,7 +3971,8 @@
     name: "80066R2-HIPAA-164.316-B-SPEC7"
     order: 7
     framework:
-    - "NIST SP 800-66 Rev. 2 (HIPAA Security Rule)"
+    - "SP 800-66 - HIPAA Security Rule"
+    - "2"
     parent:
     - "80066R2-HIPAA-164.316-B"
     title: Implementation Specification (Required)
