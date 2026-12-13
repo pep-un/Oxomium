@@ -55,8 +55,8 @@ jobs:
             echo "publish=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
-          if gh release view "$RELEASE_TAG" --json isDraft,targetCommitish > existing-release.json; then
-            jq -e --arg sha "$(git rev-parse HEAD)" '.isDraft and .targetCommitish == $sha' existing-release.json
+          if gh release view "$RELEASE_TAG" --json isDraft,targetCommitish > "$RUNNER_TEMP/existing-release.json"; then
+            jq -e --arg sha "$(git rev-parse HEAD)" '.isDraft and .targetCommitish == $sha' "$RUNNER_TEMP/existing-release.json"
           fi
           echo "publish=true" >> "$GITHUB_OUTPUT"
           version="${RELEASE_TAG#v}"
@@ -89,21 +89,47 @@ jobs:
         if: steps.version.outputs.publish == 'true'
         uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
 
-      - name: Build final Docker image
+      - name: Build final OCI image
         if: steps.version.outputs.publish == 'true'
         uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
         with:
           context: .
           file: Dockerfile
-          load: true
-          push: false
+          outputs: type=oci,dest=${{ runner.temp }}/oxomium-oci,tar=false,oci-mediatypes=true
+          provenance: false
+          sbom: false
           tags: ${{ env.IMAGE }}:${{ steps.version.outputs.version }}
+
+      - name: Install Skopeo
+        if: steps.version.outputs.publish == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          if ! command -v skopeo >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y --no-install-recommends skopeo
+          fi
+
+      - name: Validate OCI manifest
+        if: steps.version.outputs.publish == 'true'
+        id: oci
+        shell: bash
+        run: |
+          set -euo pipefail
+          manifest="$RUNNER_TEMP/oxomium-manifest.json"
+          skopeo inspect --raw "oci:$RUNNER_TEMP/oxomium-oci" > "$manifest"
+          jq -e '.mediaType == "application/vnd.oci.image.manifest.v1+json"
+            and .config.mediaType == "application/vnd.oci.image.config.v1+json"
+            and (.layers | length > 0)
+            and all(.layers[]; .mediaType | startswith("application/vnd.oci.image.layer."))' "$manifest"
+          digest="sha256:$(sha256sum "$manifest" | cut -d ' ' -f1)"
+          echo "digest=$digest" >> "$GITHUB_OUTPUT"
 
       - name: Scan final image for vulnerabilities
         if: steps.version.outputs.publish == 'true'
         uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
         with:
-          image-ref: ${{ env.IMAGE }}:${{ steps.version.outputs.version }}
+          input: ${{ runner.temp }}/oxomium-oci
           format: json
           output: trivy-release-report.json
           severity: CRITICAL,HIGH
@@ -134,11 +160,11 @@ jobs:
             exit 1
           fi
 
-      - name: Generate Docker image SBOM
+      - name: Generate OCI image SBOM
         if: steps.version.outputs.publish == 'true'
         uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56 # v0.24.4
         with:
-          image: ${{ env.IMAGE }}:${{ steps.version.outputs.version }}
+          image: oci-dir:${{ runner.temp }}/oxomium-oci
           format: cyclonedx-json
           output-file: ${{ steps.version.outputs.docker_sbom }}
           upload-artifact: false
@@ -187,30 +213,27 @@ jobs:
             exit 1
           fi
 
-      - name: Tag and push the validated Docker image
+      - name: Push the validated OCI image to Docker Hub
         if: steps.version.outputs.publish == 'true'
         id: push
         shell: bash
         env:
           DOCKER_TAGS: ${{ steps.meta.outputs.tags }}
-          VERSION: ${{ steps.version.outputs.version }}
+          OCI_DIGEST: ${{ steps.oci.outputs.digest }}
         run: |
           set -euo pipefail
-          version_tag="$IMAGE:$VERSION"
-          # Capture the digest returned by the push of the exact scanned image.
-          # Do not resolve a mutable registry tag after publishing.
-          log="$(mktemp)"
-          trap 'rm -f "$log"' EXIT
-          docker push "$version_tag" 2>&1 | tee "$log"
-          digest="$(sed -nE 's/.*digest: (sha256:[0-9a-f]{64}).*/\1/p' "$log" | tail -n 1)"
-          [[ "$digest" =~ ^sha256:[0-9a-f]{64}$ ]] || { echo "::error::Registry digest missing"; exit 1; }
+          authfile="${DOCKER_CONFIG:-$HOME/.docker}/config.json"
           while IFS= read -r tag; do
             [ -n "$tag" ] || continue
-            [ "$tag" != "$version_tag" ] || continue
-            docker tag "$version_tag" "$tag"
-            docker push "$tag"
+            skopeo copy --preserve-digests --authfile "$authfile" \
+              "oci:$RUNNER_TEMP/oxomium-oci" "docker://$tag"
+            remote_digest="sha256:$(skopeo inspect --raw --authfile "$authfile" "docker://$tag" | sha256sum | cut -d ' ' -f1)"
+            if [ "$remote_digest" != "$OCI_DIGEST" ]; then
+              echo "::error::Unexpected manifest digest for $tag: $remote_digest (expected $OCI_DIGEST)"
+              exit 1
+            fi
           done <<< "$DOCKER_TAGS"
-          echo "image_digest=$digest" >> "$GITHUB_OUTPUT"
+          echo "image_digest=$OCI_DIGEST" >> "$GITHUB_OUTPUT"
 
       - name: Create draft and attach release artifacts
         if: steps.version.outputs.publish == 'true'
@@ -229,8 +252,8 @@ jobs:
           if [[ "$RELEASE_TAG" == *-* ]]; then
             args+=(--prerelease)
           fi
-          if gh release view "$RELEASE_TAG" --json isDraft,targetCommitish > existing-release.json; then
-            jq -e --arg sha "$RELEASE_SHA" '.isDraft and .targetCommitish == $sha' existing-release.json
+          if gh release view "$RELEASE_TAG" --json isDraft,targetCommitish > "$RUNNER_TEMP/existing-release.json"; then
+            jq -e --arg sha "$RELEASE_SHA" '.isDraft and .targetCommitish == $sha' "$RUNNER_TEMP/existing-release.json"
             gh release upload "$RELEASE_TAG" --clobber "$TARBALL" "$TARBALL_SBOM" "$DOCKER_SBOM" SHA256SUMS
           else
             gh release create "$RELEASE_TAG" "${args[@]}" "$TARBALL" "$TARBALL_SBOM" "$DOCKER_SBOM" SHA256SUMS

@@ -2,11 +2,6 @@ name: Demo · SSH connectivity
 
 on:
   workflow_dispatch:
-  push:
-    branches:
-      - issue-158-demo-deployment
-    paths:
-      - '.github/workflows/test-demo-ssh.yml'
 
 permissions: {}
 
