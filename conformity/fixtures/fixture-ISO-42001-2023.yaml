@@ -3,8 +3,8 @@
 # Source copyright: ISO - You can purchase the standard for full details.
 - model: conformity.framework
   fields:
-    name: "ISO/IEC 42001:2023 — AI management systems (outline)"
-    version: 2023
+    name: "ISO42001 - AI Management Systems"
+    version: "2023"
     publish_by: "ISO/IEC"
     type: INT
     language: en
@@ -15,7 +15,8 @@
     name: "ISO42001"
     order: 1
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent: null
     title: ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline
     description: 'Outline of ISO 42001-2023 -  Artificial intelligence Management
@@ -32,7 +33,8 @@
     name: "ISO42001-4"
     order: 1
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001"
     title: Context of the organization
@@ -47,7 +49,8 @@
     name: "ISO42001-4-1"
     order: 1
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-4"
     title: Understanding the organization and its context
@@ -63,7 +66,8 @@
     name: "ISO42001-4-2"
     order: 2
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-4"
     title: Understanding the needs and expectations of interested parties
@@ -78,7 +82,8 @@
     name: "ISO42001-4-3"
     order: 3
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-4"
     title: Determining the scope of the AI management system
@@ -93,7 +98,8 @@
     name: "ISO42001-4-4"
     order: 4
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-4"
     title: AI management system
@@ -108,7 +114,8 @@
     name: "ISO42001-5"
     order: 2
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001"
     title: Leadership
@@ -123,7 +130,8 @@
     name: "ISO42001-5-1"
     order: 1
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-5"
     title: Leadership and commitment
@@ -139,7 +147,8 @@
     name: "ISO42001-5-2"
     order: 2
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-5"
     title: AI policy
@@ -155,7 +164,8 @@
     name: "ISO42001-5-3"
     order: 3
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-5"
     title: Roles, responsibilities and authorities
@@ -170,7 +180,8 @@
     name: "ISO42001-6"
     order: 3
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001"
     title: Planning
@@ -185,7 +196,8 @@
     name: "ISO42001-6-1"
     order: 1
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-6"
     title: Actions to address risks and opportunities
@@ -200,7 +212,8 @@
     name: "ISO42001-6-2"
     order: 2
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-6"
     title: AI objectives and planning to achieve them
@@ -215,7 +228,8 @@
     name: "ISO42001-6-3"
     order: 3
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-6"
     title: Planning of changes
@@ -230,7 +244,8 @@
     name: "ISO42001-7"
     order: 4
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001"
     title: Support
@@ -245,7 +260,8 @@
     name: "ISO42001-7-1"
     order: 1
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-7"
     title: Resources
@@ -260,7 +276,8 @@
     name: "ISO42001-7-2"
     order: 2
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-7"
     title: Competence
@@ -275,7 +292,8 @@
     name: "ISO42001-7-3"
     order: 3
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-7"
     title: Awareness
@@ -290,7 +308,8 @@
     name: "ISO42001-7-4"
     order: 4
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-7"
     title: Communication
@@ -305,7 +324,8 @@
     name: "ISO42001-7-5"
     order: 5
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-7"
     title: Documented information
@@ -320,7 +340,8 @@
     name: "ISO42001-7-5-1"
     order: 1
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-7-5"
     title: General
@@ -335,7 +356,8 @@
     name: "ISO42001-7-5-2"
     order: 2
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-7-5"
     title: Creating and updating documented information
@@ -350,7 +372,8 @@
     name: "ISO42001-7-5-3"
     order: 3
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-7-5"
     title: Control of documented information
@@ -365,7 +388,8 @@
     name: "ISO42001-8"
     order: 5
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001"
     title: Operation
@@ -380,7 +404,8 @@
     name: "ISO42001-8-1"
     order: 1
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-8"
     title: Operational planning and control
@@ -395,7 +420,8 @@
     name: "ISO42001-8-2"
     order: 2
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-8"
     title: AI risk assessment
@@ -410,7 +436,8 @@
     name: "ISO42001-8-3"
     order: 3
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-8"
     title: AI risk treatment
@@ -425,7 +452,8 @@
     name: "ISO42001-8-4"
     order: 4
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-8"
     title: AI system impact assessment
@@ -440,7 +468,8 @@
     name: "ISO42001-9"
     order: 6
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001"
     title: Performance evaluation
@@ -455,7 +484,8 @@
     name: "ISO42001-9-1"
     order: 1
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-9"
     title: Monitoring, measurement, analysis and evaluation
@@ -470,7 +500,8 @@
     name: "ISO42001-9-2"
     order: 2
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-9"
     title: Internal audit
@@ -485,7 +516,8 @@
     name: "ISO42001-9-2-1"
     order: 1
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-9-2"
     title: General
@@ -500,7 +532,8 @@
     name: "ISO42001-9-2-2"
     order: 2
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-9-2"
     title: Internal audit programme
@@ -515,7 +548,8 @@
     name: "ISO42001-9-3"
     order: 3
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-9"
     title: Management review
@@ -530,7 +564,8 @@
     name: "ISO42001-9-3-1"
     order: 1
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-9-3"
     title: General
@@ -545,7 +580,8 @@
     name: "ISO42001-9-3-2"
     order: 2
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-9-3"
     title: Management review inputs
@@ -560,7 +596,8 @@
     name: "ISO42001-9-3-3"
     order: 3
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-9-3"
     title: Management review results
@@ -575,7 +612,8 @@
     name: "ISO42001-10"
     order: 7
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001"
     title: Improvement
@@ -590,7 +628,8 @@
     name: "ISO42001-10-1"
     order: 1
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-10"
     title: Continual improvement
@@ -606,7 +645,8 @@
     name: "ISO42001-10-2"
     order: 2
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-10"
     title: Nonconformity and corrective action
@@ -621,7 +661,8 @@
     name: "ISO42001-A.2"
     order: 8
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001"
     title: Policies related to AI
@@ -636,7 +677,8 @@
     name: "ISO42001-A.2-2"
     order: 1
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.2"
     title: AI policy
@@ -651,7 +693,8 @@
     name: "ISO42001-A.2-3"
     order: 2
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.2"
     title: Alignment with other organizational policies
@@ -666,7 +709,8 @@
     name: "ISO42001-A.2-4"
     order: 3
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.2"
     title: Review of the AI policy
@@ -681,7 +725,8 @@
     name: "ISO42001-A.3"
     order: 9
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001"
     title: Internal organization
@@ -696,7 +741,8 @@
     name: "ISO42001-A.3-2"
     order: 1
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.3"
     title: AI roles and responsibilities
@@ -711,7 +757,8 @@
     name: "ISO42001-A.3-3"
     order: 2
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.3"
     title: Reporting of concerns
@@ -726,7 +773,8 @@
     name: "ISO42001-A.4"
     order: 10
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001"
     title: Resources for AI systems
@@ -741,7 +789,8 @@
     name: "ISO42001-A.4-2"
     order: 1
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.4"
     title: Resource documentation
@@ -756,7 +805,8 @@
     name: "ISO42001-A.4-3"
     order: 2
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.4"
     title: Data resources
@@ -771,7 +821,8 @@
     name: "ISO42001-A.4-4"
     order: 3
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.4"
     title: Tooling resources
@@ -786,7 +837,8 @@
     name: "ISO42001-A.4-5"
     order: 4
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.4"
     title: System and computing resources
@@ -801,7 +853,8 @@
     name: "ISO42001-A.4-6"
     order: 5
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.4"
     title: Human resources
@@ -816,7 +869,8 @@
     name: "ISO42001-A.5"
     order: 11
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001"
     title: Assessing impacts of AI systems
@@ -831,7 +885,8 @@
     name: "ISO42001-A.5-2"
     order: 1
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.5"
     title: AI system impact assessment process
@@ -846,7 +901,8 @@
     name: "ISO42001-A.5-3"
     order: 2
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.5"
     title: Documentation of AI system impact assessments
@@ -861,7 +917,8 @@
     name: "ISO42001-A.5-4"
     order: 3
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.5"
     title: Assessing AI system impact on individuals or groups of individuals
@@ -876,7 +933,8 @@
     name: "ISO42001-A.5-5"
     order: 4
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.5"
     title: Assessing societal impacts of AI systems
@@ -891,7 +949,8 @@
     name: "ISO42001-A.6"
     order: 12
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001"
     title: AI system life cycle
@@ -906,7 +965,8 @@
     name: "ISO42001-A.6-1"
     order: 1
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.6"
     title: Management guidance for AI system development
@@ -921,7 +981,8 @@
     name: "ISO42001-A.6-1-2"
     order: 1
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.6-1"
     title: Objectives for responsible development of AI system
@@ -936,7 +997,8 @@
     name: "ISO42001-A.6-1-3"
     order: 2
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.6-1"
     title: Processes for responsible AI system design and development
@@ -951,7 +1013,8 @@
     name: "ISO42001-A.6-2"
     order: 2
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.6"
     title: AI system life cycle
@@ -966,7 +1029,8 @@
     name: "ISO42001-A.6-2-2"
     order: 1
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.6-2"
     title: AI system requirements and specification
@@ -981,7 +1045,8 @@
     name: "ISO42001-A.6-2-3"
     order: 2
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.6-2"
     title: Documentation of AI system design and development
@@ -996,7 +1061,8 @@
     name: "ISO42001-A.6-2-4"
     order: 3
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.6-2"
     title: AI system verification and validation
@@ -1011,7 +1077,8 @@
     name: "ISO42001-A.6-2-5"
     order: 4
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.6-2"
     title: AI system deployment
@@ -1026,7 +1093,8 @@
     name: "ISO42001-A.6-2-6"
     order: 5
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.6-2"
     title: AI system operation and monitoring
@@ -1041,7 +1109,8 @@
     name: "ISO42001-A.6-2-7"
     order: 6
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.6-2"
     title: AI system technical documentation
@@ -1056,7 +1125,8 @@
     name: "ISO42001-A.6-2-8"
     order: 7
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.6-2"
     title: AI system recording of event logs
@@ -1071,7 +1141,8 @@
     name: "ISO42001-A.7"
     order: 13
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001"
     title: Data for AI systems
@@ -1086,7 +1157,8 @@
     name: "ISO42001-A.7-2"
     order: 1
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.7"
     title: Data for development and enhancement of AI system
@@ -1101,7 +1173,8 @@
     name: "ISO42001-A.7-3"
     order: 2
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.7"
     title: Acquisition of data
@@ -1116,7 +1189,8 @@
     name: "ISO42001-A.7-4"
     order: 3
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.7"
     title: Quality of data for AI systems
@@ -1131,7 +1205,8 @@
     name: "ISO42001-A.7-5"
     order: 4
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.7"
     title: Data provenance
@@ -1146,7 +1221,8 @@
     name: "ISO42001-A.7-6"
     order: 5
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.7"
     title: Data preparation
@@ -1161,7 +1237,8 @@
     name: "ISO42001-A.8"
     order: 14
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001"
     title: Information for interested parties of AI systems
@@ -1176,7 +1253,8 @@
     name: "ISO42001-A.8-2"
     order: 1
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.8"
     title: System documentation and information for users
@@ -1191,7 +1269,8 @@
     name: "ISO42001-A.8-3"
     order: 2
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.8"
     title: External reporting
@@ -1206,7 +1285,8 @@
     name: "ISO42001-A.8-4"
     order: 3
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.8"
     title: Communication of incidents
@@ -1221,7 +1301,8 @@
     name: "ISO42001-A.8-5"
     order: 4
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.8"
     title: Information for interested parties
@@ -1236,7 +1317,8 @@
     name: "ISO42001-A.9"
     order: 15
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001"
     title: Use of AI systems
@@ -1251,7 +1333,8 @@
     name: "ISO42001-A.9-2"
     order: 1
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.9"
     title: Processes for responsible use of AI systems
@@ -1266,7 +1349,8 @@
     name: "ISO42001-A.9-3"
     order: 2
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.9"
     title: Objectives for responsible use of AI system
@@ -1281,7 +1365,8 @@
     name: "ISO42001-A.9-4"
     order: 3
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.9"
     title: Intended use of the AI system
@@ -1296,7 +1381,8 @@
     name: "ISO42001-A.10"
     order: 16
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001"
     title: Third-party and customer relationships
@@ -1311,7 +1397,8 @@
     name: "ISO42001-A.10-2"
     order: 1
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.10"
     title: Allocating responsibilities
@@ -1326,7 +1413,8 @@
     name: "ISO42001-A.10-3"
     order: 2
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.10"
     title: Suppliers
@@ -1341,7 +1429,8 @@
     name: "ISO42001-A.10-4"
     order: 3
     framework:
-    - "ISO/IEC 42001:2023 — AI management systems (outline)"
+    - "ISO42001 - AI Management Systems"
+    - "2023"
     parent:
     - "ISO42001-A.10"
     title: Customers
