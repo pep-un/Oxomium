@@ -4,6 +4,7 @@ django-import-export
 django-auditlog
 django-tinymce
 django-filter
+django-taggit>=7.0,<8.0
 django-tables2
 python-magic
 python-decouple
