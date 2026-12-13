@@ -8,6 +8,7 @@
     publish_by: NIST
     type: RECO
     language: en
+    source_url: "https://doi.org/10.6028/NIST.CSWP.01162020"
 - model: conformity.requirement
   fields:
     code: "NISTPF"
