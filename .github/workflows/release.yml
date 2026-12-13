@@ -1,26 +1,45 @@
 name: Release
 
 on:
-  release:
-    types: [published]
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Release tag (e.g. v3.9.0-beta.3)"
+        required: true
+        type: string
+      title:
+        description: "Release title (optional)"
+        required: false
+        type: string
+      prerelease:
+        description: "Pre-release"
+        required: true
+        type: boolean
+        default: true
+
+concurrency:
+  group: release-publication
+  cancel-in-progress: false
 
 permissions: {}
 
 jobs:
   release:
     name: Release
+    if: github.ref == 'refs/heads/main'
     permissions:
       contents: write
     runs-on: ubuntu-latest
     outputs:
-      image_ref: ${{ steps.push.outputs.image_ref }}
+      image_digest: ${{ steps.push.outputs.image_digest }}
       release_sha: ${{ steps.revision.outputs.sha }}
+      published_at: ${{ steps.publish.outputs.published_at }}
     env:
       IMAGE: docker.io/pepun/oxomium
-      RELEASE_TAG: ${{ github.event.release.tag_name }}
+      RELEASE_TAG: ${{ inputs.version }}
 
     steps:
-      - name: Checkout released tag
+      - name: Checkout selected main commit
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           ref: ${{ github.sha }}
@@ -38,7 +57,10 @@ jobs:
         run: |
           set -euo pipefail
           bash scripts/validate_release_tag.sh "$RELEASE_TAG"
-          [[ "$(git rev-parse --verify "refs/tags/$RELEASE_TAG^{commit}")" == "$(git rev-parse HEAD)" ]]
+          if git show-ref --verify --quiet "refs/tags/$RELEASE_TAG"; then
+            echo "::error::Release tag already exists; choose a new version"
+            exit 1
+          fi
           version="${RELEASE_TAG#v}"
           echo "version=$version" >> "$GITHUB_OUTPUT"
           echo "tarball=oxomium-$version.tar.gz" >> "$GITHUB_OUTPUT"
@@ -178,18 +200,41 @@ jobs:
             docker tag "$version_tag" "$tag"
             docker push "$tag"
           done <<< "$DOCKER_TAGS"
-          echo "image_ref=$IMAGE@$digest" >> "$GITHUB_OUTPUT"
+          echo "image_digest=$digest" >> "$GITHUB_OUTPUT"
 
-      - name: Attach release artifacts
-        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
-        with:
-          tag_name: ${{ env.RELEASE_TAG }}
-          fail_on_unmatched_files: true
-          files: |
-            ${{ steps.version.outputs.tarball }}
-            ${{ steps.version.outputs.tarball_sbom }}
-            ${{ steps.version.outputs.docker_sbom }}
-            SHA256SUMS
+      - name: Create draft and attach release artifacts
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RELEASE_TITLE: ${{ inputs.title }}
+          PRERELEASE: ${{ inputs.prerelease }}
+          RELEASE_SHA: ${{ steps.revision.outputs.sha }}
+          TARBALL: ${{ steps.version.outputs.tarball }}
+          TARBALL_SBOM: ${{ steps.version.outputs.tarball_sbom }}
+          DOCKER_SBOM: ${{ steps.version.outputs.docker_sbom }}
+        run: |
+          set -euo pipefail
+          sha256sum --check SHA256SUMS
+          args=(--draft --target "$RELEASE_SHA" --title "${RELEASE_TITLE:-$RELEASE_TAG}" --generate-notes)
+          if [[ "$PRERELEASE" == true ]]; then
+            args+=(--prerelease)
+          fi
+          gh release create "$RELEASE_TAG" "${args[@]}" "$TARBALL" "$TARBALL_SBOM" "$DOCKER_SBOM" SHA256SUMS
+          gh release view "$RELEASE_TAG" --json assets,isDraft | jq -e --arg a "$TARBALL" --arg b "$TARBALL_SBOM" --arg c "$DOCKER_SBOM" '.isDraft and ([.assets[].name] | sort == ([$a,$b,$c,"SHA256SUMS"] | sort))'
+
+      - name: Publish completed release
+        id: publish
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          gh release edit "$RELEASE_TAG" --draft=false
+          published_at="$(gh release view "$RELEASE_TAG" --json publishedAt --jq .publishedAt)"
+          [[ "$published_at" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$ ]]
+          echo "published_at=$published_at" >> "$GITHUB_OUTPUT"
 
   deploy_demo:
     name: Deploy demo
@@ -198,6 +243,6 @@ jobs:
       contents: read
     uses: ./.github/workflows/deploy-demo.yml
     with:
-      image_ref: ${{ needs.release.outputs.image_ref }}
+      image_digest: ${{ needs.release.outputs.image_digest }}
       release_sha: ${{ needs.release.outputs.release_sha }}
-      published_at: ${{ github.event.release.published_at }}
+      published_at: ${{ needs.release.outputs.published_at }}
