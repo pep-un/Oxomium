@@ -10,7 +10,7 @@
     language: en
 - model: conformity.requirement
   fields:
-    code: NISTEB
+    code: "CSFJOURNEY"
     name: NISTEB
     order: 1
     framework:
@@ -769,7 +769,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.OC
+    code: "OC"
     name: NISTEB-NIST-GV-GV.OC
     order: 1
     framework:
@@ -866,7 +866,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.RM
+    code: "RM"
     name: NISTEB-NIST-GV-GV.RM
     order: 2
     framework:
@@ -995,7 +995,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.RR
+    code: "RR"
     name: NISTEB-NIST-GV-GV.RR
     order: 3
     framework:
@@ -1075,7 +1075,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.PO
+    code: "PO"
     name: NISTEB-NIST-GV-GV.PO
     order: 4
     framework:
@@ -1124,7 +1124,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.OV
+    code: "OV"
     name: NISTEB-NIST-GV-GV.OV
     order: 5
     framework:
@@ -1189,7 +1189,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.SC
+    code: "SC"
     name: NISTEB-NIST-GV-GV.SC
     order: 6
     framework:
@@ -1382,7 +1382,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.AM
+    code: "AM"
     name: NISTEB-NIST-ID-ID.AM
     order: 1
     framework:
@@ -1509,7 +1509,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.RA
+    code: "RA"
     name: NISTEB-NIST-ID-ID.RA
     order: 2
     framework:
@@ -1682,7 +1682,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.IM
+    code: "IM"
     name: NISTEB-NIST-ID-ID.IM
     order: 3
     framework:
@@ -1776,7 +1776,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.AA
+    code: "AA"
     name: NISTEB-NIST-PR-PR.AA
     order: 1
     framework:
@@ -1888,7 +1888,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.AT
+    code: "AT"
     name: NISTEB-NIST-PR-PR.AT
     order: 2
     framework:
@@ -1938,7 +1938,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.DS
+    code: "DS"
     name: NISTEB-NIST-PR-PR.DS
     order: 3
     framework:
@@ -2017,7 +2017,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.PS
+    code: "PS"
     name: NISTEB-NIST-PR-PR.PS
     order: 4
     framework:
@@ -2124,7 +2124,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.IR
+    code: "IR"
     name: NISTEB-NIST-PR-PR.IR
     order: 5
     framework:
@@ -2219,7 +2219,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: DE.CM
+    code: "CM"
     name: NISTEB-NIST-DE-DE.CM
     order: 1
     framework:
@@ -2315,7 +2315,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: DE.AE
+    code: "AE"
     name: NISTEB-NIST-DE-DE.AE
     order: 2
     framework:
@@ -2440,7 +2440,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: RS.MA
+    code: "MA"
     name: NISTEB-NIST-RS-RS.MA
     order: 1
     framework:
@@ -2531,7 +2531,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: RS.AN
+    code: "AN"
     name: NISTEB-NIST-RS-RS.AN
     order: 2
     framework:
@@ -2610,7 +2610,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: RS.CO
+    code: "CO"
     name: NISTEB-NIST-RS-RS.CO
     order: 3
     framework:
@@ -2656,7 +2656,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: RS.MI
+    code: "MI"
     name: NISTEB-NIST-RS-RS.MI
     order: 4
     framework:
@@ -2717,7 +2717,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: RC.RP
+    code: "RP"
     name: NISTEB-NIST-RC-RC.RP
     order: 1
     framework:
@@ -2828,7 +2828,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: RC.CO
+    code: "CO"
     name: NISTEB-NIST-RC-RC.CO
     order: 2
     framework:
