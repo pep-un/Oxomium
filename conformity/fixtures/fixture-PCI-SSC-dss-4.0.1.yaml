@@ -10,7 +10,7 @@
     language: en
 - model: conformity.requirement
   fields:
-    code: PCID
+    code: "PCIDSS"
     name: PCID
     order: 1
     framework:
@@ -57,7 +57,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1.1'
+    code: "1"
     name: PCID-BMSN-1-1.1
     order: 1
     framework:
@@ -73,7 +73,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 1.1.1
+    code: "1"
     name: PCID-BMSN-1-1.1-1.1.1
     order: 1
     framework:
@@ -97,7 +97,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 1.1.2
+    code: "2"
     name: PCID-BMSN-1-1.1-1.1.2
     order: 2
     framework:
@@ -113,7 +113,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1.2'
+    code: "2"
     name: PCID-BMSN-1-1.2
     order: 2
     framework:
@@ -128,7 +128,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 1.2.1
+    code: "1"
     name: PCID-BMSN-1-1.2-1.2.1
     order: 1
     framework:
@@ -149,7 +149,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 1.2.2
+    code: "2"
     name: PCID-BMSN-1-1.2-1.2.2
     order: 2
     framework:
@@ -166,7 +166,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 1.2.3
+    code: "3"
     name: PCID-BMSN-1-1.2-1.2.3
     order: 3
     framework:
@@ -182,7 +182,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 1.2.4
+    code: "4"
     name: PCID-BMSN-1-1.2-1.2.4
     order: 4
     framework:
@@ -201,7 +201,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 1.2.5
+    code: "5"
     name: PCID-BMSN-1-1.2-1.2.5
     order: 5
     framework:
@@ -217,7 +217,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 1.2.6
+    code: "6"
     name: PCID-BMSN-1-1.2-1.2.6
     order: 6
     framework:
@@ -234,7 +234,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 1.2.7
+    code: "7"
     name: PCID-BMSN-1-1.2-1.2.7
     order: 7
     framework:
@@ -250,7 +250,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 1.2.8
+    code: "8"
     name: PCID-BMSN-1-1.2-1.2.8
     order: 8
     framework:
@@ -269,7 +269,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1.3'
+    code: "3"
     name: PCID-BMSN-1-1.3
     order: 3
     framework:
@@ -284,7 +284,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 1.3.1
+    code: "1"
     name: PCID-BMSN-1-1.3-1.3.1
     order: 1
     framework:
@@ -303,7 +303,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 1.3.2
+    code: "2"
     name: PCID-BMSN-1-1.3-1.3.2
     order: 2
     framework:
@@ -322,7 +322,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 1.3.3
+    code: "3"
     name: PCID-BMSN-1-1.3-1.3.3
     order: 3
     framework:
@@ -343,7 +343,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1.4'
+    code: "4"
     name: PCID-BMSN-1-1.4
     order: 4
     framework:
@@ -358,7 +358,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 1.4.1
+    code: "1"
     name: PCID-BMSN-1-1.4-1.4.1
     order: 1
     framework:
@@ -373,7 +373,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 1.4.2
+    code: "2"
     name: PCID-BMSN-1-1.4-1.4.2
     order: 2
     framework:
@@ -397,7 +397,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 1.4.3
+    code: "3"
     name: PCID-BMSN-1-1.4-1.4.3
     order: 3
     framework:
@@ -413,7 +413,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 1.4.4
+    code: "4"
     name: PCID-BMSN-1-1.4-1.4.4
     order: 4
     framework:
@@ -429,7 +429,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 1.4.5
+    code: "5"
     name: PCID-BMSN-1-1.4-1.4.5
     order: 5
     framework:
@@ -445,7 +445,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1.5'
+    code: "5"
     name: PCID-BMSN-1-1.5
     order: 5
     framework:
@@ -461,7 +461,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 1.5.1
+    code: "1"
     name: PCID-BMSN-1-1.5-1.5.1
     order: 1
     framework:
@@ -502,7 +502,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2.1'
+    code: "1"
     name: PCID-BMSN-2-2.1
     order: 1
     framework:
@@ -518,7 +518,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 2.1.1
+    code: "1"
     name: PCID-BMSN-2-2.1-2.1.1
     order: 1
     framework:
@@ -542,7 +542,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 2.1.2
+    code: "2"
     name: PCID-BMSN-2-2.1-2.1.2
     order: 2
     framework:
@@ -558,7 +558,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2.2'
+    code: "2"
     name: PCID-BMSN-2-2.2
     order: 2
     framework:
@@ -573,7 +573,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 2.2.1
+    code: "1"
     name: PCID-BMSN-2-2.2-2.2.1
     order: 1
     framework:
@@ -602,7 +602,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 2.2.2
+    code: "2"
     name: PCID-BMSN-2-2.2-2.2.2
     order: 2
     framework:
@@ -623,7 +623,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 2.2.3
+    code: "3"
     name: PCID-BMSN-2-2.2-2.2.3
     order: 3
     framework:
@@ -652,7 +652,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 2.2.4
+    code: "4"
     name: PCID-BMSN-2-2.2-2.2.4
     order: 4
     framework:
@@ -668,7 +668,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 2.2.5
+    code: "5"
     name: PCID-BMSN-2-2.2-2.2.5
     order: 5
     framework:
@@ -688,7 +688,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 2.2.6
+    code: "6"
     name: PCID-BMSN-2-2.2-2.2.6
     order: 6
     framework:
@@ -703,7 +703,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 2.2.7
+    code: "7"
     name: PCID-BMSN-2-2.2-2.2.7
     order: 7
     framework:
@@ -718,7 +718,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2.3'
+    code: "3"
     name: PCID-BMSN-2-2.3
     order: 3
     framework:
@@ -733,7 +733,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 2.3.1
+    code: "1"
     name: PCID-BMSN-2-2.3-2.3.1
     order: 1
     framework:
@@ -758,7 +758,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 2.3.2
+    code: "2"
     name: PCID-BMSN-2-2.3-2.3.2
     order: 2
     framework:
@@ -809,7 +809,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3.1'
+    code: "1"
     name: PCID-PAD-3-3.1
     order: 1
     framework:
@@ -825,7 +825,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.1.1
+    code: "1"
     name: PCID-PAD-3-3.1-3.1.1
     order: 1
     framework:
@@ -849,7 +849,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.1.2
+    code: "2"
     name: PCID-PAD-3-3.1-3.1.2
     order: 2
     framework:
@@ -865,7 +865,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3.2'
+    code: "2"
     name: PCID-PAD-3-3.2
     order: 2
     framework:
@@ -880,7 +880,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.2.1
+    code: "1"
     name: PCID-PAD-3-3.2-3.2.1
     order: 1
     framework:
@@ -916,7 +916,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3.3'
+    code: "3"
     name: PCID-PAD-3-3.3
     order: 3
     framework:
@@ -931,7 +931,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.3.1
+    code: "1"
     name: PCID-PAD-3-3.3-3.3.1
     order: 1
     framework:
@@ -948,7 +948,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.3.1.1
+    code: "1"
     name: PCID-PAD-3-3.3-3.3.1-3.3.1.1
     order: 1
     framework:
@@ -964,7 +964,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.3.1.2
+    code: "2"
     name: PCID-PAD-3-3.3-3.3.1-3.3.1.2
     order: 2
     framework:
@@ -980,7 +980,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.3.1.3
+    code: "3"
     name: PCID-PAD-3-3.3-3.3.1-3.3.1.3
     order: 3
     framework:
@@ -996,7 +996,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.3.2
+    code: "2"
     name: PCID-PAD-3-3.3-3.3.2
     order: 2
     framework:
@@ -1012,7 +1012,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.3.3
+    code: "3"
     name: PCID-PAD-3-3.3-3.3.3
     order: 3
     framework:
@@ -1035,7 +1035,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3.4'
+    code: "4"
     name: PCID-PAD-3-3.4
     order: 4
     framework:
@@ -1050,7 +1050,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.4.1
+    code: "1"
     name: PCID-PAD-3-3.4-3.4.1
     order: 1
     framework:
@@ -1067,7 +1067,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.4.2
+    code: "2"
     name: PCID-PAD-3-3.4-3.4.2
     order: 2
     framework:
@@ -1084,7 +1084,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3.5'
+    code: "5"
     name: PCID-PAD-3-3.5
     order: 5
     framework:
@@ -1099,7 +1099,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.5.1
+    code: "1"
     name: PCID-PAD-3-3.5-3.5.1
     order: 1
     framework:
@@ -1121,7 +1121,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.5.1.1
+    code: "1"
     name: PCID-PAD-3-3.5-3.5.1-3.5.1.1
     order: 1
     framework:
@@ -1138,7 +1138,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.5.1.2
+    code: "2"
     name: PCID-PAD-3-3.5-3.5.1-3.5.1.2
     order: 2
     framework:
@@ -1165,7 +1165,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.5.1.3
+    code: "3"
     name: PCID-PAD-3-3.5-3.5.1-3.5.1.3
     order: 3
     framework:
@@ -1190,7 +1190,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3.6'
+    code: "6"
     name: PCID-PAD-3-3.6
     order: 6
     framework:
@@ -1205,7 +1205,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.6.1
+    code: "1"
     name: PCID-PAD-3-3.6-3.6.1
     order: 1
     framework:
@@ -1231,7 +1231,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.6.1.1
+    code: "1"
     name: PCID-PAD-3-3.6-3.6.1-3.6.1.1
     order: 1
     framework:
@@ -1260,7 +1260,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.6.1.2
+    code: "2"
     name: PCID-PAD-3-3.6-3.6.1-3.6.1.2
     order: 2
     framework:
@@ -1285,7 +1285,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.6.1.3
+    code: "3"
     name: PCID-PAD-3-3.6-3.6.1-3.6.1.3
     order: 3
     framework:
@@ -1301,7 +1301,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.6.1.4
+    code: "4"
     name: PCID-PAD-3-3.6-3.6.1-3.6.1.4
     order: 4
     framework:
@@ -1316,7 +1316,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3.7'
+    code: "7"
     name: PCID-PAD-3-3.7
     order: 7
     framework:
@@ -1333,7 +1333,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.7.1
+    code: "1"
     name: PCID-PAD-3-3.7-3.7.1
     order: 1
     framework:
@@ -1349,7 +1349,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.7.2
+    code: "2"
     name: PCID-PAD-3-3.7-3.7.2
     order: 2
     framework:
@@ -1365,7 +1365,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.7.3
+    code: "3"
     name: PCID-PAD-3-3.7-3.7.3
     order: 3
     framework:
@@ -1381,7 +1381,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.7.4
+    code: "4"
     name: PCID-PAD-3-3.7-3.7.4
     order: 4
     framework:
@@ -1403,7 +1403,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.7.5
+    code: "5"
     name: PCID-PAD-3-3.7-3.7.5
     order: 5
     framework:
@@ -1430,7 +1430,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.7.6
+    code: "6"
     name: PCID-PAD-3-3.7-3.7.6
     order: 6
     framework:
@@ -1447,7 +1447,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.7.7
+    code: "7"
     name: PCID-PAD-3-3.7-3.7.7
     order: 7
     framework:
@@ -1463,7 +1463,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.7.8
+    code: "8"
     name: PCID-PAD-3-3.7-3.7.8
     order: 8
     framework:
@@ -1480,7 +1480,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.7.9
+    code: "9"
     name: PCID-PAD-3-3.7-3.7.9
     order: 9
     framework:
@@ -1514,7 +1514,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4.1'
+    code: "1"
     name: PCID-PAD-4-4.1
     order: 1
     framework:
@@ -1531,7 +1531,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.1.1
+    code: "1"
     name: PCID-PAD-4-4.1-4.1.1
     order: 1
     framework:
@@ -1555,7 +1555,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.1.2
+    code: "2"
     name: PCID-PAD-4-4.1-4.1.2
     order: 2
     framework:
@@ -1571,7 +1571,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4.2'
+    code: "2"
     name: PCID-PAD-4-4.2
     order: 2
     framework:
@@ -1586,7 +1586,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.2.1
+    code: "1"
     name: PCID-PAD-4-4.2-4.2.1
     order: 1
     framework:
@@ -1614,7 +1614,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.2.1.1
+    code: "1"
     name: PCID-PAD-4-4.2-4.2.1-4.2.1.1
     order: 1
     framework:
@@ -1630,7 +1630,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.2.1.2
+    code: "2"
     name: PCID-PAD-4-4.2-4.2.1-4.2.1.2
     order: 2
     framework:
@@ -1646,7 +1646,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.2.2
+    code: "2"
     name: PCID-PAD-4-4.2-4.2.2
     order: 2
     framework:
@@ -1692,7 +1692,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5.1'
+    code: "1"
     name: PCID-MVMP-5-5.1
     order: 1
     framework:
@@ -1708,7 +1708,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 5.1.1
+    code: "1"
     name: PCID-MVMP-5-5.1-5.1.1
     order: 1
     framework:
@@ -1732,7 +1732,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 5.1.2
+    code: "2"
     name: PCID-MVMP-5-5.1-5.1.2
     order: 2
     framework:
@@ -1748,7 +1748,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5.2'
+    code: "2"
     name: PCID-MVMP-5-5.2
     order: 2
     framework:
@@ -1763,7 +1763,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 5.2.1
+    code: "1"
     name: PCID-MVMP-5-5.2-5.2.1
     order: 1
     framework:
@@ -1780,7 +1780,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 5.2.2
+    code: "2"
     name: PCID-MVMP-5-5.2-5.2.2
     order: 2
     framework:
@@ -1799,7 +1799,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 5.2.3
+    code: "3"
     name: PCID-MVMP-5-5.2-5.2.3
     order: 3
     framework:
@@ -1823,7 +1823,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 5.2.3.1
+    code: "1"
     name: PCID-MVMP-5-5.2-5.2.3-5.2.3.1
     order: 1
     framework:
@@ -1840,7 +1840,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5.3'
+    code: "3"
     name: PCID-MVMP-5-5.3
     order: 3
     framework:
@@ -1856,7 +1856,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 5.3.1
+    code: "1"
     name: PCID-MVMP-5-5.3-5.3.1
     order: 1
     framework:
@@ -1871,7 +1871,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 5.3.2
+    code: "2"
     name: PCID-MVMP-5-5.3-5.3.2
     order: 2
     framework:
@@ -1892,7 +1892,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 5.3.2.1
+    code: "1"
     name: PCID-MVMP-5-5.3-5.3.2-5.3.2.1
     order: 1
     framework:
@@ -1909,7 +1909,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 5.3.3
+    code: "3"
     name: PCID-MVMP-5-5.3-5.3.3
     order: 3
     framework:
@@ -1932,7 +1932,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 5.3.4
+    code: "4"
     name: PCID-MVMP-5-5.3-5.3.4
     order: 4
     framework:
@@ -1948,7 +1948,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 5.3.5
+    code: "5"
     name: PCID-MVMP-5-5.3-5.3.5
     order: 5
     framework:
@@ -1965,7 +1965,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5.4'
+    code: "4"
     name: PCID-MVMP-5-5.4
     order: 4
     framework:
@@ -1980,7 +1980,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 5.4.1
+    code: "1"
     name: PCID-MVMP-5-5.4-5.4.1
     order: 1
     framework:
@@ -2011,7 +2011,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6.1'
+    code: "1"
     name: PCID-MVMP-6-6.1
     order: 1
     framework:
@@ -2027,7 +2027,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.1.1
+    code: "1"
     name: PCID-MVMP-6-6.1-6.1.1
     order: 1
     framework:
@@ -2051,7 +2051,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.1.2
+    code: "2"
     name: PCID-MVMP-6-6.1-6.1.2
     order: 2
     framework:
@@ -2067,7 +2067,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6.2'
+    code: "2"
     name: PCID-MVMP-6-6.2
     order: 2
     framework:
@@ -2082,7 +2082,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.2.1
+    code: "1"
     name: PCID-MVMP-6-6.2-6.2.1
     order: 1
     framework:
@@ -2104,7 +2104,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.2.2
+    code: "2"
     name: PCID-MVMP-6-6.2-6.2.2
     order: 2
     framework:
@@ -2127,7 +2127,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.2.3
+    code: "3"
     name: PCID-MVMP-6-6.2-6.2.3
     order: 3
     framework:
@@ -2150,7 +2150,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.2.3.1
+    code: "1"
     name: PCID-MVMP-6-6.2-6.2.3-6.2.3.1
     order: 1
     framework:
@@ -2171,7 +2171,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.2.4
+    code: "4"
     name: PCID-MVMP-6-6.2-6.2.4
     order: 4
     framework:
@@ -2203,7 +2203,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6.3'
+    code: "3"
     name: PCID-MVMP-6-6.3
     order: 3
     framework:
@@ -2218,7 +2218,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.3.1
+    code: "1"
     name: PCID-MVMP-6-6.3-6.3.1
     order: 1
     framework:
@@ -2241,7 +2241,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.3.2
+    code: "2"
     name: PCID-MVMP-6-6.3-6.3.2
     order: 2
     framework:
@@ -2258,7 +2258,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.3.3
+    code: "3"
     name: PCID-MVMP-6-6.3-6.3.3
     order: 3
     framework:
@@ -2283,7 +2283,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6.4'
+    code: "4"
     name: PCID-MVMP-6-6.4
     order: 4
     framework:
@@ -2298,7 +2298,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.4.1
+    code: "1"
     name: PCID-MVMP-6-6.4-6.4.1
     order: 1
     framework:
@@ -2327,7 +2327,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.4.2
+    code: "2"
     name: PCID-MVMP-6-6.4-6.4.2
     order: 2
     framework:
@@ -2354,7 +2354,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.4.3
+    code: "3"
     name: PCID-MVMP-6-6.4-6.4.3
     order: 3
     framework:
@@ -2377,7 +2377,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6.5'
+    code: "5"
     name: PCID-MVMP-6-6.5
     order: 5
     framework:
@@ -2392,7 +2392,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.5.1
+    code: "1"
     name: PCID-MVMP-6-6.5-6.5.1
     order: 1
     framework:
@@ -2421,7 +2421,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.5.2
+    code: "2"
     name: PCID-MVMP-6-6.5-6.5.2
     order: 2
     framework:
@@ -2438,7 +2438,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.5.3
+    code: "3"
     name: PCID-MVMP-6-6.5-6.5.3
     order: 3
     framework:
@@ -2454,7 +2454,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.5.4
+    code: "4"
     name: PCID-MVMP-6-6.5-6.5.4
     order: 4
     framework:
@@ -2471,7 +2471,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.5.5
+    code: "5"
     name: PCID-MVMP-6-6.5-6.5.5
     order: 5
     framework:
@@ -2488,7 +2488,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.5.6
+    code: "6"
     name: PCID-MVMP-6-6.5-6.5.6
     order: 6
     framework:
@@ -2535,7 +2535,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '7.1'
+    code: "1"
     name: PCID-ISAC-7-7.1
     order: 1
     framework:
@@ -2551,7 +2551,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 7.1.1
+    code: "1"
     name: PCID-ISAC-7-7.1-7.1.1
     order: 1
     framework:
@@ -2575,7 +2575,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 7.1.2
+    code: "2"
     name: PCID-ISAC-7-7.1-7.1.2
     order: 2
     framework:
@@ -2591,7 +2591,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '7.2'
+    code: "2"
     name: PCID-ISAC-7-7.2
     order: 2
     framework:
@@ -2607,7 +2607,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 7.2.1
+    code: "1"
     name: PCID-ISAC-7-7.2-7.2.1
     order: 1
     framework:
@@ -2631,7 +2631,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 7.2.2
+    code: "2"
     name: PCID-ISAC-7-7.2-7.2.2
     order: 2
     framework:
@@ -2650,7 +2650,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 7.2.3
+    code: "3"
     name: PCID-ISAC-7-7.2-7.2.3
     order: 3
     framework:
@@ -2665,7 +2665,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 7.2.4
+    code: "4"
     name: PCID-ISAC-7-7.2-7.2.4
     order: 4
     framework:
@@ -2689,7 +2689,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 7.2.5
+    code: "5"
     name: PCID-ISAC-7-7.2-7.2.5
     order: 5
     framework:
@@ -2711,7 +2711,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 7.2.5.1
+    code: "1"
     name: PCID-ISAC-7-7.2-7.2.5-7.2.5.1
     order: 1
     framework:
@@ -2736,7 +2736,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 7.2.6
+    code: "6"
     name: PCID-ISAC-7-7.2-7.2.6
     order: 6
     framework:
@@ -2758,7 +2758,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '7.3'
+    code: "3"
     name: PCID-ISAC-7-7.3
     order: 3
     framework:
@@ -2774,7 +2774,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 7.3.1
+    code: "1"
     name: PCID-ISAC-7-7.3-7.3.1
     order: 1
     framework:
@@ -2790,7 +2790,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 7.3.2
+    code: "2"
     name: PCID-ISAC-7-7.3-7.3.2
     order: 2
     framework:
@@ -2807,7 +2807,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 7.3.3
+    code: "3"
     name: PCID-ISAC-7-7.3-7.3.3
     order: 3
     framework:
@@ -2837,7 +2837,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '8.1'
+    code: "1"
     name: PCID-ISAC-8-8.1
     order: 1
     framework:
@@ -2853,7 +2853,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.1.1
+    code: "1"
     name: PCID-ISAC-8-8.1-8.1.1
     order: 1
     framework:
@@ -2877,7 +2877,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.1.2
+    code: "2"
     name: PCID-ISAC-8-8.1-8.1.2
     order: 2
     framework:
@@ -2893,7 +2893,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '8.2'
+    code: "2"
     name: PCID-ISAC-8-8.2
     order: 2
     framework:
@@ -2909,7 +2909,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.2.1
+    code: "1"
     name: PCID-ISAC-8-8.2-8.2.1
     order: 1
     framework:
@@ -2925,7 +2925,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.2.2
+    code: "2"
     name: PCID-ISAC-8-8.2-8.2.2
     order: 2
     framework:
@@ -2953,7 +2953,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.2.3
+    code: "3"
     name: PCID-ISAC-8-8.2-8.2.3
     order: 3
     framework:
@@ -2970,7 +2970,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.2.4
+    code: "4"
     name: PCID-ISAC-8-8.2-8.2.4
     order: 4
     framework:
@@ -2990,7 +2990,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.2.5
+    code: "5"
     name: PCID-ISAC-8-8.2-8.2.5
     order: 5
     framework:
@@ -3005,7 +3005,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.2.6
+    code: "6"
     name: PCID-ISAC-8-8.2-8.2.6
     order: 6
     framework:
@@ -3021,7 +3021,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.2.7
+    code: "7"
     name: PCID-ISAC-8-8.2-8.2.7
     order: 7
     framework:
@@ -3041,7 +3041,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.2.8
+    code: "8"
     name: PCID-ISAC-8-8.2-8.2.8
     order: 8
     framework:
@@ -3057,7 +3057,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '8.3'
+    code: "3"
     name: PCID-ISAC-8-8.3
     order: 3
     framework:
@@ -3073,7 +3073,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.3.1
+    code: "1"
     name: PCID-ISAC-8-8.3-8.3.1
     order: 1
     framework:
@@ -3092,7 +3092,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.3.2
+    code: "2"
     name: PCID-ISAC-8-8.3-8.3.2
     order: 2
     framework:
@@ -3108,7 +3108,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.3.3
+    code: "3"
     name: PCID-ISAC-8-8.3-8.3.3
     order: 3
     framework:
@@ -3123,7 +3123,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.3.4
+    code: "4"
     name: PCID-ISAC-8-8.3-8.3.4
     order: 4
     framework:
@@ -3143,7 +3143,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.3.5
+    code: "5"
     name: PCID-ISAC-8-8.3-8.3.5
     order: 5
     framework:
@@ -3163,7 +3163,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.3.6
+    code: "6"
     name: PCID-ISAC-8-8.3-8.3.6
     order: 6
     framework:
@@ -3184,7 +3184,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.3.7
+    code: "7"
     name: PCID-ISAC-8-8.3-8.3.7
     order: 7
     framework:
@@ -3200,7 +3200,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.3.8
+    code: "8"
     name: PCID-ISAC-8-8.3-8.3.8
     order: 8
     framework:
@@ -3226,7 +3226,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.3.9
+    code: "9"
     name: PCID-ISAC-8-8.3-8.3.9
     order: 9
     framework:
@@ -3250,7 +3250,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.3.10
+    code: "10"
     name: PCID-ISAC-8-8.3-8.3.10
     order: 10
     framework:
@@ -3270,7 +3270,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.3.10.1
+    code: "1"
     name: PCID-ISAC-8-8.3-8.3.10-8.3.10.1
     order: 1
     framework:
@@ -3294,7 +3294,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.3.11
+    code: "11"
     name: PCID-ISAC-8-8.3-8.3.11
     order: 11
     framework:
@@ -3315,7 +3315,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '8.4'
+    code: "4"
     name: PCID-ISAC-8-8.4
     order: 4
     framework:
@@ -3331,7 +3331,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.4.1
+    code: "1"
     name: PCID-ISAC-8-8.4-8.4.1
     order: 1
     framework:
@@ -3347,7 +3347,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.4.2
+    code: "2"
     name: PCID-ISAC-8-8.4-8.4.2
     order: 2
     framework:
@@ -3362,7 +3362,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.4.3
+    code: "3"
     name: PCID-ISAC-8-8.4-8.4.3
     order: 3
     framework:
@@ -3378,7 +3378,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '8.5'
+    code: "5"
     name: PCID-ISAC-8-8.5
     order: 5
     framework:
@@ -3394,7 +3394,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.5.1
+    code: "1"
     name: PCID-ISAC-8-8.5-8.5.1
     order: 1
     framework:
@@ -3419,7 +3419,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '8.6'
+    code: "6"
     name: PCID-ISAC-8-8.6
     order: 6
     framework:
@@ -3435,7 +3435,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.6.1
+    code: "1"
     name: PCID-ISAC-8-8.6-8.6.1
     order: 1
     framework:
@@ -3463,7 +3463,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.6.2
+    code: "2"
     name: PCID-ISAC-8-8.6-8.6.2
     order: 2
     framework:
@@ -3483,7 +3483,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.6.3
+    code: "3"
     name: PCID-ISAC-8-8.6-8.6.3
     order: 3
     framework:
@@ -3521,7 +3521,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '9.1'
+    code: "1"
     name: PCID-ISAC-9-9.1
     order: 1
     framework:
@@ -3537,7 +3537,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.1.1
+    code: "1"
     name: PCID-ISAC-9-9.1-9.1.1
     order: 1
     framework:
@@ -3561,7 +3561,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.1.2
+    code: "2"
     name: PCID-ISAC-9-9.1-9.1.2
     order: 2
     framework:
@@ -3577,7 +3577,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '9.2'
+    code: "2"
     name: PCID-ISAC-9-9.2
     order: 2
     framework:
@@ -3593,7 +3593,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.2.1
+    code: "1"
     name: PCID-ISAC-9-9.2-9.2.1
     order: 1
     framework:
@@ -3609,7 +3609,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.2.1.1
+    code: "1"
     name: PCID-ISAC-9-9.2-9.2.1-9.2.1.1
     order: 1
     framework:
@@ -3635,7 +3635,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.2.2
+    code: "2"
     name: PCID-ISAC-9-9.2-9.2.2
     order: 2
     framework:
@@ -3651,7 +3651,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.2.3
+    code: "3"
     name: PCID-ISAC-9-9.2-9.2.3
     order: 3
     framework:
@@ -3667,7 +3667,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.2.4
+    code: "4"
     name: PCID-ISAC-9-9.2-9.2.4
     order: 4
     framework:
@@ -3683,7 +3683,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '9.3'
+    code: "3"
     name: PCID-ISAC-9-9.3
     order: 3
     framework:
@@ -3698,7 +3698,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.3.1
+    code: "1"
     name: PCID-ISAC-9-9.3-9.3.1
     order: 1
     framework:
@@ -3722,7 +3722,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.3.1.1
+    code: "1"
     name: PCID-ISAC-9-9.3-9.3.1-9.3.1.1
     order: 1
     framework:
@@ -3745,7 +3745,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.3.2
+    code: "2"
     name: PCID-ISAC-9-9.3-9.3.2
     order: 2
     framework:
@@ -3771,7 +3771,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.3.3
+    code: "3"
     name: PCID-ISAC-9-9.3-9.3.3
     order: 3
     framework:
@@ -3787,7 +3787,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.3.4
+    code: "4"
     name: PCID-ISAC-9-9.3-9.3.4
     order: 4
     framework:
@@ -3812,7 +3812,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '9.4'
+    code: "4"
     name: PCID-ISAC-9-9.4
     order: 4
     framework:
@@ -3828,7 +3828,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.4.1
+    code: "1"
     name: PCID-ISAC-9-9.4-9.4.1
     order: 1
     framework:
@@ -3843,7 +3843,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.4.1.1
+    code: "1"
     name: PCID-ISAC-9-9.4-9.4.1-9.4.1.1
     order: 1
     framework:
@@ -3859,7 +3859,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.4.1.2
+    code: "2"
     name: PCID-ISAC-9-9.4-9.4.1-9.4.1.2
     order: 2
     framework:
@@ -3875,7 +3875,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.4.2
+    code: "2"
     name: PCID-ISAC-9-9.4-9.4.2
     order: 2
     framework:
@@ -3891,7 +3891,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.4.3
+    code: "3"
     name: PCID-ISAC-9-9.4-9.4.3
     order: 3
     framework:
@@ -3914,7 +3914,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.4.4
+    code: "4"
     name: PCID-ISAC-9-9.4-9.4.4
     order: 4
     framework:
@@ -3930,7 +3930,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.4.5
+    code: "5"
     name: PCID-ISAC-9-9.4-9.4.5
     order: 5
     framework:
@@ -3945,7 +3945,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.4.5.1
+    code: "1"
     name: PCID-ISAC-9-9.4-9.4.5-9.4.5.1
     order: 1
     framework:
@@ -3961,7 +3961,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.4.6
+    code: "6"
     name: PCID-ISAC-9-9.4-9.4.6
     order: 6
     framework:
@@ -3982,7 +3982,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.4.7
+    code: "7"
     name: PCID-ISAC-9-9.4-9.4.7
     order: 7
     framework:
@@ -4002,7 +4002,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '9.5'
+    code: "5"
     name: PCID-ISAC-9-9.5
     order: 5
     framework:
@@ -4018,7 +4018,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.5.1
+    code: "1"
     name: PCID-ISAC-9-9.5-9.5.1
     order: 1
     framework:
@@ -4043,7 +4043,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.5.1.1
+    code: "1"
     name: PCID-ISAC-9-9.5-9.5.1-9.5.1.1
     order: 1
     framework:
@@ -4064,7 +4064,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.5.1.2
+    code: "2"
     name: PCID-ISAC-9-9.5-9.5.1-9.5.1.2
     order: 2
     framework:
@@ -4080,7 +4080,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.5.1.2.1
+    code: "1"
     name: PCID-ISAC-9-9.5-9.5.1-9.5.1.2-9.5.1.2.1
     order: 1
     framework:
@@ -4097,7 +4097,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.5.1.3
+    code: "3"
     name: PCID-ISAC-9-9.5-9.5.1-9.5.1.3
     order: 3
     framework:
@@ -4155,7 +4155,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '10.1'
+    code: "1"
     name: PCID-RMTN-10-10.1
     order: 1
     framework:
@@ -4171,7 +4171,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.1.1
+    code: "1"
     name: PCID-RMTN-10-10.1-10.1.1
     order: 1
     framework:
@@ -4195,7 +4195,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.1.2
+    code: "2"
     name: PCID-RMTN-10-10.1-10.1.2
     order: 2
     framework:
@@ -4211,7 +4211,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '10.2'
+    code: "2"
     name: PCID-RMTN-10-10.2
     order: 2
     framework:
@@ -4227,7 +4227,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.2.1
+    code: "1"
     name: PCID-RMTN-10-10.2-10.2.1
     order: 1
     framework:
@@ -4243,7 +4243,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.2.1.1
+    code: "1"
     name: PCID-RMTN-10-10.2-10.2.1-10.2.1.1
     order: 1
     framework:
@@ -4258,7 +4258,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.2.1.2
+    code: "2"
     name: PCID-RMTN-10-10.2-10.2.1-10.2.1.2
     order: 2
     framework:
@@ -4274,7 +4274,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.2.1.3
+    code: "3"
     name: PCID-RMTN-10-10.2-10.2.1-10.2.1.3
     order: 3
     framework:
@@ -4289,7 +4289,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.2.1.4
+    code: "4"
     name: PCID-RMTN-10-10.2-10.2.1-10.2.1.4
     order: 4
     framework:
@@ -4304,7 +4304,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.2.1.5
+    code: "5"
     name: PCID-RMTN-10-10.2-10.2.1-10.2.1.5
     order: 5
     framework:
@@ -4326,7 +4326,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.2.1.6
+    code: "6"
     name: PCID-RMTN-10-10.2-10.2.1-10.2.1.6
     order: 6
     framework:
@@ -4345,7 +4345,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.2.1.7
+    code: "7"
     name: PCID-RMTN-10-10.2-10.2.1-10.2.1.7
     order: 7
     framework:
@@ -4360,7 +4360,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.2.2
+    code: "2"
     name: PCID-RMTN-10-10.2-10.2.2
     order: 2
     framework:
@@ -4388,7 +4388,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '10.3'
+    code: "3"
     name: PCID-RMTN-10-10.3
     order: 3
     framework:
@@ -4403,7 +4403,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.3.1
+    code: "1"
     name: PCID-RMTN-10-10.3-10.3.1
     order: 1
     framework:
@@ -4419,7 +4419,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.3.2
+    code: "2"
     name: PCID-RMTN-10-10.3-10.3.2
     order: 2
     framework:
@@ -4434,7 +4434,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.3.3
+    code: "3"
     name: PCID-RMTN-10-10.3-10.3.3
     order: 3
     framework:
@@ -4451,7 +4451,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.3.4
+    code: "4"
     name: PCID-RMTN-10-10.3-10.3.4
     order: 4
     framework:
@@ -4468,7 +4468,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '10.4'
+    code: "4"
     name: PCID-RMTN-10-10.4
     order: 4
     framework:
@@ -4483,7 +4483,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.4.1
+    code: "1"
     name: PCID-RMTN-10-10.4-10.4.1
     order: 1
     framework:
@@ -4509,7 +4509,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.4.1.1
+    code: "1"
     name: PCID-RMTN-10-10.4-10.4.1-10.4.1.1
     order: 1
     framework:
@@ -4524,7 +4524,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.4.2
+    code: "2"
     name: PCID-RMTN-10-10.4-10.4.2
     order: 2
     framework:
@@ -4540,7 +4540,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.4.2.1
+    code: "1"
     name: PCID-RMTN-10-10.4-10.4.2-10.4.2.1
     order: 1
     framework:
@@ -4558,7 +4558,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.4.3
+    code: "3"
     name: PCID-RMTN-10-10.4-10.4.3
     order: 3
     framework:
@@ -4574,7 +4574,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '10.5'
+    code: "5"
     name: PCID-RMTN-10-10.5
     order: 5
     framework:
@@ -4589,7 +4589,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.5.1
+    code: "1"
     name: PCID-RMTN-10-10.5-10.5.1
     order: 1
     framework:
@@ -4605,7 +4605,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '10.6'
+    code: "6"
     name: PCID-RMTN-10-10.6
     order: 6
     framework:
@@ -4621,7 +4621,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.6.1
+    code: "1"
     name: PCID-RMTN-10-10.6-10.6.1
     order: 1
     framework:
@@ -4637,7 +4637,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.6.2
+    code: "2"
     name: PCID-RMTN-10-10.6-10.6.2
     order: 2
     framework:
@@ -4668,7 +4668,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.6.3
+    code: "3"
     name: PCID-RMTN-10-10.6-10.6.3
     order: 3
     framework:
@@ -4688,7 +4688,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '10.7'
+    code: "7"
     name: PCID-RMTN-10-10.7
     order: 7
     framework:
@@ -4704,7 +4704,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.7.1
+    code: "1"
     name: PCID-RMTN-10-10.7-10.7.1
     order: 1
     framework:
@@ -4737,7 +4737,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.7.2
+    code: "2"
     name: PCID-RMTN-10-10.7-10.7.2
     order: 2
     framework:
@@ -4774,7 +4774,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 10.7.3
+    code: "3"
     name: PCID-RMTN-10-10.7-10.7.3
     order: 3
     framework:
@@ -4822,7 +4822,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '11.1'
+    code: "1"
     name: PCID-RMTN-11-11.1
     order: 1
     framework:
@@ -4838,7 +4838,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.1.1
+    code: "1"
     name: PCID-RMTN-11-11.1-11.1.1
     order: 1
     framework:
@@ -4862,7 +4862,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.1.2
+    code: "2"
     name: PCID-RMTN-11-11.1-11.1.2
     order: 2
     framework:
@@ -4878,7 +4878,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '11.2'
+    code: "2"
     name: PCID-RMTN-11-11.2
     order: 2
     framework:
@@ -4894,7 +4894,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.2.1
+    code: "1"
     name: PCID-RMTN-11-11.2-11.2.1
     order: 1
     framework:
@@ -4918,7 +4918,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.2.2
+    code: "2"
     name: PCID-RMTN-11-11.2-11.2.2
     order: 2
     framework:
@@ -4934,7 +4934,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '11.3'
+    code: "3"
     name: PCID-RMTN-11-11.3
     order: 3
     framework:
@@ -4950,7 +4950,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.3.1
+    code: "1"
     name: PCID-RMTN-11-11.3-11.3.1
     order: 1
     framework:
@@ -4978,7 +4978,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.3.1.1
+    code: "1"
     name: PCID-RMTN-11-11.3-11.3.1-11.3.1.1
     order: 1
     framework:
@@ -5000,7 +5000,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.3.1.2
+    code: "2"
     name: PCID-RMTN-11-11.3-11.3.1-11.3.1.2
     order: 2
     framework:
@@ -5025,7 +5025,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.3.1.3
+    code: "3"
     name: PCID-RMTN-11-11.3-11.3.1-11.3.1.3
     order: 3
     framework:
@@ -5049,7 +5049,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.3.2
+    code: "2"
     name: PCID-RMTN-11-11.3-11.3.2
     order: 2
     framework:
@@ -5074,7 +5074,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.3.2.1
+    code: "1"
     name: PCID-RMTN-11-11.3-11.3.2-11.3.2.1
     order: 1
     framework:
@@ -5097,7 +5097,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '11.4'
+    code: "4"
     name: PCID-RMTN-11-11.4
     order: 4
     framework:
@@ -5113,7 +5113,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.4.1
+    code: "1"
     name: PCID-RMTN-11-11.4-11.4.1
     order: 1
     framework:
@@ -5152,7 +5152,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.4.2
+    code: "2"
     name: PCID-RMTN-11-11.4-11.4.2
     order: 2
     framework:
@@ -5178,7 +5178,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.4.3
+    code: "3"
     name: PCID-RMTN-11-11.4-11.4.3
     order: 3
     framework:
@@ -5204,7 +5204,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.4.4
+    code: "4"
     name: PCID-RMTN-11-11.4-11.4.4
     order: 4
     framework:
@@ -5225,7 +5225,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.4.5
+    code: "5"
     name: PCID-RMTN-11-11.4-11.4.5
     order: 5
     framework:
@@ -5258,7 +5258,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.4.6
+    code: "6"
     name: PCID-RMTN-11-11.4-11.4.6
     order: 6
     framework:
@@ -5292,7 +5292,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.4.7
+    code: "7"
     name: PCID-RMTN-11-11.4-11.4.7
     order: 7
     framework:
@@ -5309,7 +5309,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '11.5'
+    code: "5"
     name: PCID-RMTN-11-11.5
     order: 5
     framework:
@@ -5325,7 +5325,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.5.1
+    code: "1"
     name: PCID-RMTN-11-11.5-11.5.1
     order: 1
     framework:
@@ -5350,7 +5350,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.5.1.1
+    code: "1"
     name: PCID-RMTN-11-11.5-11.5.1-11.5.1.1
     order: 1
     framework:
@@ -5367,7 +5367,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.5.2
+    code: "2"
     name: PCID-RMTN-11-11.5-11.5.2
     order: 2
     framework:
@@ -5388,7 +5388,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '11.6'
+    code: "6"
     name: PCID-RMTN-11-11.6
     order: 6
     framework:
@@ -5404,7 +5404,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 11.6.1
+    code: "1"
     name: PCID-RMTN-11-11.6-11.6.1
     order: 1
     framework:
@@ -5457,7 +5457,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '12.1'
+    code: "1"
     name: PCID-MISP-12-12.1
     order: 1
     framework:
@@ -5473,7 +5473,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.1.1
+    code: "1"
     name: PCID-MISP-12-12.1-12.1.1
     order: 1
     framework:
@@ -5497,7 +5497,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.1.2
+    code: "2"
     name: PCID-MISP-12-12.1-12.1.2
     order: 2
     framework:
@@ -5517,7 +5517,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.1.3
+    code: "3"
     name: PCID-MISP-12-12.1-12.1.3
     order: 3
     framework:
@@ -5534,7 +5534,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.1.4
+    code: "4"
     name: PCID-MISP-12-12.1-12.1.4
     order: 4
     framework:
@@ -5551,7 +5551,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '12.2'
+    code: "2"
     name: PCID-MISP-12-12.2
     order: 2
     framework:
@@ -5567,7 +5567,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.2.1
+    code: "1"
     name: PCID-MISP-12-12.2-12.2.1
     order: 1
     framework:
@@ -5590,7 +5590,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '12.3'
+    code: "3"
     name: PCID-MISP-12-12.3
     order: 3
     framework:
@@ -5606,7 +5606,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.3.1
+    code: "1"
     name: PCID-MISP-12-12.3-12.3.1
     order: 1
     framework:
@@ -5639,7 +5639,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.3.2
+    code: "2"
     name: PCID-MISP-12-12.3-12.3.2
     order: 2
     framework:
@@ -5659,7 +5659,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.3.3
+    code: "3"
     name: PCID-MISP-12-12.3-12.3.3
     order: 3
     framework:
@@ -5684,7 +5684,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.3.4
+    code: "4"
     name: PCID-MISP-12-12.3-12.3.4
     order: 4
     framework:
@@ -5713,7 +5713,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '12.4'
+    code: "4"
     name: PCID-MISP-12-12.4
     order: 4
     framework:
@@ -5728,7 +5728,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.4.1
+    code: "1"
     name: PCID-MISP-12-12.4-12.4.1
     order: 1
     framework:
@@ -5750,7 +5750,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.4.2
+    code: "2"
     name: PCID-MISP-12-12.4-12.4.2
     order: 2
     framework:
@@ -5772,7 +5772,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.4.2.1
+    code: "1"
     name: PCID-MISP-12-12.4-12.4.2-12.4.2.1
     order: 1
     framework:
@@ -5796,7 +5796,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '12.5'
+    code: "5"
     name: PCID-MISP-12-12.5
     order: 5
     framework:
@@ -5811,7 +5811,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.5.1
+    code: "1"
     name: PCID-MISP-12-12.5-12.5.1
     order: 1
     framework:
@@ -5827,7 +5827,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.5.2
+    code: "2"
     name: PCID-MISP-12-12.5-12.5.2
     order: 2
     framework:
@@ -5868,7 +5868,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.5.2.1
+    code: "1"
     name: PCID-MISP-12-12.5-12.5.2-12.5.2.1
     order: 1
     framework:
@@ -5886,7 +5886,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.5.3
+    code: "3"
     name: PCID-MISP-12-12.5-12.5.3
     order: 3
     framework:
@@ -5904,7 +5904,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '12.6'
+    code: "6"
     name: PCID-MISP-12-12.6
     order: 6
     framework:
@@ -5919,7 +5919,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.6.1
+    code: "1"
     name: PCID-MISP-12-12.6-12.6.1
     order: 1
     framework:
@@ -5936,7 +5936,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.6.2
+    code: "2"
     name: PCID-MISP-12-12.6-12.6.2
     order: 2
     framework:
@@ -5958,7 +5958,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.6.3
+    code: "3"
     name: PCID-MISP-12-12.6-12.6.3
     order: 3
     framework:
@@ -5980,7 +5980,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.6.3.1
+    code: "1"
     name: PCID-MISP-12-12.6-12.6.3-12.6.3.1
     order: 1
     framework:
@@ -6001,7 +6001,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.6.3.2
+    code: "2"
     name: PCID-MISP-12-12.6-12.6.3-12.6.3.2
     order: 2
     framework:
@@ -6017,7 +6017,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '12.7'
+    code: "7"
     name: PCID-MISP-12-12.7
     order: 7
     framework:
@@ -6032,7 +6032,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.7.1
+    code: "1"
     name: PCID-MISP-12-12.7-12.7.1
     order: 1
     framework:
@@ -6049,7 +6049,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '12.8'
+    code: "8"
     name: PCID-MISP-12-12.8
     order: 8
     framework:
@@ -6065,7 +6065,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.8.1
+    code: "1"
     name: PCID-MISP-12-12.8-12.8.1
     order: 1
     framework:
@@ -6082,7 +6082,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.8.2
+    code: "2"
     name: PCID-MISP-12-12.8-12.8.2
     order: 2
     framework:
@@ -6106,7 +6106,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.8.3
+    code: "3"
     name: PCID-MISP-12-12.8-12.8.3
     order: 3
     framework:
@@ -6122,7 +6122,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.8.4
+    code: "4"
     name: PCID-MISP-12-12.8-12.8.4
     order: 4
     framework:
@@ -6138,7 +6138,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.8.5
+    code: "5"
     name: PCID-MISP-12-12.8-12.8.5
     order: 5
     framework:
@@ -6155,7 +6155,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '12.9'
+    code: "9"
     name: PCID-MISP-12-12.9
     order: 9
     framework:
@@ -6171,7 +6171,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.9.1
+    code: "1"
     name: PCID-MISP-12-12.9-12.9.1
     order: 1
     framework:
@@ -6191,7 +6191,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.9.2
+    code: "2"
     name: PCID-MISP-12-12.9-12.9.2
     order: 2
     framework:
@@ -6216,7 +6216,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '12.10'
+    code: "10"
     name: PCID-MISP-12-12.10
     order: 10
     framework:
@@ -6232,7 +6232,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.10.1
+    code: "1"
     name: PCID-MISP-12-12.10-12.10.1
     order: 1
     framework:
@@ -6266,7 +6266,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.10.2
+    code: "2"
     name: PCID-MISP-12-12.10-12.10.2
     order: 2
     framework:
@@ -6286,7 +6286,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.10.3
+    code: "3"
     name: PCID-MISP-12-12.10-12.10.3
     order: 3
     framework:
@@ -6302,7 +6302,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.10.4
+    code: "4"
     name: PCID-MISP-12-12.10-12.10.4
     order: 4
     framework:
@@ -6319,7 +6319,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.10.4.1
+    code: "1"
     name: PCID-MISP-12-12.10-12.10.4-12.10.4.1
     order: 1
     framework:
@@ -6336,7 +6336,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.10.5
+    code: "5"
     name: PCID-MISP-12-12.10-12.10.5
     order: 5
     framework:
@@ -6364,7 +6364,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.10.6
+    code: "6"
     name: PCID-MISP-12-12.10-12.10.6
     order: 6
     framework:
@@ -6380,7 +6380,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.10.7
+    code: "7"
     name: PCID-MISP-12-12.10-12.10.7
     order: 7
     framework:
@@ -6438,7 +6438,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A1.1
+    code: "1"
     name: PCID-A-A1-A1.1
     order: 1
     framework:
@@ -6454,7 +6454,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A1.1.1
+    code: "1"
     name: PCID-A-A1-A1.1-A1.1.1
     order: 1
     framework:
@@ -6473,7 +6473,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A1.1.2
+    code: "2"
     name: PCID-A-A1-A1.1-A1.1.2
     order: 2
     framework:
@@ -6489,7 +6489,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A1.1.3
+    code: "3"
     name: PCID-A-A1-A1.1-A1.1.3
     order: 3
     framework:
@@ -6505,7 +6505,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A1.1.4
+    code: "4"
     name: PCID-A-A1-A1.1-A1.1.4
     order: 4
     framework:
@@ -6522,7 +6522,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A1.2
+    code: "2"
     name: PCID-A-A1-A1.2
     order: 2
     framework:
@@ -6538,7 +6538,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A1.2.1
+    code: "1"
     name: PCID-A-A1-A1.2-A1.2.1
     order: 1
     framework:
@@ -6564,7 +6564,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A1.2.2
+    code: "2"
     name: PCID-A-A1-A1.2-A1.2.2
     order: 2
     framework:
@@ -6581,7 +6581,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A1.2.3
+    code: "3"
     name: PCID-A-A1-A1.2-A1.2.3
     order: 3
     framework:
@@ -6619,7 +6619,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A2.1
+    code: "1"
     name: PCID-A-A2-A2.1
     order: 1
     framework:
@@ -6635,7 +6635,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A2.1.1
+    code: "1"
     name: PCID-A-A2-A2.1-A2.1.1
     order: 1
     framework:
@@ -6652,7 +6652,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A2.1.2
+    code: "2"
     name: PCID-A-A2-A2.1-A2.1.2
     order: 2
     framework:
@@ -6683,7 +6683,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A2.1.3
+    code: "3"
     name: PCID-A-A2-A2.1-A2.1.3
     order: 3
     framework:
@@ -6714,7 +6714,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A3.1
+    code: "1"
     name: PCID-A-A3-A3.1
     order: 1
     framework:
@@ -6729,7 +6729,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A3.1.1
+    code: "1"
     name: PCID-A-A3-A3.1-A3.1.1
     order: 1
     framework:
@@ -6749,7 +6749,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A3.1.2
+    code: "2"
     name: PCID-A-A3-A3.1-A3.1.2
     order: 2
     framework:
@@ -6770,7 +6770,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A3.1.3
+    code: "3"
     name: PCID-A-A3-A3.1-A3.1.3
     order: 3
     framework:
@@ -6791,7 +6791,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A3.1.4
+    code: "4"
     name: PCID-A-A3-A3.1-A3.1.4
     order: 4
     framework:
@@ -6808,7 +6808,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A3.2
+    code: "2"
     name: PCID-A-A3-A3.2
     order: 2
     framework:
@@ -6823,7 +6823,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A3.2.1
+    code: "1"
     name: PCID-A-A3-A3.2-A3.2.1
     order: 1
     framework:
@@ -6857,7 +6857,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A3.2.2
+    code: "2"
     name: PCID-A-A3-A3.2-A3.2.2
     order: 2
     framework:
@@ -6877,7 +6877,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A3.2.2.1
+    code: "1"
     name: PCID-A-A3-A3.2-A3.2.2-A3.2.2.1
     order: 1
     framework:
@@ -6894,7 +6894,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A3.2.3
+    code: "3"
     name: PCID-A-A3-A3.2-A3.2.3
     order: 3
     framework:
@@ -6910,7 +6910,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A3.2.4
+    code: "4"
     name: PCID-A-A3-A3.2-A3.2.4
     order: 4
     framework:
@@ -6931,7 +6931,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A3.2.5
+    code: "5"
     name: PCID-A-A3-A3.2-A3.2.5
     order: 5
     framework:
@@ -6950,7 +6950,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A3.2.5.1
+    code: "1"
     name: PCID-A-A3-A3.2-A3.2.5-A3.2.5.1
     order: 1
     framework:
@@ -6968,7 +6968,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A3.2.5.2
+    code: "2"
     name: PCID-A-A3-A3.2-A3.2.5-A3.2.5.2
     order: 2
     framework:
@@ -6990,7 +6990,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A3.2.6
+    code: "6"
     name: PCID-A-A3-A3.2-A3.2.6
     order: 6
     framework:
@@ -7010,7 +7010,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A3.2.6.1
+    code: "1"
     name: PCID-A-A3-A3.2-A3.2.6-A3.2.6.1
     order: 1
     framework:
@@ -7029,7 +7029,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A3.3
+    code: "3"
     name: PCID-A-A3-A3.3
     order: 3
     framework:
@@ -7044,7 +7044,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A3.3.1
+    code: "1"
     name: PCID-A-A3-A3.3-A3.3.1
     order: 1
     framework:
@@ -7067,7 +7067,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A3.3.1.1
+    code: "1"
     name: PCID-A-A3-A3.3-A3.3.1-A3.3.1.1
     order: 1
     framework:
@@ -7091,7 +7091,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A3.3.2
+    code: "2"
     name: PCID-A-A3-A3.3-A3.3.2
     order: 2
     framework:
@@ -7108,7 +7108,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A3.3.3
+    code: "3"
     name: PCID-A-A3-A3.3-A3.3.3
     order: 3
     framework:
@@ -7135,7 +7135,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A3.4
+    code: "4"
     name: PCID-A-A3-A3.4
     order: 4
     framework:
@@ -7151,7 +7151,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A3.4.1
+    code: "1"
     name: PCID-A-A3-A3.4-A3.4.1
     order: 1
     framework:
@@ -7169,7 +7169,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A3.5
+    code: "5"
     name: PCID-A-A3-A3.5
     order: 5
     framework:
@@ -7184,7 +7184,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A3.5.1
+    code: "1"
     name: PCID-A-A3-A3.5-A3.5.1
     order: 1
     framework:
