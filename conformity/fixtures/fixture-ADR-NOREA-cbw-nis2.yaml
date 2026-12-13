@@ -10,6 +10,7 @@
     publish_by: ADR (Auditdienst Rijk) & NOREA
     type: RECO
     language: nl
+    source_url: "https://www.auditdienstrijk.nl/documenten/2025/september/30/cbw-nis2-control-framework"
 - model: conformity.requirement
   fields:
     code: CNIS
