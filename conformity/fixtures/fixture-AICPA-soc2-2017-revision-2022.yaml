@@ -8,6 +8,7 @@
     publish_by: AICPA
     type: TECH
     language: en
+    source_url: "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
 - model: conformity.requirement
   fields:
     code: "SOC2R22"
