@@ -10,8 +10,8 @@
 # Unresolved source parent attached to framework root: urn:intuitem:risk:req_node:cra-resolution-annexes:node91
 - model: conformity.framework
   fields:
-    name: "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
-    version: 2024
+    name: "Cyber Resilience Act (CRA) - Annexes"
+    version: "2024"
     publish_by: "European Union"
     type: LAW
     language: en
@@ -22,7 +22,8 @@
     name: "CRA"
     order: 1
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent: null
     title: Cyber Resilience Act - Annexes (CRA)
     description: Annexes to the REGULATION (EU) 2024/2847 OF THE EUROPEAN PARLIAMENT
@@ -39,7 +40,8 @@
     name: "CRA-1"
     order: 1
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: ANNEX I
@@ -54,7 +56,8 @@
     name: "CRA-1-1"
     order: 1
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-1"
     title: Part I
@@ -70,7 +73,8 @@
     name: "CRA-1-1-1"
     order: 1
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-1-1"
     title: 1.1.1
@@ -87,7 +91,8 @@
     name: "CRA-1-1-2"
     order: 2
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-1-1"
     title: 1.1.2
@@ -103,7 +108,8 @@
     name: "CRA-1-1-2-a"
     order: 1
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-1-1-2"
     title: 1.1.2.a
@@ -118,7 +124,8 @@
     name: "CRA-1-1-2-b"
     order: 2
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-1-1-2"
     title: 1.1.2.b
@@ -136,7 +143,8 @@
     name: "CRA-1-1-2-c"
     order: 3
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-1-1-2"
     title: 1.1.2.c
@@ -155,7 +163,8 @@
     name: "CRA-1-1-2-d"
     order: 4
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-1-1-2"
     title: 1.1.2.d
@@ -172,7 +181,8 @@
     name: "CRA-1-1-2-e"
     order: 5
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-1-1-2"
     title: 1.1.2.e
@@ -189,7 +199,8 @@
     name: "CRA-1-1-2-f"
     order: 6
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-1-1-2"
     title: 1.1.2.f
@@ -206,7 +217,8 @@
     name: "CRA-1-1-2-g"
     order: 7
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-1-1-2"
     title: 1.1.2.g
@@ -223,7 +235,8 @@
     name: "CRA-1-1-2-h"
     order: 8
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-1-1-2"
     title: 1.1.2.h
@@ -240,7 +253,8 @@
     name: "CRA-1-1-2-i"
     order: 9
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-1-1-2"
     title: 1.1.2.i
@@ -256,7 +270,8 @@
     name: "CRA-1-1-2-j"
     order: 10
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-1-1-2"
     title: 1.1.2.j
@@ -272,7 +287,8 @@
     name: "CRA-1-1-2-k"
     order: 11
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-1-1-2"
     title: 1.1.2.k
@@ -288,7 +304,8 @@
     name: "CRA-1-1-2-l"
     order: 12
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-1-1-2"
     title: 1.1.2.l
@@ -305,7 +322,8 @@
     name: "CRA-1-1-2-m"
     order: 13
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-1-1-2"
     title: 1.1.2.m
@@ -322,7 +340,8 @@
     name: "CRA-1-2"
     order: 2
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-1"
     title: Part II
@@ -337,7 +356,8 @@
     name: "CRA-1.2.1"
     order: 2
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: 1.2.1
@@ -355,7 +375,8 @@
     name: "CRA-1.2.2"
     order: 3
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: 1.2.2
@@ -373,7 +394,8 @@
     name: "CRA-1.2.3"
     order: 4
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: 1.2.3
@@ -389,7 +411,8 @@
     name: "CRA-1.2.4"
     order: 5
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: 1.2.4
@@ -412,7 +435,8 @@
     name: "CRA-1.2.5"
     order: 6
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: 1.2.5
@@ -427,7 +451,8 @@
     name: "CRA-1.2.6"
     order: 7
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: 1.2.6
@@ -446,7 +471,8 @@
     name: "CRA-1.2.7"
     order: 8
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: 1.2.7
@@ -464,7 +490,8 @@
     name: "CRA-1.2.8"
     order: 9
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: 1.2.8
@@ -483,7 +510,8 @@
     name: "CRA-2"
     order: 10
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: ANNEX II
@@ -498,7 +526,8 @@
     name: "CRA-2.1"
     order: 11
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: '2.1'
@@ -515,7 +544,8 @@
     name: "CRA-2.2"
     order: 12
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: '2.2'
@@ -532,7 +562,8 @@
     name: "CRA-2.3"
     order: 13
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: '2.3'
@@ -548,7 +579,8 @@
     name: "CRA-2.4"
     order: 14
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: '2.4'
@@ -565,7 +597,8 @@
     name: "CRA-2.5"
     order: 15
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: '2.5'
@@ -583,7 +616,8 @@
     name: "CRA-2.6"
     order: 16
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: '2.6'
@@ -599,7 +633,8 @@
     name: "CRA-2.7"
     order: 17
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: '2.7'
@@ -616,7 +651,8 @@
     name: "CRA-2.8"
     order: 18
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: '2.8'
@@ -632,7 +668,8 @@
     name: "CRA-2.8-a"
     order: 1
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-2.8"
     title: 2.8.a
@@ -648,7 +685,8 @@
     name: "CRA-2.8-b"
     order: 2
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-2.8"
     title: 2.8.b
@@ -664,7 +702,8 @@
     name: "CRA-2.8-c"
     order: 3
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-2.8"
     title: 2.8.c
@@ -679,7 +718,8 @@
     name: "CRA-2.8-d"
     order: 4
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-2.8"
     title: 2.8.d
@@ -695,7 +735,8 @@
     name: "CRA-2.8-e"
     order: 5
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-2.8"
     title: 2.8.e
@@ -711,7 +752,8 @@
     name: "CRA-2.8-f"
     order: 6
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-2.8"
     title: 2.8.f
@@ -729,7 +771,8 @@
     name: "CRA-2.9"
     order: 19
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: '2.9'
@@ -746,7 +789,8 @@
     name: "CRA-3"
     order: 20
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: ANNEX III
@@ -761,7 +805,8 @@
     name: "CRA-3-1"
     order: 1
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-3"
     title: Class I
@@ -776,7 +821,8 @@
     name: "CRA-3-1-1"
     order: 1
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-3-1"
     title: 3.1.1
@@ -793,7 +839,8 @@
     name: "CRA-3-1-2"
     order: 2
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-3-1"
     title: 3.1.2
@@ -808,7 +855,8 @@
     name: "CRA-3-1-3"
     order: 3
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-3-1"
     title: 3.1.3
@@ -823,7 +871,8 @@
     name: "CRA-3-1-4"
     order: 4
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-3-1"
     title: 3.1.4
@@ -838,7 +887,8 @@
     name: "CRA-3-1-5"
     order: 5
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-3-1"
     title: 3.1.5
@@ -854,7 +904,8 @@
     name: "CRA-3-1-6"
     order: 6
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-3-1"
     title: 3.1.6
@@ -869,7 +920,8 @@
     name: "CRA-3-1-7"
     order: 7
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-3-1"
     title: 3.1.7
@@ -884,7 +936,8 @@
     name: "CRA-3-1-8"
     order: 8
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-3-1"
     title: 3.1.8
@@ -899,7 +952,8 @@
     name: "CRA-3-1-9"
     order: 9
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-3-1"
     title: 3.1.9
@@ -914,7 +968,8 @@
     name: "CRA-3-1-10"
     order: 10
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-3-1"
     title: 3.1.10
@@ -929,7 +984,8 @@
     name: "CRA-3-1-11"
     order: 11
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-3-1"
     title: 3.1.11
@@ -944,7 +1000,8 @@
     name: "CRA-3-1-12"
     order: 12
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-3-1"
     title: 3.1.12
@@ -960,7 +1017,8 @@
     name: "CRA-3-1-13"
     order: 13
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-3-1"
     title: 3.1.13
@@ -975,7 +1033,8 @@
     name: "CRA-3-1-14"
     order: 14
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-3-1"
     title: 3.1.14
@@ -990,7 +1049,8 @@
     name: "CRA-3-1-15"
     order: 15
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-3-1"
     title: 3.1.15
@@ -1006,7 +1066,8 @@
     name: "CRA-3-1-16"
     order: 16
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-3-1"
     title: 3.1.16
@@ -1021,7 +1082,8 @@
     name: "CRA-3-1-17"
     order: 17
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-3-1"
     title: 3.1.17
@@ -1037,7 +1099,8 @@
     name: "CRA-3-1-18"
     order: 18
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-3-1"
     title: 3.1.18
@@ -1058,7 +1121,8 @@
     name: "CRA-3-1-19"
     order: 19
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-3-1"
     title: 3.1.19
@@ -1076,7 +1140,8 @@
     name: "CRA-3-2"
     order: 2
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-3"
     title: Class II
@@ -1091,7 +1156,8 @@
     name: "CRA-3-2-1"
     order: 1
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-3-2"
     title: 3.2.1
@@ -1107,7 +1173,8 @@
     name: "CRA-3-2-2"
     order: 2
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-3-2"
     title: 3.2.2
@@ -1122,7 +1189,8 @@
     name: "CRA-3-2-3"
     order: 3
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-3-2"
     title: 3.2.3
@@ -1137,7 +1205,8 @@
     name: "CRA-3-2-4"
     order: 4
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-3-2"
     title: 3.2.4
@@ -1152,7 +1221,8 @@
     name: "CRA-4"
     order: 21
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: ANNEX IV
@@ -1167,7 +1237,8 @@
     name: "CRA-4-1"
     order: 1
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-4"
     title: '4.1'
@@ -1182,7 +1253,8 @@
     name: "CRA-4-2"
     order: 2
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-4"
     title: '4.2'
@@ -1205,7 +1277,8 @@
     name: "CRA-4-3"
     order: 3
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-4"
     title: '4.3'
@@ -1220,7 +1293,8 @@
     name: "CRA-5"
     order: 22
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: ANNEX V
@@ -1235,7 +1309,8 @@
     name: "CRA-5.1"
     order: 23
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: '5.1'
@@ -1251,7 +1326,8 @@
     name: "CRA-5.2"
     order: 24
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: '5.2'
@@ -1266,7 +1342,8 @@
     name: "CRA-5.3"
     order: 25
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: '5.3'
@@ -1282,7 +1359,8 @@
     name: "CRA-5.4"
     order: 26
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: '5.4'
@@ -1298,7 +1376,8 @@
     name: "CRA-5.5"
     order: 27
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: '5.5'
@@ -1314,7 +1393,8 @@
     name: "CRA-5.6"
     order: 28
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: '5.6'
@@ -1331,7 +1411,8 @@
     name: "CRA-5.7"
     order: 29
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: '5.7'
@@ -1348,7 +1429,8 @@
     name: "CRA-5.8"
     order: 30
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: '5.8'
@@ -1369,7 +1451,8 @@
     name: "CRA-6"
     order: 31
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: ANNEX VI
@@ -1384,7 +1467,8 @@
     name: "CRA-7"
     order: 32
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: ANNEX VII
@@ -1399,7 +1483,8 @@
     name: "CRA-7.1"
     order: 33
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: '7.1'
@@ -1414,7 +1499,8 @@
     name: "CRA-7.1-a"
     order: 1
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-7.1"
     title: 7.1.a
@@ -1429,7 +1515,8 @@
     name: "CRA-7.1-b"
     order: 2
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-7.1"
     title: 7.1.b
@@ -1445,7 +1532,8 @@
     name: "CRA-7.1-c"
     order: 3
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-7.1"
     title: 7.1.c
@@ -1461,7 +1549,8 @@
     name: "CRA-7.1-d"
     order: 4
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-7.1"
     title: 7.1.d
@@ -1476,7 +1565,8 @@
     name: "CRA-7.2"
     order: 34
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: '7.2'
@@ -1492,7 +1582,8 @@
     name: "CRA-7.2-a"
     order: 1
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-7.2"
     title: 7.2.a
@@ -1510,7 +1601,8 @@
     name: "CRA-7.2-b"
     order: 2
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-7.2"
     title: 7.2.b
@@ -1529,7 +1621,8 @@
     name: "CRA-7.2-c"
     order: 3
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-7.2"
     title: 7.2.c
@@ -1545,7 +1638,8 @@
     name: "CRA-7.3"
     order: 35
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: '7.3'
@@ -1563,7 +1657,8 @@
     name: "CRA-7.4"
     order: 36
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: '7.4'
@@ -1579,7 +1674,8 @@
     name: "CRA-7.5"
     order: 37
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: '7.5'
@@ -1605,7 +1701,8 @@
     name: "CRA-7.6"
     order: 38
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: '7.6'
@@ -1623,7 +1720,8 @@
     name: "CRA-7.7"
     order: 39
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: '7.7'
@@ -1638,7 +1736,8 @@
     name: "CRA-7.8"
     order: 40
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: '7.8'
@@ -1656,7 +1755,8 @@
     name: "CRA-8"
     order: 41
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: ANNEX VIII
@@ -1671,7 +1771,8 @@
     name: "CRA-8-1"
     order: 1
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8"
     title: Part I
@@ -1687,7 +1788,8 @@
     name: "CRA-8-1-1"
     order: 1
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-1"
     title: 8.1.1
@@ -1707,7 +1809,8 @@
     name: "CRA-8-1-2"
     order: 2
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-1"
     title: 8.1.2
@@ -1723,7 +1826,8 @@
     name: "CRA-8-1-3"
     order: 3
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-1"
     title: 8.1.3
@@ -1745,7 +1849,8 @@
     name: "CRA-8-1-4"
     order: 4
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-1"
     title: Conformity marking and declaration of conformity
@@ -1760,7 +1865,8 @@
     name: "CRA-8-1-4-1"
     order: 1
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-1-4"
     title: 8.1.4.1
@@ -1777,7 +1883,8 @@
     name: "CRA-8-1-4-2"
     order: 2
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-1-4"
     title: 8.1.4.2
@@ -1799,7 +1906,8 @@
     name: "CRA-8-1-5"
     order: 5
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-1"
     title: 8.1.5
@@ -1814,7 +1922,8 @@
     name: "CRA-8-2"
     order: 2
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8"
     title: Part II
@@ -1829,7 +1938,8 @@
     name: "CRA-8-2-1"
     order: 1
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-2"
     title: 8.2.1
@@ -1850,7 +1960,8 @@
     name: "CRA-8-2-2"
     order: 2
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-2"
     title: 8.2.2
@@ -1869,7 +1980,8 @@
     name: "CRA-8-2-3"
     order: 3
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-2"
     title: 8.2.3
@@ -1885,7 +1997,8 @@
     name: "CRA-8-2-4"
     order: 4
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-2"
     title: 8.2.4
@@ -1900,7 +2013,8 @@
     name: "CRA-8-2-4-1"
     order: 1
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-2-4"
     title: 8.2.4.1
@@ -1919,7 +2033,8 @@
     name: "CRA-8-2-4-2"
     order: 2
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-2-4"
     title: 8.2.4.2
@@ -1939,7 +2054,8 @@
     name: "CRA-8-2-4-3"
     order: 3
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-2-4"
     title: 8.2.4.3
@@ -1957,7 +2073,8 @@
     name: "CRA-8-2-4-4"
     order: 4
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-2-4"
     title: 8.2.4.4
@@ -1976,7 +2093,8 @@
     name: "CRA-8-2-4-5"
     order: 5
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-2-4"
     title: 8.2.4.5
@@ -1992,7 +2110,8 @@
     name: "CRA-8-2-5"
     order: 5
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-2"
     title: 8.2.5
@@ -2011,7 +2130,8 @@
     name: "CRA-8-2-6"
     order: 6
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-2"
     title: 8.2.6
@@ -2032,7 +2152,8 @@
     name: "CRA-8-2-7"
     order: 7
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-2"
     title: 8.2.7
@@ -2052,7 +2173,8 @@
     name: "CRA-8-2-8"
     order: 8
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-2"
     title: 8.2.8
@@ -2069,7 +2191,8 @@
     name: "CRA-8-2-9"
     order: 9
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-2"
     title: 8.2.9
@@ -2088,7 +2211,8 @@
     name: "CRA-8-2-10"
     order: 10
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-2"
     title: 8.2.10
@@ -2106,7 +2230,8 @@
     name: "CRA-8-2-11"
     order: 11
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-2"
     title: 8.2.11
@@ -2123,7 +2248,8 @@
     name: "CRA-8-3"
     order: 3
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8"
     title: Part III
@@ -2139,7 +2265,8 @@
     name: "CRA-8-3-1"
     order: 1
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-3"
     title: 8.3.1
@@ -2160,7 +2287,8 @@
     name: "CRA-8-3-2"
     order: 2
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-3"
     title: Production
@@ -2180,7 +2308,8 @@
     name: "CRA-8-3-3"
     order: 3
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-3"
     title: Conformity marking and declaration of conformity
@@ -2195,7 +2324,8 @@
     name: "CRA-8-3-3-1"
     order: 1
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-3-3"
     title: 8.3.3.1
@@ -2213,7 +2343,8 @@
     name: "CRA-8-3-3-2"
     order: 2
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-3-3"
     title: 8.3.3.2
@@ -2234,7 +2365,8 @@
     name: "CRA-8-3-4"
     order: 4
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-3"
     title: Authorised representative
@@ -2251,7 +2383,8 @@
     name: "CRA-8-4"
     order: 4
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8"
     title: Part IV
@@ -2266,7 +2399,8 @@
     name: "CRA-8-4-1"
     order: 1
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-4"
     title: 8.4.1
@@ -2287,7 +2421,8 @@
     name: "CRA-8-4-2"
     order: 2
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-4"
     title: 8.4.2
@@ -2309,7 +2444,8 @@
     name: "CRA-8-4-3"
     order: 3
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-4"
     title: Quality system
@@ -2324,7 +2460,8 @@
     name: "CRA-8-4-3-1"
     order: 1
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-4-3"
     title: 8.4.3.1
@@ -2341,7 +2478,8 @@
     name: "CRA-8-4-3-2"
     order: 2
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-4-3"
     title: 8.4.3.2
@@ -2359,7 +2497,8 @@
     name: "CRA-8-4-3-3"
     order: 3
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-4-3"
     title: 8.4.3.3
@@ -2375,7 +2514,8 @@
     name: "CRA-8-4-3-4"
     order: 4
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-4-3"
     title: 8.4.3.4
@@ -2392,7 +2532,8 @@
     name: "CRA-8-4-3-5"
     order: 5
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-4-3"
     title: 8.4.3.5
@@ -2408,7 +2549,8 @@
     name: "CRA-8-4-4"
     order: 4
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-4"
     title: Surveillance under the responsibility of the notified body
@@ -2423,7 +2565,8 @@
     name: "CRA-8-4-4-1"
     order: 1
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-4-4"
     title: 8.4.4.1
@@ -2439,7 +2582,8 @@
     name: "CRA-8-4-4-2"
     order: 2
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-4-4"
     title: 8.4.4.2
@@ -2456,7 +2600,8 @@
     name: "CRA-8-4-4-2-1"
     order: 1
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-4-4-2"
     title: 8.4.4.2.1
@@ -2471,7 +2616,8 @@
     name: "CRA-8-4-4-2-2"
     order: 2
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-4-4-2"
     title: 8.4.4.2.2
@@ -2487,7 +2633,8 @@
     name: "CRA-8-4-4-2-3"
     order: 3
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-4-4-2"
     title: 8.4.4.2.3
@@ -2504,7 +2651,8 @@
     name: "CRA-8-4-4-3"
     order: 3
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-4-4"
     title: 8.4.4.3
@@ -2521,7 +2669,8 @@
     name: "CRA-8-4-5"
     order: 5
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-4"
     title: Conformity marking and declaration of conformity
@@ -2536,7 +2685,8 @@
     name: "CRA-8-4-5-1"
     order: 1
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-4-5"
     title: 8.4.5.1
@@ -2554,7 +2704,8 @@
     name: "CRA-8-4-5-2"
     order: 2
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-4-5"
     title: 8.4.5.2
@@ -2573,7 +2724,8 @@
     name: "CRA-8-4-6"
     order: 6
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-4"
     title: 8.4.6
@@ -2590,7 +2742,8 @@
     name: "CRA-8-4-6-1"
     order: 1
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-4-6"
     title: 8.4.6.1
@@ -2605,7 +2758,8 @@
     name: "CRA-8-4-6-2"
     order: 2
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-4-6"
     title: 8.4.6.2
@@ -2621,7 +2775,8 @@
     name: "CRA-8-4-6-3"
     order: 3
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-4-6"
     title: 8.4.6.3
@@ -2636,7 +2791,8 @@
     name: "CRA-8-4-6-4"
     order: 4
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-4-6"
     title: 8.4.6.4
@@ -2652,7 +2808,8 @@
     name: "CRA-8-4-7"
     order: 7
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-4"
     title: 8.4.7
@@ -2670,7 +2827,8 @@
     name: "CRA-8-4-8"
     order: 8
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA-8-4"
     title: Authorised representative
@@ -2688,7 +2846,8 @@
     name: "CRA-8.2.3.1"
     order: 42
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: 8.2.3.1
@@ -2705,7 +2864,8 @@
     name: "CRA-8.2.3.2"
     order: 43
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: 8.2.3.2
@@ -2721,7 +2881,8 @@
     name: "CRA-8.2.3.3"
     order: 44
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: 8.2.3.3
@@ -2744,7 +2905,8 @@
     name: "CRA-8.2.3.4"
     order: 45
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: 8.2.3.4
@@ -2765,7 +2927,8 @@
     name: "CRA-8.4.3.1.1"
     order: 46
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: 8.4.3.1.1
@@ -2782,7 +2945,8 @@
     name: "CRA-8.4.3.1.2"
     order: 47
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: 8.4.3.1.2
@@ -2800,7 +2964,8 @@
     name: "CRA-8.4.3.1.3"
     order: 48
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: 8.4.3.1.3
@@ -2815,7 +2980,8 @@
     name: "CRA-8.4.3.1.4"
     order: 49
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: 8.4.3.1.4
@@ -2831,7 +2997,8 @@
     name: "CRA-8.4.3.2.1"
     order: 50
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: 8.4.3.2.1
@@ -2848,7 +3015,8 @@
     name: "CRA-8.4.3.2.2"
     order: 51
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: 8.4.3.2.2
@@ -2867,7 +3035,8 @@
     name: "CRA-8.4.3.2.3"
     order: 52
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: 8.4.3.2.3
@@ -2886,7 +3055,8 @@
     name: "CRA-8.4.3.2.4"
     order: 53
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: 8.4.3.2.4
@@ -2904,7 +3074,8 @@
     name: "CRA-8.4.3.2.5"
     order: 54
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: 8.4.3.2.5
@@ -2920,7 +3091,8 @@
     name: "CRA-8.4.3.2.6"
     order: 55
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: 8.4.3.2.6
@@ -2936,7 +3108,8 @@
     name: "CRA-8.4.3.2.7"
     order: 56
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: 8.4.3.2.7
@@ -2952,7 +3125,8 @@
     name: "CRA-8.4.3.2.8"
     order: 57
     framework:
-    - "Cyber Resilience Act (CRA) — Regulation (EU) 2024/2847 (Annexes)"
+    - "Cyber Resilience Act (CRA) - Annexes"
+    - "2024"
     parent:
     - "CRA"
     title: 8.4.3.2.8
