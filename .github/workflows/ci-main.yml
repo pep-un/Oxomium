@@ -7,6 +7,10 @@ on:
       - develop
   workflow_dispatch:
 
+concurrency:
+  group: integration-${{ github.ref }}
+  cancel-in-progress: false
+
 permissions:
   contents: read
 
