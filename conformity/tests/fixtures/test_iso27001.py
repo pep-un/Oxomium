@@ -12,7 +12,7 @@ class ISO27001FixtureTests(TestCase):
         self.assertEqual(framework.version, 2022)
         self.assertEqual(Requirement.objects.filter(framework=framework).count(), 31)
         self.assertTrue(Requirement.objects.filter(name='ISO27001-4-1').exists())
-        self.assertFalse(Requirement.objects.filter(code='A.5.1').exists())
+        self.assertFalse(Requirement.objects.filter(framework=framework, name='ISO27001-ANXA-A.5-1').exists())
 
     def test_annex_fixture_loads_separately_and_merges_with_clauses(self):
         call_command('loaddata', 'conformity/fixtures/fixture-ISO-27001-2022-annex-a.yaml')
@@ -20,7 +20,7 @@ class ISO27001FixtureTests(TestCase):
         framework = Framework.objects.get(name='ISO 27001')
         self.assertEqual(framework.version, 2022)
         self.assertEqual(
-            Requirement.objects.filter(framework=framework, code__regex=r'^A\.\d+\.\d+$').count(),
+            Requirement.objects.filter(framework=framework, name__regex=r'^ISO27001-ANXA-A\.\d+-\d+$').count(),
             93,
         )
 
@@ -30,8 +30,8 @@ class ISO27001FixtureTests(TestCase):
         self.assertEqual(Framework.objects.filter(name='ISO 27001').count(), 1)
         self.assertEqual(Requirement.objects.filter(framework=framework).count(), 129)
         self.assertEqual(root.get_descendants().count(), 128)
-        self.assertTrue(Requirement.objects.filter(code='A.5.1').exists())
-        self.assertTrue(Requirement.objects.filter(code='10.2').exists())
+        self.assertTrue(Requirement.objects.filter(framework=framework, name='ISO27001-ANXA-A.5-1').exists())
+        self.assertTrue(Requirement.objects.filter(framework=framework, name='ISO27001-10-2').exists())
 
     def test_split_fixtures_preserve_existing_frameworks_and_tree_ids(self):
         framework = Framework.objects.create(
