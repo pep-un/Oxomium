@@ -3,9 +3,9 @@
 # Source copyright: With the exception of material marked as copyrighted, information presented on NIST sites are considered public information and may be distributed or copied.
 - model: conformity.framework
   fields:
-    name: "NIST AI Risk Management Framework (AI RMF) 1.0"
-    version: 1
-    publish_by: NIST
+    name: "AI Risk Management Framework (AI RMF)"
+    version: "1.0"
+    publish_by: "NIST"
     type: RECO
     language: en
     source_url: "https://doi.org/10.6028/NIST.AI.100-1"
@@ -15,7 +15,8 @@
     name: "AIRMF"
     order: 1
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent: null
     title: NIST AI RMF 1.0
     description: 'National Institute of Standards and Technology - Artificial Intelligence
@@ -30,7 +31,8 @@
     name: "AIRMF-GOVERN"
     order: 1
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF"
     title: GOVERN
@@ -45,7 +47,8 @@
     name: "AIRMF-GOVERN-1"
     order: 1
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-GOVERN"
     title: GOVERN 1
@@ -62,7 +65,8 @@
     name: "AIRMF-GOVERN-1-1"
     order: 1
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-GOVERN-1"
     title: GOVERN 1.1
@@ -78,7 +82,8 @@
     name: "AIRMF-GOVERN-1-2"
     order: 2
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-GOVERN-1"
     title: GOVERN 1.2
@@ -94,7 +99,8 @@
     name: "AIRMF-GOVERN-1-3"
     order: 3
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-GOVERN-1"
     title: GOVERN 1.3
@@ -111,7 +117,8 @@
     name: "AIRMF-GOVERN-1-4"
     order: 4
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-GOVERN-1"
     title: GOVERN 1.4
@@ -128,7 +135,8 @@
     name: "AIRMF-GOVERN-1-5"
     order: 5
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-GOVERN-1"
     title: GOVERN 1.5
@@ -145,7 +153,8 @@
     name: "AIRMF-GOVERN-1-6"
     order: 6
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-GOVERN-1"
     title: GOVERN 1.6
@@ -161,7 +170,8 @@
     name: "AIRMF-GOVERN-1-7"
     order: 7
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-GOVERN-1"
     title: GOVERN 1.7
@@ -178,7 +188,8 @@
     name: "AIRMF-GOVERN-2"
     order: 2
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-GOVERN"
     title: GOVERN 2
@@ -195,7 +206,8 @@
     name: "AIRMF-GOVERN-2-1"
     order: 1
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-GOVERN-2"
     title: GOVERN 2.1
@@ -212,7 +224,8 @@
     name: "AIRMF-GOVERN-2-2"
     order: 2
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-GOVERN-2"
     title: GOVERN 2.2
@@ -229,7 +242,8 @@
     name: "AIRMF-GOVERN-2-3"
     order: 3
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-GOVERN-2"
     title: GOVERN 2.3
@@ -245,7 +259,8 @@
     name: "AIRMF-GOVERN-3"
     order: 3
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-GOVERN"
     title: GOVERN 3
@@ -262,7 +277,8 @@
     name: "AIRMF-GOVERN-3-1"
     order: 1
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-GOVERN-3"
     title: GOVERN 3.1
@@ -279,7 +295,8 @@
     name: "AIRMF-GOVERN-3-2"
     order: 2
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-GOVERN-3"
     title: GOVERN 3.2
@@ -295,7 +312,8 @@
     name: "AIRMF-GOVERN-4"
     order: 4
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-GOVERN"
     title: GOVERN 4
@@ -311,7 +329,8 @@
     name: "AIRMF-GOVERN-4-1"
     order: 1
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-GOVERN-4"
     title: GOVERN 4.1
@@ -328,7 +347,8 @@
     name: "AIRMF-GOVERN-4-2"
     order: 2
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-GOVERN-4"
     title: GOVERN 4.2
@@ -345,7 +365,8 @@
     name: "AIRMF-GOVERN-4-3"
     order: 3
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-GOVERN-4"
     title: GOVERN 4.3
@@ -361,7 +382,8 @@
     name: "AIRMF-GOVERN-5"
     order: 5
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-GOVERN"
     title: GOVERN 5
@@ -376,7 +398,8 @@
     name: "AIRMF-GOVERN-5-1"
     order: 1
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-GOVERN-5"
     title: GOVERN 5.1
@@ -394,7 +417,8 @@
     name: "AIRMF-GOVERN-5-2"
     order: 2
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-GOVERN-5"
     title: GOVERN 5.2
@@ -411,7 +435,8 @@
     name: "AIRMF-GOVERN-6"
     order: 6
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-GOVERN"
     title: GOVERN 6
@@ -427,7 +452,8 @@
     name: "AIRMF-GOVERN-6-1"
     order: 1
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-GOVERN-6"
     title: GOVERN 6.1
@@ -444,7 +470,8 @@
     name: "AIRMF-GOVERN-6-2"
     order: 2
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-GOVERN-6"
     title: GOVERN 6.2
@@ -460,7 +487,8 @@
     name: "AIRMF-MAP"
     order: 2
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF"
     title: MAP
@@ -475,7 +503,8 @@
     name: "AIRMF-MAP-1"
     order: 1
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MAP"
     title: MAP 1
@@ -490,7 +519,8 @@
     name: "AIRMF-MAP-1-1"
     order: 1
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MAP-1"
     title: MAP 1.1
@@ -512,7 +542,8 @@
     name: "AIRMF-MAP-1-2"
     order: 2
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MAP-1"
     title: MAP 1.2
@@ -530,7 +561,8 @@
     name: "AIRMF-MAP-1-3"
     order: 3
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MAP-1"
     title: MAP 1.3
@@ -546,7 +578,8 @@
     name: "AIRMF-MAP-1-4"
     order: 4
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MAP-1"
     title: MAP 1.4
@@ -562,7 +595,8 @@
     name: "AIRMF-MAP-1-5"
     order: 5
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MAP-1"
     title: MAP 1.5
@@ -577,7 +611,8 @@
     name: "AIRMF-MAP-1-6"
     order: 6
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MAP-1"
     title: MAP 1.6
@@ -594,7 +629,8 @@
     name: "AIRMF-MAP-2"
     order: 2
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MAP"
     title: MAP 2
@@ -609,7 +645,8 @@
     name: "AIRMF-MAP-2-1"
     order: 1
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MAP-2"
     title: MAP 2.1
@@ -625,7 +662,8 @@
     name: "AIRMF-MAP-2-2"
     order: 2
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MAP-2"
     title: MAP 2.2
@@ -643,7 +681,8 @@
     name: "AIRMF-MAP-2-3"
     order: 3
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MAP-2"
     title: MAP 2.3
@@ -661,7 +700,8 @@
     name: "AIRMF-MAP-3"
     order: 3
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MAP"
     title: MAP 3
@@ -677,7 +717,8 @@
     name: "AIRMF-MAP-3-1"
     order: 1
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MAP-3"
     title: MAP 3.1
@@ -693,7 +734,8 @@
     name: "AIRMF-MAP-3-2"
     order: 2
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MAP-3"
     title: MAP 3.2
@@ -710,7 +752,8 @@
     name: "AIRMF-MAP-3-3"
     order: 3
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MAP-3"
     title: MAP 3.3
@@ -726,7 +769,8 @@
     name: "AIRMF-MAP-3-4"
     order: 4
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MAP-3"
     title: MAP 3.4
@@ -743,7 +787,8 @@
     name: "AIRMF-MAP-3-5"
     order: 5
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MAP-3"
     title: MAP 3.5
@@ -759,7 +804,8 @@
     name: "AIRMF-MAP-4"
     order: 4
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MAP"
     title: MAP 4
@@ -775,7 +821,8 @@
     name: "AIRMF-MAP-4-1"
     order: 1
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MAP-4"
     title: MAP 4.1
@@ -793,7 +840,8 @@
     name: "AIRMF-MAP-4-2"
     order: 2
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MAP-4"
     title: MAP 4.2
@@ -809,7 +857,8 @@
     name: "AIRMF-MAP-5"
     order: 5
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MAP"
     title: MAP 5
@@ -825,7 +874,8 @@
     name: "AIRMF-MAP-5-1"
     order: 1
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MAP-5"
     title: MAP 5.1
@@ -843,7 +893,8 @@
     name: "AIRMF-MAP-5-2"
     order: 2
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MAP-5"
     title: MAP 5.2
@@ -860,7 +911,8 @@
     name: "AIRMF-MEASURE"
     order: 3
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF"
     title: MEASURE
@@ -875,7 +927,8 @@
     name: "AIRMF-MEASURE-1"
     order: 1
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MEASURE"
     title: MEASURE 1
@@ -890,7 +943,8 @@
     name: "AIRMF-MEASURE-1-MEASURE11"
     order: 1
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MEASURE-1"
     title: MEASURE 1.1
@@ -908,7 +962,8 @@
     name: "AIRMF-MEASURE-1-MEASURE12"
     order: 2
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MEASURE-1"
     title: MEASURE 1.2
@@ -925,7 +980,8 @@
     name: "AIRMF-MEASURE-1-MEASURE13"
     order: 3
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MEASURE-1"
     title: MEASURE 1.3
@@ -944,7 +1000,8 @@
     name: "AIRMF-MEASURE-2"
     order: 2
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MEASURE"
     title: MEASURE 2
@@ -959,7 +1016,8 @@
     name: "AIRMF-MEASURE-2-MEASURE21"
     order: 1
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MEASURE-2"
     title: MEASURE 2.1
@@ -975,7 +1033,8 @@
     name: "AIRMF-MEASURE-2-MEASURE22"
     order: 2
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MEASURE-2"
     title: MEASURE 2.2
@@ -992,7 +1051,8 @@
     name: "AIRMF-MEASURE-2-MEASURE23"
     order: 3
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MEASURE-2"
     title: MEASURE 2.3
@@ -1009,7 +1069,8 @@
     name: "AIRMF-MEASURE-2-MEASURE24"
     order: 4
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MEASURE-2"
     title: MEASURE 2.4
@@ -1025,7 +1086,8 @@
     name: "AIRMF-MEASURE-2-MEASURE25"
     order: 5
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MEASURE-2"
     title: MEASURE 2.5
@@ -1042,7 +1104,8 @@
     name: "AIRMF-MEASURE-2-MEASURE26"
     order: 6
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MEASURE-2"
     title: MEASURE 2.6
@@ -1062,7 +1125,8 @@
     name: "AIRMF-MEASURE-2-MEASURE27"
     order: 7
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MEASURE-2"
     title: MEASURE 2.7
@@ -1078,7 +1142,8 @@
     name: "AIRMF-MEASURE-2-MEASURE28"
     order: 8
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MEASURE-2"
     title: MEASURE 2.8
@@ -1094,7 +1159,8 @@
     name: "AIRMF-MEASURE-2-MEASURE29"
     order: 9
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MEASURE-2"
     title: MEASURE 2.9
@@ -1111,7 +1177,8 @@
     name: "AIRMF-MEASURE-2-MEASURE210"
     order: 10
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MEASURE-2"
     title: MEASURE 2.10
@@ -1127,7 +1194,8 @@
     name: "AIRMF-MEASURE-2-MEASURE211"
     order: 11
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MEASURE-2"
     title: MEASURE 2.11
@@ -1143,7 +1211,8 @@
     name: "AIRMF-MEASURE-2-MEASURE212"
     order: 12
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MEASURE-2"
     title: MEASURE 2.12
@@ -1160,7 +1229,8 @@
     name: "AIRMF-MEASURE-2-MEASURE213"
     order: 13
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MEASURE-2"
     title: MEASURE 2.13
@@ -1176,7 +1246,8 @@
     name: "AIRMF-MEASURE-3"
     order: 3
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MEASURE"
     title: MEASURE 3
@@ -1191,7 +1262,8 @@
     name: "AIRMF-MEASURE-3-MEASURE31"
     order: 1
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MEASURE-3"
     title: MEASURE 3.1
@@ -1208,7 +1280,8 @@
     name: "AIRMF-MEASURE-3-MEASURE32"
     order: 2
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MEASURE-3"
     title: MEASURE 3.2
@@ -1225,7 +1298,8 @@
     name: "AIRMF-MEASURE-3-MEASURE33"
     order: 3
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MEASURE-3"
     title: MEASURE 3.3
@@ -1242,7 +1316,8 @@
     name: "AIRMF-MEASURE-4"
     order: 4
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MEASURE"
     title: MEASURE 4
@@ -1257,7 +1332,8 @@
     name: "AIRMF-MEASURE-4-MEASURE41"
     order: 1
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MEASURE-4"
     title: MEASURE 4.1
@@ -1274,7 +1350,8 @@
     name: "AIRMF-MEASURE-4-MEASURE42"
     order: 2
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MEASURE-4"
     title: MEASURE 4.2
@@ -1292,7 +1369,8 @@
     name: "AIRMF-MEASURE-4-MEASURE43"
     order: 3
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MEASURE-4"
     title: MEASURE 4.3
@@ -1310,7 +1388,8 @@
     name: "AIRMF-MANAGE"
     order: 4
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF"
     title: MANAGE
@@ -1325,7 +1404,8 @@
     name: "AIRMF-MANAGE-1"
     order: 1
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MANAGE"
     title: MANAGE 1
@@ -1341,7 +1421,8 @@
     name: "AIRMF-MANAGE-1-1"
     order: 1
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MANAGE-1"
     title: MANAGE 1.1
@@ -1358,7 +1439,8 @@
     name: "AIRMF-MANAGE-1-2"
     order: 2
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MANAGE-1"
     title: MANAGE 1.2
@@ -1374,7 +1456,8 @@
     name: "AIRMF-MANAGE-1-3"
     order: 3
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MANAGE-1"
     title: MANAGE 1.3
@@ -1391,7 +1474,8 @@
     name: "AIRMF-MANAGE-1-4"
     order: 4
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MANAGE-1"
     title: MANAGE 1.4
@@ -1407,7 +1491,8 @@
     name: "AIRMF-MANAGE-2"
     order: 2
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MANAGE"
     title: MANAGE 2
@@ -1424,7 +1509,8 @@
     name: "AIRMF-MANAGE-2-1"
     order: 1
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MANAGE-2"
     title: MANAGE 2.1
@@ -1441,7 +1527,8 @@
     name: "AIRMF-MANAGE-2-2"
     order: 2
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MANAGE-2"
     title: MANAGE 2.2
@@ -1457,7 +1544,8 @@
     name: "AIRMF-MANAGE-2-3"
     order: 3
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MANAGE-2"
     title: MANAGE 2.3
@@ -1473,7 +1561,8 @@
     name: "AIRMF-MANAGE-2-4"
     order: 4
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MANAGE-2"
     title: MANAGE 2.4
@@ -1490,7 +1579,8 @@
     name: "AIRMF-MANAGE-3"
     order: 3
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MANAGE"
     title: MANAGE 3
@@ -1505,7 +1595,8 @@
     name: "AIRMF-MANAGE-3-1"
     order: 1
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MANAGE-3"
     title: MANAGE 3.1
@@ -1521,7 +1612,8 @@
     name: "AIRMF-MANAGE-3-2"
     order: 2
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MANAGE-3"
     title: MANAGE 3.2
@@ -1537,7 +1629,8 @@
     name: "AIRMF-MANAGE-4"
     order: 4
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MANAGE"
     title: MANAGE 4
@@ -1554,7 +1647,8 @@
     name: "AIRMF-MANAGE-4-1"
     order: 1
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MANAGE-4"
     title: MANAGE 4.1
@@ -1572,7 +1666,8 @@
     name: "AIRMF-MANAGE-4-2"
     order: 2
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MANAGE-4"
     title: MANAGE 4.2
@@ -1589,7 +1684,8 @@
     name: "AIRMF-MANAGE-4-3"
     order: 3
     framework:
-    - "NIST AI Risk Management Framework (AI RMF) 1.0"
+    - "AI Risk Management Framework (AI RMF)"
+    - "1.0"
     parent:
     - "AIRMF-MANAGE-4"
     title: MANAGE 4.3
