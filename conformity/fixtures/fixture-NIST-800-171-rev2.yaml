@@ -3,9 +3,9 @@
 # Source copyright: NIST
 - model: conformity.framework
   fields:
-    name: NIST SP 800-171 Rev. 2
-    version: 2
-    publish_by: NIST
+    name: "SP 800-171 - Protecting CUI"
+    version: "2"
+    publish_by: "NIST"
     type: NAT
     language: en
     source_url: "https://csrc.nist.gov/pubs/sp/800/171/r2/upd1/final"
@@ -15,7 +15,8 @@
     name: "800171R2"
     order: 1
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent: null
     title: NIST SP 800-171 Rev. 2
     description: 'Protecting Controlled Unclassified Information in Nonfederal Systems
@@ -32,7 +33,8 @@
     name: "800171R2-3.1"
     order: 1
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2"
     title: Access Control
@@ -47,7 +49,8 @@
     name: "800171R2-3.1-1"
     order: 1
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.1"
     title: 3.1.1
@@ -63,7 +66,8 @@
     name: "800171R2-3.1-2"
     order: 2
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.1"
     title: 3.1.2
@@ -79,7 +83,8 @@
     name: "800171R2-3.1-3"
     order: 3
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.1"
     title: 3.1.3
@@ -94,7 +99,8 @@
     name: "800171R2-3.1-4"
     order: 4
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.1"
     title: 3.1.4
@@ -110,7 +116,8 @@
     name: "800171R2-3.1-5"
     order: 5
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.1"
     title: 3.1.5
@@ -126,7 +133,8 @@
     name: "800171R2-3.1-6"
     order: 6
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.1"
     title: 3.1.6
@@ -141,7 +149,8 @@
     name: "800171R2-3.1-7"
     order: 7
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.1"
     title: 3.1.7
@@ -157,7 +166,8 @@
     name: "800171R2-3.1-8"
     order: 8
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.1"
     title: 3.1.8
@@ -172,7 +182,8 @@
     name: "800171R2-3.1-9"
     order: 9
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.1"
     title: 3.1.9
@@ -188,7 +199,8 @@
     name: "800171R2-3.1-10"
     order: 10
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.1"
     title: 3.1.10
@@ -204,7 +216,8 @@
     name: "800171R2-3.1-11"
     order: 11
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.1"
     title: 3.1.11
@@ -219,7 +232,8 @@
     name: "800171R2-3.1-12"
     order: 12
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.1"
     title: 3.1.12
@@ -234,7 +248,8 @@
     name: "800171R2-3.1-13"
     order: 13
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.1"
     title: 3.1.13
@@ -250,7 +265,8 @@
     name: "800171R2-3.1-14"
     order: 14
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.1"
     title: 3.1.14
@@ -265,7 +281,8 @@
     name: "800171R2-3.1-15"
     order: 15
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.1"
     title: 3.1.15
@@ -281,7 +298,8 @@
     name: "800171R2-3.1-16"
     order: 16
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.1"
     title: 3.1.16
@@ -296,7 +314,8 @@
     name: "800171R2-3.1-17"
     order: 17
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.1"
     title: 3.1.17
@@ -311,7 +330,8 @@
     name: "800171R2-3.1-18"
     order: 18
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.1"
     title: 3.1.18
@@ -326,7 +346,8 @@
     name: "800171R2-3.1-19"
     order: 19
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.1"
     title: 3.1.19
@@ -341,7 +362,8 @@
     name: "800171R2-3.1-20"
     order: 20
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.1"
     title: 3.1.20
@@ -356,7 +378,8 @@
     name: "800171R2-3.1-21"
     order: 21
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.1"
     title: 3.1.21
@@ -371,7 +394,8 @@
     name: "800171R2-3.1-22"
     order: 22
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.1"
     title: 3.1.22
@@ -386,7 +410,8 @@
     name: "800171R2-3.2"
     order: 2
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2"
     title: Awareness and Training
@@ -401,7 +426,8 @@
     name: "800171R2-3.2-1"
     order: 1
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.2"
     title: 3.2.1
@@ -419,7 +445,8 @@
     name: "800171R2-3.2-2"
     order: 2
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.2"
     title: 3.2.2
@@ -435,7 +462,8 @@
     name: "800171R2-3.2-3"
     order: 3
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.2"
     title: 3.2.3
@@ -451,7 +479,8 @@
     name: "800171R2-3.3"
     order: 3
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2"
     title: Audit and Accountability
@@ -466,7 +495,8 @@
     name: "800171R2-3.3-1"
     order: 1
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.3"
     title: 3.3.1
@@ -483,7 +513,8 @@
     name: "800171R2-3.3-2"
     order: 2
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.3"
     title: 3.3.2
@@ -499,7 +530,8 @@
     name: "800171R2-3.3-3"
     order: 3
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.3"
     title: 3.3.3
@@ -514,7 +546,8 @@
     name: "800171R2-3.3-4"
     order: 4
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.3"
     title: 3.3.4
@@ -529,7 +562,8 @@
     name: "800171R2-3.3-5"
     order: 5
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.3"
     title: 3.3.5
@@ -546,7 +580,8 @@
     name: "800171R2-3.3-6"
     order: 6
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.3"
     title: 3.3.6
@@ -562,7 +597,8 @@
     name: "800171R2-3.3-7"
     order: 7
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.3"
     title: 3.3.7
@@ -579,7 +615,8 @@
     name: "800171R2-3.3-8"
     order: 8
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.3"
     title: 3.3.8
@@ -595,7 +632,8 @@
     name: "800171R2-3.3-9"
     order: 9
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.3"
     title: 3.3.9
@@ -611,7 +649,8 @@
     name: "800171R2-3.4"
     order: 4
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2"
     title: Configuration Management
@@ -626,7 +665,8 @@
     name: "800171R2-3.4-1"
     order: 1
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.4"
     title: 3.4.1
@@ -643,7 +683,8 @@
     name: "800171R2-3.4-2"
     order: 2
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.4"
     title: 3.4.2
@@ -659,7 +700,8 @@
     name: "800171R2-3.4-3"
     order: 3
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.4"
     title: 3.4.3
@@ -675,7 +717,8 @@
     name: "800171R2-3.4-4"
     order: 4
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.4"
     title: 3.4.4
@@ -690,7 +733,8 @@
     name: "800171R2-3.4-5"
     order: 5
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.4"
     title: 3.4.5
@@ -706,7 +750,8 @@
     name: "800171R2-3.4-6"
     order: 6
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.4"
     title: 3.4.6
@@ -722,7 +767,8 @@
     name: "800171R2-3.4-7"
     order: 7
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.4"
     title: 3.4.7
@@ -738,7 +784,8 @@
     name: "800171R2-3.4-8"
     order: 8
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.4"
     title: 3.4.8
@@ -755,7 +802,8 @@
     name: "800171R2-3.4-9"
     order: 9
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.4"
     title: 3.4.9
@@ -770,7 +818,8 @@
     name: "800171R2-3.5"
     order: 5
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2"
     title: Identification and Authentication
@@ -785,7 +834,8 @@
     name: "800171R2-3.5-1"
     order: 1
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.5"
     title: 3.5.1
@@ -800,7 +850,8 @@
     name: "800171R2-3.5-2"
     order: 2
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.5"
     title: 3.5.2
@@ -816,7 +867,8 @@
     name: "800171R2-3.5-3"
     order: 3
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.5"
     title: 3.5.3
@@ -832,7 +884,8 @@
     name: "800171R2-3.5-4"
     order: 4
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.5"
     title: 3.5.4
@@ -848,7 +901,8 @@
     name: "800171R2-3.5-5"
     order: 5
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.5"
     title: 3.5.5
@@ -863,7 +917,8 @@
     name: "800171R2-3.5-6"
     order: 6
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.5"
     title: 3.5.6
@@ -878,7 +933,8 @@
     name: "800171R2-3.5-7"
     order: 7
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.5"
     title: 3.5.7
@@ -894,7 +950,8 @@
     name: "800171R2-3.5-8"
     order: 8
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.5"
     title: 3.5.8
@@ -909,7 +966,8 @@
     name: "800171R2-3.5-9"
     order: 9
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.5"
     title: 3.5.9
@@ -925,7 +983,8 @@
     name: "800171R2-3.5-10"
     order: 10
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.5"
     title: 3.5.10
@@ -940,7 +999,8 @@
     name: "800171R2-3.5-11"
     order: 11
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.5"
     title: 3.5.11
@@ -955,7 +1015,8 @@
     name: "800171R2-3.6"
     order: 6
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2"
     title: Incident response
@@ -970,7 +1031,8 @@
     name: "800171R2-3.6-1"
     order: 1
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.6"
     title: 3.6.1
@@ -987,7 +1049,8 @@
     name: "800171R2-3.6-2"
     order: 2
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.6"
     title: 3.6.2
@@ -1003,7 +1066,8 @@
     name: "800171R2-3.6-3"
     order: 3
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.6"
     title: 3.6.3
@@ -1018,7 +1082,8 @@
     name: "800171R2-3.7"
     order: 7
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2"
     title: Maintenance
@@ -1033,7 +1098,8 @@
     name: "800171R2-3.7-1"
     order: 1
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.7"
     title: 3.7.1
@@ -1048,7 +1114,8 @@
     name: "800171R2-3.7-2"
     order: 2
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.7"
     title: 3.7.2
@@ -1064,7 +1131,8 @@
     name: "800171R2-3.7-3"
     order: 3
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.7"
     title: 3.7.3
@@ -1080,7 +1148,8 @@
     name: "800171R2-3.7-4"
     order: 4
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.7"
     title: 3.7.4
@@ -1096,7 +1165,8 @@
     name: "800171R2-3.7-5"
     order: 5
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.7"
     title: 3.7.5
@@ -1113,7 +1183,8 @@
     name: "800171R2-3.7-6"
     order: 6
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.7"
     title: 3.7.6
@@ -1129,7 +1200,8 @@
     name: "800171R2-3.8"
     order: 8
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2"
     title: Media Protection
@@ -1144,7 +1216,8 @@
     name: "800171R2-3.8-1"
     order: 1
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.8"
     title: 3.8.1
@@ -1160,7 +1233,8 @@
     name: "800171R2-3.8-2"
     order: 2
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.8"
     title: 3.8.2
@@ -1175,7 +1249,8 @@
     name: "800171R2-3.8-3"
     order: 3
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.8"
     title: 3.8.3
@@ -1191,7 +1266,8 @@
     name: "800171R2-3.8-4"
     order: 4
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.8"
     title: 3.8.4
@@ -1206,7 +1282,8 @@
     name: "800171R2-3.8-5"
     order: 5
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.8"
     title: 3.8.5
@@ -1222,7 +1299,8 @@
     name: "800171R2-3.8-6"
     order: 6
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.8"
     title: 3.8.6
@@ -1239,7 +1317,8 @@
     name: "800171R2-3.8-7"
     order: 7
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.8"
     title: 3.8.7
@@ -1254,7 +1333,8 @@
     name: "800171R2-3.8-8"
     order: 8
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.8"
     title: 3.8.8
@@ -1270,7 +1350,8 @@
     name: "800171R2-3.8-9"
     order: 9
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.8"
     title: 3.8.9
@@ -1285,7 +1366,8 @@
     name: "800171R2-3.9"
     order: 9
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2"
     title: Personnel Security
@@ -1300,7 +1382,8 @@
     name: "800171R2-3.9-1"
     order: 1
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.9"
     title: 3.9.1
@@ -1316,7 +1399,8 @@
     name: "800171R2-3.9-2"
     order: 2
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.9"
     title: 3.9.2
@@ -1332,7 +1416,8 @@
     name: "800171R2-3.10"
     order: 10
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2"
     title: Physical Protection
@@ -1347,7 +1432,8 @@
     name: "800171R2-3.10-1"
     order: 1
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.10"
     title: 3.10.1
@@ -1363,7 +1449,8 @@
     name: "800171R2-3.10-2"
     order: 2
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.10"
     title: 3.10.2
@@ -1379,7 +1466,8 @@
     name: "800171R2-3.10-3"
     order: 3
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.10"
     title: 3.10.3
@@ -1394,7 +1482,8 @@
     name: "800171R2-3.10-4"
     order: 4
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.10"
     title: 3.10.4
@@ -1409,7 +1498,8 @@
     name: "800171R2-3.10-5"
     order: 5
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.10"
     title: 3.10.5
@@ -1424,7 +1514,8 @@
     name: "800171R2-3.10-6"
     order: 6
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.10"
     title: 3.10.6
@@ -1439,7 +1530,8 @@
     name: "800171R2-3.11"
     order: 11
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2"
     title: Risk Assessment
@@ -1454,7 +1546,8 @@
     name: "800171R2-3.11-1"
     order: 1
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.11"
     title: 3.11.1
@@ -1472,7 +1565,8 @@
     name: "800171R2-3.11-2"
     order: 2
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.11"
     title: 3.11.2
@@ -1489,7 +1583,8 @@
     name: "800171R2-3.11-3"
     order: 3
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.11"
     title: 3.11.3
@@ -1504,7 +1599,8 @@
     name: "800171R2-3.12"
     order: 12
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2"
     title: Security Assessment
@@ -1519,7 +1615,8 @@
     name: "800171R2-3.12-1"
     order: 1
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.12"
     title: 3.12.1
@@ -1535,7 +1632,8 @@
     name: "800171R2-3.12-2"
     order: 2
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.12"
     title: 3.12.2
@@ -1551,7 +1649,8 @@
     name: "800171R2-3.12-3"
     order: 3
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.12"
     title: 3.12.3
@@ -1567,7 +1666,8 @@
     name: "800171R2-3.12-4"
     order: 4
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.12"
     title: 3.12.4
@@ -1585,7 +1685,8 @@
     name: "800171R2-3.13"
     order: 13
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2"
     title: System and Communications Protection
@@ -1600,7 +1701,8 @@
     name: "800171R2-3.13-1"
     order: 1
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.13"
     title: 3.13.1
@@ -1617,7 +1719,8 @@
     name: "800171R2-3.13-2"
     order: 2
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.13"
     title: 3.13.2
@@ -1634,7 +1737,8 @@
     name: "800171R2-3.13-3"
     order: 3
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.13"
     title: 3.13.3
@@ -1649,7 +1753,8 @@
     name: "800171R2-3.13-4"
     order: 4
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.13"
     title: 3.13.4
@@ -1665,7 +1770,8 @@
     name: "800171R2-3.13-5"
     order: 5
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.13"
     title: 3.13.5
@@ -1681,7 +1787,8 @@
     name: "800171R2-3.13-6"
     order: 6
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.13"
     title: 3.13.6
@@ -1697,7 +1804,8 @@
     name: "800171R2-3.13-7"
     order: 7
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.13"
     title: 3.13.7
@@ -1714,7 +1822,8 @@
     name: "800171R2-3.13-8"
     order: 8
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.13"
     title: 3.13.8
@@ -1731,7 +1840,8 @@
     name: "800171R2-3.13-9"
     order: 9
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.13"
     title: 3.13.9
@@ -1747,7 +1857,8 @@
     name: "800171R2-3.13-10"
     order: 10
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.13"
     title: 3.13.10
@@ -1763,7 +1874,8 @@
     name: "800171R2-3.13-11"
     order: 11
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.13"
     title: 3.13.11
@@ -1779,7 +1891,8 @@
     name: "800171R2-3.13-12"
     order: 12
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.13"
     title: 3.13.12
@@ -1795,7 +1908,8 @@
     name: "800171R2-3.13-13"
     order: 13
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.13"
     title: 3.13.13
@@ -1810,7 +1924,8 @@
     name: "800171R2-3.13-14"
     order: 14
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.13"
     title: 3.13.14
@@ -1826,7 +1941,8 @@
     name: "800171R2-3.13-15"
     order: 15
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.13"
     title: 3.13.15
@@ -1841,7 +1957,8 @@
     name: "800171R2-3.13-16"
     order: 16
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.13"
     title: 3.13.16
@@ -1856,7 +1973,8 @@
     name: "800171R2-3.14"
     order: 14
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2"
     title: System and Information Integrity
@@ -1871,7 +1989,8 @@
     name: "800171R2-3.14-1"
     order: 1
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.14"
     title: 3.14.1
@@ -1886,7 +2005,8 @@
     name: "800171R2-3.14-2"
     order: 2
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.14"
     title: 3.14.2
@@ -1902,7 +2022,8 @@
     name: "800171R2-3.14-3"
     order: 3
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.14"
     title: 3.14.3
@@ -1918,7 +2039,8 @@
     name: "800171R2-3.14-4"
     order: 4
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.14"
     title: 3.14.4
@@ -1934,7 +2056,8 @@
     name: "800171R2-3.14-5"
     order: 5
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.14"
     title: 3.14.5
@@ -1950,7 +2073,8 @@
     name: "800171R2-3.14-6"
     order: 6
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.14"
     title: 3.14.6
@@ -1966,7 +2090,8 @@
     name: "800171R2-3.14-7"
     order: 7
     framework:
-    - NIST SP 800-171 Rev. 2
+    - "SP 800-171 - Protecting CUI"
+    - "2"
     parent:
     - "800171R2-3.14"
     title: 3.14.7
