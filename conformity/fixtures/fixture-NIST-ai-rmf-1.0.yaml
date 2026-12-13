@@ -10,7 +10,7 @@
     language: en
 - model: conformity.requirement
   fields:
-    code: NIST89
+    code: "AIRMF"
     name: NIST89
     order: 1
     framework:
@@ -21,11 +21,11 @@
       Risk Management Framework '
     level: 0
     lft: 1
-    rght: 200
+    rght: 192
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GOVERN
+    code: "GOVERN"
     name: NIST89-GOVERN
     order: 1
     framework:
@@ -36,28 +36,13 @@
     description: A culture of risk management is cultivated and present.
     level: 1
     lft: 2
-    rght: 55
+    rght: 53
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node3
-    name: NIST89-GOVERN-node3
-    order: 1
-    framework:
-    - NIST AI RMF 1.0
-    parent:
-    - NIST89-GOVERN
-    title: Preamble
-    description: ''
-    level: 2
-    lft: 3
-    rght: 4
-    tree_id: 1
-- model: conformity.requirement
-  fields:
-    code: GOVERN 1
+    code: "1"
     name: NIST89-GOVERN-GOVERN 1
-    order: 2
+    order: 1
     framework:
     - NIST AI RMF 1.0
     parent:
@@ -67,12 +52,12 @@
       related to the mapping, measuring, and managing of AI risks are in place, transparent,
       and implemented effectively.
     level: 2
-    lft: 5
-    rght: 20
+    lft: 3
+    rght: 18
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GOVERN 1.1
+    code: "1"
     name: NIST89-GOVERN-GOVERN 1-GOVERN 1.1
     order: 1
     framework:
@@ -83,12 +68,12 @@
     description: Legal and regulatory requirements involving AI are understood, managed,
       and documented.
     level: 3
-    lft: 6
-    rght: 7
+    lft: 4
+    rght: 5
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GOVERN 1.2
+    code: "2"
     name: NIST89-GOVERN-GOVERN 1-GOVERN 1.2
     order: 2
     framework:
@@ -99,12 +84,12 @@
     description: The characteristics of trustworthy AI are integrated into organizational
       policies, processes, procedures, and practices.
     level: 3
-    lft: 8
-    rght: 9
+    lft: 6
+    rght: 7
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GOVERN 1.3
+    code: "3"
     name: NIST89-GOVERN-GOVERN 1-GOVERN 1.3
     order: 3
     framework:
@@ -116,12 +101,12 @@
       needed level of risk management activities based on the organization’s risk
       tolerance.
     level: 3
-    lft: 10
-    rght: 11
+    lft: 8
+    rght: 9
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GOVERN 1.4
+    code: "4"
     name: NIST89-GOVERN-GOVERN 1-GOVERN 1.4
     order: 4
     framework:
@@ -133,12 +118,12 @@
       transparent policies, procedures, and other controls based on organizational
       risk priorities.
     level: 3
-    lft: 12
-    rght: 13
+    lft: 10
+    rght: 11
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GOVERN 1.5
+    code: "5"
     name: NIST89-GOVERN-GOVERN 1-GOVERN 1.5
     order: 5
     framework:
@@ -150,12 +135,12 @@
       and its outcomes are planned and organizational roles and responsibilities clearly
       defined, including determining the frequency of periodic review.
     level: 3
-    lft: 14
-    rght: 15
+    lft: 12
+    rght: 13
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GOVERN 1.6
+    code: "6"
     name: NIST89-GOVERN-GOVERN 1-GOVERN 1.6
     order: 6
     framework:
@@ -166,12 +151,12 @@
     description: Mechanisms are in place to inventory AI systems and are resourced
       according to organizational risk priorities.
     level: 3
-    lft: 16
-    rght: 17
+    lft: 14
+    rght: 15
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GOVERN 1.7
+    code: "7"
     name: NIST89-GOVERN-GOVERN 1-GOVERN 1.7
     order: 7
     framework:
@@ -183,14 +168,14 @@
       out AI systems safely and in a manner that does not increase risks or decrease
       the organization’s trustworthiness.
     level: 3
-    lft: 18
-    rght: 19
+    lft: 16
+    rght: 17
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GOVERN 2
+    code: "2"
     name: NIST89-GOVERN-GOVERN 2
-    order: 3
+    order: 2
     framework:
     - NIST AI RMF 1.0
     parent:
@@ -200,12 +185,12 @@
       and individuals are empowered, responsible, and trained for mapping, measuring,
       and managing AI risks.
     level: 2
-    lft: 21
-    rght: 28
+    lft: 19
+    rght: 26
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GOVERN 2.1
+    code: "1"
     name: NIST89-GOVERN-GOVERN 2-GOVERN 2.1
     order: 1
     framework:
@@ -217,12 +202,12 @@
       mapping, measuring, and managing AI risks are documented and are clear to individuals
       and teams throughout the organization.
     level: 3
-    lft: 22
-    rght: 23
+    lft: 20
+    rght: 21
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GOVERN 2.2
+    code: "2"
     name: NIST89-GOVERN-GOVERN 2-GOVERN 2.2
     order: 2
     framework:
@@ -234,12 +219,12 @@
       training to enable them to perform their duties and responsibilities consistent
       with related policies, procedures, and agreements.
     level: 3
-    lft: 24
-    rght: 25
+    lft: 22
+    rght: 23
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GOVERN 2.3
+    code: "3"
     name: NIST89-GOVERN-GOVERN 2-GOVERN 2.3
     order: 3
     framework:
@@ -250,14 +235,14 @@
     description: Executive leadership of the organization takes responsibility for
       decisions about risks associated with AI system development and deployment.
     level: 3
-    lft: 26
-    rght: 27
+    lft: 24
+    rght: 25
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GOVERN 3
+    code: "3"
     name: NIST89-GOVERN-GOVERN 3
-    order: 4
+    order: 3
     framework:
     - NIST AI RMF 1.0
     parent:
@@ -267,12 +252,12 @@
       are prioritized in the mapping, measuring, and managing of AI risks throughout
       the lifecycle.
     level: 2
-    lft: 29
-    rght: 34
+    lft: 27
+    rght: 32
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GOVERN 3.1
+    code: "1"
     name: NIST89-GOVERN-GOVERN 3-GOVERN 3.1
     order: 1
     framework:
@@ -284,12 +269,12 @@
       throughout the lifecycle is informed by a diverse team (e.g., diversity of demographics,
       disciplines, experience, expertise, and backgrounds).
     level: 3
-    lft: 30
-    rght: 31
+    lft: 28
+    rght: 29
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GOVERN 3.2
+    code: "2"
     name: NIST89-GOVERN-GOVERN 3-GOVERN 3.2
     order: 2
     framework:
@@ -300,14 +285,14 @@
     description: Policies and procedures are in place to define and differentiate
       roles and responsibilities for human-AI configurations and oversight of AI systems.
     level: 3
-    lft: 32
-    rght: 33
+    lft: 30
+    rght: 31
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GOVERN 4
+    code: "4"
     name: NIST89-GOVERN-GOVERN 4
-    order: 5
+    order: 4
     framework:
     - NIST AI RMF 1.0
     parent:
@@ -316,12 +301,12 @@
     description: Organizational teams are committed to a culture that considers and
       communicates AI risk.
     level: 2
-    lft: 35
-    rght: 42
+    lft: 33
+    rght: 40
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GOVERN 4.1
+    code: "1"
     name: NIST89-GOVERN-GOVERN 4-GOVERN 4.1
     order: 1
     framework:
@@ -333,12 +318,12 @@
       thinking and safety-first mindset in the design, development, deployment, and
       uses of AI systems to minimize potential negative impacts.
     level: 3
-    lft: 36
-    rght: 37
+    lft: 34
+    rght: 35
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GOVERN 4.2
+    code: "2"
     name: NIST89-GOVERN-GOVERN 4-GOVERN 4.2
     order: 2
     framework:
@@ -350,12 +335,12 @@
       the AI technology they design, develop, deploy, evaluate, and use, and they
       communicate about the impacts more broadly.
     level: 3
-    lft: 38
-    rght: 39
+    lft: 36
+    rght: 37
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GOVERN 4.3
+    code: "3"
     name: NIST89-GOVERN-GOVERN 4-GOVERN 4.3
     order: 3
     framework:
@@ -366,14 +351,14 @@
     description: Organizational practices are in place to enable AI testing, identification
       of incidents, and information sharing.
     level: 3
-    lft: 40
-    rght: 41
+    lft: 38
+    rght: 39
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GOVERN 5
+    code: "5"
     name: NIST89-GOVERN-GOVERN 5
-    order: 6
+    order: 5
     framework:
     - NIST AI RMF 1.0
     parent:
@@ -381,12 +366,12 @@
     title: GOVERN 5
     description: Processes are in place for robust engagement with relevant AI actors.
     level: 2
-    lft: 43
-    rght: 48
+    lft: 41
+    rght: 46
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GOVERN 5.1
+    code: "1"
     name: NIST89-GOVERN-GOVERN 5-GOVERN 5.1
     order: 1
     framework:
@@ -399,12 +384,12 @@
       or deployed the AI system regarding the potential individual and societal impacts
       related to AI risks.
     level: 3
-    lft: 44
-    rght: 45
+    lft: 42
+    rght: 43
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GOVERN 5.2
+    code: "2"
     name: NIST89-GOVERN-GOVERN 5-GOVERN 5.2
     order: 2
     framework:
@@ -416,14 +401,14 @@
       AI systems to regularly incorporate adjudicated feedback from relevant AI actors
       into system design and implementation.
     level: 3
-    lft: 46
-    rght: 47
+    lft: 44
+    rght: 45
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GOVERN 6
+    code: "6"
     name: NIST89-GOVERN-GOVERN 6
-    order: 7
+    order: 6
     framework:
     - NIST AI RMF 1.0
     parent:
@@ -432,12 +417,12 @@
     description: Policies and procedures are in place to address AI risks and benefits
       arising from third-party software and data and other supply chain issues.
     level: 2
-    lft: 49
-    rght: 54
+    lft: 47
+    rght: 52
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GOVERN 6.1
+    code: "1"
     name: NIST89-GOVERN-GOVERN 6-GOVERN 6.1
     order: 1
     framework:
@@ -449,12 +434,12 @@
       with third-party entities, including risks of infringement of a third-party’s
       intellectual property or other rights.
     level: 3
-    lft: 50
-    rght: 51
+    lft: 48
+    rght: 49
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GOVERN 6.2
+    code: "2"
     name: NIST89-GOVERN-GOVERN 6-GOVERN 6.2
     order: 2
     framework:
@@ -465,12 +450,12 @@
     description: Contingency processes are in place to handle failures or incidents
       in third-party data or AI systems deemed to be high-risk.
     level: 3
-    lft: 52
-    rght: 53
+    lft: 50
+    rght: 51
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MAP
+    code: "MAP"
     name: NIST89-MAP
     order: 2
     framework:
@@ -480,29 +465,14 @@
     title: MAP
     description: Context is recognized and risks related to context are identified.
     level: 1
-    lft: 56
-    rght: 105
+    lft: 54
+    rght: 101
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node34
-    name: NIST89-MAP-node34
-    order: 1
-    framework:
-    - NIST AI RMF 1.0
-    parent:
-    - NIST89-MAP
-    title: Preamble
-    description: ''
-    level: 2
-    lft: 57
-    rght: 58
-    tree_id: 1
-- model: conformity.requirement
-  fields:
-    code: MAP 1
+    code: "1"
     name: NIST89-MAP-MAP 1
-    order: 2
+    order: 1
     framework:
     - NIST AI RMF 1.0
     parent:
@@ -510,12 +480,12 @@
     title: MAP 1
     description: Context is established and understood.
     level: 2
-    lft: 59
-    rght: 72
+    lft: 55
+    rght: 68
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MAP 1.1
+    code: "1"
     name: NIST89-MAP-MAP 1-MAP 1.1
     order: 1
     framework:
@@ -532,12 +502,12 @@
       purposes, uses, and risks across the development or product AI lifecycle; and
       related TEVV and system metrics.'
     level: 3
-    lft: 60
-    rght: 61
+    lft: 56
+    rght: 57
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MAP 1.2
+    code: "2"
     name: NIST89-MAP-MAP 1-MAP 1.2
     order: 2
     framework:
@@ -550,12 +520,12 @@
       user experience expertise, and their participation is documented. Opportunities
       for interdisciplinary collaboration are prioritized.
     level: 3
-    lft: 62
-    rght: 63
+    lft: 58
+    rght: 59
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MAP 1.3
+    code: "3"
     name: NIST89-MAP-MAP 1-MAP 1.3
     order: 3
     framework:
@@ -566,12 +536,12 @@
     description: The organization’s mission and relevant goals for AI technology are
       understood and documented.
     level: 3
-    lft: 64
-    rght: 65
+    lft: 60
+    rght: 61
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MAP 1.4
+    code: "4"
     name: NIST89-MAP-MAP 1-MAP 1.4
     order: 4
     framework:
@@ -582,12 +552,12 @@
     description: The business value or context of business use has been clearly defined
       or – in the case of assessing existing AI systems – re-evaluated.
     level: 3
-    lft: 66
-    rght: 67
+    lft: 62
+    rght: 63
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MAP 1.5
+    code: "5"
     name: NIST89-MAP-MAP 1-MAP 1.5
     order: 5
     framework:
@@ -597,12 +567,12 @@
     title: MAP 1.5
     description: Organizational risk tolerances are determined and documented.
     level: 3
-    lft: 68
-    rght: 69
+    lft: 64
+    rght: 65
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MAP 1.6
+    code: "6"
     name: NIST89-MAP-MAP 1-MAP 1.6
     order: 6
     framework:
@@ -614,14 +584,14 @@
       of its users”) are elicited from and understood by relevant AI actors. Design
       decisions take socio-technical implications into account to address AI risks.
     level: 3
-    lft: 70
-    rght: 71
+    lft: 66
+    rght: 67
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MAP 2
+    code: "2"
     name: NIST89-MAP-MAP 2
-    order: 3
+    order: 2
     framework:
     - NIST AI RMF 1.0
     parent:
@@ -629,12 +599,12 @@
     title: MAP 2
     description: Categorization of the AI system is performed.
     level: 2
-    lft: 73
-    rght: 80
+    lft: 69
+    rght: 76
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MAP 2.1
+    code: "1"
     name: NIST89-MAP-MAP 2-MAP 2.1
     order: 1
     framework:
@@ -645,12 +615,12 @@
     description: The specific tasks and methods used to implement the tasks that the
       AI system will support are defined (e.g., classifiers, generative models, recommenders).
     level: 3
-    lft: 74
-    rght: 75
+    lft: 70
+    rght: 71
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MAP 2.2
+    code: "2"
     name: NIST89-MAP-MAP 2-MAP 2.2
     order: 2
     framework:
@@ -663,12 +633,12 @@
       sufficient information to assist relevant AI actors when making decisions and
       taking subsequent actions.
     level: 3
-    lft: 76
-    rght: 77
+    lft: 72
+    rght: 73
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MAP 2.3
+    code: "3"
     name: NIST89-MAP-MAP 2-MAP 2.3
     order: 3
     framework:
@@ -681,14 +651,14 @@
       (e.g., availability, representativeness, suitability), system trustworthiness,
       and construct validation.
     level: 3
-    lft: 78
-    rght: 79
+    lft: 74
+    rght: 75
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MAP 3
+    code: "3"
     name: NIST89-MAP-MAP 3
-    order: 4
+    order: 3
     framework:
     - NIST AI RMF 1.0
     parent:
@@ -697,12 +667,12 @@
     description: AI capabilities, targeted usage, goals, and expected benefits and
       costs compared with appropriate benchmarks are understood.
     level: 2
-    lft: 81
-    rght: 92
+    lft: 77
+    rght: 88
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MAP 3.1
+    code: "1"
     name: NIST89-MAP-MAP 3-MAP 3.1
     order: 1
     framework:
@@ -713,12 +683,12 @@
     description: Potential benefits of intended AI system functionality and performance
       are examined and documented.
     level: 3
-    lft: 82
-    rght: 83
+    lft: 78
+    rght: 79
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MAP 3.2
+    code: "2"
     name: NIST89-MAP-MAP 3-MAP 3.2
     order: 2
     framework:
@@ -730,12 +700,12 @@
       expected or realized AI errors or system functionality and trustworthiness –
       as connected to organizational risk tolerance – are examined and documented.
     level: 3
-    lft: 84
-    rght: 85
+    lft: 80
+    rght: 81
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MAP 3.3
+    code: "3"
     name: NIST89-MAP-MAP 3-MAP 3.3
     order: 3
     framework:
@@ -746,12 +716,12 @@
     description: Targeted application scope is specified and documented based on the
       system’s capability, established context, and AI system categorization.
     level: 3
-    lft: 86
-    rght: 87
+    lft: 82
+    rght: 83
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MAP 3.4
+    code: "4"
     name: NIST89-MAP-MAP 3-MAP 3.4
     order: 4
     framework:
@@ -763,12 +733,12 @@
       performance and trustworthiness – and relevant technical standards and certifications
       – are defined, assessed, and documented.
     level: 3
-    lft: 88
-    rght: 89
+    lft: 84
+    rght: 85
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MAP 3.5
+    code: "5"
     name: NIST89-MAP-MAP 3-MAP 3.5
     order: 5
     framework:
@@ -779,14 +749,14 @@
     description: Processes for human oversight are defined, assessed, and documented
       in accordance with organizational policies from the GOVERN function.
     level: 3
-    lft: 90
-    rght: 91
+    lft: 86
+    rght: 87
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MAP 4
+    code: "4"
     name: NIST89-MAP-MAP 4
-    order: 5
+    order: 4
     framework:
     - NIST AI RMF 1.0
     parent:
@@ -795,12 +765,12 @@
     description: Risks and benefits are mapped for all components of the AI system
       including third-party software and data.
     level: 2
-    lft: 93
-    rght: 98
+    lft: 89
+    rght: 94
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MAP 4.1
+    code: "1"
     name: NIST89-MAP-MAP 4-MAP 4.1
     order: 1
     framework:
@@ -813,12 +783,12 @@
       and documented, as are risks of infringement of a third party’s intellectual
       property or other rights.
     level: 3
-    lft: 94
-    rght: 95
+    lft: 90
+    rght: 91
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MAP 4.2
+    code: "2"
     name: NIST89-MAP-MAP 4-MAP 4.2
     order: 2
     framework:
@@ -829,14 +799,14 @@
     description: Internal risk controls for components of the AI system, including
       third-party AI technologies, are identified and documented.
     level: 3
-    lft: 96
-    rght: 97
+    lft: 92
+    rght: 93
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MAP 5
+    code: "5"
     name: NIST89-MAP-MAP 5
-    order: 6
+    order: 5
     framework:
     - NIST AI RMF 1.0
     parent:
@@ -845,12 +815,12 @@
     description: Impacts to individuals, groups, communities, organizations, and society
       are characterized.
     level: 2
-    lft: 99
-    rght: 104
+    lft: 95
+    rght: 100
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MAP 5.1
+    code: "1"
     name: NIST89-MAP-MAP 5-MAP 5.1
     order: 1
     framework:
@@ -863,12 +833,12 @@
       contexts, public incident reports, feedback from those external to the team
       that developed or deployed the AI system, or other data are identified and documented.
     level: 3
-    lft: 100
-    rght: 101
+    lft: 96
+    rght: 97
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MAP 5.2
+    code: "2"
     name: NIST89-MAP-MAP 5-MAP 5.2
     order: 2
     framework:
@@ -880,12 +850,12 @@
       AI actors and integrating feedback about positive, negative, and unanticipated
       impacts are in place and documented.
     level: 3
-    lft: 102
-    rght: 103
+    lft: 98
+    rght: 99
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MEASURE
+    code: "MEASURE"
     name: NIST89-MEASURE
     order: 3
     framework:
@@ -895,29 +865,14 @@
     title: MEASURE
     description: Identified risks are assessed, analyzed, or tracked.
     level: 1
-    lft: 106
-    rght: 161
+    lft: 102
+    rght: 155
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node63
-    name: NIST89-MEASURE-node63
-    order: 1
-    framework:
-    - NIST AI RMF 1.0
-    parent:
-    - NIST89-MEASURE
-    title: Preamble
-    description: ''
-    level: 2
-    lft: 107
-    rght: 108
-    tree_id: 1
-- model: conformity.requirement
-  fields:
-    code: MEASURE 1
+    code: "1"
     name: NIST89-MEASURE-MEASURE 1
-    order: 2
+    order: 1
     framework:
     - NIST AI RMF 1.0
     parent:
@@ -925,12 +880,12 @@
     title: MEASURE 1
     description: Appropriate methods and metrics are identified and applied.
     level: 2
-    lft: 109
-    rght: 116
+    lft: 103
+    rght: 110
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MEASURE11
+    code: "MEASURE11"
     name: NIST89-MEASURE-MEASURE 1-MEASURE11
     order: 1
     framework:
@@ -943,12 +898,12 @@
       AI risks. The risks or trustworthiness characteristics that will not – or cannot
       – be measured are properly documented.
     level: 3
-    lft: 110
-    rght: 111
+    lft: 104
+    rght: 105
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MEASURE12
+    code: "MEASURE12"
     name: NIST89-MEASURE-MEASURE 1-MEASURE12
     order: 2
     framework:
@@ -960,12 +915,12 @@
       are regularly assessed and updated, including reports of errors and potential
       impacts on affected communities.
     level: 3
-    lft: 112
-    rght: 113
+    lft: 106
+    rght: 107
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MEASURE13
+    code: "MEASURE13"
     name: NIST89-MEASURE-MEASURE 1-MEASURE13
     order: 3
     framework:
@@ -979,14 +934,14 @@
       or deployed the AI system, and affected communities are consulted in support
       of assessments as necessary per organizational risk tolerance.
     level: 3
-    lft: 114
-    rght: 115
+    lft: 108
+    rght: 109
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MEASURE 2
+    code: "2"
     name: NIST89-MEASURE-MEASURE 2
-    order: 3
+    order: 2
     framework:
     - NIST AI RMF 1.0
     parent:
@@ -994,12 +949,12 @@
     title: MEASURE 2
     description: AI systems are evaluated for trustworthy characteristics.
     level: 2
-    lft: 117
-    rght: 144
+    lft: 111
+    rght: 138
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MEASURE21
+    code: "MEASURE21"
     name: NIST89-MEASURE-MEASURE 2-MEASURE21
     order: 1
     framework:
@@ -1010,12 +965,12 @@
     description: Test sets, metrics, and details about the tools used during TEVV
       are documented.
     level: 3
-    lft: 118
-    rght: 119
+    lft: 112
+    rght: 113
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MEASURE22
+    code: "MEASURE22"
     name: NIST89-MEASURE-MEASURE 2-MEASURE22
     order: 2
     framework:
@@ -1027,12 +982,12 @@
       (including human subject protection) and are representative of the relevant
       population.
     level: 3
-    lft: 120
-    rght: 121
+    lft: 114
+    rght: 115
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MEASURE23
+    code: "MEASURE23"
     name: NIST89-MEASURE-MEASURE 2-MEASURE23
     order: 3
     framework:
@@ -1044,12 +999,12 @@
       or quantitatively and demonstrated for conditions similar to deployment setting(s).
       Measures are documented.
     level: 3
-    lft: 122
-    rght: 123
+    lft: 116
+    rght: 117
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MEASURE24
+    code: "MEASURE24"
     name: NIST89-MEASURE-MEASURE 2-MEASURE24
     order: 4
     framework:
@@ -1060,12 +1015,12 @@
     description: The functionality and behavior of the AI system and its components
       – as identified in the MAP function – are monitored when in production.
     level: 3
-    lft: 124
-    rght: 125
+    lft: 118
+    rght: 119
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MEASURE25
+    code: "MEASURE25"
     name: NIST89-MEASURE-MEASURE 2-MEASURE25
     order: 5
     framework:
@@ -1077,12 +1032,12 @@
       Limitations of the generalizability beyond the conditions under which the technology
       was developed are documented.
     level: 3
-    lft: 126
-    rght: 127
+    lft: 120
+    rght: 121
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MEASURE26
+    code: "MEASURE26"
     name: NIST89-MEASURE-MEASURE 2-MEASURE26
     order: 6
     framework:
@@ -1097,12 +1052,12 @@
       metrics reflect system reliability and robustness, real-time monitoring, and
       response times for AI system failures.
     level: 3
-    lft: 128
-    rght: 129
+    lft: 122
+    rght: 123
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MEASURE27
+    code: "MEASURE27"
     name: NIST89-MEASURE-MEASURE 2-MEASURE27
     order: 7
     framework:
@@ -1113,12 +1068,12 @@
     description: AI system security and resilience – as identified in the MAP function
       – are evaluated and documented.
     level: 3
-    lft: 130
-    rght: 131
+    lft: 124
+    rght: 125
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MEASURE28
+    code: "MEASURE28"
     name: NIST89-MEASURE-MEASURE 2-MEASURE28
     order: 8
     framework:
@@ -1129,12 +1084,12 @@
     description: Risks associated with transparency and accountability – as identified
       in the MAP function – are examined and documented.
     level: 3
-    lft: 132
-    rght: 133
+    lft: 126
+    rght: 127
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MEASURE29
+    code: "MEASURE29"
     name: NIST89-MEASURE-MEASURE 2-MEASURE29
     order: 9
     framework:
@@ -1146,12 +1101,12 @@
       output is interpreted within its context – as identified in the MAP function
       – to inform responsible use and governance.
     level: 3
-    lft: 134
-    rght: 135
+    lft: 128
+    rght: 129
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MEASURE210
+    code: "MEASURE210"
     name: NIST89-MEASURE-MEASURE 2-MEASURE210
     order: 10
     framework:
@@ -1162,12 +1117,12 @@
     description: Privacy risk of the AI system – as identified in the MAP function
       – is examined and documented.
     level: 3
-    lft: 136
-    rght: 137
+    lft: 130
+    rght: 131
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MEASURE211
+    code: "MEASURE211"
     name: NIST89-MEASURE-MEASURE 2-MEASURE211
     order: 11
     framework:
@@ -1178,12 +1133,12 @@
     description: Fairness and bias – as identified in the MAP function – are evaluated
       and results are documented.
     level: 3
-    lft: 138
-    rght: 139
+    lft: 132
+    rght: 133
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MEASURE212
+    code: "MEASURE212"
     name: NIST89-MEASURE-MEASURE 2-MEASURE212
     order: 12
     framework:
@@ -1195,12 +1150,12 @@
       management activities – as identified in the MAP function – are assessed and
       documented.
     level: 3
-    lft: 140
-    rght: 141
+    lft: 134
+    rght: 135
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MEASURE213
+    code: "MEASURE213"
     name: NIST89-MEASURE-MEASURE 2-MEASURE213
     order: 13
     framework:
@@ -1211,14 +1166,14 @@
     description: Effectiveness of the employed TEVV metrics and processes in the MEASURE
       function are evaluated and documented.
     level: 3
-    lft: 142
-    rght: 143
+    lft: 136
+    rght: 137
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MEASURE 3
+    code: "3"
     name: NIST89-MEASURE-MEASURE 3
-    order: 4
+    order: 3
     framework:
     - NIST AI RMF 1.0
     parent:
@@ -1226,12 +1181,12 @@
     title: MEASURE 3
     description: Mechanisms for tracking identified AI risks over time are in place.
     level: 2
-    lft: 145
-    rght: 152
+    lft: 139
+    rght: 146
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MEASURE31
+    code: "MEASURE31"
     name: NIST89-MEASURE-MEASURE 3-MEASURE31
     order: 1
     framework:
@@ -1243,12 +1198,12 @@
       identify and track existing, unanticipated, and emergent AI risks based on factors
       such as intended and actual performance in deployed contexts.
     level: 3
-    lft: 146
-    rght: 147
+    lft: 140
+    rght: 141
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MEASURE32
+    code: "MEASURE32"
     name: NIST89-MEASURE-MEASURE 3-MEASURE32
     order: 2
     framework:
@@ -1260,12 +1215,12 @@
       are difficult to assess using currently available measurement techniques or
       where metrics are not yet available.
     level: 3
-    lft: 148
-    rght: 149
+    lft: 142
+    rght: 143
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MEASURE33
+    code: "MEASURE33"
     name: NIST89-MEASURE-MEASURE 3-MEASURE33
     order: 3
     framework:
@@ -1277,14 +1232,14 @@
       problems and appeal system outcomes are established and integrated into AI system
       evaluation metrics.
     level: 3
-    lft: 150
-    rght: 151
+    lft: 144
+    rght: 145
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MEASURE 4
+    code: "4"
     name: NIST89-MEASURE-MEASURE 4
-    order: 5
+    order: 4
     framework:
     - NIST AI RMF 1.0
     parent:
@@ -1292,12 +1247,12 @@
     title: MEASURE 4
     description: Feedback about efficacy of measurement is gathered and assessed.
     level: 2
-    lft: 153
-    rght: 160
+    lft: 147
+    rght: 154
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MEASURE41
+    code: "MEASURE41"
     name: NIST89-MEASURE-MEASURE 4-MEASURE41
     order: 1
     framework:
@@ -1309,12 +1264,12 @@
       deployment context(s) and informed through consultation with domain experts
       and other end users. Approaches are documented.
     level: 3
-    lft: 154
-    rght: 155
+    lft: 148
+    rght: 149
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MEASURE42
+    code: "MEASURE42"
     name: NIST89-MEASURE-MEASURE 4-MEASURE42
     order: 2
     framework:
@@ -1327,12 +1282,12 @@
       and relevant AI actors to validate whether the system is performing consistently
       as intended. Results are documented.
     level: 3
-    lft: 156
-    rght: 157
+    lft: 150
+    rght: 151
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MEASURE43
+    code: "MEASURE43"
     name: NIST89-MEASURE-MEASURE 4-MEASURE43
     order: 3
     framework:
@@ -1345,12 +1300,12 @@
       contextrelevant risks and trustworthiness characteristics are identified and
       documented.
     level: 3
-    lft: 158
-    rght: 159
+    lft: 152
+    rght: 153
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MANAGE
+    code: "MANAGE"
     name: NIST89-MANAGE
     order: 4
     framework:
@@ -1360,29 +1315,14 @@
     title: MANAGE
     description: Risks are prioritized and acted upon based on a projected impact.
     level: 1
-    lft: 162
-    rght: 199
+    lft: 156
+    rght: 191
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node95
-    name: NIST89-MANAGE-node95
-    order: 1
-    framework:
-    - NIST AI RMF 1.0
-    parent:
-    - NIST89-MANAGE
-    title: Preamble
-    description: ''
-    level: 2
-    lft: 163
-    rght: 164
-    tree_id: 1
-- model: conformity.requirement
-  fields:
-    code: MANAGE 1
+    code: "1"
     name: NIST89-MANAGE-MANAGE 1
-    order: 2
+    order: 1
     framework:
     - NIST AI RMF 1.0
     parent:
@@ -1391,12 +1331,12 @@
     description: AI risks based on assessments and other analytical output from the
       MAP and MEASURE functions are prioritized, responded to, and managed.
     level: 2
-    lft: 165
-    rght: 174
+    lft: 157
+    rght: 166
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MANAGE 1.1
+    code: "1"
     name: NIST89-MANAGE-MANAGE 1-MANAGE 1.1
     order: 1
     framework:
@@ -1408,12 +1348,12 @@
       intended purposes and stated objectives and whether its development or deployment
       should proceed.
     level: 3
-    lft: 166
-    rght: 167
+    lft: 158
+    rght: 159
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MANAGE 1.2
+    code: "2"
     name: NIST89-MANAGE-MANAGE 1-MANAGE 1.2
     order: 2
     framework:
@@ -1424,12 +1364,12 @@
     description: Treatment of documented AI risks is prioritized based on impact,
       likelihood, and available resources or methods.
     level: 3
-    lft: 168
-    rght: 169
+    lft: 160
+    rght: 161
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MANAGE 1.3
+    code: "3"
     name: NIST89-MANAGE-MANAGE 1-MANAGE 1.3
     order: 3
     framework:
@@ -1441,12 +1381,12 @@
       the MAP function, are developed, planned, and documented. Risk response options
       can include mitigating, transferring, avoiding, or accepting.
     level: 3
-    lft: 170
-    rght: 171
+    lft: 162
+    rght: 163
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MANAGE 1.4
+    code: "4"
     name: NIST89-MANAGE-MANAGE 1-MANAGE 1.4
     order: 4
     framework:
@@ -1457,14 +1397,14 @@
     description: Negative residual risks (defined as the sum of all unmitigated risks)
       to both downstream acquirers of AI systems and end users are documented.
     level: 3
-    lft: 172
-    rght: 173
+    lft: 164
+    rght: 165
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MANAGE 2
+    code: "2"
     name: NIST89-MANAGE-MANAGE 2
-    order: 3
+    order: 2
     framework:
     - NIST AI RMF 1.0
     parent:
@@ -1474,12 +1414,12 @@
       are planned, prepared, implemented, documented, and informed by input from relevant
       AI actors.
     level: 2
-    lft: 175
-    rght: 184
+    lft: 167
+    rght: 176
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MANAGE 2.1
+    code: "1"
     name: NIST89-MANAGE-MANAGE 2-MANAGE 2.1
     order: 1
     framework:
@@ -1491,12 +1431,12 @@
       with viable non-AI alternative systems, approaches, or methods – to reduce the
       magnitude or likelihood of potential impacts.
     level: 3
-    lft: 176
-    rght: 177
+    lft: 168
+    rght: 169
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MANAGE 2.2
+    code: "2"
     name: NIST89-MANAGE-MANAGE 2-MANAGE 2.2
     order: 2
     framework:
@@ -1507,12 +1447,12 @@
     description: Mechanisms are in place and applied to sustain the value of deployed
       AI systems.
     level: 3
-    lft: 178
-    rght: 179
+    lft: 170
+    rght: 171
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MANAGE 2.3
+    code: "3"
     name: NIST89-MANAGE-MANAGE 2-MANAGE 2.3
     order: 3
     framework:
@@ -1523,12 +1463,12 @@
     description: Procedures are followed to respond to and recover from a previously
       unknown risk when it is identified.
     level: 3
-    lft: 180
-    rght: 181
+    lft: 172
+    rght: 173
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MANAGE 2.4
+    code: "4"
     name: NIST89-MANAGE-MANAGE 2-MANAGE 2.4
     order: 4
     framework:
@@ -1540,14 +1480,14 @@
       and understood, to supersede, disengage, or deactivate AI systems that demonstrate
       performance or outcomes inconsistent with intended use.
     level: 3
-    lft: 182
-    rght: 183
+    lft: 174
+    rght: 175
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MANAGE 3
+    code: "3"
     name: NIST89-MANAGE-MANAGE 3
-    order: 4
+    order: 3
     framework:
     - NIST AI RMF 1.0
     parent:
@@ -1555,12 +1495,12 @@
     title: MANAGE 3
     description: AI risks and benefits from third-party entities are managed.
     level: 2
-    lft: 185
-    rght: 190
+    lft: 177
+    rght: 182
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MANAGE 3.1
+    code: "1"
     name: NIST89-MANAGE-MANAGE 3-MANAGE 3.1
     order: 1
     framework:
@@ -1571,12 +1511,12 @@
     description: AI risks and benefits from third-party resources are regularly monitored,
       and risk controls are applied and documented.
     level: 3
-    lft: 186
-    rght: 187
+    lft: 178
+    rght: 179
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MANAGE 3.2
+    code: "2"
     name: NIST89-MANAGE-MANAGE 3-MANAGE 3.2
     order: 2
     framework:
@@ -1587,14 +1527,14 @@
     description: Pre-trained models which are used for development are monitored as
       part of AI system regular monitoring and maintenance.
     level: 3
-    lft: 188
-    rght: 189
+    lft: 180
+    rght: 181
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MANAGE 4
+    code: "4"
     name: NIST89-MANAGE-MANAGE 4
-    order: 5
+    order: 4
     framework:
     - NIST AI RMF 1.0
     parent:
@@ -1604,12 +1544,12 @@
       plans for the identified and measured AI risks are documented and monitored
       regularly.
     level: 2
-    lft: 191
-    rght: 198
+    lft: 183
+    rght: 190
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MANAGE 4.1
+    code: "1"
     name: NIST89-MANAGE-MANAGE 4-MANAGE 4.1
     order: 1
     framework:
@@ -1622,12 +1562,12 @@
       AI actors, appeal and override, decommissioning, incident response, recovery,
       and change management.
     level: 3
-    lft: 192
-    rght: 193
+    lft: 184
+    rght: 185
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MANAGE 4.2
+    code: "2"
     name: NIST89-MANAGE-MANAGE 4-MANAGE 4.2
     order: 2
     framework:
@@ -1639,12 +1579,12 @@
       AI system updates and include regular engagement with interested parties, including
       relevant AI actors.
     level: 3
-    lft: 194
-    rght: 195
+    lft: 186
+    rght: 187
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MANAGE 4.3
+    code: "3"
     name: NIST89-MANAGE-MANAGE 4-MANAGE 4.3
     order: 3
     framework:
@@ -1656,6 +1596,6 @@
       affected communities. Processes for tracking, responding to, and recovering
       from incidents and errors are followed and documented.
     level: 3
-    lft: 196
-    rght: 197
+    lft: 188
+    rght: 189
     tree_id: 1
