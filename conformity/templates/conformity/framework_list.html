@@ -12,15 +12,19 @@
         <article class="card framework-card h-100 shadow-sm">
             <header class="card-header framework-card-header bg-primary-subtle text-primary-emphasis py-3">
                 <h2 class="h5 card-title mb-2 fw-semibold">
-                    <a class="stretched-link text-reset text-decoration-none" href="{% url 'conformity:framework_detail' framework.pk %}">{{ framework.name }}</a>
+                    {{ framework.name }}
                 </h2>
-                <div class="d-flex flex-wrap align-items-center gap-2 small" aria-label="Publisher and language">
+                <div class="d-flex flex-wrap align-items-center gap-2 small" aria-label="Framework metadata">
                     <span><i class="bi bi-building me-1" aria-hidden="true"></i>{% if framework.publish_by %}{{ framework.publish_by }}{% else %}Publisher not specified{% endif %}</span>
                     <span class="opacity-50" aria-hidden="true">·</span>
                     <span><i class="bi bi-translate me-1" aria-hidden="true"></i><span class="visually-hidden">Language: </span>{{ framework.get_language_display|default:"Not specified" }}</span>
+                    <span class="opacity-50" aria-hidden="true">·</span>
+                    <span><i class="bi bi-tag me-1" aria-hidden="true"></i>Version {{ framework.version|default:"—" }}</span>
+                    <span class="opacity-50" aria-hidden="true">·</span>
+                    <span><i class="bi bi-bookmark me-1" aria-hidden="true"></i><span class="visually-hidden">Type: </span>{{ framework.get_type_display }}</span>
                 </div>
             </header>
-            <div class="card-body">
+            <div class="card-body d-flex flex-column">
                 <div class="d-flex flex-wrap gap-1 mb-3" aria-label="Framework tags">
                     {% for tag in framework.tags.all %}
                     <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis border border-primary-subtle">{{ tag.name }}</span>
@@ -33,11 +37,12 @@
                 {% else %}
                 <p class="card-text small text-muted fst-italic mb-0">No overview available for this framework.</p>
                 {% endif %}
+                <div class="mt-auto pt-3 text-center">
+                    <a class="btn btn-sm btn-outline-primary framework-card-read-more" href="{% url 'conformity:framework_detail' framework.pk %}" aria-label="Read more about {{ framework.name }}"><i class="bi bi-book me-2" aria-hidden="true"></i>Read more<i class="bi bi-arrow-right ms-2" aria-hidden="true"></i></a>
+                </div>
             </div>
             <footer class="card-footer framework-card-footer bg-body-tertiary py-3">
-                <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 small">
-                    <span class="badge bg-secondary-subtle text-secondary-emphasis border border-secondary-subtle text-wrap text-start">{{ framework.get_type_display }}</span>
-                    <span class="text-body-secondary"><i class="bi bi-tag me-1" aria-hidden="true"></i>Version {{ framework.version|default:"—" }}</span>
+                <div class="d-flex flex-wrap align-items-center justify-content-center gap-2 small">
                     <span class="fw-semibold text-primary-emphasis"><i class="bi bi-list-check me-1" aria-hidden="true"></i>{{ framework.terminal_count }} requirements</span>
                 </div>
             </footer>

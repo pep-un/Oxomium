@@ -127,6 +127,12 @@ class FrameworkCardListTests(TestCase):
         self.assertContains(response, "framework-card-header")
         self.assertContains(response, "framework-card-description")
         self.assertContains(response, "framework-card-footer")
+        self.assertContains(response, 'aria-label="Framework metadata"')
+        self.assertContains(response, 'aria-label="Read more about Framework card test"')
+        self.assertContains(response, 'framework-card-read-more')
+        self.assertContains(response, 'href="{}"'.format(
+            reverse("conformity:framework_detail", args=[self.framework.pk])), count=1)
+        self.assertNotContains(response, "stretched-link")
         self.assertContains(response, "Privacy")
         self.assertContains(response, self.framework.description)
 

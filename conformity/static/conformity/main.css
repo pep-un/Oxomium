@@ -365,7 +365,6 @@
     transition: box-shadow .15s ease, border-color .15s ease;
 }
 
-.framework-card:hover,
 .framework-card:focus-within {
     border-color: var(--bs-primary);
     box-shadow: var(--bs-box-shadow) !important;
@@ -376,10 +375,14 @@
     overflow-wrap: anywhere;
 }
 
-.framework-card-header a:focus-visible {
+.framework-card-read-more:focus-visible {
     outline: 2px solid currentColor;
     outline-offset: 3px;
     border-radius: var(--bs-border-radius-sm);
+}
+
+.framework-card-read-more {
+    min-width: 9rem;
 }
 
 .framework-card-description {
