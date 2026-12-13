@@ -32,7 +32,14 @@ class FrameworksBundleFixtureTests(TestCase):
             self.assertTrue(framework.description.strip())
             self.assertEqual({tag.slug for tag in framework.tags.all()},
                              set(catalog['frameworks'][framework.name]), framework.name)
-        self.assertEqual(Requirement.objects.count(), 8461)
+        self.assertEqual(Requirement.objects.count(), 8280)
+        self.assertFalse(Requirement.objects.filter(framework__name='EU Artificial Intelligence Act (AI Act)', title__startswith='Recital ').exists())
+        self.assertFalse(Requirement.objects.filter(framework__name='EU Artificial Intelligence Act (AI Act)', title='Preambule').exists())
+        article = Requirement.objects.get(name='CERD-art12')
+        self.assertEqual(article.title, 'Risk assessment by critical entities')
+        self.assertEqual(article.description, '')
+        self.assertTrue(Requirement.objects.filter(name='CERD-art12-2-sp2').exists())
+        self.assertTrue(Requirement.objects.filter(name='NIS2-art21-2-a').exists())
         self.assertEqual(Organization.objects.count(), 0)
         self.assertEqual(Conformity.objects.count(), 0)
         self.assertFalse(Framework.objects.filter(name='Oxomium Demonstration Security Framework').exists())
@@ -134,7 +141,7 @@ class FrameworksBundleFixtureTests(TestCase):
         self.assertEqual(Framework.objects.filter(name='ISO 27001').count(), 1)
         self.assertEqual(Requirement.objects.filter(framework=iso_framework).count(), 129)
         self.assertEqual(Framework.objects.count(), 39)
-        self.assertEqual(Requirement.objects.count(), 8462)
+        self.assertEqual(Requirement.objects.count(), 8281)
         self.assertEqual(Organization.objects.count(), 1)
 
     def test_tag_failure_rolls_back_framework_import(self):

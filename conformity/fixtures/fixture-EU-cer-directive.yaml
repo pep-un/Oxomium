@@ -10,8 +10,8 @@
     language: en
 - model: conformity.requirement
   fields:
-    code: CERD
-    name: CERD
+    code: "CERD"
+    name: "CERD"
     order: 1
     framework:
     - CER directive (Critical Entities Resilience)
@@ -32,29 +32,29 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: art12
-    name: CERD-art12
+    code: "art12"
+    name: "CERD-art12"
     order: 1
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CERD
-    title: Article 12
-    description: Risk assessment by critical entities
+    - "CERD"
+    title: "Risk assessment by critical entities"
+    description: ''
     level: 1
     lft: 2
     rght: 9
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '12.1'
-    name: CERD-art12-12.1
+    code: "1"
+    name: "CERD-art12-1"
     order: 1
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CERD-art12
-    title: '12.1'
+    - "CERD-art12"
+    title: "Critical entity risk assessment cycle"
     description: Notwithstanding the deadline set out in Article 6(3), second subparagraph,
       Member States shall ensure that critical entities carry out a risk assessment
       within nine months of receiving the notification referred to in Article 6(3),
@@ -68,14 +68,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '12.2'
-    name: CERD-art12-12.2
+    code: "2"
+    name: "CERD-art12-2"
     order: 2
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CERD-art12
-    title: '12.2'
+    - "CERD-art12"
+    title: "Relevant risks and cross-sector dependencies"
     description: Critical entity risk assessments shall account for all the relevant
       natural and man-made risks which could lead to an incident, including those
       of a cross-sectoral or cross-border nature, accidents, natural disasters, public
@@ -92,14 +92,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 12.2.sp2
-    name: CERD-art12-12.2-12.2.sp2
+    code: "sp2"
+    name: "CERD-art12-2-sp2"
     order: 1
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CERD-art12-12.2
-    title: 12.2.sp2
+    - "CERD-art12-2"
+    title: "Reuse of existing risk assessments"
     description: Where a critical entity has carried out other risk assessments or
       drawn up documents pursuant to obligations laid down in other legal acts that
       are relevant for its critical entity risk assessment, it may use those assessments
@@ -114,29 +114,29 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: art13
-    name: CERD-art13
+    code: "art13"
+    name: "CERD-art13"
     order: 2
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CERD
-    title: Article 13
-    description: Resilience measures of critical entities
+    - "CERD"
+    title: "Resilience measures of critical entities"
+    description: ''
     level: 1
     lft: 10
     rght: 31
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '13.1'
-    name: CERD-art13-13.1
+    code: "1"
+    name: "CERD-art13-1"
     order: 1
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CERD-art13
-    title: '13.1'
+    - "CERD-art13"
+    title: "Technical, security and organisational resilience measures"
     description: 'Member States shall ensure that critical entities take appropriate
       and proportionate technical, security and organisational measures to ensure
       their resilience, based on the relevant information provided by Member States
@@ -148,14 +148,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 13.1.a
-    name: CERD-art13-13.1-13.1.a
+    code: "a"
+    name: "CERD-art13-1-a"
     order: 1
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CERD-art13-13.1
-    title: 13.1.a
+    - "CERD-art13-1"
+    title: "Incident prevention"
     description: prevent incidents from occurring, duly considering disaster risk
       reduction and climate adaptation measures;
     level: 3
@@ -164,14 +164,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 13.1.b
-    name: CERD-art13-13.1-13.1.b
+    code: "b"
+    name: "CERD-art13-1-b"
     order: 2
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CERD-art13-13.1
-    title: 13.1.b
+    - "CERD-art13-1"
+    title: "Physical protection"
     description: ensure adequate physical protection of their premises and critical
       infrastructure, duly considering, for example, fencing, barriers, perimeter
       monitoring tools and routines, detection equipment and access controls;
@@ -181,14 +181,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 13.1.c
-    name: CERD-art13-13.1-13.1.c
+    code: "c"
+    name: "CERD-art13-1-c"
     order: 3
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CERD-art13-13.1
-    title: 13.1.c
+    - "CERD-art13-1"
+    title: "Incident response and mitigation"
     description: respond to, resist and mitigate the consequences of incidents, duly
       considering the implementation of risk and crisis management procedures and
       protocols and alert routines;
@@ -198,14 +198,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 13.1.d
-    name: CERD-art13-13.1-13.1.d
+    code: "d"
+    name: "CERD-art13-1-d"
     order: 4
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CERD-art13-13.1
-    title: 13.1.d
+    - "CERD-art13-1"
+    title: "Recovery and business continuity"
     description: recover from incidents, duly considering business continuity measures
       and the identification of alternative supply chains, in order to resume the
       provision of the essential service;
@@ -215,14 +215,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 13.1.e
-    name: CERD-art13-13.1-13.1.e
+    code: "e"
+    name: "CERD-art13-1-e"
     order: 5
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CERD-art13-13.1
-    title: 13.1.e
+    - "CERD-art13-1"
+    title: "Employee security management"
     description: ensure adequate employee security management, duly considering measures
       such as setting out categories of personnel who exercise critical functions,
       establishing access rights to premises, critical infrastructure and sensitive
@@ -236,14 +236,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 13.1.f
-    name: CERD-art13-13.1-13.1.f
+    code: "f"
+    name: "CERD-art13-1-f"
     order: 6
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CERD-art13-13.1
-    title: 13.1.f
+    - "CERD-art13-1"
+    title: "Awareness and training"
     description: raise awareness about the measures referred to in points (a) to (e)
       among relevant personnel, duly considering training courses, information materials
       and exercises.
@@ -253,14 +253,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 13.1.sp2
-    name: CERD-art13-13.1-13.1.sp2
+    code: "sp2"
+    name: "CERD-art13-1-sp2"
     order: 7
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CERD-art13-13.1
-    title: 13.1.sp2
+    - "CERD-art13-1"
+    title: "Background checks and employee security"
     description: For the purposes of the first subparagraph, point (e), Member States
       shall ensure that critical entities take into account the personnel of external
       service providers when setting out categories of personnel who exercise critical
@@ -271,14 +271,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '13.2'
-    name: CERD-art13-13.2
+    code: "2"
+    name: "CERD-art13-2"
     order: 2
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CERD-art13
-    title: '13.2'
+    - "CERD-art13"
+    title: "Resilience plan and equivalent measures"
     description: Member States shall ensure that critical entities have in place and
       apply a resilience plan or equivalent document or documents which describe the
       measures taken pursuant to paragraph 1. Where critical entities have drawn up
@@ -296,14 +296,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '13.3'
-    name: CERD-art13-13.3
+    code: "3"
+    name: "CERD-art13-3"
     order: 3
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CERD-art13
-    title: '13.3'
+    - "CERD-art13"
+    title: "Liaison officer"
     description: Member States shall ensure that each critical entity designates a
       liaison officer or equivalent as the point of contact with the competent authorities.
     level: 2
@@ -312,29 +312,29 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: art14
-    name: CERD-art14
+    code: "art14"
+    name: "CERD-art14"
     order: 3
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CERD
-    title: Article 14
-    description: Background checks
+    - "CERD"
+    title: "Background checks"
+    description: ''
     level: 1
     lft: 32
     rght: 39
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '14.1'
-    name: CERD-art14-14.1
+    code: "1"
+    name: "CERD-art14-1"
     order: 1
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CERD-art14
-    title: '14.1'
+    - "CERD-art14"
+    title: "Conditions for background checks"
     description: 'Member States shall specify the conditions under which a critical
       entity is permitted, in duly reasoned cases and taking into account the Member
       State risk assessment, to submit requests for background checks on persons who:
@@ -354,14 +354,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '14.2'
-    name: CERD-art14-14.2
+    code: "2"
+    name: "CERD-art14-2"
     order: 2
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CERD-art14
-    title: '14.2'
+    - "CERD-art14"
+    title: "Assessment of background check requests"
     description: Requests as referred to in paragraph 1 of this Article shall be assessed
       within a reasonable timeframe and processed in accordance with national law
       and procedures and relevant and applicable Union law, including Regulation (EU)
@@ -375,14 +375,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '14.3'
-    name: CERD-art14-14.3
+    code: "3"
+    name: "CERD-art14-3"
     order: 3
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CERD-art14
-    title: '14.3'
+    - "CERD-art14"
+    title: "Minimum content of background checks"
     description: 'A background check as referred to in paragraph 1 shall, at least:
 
       (a) corroborate the identity of the person who is the subject of the background
@@ -406,29 +406,29 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: art15
-    name: CERD-art15
+    code: "art15"
+    name: "CERD-art15"
     order: 4
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CERD
-    title: Article 15
-    description: Incident notification
+    - "CERD"
+    title: "Incident notification"
+    description: ''
     level: 1
     lft: 40
     rght: 49
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '15.1'
-    name: CERD-art15-15.1
+    code: "1"
+    name: "CERD-art15-1"
     order: 1
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CERD-art15
-    title: '15.1'
+    - "CERD-art15"
+    title: "Incident notification obligations"
     description: 'Member States shall ensure that critical entities notify the competent
       authority, without undue delay, of incidents that significantly disrupt or have
       the potential to significantly disrupt the provision of essential services.
@@ -455,14 +455,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '15.2'
-    name: CERD-art15-15.2
+    code: "2"
+    name: "CERD-art15-2"
     order: 2
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CERD-art15
-    title: '15.2'
+    - "CERD-art15"
+    title: "Content and timing of notifications"
     description: Notifications as referred to in paragraph 1, first subparagraph,
       shall include any available information necessary to enable the competent authority
       to understand the nature, cause and possible consequences of the incident, including
@@ -475,14 +475,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '15.3'
-    name: CERD-art15-15.3
+    code: "3"
+    name: "CERD-art15-3"
     order: 3
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CERD-art15
-    title: '15.3'
+    - "CERD-art15"
+    title: "Competent authority follow-up"
     description: On the basis of the information provided by a critical entity in
       a notification as referred to in paragraph 1, the relevant competent authority,
       via the single point of contact, shall inform the single point of contact of
@@ -499,14 +499,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '15.4'
-    name: CERD-art15-15.4
+    code: "4"
+    name: "CERD-art15-4"
     order: 4
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CERD-art15
-    title: '15.4'
+    - "CERD-art15"
+    title: "Information to affected Member States"
     description: As soon as possible following a notification as referred to in paragraph
       1, the competent authority concerned shall provide the critical entity concerned
       with relevant follow-up information, including information that could support
@@ -519,29 +519,29 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: art16
-    name: CERD-art16
+    code: "art16"
+    name: "CERD-art16"
     order: 5
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CERD
-    title: Article 16
-    description: Standards
+    - "CERD"
+    title: "Standards"
+    description: ''
     level: 1
     lft: 50
     rght: 53
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '16.1'
-    name: CERD-art16-16.1
+    code: "1"
+    name: "CERD-art16-1"
     order: 1
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CERD-art16
-    title: '16.1'
+    - "CERD-art16"
+    title: "European and international standards"
     description: In order to promote the convergent implementation of this Directive,
       Member States shall, where useful and without imposing or discriminating in
       favour of the use of a particular type of technology, encourage the use of European
@@ -553,29 +553,29 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: art17
-    name: CERD-art17
+    code: "art17"
+    name: "CERD-art17"
     order: 6
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CERD
-    title: Article 17
-    description: Identification of critical entities of particular European significance
+    - "CERD"
+    title: "Identification of critical entities of particular European significance"
+    description: ''
     level: 1
     lft: 54
     rght: 63
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '17.1'
-    name: CERD-art17-17.1
+    code: "1"
+    name: "CERD-art17-1"
     order: 1
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CERD-art17
-    title: '17.1'
+    - "CERD-art17"
+    title: "Criteria for particular European significance"
     description: 'An entity shall be considered a critical entity of particular European
       significance where it:
 
@@ -591,14 +591,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '17.2'
-    name: CERD-art17-17.2
+    code: "2"
+    name: "CERD-art17-2"
     order: 2
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CERD-art17
-    title: '17.2'
+    - "CERD-art17"
+    title: "Notification to the Commission"
     description: Member States shall ensure that a critical entity, following the
       notification referred to in Article 6(3), informs its competent authority where
       it provides essential services to or in six or more Member States. In such a
@@ -613,14 +613,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '17.3'
-    name: CERD-art17-17.3
+    code: "3"
+    name: "CERD-art17-3"
     order: 3
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CERD-art17
-    title: '17.3'
+    - "CERD-art17"
+    title: "Commission identification and notification"
     description: Where the Commission establishes, on the basis of the consultations
       referred to in paragraph 2 of this Article, that the critical entity concerned
       provides essential services to or in six or more Member States, the Commission
@@ -637,14 +637,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '17.4'
-    name: CERD-art17-17.4
+    code: "4"
+    name: "CERD-art17-4"
     order: 4
     framework:
     - CER directive (Critical Entities Resilience)
     parent:
-    - CERD-art17
-    title: '17.4'
+    - "CERD-art17"
+    title: "Application of Chapter IV"
     description: This Chapter shall apply to the critical entity of particular European
       significance concerned from the date of receipt of the notification referred
       to in paragraph 3 of this Article.
