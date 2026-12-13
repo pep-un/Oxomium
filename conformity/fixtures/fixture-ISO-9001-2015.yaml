@@ -8,6 +8,7 @@
     publish_by: ISO
     type: INT
     language: en
+    source_url: "https://www.iso.org/standard/62085.html"
 - model: conformity.requirement
   fields:
     code: "ISO9001"
