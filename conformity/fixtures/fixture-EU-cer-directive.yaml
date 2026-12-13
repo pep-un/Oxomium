@@ -3,7 +3,7 @@
 # Source copyright: European Union law
 - model: conformity.framework
   fields:
-    name: "CER Directive"
+    name: "Critical Entities Resilience Directive"
     version: "2022"
     publish_by: "European Union"
     type: LAW
@@ -15,7 +15,7 @@
     name: "CER"
     order: 1
     framework:
-    - "CER Directive"
+    - "Critical Entities Resilience Directive"
     - "2022"
     parent: null
     title: CER directive (Critical Entities Resilience)
@@ -38,7 +38,7 @@
     name: "CER-ART12"
     order: 1
     framework:
-    - "CER Directive"
+    - "Critical Entities Resilience Directive"
     - "2022"
     parent:
     - "CER"
@@ -54,7 +54,7 @@
     name: "CER-ART12-1"
     order: 1
     framework:
-    - "CER Directive"
+    - "Critical Entities Resilience Directive"
     - "2022"
     parent:
     - "CER-ART12"
@@ -76,7 +76,7 @@
     name: "CER-ART12-2"
     order: 2
     framework:
-    - "CER Directive"
+    - "Critical Entities Resilience Directive"
     - "2022"
     parent:
     - "CER-ART12"
@@ -101,7 +101,7 @@
     name: "CER-ART12-2-sp2"
     order: 1
     framework:
-    - "CER Directive"
+    - "Critical Entities Resilience Directive"
     - "2022"
     parent:
     - "CER-ART12-2"
@@ -124,7 +124,7 @@
     name: "CER-ART13"
     order: 2
     framework:
-    - "CER Directive"
+    - "Critical Entities Resilience Directive"
     - "2022"
     parent:
     - "CER"
@@ -140,7 +140,7 @@
     name: "CER-ART13-1"
     order: 1
     framework:
-    - "CER Directive"
+    - "Critical Entities Resilience Directive"
     - "2022"
     parent:
     - "CER-ART13"
@@ -160,7 +160,7 @@
     name: "CER-ART13-1-a"
     order: 1
     framework:
-    - "CER Directive"
+    - "Critical Entities Resilience Directive"
     - "2022"
     parent:
     - "CER-ART13-1"
@@ -177,7 +177,7 @@
     name: "CER-ART13-1-b"
     order: 2
     framework:
-    - "CER Directive"
+    - "Critical Entities Resilience Directive"
     - "2022"
     parent:
     - "CER-ART13-1"
@@ -195,7 +195,7 @@
     name: "CER-ART13-1-c"
     order: 3
     framework:
-    - "CER Directive"
+    - "Critical Entities Resilience Directive"
     - "2022"
     parent:
     - "CER-ART13-1"
@@ -213,7 +213,7 @@
     name: "CER-ART13-1-d"
     order: 4
     framework:
-    - "CER Directive"
+    - "Critical Entities Resilience Directive"
     - "2022"
     parent:
     - "CER-ART13-1"
@@ -231,7 +231,7 @@
     name: "CER-ART13-1-e"
     order: 5
     framework:
-    - "CER Directive"
+    - "Critical Entities Resilience Directive"
     - "2022"
     parent:
     - "CER-ART13-1"
@@ -253,7 +253,7 @@
     name: "CER-ART13-1-f"
     order: 6
     framework:
-    - "CER Directive"
+    - "Critical Entities Resilience Directive"
     - "2022"
     parent:
     - "CER-ART13-1"
@@ -271,7 +271,7 @@
     name: "CER-ART13-1-sp2"
     order: 7
     framework:
-    - "CER Directive"
+    - "Critical Entities Resilience Directive"
     - "2022"
     parent:
     - "CER-ART13-1"
@@ -290,7 +290,7 @@
     name: "CER-ART13-2"
     order: 2
     framework:
-    - "CER Directive"
+    - "Critical Entities Resilience Directive"
     - "2022"
     parent:
     - "CER-ART13"
@@ -316,7 +316,7 @@
     name: "CER-ART13-3"
     order: 3
     framework:
-    - "CER Directive"
+    - "Critical Entities Resilience Directive"
     - "2022"
     parent:
     - "CER-ART13"
@@ -333,7 +333,7 @@
     name: "CER-ART14"
     order: 3
     framework:
-    - "CER Directive"
+    - "Critical Entities Resilience Directive"
     - "2022"
     parent:
     - "CER"
@@ -349,7 +349,7 @@
     name: "CER-ART14-1"
     order: 1
     framework:
-    - "CER Directive"
+    - "Critical Entities Resilience Directive"
     - "2022"
     parent:
     - "CER-ART14"
@@ -377,7 +377,7 @@
     name: "CER-ART14-2"
     order: 2
     framework:
-    - "CER Directive"
+    - "Critical Entities Resilience Directive"
     - "2022"
     parent:
     - "CER-ART14"
@@ -399,7 +399,7 @@
     name: "CER-ART14-3"
     order: 3
     framework:
-    - "CER Directive"
+    - "Critical Entities Resilience Directive"
     - "2022"
     parent:
     - "CER-ART14"
@@ -431,7 +431,7 @@
     name: "CER-ART15"
     order: 4
     framework:
-    - "CER Directive"
+    - "Critical Entities Resilience Directive"
     - "2022"
     parent:
     - "CER"
@@ -447,7 +447,7 @@
     name: "CER-ART15-1"
     order: 1
     framework:
-    - "CER Directive"
+    - "Critical Entities Resilience Directive"
     - "2022"
     parent:
     - "CER-ART15"
@@ -482,7 +482,7 @@
     name: "CER-ART15-2"
     order: 2
     framework:
-    - "CER Directive"
+    - "Critical Entities Resilience Directive"
     - "2022"
     parent:
     - "CER-ART15"
@@ -503,7 +503,7 @@
     name: "CER-ART15-3"
     order: 3
     framework:
-    - "CER Directive"
+    - "Critical Entities Resilience Directive"
     - "2022"
     parent:
     - "CER-ART15"
@@ -528,7 +528,7 @@
     name: "CER-ART15-4"
     order: 4
     framework:
-    - "CER Directive"
+    - "Critical Entities Resilience Directive"
     - "2022"
     parent:
     - "CER-ART15"
@@ -549,7 +549,7 @@
     name: "CER-ART16"
     order: 5
     framework:
-    - "CER Directive"
+    - "Critical Entities Resilience Directive"
     - "2022"
     parent:
     - "CER"
@@ -565,7 +565,7 @@
     name: "CER-ART16-1"
     order: 1
     framework:
-    - "CER Directive"
+    - "Critical Entities Resilience Directive"
     - "2022"
     parent:
     - "CER-ART16"
@@ -585,7 +585,7 @@
     name: "CER-ART17"
     order: 6
     framework:
-    - "CER Directive"
+    - "Critical Entities Resilience Directive"
     - "2022"
     parent:
     - "CER"
@@ -601,7 +601,7 @@
     name: "CER-ART17-1"
     order: 1
     framework:
-    - "CER Directive"
+    - "Critical Entities Resilience Directive"
     - "2022"
     parent:
     - "CER-ART17"
@@ -625,7 +625,7 @@
     name: "CER-ART17-2"
     order: 2
     framework:
-    - "CER Directive"
+    - "Critical Entities Resilience Directive"
     - "2022"
     parent:
     - "CER-ART17"
@@ -648,7 +648,7 @@
     name: "CER-ART17-3"
     order: 3
     framework:
-    - "CER Directive"
+    - "Critical Entities Resilience Directive"
     - "2022"
     parent:
     - "CER-ART17"
@@ -673,7 +673,7 @@
     name: "CER-ART17-4"
     order: 4
     framework:
-    - "CER Directive"
+    - "Critical Entities Resilience Directive"
     - "2022"
     parent:
     - "CER-ART17"

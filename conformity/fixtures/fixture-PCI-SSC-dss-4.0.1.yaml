@@ -3,7 +3,7 @@
 # Source copyright: ©2006 - 2024 PCI Security Standards Council, LLC. All Rights Reserved.
 - model: conformity.framework
   fields:
-    name: "PCI DSS"
+    name: "Payment Card Industry Data Security Standard (PCI DSS)"
     version: "4.0.1"
     publish_by: "PCI SSC"
     type: TECH
@@ -15,7 +15,7 @@
     name: "PCIDSS"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent: null
     title: Payment Card Industry Data Security Standard (PCI-DSS) 4.0.1
@@ -33,7 +33,7 @@
     name: "PCIDSS-BMSN"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS"
@@ -49,7 +49,7 @@
     name: "PCIDSS-BMSN-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN"
@@ -65,7 +65,7 @@
     name: "PCIDSS-BMSN-1-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN-1"
@@ -82,7 +82,7 @@
     name: "PCIDSS-BMSN-1-1-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN-1-1"
@@ -107,7 +107,7 @@
     name: "PCIDSS-BMSN-1-1-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN-1-1"
@@ -124,7 +124,7 @@
     name: "PCIDSS-BMSN-1-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN-1"
@@ -140,7 +140,7 @@
     name: "PCIDSS-BMSN-1-2-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN-1-2"
@@ -162,7 +162,7 @@
     name: "PCIDSS-BMSN-1-2-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN-1-2"
@@ -180,7 +180,7 @@
     name: "PCIDSS-BMSN-1-2-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN-1-2"
@@ -197,7 +197,7 @@
     name: "PCIDSS-BMSN-1-2-4"
     order: 4
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN-1-2"
@@ -217,7 +217,7 @@
     name: "PCIDSS-BMSN-1-2-5"
     order: 5
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN-1-2"
@@ -234,7 +234,7 @@
     name: "PCIDSS-BMSN-1-2-6"
     order: 6
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN-1-2"
@@ -252,7 +252,7 @@
     name: "PCIDSS-BMSN-1-2-7"
     order: 7
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN-1-2"
@@ -269,7 +269,7 @@
     name: "PCIDSS-BMSN-1-2-8"
     order: 8
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN-1-2"
@@ -289,7 +289,7 @@
     name: "PCIDSS-BMSN-1-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN-1"
@@ -305,7 +305,7 @@
     name: "PCIDSS-BMSN-1-3-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN-1-3"
@@ -325,7 +325,7 @@
     name: "PCIDSS-BMSN-1-3-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN-1-3"
@@ -345,7 +345,7 @@
     name: "PCIDSS-BMSN-1-3-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN-1-3"
@@ -367,7 +367,7 @@
     name: "PCIDSS-BMSN-1-4"
     order: 4
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN-1"
@@ -383,7 +383,7 @@
     name: "PCIDSS-BMSN-1-4-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN-1-4"
@@ -399,7 +399,7 @@
     name: "PCIDSS-BMSN-1-4-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN-1-4"
@@ -424,7 +424,7 @@
     name: "PCIDSS-BMSN-1-4-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN-1-4"
@@ -441,7 +441,7 @@
     name: "PCIDSS-BMSN-1-4-4"
     order: 4
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN-1-4"
@@ -458,7 +458,7 @@
     name: "PCIDSS-BMSN-1-4-5"
     order: 5
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN-1-4"
@@ -475,7 +475,7 @@
     name: "PCIDSS-BMSN-1-5"
     order: 5
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN-1"
@@ -492,7 +492,7 @@
     name: "PCIDSS-BMSN-1-5-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN-1-5"
@@ -519,7 +519,7 @@
     name: "PCIDSS-BMSN-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN"
@@ -535,7 +535,7 @@
     name: "PCIDSS-BMSN-2-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN-2"
@@ -552,7 +552,7 @@
     name: "PCIDSS-BMSN-2-1-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN-2-1"
@@ -577,7 +577,7 @@
     name: "PCIDSS-BMSN-2-1-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN-2-1"
@@ -594,7 +594,7 @@
     name: "PCIDSS-BMSN-2-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN-2"
@@ -610,7 +610,7 @@
     name: "PCIDSS-BMSN-2-2-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN-2-2"
@@ -640,7 +640,7 @@
     name: "PCIDSS-BMSN-2-2-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN-2-2"
@@ -662,7 +662,7 @@
     name: "PCIDSS-BMSN-2-2-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN-2-2"
@@ -692,7 +692,7 @@
     name: "PCIDSS-BMSN-2-2-4"
     order: 4
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN-2-2"
@@ -709,7 +709,7 @@
     name: "PCIDSS-BMSN-2-2-5"
     order: 5
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN-2-2"
@@ -730,7 +730,7 @@
     name: "PCIDSS-BMSN-2-2-6"
     order: 6
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN-2-2"
@@ -746,7 +746,7 @@
     name: "PCIDSS-BMSN-2-2-7"
     order: 7
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN-2-2"
@@ -762,7 +762,7 @@
     name: "PCIDSS-BMSN-2-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN-2"
@@ -778,7 +778,7 @@
     name: "PCIDSS-BMSN-2-3-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN-2-3"
@@ -804,7 +804,7 @@
     name: "PCIDSS-BMSN-2-3-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-BMSN-2-3"
@@ -826,7 +826,7 @@
     name: "PCIDSS-PAD"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS"
@@ -842,7 +842,7 @@
     name: "PCIDSS-PAD-3"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD"
@@ -858,7 +858,7 @@
     name: "PCIDSS-PAD-3-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-3"
@@ -875,7 +875,7 @@
     name: "PCIDSS-PAD-3-1-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-3-1"
@@ -900,7 +900,7 @@
     name: "PCIDSS-PAD-3-1-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-3-1"
@@ -917,7 +917,7 @@
     name: "PCIDSS-PAD-3-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-3"
@@ -933,7 +933,7 @@
     name: "PCIDSS-PAD-3-2-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-3-2"
@@ -970,7 +970,7 @@
     name: "PCIDSS-PAD-3-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-3"
@@ -986,7 +986,7 @@
     name: "PCIDSS-PAD-3-3-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-3-3"
@@ -1004,7 +1004,7 @@
     name: "PCIDSS-PAD-3-3-1-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-3-3-1"
@@ -1021,7 +1021,7 @@
     name: "PCIDSS-PAD-3-3-1-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-3-3-1"
@@ -1038,7 +1038,7 @@
     name: "PCIDSS-PAD-3-3-1-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-3-3-1"
@@ -1055,7 +1055,7 @@
     name: "PCIDSS-PAD-3-3-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-3-3"
@@ -1072,7 +1072,7 @@
     name: "PCIDSS-PAD-3-3-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-3-3"
@@ -1096,7 +1096,7 @@
     name: "PCIDSS-PAD-3-4"
     order: 4
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-3"
@@ -1112,7 +1112,7 @@
     name: "PCIDSS-PAD-3-4-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-3-4"
@@ -1130,7 +1130,7 @@
     name: "PCIDSS-PAD-3-4-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-3-4"
@@ -1148,7 +1148,7 @@
     name: "PCIDSS-PAD-3-5"
     order: 5
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-3"
@@ -1164,7 +1164,7 @@
     name: "PCIDSS-PAD-3-5-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-3-5"
@@ -1187,7 +1187,7 @@
     name: "PCIDSS-PAD-3-5-1-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-3-5-1"
@@ -1205,7 +1205,7 @@
     name: "PCIDSS-PAD-3-5-1-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-3-5-1"
@@ -1233,7 +1233,7 @@
     name: "PCIDSS-PAD-3-5-1-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-3-5-1"
@@ -1259,7 +1259,7 @@
     name: "PCIDSS-PAD-3-6"
     order: 6
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-3"
@@ -1275,7 +1275,7 @@
     name: "PCIDSS-PAD-3-6-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-3-6"
@@ -1302,7 +1302,7 @@
     name: "PCIDSS-PAD-3-6-1-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-3-6-1"
@@ -1332,7 +1332,7 @@
     name: "PCIDSS-PAD-3-6-1-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-3-6-1"
@@ -1358,7 +1358,7 @@
     name: "PCIDSS-PAD-3-6-1-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-3-6-1"
@@ -1375,7 +1375,7 @@
     name: "PCIDSS-PAD-3-6-1-4"
     order: 4
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-3-6-1"
@@ -1391,7 +1391,7 @@
     name: "PCIDSS-PAD-3-7"
     order: 7
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-3"
@@ -1409,7 +1409,7 @@
     name: "PCIDSS-PAD-3-7-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-3-7"
@@ -1426,7 +1426,7 @@
     name: "PCIDSS-PAD-3-7-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-3-7"
@@ -1443,7 +1443,7 @@
     name: "PCIDSS-PAD-3-7-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-3-7"
@@ -1460,7 +1460,7 @@
     name: "PCIDSS-PAD-3-7-4"
     order: 4
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-3-7"
@@ -1483,7 +1483,7 @@
     name: "PCIDSS-PAD-3-7-5"
     order: 5
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-3-7"
@@ -1511,7 +1511,7 @@
     name: "PCIDSS-PAD-3-7-6"
     order: 6
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-3-7"
@@ -1529,7 +1529,7 @@
     name: "PCIDSS-PAD-3-7-7"
     order: 7
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-3-7"
@@ -1546,7 +1546,7 @@
     name: "PCIDSS-PAD-3-7-8"
     order: 8
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-3-7"
@@ -1564,7 +1564,7 @@
     name: "PCIDSS-PAD-3-7-9"
     order: 9
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-3-7"
@@ -1583,7 +1583,7 @@
     name: "PCIDSS-PAD-4"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD"
@@ -1600,7 +1600,7 @@
     name: "PCIDSS-PAD-4-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-4"
@@ -1618,7 +1618,7 @@
     name: "PCIDSS-PAD-4-1-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-4-1"
@@ -1643,7 +1643,7 @@
     name: "PCIDSS-PAD-4-1-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-4-1"
@@ -1660,7 +1660,7 @@
     name: "PCIDSS-PAD-4-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-4"
@@ -1676,7 +1676,7 @@
     name: "PCIDSS-PAD-4-2-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-4-2"
@@ -1705,7 +1705,7 @@
     name: "PCIDSS-PAD-4-2-1-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-4-2-1"
@@ -1722,7 +1722,7 @@
     name: "PCIDSS-PAD-4-2-1-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-4-2-1"
@@ -1739,7 +1739,7 @@
     name: "PCIDSS-PAD-4-2-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-PAD-4-2"
@@ -1756,7 +1756,7 @@
     name: "PCIDSS-MVMP"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS"
@@ -1772,7 +1772,7 @@
     name: "PCIDSS-MVMP-5"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP"
@@ -1788,7 +1788,7 @@
     name: "PCIDSS-MVMP-5-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-5"
@@ -1805,7 +1805,7 @@
     name: "PCIDSS-MVMP-5-1-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-5-1"
@@ -1830,7 +1830,7 @@
     name: "PCIDSS-MVMP-5-1-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-5-1"
@@ -1847,7 +1847,7 @@
     name: "PCIDSS-MVMP-5-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-5"
@@ -1863,7 +1863,7 @@
     name: "PCIDSS-MVMP-5-2-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-5-2"
@@ -1881,7 +1881,7 @@
     name: "PCIDSS-MVMP-5-2-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-5-2"
@@ -1901,7 +1901,7 @@
     name: "PCIDSS-MVMP-5-2-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-5-2"
@@ -1926,7 +1926,7 @@
     name: "PCIDSS-MVMP-5-2-3-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-5-2-3"
@@ -1944,7 +1944,7 @@
     name: "PCIDSS-MVMP-5-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-5"
@@ -1961,7 +1961,7 @@
     name: "PCIDSS-MVMP-5-3-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-5-3"
@@ -1977,7 +1977,7 @@
     name: "PCIDSS-MVMP-5-3-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-5-3"
@@ -1999,7 +1999,7 @@
     name: "PCIDSS-MVMP-5-3-2-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-5-3-2"
@@ -2017,7 +2017,7 @@
     name: "PCIDSS-MVMP-5-3-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-5-3"
@@ -2041,7 +2041,7 @@
     name: "PCIDSS-MVMP-5-3-4"
     order: 4
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-5-3"
@@ -2058,7 +2058,7 @@
     name: "PCIDSS-MVMP-5-3-5"
     order: 5
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-5-3"
@@ -2076,7 +2076,7 @@
     name: "PCIDSS-MVMP-5-4"
     order: 4
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-5"
@@ -2092,7 +2092,7 @@
     name: "PCIDSS-MVMP-5-4-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-5-4"
@@ -2109,7 +2109,7 @@
     name: "PCIDSS-MVMP-6"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP"
@@ -2125,7 +2125,7 @@
     name: "PCIDSS-MVMP-6-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-6"
@@ -2142,7 +2142,7 @@
     name: "PCIDSS-MVMP-6-1-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-6-1"
@@ -2167,7 +2167,7 @@
     name: "PCIDSS-MVMP-6-1-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-6-1"
@@ -2184,7 +2184,7 @@
     name: "PCIDSS-MVMP-6-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-6"
@@ -2200,7 +2200,7 @@
     name: "PCIDSS-MVMP-6-2-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-6-2"
@@ -2223,7 +2223,7 @@
     name: "PCIDSS-MVMP-6-2-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-6-2"
@@ -2247,7 +2247,7 @@
     name: "PCIDSS-MVMP-6-2-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-6-2"
@@ -2271,7 +2271,7 @@
     name: "PCIDSS-MVMP-6-2-3-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-6-2-3"
@@ -2293,7 +2293,7 @@
     name: "PCIDSS-MVMP-6-2-4"
     order: 4
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-6-2"
@@ -2326,7 +2326,7 @@
     name: "PCIDSS-MVMP-6-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-6"
@@ -2342,7 +2342,7 @@
     name: "PCIDSS-MVMP-6-3-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-6-3"
@@ -2366,7 +2366,7 @@
     name: "PCIDSS-MVMP-6-3-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-6-3"
@@ -2384,7 +2384,7 @@
     name: "PCIDSS-MVMP-6-3-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-6-3"
@@ -2410,7 +2410,7 @@
     name: "PCIDSS-MVMP-6-4"
     order: 4
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-6"
@@ -2426,7 +2426,7 @@
     name: "PCIDSS-MVMP-6-4-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-6-4"
@@ -2456,7 +2456,7 @@
     name: "PCIDSS-MVMP-6-4-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-6-4"
@@ -2484,7 +2484,7 @@
     name: "PCIDSS-MVMP-6-4-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-6-4"
@@ -2508,7 +2508,7 @@
     name: "PCIDSS-MVMP-6-5"
     order: 5
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-6"
@@ -2524,7 +2524,7 @@
     name: "PCIDSS-MVMP-6-5-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-6-5"
@@ -2554,7 +2554,7 @@
     name: "PCIDSS-MVMP-6-5-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-6-5"
@@ -2572,7 +2572,7 @@
     name: "PCIDSS-MVMP-6-5-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-6-5"
@@ -2589,7 +2589,7 @@
     name: "PCIDSS-MVMP-6-5-4"
     order: 4
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-6-5"
@@ -2607,7 +2607,7 @@
     name: "PCIDSS-MVMP-6-5-5"
     order: 5
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-6-5"
@@ -2625,7 +2625,7 @@
     name: "PCIDSS-MVMP-6-5-6"
     order: 6
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MVMP-6-5"
@@ -2642,7 +2642,7 @@
     name: "PCIDSS-ISAC"
     order: 4
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS"
@@ -2658,7 +2658,7 @@
     name: "PCIDSS-ISAC-7"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC"
@@ -2675,7 +2675,7 @@
     name: "PCIDSS-ISAC-7-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-7"
@@ -2692,7 +2692,7 @@
     name: "PCIDSS-ISAC-7-1-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-7-1"
@@ -2717,7 +2717,7 @@
     name: "PCIDSS-ISAC-7-1-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-7-1"
@@ -2734,7 +2734,7 @@
     name: "PCIDSS-ISAC-7-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-7"
@@ -2751,7 +2751,7 @@
     name: "PCIDSS-ISAC-7-2-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-7-2"
@@ -2776,7 +2776,7 @@
     name: "PCIDSS-ISAC-7-2-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-7-2"
@@ -2796,7 +2796,7 @@
     name: "PCIDSS-ISAC-7-2-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-7-2"
@@ -2812,7 +2812,7 @@
     name: "PCIDSS-ISAC-7-2-4"
     order: 4
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-7-2"
@@ -2837,7 +2837,7 @@
     name: "PCIDSS-ISAC-7-2-5"
     order: 5
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-7-2"
@@ -2860,7 +2860,7 @@
     name: "PCIDSS-ISAC-7-2-5-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-7-2-5"
@@ -2886,7 +2886,7 @@
     name: "PCIDSS-ISAC-7-2-6"
     order: 6
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-7-2"
@@ -2909,7 +2909,7 @@
     name: "PCIDSS-ISAC-7-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-7"
@@ -2926,7 +2926,7 @@
     name: "PCIDSS-ISAC-7-3-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-7-3"
@@ -2943,7 +2943,7 @@
     name: "PCIDSS-ISAC-7-3-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-7-3"
@@ -2961,7 +2961,7 @@
     name: "PCIDSS-ISAC-7-3-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-7-3"
@@ -2977,7 +2977,7 @@
     name: "PCIDSS-ISAC-8"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC"
@@ -2993,7 +2993,7 @@
     name: "PCIDSS-ISAC-8-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-8"
@@ -3010,7 +3010,7 @@
     name: "PCIDSS-ISAC-8-1-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-8-1"
@@ -3035,7 +3035,7 @@
     name: "PCIDSS-ISAC-8-1-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-8-1"
@@ -3052,7 +3052,7 @@
     name: "PCIDSS-ISAC-8-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-8"
@@ -3069,7 +3069,7 @@
     name: "PCIDSS-ISAC-8-2-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-8-2"
@@ -3086,7 +3086,7 @@
     name: "PCIDSS-ISAC-8-2-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-8-2"
@@ -3115,7 +3115,7 @@
     name: "PCIDSS-ISAC-8-2-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-8-2"
@@ -3133,7 +3133,7 @@
     name: "PCIDSS-ISAC-8-2-4"
     order: 4
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-8-2"
@@ -3154,7 +3154,7 @@
     name: "PCIDSS-ISAC-8-2-5"
     order: 5
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-8-2"
@@ -3170,7 +3170,7 @@
     name: "PCIDSS-ISAC-8-2-6"
     order: 6
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-8-2"
@@ -3187,7 +3187,7 @@
     name: "PCIDSS-ISAC-8-2-7"
     order: 7
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-8-2"
@@ -3208,7 +3208,7 @@
     name: "PCIDSS-ISAC-8-2-8"
     order: 8
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-8-2"
@@ -3225,7 +3225,7 @@
     name: "PCIDSS-ISAC-8-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-8"
@@ -3242,7 +3242,7 @@
     name: "PCIDSS-ISAC-8-3-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-8-3"
@@ -3262,7 +3262,7 @@
     name: "PCIDSS-ISAC-8-3-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-8-3"
@@ -3279,7 +3279,7 @@
     name: "PCIDSS-ISAC-8-3-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-8-3"
@@ -3295,7 +3295,7 @@
     name: "PCIDSS-ISAC-8-3-4"
     order: 4
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-8-3"
@@ -3316,7 +3316,7 @@
     name: "PCIDSS-ISAC-8-3-5"
     order: 5
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-8-3"
@@ -3337,7 +3337,7 @@
     name: "PCIDSS-ISAC-8-3-6"
     order: 6
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-8-3"
@@ -3359,7 +3359,7 @@
     name: "PCIDSS-ISAC-8-3-7"
     order: 7
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-8-3"
@@ -3376,7 +3376,7 @@
     name: "PCIDSS-ISAC-8-3-8"
     order: 8
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-8-3"
@@ -3403,7 +3403,7 @@
     name: "PCIDSS-ISAC-8-3-9"
     order: 9
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-8-3"
@@ -3428,7 +3428,7 @@
     name: "PCIDSS-ISAC-8-3-10"
     order: 10
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-8-3"
@@ -3449,7 +3449,7 @@
     name: "PCIDSS-ISAC-8-3-10-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-8-3-10"
@@ -3474,7 +3474,7 @@
     name: "PCIDSS-ISAC-8-3-11"
     order: 11
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-8-3"
@@ -3496,7 +3496,7 @@
     name: "PCIDSS-ISAC-8-4"
     order: 4
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-8"
@@ -3513,7 +3513,7 @@
     name: "PCIDSS-ISAC-8-4-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-8-4"
@@ -3530,7 +3530,7 @@
     name: "PCIDSS-ISAC-8-4-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-8-4"
@@ -3546,7 +3546,7 @@
     name: "PCIDSS-ISAC-8-4-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-8-4"
@@ -3563,7 +3563,7 @@
     name: "PCIDSS-ISAC-8-5"
     order: 5
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-8"
@@ -3580,7 +3580,7 @@
     name: "PCIDSS-ISAC-8-5-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-8-5"
@@ -3606,7 +3606,7 @@
     name: "PCIDSS-ISAC-8-6"
     order: 6
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-8"
@@ -3623,7 +3623,7 @@
     name: "PCIDSS-ISAC-8-6-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-8-6"
@@ -3652,7 +3652,7 @@
     name: "PCIDSS-ISAC-8-6-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-8-6"
@@ -3673,7 +3673,7 @@
     name: "PCIDSS-ISAC-8-6-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-8-6"
@@ -3697,7 +3697,7 @@
     name: "PCIDSS-ISAC-9"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC"
@@ -3713,7 +3713,7 @@
     name: "PCIDSS-ISAC-9-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-9"
@@ -3730,7 +3730,7 @@
     name: "PCIDSS-ISAC-9-1-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-9-1"
@@ -3755,7 +3755,7 @@
     name: "PCIDSS-ISAC-9-1-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-9-1"
@@ -3772,7 +3772,7 @@
     name: "PCIDSS-ISAC-9-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-9"
@@ -3789,7 +3789,7 @@
     name: "PCIDSS-ISAC-9-2-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-9-2"
@@ -3806,7 +3806,7 @@
     name: "PCIDSS-ISAC-9-2-1-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-9-2-1"
@@ -3833,7 +3833,7 @@
     name: "PCIDSS-ISAC-9-2-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-9-2"
@@ -3850,7 +3850,7 @@
     name: "PCIDSS-ISAC-9-2-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-9-2"
@@ -3867,7 +3867,7 @@
     name: "PCIDSS-ISAC-9-2-4"
     order: 4
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-9-2"
@@ -3884,7 +3884,7 @@
     name: "PCIDSS-ISAC-9-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-9"
@@ -3900,7 +3900,7 @@
     name: "PCIDSS-ISAC-9-3-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-9-3"
@@ -3925,7 +3925,7 @@
     name: "PCIDSS-ISAC-9-3-1-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-9-3-1"
@@ -3949,7 +3949,7 @@
     name: "PCIDSS-ISAC-9-3-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-9-3"
@@ -3976,7 +3976,7 @@
     name: "PCIDSS-ISAC-9-3-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-9-3"
@@ -3993,7 +3993,7 @@
     name: "PCIDSS-ISAC-9-3-4"
     order: 4
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-9-3"
@@ -4019,7 +4019,7 @@
     name: "PCIDSS-ISAC-9-4"
     order: 4
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-9"
@@ -4036,7 +4036,7 @@
     name: "PCIDSS-ISAC-9-4-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-9-4"
@@ -4052,7 +4052,7 @@
     name: "PCIDSS-ISAC-9-4-1-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-9-4-1"
@@ -4069,7 +4069,7 @@
     name: "PCIDSS-ISAC-9-4-1-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-9-4-1"
@@ -4086,7 +4086,7 @@
     name: "PCIDSS-ISAC-9-4-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-9-4"
@@ -4103,7 +4103,7 @@
     name: "PCIDSS-ISAC-9-4-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-9-4"
@@ -4127,7 +4127,7 @@
     name: "PCIDSS-ISAC-9-4-4"
     order: 4
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-9-4"
@@ -4144,7 +4144,7 @@
     name: "PCIDSS-ISAC-9-4-5"
     order: 5
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-9-4"
@@ -4160,7 +4160,7 @@
     name: "PCIDSS-ISAC-9-4-5-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-9-4-5"
@@ -4177,7 +4177,7 @@
     name: "PCIDSS-ISAC-9-4-6"
     order: 6
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-9-4"
@@ -4199,7 +4199,7 @@
     name: "PCIDSS-ISAC-9-4-7"
     order: 7
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-9-4"
@@ -4220,7 +4220,7 @@
     name: "PCIDSS-ISAC-9-5"
     order: 5
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-9"
@@ -4237,7 +4237,7 @@
     name: "PCIDSS-ISAC-9-5-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-9-5"
@@ -4263,7 +4263,7 @@
     name: "PCIDSS-ISAC-9-5-1-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-9-5-1"
@@ -4285,7 +4285,7 @@
     name: "PCIDSS-ISAC-9-5-1-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-9-5-1"
@@ -4302,7 +4302,7 @@
     name: "PCIDSS-ISAC-9-5-1-2-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-9-5-1-2"
@@ -4320,7 +4320,7 @@
     name: "PCIDSS-ISAC-9-5-1-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-ISAC-9-5-1"
@@ -4349,7 +4349,7 @@
     name: "PCIDSS-RMTN"
     order: 5
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS"
@@ -4365,7 +4365,7 @@
     name: "PCIDSS-RMTN-10"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN"
@@ -4381,7 +4381,7 @@
     name: "PCIDSS-RMTN-10-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-10"
@@ -4398,7 +4398,7 @@
     name: "PCIDSS-RMTN-10-1-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-10-1"
@@ -4423,7 +4423,7 @@
     name: "PCIDSS-RMTN-10-1-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-10-1"
@@ -4440,7 +4440,7 @@
     name: "PCIDSS-RMTN-10-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-10"
@@ -4457,7 +4457,7 @@
     name: "PCIDSS-RMTN-10-2-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-10-2"
@@ -4474,7 +4474,7 @@
     name: "PCIDSS-RMTN-10-2-1-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-10-2-1"
@@ -4490,7 +4490,7 @@
     name: "PCIDSS-RMTN-10-2-1-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-10-2-1"
@@ -4507,7 +4507,7 @@
     name: "PCIDSS-RMTN-10-2-1-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-10-2-1"
@@ -4523,7 +4523,7 @@
     name: "PCIDSS-RMTN-10-2-1-4"
     order: 4
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-10-2-1"
@@ -4539,7 +4539,7 @@
     name: "PCIDSS-RMTN-10-2-1-5"
     order: 5
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-10-2-1"
@@ -4562,7 +4562,7 @@
     name: "PCIDSS-RMTN-10-2-1-6"
     order: 6
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-10-2-1"
@@ -4582,7 +4582,7 @@
     name: "PCIDSS-RMTN-10-2-1-7"
     order: 7
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-10-2-1"
@@ -4598,7 +4598,7 @@
     name: "PCIDSS-RMTN-10-2-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-10-2"
@@ -4627,7 +4627,7 @@
     name: "PCIDSS-RMTN-10-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-10"
@@ -4643,7 +4643,7 @@
     name: "PCIDSS-RMTN-10-3-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-10-3"
@@ -4660,7 +4660,7 @@
     name: "PCIDSS-RMTN-10-3-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-10-3"
@@ -4676,7 +4676,7 @@
     name: "PCIDSS-RMTN-10-3-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-10-3"
@@ -4694,7 +4694,7 @@
     name: "PCIDSS-RMTN-10-3-4"
     order: 4
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-10-3"
@@ -4712,7 +4712,7 @@
     name: "PCIDSS-RMTN-10-4"
     order: 4
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-10"
@@ -4728,7 +4728,7 @@
     name: "PCIDSS-RMTN-10-4-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-10-4"
@@ -4755,7 +4755,7 @@
     name: "PCIDSS-RMTN-10-4-1-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-10-4-1"
@@ -4771,7 +4771,7 @@
     name: "PCIDSS-RMTN-10-4-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-10-4"
@@ -4788,7 +4788,7 @@
     name: "PCIDSS-RMTN-10-4-2-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-10-4-2"
@@ -4807,7 +4807,7 @@
     name: "PCIDSS-RMTN-10-4-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-10-4"
@@ -4824,7 +4824,7 @@
     name: "PCIDSS-RMTN-10-5"
     order: 5
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-10"
@@ -4840,7 +4840,7 @@
     name: "PCIDSS-RMTN-10-5-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-10-5"
@@ -4857,7 +4857,7 @@
     name: "PCIDSS-RMTN-10-6"
     order: 6
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-10"
@@ -4874,7 +4874,7 @@
     name: "PCIDSS-RMTN-10-6-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-10-6"
@@ -4891,7 +4891,7 @@
     name: "PCIDSS-RMTN-10-6-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-10-6"
@@ -4923,7 +4923,7 @@
     name: "PCIDSS-RMTN-10-6-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-10-6"
@@ -4944,7 +4944,7 @@
     name: "PCIDSS-RMTN-10-7"
     order: 7
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-10"
@@ -4961,7 +4961,7 @@
     name: "PCIDSS-RMTN-10-7-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-10-7"
@@ -4995,7 +4995,7 @@
     name: "PCIDSS-RMTN-10-7-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-10-7"
@@ -5033,7 +5033,7 @@
     name: "PCIDSS-RMTN-10-7-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-10-7"
@@ -5067,7 +5067,7 @@
     name: "PCIDSS-RMTN-11"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN"
@@ -5083,7 +5083,7 @@
     name: "PCIDSS-RMTN-11-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-11"
@@ -5100,7 +5100,7 @@
     name: "PCIDSS-RMTN-11-1-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-11-1"
@@ -5125,7 +5125,7 @@
     name: "PCIDSS-RMTN-11-1-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-11-1"
@@ -5142,7 +5142,7 @@
     name: "PCIDSS-RMTN-11-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-11"
@@ -5159,7 +5159,7 @@
     name: "PCIDSS-RMTN-11-2-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-11-2"
@@ -5184,7 +5184,7 @@
     name: "PCIDSS-RMTN-11-2-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-11-2"
@@ -5201,7 +5201,7 @@
     name: "PCIDSS-RMTN-11-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-11"
@@ -5218,7 +5218,7 @@
     name: "PCIDSS-RMTN-11-3-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-11-3"
@@ -5247,7 +5247,7 @@
     name: "PCIDSS-RMTN-11-3-1-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-11-3-1"
@@ -5270,7 +5270,7 @@
     name: "PCIDSS-RMTN-11-3-1-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-11-3-1"
@@ -5296,7 +5296,7 @@
     name: "PCIDSS-RMTN-11-3-1-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-11-3-1"
@@ -5321,7 +5321,7 @@
     name: "PCIDSS-RMTN-11-3-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-11-3"
@@ -5347,7 +5347,7 @@
     name: "PCIDSS-RMTN-11-3-2-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-11-3-2"
@@ -5371,7 +5371,7 @@
     name: "PCIDSS-RMTN-11-4"
     order: 4
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-11"
@@ -5388,7 +5388,7 @@
     name: "PCIDSS-RMTN-11-4-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-11-4"
@@ -5428,7 +5428,7 @@
     name: "PCIDSS-RMTN-11-4-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-11-4"
@@ -5455,7 +5455,7 @@
     name: "PCIDSS-RMTN-11-4-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-11-4"
@@ -5482,7 +5482,7 @@
     name: "PCIDSS-RMTN-11-4-4"
     order: 4
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-11-4"
@@ -5504,7 +5504,7 @@
     name: "PCIDSS-RMTN-11-4-5"
     order: 5
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-11-4"
@@ -5538,7 +5538,7 @@
     name: "PCIDSS-RMTN-11-4-6"
     order: 6
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-11-4"
@@ -5573,7 +5573,7 @@
     name: "PCIDSS-RMTN-11-4-7"
     order: 7
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-11-4"
@@ -5591,7 +5591,7 @@
     name: "PCIDSS-RMTN-11-5"
     order: 5
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-11"
@@ -5608,7 +5608,7 @@
     name: "PCIDSS-RMTN-11-5-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-11-5"
@@ -5634,7 +5634,7 @@
     name: "PCIDSS-RMTN-11-5-1-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-11-5-1"
@@ -5652,7 +5652,7 @@
     name: "PCIDSS-RMTN-11-5-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-11-5"
@@ -5674,7 +5674,7 @@
     name: "PCIDSS-RMTN-11-6"
     order: 6
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-11"
@@ -5691,7 +5691,7 @@
     name: "PCIDSS-RMTN-11-6-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-RMTN-11-6"
@@ -5715,7 +5715,7 @@
     name: "PCIDSS-MISP"
     order: 6
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS"
@@ -5731,7 +5731,7 @@
     name: "PCIDSS-MISP-12"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP"
@@ -5747,7 +5747,7 @@
     name: "PCIDSS-MISP-12-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12"
@@ -5764,7 +5764,7 @@
     name: "PCIDSS-MISP-12-1-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12-1"
@@ -5789,7 +5789,7 @@
     name: "PCIDSS-MISP-12-1-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12-1"
@@ -5810,7 +5810,7 @@
     name: "PCIDSS-MISP-12-1-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12-1"
@@ -5828,7 +5828,7 @@
     name: "PCIDSS-MISP-12-1-4"
     order: 4
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12-1"
@@ -5846,7 +5846,7 @@
     name: "PCIDSS-MISP-12-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12"
@@ -5863,7 +5863,7 @@
     name: "PCIDSS-MISP-12-2-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12-2"
@@ -5887,7 +5887,7 @@
     name: "PCIDSS-MISP-12-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12"
@@ -5904,7 +5904,7 @@
     name: "PCIDSS-MISP-12-3-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12-3"
@@ -5938,7 +5938,7 @@
     name: "PCIDSS-MISP-12-3-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12-3"
@@ -5959,7 +5959,7 @@
     name: "PCIDSS-MISP-12-3-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12-3"
@@ -5985,7 +5985,7 @@
     name: "PCIDSS-MISP-12-3-4"
     order: 4
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12-3"
@@ -6015,7 +6015,7 @@
     name: "PCIDSS-MISP-12-4"
     order: 4
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12"
@@ -6031,7 +6031,7 @@
     name: "PCIDSS-MISP-12-4-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12-4"
@@ -6054,7 +6054,7 @@
     name: "PCIDSS-MISP-12-4-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12-4"
@@ -6077,7 +6077,7 @@
     name: "PCIDSS-MISP-12-4-2-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12-4-2"
@@ -6102,7 +6102,7 @@
     name: "PCIDSS-MISP-12-5"
     order: 5
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12"
@@ -6118,7 +6118,7 @@
     name: "PCIDSS-MISP-12-5-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12-5"
@@ -6135,7 +6135,7 @@
     name: "PCIDSS-MISP-12-5-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12-5"
@@ -6177,7 +6177,7 @@
     name: "PCIDSS-MISP-12-5-2-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12-5-2"
@@ -6196,7 +6196,7 @@
     name: "PCIDSS-MISP-12-5-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12-5"
@@ -6215,7 +6215,7 @@
     name: "PCIDSS-MISP-12-6"
     order: 6
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12"
@@ -6231,7 +6231,7 @@
     name: "PCIDSS-MISP-12-6-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12-6"
@@ -6249,7 +6249,7 @@
     name: "PCIDSS-MISP-12-6-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12-6"
@@ -6272,7 +6272,7 @@
     name: "PCIDSS-MISP-12-6-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12-6"
@@ -6295,7 +6295,7 @@
     name: "PCIDSS-MISP-12-6-3-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12-6-3"
@@ -6317,7 +6317,7 @@
     name: "PCIDSS-MISP-12-6-3-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12-6-3"
@@ -6334,7 +6334,7 @@
     name: "PCIDSS-MISP-12-7"
     order: 7
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12"
@@ -6350,7 +6350,7 @@
     name: "PCIDSS-MISP-12-7-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12-7"
@@ -6368,7 +6368,7 @@
     name: "PCIDSS-MISP-12-8"
     order: 8
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12"
@@ -6385,7 +6385,7 @@
     name: "PCIDSS-MISP-12-8-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12-8"
@@ -6403,7 +6403,7 @@
     name: "PCIDSS-MISP-12-8-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12-8"
@@ -6428,7 +6428,7 @@
     name: "PCIDSS-MISP-12-8-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12-8"
@@ -6445,7 +6445,7 @@
     name: "PCIDSS-MISP-12-8-4"
     order: 4
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12-8"
@@ -6462,7 +6462,7 @@
     name: "PCIDSS-MISP-12-8-5"
     order: 5
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12-8"
@@ -6480,7 +6480,7 @@
     name: "PCIDSS-MISP-12-9"
     order: 9
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12"
@@ -6497,7 +6497,7 @@
     name: "PCIDSS-MISP-12-9-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12-9"
@@ -6518,7 +6518,7 @@
     name: "PCIDSS-MISP-12-9-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12-9"
@@ -6544,7 +6544,7 @@
     name: "PCIDSS-MISP-12-10"
     order: 10
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12"
@@ -6561,7 +6561,7 @@
     name: "PCIDSS-MISP-12-10-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12-10"
@@ -6596,7 +6596,7 @@
     name: "PCIDSS-MISP-12-10-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12-10"
@@ -6617,7 +6617,7 @@
     name: "PCIDSS-MISP-12-10-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12-10"
@@ -6634,7 +6634,7 @@
     name: "PCIDSS-MISP-12-10-4"
     order: 4
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12-10"
@@ -6652,7 +6652,7 @@
     name: "PCIDSS-MISP-12-10-4-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12-10-4"
@@ -6670,7 +6670,7 @@
     name: "PCIDSS-MISP-12-10-5"
     order: 5
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12-10"
@@ -6699,7 +6699,7 @@
     name: "PCIDSS-MISP-12-10-6"
     order: 6
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12-10"
@@ -6716,7 +6716,7 @@
     name: "PCIDSS-MISP-12-10-7"
     order: 7
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-MISP-12-10"
@@ -6745,7 +6745,7 @@
     name: "PCIDSS-A"
     order: 7
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS"
@@ -6761,7 +6761,7 @@
     name: "PCIDSS-A-A1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A"
@@ -6777,7 +6777,7 @@
     name: "PCIDSS-A-A1-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A-A1"
@@ -6794,7 +6794,7 @@
     name: "PCIDSS-A-A1-1-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A-A1-1"
@@ -6814,7 +6814,7 @@
     name: "PCIDSS-A-A1-1-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A-A1-1"
@@ -6831,7 +6831,7 @@
     name: "PCIDSS-A-A1-1-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A-A1-1"
@@ -6848,7 +6848,7 @@
     name: "PCIDSS-A-A1-1-4"
     order: 4
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A-A1-1"
@@ -6866,7 +6866,7 @@
     name: "PCIDSS-A-A1-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A-A1"
@@ -6883,7 +6883,7 @@
     name: "PCIDSS-A-A1-2-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A-A1-2"
@@ -6910,7 +6910,7 @@
     name: "PCIDSS-A-A1-2-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A-A1-2"
@@ -6928,7 +6928,7 @@
     name: "PCIDSS-A-A1-2-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A-A1-2"
@@ -6951,7 +6951,7 @@
     name: "PCIDSS-A-A2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A"
@@ -6968,7 +6968,7 @@
     name: "PCIDSS-A-A2-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A-A2"
@@ -6985,7 +6985,7 @@
     name: "PCIDSS-A-A2-1-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A-A2-1"
@@ -7003,7 +7003,7 @@
     name: "PCIDSS-A-A2-1-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A-A2-1"
@@ -7035,7 +7035,7 @@
     name: "PCIDSS-A-A2-1-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A-A2-1"
@@ -7052,7 +7052,7 @@
     name: "PCIDSS-A-A3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A"
@@ -7068,7 +7068,7 @@
     name: "PCIDSS-A-A3-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A-A3"
@@ -7084,7 +7084,7 @@
     name: "PCIDSS-A-A3-1-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A-A3-1"
@@ -7105,7 +7105,7 @@
     name: "PCIDSS-A-A3-1-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A-A3-1"
@@ -7127,7 +7127,7 @@
     name: "PCIDSS-A-A3-1-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A-A3-1"
@@ -7149,7 +7149,7 @@
     name: "PCIDSS-A-A3-1-4"
     order: 4
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A-A3-1"
@@ -7167,7 +7167,7 @@
     name: "PCIDSS-A-A3-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A-A3"
@@ -7183,7 +7183,7 @@
     name: "PCIDSS-A-A3-2-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A-A3-2"
@@ -7218,7 +7218,7 @@
     name: "PCIDSS-A-A3-2-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A-A3-2"
@@ -7239,7 +7239,7 @@
     name: "PCIDSS-A-A3-2-2-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A-A3-2-2"
@@ -7257,7 +7257,7 @@
     name: "PCIDSS-A-A3-2-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A-A3-2"
@@ -7274,7 +7274,7 @@
     name: "PCIDSS-A-A3-2-4"
     order: 4
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A-A3-2"
@@ -7296,7 +7296,7 @@
     name: "PCIDSS-A-A3-2-5"
     order: 5
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A-A3-2"
@@ -7316,7 +7316,7 @@
     name: "PCIDSS-A-A3-2-5-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A-A3-2-5"
@@ -7335,7 +7335,7 @@
     name: "PCIDSS-A-A3-2-5-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A-A3-2-5"
@@ -7358,7 +7358,7 @@
     name: "PCIDSS-A-A3-2-6"
     order: 6
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A-A3-2"
@@ -7379,7 +7379,7 @@
     name: "PCIDSS-A-A3-2-6-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A-A3-2-6"
@@ -7399,7 +7399,7 @@
     name: "PCIDSS-A-A3-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A-A3"
@@ -7415,7 +7415,7 @@
     name: "PCIDSS-A-A3-3-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A-A3-3"
@@ -7439,7 +7439,7 @@
     name: "PCIDSS-A-A3-3-1-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A-A3-3-1"
@@ -7464,7 +7464,7 @@
     name: "PCIDSS-A-A3-3-2"
     order: 2
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A-A3-3"
@@ -7482,7 +7482,7 @@
     name: "PCIDSS-A-A3-3-3"
     order: 3
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A-A3-3"
@@ -7510,7 +7510,7 @@
     name: "PCIDSS-A-A3-4"
     order: 4
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A-A3"
@@ -7527,7 +7527,7 @@
     name: "PCIDSS-A-A3-4-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A-A3-4"
@@ -7546,7 +7546,7 @@
     name: "PCIDSS-A-A3-5"
     order: 5
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A-A3"
@@ -7562,7 +7562,7 @@
     name: "PCIDSS-A-A3-5-1"
     order: 1
     framework:
-    - "PCI DSS"
+    - "Payment Card Industry Data Security Standard (PCI DSS)"
     - "4.0.1"
     parent:
     - "PCIDSS-A-A3-5"

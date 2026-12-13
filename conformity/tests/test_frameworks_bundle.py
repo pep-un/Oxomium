@@ -18,8 +18,8 @@ class FrameworksBundleFixtureTests(TestCase):
 
         call_command('loadframeworks', verbosity=0)
 
-        self.assertEqual(Framework.objects.count(), 38)
-        self.assertEqual(Requirement.objects.count(), 7070)
+        self.assertEqual(Framework.objects.count(), 37)
+        self.assertEqual(Requirement.objects.count(), 6756)
         self.assertEqual(Organization.objects.count(), 0)
         self.assertEqual(Conformity.objects.count(), 0)
         self.assertFalse(Framework.objects.filter(name='Oxomium Demonstration Security Framework').exists())
@@ -46,46 +46,46 @@ class FrameworksBundleFixtureTests(TestCase):
                         )
                     self.assertLessEqual(
                         len(fixture_object['fields']['code']),
-                        10,
+                        32,
                         msg=f'{fixture_path.name} has an overlong requirement code',
                     )
 
-        iso_framework = Framework.objects.get_by_natural_key('ISO27001 - Information Security Management Systems', '2022')
-        iso_root = Requirement.objects.get_by_natural_key('ISO27S22')
+        iso_framework = Framework.objects.get_by_natural_key('ISO 27001:2022 - Information security management systems', '2022')
+        iso_root = Requirement.objects.get_by_natural_key('ISO27001:2022')
         self.assertEqual(iso_root.framework, iso_framework)
         self.assertEqual(iso_framework.version, '2022')
         self.assertEqual(iso_framework.type, Framework.Type.INTERNATIONAL)
-        self.assertEqual(iso_root.get_descendants().count(), 128)
-        self.assertTrue(Requirement.objects.get_by_natural_key('ISO27S22-4-1'))
-        self.assertTrue(Requirement.objects.get_by_natural_key('ISO27S22-A-5-1'))
+        self.assertEqual(iso_root.get_descendants().count(), 30)
+        self.assertTrue(Requirement.objects.get_by_natural_key('ISO27001:2022-4-1'))
+        self.assertTrue(Requirement.objects.get_by_natural_key('ISO27001A:2022-A-5-1'))
 
         self.assertEqual(
-            set(Framework.objects.filter(name='Cybersecurity Framework (CSF)').values_list('version', flat=True)),
+            set(Framework.objects.filter(name='Cybersecurity Framework').values_list('version', flat=True)),
             {'1.1', '2.0'},
         )
         self.assertEqual(
             set(Framework.objects.filter(name='SOC 2 - Trust Services Criteria').values_list('version', flat=True)),
-            {'2017', '2017 (2022 revision)'},
+            {'2017', '2022'},
         )
-        self.assertTrue(Framework.objects.filter(name='PCI DSS', version='4.0.1').exists())
+        self.assertTrue(Framework.objects.filter(name='Payment Card Industry Data Security Standard (PCI DSS)', version='4.0.1').exists())
 
         itil_framework = Framework.objects.get(name='ITIL - Management Practices', version='4')
         self.assertEqual(itil_framework.version, '4')
-        nis2_framework = Framework.objects.get(name='NIS2 Directive', version='2022')
+        nis2_framework = Framework.objects.get(name='NIS2 - Directive', version='2022')
         self.assertEqual(nis2_framework.version, '2022')
         self.assertEqual(nis2_framework.type, Framework.Type.LAW)
         self.assertEqual(
-            Framework.objects.get(name='AI Act', version='2024').type,
+            Framework.objects.get(name='Artificial Intelligence Act', version='2024').type,
             Framework.Type.LAW,
         )
 
-    def test_bundle_preserves_existing_database_rows_and_merges_iso_trees(self):
+    def test_bundle_preserves_existing_database_rows_and_separate_iso_trees(self):
         call_command(
             'loaddata',
             'conformity/fixtures/fixture-ISO-27001-2022-clauses.yaml',
             verbosity=0,
         )
-        existing_clause = Requirement.objects.get_by_natural_key('ISO27S22-4-1')
+        existing_clause = Requirement.objects.get_by_natural_key('ISO27001:2022-4-1')
         original_clause_tree = (
             existing_clause.pk,
             existing_clause.level,
@@ -116,8 +116,8 @@ class FrameworksBundleFixtureTests(TestCase):
         existing_requirement.refresh_from_db()
         existing_organization.refresh_from_db()
         existing_clause.refresh_from_db()
-        iso_framework = Framework.objects.get_by_natural_key('ISO27001 - Information Security Management Systems', '2022')
-        iso_root = Requirement.objects.get_by_natural_key('ISO27S22')
+        iso_framework = Framework.objects.get_by_natural_key('ISO 27001:2022 - Information security management systems', '2022')
+        iso_root = Requirement.objects.get_by_natural_key('ISO27001:2022')
 
         self.assertEqual(existing_framework.name, 'Existing customer framework')
         self.assertEqual(existing_requirement.name, 'OLD')
@@ -133,9 +133,9 @@ class FrameworksBundleFixtureTests(TestCase):
             ),
             original_clause_tree,
         )
-        self.assertEqual(iso_root.get_descendants().count(), 128)
-        self.assertEqual(Framework.objects.filter(name='ISO27001 - Information Security Management Systems', version='2022').count(), 1)
-        self.assertEqual(Requirement.objects.filter(framework=iso_framework).count(), 129)
-        self.assertEqual(Framework.objects.count(), 39)
-        self.assertEqual(Requirement.objects.count(), 7071)
+        self.assertEqual(iso_root.get_descendants().count(), 30)
+        self.assertEqual(Framework.objects.filter(name='ISO 27001:2022 - Information security management systems', version='2022').count(), 1)
+        self.assertEqual(Requirement.objects.filter(framework=iso_framework).count(), 31)
+        self.assertEqual(Framework.objects.count(), 38)
+        self.assertEqual(Requirement.objects.count(), 6757)
         self.assertEqual(Organization.objects.count(), 1)

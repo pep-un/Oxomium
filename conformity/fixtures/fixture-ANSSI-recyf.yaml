@@ -3,7 +3,7 @@
 # Source copyright: ANSSI
 - model: conformity.framework
   fields:
-    name: "RECYF - Référentiel Cyber France"
+    name: "ReCyF - Référentiel Cyber France"
     version: "2.5"
     publish_by: "ANSSI"
     type: NAT
@@ -15,7 +15,7 @@
     name: "RECYF"
     order: 1
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent: null
     title: 'RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026'
@@ -33,7 +33,7 @@
     name: "RECYF-1"
     order: 1
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF"
@@ -49,7 +49,7 @@
     name: "RECYF-1-1"
     order: 1
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-1"
@@ -74,7 +74,7 @@
     name: "RECYF-1-2"
     order: 2
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-1"
@@ -94,7 +94,7 @@
     name: "RECYF-1-3"
     order: 3
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-1"
@@ -112,7 +112,7 @@
     name: "RECYF-2"
     order: 2
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF"
@@ -129,7 +129,7 @@
     name: "RECYF-2-A"
     order: 1
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-2"
@@ -145,7 +145,7 @@
     name: "RECYF-2-A-1"
     order: 1
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-2-A"
@@ -163,7 +163,7 @@
     name: "RECYF-2-A-2"
     order: 2
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-2-A"
@@ -183,7 +183,7 @@
     name: "RECYF-2-A-3"
     order: 3
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-2-A"
@@ -201,7 +201,7 @@
     name: "RECYF-2-B"
     order: 2
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-2"
@@ -217,7 +217,7 @@
     name: "RECYF-2-B-1"
     order: 1
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-2-B"
@@ -234,7 +234,7 @@
     name: "RECYF-2-B-2"
     order: 2
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-2-B"
@@ -260,7 +260,7 @@
     name: "RECYF-2-B-3"
     order: 3
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-2-B"
@@ -276,7 +276,7 @@
     name: "RECYF-2-B-4"
     order: 4
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-2-B"
@@ -294,7 +294,7 @@
     name: "RECYF-2-B-5"
     order: 5
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-2-B"
@@ -315,7 +315,7 @@
     name: "RECYF-2-C"
     order: 3
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-2"
@@ -331,7 +331,7 @@
     name: "RECYF-2-C-1"
     order: 1
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-2-C"
@@ -354,7 +354,7 @@
     name: "RECYF-2-C-2"
     order: 2
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-2-C"
@@ -382,7 +382,7 @@
     name: "RECYF-2-C-3"
     order: 3
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-2-C"
@@ -404,7 +404,7 @@
     name: "RECYF-3"
     order: 3
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF"
@@ -420,7 +420,7 @@
     name: "RECYF-3-A"
     order: 1
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-3"
@@ -436,7 +436,7 @@
     name: "RECYF-3-A-1"
     order: 1
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-3-A"
@@ -462,7 +462,7 @@
     name: "RECYF-3-A-2"
     order: 2
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-3-A"
@@ -479,7 +479,7 @@
     name: "RECYF-3-B"
     order: 2
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-3"
@@ -496,7 +496,7 @@
     name: "RECYF-3-B-1"
     order: 1
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-3-B"
@@ -518,7 +518,7 @@
     name: "RECYF-3-B-2"
     order: 2
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-3-B"
@@ -539,7 +539,7 @@
     name: "RECYF-4"
     order: 4
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF"
@@ -556,7 +556,7 @@
     name: "RECYF-4-1"
     order: 1
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-4"
@@ -579,7 +579,7 @@
     name: "RECYF-4-2"
     order: 2
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-4"
@@ -599,7 +599,7 @@
     name: "RECYF-4-3"
     order: 3
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-4"
@@ -618,7 +618,7 @@
     name: "RECYF-4-4"
     order: 4
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-4"
@@ -641,7 +641,7 @@
     name: "RECYF-4-5"
     order: 5
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-4"
@@ -659,7 +659,7 @@
     name: "RECYF-5"
     order: 5
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF"
@@ -675,7 +675,7 @@
     name: "RECYF-5-A"
     order: 1
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-5"
@@ -691,7 +691,7 @@
     name: "RECYF-5-A-1"
     order: 1
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-5-A"
@@ -717,7 +717,7 @@
     name: "RECYF-5-B"
     order: 2
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-5"
@@ -733,7 +733,7 @@
     name: "RECYF-5-B-1"
     order: 1
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-5-B"
@@ -751,7 +751,7 @@
     name: "RECYF-5-B-2"
     order: 2
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-5-B"
@@ -770,7 +770,7 @@
     name: "RECYF-5-B-3"
     order: 3
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-5-B"
@@ -793,7 +793,7 @@
     name: "RECYF-5-B-4"
     order: 4
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-5-B"
@@ -816,7 +816,7 @@
     name: "RECYF-5-B-5"
     order: 5
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-5-B"
@@ -834,7 +834,7 @@
     name: "RECYF-5-B-6"
     order: 6
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-5-B"
@@ -854,7 +854,7 @@
     name: "RECYF-5-B-7"
     order: 7
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-5-B"
@@ -874,7 +874,7 @@
     name: "RECYF-5-B-8"
     order: 8
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-5-B"
@@ -892,7 +892,7 @@
     name: "RECYF-5-B-9"
     order: 9
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-5-B"
@@ -911,7 +911,7 @@
     name: "RECYF-6"
     order: 6
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF"
@@ -927,7 +927,7 @@
     name: "RECYF-6-1"
     order: 1
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-6"
@@ -946,7 +946,7 @@
     name: "RECYF-6-2"
     order: 2
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-6"
@@ -966,7 +966,7 @@
     name: "RECYF-6-3"
     order: 3
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-6"
@@ -983,7 +983,7 @@
     name: "RECYF-6-4"
     order: 4
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-6"
@@ -1000,7 +1000,7 @@
     name: "RECYF-7"
     order: 7
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF"
@@ -1016,7 +1016,7 @@
     name: "RECYF-7-A"
     order: 1
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-7"
@@ -1032,7 +1032,7 @@
     name: "RECYF-7-A-1"
     order: 1
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-7-A"
@@ -1053,7 +1053,7 @@
     name: "RECYF-7-A-2"
     order: 2
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-7-A"
@@ -1075,7 +1075,7 @@
     name: "RECYF-7-A-3"
     order: 3
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-7-A"
@@ -1096,7 +1096,7 @@
     name: "RECYF-7-A-4"
     order: 4
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-7-A"
@@ -1113,7 +1113,7 @@
     name: "RECYF-7-A-5"
     order: 5
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-7-A"
@@ -1132,7 +1132,7 @@
     name: "RECYF-7-A-6"
     order: 6
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-7-A"
@@ -1152,7 +1152,7 @@
     name: "RECYF-7-A-7"
     order: 7
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-7-A"
@@ -1173,7 +1173,7 @@
     name: "RECYF-7-A-8"
     order: 8
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-7-A"
@@ -1194,7 +1194,7 @@
     name: "RECYF-7-B"
     order: 2
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-7"
@@ -1210,7 +1210,7 @@
     name: "RECYF-7-B-1"
     order: 1
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-7-B"
@@ -1231,7 +1231,7 @@
     name: "RECYF-7-B-2"
     order: 2
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-7-B"
@@ -1249,7 +1249,7 @@
     name: "RECYF-7-B-3"
     order: 3
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-7-B"
@@ -1267,7 +1267,7 @@
     name: "RECYF-7-B-4"
     order: 4
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-7-B"
@@ -1289,7 +1289,7 @@
     name: "RECYF-7-B-5"
     order: 5
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-7-B"
@@ -1306,7 +1306,7 @@
     name: "RECYF-8"
     order: 8
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF"
@@ -1322,7 +1322,7 @@
     name: "RECYF-8-1"
     order: 1
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-8"
@@ -1342,7 +1342,7 @@
     name: "RECYF-8-2"
     order: 2
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-8"
@@ -1361,7 +1361,7 @@
     name: "RECYF-8-3"
     order: 3
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-8"
@@ -1379,7 +1379,7 @@
     name: "RECYF-8-4"
     order: 4
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-8"
@@ -1397,7 +1397,7 @@
     name: "RECYF-8-5"
     order: 5
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-8"
@@ -1419,7 +1419,7 @@
     name: "RECYF-9"
     order: 9
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF"
@@ -1436,7 +1436,7 @@
     name: "RECYF-9-1"
     order: 1
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-9"
@@ -1456,7 +1456,7 @@
     name: "RECYF-9-2"
     order: 2
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-9"
@@ -1478,7 +1478,7 @@
     name: "RECYF-9-3"
     order: 3
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-9"
@@ -1496,7 +1496,7 @@
     name: "RECYF-9-4"
     order: 4
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-9"
@@ -1514,7 +1514,7 @@
     name: "RECYF-9-5"
     order: 5
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-9"
@@ -1533,7 +1533,7 @@
     name: "RECYF-9-6"
     order: 6
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-9"
@@ -1555,7 +1555,7 @@
     name: "RECYF-9-7"
     order: 7
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-9"
@@ -1576,7 +1576,7 @@
     name: "RECYF-10"
     order: 10
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF"
@@ -1593,7 +1593,7 @@
     name: "RECYF-10-A"
     order: 1
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-10"
@@ -1609,7 +1609,7 @@
     name: "RECYF-10-A-1"
     order: 1
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-10-A"
@@ -1627,7 +1627,7 @@
     name: "RECYF-10-A-2"
     order: 2
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-10-A"
@@ -1644,7 +1644,7 @@
     name: "RECYF-10-A-3"
     order: 3
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-10-A"
@@ -1665,7 +1665,7 @@
     name: "RECYF-10-A-4"
     order: 4
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-10-A"
@@ -1685,7 +1685,7 @@
     name: "RECYF-10-A-5"
     order: 5
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-10-A"
@@ -1703,7 +1703,7 @@
     name: "RECYF-10-A-6"
     order: 6
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-10-A"
@@ -1721,7 +1721,7 @@
     name: "RECYF-10-B"
     order: 2
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-10"
@@ -1737,7 +1737,7 @@
     name: "RECYF-10-B-1"
     order: 1
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-10-B"
@@ -1757,7 +1757,7 @@
     name: "RECYF-10-B-2"
     order: 2
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-10-B"
@@ -1776,7 +1776,7 @@
     name: "RECYF-10-B-3"
     order: 3
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-10-B"
@@ -1793,7 +1793,7 @@
     name: "RECYF-10-B-4"
     order: 4
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-10-B"
@@ -1811,7 +1811,7 @@
     name: "RECYF-10-B-5"
     order: 5
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-10-B"
@@ -1830,7 +1830,7 @@
     name: "RECYF-10-B-6"
     order: 6
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-10-B"
@@ -1849,7 +1849,7 @@
     name: "RECYF-10-B-7"
     order: 7
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-10-B"
@@ -1866,7 +1866,7 @@
     name: "RECYF-10-C"
     order: 3
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-10"
@@ -1882,7 +1882,7 @@
     name: "RECYF-10-C-1"
     order: 1
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-10-C"
@@ -1899,7 +1899,7 @@
     name: "RECYF-10-C-2"
     order: 2
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-10-C"
@@ -1918,7 +1918,7 @@
     name: "RECYF-10-C-3"
     order: 3
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-10-C"
@@ -1936,7 +1936,7 @@
     name: "RECYF-10-C-4"
     order: 4
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-10-C"
@@ -1954,7 +1954,7 @@
     name: "RECYF-11"
     order: 11
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF"
@@ -1970,7 +1970,7 @@
     name: "RECYF-11-A"
     order: 1
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-11"
@@ -1986,7 +1986,7 @@
     name: "RECYF-11-A-1"
     order: 1
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-11-A"
@@ -2008,7 +2008,7 @@
     name: "RECYF-11-A-2"
     order: 2
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-11-A"
@@ -2025,7 +2025,7 @@
     name: "RECYF-11-A-3"
     order: 3
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-11-A"
@@ -2042,7 +2042,7 @@
     name: "RECYF-11-A-4"
     order: 4
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-11-A"
@@ -2062,7 +2062,7 @@
     name: "RECYF-11-A-5"
     order: 5
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-11-A"
@@ -2082,7 +2082,7 @@
     name: "RECYF-11-A-6"
     order: 6
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-11-A"
@@ -2099,7 +2099,7 @@
     name: "RECYF-11-A-7"
     order: 7
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-11-A"
@@ -2125,7 +2125,7 @@
     name: "RECYF-11-B"
     order: 2
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-11"
@@ -2141,7 +2141,7 @@
     name: "RECYF-11-B-1"
     order: 1
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-11-B"
@@ -2159,7 +2159,7 @@
     name: "RECYF-11-B-2"
     order: 2
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-11-B"
@@ -2186,7 +2186,7 @@
     name: "RECYF-11-B-3"
     order: 3
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-11-B"
@@ -2203,7 +2203,7 @@
     name: "RECYF-11-B-4"
     order: 4
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-11-B"
@@ -2220,7 +2220,7 @@
     name: "RECYF-11-B-5"
     order: 5
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-11-B"
@@ -2240,7 +2240,7 @@
     name: "RECYF-11-B-6"
     order: 6
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-11-B"
@@ -2260,7 +2260,7 @@
     name: "RECYF-11-B-7"
     order: 7
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-11-B"
@@ -2279,7 +2279,7 @@
     name: "RECYF-12"
     order: 12
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF"
@@ -2295,7 +2295,7 @@
     name: "RECYF-12-1"
     order: 1
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-12"
@@ -2313,7 +2313,7 @@
     name: "RECYF-12-2"
     order: 2
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-12"
@@ -2333,7 +2333,7 @@
     name: "RECYF-12-3"
     order: 3
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-12"
@@ -2351,7 +2351,7 @@
     name: "RECYF-12-4"
     order: 4
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-12"
@@ -2372,7 +2372,7 @@
     name: "RECYF-12-5"
     order: 5
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-12"
@@ -2394,7 +2394,7 @@
     name: "RECYF-12-6"
     order: 6
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-12"
@@ -2415,7 +2415,7 @@
     name: "RECYF-12-7"
     order: 7
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-12"
@@ -2433,7 +2433,7 @@
     name: "RECYF-13"
     order: 13
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF"
@@ -2449,7 +2449,7 @@
     name: "RECYF-13-1"
     order: 1
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-13"
@@ -2466,7 +2466,7 @@
     name: "RECYF-13-2"
     order: 2
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-13"
@@ -2484,7 +2484,7 @@
     name: "RECYF-13-3"
     order: 3
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-13"
@@ -2501,7 +2501,7 @@
     name: "RECYF-13-4"
     order: 4
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-13"
@@ -2519,7 +2519,7 @@
     name: "RECYF-13-5"
     order: 5
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-13"
@@ -2537,7 +2537,7 @@
     name: "RECYF-13-6"
     order: 6
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-13"
@@ -2556,7 +2556,7 @@
     name: "RECYF-13-7"
     order: 7
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-13"
@@ -2576,7 +2576,7 @@
     name: "RECYF-14"
     order: 14
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF"
@@ -2592,7 +2592,7 @@
     name: "RECYF-14-1"
     order: 1
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-14"
@@ -2611,7 +2611,7 @@
     name: "RECYF-14-2"
     order: 2
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-14"
@@ -2629,7 +2629,7 @@
     name: "RECYF-14-3"
     order: 3
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-14"
@@ -2649,7 +2649,7 @@
     name: "RECYF-14-4"
     order: 4
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-14"
@@ -2667,7 +2667,7 @@
     name: "RECYF-14-5"
     order: 5
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-14"
@@ -2685,7 +2685,7 @@
     name: "RECYF-14-6"
     order: 6
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-14"
@@ -2703,7 +2703,7 @@
     name: "RECYF-14-7"
     order: 7
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-14"
@@ -2722,7 +2722,7 @@
     name: "RECYF-14-8"
     order: 8
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-14"
@@ -2744,7 +2744,7 @@
     name: "RECYF-14-9"
     order: 9
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-14"
@@ -2764,7 +2764,7 @@
     name: "RECYF-14-10"
     order: 10
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-14"
@@ -2782,7 +2782,7 @@
     name: "RECYF-15"
     order: 15
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF"
@@ -2798,7 +2798,7 @@
     name: "RECYF-15-1"
     order: 1
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-15"
@@ -2816,7 +2816,7 @@
     name: "RECYF-15-2"
     order: 2
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-15"
@@ -2839,7 +2839,7 @@
     name: "RECYF-15-3"
     order: 3
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-15"
@@ -2858,7 +2858,7 @@
     name: "RECYF-15-4"
     order: 4
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-15"
@@ -2881,7 +2881,7 @@
     name: "RECYF-16"
     order: 16
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF"
@@ -2897,7 +2897,7 @@
     name: "RECYF-16-1"
     order: 1
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-16"
@@ -2924,7 +2924,7 @@
     name: "RECYF-16-2"
     order: 2
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-16"
@@ -2948,7 +2948,7 @@
     name: "RECYF-16-3"
     order: 3
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-16"
@@ -2968,7 +2968,7 @@
     name: "RECYF-16-4"
     order: 4
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-16"
@@ -2986,7 +2986,7 @@
     name: "RECYF-17"
     order: 17
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF"
@@ -3002,7 +3002,7 @@
     name: "RECYF-17-1"
     order: 1
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-17"
@@ -3027,7 +3027,7 @@
     name: "RECYF-17-2"
     order: 2
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-17"
@@ -3047,7 +3047,7 @@
     name: "RECYF-17-3"
     order: 3
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-17"
@@ -3069,7 +3069,7 @@
     name: "RECYF-17-4"
     order: 4
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-17"
@@ -3089,7 +3089,7 @@
     name: "RECYF-17-5"
     order: 5
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-17"
@@ -3109,7 +3109,7 @@
     name: "RECYF-18"
     order: 18
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF"
@@ -3126,7 +3126,7 @@
     name: "RECYF-18-1"
     order: 1
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-18"
@@ -3147,7 +3147,7 @@
     name: "RECYF-18-2"
     order: 2
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-18"
@@ -3165,7 +3165,7 @@
     name: "RECYF-18-3"
     order: 3
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-18"
@@ -3184,7 +3184,7 @@
     name: "RECYF-18-4"
     order: 4
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-18"
@@ -3204,7 +3204,7 @@
     name: "RECYF-19"
     order: 19
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF"
@@ -3221,7 +3221,7 @@
     name: "RECYF-19-1"
     order: 1
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-19"
@@ -3238,7 +3238,7 @@
     name: "RECYF-19-2"
     order: 2
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-19"
@@ -3256,7 +3256,7 @@
     name: "RECYF-19-3"
     order: 3
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-19"
@@ -3273,7 +3273,7 @@
     name: "RECYF-19-4"
     order: 4
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-19"
@@ -3290,7 +3290,7 @@
     name: "RECYF-19-5"
     order: 5
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-19"
@@ -3307,7 +3307,7 @@
     name: "RECYF-19-6"
     order: 6
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-19"
@@ -3330,7 +3330,7 @@
     name: "RECYF-19-7"
     order: 7
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-19"
@@ -3349,7 +3349,7 @@
     name: "RECYF-19-8"
     order: 8
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-19"
@@ -3369,7 +3369,7 @@
     name: "RECYF-19-9"
     order: 9
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-19"
@@ -3390,7 +3390,7 @@
     name: "RECYF-19-10"
     order: 10
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-19"
@@ -3411,7 +3411,7 @@
     name: "RECYF-19-11"
     order: 11
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-19"
@@ -3431,7 +3431,7 @@
     name: "RECYF-19-12"
     order: 12
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-19"
@@ -3451,7 +3451,7 @@
     name: "RECYF-20"
     order: 20
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF"
@@ -3467,7 +3467,7 @@
     name: "RECYF-20-1"
     order: 1
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-20"
@@ -3488,7 +3488,7 @@
     name: "RECYF-20-2"
     order: 2
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-20"
@@ -3512,7 +3512,7 @@
     name: "RECYF-20-3"
     order: 3
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-20"
@@ -3531,7 +3531,7 @@
     name: "RECYF-20-4"
     order: 4
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-20"
@@ -3551,7 +3551,7 @@
     name: "RECYF-20-5"
     order: 5
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-20"
@@ -3570,7 +3570,7 @@
     name: "RECYF-20-6"
     order: 6
     framework:
-    - "RECYF - Référentiel Cyber France"
+    - "ReCyF - Référentiel Cyber France"
     - "2.5"
     parent:
     - "RECYF-20"

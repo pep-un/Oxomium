@@ -3,7 +3,7 @@
 # Source copyright: With the exception of material marked as copyrighted, information presented on NIST sites are considered public information and may be distributed or copied.
 - model: conformity.framework
   fields:
-    name: "Cybersecurity Framework (CSF)"
+    name: "Cybersecurity Framework"
     version: "1.1"
     publish_by: "NIST"
     type: RECO
@@ -15,7 +15,7 @@
     name: "CSF11"
     order: 1
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent: null
     title: NIST CSF v1.1
@@ -30,7 +30,7 @@
     name: "CSF11-ID"
     order: 1
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11"
@@ -46,7 +46,7 @@
     name: "CSF11-ID-AM"
     order: 1
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-ID"
@@ -62,7 +62,7 @@
     name: "CSF11-ID-AM-1"
     order: 1
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-ID-AM"
@@ -78,7 +78,7 @@
     name: "CSF11-ID-AM-2"
     order: 2
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-ID-AM"
@@ -94,7 +94,7 @@
     name: "CSF11-ID-AM-3"
     order: 3
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-ID-AM"
@@ -110,7 +110,7 @@
     name: "CSF11-ID-AM-4"
     order: 4
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-ID-AM"
@@ -126,7 +126,7 @@
     name: "CSF11-ID-AM-5"
     order: 5
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-ID-AM"
@@ -143,7 +143,7 @@
     name: "CSF11-ID-AM-6"
     order: 6
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-ID-AM"
@@ -160,7 +160,7 @@
     name: "CSF11-ID-BE"
     order: 2
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-ID"
@@ -176,7 +176,7 @@
     name: "CSF11-ID-BE-1"
     order: 1
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-ID-BE"
@@ -192,7 +192,7 @@
     name: "CSF11-ID-BE-2"
     order: 2
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-ID-BE"
@@ -209,7 +209,7 @@
     name: "CSF11-ID-BE-3"
     order: 3
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-ID-BE"
@@ -226,7 +226,7 @@
     name: "CSF11-ID-BE-4"
     order: 4
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-ID-BE"
@@ -243,7 +243,7 @@
     name: "CSF11-ID-BE-5"
     order: 5
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-ID-BE"
@@ -261,7 +261,7 @@
     name: "CSF11-ID-GV"
     order: 3
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-ID"
@@ -277,7 +277,7 @@
     name: "CSF11-ID-GV-1"
     order: 1
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-ID-GV"
@@ -293,7 +293,7 @@
     name: "CSF11-ID-GV-2"
     order: 2
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-ID-GV"
@@ -310,7 +310,7 @@
     name: "CSF11-ID-GV-3"
     order: 3
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-ID-GV"
@@ -327,7 +327,7 @@
     name: "CSF11-ID-GV-4"
     order: 4
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-ID-GV"
@@ -343,7 +343,7 @@
     name: "CSF11-ID-RA"
     order: 4
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-ID"
@@ -359,7 +359,7 @@
     name: "CSF11-ID-RA-1"
     order: 1
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-ID-RA"
@@ -375,7 +375,7 @@
     name: "CSF11-ID-RA-2"
     order: 2
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-ID-RA"
@@ -392,7 +392,7 @@
     name: "CSF11-ID-RA-3"
     order: 3
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-ID-RA"
@@ -408,7 +408,7 @@
     name: "CSF11-ID-RA-4"
     order: 4
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-ID-RA"
@@ -424,7 +424,7 @@
     name: "CSF11-ID-RA-5"
     order: 5
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-ID-RA"
@@ -441,7 +441,7 @@
     name: "CSF11-ID-RA-6"
     order: 6
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-ID-RA"
@@ -457,7 +457,7 @@
     name: "CSF11-ID-RM"
     order: 5
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-ID"
@@ -473,7 +473,7 @@
     name: "CSF11-ID-RM-1"
     order: 1
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-ID-RM"
@@ -490,7 +490,7 @@
     name: "CSF11-ID-RM-2"
     order: 2
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-ID-RM"
@@ -506,7 +506,7 @@
     name: "CSF11-ID-RM-3"
     order: 3
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-ID-RM"
@@ -523,7 +523,7 @@
     name: "CSF11-ID-SC"
     order: 6
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-ID"
@@ -539,7 +539,7 @@
     name: "CSF11-ID-SC-1"
     order: 1
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-ID-SC"
@@ -556,7 +556,7 @@
     name: "CSF11-ID-SC-2"
     order: 2
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-ID-SC"
@@ -574,7 +574,7 @@
     name: "CSF11-ID-SC-3"
     order: 3
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-ID-SC"
@@ -592,7 +592,7 @@
     name: "CSF11-ID-SC-4"
     order: 4
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-ID-SC"
@@ -610,7 +610,7 @@
     name: "CSF11-ID-SC-5"
     order: 5
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-ID-SC"
@@ -627,7 +627,7 @@
     name: "CSF11-PR"
     order: 2
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11"
@@ -643,7 +643,7 @@
     name: "CSF11-PR-AC"
     order: 1
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR"
@@ -659,7 +659,7 @@
     name: "CSF11-PR-AC-1"
     order: 1
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-AC"
@@ -676,7 +676,7 @@
     name: "CSF11-PR-AC-2"
     order: 2
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-AC"
@@ -692,7 +692,7 @@
     name: "CSF11-PR-AC-3"
     order: 3
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-AC"
@@ -708,7 +708,7 @@
     name: "CSF11-PR-AC-4"
     order: 4
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-AC"
@@ -725,7 +725,7 @@
     name: "CSF11-PR-AC-5"
     order: 5
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-AC"
@@ -742,7 +742,7 @@
     name: "CSF11-PR-AC-6"
     order: 6
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-AC"
@@ -758,7 +758,7 @@
     name: "CSF11-PR-AC-7"
     order: 7
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-AC"
@@ -776,7 +776,7 @@
     name: "CSF11-PR-AT"
     order: 2
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR"
@@ -792,7 +792,7 @@
     name: "CSF11-PR-AT-1"
     order: 1
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-AT"
@@ -808,7 +808,7 @@
     name: "CSF11-PR-AT-2"
     order: 2
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-AT"
@@ -824,7 +824,7 @@
     name: "CSF11-PR-AT-3"
     order: 3
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-AT"
@@ -841,7 +841,7 @@
     name: "CSF11-PR-AT-4"
     order: 4
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-AT"
@@ -857,7 +857,7 @@
     name: "CSF11-PR-AT-5"
     order: 5
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-AT"
@@ -873,7 +873,7 @@
     name: "CSF11-PR-DS"
     order: 3
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR"
@@ -889,7 +889,7 @@
     name: "CSF11-PR-DS-1"
     order: 1
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-DS"
@@ -905,7 +905,7 @@
     name: "CSF11-PR-DS-2"
     order: 2
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-DS"
@@ -921,7 +921,7 @@
     name: "CSF11-PR-DS-3"
     order: 3
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-DS"
@@ -937,7 +937,7 @@
     name: "CSF11-PR-DS-4"
     order: 4
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-DS"
@@ -953,7 +953,7 @@
     name: "CSF11-PR-DS-5"
     order: 5
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-DS"
@@ -969,7 +969,7 @@
     name: "CSF11-PR-DS-6"
     order: 6
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-DS"
@@ -986,7 +986,7 @@
     name: "CSF11-PR-DS-7"
     order: 7
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-DS"
@@ -1003,7 +1003,7 @@
     name: "CSF11-PR-DS-8"
     order: 8
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-DS"
@@ -1019,7 +1019,7 @@
     name: "CSF11-PR-IP"
     order: 4
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR"
@@ -1035,7 +1035,7 @@
     name: "CSF11-PR-IP-1"
     order: 1
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-IP"
@@ -1053,7 +1053,7 @@
     name: "CSF11-PR-IP-2"
     order: 2
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-IP"
@@ -1069,7 +1069,7 @@
     name: "CSF11-PR-IP-3"
     order: 3
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-IP"
@@ -1085,7 +1085,7 @@
     name: "CSF11-PR-IP-4"
     order: 4
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-IP"
@@ -1101,7 +1101,7 @@
     name: "CSF11-PR-IP-5"
     order: 5
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-IP"
@@ -1118,7 +1118,7 @@
     name: "CSF11-PR-IP-6"
     order: 6
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-IP"
@@ -1134,7 +1134,7 @@
     name: "CSF11-PR-IP-7"
     order: 7
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-IP"
@@ -1150,7 +1150,7 @@
     name: "CSF11-PR-IP-8"
     order: 8
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-IP"
@@ -1166,7 +1166,7 @@
     name: "CSF11-PR-IP-9"
     order: 9
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-IP"
@@ -1183,7 +1183,7 @@
     name: "CSF11-PR-IP-10"
     order: 10
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-IP"
@@ -1199,7 +1199,7 @@
     name: "CSF11-PR-IP-11"
     order: 11
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-IP"
@@ -1216,7 +1216,7 @@
     name: "CSF11-PR-IP-12"
     order: 12
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-IP"
@@ -1232,7 +1232,7 @@
     name: "CSF11-PR-MA"
     order: 5
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR"
@@ -1248,7 +1248,7 @@
     name: "CSF11-PR-MA-1"
     order: 1
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-MA"
@@ -1265,7 +1265,7 @@
     name: "CSF11-PR-MA-2"
     order: 2
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-MA"
@@ -1282,7 +1282,7 @@
     name: "CSF11-PR-PT"
     order: 6
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR"
@@ -1298,7 +1298,7 @@
     name: "CSF11-PR-PT-1"
     order: 1
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-PT"
@@ -1315,7 +1315,7 @@
     name: "CSF11-PR-PT-2"
     order: 2
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-PT"
@@ -1332,7 +1332,7 @@
     name: "CSF11-PR-PT-3"
     order: 3
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-PT"
@@ -1349,7 +1349,7 @@
     name: "CSF11-PR-PT-4"
     order: 4
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-PT"
@@ -1365,7 +1365,7 @@
     name: "CSF11-PR-PT-5"
     order: 5
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-PR-PT"
@@ -1382,7 +1382,7 @@
     name: "CSF11-DE"
     order: 3
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11"
@@ -1398,7 +1398,7 @@
     name: "CSF11-DE-AE"
     order: 1
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-DE"
@@ -1414,7 +1414,7 @@
     name: "CSF11-DE-AE-1"
     order: 1
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-DE-AE"
@@ -1431,7 +1431,7 @@
     name: "CSF11-DE-AE-2"
     order: 2
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-DE-AE"
@@ -1447,7 +1447,7 @@
     name: "CSF11-DE-AE-3"
     order: 3
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-DE-AE"
@@ -1464,7 +1464,7 @@
     name: "CSF11-DE-AE-4"
     order: 4
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-DE-AE"
@@ -1480,7 +1480,7 @@
     name: "CSF11-DE-AE-5"
     order: 5
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-DE-AE"
@@ -1496,7 +1496,7 @@
     name: "CSF11-DE-CM"
     order: 2
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-DE"
@@ -1512,7 +1512,7 @@
     name: "CSF11-DE-CM-1"
     order: 1
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-DE-CM"
@@ -1528,7 +1528,7 @@
     name: "CSF11-DE-CM-2"
     order: 2
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-DE-CM"
@@ -1545,7 +1545,7 @@
     name: "CSF11-DE-CM-3"
     order: 3
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-DE-CM"
@@ -1562,7 +1562,7 @@
     name: "CSF11-DE-CM-4"
     order: 4
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-DE-CM"
@@ -1578,7 +1578,7 @@
     name: "CSF11-DE-CM-5"
     order: 5
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-DE-CM"
@@ -1594,7 +1594,7 @@
     name: "CSF11-DE-CM-6"
     order: 6
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-DE-CM"
@@ -1611,7 +1611,7 @@
     name: "CSF11-DE-CM-7"
     order: 7
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-DE-CM"
@@ -1628,7 +1628,7 @@
     name: "CSF11-DE-CM-8"
     order: 8
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-DE-CM"
@@ -1644,7 +1644,7 @@
     name: "CSF11-DE-DP"
     order: 3
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-DE"
@@ -1660,7 +1660,7 @@
     name: "CSF11-DE-DP-1"
     order: 1
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-DE-DP"
@@ -1677,7 +1677,7 @@
     name: "CSF11-DE-DP-2"
     order: 2
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-DE-DP"
@@ -1693,7 +1693,7 @@
     name: "CSF11-DE-DP-3"
     order: 3
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-DE-DP"
@@ -1709,7 +1709,7 @@
     name: "CSF11-DE-DP-4"
     order: 4
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-DE-DP"
@@ -1725,7 +1725,7 @@
     name: "CSF11-DE-DP-5"
     order: 5
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-DE-DP"
@@ -1741,7 +1741,7 @@
     name: "CSF11-RS"
     order: 4
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11"
@@ -1757,7 +1757,7 @@
     name: "CSF11-RS-RP"
     order: 1
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-RS"
@@ -1773,7 +1773,7 @@
     name: "CSF11-RS-RP-1"
     order: 1
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-RS-RP"
@@ -1789,7 +1789,7 @@
     name: "CSF11-RS-CO"
     order: 2
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-RS"
@@ -1805,7 +1805,7 @@
     name: "CSF11-RS-CO-1"
     order: 1
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-RS-CO"
@@ -1822,7 +1822,7 @@
     name: "CSF11-RS-CO-2"
     order: 2
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-RS-CO"
@@ -1838,7 +1838,7 @@
     name: "CSF11-RS-CO-3"
     order: 3
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-RS-CO"
@@ -1854,7 +1854,7 @@
     name: "CSF11-RS-CO-4"
     order: 4
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-RS-CO"
@@ -1870,7 +1870,7 @@
     name: "CSF11-RS-CO-5"
     order: 5
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-RS-CO"
@@ -1887,7 +1887,7 @@
     name: "CSF11-RS-AN"
     order: 3
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-RS"
@@ -1903,7 +1903,7 @@
     name: "CSF11-RS-AN-1"
     order: 1
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-RS-AN"
@@ -1919,7 +1919,7 @@
     name: "CSF11-RS-AN-2"
     order: 2
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-RS-AN"
@@ -1935,7 +1935,7 @@
     name: "CSF11-RS-AN-3"
     order: 3
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-RS-AN"
@@ -1951,7 +1951,7 @@
     name: "CSF11-RS-AN-4"
     order: 4
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-RS-AN"
@@ -1967,7 +1967,7 @@
     name: "CSF11-RS-AN-5"
     order: 5
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-RS-AN"
@@ -1985,7 +1985,7 @@
     name: "CSF11-RS-MI"
     order: 4
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-RS"
@@ -2001,7 +2001,7 @@
     name: "CSF11-RS-MI-1"
     order: 1
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-RS-MI"
@@ -2017,7 +2017,7 @@
     name: "CSF11-RS-MI-2"
     order: 2
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-RS-MI"
@@ -2033,7 +2033,7 @@
     name: "CSF11-RS-MI-3"
     order: 3
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-RS-MI"
@@ -2050,7 +2050,7 @@
     name: "CSF11-RS-IM"
     order: 5
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-RS"
@@ -2066,7 +2066,7 @@
     name: "CSF11-RS-IM-1"
     order: 1
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-RS-IM"
@@ -2082,7 +2082,7 @@
     name: "CSF11-RS-IM-2"
     order: 2
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-RS-IM"
@@ -2098,7 +2098,7 @@
     name: "CSF11-RC"
     order: 5
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11"
@@ -2114,7 +2114,7 @@
     name: "CSF11-RC-RP"
     order: 1
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-RC"
@@ -2130,7 +2130,7 @@
     name: "CSF11-RC-RP-1"
     order: 1
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-RC-RP"
@@ -2146,7 +2146,7 @@
     name: "CSF11-RC-IM"
     order: 2
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-RC"
@@ -2162,7 +2162,7 @@
     name: "CSF11-RC-IM-1"
     order: 1
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-RC-IM"
@@ -2178,7 +2178,7 @@
     name: "CSF11-RC-IM-2"
     order: 2
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-RC-IM"
@@ -2194,7 +2194,7 @@
     name: "CSF11-RC-CO"
     order: 3
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-RC"
@@ -2210,7 +2210,7 @@
     name: "CSF11-RC-CO-1"
     order: 1
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-RC-CO"
@@ -2226,7 +2226,7 @@
     name: "CSF11-RC-CO-2"
     order: 2
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-RC-CO"
@@ -2242,7 +2242,7 @@
     name: "CSF11-RC-CO-3"
     order: 3
     framework:
-    - "Cybersecurity Framework (CSF)"
+    - "Cybersecurity Framework"
     - "1.1"
     parent:
     - "CSF11-RC-CO"

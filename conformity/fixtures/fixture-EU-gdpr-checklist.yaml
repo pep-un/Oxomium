@@ -35,9 +35,9 @@
 # Source copyright: This Agreement shall be governed in all respects by the substantive laws of Switzerland. Any controversy, claim, or dispute arising out of or relating to the Agreement shall be subject to the jurisdiction of the competent courts of the Canton of Geneva, the jurisdiction of the Swiss Federal Court being expressly reserved.
 - model: conformity.framework
   fields:
-    name: "GDPR - Controller Checklist"
+    name: "GDPR - Checklist for data controllers"
     version: "0"
-    publish_by: "gdpr.eu"
+    publish_by: "GDPR.eu"
     type: RECO
     language: en
     source_url: "https://gdpr.eu/checklist/"
@@ -47,7 +47,7 @@
     name: "GDPRCHK"
     order: 1
     framework:
-    - "GDPR - Controller Checklist"
+    - "GDPR - Checklist for data controllers"
     - "0"
     parent: null
     title: GDPR checklist for data controllers
@@ -62,7 +62,7 @@
     name: "GDPRCHK-LBT"
     order: 1
     framework:
-    - "GDPR - Controller Checklist"
+    - "GDPR - Checklist for data controllers"
     - "0"
     parent:
     - "GDPRCHK"
@@ -78,7 +78,7 @@
     name: "GDPRCHK-LBT-01"
     order: 1
     framework:
-    - "GDPR - Controller Checklist"
+    - "GDPR - Checklist for data controllers"
     - "0"
     parent:
     - "GDPRCHK-LBT"
@@ -106,7 +106,7 @@
     name: "GDPRCHK-LBT-02"
     order: 2
     framework:
-    - "GDPR - Controller Checklist"
+    - "GDPR - Checklist for data controllers"
     - "0"
     parent:
     - "GDPRCHK-LBT"
@@ -129,7 +129,7 @@
     name: "GDPRCHK-LBT-03"
     order: 3
     framework:
-    - "GDPR - Controller Checklist"
+    - "GDPR - Checklist for data controllers"
     - "0"
     parent:
     - "GDPRCHK-LBT"
@@ -152,7 +152,7 @@
     name: "GDPRCHK-SEC"
     order: 2
     framework:
-    - "GDPR - Controller Checklist"
+    - "GDPR - Checklist for data controllers"
     - "0"
     parent:
     - "GDPRCHK"
@@ -168,7 +168,7 @@
     name: "GDPRCHK-SEC-01"
     order: 1
     framework:
-    - "GDPR - Controller Checklist"
+    - "GDPR - Checklist for data controllers"
     - "0"
     parent:
     - "GDPRCHK-SEC"
@@ -193,7 +193,7 @@
     name: "GDPRCHK-SEC-02"
     order: 2
     framework:
-    - "GDPR - Controller Checklist"
+    - "GDPR - Checklist for data controllers"
     - "0"
     parent:
     - "GDPRCHK-SEC"
@@ -212,7 +212,7 @@
     name: "GDPRCHK-SEC-03"
     order: 3
     framework:
-    - "GDPR - Controller Checklist"
+    - "GDPR - Checklist for data controllers"
     - "0"
     parent:
     - "GDPRCHK-SEC"
@@ -234,7 +234,7 @@
     name: "GDPRCHK-SEC-04"
     order: 4
     framework:
-    - "GDPR - Controller Checklist"
+    - "GDPR - Checklist for data controllers"
     - "0"
     parent:
     - "GDPRCHK-SEC"
@@ -258,7 +258,7 @@
     name: "GDPRCHK-SEC-05"
     order: 5
     framework:
-    - "GDPR - Controller Checklist"
+    - "GDPR - Checklist for data controllers"
     - "0"
     parent:
     - "GDPRCHK-SEC"
@@ -283,7 +283,7 @@
     name: "GDPRCHK-GOV"
     order: 3
     framework:
-    - "GDPR - Controller Checklist"
+    - "GDPR - Checklist for data controllers"
     - "0"
     parent:
     - "GDPRCHK"
@@ -299,7 +299,7 @@
     name: "GDPRCHK-GOV-01"
     order: 1
     framework:
-    - "GDPR - Controller Checklist"
+    - "GDPR - Checklist for data controllers"
     - "0"
     parent:
     - "GDPRCHK-GOV"
@@ -319,7 +319,7 @@
     name: "GDPRCHK-GOV-02"
     order: 2
     framework:
-    - "GDPR - Controller Checklist"
+    - "GDPR - Checklist for data controllers"
     - "0"
     parent:
     - "GDPRCHK-GOV"
@@ -341,7 +341,7 @@
     name: "GDPRCHK-GOV-03"
     order: 3
     framework:
-    - "GDPR - Controller Checklist"
+    - "GDPR - Checklist for data controllers"
     - "0"
     parent:
     - "GDPRCHK-GOV"
@@ -365,7 +365,7 @@
     name: "GDPRCHK-GOV-04"
     order: 4
     framework:
-    - "GDPR - Controller Checklist"
+    - "GDPR - Checklist for data controllers"
     - "0"
     parent:
     - "GDPRCHK-GOV"
@@ -385,7 +385,7 @@
     name: "GDPRCHK-RIGHTS"
     order: 4
     framework:
-    - "GDPR - Controller Checklist"
+    - "GDPR - Checklist for data controllers"
     - "0"
     parent:
     - "GDPRCHK"
@@ -401,7 +401,7 @@
     name: "GDPRCHK-RIGHTS-01"
     order: 1
     framework:
-    - "GDPR - Controller Checklist"
+    - "GDPR - Checklist for data controllers"
     - "0"
     parent:
     - "GDPRCHK-RIGHTS"
@@ -424,7 +424,7 @@
     name: "GDPRCHK-RIGHTS-02"
     order: 2
     framework:
-    - "GDPR - Controller Checklist"
+    - "GDPR - Checklist for data controllers"
     - "0"
     parent:
     - "GDPRCHK-RIGHTS"
@@ -445,7 +445,7 @@
     name: "GDPRCHK-RIGHTS-03"
     order: 3
     framework:
-    - "GDPR - Controller Checklist"
+    - "GDPR - Checklist for data controllers"
     - "0"
     parent:
     - "GDPRCHK-RIGHTS"
@@ -465,7 +465,7 @@
     name: "GDPRCHK-RIGHTS-04"
     order: 4
     framework:
-    - "GDPR - Controller Checklist"
+    - "GDPR - Checklist for data controllers"
     - "0"
     parent:
     - "GDPRCHK-RIGHTS"
@@ -486,7 +486,7 @@
     name: "GDPRCHK-RIGHTS-05"
     order: 5
     framework:
-    - "GDPR - Controller Checklist"
+    - "GDPR - Checklist for data controllers"
     - "0"
     parent:
     - "GDPRCHK-RIGHTS"
@@ -507,7 +507,7 @@
     name: "GDPRCHK-RIGHTS-06"
     order: 6
     framework:
-    - "GDPR - Controller Checklist"
+    - "GDPR - Checklist for data controllers"
     - "0"
     parent:
     - "GDPRCHK-RIGHTS"
@@ -526,7 +526,7 @@
     name: "GDPRCHK-RIGHTS-07"
     order: 7
     framework:
-    - "GDPR - Controller Checklist"
+    - "GDPR - Checklist for data controllers"
     - "0"
     parent:
     - "GDPRCHK-RIGHTS"

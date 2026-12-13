@@ -3,7 +3,7 @@
 # Source copyright: European law
 - model: conformity.framework
   fields:
-    name: "NIS2 Directive"
+    name: "NIS2 - Directive"
     version: "2022"
     publish_by: "European Union"
     type: LAW
@@ -15,7 +15,7 @@
     name: "NIS2"
     order: 1
     framework:
-    - "NIS2 Directive"
+    - "NIS2 - Directive"
     - "2022"
     parent: null
     title: NIS 2 directive requirements
@@ -32,7 +32,7 @@
     name: "NIS2-ART21"
     order: 1
     framework:
-    - "NIS2 Directive"
+    - "NIS2 - Directive"
     - "2022"
     parent:
     - "NIS2"
@@ -48,7 +48,7 @@
     name: "NIS2-ART21-1"
     order: 1
     framework:
-    - "NIS2 Directive"
+    - "NIS2 - Directive"
     - "2022"
     parent:
     - "NIS2-ART21"
@@ -69,7 +69,7 @@
     name: "NIS2-ART21-1-sp2"
     order: 1
     framework:
-    - "NIS2 Directive"
+    - "NIS2 - Directive"
     - "2022"
     parent:
     - "NIS2-ART21-1"
@@ -88,7 +88,7 @@
     name: "NIS2-ART21-2"
     order: 2
     framework:
-    - "NIS2 Directive"
+    - "NIS2 - Directive"
     - "2022"
     parent:
     - "NIS2-ART21"
@@ -107,7 +107,7 @@
     name: "NIS2-ART21-2-a"
     order: 1
     framework:
-    - "NIS2 Directive"
+    - "NIS2 - Directive"
     - "2022"
     parent:
     - "NIS2-ART21-2"
@@ -123,7 +123,7 @@
     name: "NIS2-ART21-2-b"
     order: 2
     framework:
-    - "NIS2 Directive"
+    - "NIS2 - Directive"
     - "2022"
     parent:
     - "NIS2-ART21-2"
@@ -139,7 +139,7 @@
     name: "NIS2-ART21-2-c"
     order: 3
     framework:
-    - "NIS2 Directive"
+    - "NIS2 - Directive"
     - "2022"
     parent:
     - "NIS2-ART21-2"
@@ -156,7 +156,7 @@
     name: "NIS2-ART21-2-d"
     order: 4
     framework:
-    - "NIS2 Directive"
+    - "NIS2 - Directive"
     - "2022"
     parent:
     - "NIS2-ART21-2"
@@ -173,7 +173,7 @@
     name: "NIS2-ART21-2-e"
     order: 5
     framework:
-    - "NIS2 Directive"
+    - "NIS2 - Directive"
     - "2022"
     parent:
     - "NIS2-ART21-2"
@@ -190,7 +190,7 @@
     name: "NIS2-ART21-2-f"
     order: 6
     framework:
-    - "NIS2 Directive"
+    - "NIS2 - Directive"
     - "2022"
     parent:
     - "NIS2-ART21-2"
@@ -207,7 +207,7 @@
     name: "NIS2-ART21-2-g"
     order: 7
     framework:
-    - "NIS2 Directive"
+    - "NIS2 - Directive"
     - "2022"
     parent:
     - "NIS2-ART21-2"
@@ -223,7 +223,7 @@
     name: "NIS2-ART21-2-h"
     order: 8
     framework:
-    - "NIS2 Directive"
+    - "NIS2 - Directive"
     - "2022"
     parent:
     - "NIS2-ART21-2"
@@ -240,7 +240,7 @@
     name: "NIS2-ART21-2-i"
     order: 9
     framework:
-    - "NIS2 Directive"
+    - "NIS2 - Directive"
     - "2022"
     parent:
     - "NIS2-ART21-2"
@@ -256,7 +256,7 @@
     name: "NIS2-ART21-2-j"
     order: 10
     framework:
-    - "NIS2 Directive"
+    - "NIS2 - Directive"
     - "2022"
     parent:
     - "NIS2-ART21-2"
@@ -274,7 +274,7 @@
     name: "NIS2-ART21-3"
     order: 3
     framework:
-    - "NIS2 Directive"
+    - "NIS2 - Directive"
     - "2022"
     parent:
     - "NIS2-ART21"
@@ -298,7 +298,7 @@
     name: "NIS2-ART21-4"
     order: 4
     framework:
-    - "NIS2 Directive"
+    - "NIS2 - Directive"
     - "2022"
     parent:
     - "NIS2-ART21"
@@ -316,7 +316,7 @@
     name: "NIS2-ART21-5"
     order: 5
     framework:
-    - "NIS2 Directive"
+    - "NIS2 - Directive"
     - "2022"
     parent:
     - "NIS2-ART21"

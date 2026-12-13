@@ -3,7 +3,7 @@
 # Source copyright: NIST
 - model: conformity.framework
   fields:
-    name: "SP 800-171 - Protecting CUI"
+    name: "SP 800-171 - Protecting Controlled Unclassified Information"
     version: "3"
     publish_by: "NIST"
     type: NAT
@@ -15,7 +15,7 @@
     name: "800171R3"
     order: 1
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent: null
     title: NIST SP 800-171 Rev. 3
@@ -33,7 +33,7 @@
     name: "800171R3-03.01"
     order: 1
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3"
@@ -49,7 +49,7 @@
     name: "800171R3-03.01-01"
     order: 1
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.01"
@@ -83,7 +83,7 @@
     name: "800171R3-03.01-02"
     order: 2
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.01"
@@ -100,7 +100,7 @@
     name: "800171R3-03.01-03"
     order: 3
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.01"
@@ -117,7 +117,7 @@
     name: "800171R3-03.01-04"
     order: 4
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.01"
@@ -134,7 +134,7 @@
     name: "800171R3-03.01-05"
     order: 5
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.01"
@@ -156,7 +156,7 @@
     name: "800171R3-03.01-06"
     order: 6
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.01"
@@ -175,7 +175,7 @@
     name: "800171R3-03.01-07"
     order: 7
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.01"
@@ -192,7 +192,7 @@
     name: "800171R3-03.01-08"
     order: 8
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.01"
@@ -214,7 +214,7 @@
     name: "800171R3-03.01-09"
     order: 9
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.01"
@@ -231,7 +231,7 @@
     name: "800171R3-03.01-10"
     order: 10
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.01"
@@ -253,7 +253,7 @@
     name: "800171R3-03.01-11"
     order: 11
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.01"
@@ -270,7 +270,7 @@
     name: "800171R3-03.01-12"
     order: 12
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.01"
@@ -291,7 +291,7 @@
     name: "800171R3-03.01-16"
     order: 13
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.01"
@@ -312,7 +312,7 @@
     name: "800171R3-03.01-18"
     order: 14
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.01"
@@ -331,7 +331,7 @@
     name: "800171R3-03.01-20"
     order: 15
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.01"
@@ -358,7 +358,7 @@
     name: "800171R3-03.01-22"
     order: 16
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.01"
@@ -376,7 +376,7 @@
     name: "800171R3-03.02"
     order: 2
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3"
@@ -392,7 +392,7 @@
     name: "800171R3-03.02-01"
     order: 1
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.02"
@@ -414,7 +414,7 @@
     name: "800171R3-03.02-02"
     order: 2
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.02"
@@ -435,7 +435,7 @@
     name: "800171R3-03.03"
     order: 3
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3"
@@ -451,7 +451,7 @@
     name: "800171R3-03.03-01"
     order: 1
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.03"
@@ -470,7 +470,7 @@
     name: "800171R3-03.03-02"
     order: 2
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.03"
@@ -490,7 +490,7 @@
     name: "800171R3-03.03-03"
     order: 3
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.03"
@@ -508,7 +508,7 @@
     name: "800171R3-03.03-04"
     order: 4
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.03"
@@ -527,7 +527,7 @@
     name: "800171R3-03.03-05"
     order: 5
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.03"
@@ -547,7 +547,7 @@
     name: "800171R3-03.03-06"
     order: 6
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.03"
@@ -566,7 +566,7 @@
     name: "800171R3-03.03-07"
     order: 7
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.03"
@@ -586,7 +586,7 @@
     name: "800171R3-03.03-08"
     order: 8
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.03"
@@ -604,7 +604,7 @@
     name: "800171R3-03.04"
     order: 4
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3"
@@ -620,7 +620,7 @@
     name: "800171R3-03.04-01"
     order: 1
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.04"
@@ -639,7 +639,7 @@
     name: "800171R3-03.04-02"
     order: 2
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.04"
@@ -659,7 +659,7 @@
     name: "800171R3-03.04-03"
     order: 3
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.04"
@@ -680,7 +680,7 @@
     name: "800171R3-03.04-04"
     order: 4
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.04"
@@ -699,7 +699,7 @@
     name: "800171R3-03.04-05"
     order: 5
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.04"
@@ -716,7 +716,7 @@
     name: "800171R3-03.04-06"
     order: 6
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.04"
@@ -738,7 +738,7 @@
     name: "800171R3-03.04-08"
     order: 7
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.04"
@@ -757,7 +757,7 @@
     name: "800171R3-03.04-10"
     order: 8
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.04"
@@ -776,7 +776,7 @@
     name: "800171R3-03.04-11"
     order: 9
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.04"
@@ -794,7 +794,7 @@
     name: "800171R3-03.04-12"
     order: 10
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.04"
@@ -814,7 +814,7 @@
     name: "800171R3-03.05"
     order: 5
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3"
@@ -830,7 +830,7 @@
     name: "800171R3-03.05-01"
     order: 1
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.05"
@@ -849,7 +849,7 @@
     name: "800171R3-03.05-02"
     order: 2
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.05"
@@ -866,7 +866,7 @@
     name: "800171R3-03.05-03"
     order: 3
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.05"
@@ -883,7 +883,7 @@
     name: "800171R3-03.05-04"
     order: 4
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.05"
@@ -900,7 +900,7 @@
     name: "800171R3-03.05-05"
     order: 5
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.05"
@@ -922,7 +922,7 @@
     name: "800171R3-03.05-07"
     order: 6
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.05"
@@ -946,7 +946,7 @@
     name: "800171R3-03.05-11"
     order: 7
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.05"
@@ -963,7 +963,7 @@
     name: "800171R3-03.05-12"
     order: 8
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.05"
@@ -988,7 +988,7 @@
     name: "800171R3-03.06"
     order: 6
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3"
@@ -1004,7 +1004,7 @@
     name: "800171R3-03.06-01"
     order: 1
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.06"
@@ -1022,7 +1022,7 @@
     name: "800171R3-03.06-02"
     order: 2
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.06"
@@ -1043,7 +1043,7 @@
     name: "800171R3-03.06-03"
     order: 3
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.06"
@@ -1060,7 +1060,7 @@
     name: "800171R3-03.06-04"
     order: 4
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.06"
@@ -1082,7 +1082,7 @@
     name: "800171R3-03.06-05"
     order: 5
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.06"
@@ -1109,7 +1109,7 @@
     name: "800171R3-03.07"
     order: 7
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3"
@@ -1125,7 +1125,7 @@
     name: "800171R3-03.07-04"
     order: 1
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.07"
@@ -1146,7 +1146,7 @@
     name: "800171R3-03.07-05"
     order: 2
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.07"
@@ -1165,7 +1165,7 @@
     name: "800171R3-03.07-06"
     order: 3
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.07"
@@ -1187,7 +1187,7 @@
     name: "800171R3-03.08"
     order: 8
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3"
@@ -1203,7 +1203,7 @@
     name: "800171R3-03.08-01"
     order: 1
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.08"
@@ -1219,7 +1219,7 @@
     name: "800171R3-03.08-02"
     order: 2
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.08"
@@ -1236,7 +1236,7 @@
     name: "800171R3-03.08-03"
     order: 3
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.08"
@@ -1253,7 +1253,7 @@
     name: "800171R3-03.08-04"
     order: 4
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.08"
@@ -1270,7 +1270,7 @@
     name: "800171R3-03.08-05"
     order: 5
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.08"
@@ -1289,7 +1289,7 @@
     name: "800171R3-03.08-07"
     order: 6
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.08"
@@ -1307,7 +1307,7 @@
     name: "800171R3-03.08-09"
     order: 7
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.08"
@@ -1325,7 +1325,7 @@
     name: "800171R3-03.09"
     order: 9
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3"
@@ -1341,7 +1341,7 @@
     name: "800171R3-03.09-01"
     order: 1
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.09"
@@ -1359,7 +1359,7 @@
     name: "800171R3-03.09-02"
     order: 2
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.09"
@@ -1382,7 +1382,7 @@
     name: "800171R3-03.10"
     order: 10
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3"
@@ -1398,7 +1398,7 @@
     name: "800171R3-03.10-01"
     order: 1
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.10"
@@ -1418,7 +1418,7 @@
     name: "800171R3-03.10-02"
     order: 2
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.10"
@@ -1437,7 +1437,7 @@
     name: "800171R3-03.10-06"
     order: 3
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.10"
@@ -1455,7 +1455,7 @@
     name: "800171R3-03.10-07"
     order: 4
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.10"
@@ -1478,7 +1478,7 @@
     name: "800171R3-03.10-08"
     order: 5
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.10"
@@ -1495,7 +1495,7 @@
     name: "800171R3-03.11"
     order: 11
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3"
@@ -1511,7 +1511,7 @@
     name: "800171R3-03.11-01"
     order: 1
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.11"
@@ -1529,7 +1529,7 @@
     name: "800171R3-03.11-02"
     order: 2
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.11"
@@ -1550,7 +1550,7 @@
     name: "800171R3-03.11-04"
     order: 3
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.11"
@@ -1566,7 +1566,7 @@
     name: "800171R3-03.12"
     order: 12
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3"
@@ -1582,7 +1582,7 @@
     name: "800171R3-03.12-01"
     order: 1
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.12"
@@ -1600,7 +1600,7 @@
     name: "800171R3-03.12-02"
     order: 2
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.12"
@@ -1621,7 +1621,7 @@
     name: "800171R3-03.12-03"
     order: 3
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.12"
@@ -1638,7 +1638,7 @@
     name: "800171R3-03.12-05"
     order: 4
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.12"
@@ -1661,7 +1661,7 @@
     name: "800171R3-03.13"
     order: 13
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3"
@@ -1677,7 +1677,7 @@
     name: "800171R3-03.13-01"
     order: 1
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.13"
@@ -1698,7 +1698,7 @@
     name: "800171R3-03.13-04"
     order: 2
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.13"
@@ -1715,7 +1715,7 @@
     name: "800171R3-03.13-06"
     order: 3
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.13"
@@ -1732,7 +1732,7 @@
     name: "800171R3-03.13-08"
     order: 4
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.13"
@@ -1749,7 +1749,7 @@
     name: "800171R3-03.13-09"
     order: 5
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.13"
@@ -1767,7 +1767,7 @@
     name: "800171R3-03.13-10"
     order: 6
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.13"
@@ -1785,7 +1785,7 @@
     name: "800171R3-03.13-11"
     order: 7
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.13"
@@ -1802,7 +1802,7 @@
     name: "800171R3-03.13-12"
     order: 8
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.13"
@@ -1821,7 +1821,7 @@
     name: "800171R3-03.13-13"
     order: 9
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.13"
@@ -1838,7 +1838,7 @@
     name: "800171R3-03.13-15"
     order: 10
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.13"
@@ -1854,7 +1854,7 @@
     name: "800171R3-03.14"
     order: 14
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3"
@@ -1870,7 +1870,7 @@
     name: "800171R3-03.14-01"
     order: 1
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.14"
@@ -1888,7 +1888,7 @@
     name: "800171R3-03.14-02"
     order: 2
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.14"
@@ -1912,7 +1912,7 @@
     name: "800171R3-03.14-03"
     order: 3
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.14"
@@ -1930,7 +1930,7 @@
     name: "800171R3-03.14-06"
     order: 4
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.14"
@@ -1949,7 +1949,7 @@
     name: "800171R3-03.14-08"
     order: 5
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.14"
@@ -1967,7 +1967,7 @@
     name: "800171R3-03.15"
     order: 15
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3"
@@ -1983,7 +1983,7 @@
     name: "800171R3-03.15-01"
     order: 1
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.15"
@@ -2002,7 +2002,7 @@
     name: "800171R3-03.15-02"
     order: 2
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.15"
@@ -2029,7 +2029,7 @@
     name: "800171R3-03.15-03"
     order: 3
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.15"
@@ -2051,7 +2051,7 @@
     name: "800171R3-03.16"
     order: 16
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3"
@@ -2067,7 +2067,7 @@
     name: "800171R3-03.16-01"
     order: 1
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.16"
@@ -2085,7 +2085,7 @@
     name: "800171R3-03.16-02"
     order: 2
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.16"
@@ -2104,7 +2104,7 @@
     name: "800171R3-03.16-03"
     order: 3
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.16"
@@ -2126,7 +2126,7 @@
     name: "800171R3-03.17"
     order: 17
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3"
@@ -2142,7 +2142,7 @@
     name: "800171R3-03.17-01"
     order: 1
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.17"
@@ -2163,7 +2163,7 @@
     name: "800171R3-03.17-02"
     order: 2
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.17"
@@ -2181,7 +2181,7 @@
     name: "800171R3-03.17-03"
     order: 3
     framework:
-    - "SP 800-171 - Protecting CUI"
+    - "SP 800-171 - Protecting Controlled Unclassified Information"
     - "3"
     parent:
     - "800171R3-03.17"

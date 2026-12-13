@@ -3,7 +3,7 @@
 # Source copyright: With the exception of material marked as copyrighted, information presented on NIST sites are considered public information and may be distributed or copied.
 - model: conformity.framework
   fields:
-    name: "SP 800-218 - Secure Software Development Framework (SSDF)"
+    name: "Secure Software Development Framework (SSDF)"
     version: "1.1"
     publish_by: "NIST"
     type: RECO
@@ -15,7 +15,7 @@
     name: "SSDF"
     order: 1
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent: null
     title: Secure Software Development Framework (SSDF)
@@ -33,7 +33,7 @@
     name: "SSDF-PO"
     order: 1
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF"
@@ -52,7 +52,7 @@
     name: "SSDF-PO-1"
     order: 1
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PO"
@@ -73,7 +73,7 @@
     name: "SSDF-PO-1-1"
     order: 1
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PO-1"
@@ -91,7 +91,7 @@
     name: "SSDF-PO-1-2"
     order: 2
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PO-1"
@@ -108,7 +108,7 @@
     name: "SSDF-PO-1-3"
     order: 3
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PO-1"
@@ -126,7 +126,7 @@
     name: "SSDF-PO-2"
     order: 2
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PO"
@@ -144,7 +144,7 @@
     name: "SSDF-PO-2-1"
     order: 1
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PO-2"
@@ -162,7 +162,7 @@
     name: "SSDF-PO-2-2"
     order: 2
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PO-2"
@@ -180,7 +180,7 @@
     name: "SSDF-PO-2-3"
     order: 3
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PO-2"
@@ -198,7 +198,7 @@
     name: "SSDF-PO-3"
     order: 3
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PO"
@@ -219,7 +219,7 @@
     name: "SSDF-PO-3-1"
     order: 1
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PO-3"
@@ -237,7 +237,7 @@
     name: "SSDF-PO-3-2"
     order: 2
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PO-3"
@@ -254,7 +254,7 @@
     name: "SSDF-PO-3-3"
     order: 3
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PO-3"
@@ -271,7 +271,7 @@
     name: "SSDF-PO-4"
     order: 4
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PO"
@@ -289,7 +289,7 @@
     name: "SSDF-PO-4-1"
     order: 1
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PO-4"
@@ -306,7 +306,7 @@
     name: "SSDF-PO-4-2"
     order: 2
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PO-4"
@@ -323,7 +323,7 @@
     name: "SSDF-PO-5"
     order: 5
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PO"
@@ -343,7 +343,7 @@
     name: "SSDF-PO-5-1"
     order: 1
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PO-5"
@@ -359,7 +359,7 @@
     name: "SSDF-PO-5-2"
     order: 2
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PO-5"
@@ -377,7 +377,7 @@
     name: "SSDF-PS"
     order: 2
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF"
@@ -394,7 +394,7 @@
     name: "SSDF-PS-1"
     order: 1
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PS"
@@ -414,7 +414,7 @@
     name: "SSDF-PS-1-1"
     order: 1
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PS-1"
@@ -432,7 +432,7 @@
     name: "SSDF-PS-2"
     order: 2
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PS"
@@ -449,7 +449,7 @@
     name: "SSDF-PS-2-1"
     order: 1
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PS-2"
@@ -466,7 +466,7 @@
     name: "SSDF-PS-3"
     order: 3
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PS"
@@ -483,7 +483,7 @@
     name: "SSDF-PS-3-1"
     order: 1
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PS-3"
@@ -501,7 +501,7 @@
     name: "SSDF-PS-3-2"
     order: 2
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PS-3"
@@ -518,7 +518,7 @@
     name: "SSDF-PW"
     order: 3
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF"
@@ -535,7 +535,7 @@
     name: "SSDF-PW-1"
     order: 1
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PW"
@@ -557,7 +557,7 @@
     name: "SSDF-PW-1-1"
     order: 1
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PW-1"
@@ -574,7 +574,7 @@
     name: "SSDF-PW-1-2"
     order: 2
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PW-1"
@@ -591,7 +591,7 @@
     name: "SSDF-PW-1-3"
     order: 3
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PW-1"
@@ -611,7 +611,7 @@
     name: "SSDF-PW-2"
     order: 2
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PW"
@@ -629,7 +629,7 @@
     name: "SSDF-PW-2-1"
     order: 1
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PW-2"
@@ -648,7 +648,7 @@
     name: "SSDF-PW-4"
     order: 3
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PW"
@@ -669,7 +669,7 @@
     name: "SSDF-PW-4-1"
     order: 1
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PW-4"
@@ -687,7 +687,7 @@
     name: "SSDF-PW-4-2"
     order: 2
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PW-4"
@@ -705,7 +705,7 @@
     name: "SSDF-PW-4-4"
     order: 3
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PW-4"
@@ -723,7 +723,7 @@
     name: "SSDF-PW-5"
     order: 4
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PW"
@@ -741,7 +741,7 @@
     name: "SSDF-PW-5-1"
     order: 1
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PW-5"
@@ -758,7 +758,7 @@
     name: "SSDF-PW-6"
     order: 5
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PW"
@@ -776,7 +776,7 @@
     name: "SSDF-PW-6-1"
     order: 1
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PW-6"
@@ -793,7 +793,7 @@
     name: "SSDF-PW-6-2"
     order: 2
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PW-6"
@@ -811,7 +811,7 @@
     name: "SSDF-PW-7"
     order: 6
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PW"
@@ -832,7 +832,7 @@
     name: "SSDF-PW-7-1"
     order: 1
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PW-7"
@@ -851,7 +851,7 @@
     name: "SSDF-PW-7-2"
     order: 2
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PW-7"
@@ -869,7 +869,7 @@
     name: "SSDF-PW-8"
     order: 7
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PW"
@@ -891,7 +891,7 @@
     name: "SSDF-PW-8-1"
     order: 1
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PW-8"
@@ -909,7 +909,7 @@
     name: "SSDF-PW-8-2"
     order: 2
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PW-8"
@@ -927,7 +927,7 @@
     name: "SSDF-PW-9"
     order: 8
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PW"
@@ -945,7 +945,7 @@
     name: "SSDF-PW-9-1"
     order: 1
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PW-9"
@@ -964,7 +964,7 @@
     name: "SSDF-PW-9-2"
     order: 2
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-PW-9"
@@ -981,7 +981,7 @@
     name: "SSDF-RV"
     order: 4
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF"
@@ -999,7 +999,7 @@
     name: "SSDF-RV-1"
     order: 1
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-RV"
@@ -1017,7 +1017,7 @@
     name: "SSDF-RV-1-1"
     order: 1
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-RV-1"
@@ -1035,7 +1035,7 @@
     name: "SSDF-RV-1-2"
     order: 2
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-RV-1"
@@ -1052,7 +1052,7 @@
     name: "SSDF-RV-1-3"
     order: 3
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-RV-1"
@@ -1070,7 +1070,7 @@
     name: "SSDF-RV-2"
     order: 2
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-RV"
@@ -1087,7 +1087,7 @@
     name: "SSDF-RV-2-1"
     order: 1
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-RV-2"
@@ -1104,7 +1104,7 @@
     name: "SSDF-RV-2-2"
     order: 2
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-RV-2"
@@ -1120,7 +1120,7 @@
     name: "SSDF-RV-3"
     order: 3
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-RV"
@@ -1136,7 +1136,7 @@
     name: "SSDF-RV-3-1"
     order: 1
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-RV-3"
@@ -1152,7 +1152,7 @@
     name: "SSDF-RV-3-2"
     order: 2
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-RV-3"
@@ -1169,7 +1169,7 @@
     name: "SSDF-RV-3-3"
     order: 3
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-RV-3"
@@ -1187,7 +1187,7 @@
     name: "SSDF-RV-3-4"
     order: 4
     framework:
-    - "SP 800-218 - Secure Software Development Framework (SSDF)"
+    - "Secure Software Development Framework (SSDF)"
     - "1.1"
     parent:
     - "SSDF-RV-3"

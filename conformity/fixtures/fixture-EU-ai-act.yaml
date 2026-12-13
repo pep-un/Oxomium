@@ -3,7 +3,7 @@
 # Source copyright: European Union law
 - model: conformity.framework
   fields:
-    name: "AI Act"
+    name: "Artificial Intelligence Act"
     version: "2024"
     publish_by: "European Union"
     type: LAW
@@ -15,7 +15,7 @@
     name: "AIACT"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent: null
     title: EU Artificial Intelligence Act
@@ -34,7 +34,7 @@
     name: "AIACT-CHI"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT"
@@ -50,7 +50,7 @@
     name: "AIACT-CHI-ART4"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHI"
@@ -66,7 +66,7 @@
     name: "AIACT-CHII"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT"
@@ -82,7 +82,7 @@
     name: "AIACT-CHII-ART5"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHII"
@@ -98,7 +98,7 @@
     name: "AIACT-CHII-ART5-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHII-ART5"
@@ -114,7 +114,7 @@
     name: "AIACT-CHII-ART5-1-a"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHII-ART5-1"
@@ -137,7 +137,7 @@
     name: "AIACT-CHII-ART5-1-b"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHII-ART5-1"
@@ -158,7 +158,7 @@
     name: "AIACT-CHII-ART5-1-c"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHII-ART5-1"
@@ -178,7 +178,7 @@
     name: "AIACT-CHII-ART5-1-c-i"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHII-ART5-1-c"
@@ -196,7 +196,7 @@
     name: "AIACT-CHII-ART5-1-c-ii"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHII-ART5-1-c"
@@ -214,7 +214,7 @@
     name: "AIACT-CHII-ART5-1-d"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHII-ART5-1"
@@ -237,7 +237,7 @@
     name: "AIACT-CHII-ART5-1-e"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHII-ART5-1"
@@ -255,7 +255,7 @@
     name: "AIACT-CHII-ART5-1-f"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHII-ART5-1"
@@ -275,7 +275,7 @@
     name: "AIACT-CHII-ART5-1-g"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHII-ART5-1"
@@ -297,7 +297,7 @@
     name: "AIACT-CHII-ART5-1-h"
     order: 8
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHII-ART5-1"
@@ -315,7 +315,7 @@
     name: "AIACT-CHII-ART5-1-h-i"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHII-ART5-1-h"
@@ -333,7 +333,7 @@
     name: "AIACT-CHII-ART5-1-h-ii"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHII-ART5-1-h"
@@ -353,7 +353,7 @@
     name: "AIACT-CHII-ART5-1-h-iii"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHII-ART5-1-h"
@@ -373,7 +373,7 @@
     name: "AIACT-CHII-ART5-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHII-ART5"
@@ -394,7 +394,7 @@
     name: "AIACT-CHII-ART5-2-a"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHII-ART5-2"
@@ -412,7 +412,7 @@
     name: "AIACT-CHII-ART5-2-b"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHII-ART5-2"
@@ -430,7 +430,7 @@
     name: "AIACT-CHII-ART5-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHII-ART5"
@@ -457,7 +457,7 @@
     name: "AIACT-CHII-ART5-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHII-ART5"
@@ -479,7 +479,7 @@
     name: "AIACT-CHII-ART5-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHII-ART5"
@@ -508,7 +508,7 @@
     name: "AIACT-CHII-ART5-6"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHII-ART5"
@@ -533,7 +533,7 @@
     name: "AIACT-CHII-ART5-7"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHII-ART5"
@@ -553,7 +553,7 @@
     name: "AIACT-CHII-ART5-8"
     order: 8
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHII-ART5"
@@ -570,7 +570,7 @@
     name: "AIACT-CHIII"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT"
@@ -586,7 +586,7 @@
     name: "AIACT-CHIII-S1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII"
@@ -602,7 +602,7 @@
     name: "AIACT-CHIII-S1-ART6"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S1"
@@ -618,7 +618,7 @@
     name: "AIACT-CHIII-S1-ART6-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S1-ART6"
@@ -637,7 +637,7 @@
     name: "AIACT-CHIII-S1-ART6-1-a"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S1-ART6-1"
@@ -655,7 +655,7 @@
     name: "AIACT-CHIII-S1-ART6-1-b"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S1-ART6-1"
@@ -675,7 +675,7 @@
     name: "AIACT-CHIII-S1-ART6-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S1-ART6"
@@ -692,7 +692,7 @@
     name: "AIACT-CHIII-S1-ART6-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S1-ART6"
@@ -712,7 +712,7 @@
     name: "AIACT-CHIII-S1-ART6-3-a"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S1-ART6-3"
@@ -728,7 +728,7 @@
     name: "AIACT-CHIII-S1-ART6-3-b"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S1-ART6-3"
@@ -745,7 +745,7 @@
     name: "AIACT-CHIII-S1-ART6-3-c"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S1-ART6-3"
@@ -763,7 +763,7 @@
     name: "AIACT-CHIII-S1-ART6-3-d"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S1-ART6-3"
@@ -780,7 +780,7 @@
     name: "AIACT-CHIII-S1-ART6-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S1-ART6"
@@ -802,7 +802,7 @@
     name: "AIACT-CHIII-S1-ART6-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S1-ART6"
@@ -822,7 +822,7 @@
     name: "AIACT-CHIII-S1-ART6-6"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S1-ART6"
@@ -861,7 +861,7 @@
     name: "AIACT-CHIII-S1-ART7"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S1"
@@ -877,7 +877,7 @@
     name: "AIACT-CHIII-S1-ART7-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S1-ART7"
@@ -903,7 +903,7 @@
     name: "AIACT-CHIII-S1-ART7-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S1-ART7"
@@ -968,7 +968,7 @@
     name: "AIACT-CHIII-S1-ART7-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S1-ART7"
@@ -993,7 +993,7 @@
     name: "AIACT-CHIII-S2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII"
@@ -1009,7 +1009,7 @@
     name: "AIACT-CHIII-S2-ART8"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2"
@@ -1025,7 +1025,7 @@
     name: "AIACT-CHIII-S2-ART8-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART8"
@@ -1045,7 +1045,7 @@
     name: "AIACT-CHIII-S2-ART8-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART8"
@@ -1072,7 +1072,7 @@
     name: "AIACT-CHIII-S2-ART9"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2"
@@ -1088,7 +1088,7 @@
     name: "AIACT-CHIII-S2-ART9-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART9"
@@ -1105,7 +1105,7 @@
     name: "AIACT-CHIII-S2-ART9-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART9"
@@ -1124,7 +1124,7 @@
     name: "AIACT-CHIII-S2-ART9-2-a"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART9-2"
@@ -1143,7 +1143,7 @@
     name: "AIACT-CHIII-S2-ART9-2-b"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART9-2"
@@ -1161,7 +1161,7 @@
     name: "AIACT-CHIII-S2-ART9-2-c"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART9-2"
@@ -1179,7 +1179,7 @@
     name: "AIACT-CHIII-S2-ART9-2-d"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART9-2"
@@ -1196,7 +1196,7 @@
     name: "AIACT-CHIII-S2-ART9-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART9"
@@ -1214,7 +1214,7 @@
     name: "AIACT-CHIII-S2-ART9-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART9"
@@ -1234,7 +1234,7 @@
     name: "AIACT-CHIII-S2-ART9-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART9"
@@ -1254,7 +1254,7 @@
     name: "AIACT-CHIII-S2-ART9-5-a"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART9-5"
@@ -1272,7 +1272,7 @@
     name: "AIACT-CHIII-S2-ART9-5-b"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART9-5"
@@ -1289,7 +1289,7 @@
     name: "AIACT-CHIII-S2-ART9-5-c"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART9-5"
@@ -1306,7 +1306,7 @@
     name: "AIACT-CHIII-S2-ART9-6"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART9"
@@ -1325,7 +1325,7 @@
     name: "AIACT-CHIII-S2-ART9-7"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART9"
@@ -1342,7 +1342,7 @@
     name: "AIACT-CHIII-S2-ART9-8"
     order: 8
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART9"
@@ -1362,7 +1362,7 @@
     name: "AIACT-CHIII-S2-ART9-9"
     order: 9
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART9"
@@ -1381,7 +1381,7 @@
     name: "AIACT-CHIII-S2-ART9-10"
     order: 10
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART9"
@@ -1400,7 +1400,7 @@
     name: "AIACT-CHIII-S2-ART10"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2"
@@ -1416,7 +1416,7 @@
     name: "AIACT-CHIII-S2-ART10-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART10"
@@ -1435,7 +1435,7 @@
     name: "AIACT-CHIII-S2-ART10-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART10"
@@ -1453,7 +1453,7 @@
     name: "AIACT-CHIII-S2-ART10-2-a"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART10-2"
@@ -1469,7 +1469,7 @@
     name: "AIACT-CHIII-S2-ART10-2-b"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART10-2"
@@ -1486,7 +1486,7 @@
     name: "AIACT-CHIII-S2-ART10-2-c"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART10-2"
@@ -1503,7 +1503,7 @@
     name: "AIACT-CHIII-S2-ART10-2-d"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART10-2"
@@ -1520,7 +1520,7 @@
     name: "AIACT-CHIII-S2-ART10-2-e"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART10-2"
@@ -1537,7 +1537,7 @@
     name: "AIACT-CHIII-S2-ART10-2-f"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART10-2"
@@ -1556,7 +1556,7 @@
     name: "AIACT-CHIII-S2-ART10-2-g"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART10-2"
@@ -1573,7 +1573,7 @@
     name: "AIACT-CHIII-S2-ART10-2-h"
     order: 8
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART10-2"
@@ -1591,7 +1591,7 @@
     name: "AIACT-CHIII-S2-ART10-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART10"
@@ -1613,7 +1613,7 @@
     name: "AIACT-CHIII-S2-ART10-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART10"
@@ -1632,7 +1632,7 @@
     name: "AIACT-CHIII-S2-ART10-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART10"
@@ -1655,7 +1655,7 @@
     name: "AIACT-CHIII-S2-ART10-5-a"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART10-5"
@@ -1672,7 +1672,7 @@
     name: "AIACT-CHIII-S2-ART10-5-b"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART10-5"
@@ -1690,7 +1690,7 @@
     name: "AIACT-CHIII-S2-ART10-5-c"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART10-5"
@@ -1710,7 +1710,7 @@
     name: "AIACT-CHIII-S2-ART10-5-d"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART10-5"
@@ -1727,7 +1727,7 @@
     name: "AIACT-CHIII-S2-ART10-5-e"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART10-5"
@@ -1745,7 +1745,7 @@
     name: "AIACT-CHIII-S2-ART10-5-f"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART10-5"
@@ -1765,7 +1765,7 @@
     name: "AIACT-CHIII-S2-ART10-6"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART10"
@@ -1783,7 +1783,7 @@
     name: "AIACT-CHIII-S2-ART11"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2"
@@ -1799,7 +1799,7 @@
     name: "AIACT-CHIII-S2-ART11-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART11"
@@ -1830,7 +1830,7 @@
     name: "AIACT-CHIII-S2-ART11-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART11"
@@ -1850,7 +1850,7 @@
     name: "AIACT-CHIII-S2-ART11-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART11"
@@ -1870,7 +1870,7 @@
     name: "AIACT-CHIII-S2-ART12"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2"
@@ -1886,7 +1886,7 @@
     name: "AIACT-CHIII-S2-ART12-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART12"
@@ -1903,7 +1903,7 @@
     name: "AIACT-CHIII-S2-ART12-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART12"
@@ -1921,7 +1921,7 @@
     name: "AIACT-CHIII-S2-ART12-2-a"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART12-2"
@@ -1938,7 +1938,7 @@
     name: "AIACT-CHIII-S2-ART12-2-b"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART12-2"
@@ -1955,7 +1955,7 @@
     name: "AIACT-CHIII-S2-ART12-2-c"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART12-2"
@@ -1972,7 +1972,7 @@
     name: "AIACT-CHIII-S2-ART12-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART12"
@@ -1989,7 +1989,7 @@
     name: "AIACT-CHIII-S2-ART12-3-a"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART12-3"
@@ -2006,7 +2006,7 @@
     name: "AIACT-CHIII-S2-ART12-3-b"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART12-3"
@@ -2023,7 +2023,7 @@
     name: "AIACT-CHIII-S2-ART12-3-c"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART12-3"
@@ -2039,7 +2039,7 @@
     name: "AIACT-CHIII-S2-ART12-3-d"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART12-3"
@@ -2056,7 +2056,7 @@
     name: "AIACT-CHIII-S2-ART13"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2"
@@ -2072,7 +2072,7 @@
     name: "AIACT-CHIII-S2-ART13-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART13"
@@ -2093,7 +2093,7 @@
     name: "AIACT-CHIII-S2-ART13-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART13"
@@ -2112,7 +2112,7 @@
     name: "AIACT-CHIII-S2-ART13-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART13"
@@ -2128,7 +2128,7 @@
     name: "AIACT-CHIII-S2-ART13-3-a"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART13-3"
@@ -2145,7 +2145,7 @@
     name: "AIACT-CHIII-S2-ART13-3-b"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART13-3"
@@ -2162,7 +2162,7 @@
     name: "AIACT-CHIII-S2-ART13-3-b-i"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART13-3-b"
@@ -2178,7 +2178,7 @@
     name: "AIACT-CHIII-S2-ART13-3-b-ii"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART13-3-b"
@@ -2197,7 +2197,7 @@
     name: "AIACT-CHIII-S2-ART13-3-b-iii"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART13-3-b"
@@ -2216,7 +2216,7 @@
     name: "AIACT-CHIII-S2-ART13-3-b-iv"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART13-3-b"
@@ -2234,7 +2234,7 @@
     name: "AIACT-CHIII-S2-ART13-3-b-v"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART13-3-b"
@@ -2251,7 +2251,7 @@
     name: "AIACT-CHIII-S2-ART13-3-b-vi"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART13-3-b"
@@ -2269,7 +2269,7 @@
     name: "AIACT-CHIII-S2-ART13-3-b-vii"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART13-3-b"
@@ -2286,7 +2286,7 @@
     name: "AIACT-CHIII-S2-ART13-3-c"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART13-3"
@@ -2304,7 +2304,7 @@
     name: "AIACT-CHIII-S2-ART13-3-d"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART13-3"
@@ -2322,7 +2322,7 @@
     name: "AIACT-CHIII-S2-ART13-3-e"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART13-3"
@@ -2341,7 +2341,7 @@
     name: "AIACT-CHIII-S2-ART13-3-f"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART13-3"
@@ -2359,7 +2359,7 @@
     name: "AIACT-CHIII-S2-ART14"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2"
@@ -2375,7 +2375,7 @@
     name: "AIACT-CHIII-S2-ART14-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART14"
@@ -2393,7 +2393,7 @@
     name: "AIACT-CHIII-S2-ART14-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART14"
@@ -2413,7 +2413,7 @@
     name: "AIACT-CHIII-S2-ART14-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART14"
@@ -2431,7 +2431,7 @@
     name: "AIACT-CHIII-S2-ART14-3-b"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART14-3"
@@ -2449,7 +2449,7 @@
     name: "AIACT-CHIII-S2-ART14-3-a"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART14-3"
@@ -2467,7 +2467,7 @@
     name: "AIACT-CHIII-S2-ART14-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART14"
@@ -2486,7 +2486,7 @@
     name: "AIACT-CHIII-S2-ART14-4-a"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART14-4"
@@ -2505,7 +2505,7 @@
     name: "AIACT-CHIII-S2-ART14-4-b"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART14-4"
@@ -2524,7 +2524,7 @@
     name: "AIACT-CHIII-S2-ART14-4-c"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART14-4"
@@ -2541,7 +2541,7 @@
     name: "AIACT-CHIII-S2-ART14-4-d"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART14-4"
@@ -2559,7 +2559,7 @@
     name: "AIACT-CHIII-S2-ART14-4-e"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART14-4"
@@ -2577,7 +2577,7 @@
     name: "AIACT-CHIII-S2-ART14-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART14"
@@ -2598,7 +2598,7 @@
     name: "AIACT-CHIII-S2-ART15"
     order: 8
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2"
@@ -2614,7 +2614,7 @@
     name: "AIACT-CHIII-S2-ART15-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART15"
@@ -2632,7 +2632,7 @@
     name: "AIACT-CHIII-S2-ART15-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART15"
@@ -2652,7 +2652,7 @@
     name: "AIACT-CHIII-S2-ART15-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART15"
@@ -2669,7 +2669,7 @@
     name: "AIACT-CHIII-S2-ART15-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART15"
@@ -2689,7 +2689,7 @@
     name: "AIACT-CHIII-S2-ART15-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S2-ART15"
@@ -2707,7 +2707,7 @@
     name: "AIACT-CHIII-S3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII"
@@ -2724,7 +2724,7 @@
     name: "AIACT-CHIII-S3-ART16"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3"
@@ -2740,7 +2740,7 @@
     name: "AIACT-CHIII-S3-ART16-a"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART16"
@@ -2757,7 +2757,7 @@
     name: "AIACT-CHIII-S3-ART16-b"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART16"
@@ -2776,7 +2776,7 @@
     name: "AIACT-CHIII-S3-ART16-c"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART16"
@@ -2793,7 +2793,7 @@
     name: "AIACT-CHIII-S3-ART16-d"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART16"
@@ -2809,7 +2809,7 @@
     name: "AIACT-CHIII-S3-ART16-e"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART16"
@@ -2826,7 +2826,7 @@
     name: "AIACT-CHIII-S3-ART16-f"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART16"
@@ -2844,7 +2844,7 @@
     name: "AIACT-CHIII-S3-ART16-g"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART16"
@@ -2861,7 +2861,7 @@
     name: "AIACT-CHIII-S3-ART16-h"
     order: 8
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART16"
@@ -2879,7 +2879,7 @@
     name: "AIACT-CHIII-S3-ART16-i"
     order: 9
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART16"
@@ -2895,7 +2895,7 @@
     name: "AIACT-CHIII-S3-ART16-j"
     order: 10
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART16"
@@ -2912,7 +2912,7 @@
     name: "AIACT-CHIII-S3-ART16-k"
     order: 11
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART16"
@@ -2930,7 +2930,7 @@
     name: "AIACT-CHIII-S3-ART16-l"
     order: 12
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART16"
@@ -2947,7 +2947,7 @@
     name: "AIACT-CHIII-S3-ART17"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3"
@@ -2963,7 +2963,7 @@
     name: "AIACT-CHIII-S3-ART17-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART17"
@@ -2982,7 +2982,7 @@
     name: "AIACT-CHIII-S3-ART17-1-a"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART17-1"
@@ -3000,7 +3000,7 @@
     name: "AIACT-CHIII-S3-ART17-1-b"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART17-1"
@@ -3017,7 +3017,7 @@
     name: "AIACT-CHIII-S3-ART17-1-c"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART17-1"
@@ -3034,7 +3034,7 @@
     name: "AIACT-CHIII-S3-ART17-1-d"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART17-1"
@@ -3052,7 +3052,7 @@
     name: "AIACT-CHIII-S3-ART17-1-e"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART17-1"
@@ -3071,7 +3071,7 @@
     name: "AIACT-CHIII-S3-ART17-1-f"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART17-1"
@@ -3091,7 +3091,7 @@
     name: "AIACT-CHIII-S3-ART17-1-g"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART17-1"
@@ -3107,7 +3107,7 @@
     name: "AIACT-CHIII-S3-ART17-1-h"
     order: 8
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART17-1"
@@ -3124,7 +3124,7 @@
     name: "AIACT-CHIII-S3-ART17-1-i"
     order: 9
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART17-1"
@@ -3141,7 +3141,7 @@
     name: "AIACT-CHIII-S3-ART17-1-j"
     order: 10
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART17-1"
@@ -3159,7 +3159,7 @@
     name: "AIACT-CHIII-S3-ART17-1-k"
     order: 11
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART17-1"
@@ -3176,7 +3176,7 @@
     name: "AIACT-CHIII-S3-ART17-1-l"
     order: 12
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART17-1"
@@ -3192,7 +3192,7 @@
     name: "AIACT-CHIII-S3-ART17-1-m"
     order: 13
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART17-1"
@@ -3209,7 +3209,7 @@
     name: "AIACT-CHIII-S3-ART17-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART17"
@@ -3228,7 +3228,7 @@
     name: "AIACT-CHIII-S3-ART17-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART17"
@@ -3247,7 +3247,7 @@
     name: "AIACT-CHIII-S3-ART17-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART17"
@@ -3270,7 +3270,7 @@
     name: "AIACT-CHIII-S3-ART18"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3"
@@ -3286,7 +3286,7 @@
     name: "AIACT-CHIII-S3-ART18-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART18"
@@ -3304,7 +3304,7 @@
     name: "AIACT-CHIII-S3-ART18-1-a"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART18-1"
@@ -3320,7 +3320,7 @@
     name: "AIACT-CHIII-S3-ART18-1-b"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART18-1"
@@ -3337,7 +3337,7 @@
     name: "AIACT-CHIII-S3-ART18-1-c"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART18-1"
@@ -3354,7 +3354,7 @@
     name: "AIACT-CHIII-S3-ART18-1-d"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART18-1"
@@ -3371,7 +3371,7 @@
     name: "AIACT-CHIII-S3-ART18-1-e"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART18-1"
@@ -3387,7 +3387,7 @@
     name: "AIACT-CHIII-S3-ART18-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART18"
@@ -3407,7 +3407,7 @@
     name: "AIACT-CHIII-S3-ART18-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART18"
@@ -3426,7 +3426,7 @@
     name: "AIACT-CHIII-S3-ART19"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3"
@@ -3442,7 +3442,7 @@
     name: "AIACT-CHIII-S3-ART20"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3"
@@ -3458,7 +3458,7 @@
     name: "AIACT-CHIII-S3-ART20-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART20"
@@ -3480,7 +3480,7 @@
     name: "AIACT-CHIII-S3-ART20-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART20"
@@ -3503,7 +3503,7 @@
     name: "AIACT-CHIII-S3-ART21"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3"
@@ -3519,7 +3519,7 @@
     name: "AIACT-CHIII-S3-ART21-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART21"
@@ -3540,7 +3540,7 @@
     name: "AIACT-CHIII-S3-ART21-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART21"
@@ -3559,7 +3559,7 @@
     name: "AIACT-CHIII-S3-ART21-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART21"
@@ -3577,7 +3577,7 @@
     name: "AIACT-CHIII-S3-ART22"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3"
@@ -3593,7 +3593,7 @@
     name: "AIACT-CHIII-S3-ART22-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART22"
@@ -3611,7 +3611,7 @@
     name: "AIACT-CHIII-S3-ART22-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART22"
@@ -3628,7 +3628,7 @@
     name: "AIACT-CHIII-S3-ART22-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART22"
@@ -3649,7 +3649,7 @@
     name: "AIACT-CHIII-S3-ART22-3-a"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART22-3"
@@ -3667,7 +3667,7 @@
     name: "AIACT-CHIII-S3-ART22-3-b"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART22-3"
@@ -3688,7 +3688,7 @@
     name: "AIACT-CHIII-S3-ART22-3-c"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART22-3"
@@ -3709,7 +3709,7 @@
     name: "AIACT-CHIII-S3-ART22-3-d"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART22-3"
@@ -3727,7 +3727,7 @@
     name: "AIACT-CHIII-S3-ART22-3-e"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART22-3"
@@ -3745,7 +3745,7 @@
     name: "AIACT-CHIII-S3-ART22-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART22"
@@ -3766,7 +3766,7 @@
     name: "AIACT-CHIII-S3-ART23"
     order: 8
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3"
@@ -3782,7 +3782,7 @@
     name: "AIACT-CHIII-S3-ART23-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART23"
@@ -3799,7 +3799,7 @@
     name: "AIACT-CHIII-S3-ART23-1-a"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART23-1"
@@ -3816,7 +3816,7 @@
     name: "AIACT-CHIII-S3-ART23-1-b"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART23-1"
@@ -3833,7 +3833,7 @@
     name: "AIACT-CHIII-S3-ART23-1-c"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART23-1"
@@ -3850,7 +3850,7 @@
     name: "AIACT-CHIII-S3-ART23-1-d"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART23-1"
@@ -3867,7 +3867,7 @@
     name: "AIACT-CHIII-S3-ART23-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART23"
@@ -3889,7 +3889,7 @@
     name: "AIACT-CHIII-S3-ART23-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART23"
@@ -3908,7 +3908,7 @@
     name: "AIACT-CHIII-S3-ART23-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART23"
@@ -3926,7 +3926,7 @@
     name: "AIACT-CHIII-S3-ART23-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART23"
@@ -3945,7 +3945,7 @@
     name: "AIACT-CHIII-S3-ART23-6"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART23"
@@ -3966,7 +3966,7 @@
     name: "AIACT-CHIII-S3-ART23-7"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART23"
@@ -3985,7 +3985,7 @@
     name: "AIACT-CHIII-S3-ART24"
     order: 9
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3"
@@ -4001,7 +4001,7 @@
     name: "AIACT-CHIII-S3-ART24-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART24"
@@ -4022,7 +4022,7 @@
     name: "AIACT-CHIII-S3-ART24-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART24"
@@ -4044,7 +4044,7 @@
     name: "AIACT-CHIII-S3-ART24-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART24"
@@ -4063,7 +4063,7 @@
     name: "AIACT-CHIII-S3-ART24-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART24"
@@ -4090,7 +4090,7 @@
     name: "AIACT-CHIII-S3-ART24-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART24"
@@ -4110,7 +4110,7 @@
     name: "AIACT-CHIII-S3-ART24-6"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART24"
@@ -4129,7 +4129,7 @@
     name: "AIACT-CHIII-S3-ART25"
     order: 10
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3"
@@ -4145,7 +4145,7 @@
     name: "AIACT-CHIII-S3-ART25-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART25"
@@ -4164,7 +4164,7 @@
     name: "AIACT-CHIII-S3-ART25-1-a"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART25-1"
@@ -4182,7 +4182,7 @@
     name: "AIACT-CHIII-S3-ART25-1-b"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART25-1"
@@ -4200,7 +4200,7 @@
     name: "AIACT-CHIII-S3-ART25-1-c"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART25-1"
@@ -4219,7 +4219,7 @@
     name: "AIACT-CHIII-S3-ART25-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART25"
@@ -4245,7 +4245,7 @@
     name: "AIACT-CHIII-S3-ART25-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART25"
@@ -4265,7 +4265,7 @@
     name: "AIACT-CHIII-S3-ART25-3-a"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART25-3"
@@ -4282,7 +4282,7 @@
     name: "AIACT-CHIII-S3-ART25-3-b"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART25-3"
@@ -4299,7 +4299,7 @@
     name: "AIACT-CHIII-S3-ART25-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART25"
@@ -4323,7 +4323,7 @@
     name: "AIACT-CHIII-S3-ART25-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART25"
@@ -4341,7 +4341,7 @@
     name: "AIACT-CHIII-S3-ART26"
     order: 11
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3"
@@ -4357,7 +4357,7 @@
     name: "AIACT-CHIII-S3-ART26-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART26"
@@ -4376,7 +4376,7 @@
     name: "AIACT-CHIII-S3-ART26-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART26"
@@ -4393,7 +4393,7 @@
     name: "AIACT-CHIII-S3-ART26-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART26"
@@ -4412,7 +4412,7 @@
     name: "AIACT-CHIII-S3-ART26-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART26"
@@ -4431,7 +4431,7 @@
     name: "AIACT-CHIII-S3-ART26-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART26"
@@ -4458,7 +4458,7 @@
     name: "AIACT-CHIII-S3-ART26-6"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART26"
@@ -4478,7 +4478,7 @@
     name: "AIACT-CHIII-S3-ART26-7"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART26"
@@ -4499,7 +4499,7 @@
     name: "AIACT-CHIII-S3-ART26-8"
     order: 8
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART26"
@@ -4520,7 +4520,7 @@
     name: "AIACT-CHIII-S3-ART26-9"
     order: 9
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART26"
@@ -4539,7 +4539,7 @@
     name: "AIACT-CHIII-S3-ART26-10"
     order: 10
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART26"
@@ -4564,7 +4564,7 @@
     name: "AIACT-CHIII-S3-ART26-11"
     order: 11
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART26"
@@ -4585,7 +4585,7 @@
     name: "AIACT-CHIII-S3-ART26-12"
     order: 12
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART26"
@@ -4603,7 +4603,7 @@
     name: "AIACT-CHIII-S3-ART27"
     order: 12
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3"
@@ -4619,7 +4619,7 @@
     name: "AIACT-CHIII-S3-ART27-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART27"
@@ -4642,7 +4642,7 @@
     name: "AIACT-CHIII-S3-ART27-1-a"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART27-1"
@@ -4659,7 +4659,7 @@
     name: "AIACT-CHIII-S3-ART27-1-b"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART27-1"
@@ -4676,7 +4676,7 @@
     name: "AIACT-CHIII-S3-ART27-1-c"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART27-1"
@@ -4693,7 +4693,7 @@
     name: "AIACT-CHIII-S3-ART27-1-d"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART27-1"
@@ -4712,7 +4712,7 @@
     name: "AIACT-CHIII-S3-ART27-1-e"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART27-1"
@@ -4729,7 +4729,7 @@
     name: "AIACT-CHIII-S3-ART27-1-f"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART27-1"
@@ -4746,7 +4746,7 @@
     name: "AIACT-CHIII-S3-ART27-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART27"
@@ -4768,7 +4768,7 @@
     name: "AIACT-CHIII-S3-ART27-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART27"
@@ -4788,7 +4788,7 @@
     name: "AIACT-CHIII-S3-ART27-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART27"
@@ -4808,7 +4808,7 @@
     name: "AIACT-CHIII-S3-ART27-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S3-ART27"
@@ -4826,7 +4826,7 @@
     name: "AIACT-CHIII-S4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII"
@@ -4842,7 +4842,7 @@
     name: "AIACT-CHIII-S4-ART28"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4"
@@ -4858,7 +4858,7 @@
     name: "AIACT-CHIII-S4-ART28-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART28"
@@ -4878,7 +4878,7 @@
     name: "AIACT-CHIII-S4-ART28-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART28"
@@ -4896,7 +4896,7 @@
     name: "AIACT-CHIII-S4-ART28-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART28"
@@ -4914,7 +4914,7 @@
     name: "AIACT-CHIII-S4-ART28-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART28"
@@ -4932,7 +4932,7 @@
     name: "AIACT-CHIII-S4-ART28-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART28"
@@ -4950,7 +4950,7 @@
     name: "AIACT-CHIII-S4-ART28-6"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART28"
@@ -4967,7 +4967,7 @@
     name: "AIACT-CHIII-S4-ART28-7"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART28"
@@ -4987,7 +4987,7 @@
     name: "AIACT-CHIII-S4-ART29"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4"
@@ -5003,7 +5003,7 @@
     name: "AIACT-CHIII-S4-ART29-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART29"
@@ -5020,7 +5020,7 @@
     name: "AIACT-CHIII-S4-ART29-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART29"
@@ -5041,7 +5041,7 @@
     name: "AIACT-CHIII-S4-ART29-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART29"
@@ -5060,7 +5060,7 @@
     name: "AIACT-CHIII-S4-ART29-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART29"
@@ -5082,7 +5082,7 @@
     name: "AIACT-CHIII-S4-ART30"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4"
@@ -5098,7 +5098,7 @@
     name: "AIACT-CHIII-S4-ART30-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART30"
@@ -5115,7 +5115,7 @@
     name: "AIACT-CHIII-S4-ART30-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART30"
@@ -5133,7 +5133,7 @@
     name: "AIACT-CHIII-S4-ART30-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART30"
@@ -5157,7 +5157,7 @@
     name: "AIACT-CHIII-S4-ART30-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART30"
@@ -5178,7 +5178,7 @@
     name: "AIACT-CHIII-S4-ART30-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART30"
@@ -5198,7 +5198,7 @@
     name: "AIACT-CHIII-S4-ART31"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4"
@@ -5214,7 +5214,7 @@
     name: "AIACT-CHIII-S4-ART31-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART31"
@@ -5233,7 +5233,7 @@
     name: "AIACT-CHIII-S4-ART31-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART31"
@@ -5251,7 +5251,7 @@
     name: "AIACT-CHIII-S4-ART31-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART31"
@@ -5270,7 +5270,7 @@
     name: "AIACT-CHIII-S4-ART31-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART31"
@@ -5292,7 +5292,7 @@
     name: "AIACT-CHIII-S4-ART31-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART31"
@@ -5314,7 +5314,7 @@
     name: "AIACT-CHIII-S4-ART31-6"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART31"
@@ -5334,7 +5334,7 @@
     name: "AIACT-CHIII-S4-ART31-7"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART31"
@@ -5358,7 +5358,7 @@
     name: "AIACT-CHIII-S4-ART31-8"
     order: 8
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART31"
@@ -5376,7 +5376,7 @@
     name: "AIACT-CHIII-S4-ART31-9"
     order: 9
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART31"
@@ -5395,7 +5395,7 @@
     name: "AIACT-CHIII-S4-ART31-10"
     order: 10
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART31"
@@ -5414,7 +5414,7 @@
     name: "AIACT-CHIII-S4-ART31-11"
     order: 11
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART31"
@@ -5435,7 +5435,7 @@
     name: "AIACT-CHIII-S4-ART31-12"
     order: 12
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART31"
@@ -5454,7 +5454,7 @@
     name: "AIACT-CHIII-S4-ART32"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4"
@@ -5471,7 +5471,7 @@
     name: "AIACT-CHIII-S4-ART33"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4"
@@ -5487,7 +5487,7 @@
     name: "AIACT-CHIII-S4-ART33-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART33"
@@ -5506,7 +5506,7 @@
     name: "AIACT-CHIII-S4-ART33-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART33"
@@ -5523,7 +5523,7 @@
     name: "AIACT-CHIII-S4-ART33-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART33"
@@ -5541,7 +5541,7 @@
     name: "AIACT-CHIII-S4-ART33-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART33"
@@ -5560,7 +5560,7 @@
     name: "AIACT-CHIII-S4-ART34"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4"
@@ -5576,7 +5576,7 @@
     name: "AIACT-CHIII-S4-ART34-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART34"
@@ -5593,7 +5593,7 @@
     name: "AIACT-CHIII-S4-ART34-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART34"
@@ -5616,7 +5616,7 @@
     name: "AIACT-CHIII-S4-ART34-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART34"
@@ -5636,7 +5636,7 @@
     name: "AIACT-CHIII-S4-ART35"
     order: 8
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4"
@@ -5652,7 +5652,7 @@
     name: "AIACT-CHIII-S4-ART35-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART35"
@@ -5669,7 +5669,7 @@
     name: "AIACT-CHIII-S4-ART35-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART35"
@@ -5688,7 +5688,7 @@
     name: "AIACT-CHIII-S4-ART36"
     order: 9
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4"
@@ -5704,7 +5704,7 @@
     name: "AIACT-CHIII-S4-ART36-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART36"
@@ -5722,7 +5722,7 @@
     name: "AIACT-CHIII-S4-ART36-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART36"
@@ -5739,7 +5739,7 @@
     name: "AIACT-CHIII-S4-ART36-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART36"
@@ -5765,7 +5765,7 @@
     name: "AIACT-CHIII-S4-ART36-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART36"
@@ -5792,7 +5792,7 @@
     name: "AIACT-CHIII-S4-ART36-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART36"
@@ -5810,7 +5810,7 @@
     name: "AIACT-CHIII-S4-ART36-6"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART36"
@@ -5830,7 +5830,7 @@
     name: "AIACT-CHIII-S4-ART36-7"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART36"
@@ -5847,7 +5847,7 @@
     name: "AIACT-CHIII-S4-ART36-7-a"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART36-7"
@@ -5863,7 +5863,7 @@
     name: "AIACT-CHIII-S4-ART36-7-b"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART36-7"
@@ -5880,7 +5880,7 @@
     name: "AIACT-CHIII-S4-ART36-7-c"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART36-7"
@@ -5897,7 +5897,7 @@
     name: "AIACT-CHIII-S4-ART36-7-d"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART36-7"
@@ -5917,7 +5917,7 @@
     name: "AIACT-CHIII-S4-ART36-8"
     order: 8
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART36"
@@ -5935,7 +5935,7 @@
     name: "AIACT-CHIII-S4-ART36-8-a"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART36-8"
@@ -5955,7 +5955,7 @@
     name: "AIACT-CHIII-S4-ART36-8-b"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART36-8"
@@ -5982,7 +5982,7 @@
     name: "AIACT-CHIII-S4-ART36-9"
     order: 9
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART36"
@@ -6000,7 +6000,7 @@
     name: "AIACT-CHIII-S4-ART36-9-a"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART36-9"
@@ -6019,7 +6019,7 @@
     name: "AIACT-CHIII-S4-ART36-9-b"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART36-9"
@@ -6037,7 +6037,7 @@
     name: "AIACT-CHIII-S4-ART37"
     order: 10
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4"
@@ -6053,7 +6053,7 @@
     name: "AIACT-CHIII-S4-ART37-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART37"
@@ -6072,7 +6072,7 @@
     name: "AIACT-CHIII-S4-ART37-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART37"
@@ -6090,7 +6090,7 @@
     name: "AIACT-CHIII-S4-ART37-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART37"
@@ -6108,7 +6108,7 @@
     name: "AIACT-CHIII-S4-ART37-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART37"
@@ -6131,7 +6131,7 @@
     name: "AIACT-CHIII-S4-ART38"
     order: 11
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4"
@@ -6147,7 +6147,7 @@
     name: "AIACT-CHIII-S4-ART38-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART38"
@@ -6166,7 +6166,7 @@
     name: "AIACT-CHIII-S4-ART38-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART38"
@@ -6184,7 +6184,7 @@
     name: "AIACT-CHIII-S4-ART38-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4-ART38"
@@ -6201,7 +6201,7 @@
     name: "AIACT-CHIII-S4-ART39"
     order: 12
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S4"
@@ -6217,7 +6217,7 @@
     name: "AIACT-CHIII-S5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII"
@@ -6233,7 +6233,7 @@
     name: "AIACT-CHIII-S5-ART40"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5"
@@ -6249,7 +6249,7 @@
     name: "AIACT-CHIII-S5-ART40-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART40"
@@ -6271,7 +6271,7 @@
     name: "AIACT-CHIII-S5-ART40-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART40"
@@ -6308,7 +6308,7 @@
     name: "AIACT-CHIII-S5-ART40-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART40"
@@ -6332,7 +6332,7 @@
     name: "AIACT-CHIII-S5-ART41"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5"
@@ -6348,7 +6348,7 @@
     name: "AIACT-CHIII-S5-ART41-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART41"
@@ -6367,7 +6367,7 @@
     name: "AIACT-CHIII-S5-ART41-1-a"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART41-1"
@@ -6386,7 +6386,7 @@
     name: "AIACT-CHIII-S5-ART41-1-a-i"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART41-1-a"
@@ -6403,7 +6403,7 @@
     name: "AIACT-CHIII-S5-ART41-1-a-ii"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART41-1-a"
@@ -6422,7 +6422,7 @@
     name: "AIACT-CHIII-S5-ART41-1-a-iii"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART41-1-a"
@@ -6439,7 +6439,7 @@
     name: "AIACT-CHIII-S5-ART41-1-a-vi"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART41-1-a"
@@ -6455,7 +6455,7 @@
     name: "AIACT-CHIII-S5-ART41-1-b"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART41-1"
@@ -6474,7 +6474,7 @@
     name: "AIACT-CHIII-S5-ART41-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART41"
@@ -6492,7 +6492,7 @@
     name: "AIACT-CHIII-S5-ART41-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART41"
@@ -6511,7 +6511,7 @@
     name: "AIACT-CHIII-S5-ART41-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART41"
@@ -6534,7 +6534,7 @@
     name: "AIACT-CHIII-S5-ART41-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART41"
@@ -6553,7 +6553,7 @@
     name: "AIACT-CHIII-S5-ART41-6"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART41"
@@ -6573,7 +6573,7 @@
     name: "AIACT-CHIII-S5-ART42"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5"
@@ -6589,7 +6589,7 @@
     name: "AIACT-CHIII-S5-ART42-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART42"
@@ -6608,7 +6608,7 @@
     name: "AIACT-CHIII-S5-ART42-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART42"
@@ -6630,7 +6630,7 @@
     name: "AIACT-CHIII-S5-ART43"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5"
@@ -6646,7 +6646,7 @@
     name: "AIACT-CHIII-S5-ART43-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART43"
@@ -6667,7 +6667,7 @@
     name: "AIACT-CHIII-S5-ART43-1-a"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART43-1"
@@ -6683,7 +6683,7 @@
     name: "AIACT-CHIII-S5-ART43-1-b"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART43-1"
@@ -6703,7 +6703,7 @@
     name: "AIACT-CHIII-S5-ART43-1-SP2"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART43-1"
@@ -6719,7 +6719,7 @@
     name: "AIACT-CHIII-S5-ART43-1-SP2-a"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART43-1-SP2"
@@ -6736,7 +6736,7 @@
     name: "AIACT-CHIII-S5-ART43-1-SP2-b"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART43-1-SP2"
@@ -6753,7 +6753,7 @@
     name: "AIACT-CHIII-S5-ART43-1-SP2-c"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART43-1-SP2"
@@ -6772,7 +6772,7 @@
     name: "AIACT-CHIII-S5-ART43-1-SP2-d"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART43-1-SP2"
@@ -6790,7 +6790,7 @@
     name: "AIACT-CHIII-S5-ART43-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART43"
@@ -6809,7 +6809,7 @@
     name: "AIACT-CHIII-S5-ART43-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART43"
@@ -6830,7 +6830,7 @@
     name: "AIACT-CHIII-S5-ART43-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART43"
@@ -6850,7 +6850,7 @@
     name: "AIACT-CHIII-S5-ART43-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART43"
@@ -6867,7 +6867,7 @@
     name: "AIACT-CHIII-S5-ART43-6"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART43"
@@ -6891,7 +6891,7 @@
     name: "AIACT-CHIII-S5-ART44"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5"
@@ -6907,7 +6907,7 @@
     name: "AIACT-CHIII-S5-ART44-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART44"
@@ -6925,7 +6925,7 @@
     name: "AIACT-CHIII-S5-ART44-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART44"
@@ -6948,7 +6948,7 @@
     name: "AIACT-CHIII-S5-ART44-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART44"
@@ -6969,7 +6969,7 @@
     name: "AIACT-CHIII-S5-ART45"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5"
@@ -6985,7 +6985,7 @@
     name: "AIACT-CHIII-S5-ART45-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART45"
@@ -7018,7 +7018,7 @@
     name: "AIACT-CHIII-S5-ART45-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART45"
@@ -7034,7 +7034,7 @@
     name: "AIACT-CHIII-S5-ART45-2-a"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART45-2"
@@ -7051,7 +7051,7 @@
     name: "AIACT-CHIII-S5-ART45-2-b"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART45-2"
@@ -7070,7 +7070,7 @@
     name: "AIACT-CHIII-S5-ART45-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART45"
@@ -7089,7 +7089,7 @@
     name: "AIACT-CHIII-S5-ART45-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART45"
@@ -7106,7 +7106,7 @@
     name: "AIACT-CHIII-S5-ART46"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5"
@@ -7122,7 +7122,7 @@
     name: "AIACT-CHIII-S5-ART46-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART46"
@@ -7147,7 +7147,7 @@
     name: "AIACT-CHIII-S5-ART46-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART46"
@@ -7171,7 +7171,7 @@
     name: "AIACT-CHIII-S5-ART46-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART46"
@@ -7192,7 +7192,7 @@
     name: "AIACT-CHIII-S5-ART46-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART46"
@@ -7212,7 +7212,7 @@
     name: "AIACT-CHIII-S5-ART46-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART46"
@@ -7238,7 +7238,7 @@
     name: "AIACT-CHIII-S5-ART46-6"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART46"
@@ -7256,7 +7256,7 @@
     name: "AIACT-CHIII-S5-ART46-7"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART46"
@@ -7274,7 +7274,7 @@
     name: "AIACT-CHIII-S5-ART47"
     order: 8
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5"
@@ -7290,7 +7290,7 @@
     name: "AIACT-CHIII-S5-ART47-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART47"
@@ -7312,7 +7312,7 @@
     name: "AIACT-CHIII-S5-ART47-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART47"
@@ -7333,7 +7333,7 @@
     name: "AIACT-CHIII-S5-ART47-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART47"
@@ -7354,7 +7354,7 @@
     name: "AIACT-CHIII-S5-ART47-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART47"
@@ -7372,7 +7372,7 @@
     name: "AIACT-CHIII-S5-ART47-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART47"
@@ -7391,7 +7391,7 @@
     name: "AIACT-CHIII-S5-ART48"
     order: 9
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5"
@@ -7407,7 +7407,7 @@
     name: "AIACT-CHIII-S5-ART48-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART48"
@@ -7424,7 +7424,7 @@
     name: "AIACT-CHIII-S5-ART48-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART48"
@@ -7443,7 +7443,7 @@
     name: "AIACT-CHIII-S5-ART48-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART48"
@@ -7462,7 +7462,7 @@
     name: "AIACT-CHIII-S5-ART48-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART48"
@@ -7484,7 +7484,7 @@
     name: "AIACT-CHIII-S5-ART48-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART48"
@@ -7502,7 +7502,7 @@
     name: "AIACT-CHIII-S5-ART49"
     order: 10
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5"
@@ -7518,7 +7518,7 @@
     name: "AIACT-CHIII-S5-ART49-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART49"
@@ -7540,7 +7540,7 @@
     name: "AIACT-CHIII-S5-ART49-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART49"
@@ -7560,7 +7560,7 @@
     name: "AIACT-CHIII-S5-ART49-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART49"
@@ -7580,7 +7580,7 @@
     name: "AIACT-CHIII-S5-ART49-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART49"
@@ -7614,7 +7614,7 @@
     name: "AIACT-CHIII-S5-ART49-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIII-S5-ART49"
@@ -7631,7 +7631,7 @@
     name: "AIACT-CHIV"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT"
@@ -7648,7 +7648,7 @@
     name: "AIACT-CHIV-ART50"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIV"
@@ -7664,7 +7664,7 @@
     name: "AIACT-CHIV-ART50-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIV-ART50"
@@ -7688,7 +7688,7 @@
     name: "AIACT-CHIV-ART50-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIV-ART50"
@@ -7715,7 +7715,7 @@
     name: "AIACT-CHIV-ART50-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIV-ART50"
@@ -7738,7 +7738,7 @@
     name: "AIACT-CHIV-ART50-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIV-ART50"
@@ -7762,7 +7762,7 @@
     name: "AIACT-CHIV-ART50-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIV-ART50"
@@ -7781,7 +7781,7 @@
     name: "AIACT-CHIV-ART50-6"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIV-ART50"
@@ -7801,7 +7801,7 @@
     name: "AIACT-CHIV-ART50-7"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIV-ART50"
@@ -7825,7 +7825,7 @@
     name: "AIACT-CHV"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT"
@@ -7841,7 +7841,7 @@
     name: "AIACT-CHV-S1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV"
@@ -7857,7 +7857,7 @@
     name: "AIACT-CHV-S1-ART51"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S1"
@@ -7874,7 +7874,7 @@
     name: "AIACT-CHV-S1-ART51-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S1-ART51"
@@ -7891,7 +7891,7 @@
     name: "AIACT-CHV-S1-ART51-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S1-ART51"
@@ -7909,7 +7909,7 @@
     name: "AIACT-CHV-S1-ART51-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S1-ART51"
@@ -7929,7 +7929,7 @@
     name: "AIACT-CHV-S1-ART52"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S1"
@@ -7945,7 +7945,7 @@
     name: "AIACT-CHV-S1-ART52-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S1-ART52"
@@ -7968,7 +7968,7 @@
     name: "AIACT-CHV-S1-ART52-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S1-ART52"
@@ -7989,7 +7989,7 @@
     name: "AIACT-CHV-S1-ART52-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S1-ART52"
@@ -8010,7 +8010,7 @@
     name: "AIACT-CHV-S1-ART52-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S1-ART52"
@@ -8032,7 +8032,7 @@
     name: "AIACT-CHV-S1-ART52-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S1-ART52"
@@ -8057,7 +8057,7 @@
     name: "AIACT-CHV-S1-ART52-6"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S1-ART52"
@@ -8077,7 +8077,7 @@
     name: "AIACT-CHV-S2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV"
@@ -8093,7 +8093,7 @@
     name: "AIACT-CHV-S2-ART53"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S2"
@@ -8109,7 +8109,7 @@
     name: "AIACT-CHV-S2-ART53-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S2-ART53"
@@ -8125,7 +8125,7 @@
     name: "AIACT-CHV-S2-ART53-1-a"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S2-ART53-1"
@@ -8145,7 +8145,7 @@
     name: "AIACT-CHV-S2-ART53-1-b"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S2-ART53-1"
@@ -8166,7 +8166,7 @@
     name: "AIACT-CHV-S2-ART53-1-b-i"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S2-ART53-1-b"
@@ -8184,7 +8184,7 @@
     name: "AIACT-CHV-S2-ART53-1-b-ii"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S2-ART53-1-b"
@@ -8200,7 +8200,7 @@
     name: "AIACT-CHV-S2-ART53-1-c"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S2-ART53-1"
@@ -8219,7 +8219,7 @@
     name: "AIACT-CHV-S2-ART53-1-d"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S2-ART53-1"
@@ -8237,7 +8237,7 @@
     name: "AIACT-CHV-S2-ART53-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S2-ART53"
@@ -8258,7 +8258,7 @@
     name: "AIACT-CHV-S2-ART53-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S2-ART53"
@@ -8276,7 +8276,7 @@
     name: "AIACT-CHV-S2-ART53-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S2-ART53"
@@ -8299,7 +8299,7 @@
     name: "AIACT-CHV-S2-ART53-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S2-ART53"
@@ -8318,7 +8318,7 @@
     name: "AIACT-CHV-S2-ART53-6"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S2-ART53"
@@ -8335,7 +8335,7 @@
     name: "AIACT-CHV-S2-ART53-7"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S2-ART53"
@@ -8353,7 +8353,7 @@
     name: "AIACT-CHV-S2-ART54"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S2"
@@ -8369,7 +8369,7 @@
     name: "AIACT-CHV-S2-ART54-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S2-ART54"
@@ -8387,7 +8387,7 @@
     name: "AIACT-CHV-S2-ART54-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S2-ART54"
@@ -8404,7 +8404,7 @@
     name: "AIACT-CHV-S2-ART54-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S2-ART54"
@@ -8424,7 +8424,7 @@
     name: "AIACT-CHV-S2-ART54-3-a"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S2-ART54-3"
@@ -8442,7 +8442,7 @@
     name: "AIACT-CHV-S2-ART54-3-b"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S2-ART54-3"
@@ -8462,7 +8462,7 @@
     name: "AIACT-CHV-S2-ART54-3-c"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S2-ART54-3"
@@ -8480,7 +8480,7 @@
     name: "AIACT-CHV-S2-ART54-3-d"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S2-ART54-3"
@@ -8499,7 +8499,7 @@
     name: "AIACT-CHV-S2-ART54-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S2-ART54"
@@ -8518,7 +8518,7 @@
     name: "AIACT-CHV-S2-ART54-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S2-ART54"
@@ -8537,7 +8537,7 @@
     name: "AIACT-CHV-S2-ART54-6"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S2-ART54"
@@ -8558,7 +8558,7 @@
     name: "AIACT-CHV-S3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV"
@@ -8575,7 +8575,7 @@
     name: "AIACT-CHV-S3-ART55"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S3"
@@ -8592,7 +8592,7 @@
     name: "AIACT-CHV-S3-ART55-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S3-ART55"
@@ -8609,7 +8609,7 @@
     name: "AIACT-CHV-S3-ART55-1-a"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S3-ART55-1"
@@ -8628,7 +8628,7 @@
     name: "AIACT-CHV-S3-ART55-1-b"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S3-ART55-1"
@@ -8646,7 +8646,7 @@
     name: "AIACT-CHV-S3-ART55-1-c"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S3-ART55-1"
@@ -8664,7 +8664,7 @@
     name: "AIACT-CHV-S3-ART55-1-d"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S3-ART55-1"
@@ -8681,7 +8681,7 @@
     name: "AIACT-CHV-S3-ART55-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S3-ART55"
@@ -8704,7 +8704,7 @@
     name: "AIACT-CHV-S3-ART55-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S3-ART55"
@@ -8722,7 +8722,7 @@
     name: "AIACT-CHV-S3-ART56"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S3"
@@ -8738,7 +8738,7 @@
     name: "AIACT-CHV-S3-ART56-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S3-ART56"
@@ -8756,7 +8756,7 @@
     name: "AIACT-CHV-S3-ART56-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S3-ART56"
@@ -8774,7 +8774,7 @@
     name: "AIACT-CHV-S3-ART56-2-a"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S3-ART56-2"
@@ -8792,7 +8792,7 @@
     name: "AIACT-CHV-S3-ART56-2-b"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S3-ART56-2"
@@ -8809,7 +8809,7 @@
     name: "AIACT-CHV-S3-ART56-2-c"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S3-ART56-2"
@@ -8826,7 +8826,7 @@
     name: "AIACT-CHV-S3-ART56-2-d"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S3-ART56-2"
@@ -8847,7 +8847,7 @@
     name: "AIACT-CHV-S3-ART56-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S3-ART56"
@@ -8867,7 +8867,7 @@
     name: "AIACT-CHV-S3-ART56-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S3-ART56"
@@ -8888,7 +8888,7 @@
     name: "AIACT-CHV-S3-ART56-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S3-ART56"
@@ -8908,7 +8908,7 @@
     name: "AIACT-CHV-S3-ART56-6"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S3-ART56"
@@ -8931,7 +8931,7 @@
     name: "AIACT-CHV-S3-ART56-7"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S3-ART56"
@@ -8951,7 +8951,7 @@
     name: "AIACT-CHV-S3-ART56-8"
     order: 8
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S3-ART56"
@@ -8970,7 +8970,7 @@
     name: "AIACT-CHV-S3-ART56-9"
     order: 9
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHV-S3-ART56"
@@ -8988,7 +8988,7 @@
     name: "AIACT-CHVI"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT"
@@ -9004,7 +9004,7 @@
     name: "AIACT-CHVI-ART57"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI"
@@ -9020,7 +9020,7 @@
     name: "AIACT-CHVI-ART57-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART57"
@@ -9044,7 +9044,7 @@
     name: "AIACT-CHVI-ART57-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART57"
@@ -9062,7 +9062,7 @@
     name: "AIACT-CHVI-ART57-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART57"
@@ -9081,7 +9081,7 @@
     name: "AIACT-CHVI-ART57-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART57"
@@ -9104,7 +9104,7 @@
     name: "AIACT-CHVI-ART57-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART57"
@@ -9126,7 +9126,7 @@
     name: "AIACT-CHVI-ART57-6"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART57"
@@ -9147,7 +9147,7 @@
     name: "AIACT-CHVI-ART57-7"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART57"
@@ -9177,7 +9177,7 @@
     name: "AIACT-CHVI-ART57-8"
     order: 8
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART57"
@@ -9199,7 +9199,7 @@
     name: "AIACT-CHVI-ART57-9"
     order: 9
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART57"
@@ -9230,7 +9230,7 @@
     name: "AIACT-CHVI-ART57-10"
     order: 10
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART57"
@@ -9252,7 +9252,7 @@
     name: "AIACT-CHVI-ART57-11"
     order: 11
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART57"
@@ -9279,7 +9279,7 @@
     name: "AIACT-CHVI-ART57-12"
     order: 12
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART57"
@@ -9305,7 +9305,7 @@
     name: "AIACT-CHVI-ART57-13"
     order: 13
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART57"
@@ -9323,7 +9323,7 @@
     name: "AIACT-CHVI-ART57-14"
     order: 14
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART57"
@@ -9340,7 +9340,7 @@
     name: "AIACT-CHVI-ART57-15"
     order: 15
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART57"
@@ -9360,7 +9360,7 @@
     name: "AIACT-CHVI-ART57-16"
     order: 16
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART57"
@@ -9387,7 +9387,7 @@
     name: "AIACT-CHVI-ART57-17"
     order: 17
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART57"
@@ -9409,7 +9409,7 @@
     name: "AIACT-CHVI-ART58"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI"
@@ -9425,7 +9425,7 @@
     name: "AIACT-CHVI-ART58-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART58"
@@ -9457,7 +9457,7 @@
     name: "AIACT-CHVI-ART58-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART58"
@@ -9520,7 +9520,7 @@
     name: "AIACT-CHVI-ART58-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART58"
@@ -9541,7 +9541,7 @@
     name: "AIACT-CHVI-ART58-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART58"
@@ -9564,7 +9564,7 @@
     name: "AIACT-CHVI-ART59"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI"
@@ -9581,7 +9581,7 @@
     name: "AIACT-CHVI-ART59-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART59"
@@ -9600,7 +9600,7 @@
     name: "AIACT-CHVI-ART59-1-a"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART59-1"
@@ -9618,7 +9618,7 @@
     name: "AIACT-CHVI-ART59-1-a-i"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART59-1-a"
@@ -9635,7 +9635,7 @@
     name: "AIACT-CHVI-ART59-1-a-ii"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART59-1-a"
@@ -9653,7 +9653,7 @@
     name: "AIACT-CHVI-ART59-1-a-iii"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART59-1-a"
@@ -9669,7 +9669,7 @@
     name: "AIACT-CHVI-ART59-1-a-iv"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART59-1-a"
@@ -9686,7 +9686,7 @@
     name: "AIACT-CHVI-ART59-1-a-v"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART59-1-a"
@@ -9702,7 +9702,7 @@
     name: "AIACT-CHVI-ART59-1-b"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART59-1"
@@ -9721,7 +9721,7 @@
     name: "AIACT-CHVI-ART59-1-c"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART59-1"
@@ -9743,7 +9743,7 @@
     name: "AIACT-CHVI-ART59-1-d"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART59-1"
@@ -9762,7 +9762,7 @@
     name: "AIACT-CHVI-ART59-1-e"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART59-1"
@@ -9780,7 +9780,7 @@
     name: "AIACT-CHVI-ART59-1-f"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART59-1"
@@ -9799,7 +9799,7 @@
     name: "AIACT-CHVI-ART59-1-g"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART59-1"
@@ -9818,7 +9818,7 @@
     name: "AIACT-CHVI-ART59-1-h"
     order: 8
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART59-1"
@@ -9836,7 +9836,7 @@
     name: "AIACT-CHVI-ART59-1-i"
     order: 9
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART59-1"
@@ -9855,7 +9855,7 @@
     name: "AIACT-CHVI-ART59-1-j"
     order: 10
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART59-1"
@@ -9874,7 +9874,7 @@
     name: "AIACT-CHVI-ART59-1-59.2"
     order: 11
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART59-1"
@@ -9896,7 +9896,7 @@
     name: "AIACT-CHVI-ART59-1-59.3"
     order: 12
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART59-1"
@@ -9917,7 +9917,7 @@
     name: "AIACT-CHVI-ART60"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI"
@@ -9934,7 +9934,7 @@
     name: "AIACT-CHVI-ART60-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART60"
@@ -9954,7 +9954,7 @@
     name: "AIACT-CHVI-ART60-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART60"
@@ -9973,7 +9973,7 @@
     name: "AIACT-CHVI-ART60-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART60"
@@ -9991,7 +9991,7 @@
     name: "AIACT-CHVI-ART60-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART60"
@@ -10008,7 +10008,7 @@
     name: "AIACT-CHVI-ART60-4-a"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART60-4"
@@ -10026,7 +10026,7 @@
     name: "AIACT-CHVI-ART60-4-b"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART60-4"
@@ -10048,7 +10048,7 @@
     name: "AIACT-CHVI-ART60-4-c"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART60-4"
@@ -10070,7 +10070,7 @@
     name: "AIACT-CHVI-ART60-4-d"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART60-4"
@@ -10088,7 +10088,7 @@
     name: "AIACT-CHVI-ART60-4-e"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART60-4"
@@ -10106,7 +10106,7 @@
     name: "AIACT-CHVI-ART60-4-f"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART60-4"
@@ -10126,7 +10126,7 @@
     name: "AIACT-CHVI-ART60-4-g"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART60-4"
@@ -10143,7 +10143,7 @@
     name: "AIACT-CHVI-ART60-4-h"
     order: 8
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART60-4"
@@ -10167,7 +10167,7 @@
     name: "AIACT-CHVI-ART60-4-i"
     order: 9
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART60-4"
@@ -10188,7 +10188,7 @@
     name: "AIACT-CHVI-ART60-4-j"
     order: 10
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART60-4"
@@ -10207,7 +10207,7 @@
     name: "AIACT-CHVI-ART60-4-k"
     order: 11
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART60-4"
@@ -10224,7 +10224,7 @@
     name: "AIACT-CHVI-ART60-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART60"
@@ -10245,7 +10245,7 @@
     name: "AIACT-CHVI-ART60-6"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART60"
@@ -10266,7 +10266,7 @@
     name: "AIACT-CHVI-ART60-7"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART60"
@@ -10289,7 +10289,7 @@
     name: "AIACT-CHVI-ART60-8"
     order: 8
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART60"
@@ -10308,7 +10308,7 @@
     name: "AIACT-CHVI-ART60-9"
     order: 9
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART60"
@@ -10326,7 +10326,7 @@
     name: "AIACT-CHVI-ART61"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI"
@@ -10343,7 +10343,7 @@
     name: "AIACT-CHVI-ART61-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART61"
@@ -10362,7 +10362,7 @@
     name: "AIACT-CHVI-ART61-1-a"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART61-1"
@@ -10379,7 +10379,7 @@
     name: "AIACT-CHVI-ART61-1-b"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART61-1"
@@ -10397,7 +10397,7 @@
     name: "AIACT-CHVI-ART61-1-c"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART61-1"
@@ -10416,7 +10416,7 @@
     name: "AIACT-CHVI-ART61-1-d"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART61-1"
@@ -10433,7 +10433,7 @@
     name: "AIACT-CHVI-ART61-1-e"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART61-1"
@@ -10452,7 +10452,7 @@
     name: "AIACT-CHVI-ART61-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART61"
@@ -10469,7 +10469,7 @@
     name: "AIACT-CHVI-ART62"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI"
@@ -10486,7 +10486,7 @@
     name: "AIACT-CHVI-ART62-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART62"
@@ -10522,7 +10522,7 @@
     name: "AIACT-CHVI-ART62-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART62"
@@ -10541,7 +10541,7 @@
     name: "AIACT-CHVI-ART62-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART62"
@@ -10569,7 +10569,7 @@
     name: "AIACT-CHVI-ART63"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI"
@@ -10585,7 +10585,7 @@
     name: "AIACT-CHVI-ART63-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART63"
@@ -10609,7 +10609,7 @@
     name: "AIACT-CHVI-ART63-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVI-ART63"
@@ -10628,7 +10628,7 @@
     name: "AIACT-CHVII"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT"
@@ -10644,7 +10644,7 @@
     name: "AIACT-CHVII-S1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII"
@@ -10660,7 +10660,7 @@
     name: "AIACT-CHVII-S1-ART64"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S1"
@@ -10676,7 +10676,7 @@
     name: "AIACT-CHVII-S1-ART64-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S1-ART64"
@@ -10693,7 +10693,7 @@
     name: "AIACT-CHVII-S1-ART64-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S1-ART64"
@@ -10710,7 +10710,7 @@
     name: "AIACT-CHVII-S1-ART65"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S1"
@@ -10727,7 +10727,7 @@
     name: "AIACT-CHVII-S1-ART65-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S1-ART65"
@@ -10744,7 +10744,7 @@
     name: "AIACT-CHVII-S1-ART65-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S1-ART65"
@@ -10765,7 +10765,7 @@
     name: "AIACT-CHVII-S1-ART65-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S1-ART65"
@@ -10782,7 +10782,7 @@
     name: "AIACT-CHVII-S1-ART65-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S1-ART65"
@@ -10811,7 +10811,7 @@
     name: "AIACT-CHVII-S1-ART65-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S1-ART65"
@@ -10832,7 +10832,7 @@
     name: "AIACT-CHVII-S1-ART65-6"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S1-ART65"
@@ -10859,7 +10859,7 @@
     name: "AIACT-CHVII-S1-ART65-7"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S1-ART65"
@@ -10876,7 +10876,7 @@
     name: "AIACT-CHVII-S1-ART65-8"
     order: 8
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S1-ART65"
@@ -10895,7 +10895,7 @@
     name: "AIACT-CHVII-S1-ART66"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S1"
@@ -10911,7 +10911,7 @@
     name: "AIACT-CHVII-S1-ART67"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S1"
@@ -10927,7 +10927,7 @@
     name: "AIACT-CHVII-S1-ART67-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S1-ART67"
@@ -10945,7 +10945,7 @@
     name: "AIACT-CHVII-S1-ART67-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S1-ART67"
@@ -10965,7 +10965,7 @@
     name: "AIACT-CHVII-S1-ART67-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S1-ART67"
@@ -10983,7 +10983,7 @@
     name: "AIACT-CHVII-S1-ART67-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S1-ART67"
@@ -11000,7 +11000,7 @@
     name: "AIACT-CHVII-S1-ART67-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S1-ART67"
@@ -11019,7 +11019,7 @@
     name: "AIACT-CHVII-S1-ART67-6"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S1-ART67"
@@ -11038,7 +11038,7 @@
     name: "AIACT-CHVII-S1-ART67-7"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S1-ART67"
@@ -11055,7 +11055,7 @@
     name: "AIACT-CHVII-S1-ART67-8"
     order: 8
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S1-ART67"
@@ -11072,7 +11072,7 @@
     name: "AIACT-CHVII-S1-ART67-9"
     order: 9
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S1-ART67"
@@ -11090,7 +11090,7 @@
     name: "AIACT-CHVII-S1-ART67-10"
     order: 10
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S1-ART67"
@@ -11107,7 +11107,7 @@
     name: "AIACT-CHVII-S1-ART68"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S1"
@@ -11123,7 +11123,7 @@
     name: "AIACT-CHVII-S1-ART68-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S1-ART68"
@@ -11143,7 +11143,7 @@
     name: "AIACT-CHVII-S1-ART68-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S1-ART68"
@@ -11173,7 +11173,7 @@
     name: "AIACT-CHVII-S1-ART68-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S1-ART68"
@@ -11216,7 +11216,7 @@
     name: "AIACT-CHVII-S1-ART68-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S1-ART68"
@@ -11238,7 +11238,7 @@
     name: "AIACT-CHVII-S1-ART68-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S1-ART68"
@@ -11257,7 +11257,7 @@
     name: "AIACT-CHVII-S1-ART69"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S1"
@@ -11273,7 +11273,7 @@
     name: "AIACT-CHVII-S1-ART69-3"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S1-ART69"
@@ -11290,7 +11290,7 @@
     name: "AIACT-CHVII-S1-ART69-4"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S1-ART69"
@@ -11311,7 +11311,7 @@
     name: "AIACT-CHVII-S1-ART69-5"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S1-ART69"
@@ -11331,7 +11331,7 @@
     name: "AIACT-CHVII-S2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII"
@@ -11347,7 +11347,7 @@
     name: "AIACT-CHVII-S2-ART70"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S2"
@@ -11364,7 +11364,7 @@
     name: "AIACT-CHVII-S2-ART70-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S2-ART70"
@@ -11389,7 +11389,7 @@
     name: "AIACT-CHVII-S2-ART70-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S2-ART70"
@@ -11413,7 +11413,7 @@
     name: "AIACT-CHVII-S2-ART70-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S2-ART70"
@@ -11438,7 +11438,7 @@
     name: "AIACT-CHVII-S2-ART70-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S2-ART70"
@@ -11455,7 +11455,7 @@
     name: "AIACT-CHVII-S2-ART70-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S2-ART70"
@@ -11472,7 +11472,7 @@
     name: "AIACT-CHVII-S2-ART70-6"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S2-ART70"
@@ -11492,7 +11492,7 @@
     name: "AIACT-CHVII-S2-ART70-7"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S2-ART70"
@@ -11509,7 +11509,7 @@
     name: "AIACT-CHVII-S2-ART70-8"
     order: 8
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S2-ART70"
@@ -11531,7 +11531,7 @@
     name: "AIACT-CHVII-S2-ART70-9"
     order: 9
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVII-S2-ART70"
@@ -11549,7 +11549,7 @@
     name: "AIACT-CHVIII"
     order: 8
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT"
@@ -11565,7 +11565,7 @@
     name: "AIACT-CHVIII-ART71"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVIII"
@@ -11581,7 +11581,7 @@
     name: "AIACT-CHVIII-ART71-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVIII-ART71"
@@ -11603,7 +11603,7 @@
     name: "AIACT-CHVIII-ART71-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVIII-ART71"
@@ -11620,7 +11620,7 @@
     name: "AIACT-CHVIII-ART71-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVIII-ART71"
@@ -11638,7 +11638,7 @@
     name: "AIACT-CHVIII-ART71-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVIII-ART71"
@@ -11661,7 +11661,7 @@
     name: "AIACT-CHVIII-ART71-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVIII-ART71"
@@ -11681,7 +11681,7 @@
     name: "AIACT-CHVIII-ART71-6"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHVIII-ART71"
@@ -11700,7 +11700,7 @@
     name: "AIACT-CHIX"
     order: 9
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT"
@@ -11716,7 +11716,7 @@
     name: "AIACT-CHIX-S1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX"
@@ -11732,7 +11732,7 @@
     name: "AIACT-CHIX-S1-ART72"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S1"
@@ -11749,7 +11749,7 @@
     name: "AIACT-CHIX-S1-ART72-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S1-ART72"
@@ -11767,7 +11767,7 @@
     name: "AIACT-CHIX-S1-ART72-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S1-ART72"
@@ -11790,7 +11790,7 @@
     name: "AIACT-CHIX-S1-ART72-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S1-ART72"
@@ -11812,7 +11812,7 @@
     name: "AIACT-CHIX-S1-ART72-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S1-ART72"
@@ -11840,7 +11840,7 @@
     name: "AIACT-CHIX-S2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX"
@@ -11856,7 +11856,7 @@
     name: "AIACT-CHIX-S2-ART73"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S2"
@@ -11872,7 +11872,7 @@
     name: "AIACT-CHIX-S2-ART73-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S2-ART73"
@@ -11890,7 +11890,7 @@
     name: "AIACT-CHIX-S2-ART73-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S2-ART73"
@@ -11913,7 +11913,7 @@
     name: "AIACT-CHIX-S2-ART73-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S2-ART73"
@@ -11933,7 +11933,7 @@
     name: "AIACT-CHIX-S2-ART73-5"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S2-ART73"
@@ -11954,7 +11954,7 @@
     name: "AIACT-CHIX-S2-ART73-6"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S2-ART73"
@@ -11972,7 +11972,7 @@
     name: "AIACT-CHIX-S2-ART73-7"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S2-ART73"
@@ -11991,7 +11991,7 @@
     name: "AIACT-CHIX-S2-ART73-8"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S2-ART73"
@@ -12010,7 +12010,7 @@
     name: "AIACT-CHIX-S2-ART73-9"
     order: 8
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S2-ART73"
@@ -12029,7 +12029,7 @@
     name: "AIACT-CHIX-S2-ART73-10"
     order: 9
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S2-ART73"
@@ -12049,7 +12049,7 @@
     name: "AIACT-CHIX-S2-ART73-11"
     order: 10
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S2-ART73"
@@ -12070,7 +12070,7 @@
     name: "AIACT-CHIX-S2-ART73-12"
     order: 11
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S2-ART73"
@@ -12088,7 +12088,7 @@
     name: "AIACT-CHIX-S3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX"
@@ -12104,7 +12104,7 @@
     name: "AIACT-CHIX-S3-ART74"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3"
@@ -12120,7 +12120,7 @@
     name: "AIACT-CHIX-S3-ART74-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART74"
@@ -12144,7 +12144,7 @@
     name: "AIACT-CHIX-S3-ART74-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART74"
@@ -12166,7 +12166,7 @@
     name: "AIACT-CHIX-S3-ART74-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART74"
@@ -12189,7 +12189,7 @@
     name: "AIACT-CHIX-S3-ART74-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART74"
@@ -12209,7 +12209,7 @@
     name: "AIACT-CHIX-S3-ART74-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART74"
@@ -12229,7 +12229,7 @@
     name: "AIACT-CHIX-S3-ART74-6"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART74"
@@ -12251,7 +12251,7 @@
     name: "AIACT-CHIX-S3-ART74-7"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART74"
@@ -12278,7 +12278,7 @@
     name: "AIACT-CHIX-S3-ART74-8"
     order: 8
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART74"
@@ -12303,7 +12303,7 @@
     name: "AIACT-CHIX-S3-ART74-9"
     order: 9
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART74"
@@ -12322,7 +12322,7 @@
     name: "AIACT-CHIX-S3-ART74-10"
     order: 10
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART74"
@@ -12342,7 +12342,7 @@
     name: "AIACT-CHIX-S3-ART74-11"
     order: 11
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART74"
@@ -12366,7 +12366,7 @@
     name: "AIACT-CHIX-S3-ART74-12"
     order: 12
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART74"
@@ -12388,7 +12388,7 @@
     name: "AIACT-CHIX-S3-ART74-13"
     order: 13
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART74"
@@ -12412,7 +12412,7 @@
     name: "AIACT-CHIX-S3-ART74-14"
     order: 14
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART74"
@@ -12430,7 +12430,7 @@
     name: "AIACT-CHIX-S3-ART75"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3"
@@ -12447,7 +12447,7 @@
     name: "AIACT-CHIX-S3-ART75-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART75"
@@ -12468,7 +12468,7 @@
     name: "AIACT-CHIX-S3-ART75-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART75"
@@ -12489,7 +12489,7 @@
     name: "AIACT-CHIX-S3-ART75-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART75"
@@ -12516,7 +12516,7 @@
     name: "AIACT-CHIX-S3-ART76"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3"
@@ -12533,7 +12533,7 @@
     name: "AIACT-CHIX-S3-ART76-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART76"
@@ -12550,7 +12550,7 @@
     name: "AIACT-CHIX-S3-ART76-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART76"
@@ -12572,7 +12572,7 @@
     name: "AIACT-CHIX-S3-ART76-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART76"
@@ -12597,7 +12597,7 @@
     name: "AIACT-CHIX-S3-ART76-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART76"
@@ -12617,7 +12617,7 @@
     name: "AIACT-CHIX-S3-ART76-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART76"
@@ -12636,7 +12636,7 @@
     name: "AIACT-CHIX-S3-ART77"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3"
@@ -12652,7 +12652,7 @@
     name: "AIACT-CHIX-S3-ART77-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART77"
@@ -12676,7 +12676,7 @@
     name: "AIACT-CHIX-S3-ART77-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART77"
@@ -12695,7 +12695,7 @@
     name: "AIACT-CHIX-S3-ART77-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART77"
@@ -12718,7 +12718,7 @@
     name: "AIACT-CHIX-S3-ART77-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART77"
@@ -12737,7 +12737,7 @@
     name: "AIACT-CHIX-S3-ART78"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3"
@@ -12753,7 +12753,7 @@
     name: "AIACT-CHIX-S3-ART78-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART78"
@@ -12782,7 +12782,7 @@
     name: "AIACT-CHIX-S3-ART78-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART78"
@@ -12805,7 +12805,7 @@
     name: "AIACT-CHIX-S3-ART78-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART78"
@@ -12830,7 +12830,7 @@
     name: "AIACT-CHIX-S3-ART78-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART78"
@@ -12851,7 +12851,7 @@
     name: "AIACT-CHIX-S3-ART78-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART78"
@@ -12871,7 +12871,7 @@
     name: "AIACT-CHIX-S3-ART79"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3"
@@ -12888,7 +12888,7 @@
     name: "AIACT-CHIX-S3-ART79-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART79"
@@ -12907,7 +12907,7 @@
     name: "AIACT-CHIX-S3-ART79-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART79"
@@ -12947,7 +12947,7 @@
     name: "AIACT-CHIX-S3-ART79-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART79"
@@ -12966,7 +12966,7 @@
     name: "AIACT-CHIX-S3-ART79-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART79"
@@ -12984,7 +12984,7 @@
     name: "AIACT-CHIX-S3-ART79-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART79"
@@ -13006,7 +13006,7 @@
     name: "AIACT-CHIX-S3-ART79-6"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART79"
@@ -13041,7 +13041,7 @@
     name: "AIACT-CHIX-S3-ART79-7"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART79"
@@ -13062,7 +13062,7 @@
     name: "AIACT-CHIX-S3-ART79-8"
     order: 8
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART79"
@@ -13086,7 +13086,7 @@
     name: "AIACT-CHIX-S3-ART79-9"
     order: 9
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART79"
@@ -13105,7 +13105,7 @@
     name: "AIACT-CHIX-S3-ART80"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3"
@@ -13122,7 +13122,7 @@
     name: "AIACT-CHIX-S3-ART80-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART80"
@@ -13143,7 +13143,7 @@
     name: "AIACT-CHIX-S3-ART80-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART80"
@@ -13164,7 +13164,7 @@
     name: "AIACT-CHIX-S3-ART80-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART80"
@@ -13184,7 +13184,7 @@
     name: "AIACT-CHIX-S3-ART80-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART80"
@@ -13205,7 +13205,7 @@
     name: "AIACT-CHIX-S3-ART80-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART80"
@@ -13223,7 +13223,7 @@
     name: "AIACT-CHIX-S3-ART80-6"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART80"
@@ -13241,7 +13241,7 @@
     name: "AIACT-CHIX-S3-ART80-7"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART80"
@@ -13261,7 +13261,7 @@
     name: "AIACT-CHIX-S3-ART80-8"
     order: 8
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART80"
@@ -13280,7 +13280,7 @@
     name: "AIACT-CHIX-S3-ART81"
     order: 8
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3"
@@ -13296,7 +13296,7 @@
     name: "AIACT-CHIX-S3-ART81-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART81"
@@ -13326,7 +13326,7 @@
     name: "AIACT-CHIX-S3-ART81-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART81"
@@ -13348,7 +13348,7 @@
     name: "AIACT-CHIX-S3-ART81-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART81"
@@ -13368,7 +13368,7 @@
     name: "AIACT-CHIX-S3-ART82"
     order: 9
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3"
@@ -13384,7 +13384,7 @@
     name: "AIACT-CHIX-S3-ART82-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART82"
@@ -13408,7 +13408,7 @@
     name: "AIACT-CHIX-S3-ART82-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART82"
@@ -13427,7 +13427,7 @@
     name: "AIACT-CHIX-S3-ART82-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART82"
@@ -13448,7 +13448,7 @@
     name: "AIACT-CHIX-S3-ART82-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART82"
@@ -13468,7 +13468,7 @@
     name: "AIACT-CHIX-S3-ART82-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART82"
@@ -13486,7 +13486,7 @@
     name: "AIACT-CHIX-S3-ART83"
     order: 10
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3"
@@ -13502,7 +13502,7 @@
     name: "AIACT-CHIX-S3-ART83-1.a"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART83"
@@ -13522,7 +13522,7 @@
     name: "AIACT-CHIX-S3-ART83-1.a-83.1.b"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART83-1.a"
@@ -13538,7 +13538,7 @@
     name: "AIACT-CHIX-S3-ART83-1.a-83.1.c"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART83-1.a"
@@ -13554,7 +13554,7 @@
     name: "AIACT-CHIX-S3-ART83-1.a-83.1.d"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART83-1.a"
@@ -13570,7 +13570,7 @@
     name: "AIACT-CHIX-S3-ART83-1.a-83.1.e"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART83-1.a"
@@ -13586,7 +13586,7 @@
     name: "AIACT-CHIX-S3-ART83-1.a-83.1.f"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART83-1.a"
@@ -13602,7 +13602,7 @@
     name: "AIACT-CHIX-S3-ART83-1.a-83.1.g"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART83-1.a"
@@ -13618,7 +13618,7 @@
     name: "AIACT-CHIX-S3-ART83-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART83"
@@ -13638,7 +13638,7 @@
     name: "AIACT-CHIX-S3-ART84"
     order: 11
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3"
@@ -13654,7 +13654,7 @@
     name: "AIACT-CHIX-S3-ART84-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART84"
@@ -13672,7 +13672,7 @@
     name: "AIACT-CHIX-S3-ART84-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S3-ART84"
@@ -13691,7 +13691,7 @@
     name: "AIACT-CHIX-S4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX"
@@ -13707,7 +13707,7 @@
     name: "AIACT-CHIX-S4-ART85"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S4"
@@ -13723,7 +13723,7 @@
     name: "AIACT-CHIX-S4-ART86"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S4"
@@ -13739,7 +13739,7 @@
     name: "AIACT-CHIX-S4-ART87"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S4"
@@ -13755,7 +13755,7 @@
     name: "AIACT-CHIX-S5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX"
@@ -13772,7 +13772,7 @@
     name: "AIACT-CHIX-S5-ART88"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S5"
@@ -13789,7 +13789,7 @@
     name: "AIACT-CHIX-S5-ART88-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S5-ART88"
@@ -13809,7 +13809,7 @@
     name: "AIACT-CHIX-S5-ART88-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S5-ART88"
@@ -13828,7 +13828,7 @@
     name: "AIACT-CHIX-S5-ART89"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S5"
@@ -13844,7 +13844,7 @@
     name: "AIACT-CHIX-S5-ART89-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S5-ART89"
@@ -13863,7 +13863,7 @@
     name: "AIACT-CHIX-S5-ART89-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S5-ART89"
@@ -13891,7 +13891,7 @@
     name: "AIACT-CHIX-S5-ART90"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S5"
@@ -13907,7 +13907,7 @@
     name: "AIACT-CHIX-S5-ART90-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S5-ART90"
@@ -13930,7 +13930,7 @@
     name: "AIACT-CHIX-S5-ART90-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S5-ART90"
@@ -13949,7 +13949,7 @@
     name: "AIACT-CHIX-S5-ART90-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S5-ART90"
@@ -13974,7 +13974,7 @@
     name: "AIACT-CHIX-S5-ART91"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S5"
@@ -13990,7 +13990,7 @@
     name: "AIACT-CHIX-S5-ART91-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S5-ART91"
@@ -14009,7 +14009,7 @@
     name: "AIACT-CHIX-S5-ART91-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S5-ART91"
@@ -14026,7 +14026,7 @@
     name: "AIACT-CHIX-S5-ART91-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S5-ART91"
@@ -14045,7 +14045,7 @@
     name: "AIACT-CHIX-S5-ART91-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S5-ART91"
@@ -14064,7 +14064,7 @@
     name: "AIACT-CHIX-S5-ART91-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S5-ART91"
@@ -14087,7 +14087,7 @@
     name: "AIACT-CHIX-S5-ART92"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S5"
@@ -14103,7 +14103,7 @@
     name: "AIACT-CHIX-S5-ART92-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S5-ART92"
@@ -14127,7 +14127,7 @@
     name: "AIACT-CHIX-S5-ART92-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S5-ART92"
@@ -14146,7 +14146,7 @@
     name: "AIACT-CHIX-S5-ART92-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S5-ART92"
@@ -14164,7 +14164,7 @@
     name: "AIACT-CHIX-S5-ART92-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S5-ART92"
@@ -14182,7 +14182,7 @@
     name: "AIACT-CHIX-S5-ART92-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S5-ART92"
@@ -14202,7 +14202,7 @@
     name: "AIACT-CHIX-S5-ART92-6"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S5-ART92"
@@ -14222,7 +14222,7 @@
     name: "AIACT-CHIX-S5-ART92-7"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S5-ART92"
@@ -14242,7 +14242,7 @@
     name: "AIACT-CHIX-S5-ART93"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S5"
@@ -14258,7 +14258,7 @@
     name: "AIACT-CHIX-S5-ART93-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S5-ART93"
@@ -14284,7 +14284,7 @@
     name: "AIACT-CHIX-S5-ART93-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S5-ART93"
@@ -14301,7 +14301,7 @@
     name: "AIACT-CHIX-S5-ART93-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S5-ART93"
@@ -14321,7 +14321,7 @@
     name: "AIACT-CHIX-S5-ART94"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S5"
@@ -14338,7 +14338,7 @@
     name: "AIACT-CHIX-S5-ART94-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHIX-S5-ART94"
@@ -14356,7 +14356,7 @@
     name: "AIACT-CHX"
     order: 10
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT"
@@ -14372,7 +14372,7 @@
     name: "AIACT-CHX-ART95"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHX"
@@ -14388,7 +14388,7 @@
     name: "AIACT-CHX-ART95-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHX-ART95"
@@ -14409,7 +14409,7 @@
     name: "AIACT-CHX-ART95-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHX-ART95"
@@ -14447,7 +14447,7 @@
     name: "AIACT-CHX-ART95-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHX-ART95"
@@ -14468,7 +14468,7 @@
     name: "AIACT-CHX-ART95-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHX-ART95"
@@ -14486,7 +14486,7 @@
     name: "AIACT-CHX-ART96"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHX"
@@ -14502,7 +14502,7 @@
     name: "AIACT-CHX-ART96-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHX-ART96"
@@ -14536,7 +14536,7 @@
     name: "AIACT-CHX-ART96-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHX-ART96"
@@ -14554,7 +14554,7 @@
     name: "AIACT-CHXI"
     order: 11
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT"
@@ -14570,7 +14570,7 @@
     name: "AIACT-CHXI-ART97"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXI"
@@ -14586,7 +14586,7 @@
     name: "AIACT-CHXI-ART97-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXI-ART97"
@@ -14603,7 +14603,7 @@
     name: "AIACT-CHXI-ART97-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXI-ART97"
@@ -14627,7 +14627,7 @@
     name: "AIACT-CHXI-ART97-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXI-ART97"
@@ -14650,7 +14650,7 @@
     name: "AIACT-CHXI-ART97-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXI-ART97"
@@ -14668,7 +14668,7 @@
     name: "AIACT-CHXI-ART97-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXI-ART97"
@@ -14685,7 +14685,7 @@
     name: "AIACT-CHXI-ART97-6"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXI-ART97"
@@ -14709,7 +14709,7 @@
     name: "AIACT-CHXI-ART98"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXI"
@@ -14725,7 +14725,7 @@
     name: "AIACT-CHXI-ART98-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXI-ART98"
@@ -14742,7 +14742,7 @@
     name: "AIACT-CHXI-ART98-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXI-ART98"
@@ -14759,7 +14759,7 @@
     name: "AIACT-CHXII"
     order: 12
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT"
@@ -14775,7 +14775,7 @@
     name: "AIACT-CHXII-ART99"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXII"
@@ -14791,7 +14791,7 @@
     name: "AIACT-CHXII-ART99-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXII-ART99"
@@ -14814,7 +14814,7 @@
     name: "AIACT-CHXII-ART99-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXII-ART99"
@@ -14833,7 +14833,7 @@
     name: "AIACT-CHXII-ART99-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXII-ART99"
@@ -14852,7 +14852,7 @@
     name: "AIACT-CHXII-ART99-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXII-ART99"
@@ -14889,7 +14889,7 @@
     name: "AIACT-CHXII-ART99-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXII-ART99"
@@ -14909,7 +14909,7 @@
     name: "AIACT-CHXII-ART99-6"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXII-ART99"
@@ -14927,7 +14927,7 @@
     name: "AIACT-CHXII-ART99-7"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXII-ART99"
@@ -14981,7 +14981,7 @@
     name: "AIACT-CHXII-ART99-8"
     order: 8
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXII-ART99"
@@ -14999,7 +14999,7 @@
     name: "AIACT-CHXII-ART99-9"
     order: 9
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXII-ART99"
@@ -15019,7 +15019,7 @@
     name: "AIACT-CHXII-ART99-10"
     order: 10
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXII-ART99"
@@ -15037,7 +15037,7 @@
     name: "AIACT-CHXII-ART99-11"
     order: 11
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXII-ART99"
@@ -15055,7 +15055,7 @@
     name: "AIACT-CHXII-ART100"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXII"
@@ -15071,7 +15071,7 @@
     name: "AIACT-CHXII-ART100-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXII-ART100"
@@ -15118,7 +15118,7 @@
     name: "AIACT-CHXII-ART100-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXII-ART100"
@@ -15136,7 +15136,7 @@
     name: "AIACT-CHXII-ART100-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXII-ART100"
@@ -15154,7 +15154,7 @@
     name: "AIACT-CHXII-ART100-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXII-ART100"
@@ -15177,7 +15177,7 @@
     name: "AIACT-CHXII-ART100-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXII-ART100"
@@ -15196,7 +15196,7 @@
     name: "AIACT-CHXII-ART100-6"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXII-ART100"
@@ -15214,7 +15214,7 @@
     name: "AIACT-CHXII-ART100-7"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXII-ART100"
@@ -15232,7 +15232,7 @@
     name: "AIACT-CHXII-ART101"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXII"
@@ -15248,7 +15248,7 @@
     name: "AIACT-CHXII-ART101-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXII-ART101"
@@ -15284,7 +15284,7 @@
     name: "AIACT-CHXII-ART101-2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXII-ART101"
@@ -15303,7 +15303,7 @@
     name: "AIACT-CHXII-ART101-3"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXII-ART101"
@@ -15320,7 +15320,7 @@
     name: "AIACT-CHXII-ART101-4"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXII-ART101"
@@ -15337,7 +15337,7 @@
     name: "AIACT-CHXII-ART101-5"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXII-ART101"
@@ -15355,7 +15355,7 @@
     name: "AIACT-CHXII-ART101-6"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXII-ART101"
@@ -15374,7 +15374,7 @@
     name: "AIACT-CHXIII"
     order: 13
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT"
@@ -15390,7 +15390,7 @@
     name: "AIACT-CHXIII-ART102"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXIII"
@@ -15406,7 +15406,7 @@
     name: "AIACT-CHXIII-ART103"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXIII"
@@ -15422,7 +15422,7 @@
     name: "AIACT-CHXIII-ART103-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXIII-ART103"
@@ -15445,7 +15445,7 @@
     name: "AIACT-CHXIII-ART104"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXIII"
@@ -15461,7 +15461,7 @@
     name: "AIACT-CHXIII-ART104-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXIII-ART104"
@@ -15484,7 +15484,7 @@
     name: "AIACT-CHXIII-ART105"
     order: 4
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXIII"
@@ -15500,7 +15500,7 @@
     name: "AIACT-CHXIII-ART105-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXIII-ART105"
@@ -15524,7 +15524,7 @@
     name: "AIACT-CHXIII-ART106"
     order: 5
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXIII"
@@ -15540,7 +15540,7 @@
     name: "AIACT-CHXIII-ART106-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXIII-ART106"
@@ -15563,7 +15563,7 @@
     name: "AIACT-CHXIII-ART107"
     order: 6
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXIII"
@@ -15579,7 +15579,7 @@
     name: "AIACT-CHXIII-ART107-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXIII-ART107"
@@ -15601,7 +15601,7 @@
     name: "AIACT-CHXIII-ART108"
     order: 7
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXIII"
@@ -15617,7 +15617,7 @@
     name: "AIACT-CHXIII-ART108-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXIII-ART108"
@@ -15679,7 +15679,7 @@
     name: "AIACT-CHXIII-ART109"
     order: 8
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXIII"
@@ -15695,7 +15695,7 @@
     name: "AIACT-CHXIII-ART109-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXIII-ART109"
@@ -15718,7 +15718,7 @@
     name: "AIACT-CHXIII-ART110"
     order: 9
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXIII"
@@ -15734,7 +15734,7 @@
     name: "AIACT-CHXIII-ART110-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXIII-ART110"
@@ -15758,7 +15758,7 @@
     name: "AIACT-CHXIII-ART111"
     order: 10
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXIII"
@@ -15774,7 +15774,7 @@
     name: "AIACT-CHXIII-ART111-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXIII-ART111"
@@ -15813,7 +15813,7 @@
     name: "AIACT-CHXIII-ART112"
     order: 11
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXIII"
@@ -15829,7 +15829,7 @@
     name: "AIACT-CHXIII-ART112-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXIII-ART112"
@@ -15947,7 +15947,7 @@
     name: "AIACT-CHXIII-ART113"
     order: 12
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXIII"
@@ -15963,7 +15963,7 @@
     name: "AIACT-CHXIII-ART113-1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-CHXIII-ART113"
@@ -15992,7 +15992,7 @@
     name: "AIACT-ANNIV"
     order: 14
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT"
@@ -16008,7 +16008,7 @@
     name: "AIACT-ANNV"
     order: 15
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT"
@@ -16024,7 +16024,7 @@
     name: "AIACT-ANNVI"
     order: 16
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT"
@@ -16040,7 +16040,7 @@
     name: "AIACT-ANNVII"
     order: 17
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT"
@@ -16057,7 +16057,7 @@
     name: "AIACT-ANNVIII"
     order: 18
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT"
@@ -16074,7 +16074,7 @@
     name: "AIACT-ANNVIII-node1176"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-ANNVIII"
@@ -16091,7 +16091,7 @@
     name: "AIACT-ANNVIII-node1178"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-ANNVIII"
@@ -16108,7 +16108,7 @@
     name: "AIACT-ANNVIII-SC"
     order: 3
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-ANNVIII"
@@ -16125,7 +16125,7 @@
     name: "AIACT-ANNIX"
     order: 19
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT"
@@ -16143,7 +16143,7 @@
     name: "AIACT-ANNXI"
     order: 20
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT"
@@ -16160,7 +16160,7 @@
     name: "AIACT-ANNXI-S1"
     order: 1
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-ANNXI"
@@ -16177,7 +16177,7 @@
     name: "AIACT-ANNXI-S2"
     order: 2
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT-ANNXI"
@@ -16194,7 +16194,7 @@
     name: "AIACT-ANNXII"
     order: 21
     framework:
-    - "AI Act"
+    - "Artificial Intelligence Act"
     - "2024"
     parent:
     - "AIACT"

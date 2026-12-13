@@ -1,6 +1,6 @@
 - model: conformity.framework
   fields:
-    name: "Guide to IT Hygiene"
+    name: "Guideline for a healthy IS"
     version: "0"
     publish_by: "ANSSI"
     type: RECO
@@ -12,7 +12,7 @@
     name: "GHIS"
     order: 1
     framework:
-    - "Guide to IT Hygiene"
+    - "Guideline for a healthy IS"
     - "0"
     parent: null
     title: Guideline for a healthy information system
@@ -27,7 +27,7 @@
     name: "GHIS-TRAIN"
     order: 1
     framework:
-    - "Guide to IT Hygiene"
+    - "Guideline for a healthy IS"
     - "0"
     parent:
     - "GHIS"
@@ -43,7 +43,7 @@
     name: "GHIS-TRAIN-OPS"
     order: 1
     framework:
-    - "Guide to IT Hygiene"
+    - "Guideline for a healthy IS"
     - "0"
     parent:
     - "GHIS-TRAIN"
@@ -61,7 +61,7 @@
     name: "GHIS-TRAIN-USER"
     order: 2
     framework:
-    - "Guide to IT Hygiene"
+    - "Guideline for a healthy IS"
     - "0"
     parent:
     - "GHIS-TRAIN"
@@ -79,7 +79,7 @@
     name: "GHIS-TRAIN-OUT"
     order: 3
     framework:
-    - "Guide to IT Hygiene"
+    - "Guideline for a healthy IS"
     - "0"
     parent:
     - "GHIS-TRAIN"
@@ -99,7 +99,7 @@
     name: "GHIS-KNOW"
     order: 2
     framework:
-    - "Guide to IT Hygiene"
+    - "Guideline for a healthy IS"
     - "0"
     parent:
     - "GHIS"
@@ -115,7 +115,7 @@
     name: "GHIS-KNOW-SEN"
     order: 1
     framework:
-    - "Guide to IT Hygiene"
+    - "Guideline for a healthy IS"
     - "0"
     parent:
     - "GHIS-KNOW"
@@ -133,7 +133,7 @@
     name: "GHIS-KNOW-PUSER"
     order: 2
     framework:
-    - "Guide to IT Hygiene"
+    - "Guideline for a healthy IS"
     - "0"
     parent:
     - "GHIS-KNOW"
@@ -150,7 +150,7 @@
     name: "GHIS-KNOW-HR"
     order: 3
     framework:
-    - "Guide to IT Hygiene"
+    - "Guideline for a healthy IS"
     - "0"
     parent:
     - "GHIS-KNOW"
@@ -170,7 +170,7 @@
     name: "GHIS-KNOW-DEV"
     order: 4
     framework:
-    - "Guide to IT Hygiene"
+    - "Guideline for a healthy IS"
     - "0"
     parent:
     - "GHIS-KNOW"
@@ -189,7 +189,7 @@
     name: "GHIS-AUTH"
     order: 3
     framework:
-    - "Guide to IT Hygiene"
+    - "Guideline for a healthy IS"
     - "0"
     parent:
     - "GHIS"
@@ -205,7 +205,7 @@
     name: "GHIS-AUTH-ID"
     order: 1
     framework:
-    - "Guide to IT Hygiene"
+    - "Guideline for a healthy IS"
     - "0"
     parent:
     - "GHIS-AUTH"
@@ -222,7 +222,7 @@
     name: "GHIS-AUTH-RIGHT"
     order: 2
     framework:
-    - "Guide to IT Hygiene"
+    - "Guideline for a healthy IS"
     - "0"
     parent:
     - "GHIS-AUTH"
@@ -242,7 +242,7 @@
     name: "GHIS-AUTH-PWD"
     order: 3
     framework:
-    - "Guide to IT Hygiene"
+    - "Guideline for a healthy IS"
     - "0"
     parent:
     - "GHIS-AUTH"
@@ -261,7 +261,7 @@
     name: "GHIS-AUTH-PSTOR"
     order: 4
     framework:
-    - "Guide to IT Hygiene"
+    - "Guideline for a healthy IS"
     - "0"
     parent:
     - "GHIS-AUTH"
@@ -279,7 +279,7 @@
     name: "GHIS-AUTH-DEF"
     order: 5
     framework:
-    - "Guide to IT Hygiene"
+    - "Guideline for a healthy IS"
     - "0"
     parent:
     - "GHIS-AUTH"
@@ -298,7 +298,7 @@
     name: "GHIS-AUTH-2FA"
     order: 6
     framework:
-    - "Guide to IT Hygiene"
+    - "Guideline for a healthy IS"
     - "0"
     parent:
     - "GHIS-AUTH"
@@ -316,7 +316,7 @@
     name: "GHIS-EP"
     order: 4
     framework:
-    - "Guide to IT Hygiene"
+    - "Guideline for a healthy IS"
     - "0"
     parent:
     - "GHIS"
@@ -332,7 +332,7 @@
     name: "GHIS-EP-MIN"
     order: 1
     framework:
-    - "Guide to IT Hygiene"
+    - "Guideline for a healthy IS"
     - "0"
     parent:
     - "GHIS-EP"
@@ -353,7 +353,7 @@
     name: "GHIS-EP-ENC"
     order: 2
     framework:
-    - "Guide to IT Hygiene"
+    - "Guideline for a healthy IS"
     - "0"
     parent:
     - "GHIS-EP"
@@ -371,7 +371,7 @@
     name: "GHIS-EP-USB"
     order: 3
     framework:
-    - "Guide to IT Hygiene"
+    - "Guideline for a healthy IS"
     - "0"
     parent:
     - "GHIS-EP"
@@ -388,7 +388,7 @@
     name: "GHIS-EP-MGMT"
     order: 4
     framework:
-    - "Guide to IT Hygiene"
+    - "Guideline for a healthy IS"
     - "0"
     parent:
     - "GHIS-EP"
@@ -405,7 +405,7 @@
     name: "GHIS-EP-FW"
     order: 5
     framework:
-    - "Guide to IT Hygiene"
+    - "Guideline for a healthy IS"
     - "0"
     parent:
     - "GHIS-EP"
@@ -422,7 +422,7 @@
     name: "GHIS-NET"
     order: 5
     framework:
-    - "Guide to IT Hygiene"
+    - "Guideline for a healthy IS"
     - "0"
     parent:
     - "GHIS"
@@ -438,7 +438,7 @@
     name: "GHIS-NET-SEG"
     order: 1
     framework:
-    - "Guide to IT Hygiene"
+    - "Guideline for a healthy IS"
     - "0"
     parent:
     - "GHIS-NET"
@@ -456,7 +456,7 @@
     name: "GHIS-NET-WIFI"
     order: 2
     framework:
-    - "Guide to IT Hygiene"
+    - "Guideline for a healthy IS"
     - "0"
     parent:
     - "GHIS-NET"
@@ -474,7 +474,7 @@
     name: "GHIS-NET-SEC"
     order: 3
     framework:
-    - "Guide to IT Hygiene"
+    - "Guideline for a healthy IS"
     - "0"
     parent:
     - "GHIS-NET"
@@ -493,7 +493,7 @@
     name: "GHIS-NET-DMZ"
     order: 4
     framework:
-    - "Guide to IT Hygiene"
+    - "Guideline for a healthy IS"
     - "0"
     parent:
     - "GHIS-NET"
@@ -511,7 +511,7 @@
     name: "GHIS-NET-DMZIN"
     order: 5
     framework:
-    - "Guide to IT Hygiene"
+    - "Guideline for a healthy IS"
     - "0"
     parent:
     - "GHIS-NET"
@@ -530,7 +530,7 @@
     name: "GHIS-NET-EMAIL"
     order: 6
     framework:
-    - "Guide to IT Hygiene"
+    - "Guideline for a healthy IS"
     - "0"
     parent:
     - "GHIS-NET"
@@ -547,7 +547,7 @@
     name: "GHIS-NET-VPN"
     order: 7
     framework:
-    - "Guide to IT Hygiene"
+    - "Guideline for a healthy IS"
     - "0"
     parent:
     - "GHIS-NET"
@@ -564,7 +564,7 @@
     name: "GHIS-NET-DC"
     order: 8
     framework:
-    - "Guide to IT Hygiene"
+    - "Guideline for a healthy IS"
     - "0"
     parent:
     - "GHIS-NET"

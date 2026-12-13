@@ -4,7 +4,7 @@
 - model: conformity.framework
   fields:
     name: "SOC 2 - Trust Services Criteria"
-    version: "2017 (2022 revision)"
+    version: "2022"
     publish_by: "AICPA"
     type: TECH
     language: en
@@ -16,7 +16,7 @@
     order: 1
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent: null
     title: SOC2-2017 Trust Services Criteria (revision 2022)
     description: 'TSP Section 100
@@ -44,7 +44,7 @@
     order: 1
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22"
     title: Control Environment
@@ -60,7 +60,7 @@
     order: 1
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-CC1"
     title: COSO Principle 1
@@ -76,7 +76,7 @@
     order: 2
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-CC1"
     title: COSO Principle 2
@@ -93,7 +93,7 @@
     order: 3
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-CC1"
     title: COSO Principle 3
@@ -110,7 +110,7 @@
     order: 4
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-CC1"
     title: COSO Principle 4
@@ -127,7 +127,7 @@
     order: 5
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-CC1"
     title: COSO Principle 5
@@ -144,7 +144,7 @@
     order: 2
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22"
     title: Information & Communication
@@ -160,7 +160,7 @@
     order: 1
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-CC2"
     title: COSO Principle 13
@@ -177,7 +177,7 @@
     order: 2
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-CC2"
     title: COSO Principle 14
@@ -195,7 +195,7 @@
     order: 3
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-CC2"
     title: COSO Principle 15
@@ -212,7 +212,7 @@
     order: 3
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22"
     title: Risk Assessment
@@ -228,7 +228,7 @@
     order: 1
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-CC3"
     title: COSO Principle 6
@@ -245,7 +245,7 @@
     order: 2
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-CC3"
     title: COSO Principle 7
@@ -263,7 +263,7 @@
     order: 3
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-CC3"
     title: COSO Principle 8
@@ -280,7 +280,7 @@
     order: 4
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-CC3"
     title: COSO Principle 9
@@ -299,7 +299,7 @@
     order: 4
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22"
     title: Monitoring Activities
@@ -315,7 +315,7 @@
     order: 1
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-CC4"
     title: COSO Principle 16
@@ -333,7 +333,7 @@
     order: 2
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-CC4"
     title: COSO Principle 17
@@ -351,7 +351,7 @@
     order: 5
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22"
     title: Control Activities
@@ -367,7 +367,7 @@
     order: 1
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-CC5"
     title: COSO Principle 10
@@ -384,7 +384,7 @@
     order: 2
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-CC5"
     title: COSO Principle 11
@@ -401,7 +401,7 @@
     order: 3
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-CC5"
     title: COSO Principle 12
@@ -420,7 +420,7 @@
     order: 6
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22"
     title: Logical and Physical Access Controls
@@ -436,7 +436,7 @@
     order: 1
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-CC6"
     title: CC6.1
@@ -454,7 +454,7 @@
     order: 2
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-CC6"
     title: CC6.2
@@ -474,7 +474,7 @@
     order: 3
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-CC6"
     title: CC6.3
@@ -493,7 +493,7 @@
     order: 4
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-CC6"
     title: CC6.4
@@ -512,7 +512,7 @@
     order: 5
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-CC6"
     title: CC6.5
@@ -530,7 +530,7 @@
     order: 6
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-CC6"
     title: CC6.6
@@ -547,7 +547,7 @@
     order: 7
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-CC6"
     title: CC6.7
@@ -565,7 +565,7 @@
     order: 8
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-CC6"
     title: CC6.8
@@ -583,7 +583,7 @@
     order: 7
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22"
     title: System Operations
@@ -599,7 +599,7 @@
     order: 1
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-CC7"
     title: CC7.1
@@ -618,7 +618,7 @@
     order: 2
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-CC7"
     title: CC7.2
@@ -637,7 +637,7 @@
     order: 3
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-CC7"
     title: CC7.3
@@ -655,7 +655,7 @@
     order: 4
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-CC7"
     title: CC7.4
@@ -673,7 +673,7 @@
     order: 5
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-CC7"
     title: CC7.5
@@ -690,7 +690,7 @@
     order: 8
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22"
     title: Change Management
@@ -706,7 +706,7 @@
     order: 1
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-CC8"
     title: CC8.1
@@ -724,7 +724,7 @@
     order: 9
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22"
     title: Risk Mitigation
@@ -740,7 +740,7 @@
     order: 1
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-CC9"
     title: CC9.1
@@ -757,7 +757,7 @@
     order: 2
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-CC9"
     title: CC9.2
@@ -774,7 +774,7 @@
     order: 10
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22"
     title: Additional Criteria for Avalability
@@ -790,7 +790,7 @@
     order: 1
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-A"
     title: A1.1
@@ -809,7 +809,7 @@
     order: 2
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-A"
     title: A1.2
@@ -827,7 +827,7 @@
     order: 3
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-A"
     title: A1.3
@@ -844,7 +844,7 @@
     order: 11
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22"
     title: Additional Criteria for Confidentiality
@@ -860,7 +860,7 @@
     order: 1
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-C"
     title: C1.1
@@ -877,7 +877,7 @@
     order: 2
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-C"
     title: C1.2
@@ -894,7 +894,7 @@
     order: 12
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22"
     title: Additional Criteria for Processing Integrity  (OVER THE PROVISION OF SERVICES
@@ -911,7 +911,7 @@
     order: 1
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-PI"
     title: PI1.1
@@ -930,7 +930,7 @@
     order: 2
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-PI"
     title: PI1.2
@@ -948,7 +948,7 @@
     order: 3
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-PI"
     title: PI1.3
@@ -965,7 +965,7 @@
     order: 4
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-PI"
     title: PI1.4
@@ -983,7 +983,7 @@
     order: 5
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-PI"
     title: PI1.5
@@ -1001,7 +1001,7 @@
     order: 13
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22"
     title: Additional Criteria for Privacity
@@ -1017,7 +1017,7 @@
     order: 1
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-P"
     title: P1.0
@@ -1034,7 +1034,7 @@
     order: 1
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-P-P1.0"
     title: P1.1
@@ -1054,7 +1054,7 @@
     order: 2
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-P"
     title: P2.0
@@ -1070,7 +1070,7 @@
     order: 1
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-P-P2.0"
     title: P2.1
@@ -1094,7 +1094,7 @@
     order: 3
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-P"
     title: P3.0
@@ -1110,7 +1110,7 @@
     order: 1
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-P-P3.0"
     title: P3.1
@@ -1127,7 +1127,7 @@
     order: 2
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-P-P3.0"
     title: P3.2
@@ -1147,7 +1147,7 @@
     order: 4
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-P"
     title: P4.0
@@ -1163,7 +1163,7 @@
     order: 1
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-P-P4.0"
     title: P4.1
@@ -1182,7 +1182,7 @@
     order: 2
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-P-P4.0"
     title: P4.2
@@ -1199,7 +1199,7 @@
     order: 3
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-P-P4.0"
     title: P4.3
@@ -1216,7 +1216,7 @@
     order: 5
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-P"
     title: P5.0
@@ -1232,7 +1232,7 @@
     order: 1
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-P-P5.0"
     title: P5.1
@@ -1253,7 +1253,7 @@
     order: 2
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-P-P5.0"
     title: P5.2
@@ -1274,7 +1274,7 @@
     order: 6
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-P"
     title: P6.0
@@ -1290,7 +1290,7 @@
     order: 1
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-P-P6.0"
     title: P6.1
@@ -1308,7 +1308,7 @@
     order: 2
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-P-P6.0"
     title: P6.2
@@ -1326,7 +1326,7 @@
     order: 3
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-P-P6.0"
     title: P6.3
@@ -1344,7 +1344,7 @@
     order: 4
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-P-P6.0"
     title: P6.4
@@ -1363,7 +1363,7 @@
     order: 5
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-P-P6.0"
     title: P6.5
@@ -1383,7 +1383,7 @@
     order: 6
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-P-P6.0"
     title: P6.6
@@ -1401,7 +1401,7 @@
     order: 7
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-P-P6.0"
     title: P6.7
@@ -1420,7 +1420,7 @@
     order: 7
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-P"
     title: P7.0
@@ -1436,7 +1436,7 @@
     order: 1
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-P-P7.0"
     title: P7.1
@@ -1454,7 +1454,7 @@
     order: 8
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-P"
     title: P8.0
@@ -1470,7 +1470,7 @@
     order: 1
     framework:
     - "SOC 2 - Trust Services Criteria"
-    - "2017 (2022 revision)"
+    - "2022"
     parent:
     - "SOC2R22-P-P8.0"
     title: P8.1

@@ -3,7 +3,7 @@
 # Source copyright: ISO - You can purchase the standard for full details.
 - model: conformity.framework
   fields:
-    name: "ISO9001 - Quality Management Systems"
+    name: "ISO 9001:2015 - Quality management systems"
     version: "2015"
     publish_by: "ISO"
     type: INT
@@ -15,10 +15,10 @@
     name: "ISO9001"
     order: 1
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent: null
-    title: ISO 9001:2015 — Quality management systems — Requirements outline
+    title: "ISO 9001:2015 - Quality management systems"
     description: Outline of ISO 9001:2015 on quality management systems.
     level: 0
     lft: 1
@@ -30,7 +30,7 @@
     name: "ISO9001-4"
     order: 1
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001"
@@ -46,7 +46,7 @@
     name: "ISO9001-4-1"
     order: 1
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-4"
@@ -64,7 +64,7 @@
     name: "ISO9001-4-2"
     order: 2
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-4"
@@ -81,7 +81,7 @@
     name: "ISO9001-4-3"
     order: 3
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-4"
@@ -98,7 +98,7 @@
     name: "ISO9001-4-4"
     order: 4
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-4"
@@ -116,7 +116,7 @@
     name: "ISO9001-5"
     order: 2
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001"
@@ -132,7 +132,7 @@
     name: "ISO9001-5-1"
     order: 1
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-5"
@@ -148,7 +148,7 @@
     name: "ISO9001-5-1-1"
     order: 1
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-5-1"
@@ -166,7 +166,7 @@
     name: "ISO9001-5-1-2"
     order: 2
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-5-1"
@@ -183,7 +183,7 @@
     name: "ISO9001-5-2"
     order: 2
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-5"
@@ -199,7 +199,7 @@
     name: "ISO9001-5-2-1"
     order: 1
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-5-2"
@@ -217,7 +217,7 @@
     name: "ISO9001-5-2-2"
     order: 2
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-5-2"
@@ -234,7 +234,7 @@
     name: "ISO9001-5-3"
     order: 3
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-5"
@@ -252,7 +252,7 @@
     name: "ISO9001-6"
     order: 3
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001"
@@ -268,7 +268,7 @@
     name: "ISO9001-6-1"
     order: 1
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-6"
@@ -286,7 +286,7 @@
     name: "ISO9001-6-2"
     order: 2
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-6"
@@ -302,7 +302,7 @@
     name: "ISO9001-6-2-1"
     order: 1
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-6-2"
@@ -319,7 +319,7 @@
     name: "ISO9001-6-2-2"
     order: 2
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-6-2"
@@ -336,7 +336,7 @@
     name: "ISO9001-6-3"
     order: 3
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-6"
@@ -353,7 +353,7 @@
     name: "ISO9001-7"
     order: 4
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001"
@@ -369,7 +369,7 @@
     name: "ISO9001-7-1"
     order: 1
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-7"
@@ -385,7 +385,7 @@
     name: "ISO9001-7-1-1"
     order: 1
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-7-1"
@@ -402,7 +402,7 @@
     name: "ISO9001-7-1-2"
     order: 2
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-7-1"
@@ -419,7 +419,7 @@
     name: "ISO9001-7-1-3"
     order: 3
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-7-1"
@@ -436,7 +436,7 @@
     name: "ISO9001-7-1-4"
     order: 4
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-7-1"
@@ -453,7 +453,7 @@
     name: "ISO9001-7-1-5"
     order: 5
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-7-1"
@@ -472,7 +472,7 @@
     name: "ISO9001-7-1-6"
     order: 6
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-7-1"
@@ -489,7 +489,7 @@
     name: "ISO9001-7-2"
     order: 2
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-7"
@@ -506,7 +506,7 @@
     name: "ISO9001-7-3"
     order: 3
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-7"
@@ -523,7 +523,7 @@
     name: "ISO9001-7-4"
     order: 4
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-7"
@@ -540,7 +540,7 @@
     name: "ISO9001-7-5"
     order: 5
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-7"
@@ -556,7 +556,7 @@
     name: "ISO9001-7-5-1"
     order: 1
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-7-5"
@@ -573,7 +573,7 @@
     name: "ISO9001-7-5-2"
     order: 2
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-7-5"
@@ -590,7 +590,7 @@
     name: "ISO9001-7-5-3"
     order: 3
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-7-5"
@@ -608,7 +608,7 @@
     name: "ISO9001-8"
     order: 5
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001"
@@ -624,7 +624,7 @@
     name: "ISO9001-8-1"
     order: 1
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-8"
@@ -641,7 +641,7 @@
     name: "ISO9001-8-2"
     order: 2
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-8"
@@ -657,7 +657,7 @@
     name: "ISO9001-8-2-1"
     order: 1
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-8-2"
@@ -674,7 +674,7 @@
     name: "ISO9001-8-2-2"
     order: 2
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-8-2"
@@ -692,7 +692,7 @@
     name: "ISO9001-8-2-3"
     order: 3
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-8-2"
@@ -710,7 +710,7 @@
     name: "ISO9001-8-2-4"
     order: 4
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-8-2"
@@ -727,7 +727,7 @@
     name: "ISO9001-8-3"
     order: 3
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-8"
@@ -743,7 +743,7 @@
     name: "ISO9001-8-3-1"
     order: 1
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-8-3"
@@ -759,7 +759,7 @@
     name: "ISO9001-8-3-2"
     order: 2
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-8-3"
@@ -777,7 +777,7 @@
     name: "ISO9001-8-3-3"
     order: 3
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-8-3"
@@ -795,7 +795,7 @@
     name: "ISO9001-8-3-4"
     order: 4
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-8-3"
@@ -812,7 +812,7 @@
     name: "ISO9001-8-3-5"
     order: 5
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-8-3"
@@ -830,7 +830,7 @@
     name: "ISO9001-8-3-6"
     order: 6
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-8-3"
@@ -847,7 +847,7 @@
     name: "ISO9001-8-4"
     order: 4
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-8"
@@ -863,7 +863,7 @@
     name: "ISO9001-8-4-1"
     order: 1
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-8-4"
@@ -880,7 +880,7 @@
     name: "ISO9001-8-4-2"
     order: 2
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-8-4"
@@ -898,7 +898,7 @@
     name: "ISO9001-8-4-3"
     order: 3
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-8-4"
@@ -915,7 +915,7 @@
     name: "ISO9001-8-5"
     order: 5
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-8"
@@ -931,7 +931,7 @@
     name: "ISO9001-8-5-1"
     order: 1
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-8-5"
@@ -949,7 +949,7 @@
     name: "ISO9001-8-5-2"
     order: 2
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-8-5"
@@ -967,7 +967,7 @@
     name: "ISO9001-8-5-3"
     order: 3
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-8-5"
@@ -984,7 +984,7 @@
     name: "ISO9001-8-5-4"
     order: 4
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-8-5"
@@ -1001,7 +1001,7 @@
     name: "ISO9001-8-5-5"
     order: 5
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-8-5"
@@ -1019,7 +1019,7 @@
     name: "ISO9001-8-5-6"
     order: 6
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-8-5"
@@ -1036,7 +1036,7 @@
     name: "ISO9001-8-6"
     order: 6
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-8"
@@ -1053,7 +1053,7 @@
     name: "ISO9001-8-7"
     order: 7
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-8"
@@ -1071,7 +1071,7 @@
     name: "ISO9001-9"
     order: 6
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001"
@@ -1087,7 +1087,7 @@
     name: "ISO9001-9-1"
     order: 1
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-9"
@@ -1103,7 +1103,7 @@
     name: "ISO9001-9-1-1"
     order: 1
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-9-1"
@@ -1120,7 +1120,7 @@
     name: "ISO9001-9-1-2"
     order: 2
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-9-1"
@@ -1137,7 +1137,7 @@
     name: "ISO9001-9-1-3"
     order: 3
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-9-1"
@@ -1155,7 +1155,7 @@
     name: "ISO9001-9-2"
     order: 2
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-9"
@@ -1171,7 +1171,7 @@
     name: "ISO9001-9-2-1"
     order: 1
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-9-2"
@@ -1188,7 +1188,7 @@
     name: "ISO9001-9-2-2"
     order: 2
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-9-2"
@@ -1206,7 +1206,7 @@
     name: "ISO9001-9-3"
     order: 3
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-9"
@@ -1222,7 +1222,7 @@
     name: "ISO9001-9-3-1"
     order: 1
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-9-3"
@@ -1239,7 +1239,7 @@
     name: "ISO9001-9-3-2"
     order: 2
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-9-3"
@@ -1257,7 +1257,7 @@
     name: "ISO9001-9-3-3"
     order: 3
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-9-3"
@@ -1274,7 +1274,7 @@
     name: "ISO9001-10"
     order: 7
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001"
@@ -1290,7 +1290,7 @@
     name: "ISO9001-10-1"
     order: 1
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-10"
@@ -1308,7 +1308,7 @@
     name: "ISO9001-10-2"
     order: 2
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-10"
@@ -1326,7 +1326,7 @@
     name: "ISO9001-10-3"
     order: 3
     framework:
-    - "ISO9001 - Quality Management Systems"
+    - "ISO 9001:2015 - Quality management systems"
     - "2015"
     parent:
     - "ISO9001-10"

@@ -3,9 +3,9 @@
 # Source copyright: This is the outline of the ISO/IEC 26585:2026 standard (clause titles). Descriptions are taken from NIST SP 800-218, which is public information. You can purchase the full standard from https://www.iso.org/standard/93532.html
 - model: conformity.framework
   fields:
-    name: "ISO26585 - Secure Software Development Framework"
+    name: "ISO 26585:2026 - Secure software development framework"
     version: "2026"
-    publish_by: "ISO/IEC"
+    publish_by: "ISO"
     type: INT
     language: en
     source_url: "https://www.iso.org/standard/93532.html"
@@ -15,10 +15,10 @@
     name: "ISO26585"
     order: 1
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent: null
-    title: ISO/IEC 26585:2026 — Secure software development framework
+    title: "ISO 26585:2026 - Secure software development framework"
     description: Information technology — Cybersecurity — Secure software development
       framework. A core set of high-level secure software development practices that
       can be integrated into any SDLC. Adopted under the JTC 1 PAS procedure from
@@ -33,7 +33,7 @@
     name: "ISO26585-5"
     order: 1
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585"
@@ -52,7 +52,7 @@
     name: "ISO26585-5-1"
     order: 1
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-5"
@@ -73,7 +73,7 @@
     name: "ISO26585-5-1-1"
     order: 1
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-5-1"
@@ -92,7 +92,7 @@
     name: "ISO26585-5-1-2"
     order: 2
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-5-1"
@@ -109,7 +109,7 @@
     name: "ISO26585-5-1-3"
     order: 3
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-5-1"
@@ -127,7 +127,7 @@
     name: "ISO26585-5-2"
     order: 2
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-5"
@@ -145,7 +145,7 @@
     name: "ISO26585-5-2-1"
     order: 1
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-5-2"
@@ -163,7 +163,7 @@
     name: "ISO26585-5-2-2"
     order: 2
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-5-2"
@@ -181,7 +181,7 @@
     name: "ISO26585-5-2-3"
     order: 3
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-5-2"
@@ -199,7 +199,7 @@
     name: "ISO26585-5-3"
     order: 3
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-5"
@@ -220,7 +220,7 @@
     name: "ISO26585-5-3-1"
     order: 1
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-5-3"
@@ -238,7 +238,7 @@
     name: "ISO26585-5-3-2"
     order: 2
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-5-3"
@@ -255,7 +255,7 @@
     name: "ISO26585-5-3-3"
     order: 3
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-5-3"
@@ -272,7 +272,7 @@
     name: "ISO26585-5-4"
     order: 4
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-5"
@@ -290,7 +290,7 @@
     name: "ISO26585-5-4-1"
     order: 1
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-5-4"
@@ -307,7 +307,7 @@
     name: "ISO26585-5-4-2"
     order: 2
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-5-4"
@@ -324,7 +324,7 @@
     name: "ISO26585-5-5"
     order: 5
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-5"
@@ -344,7 +344,7 @@
     name: "ISO26585-5-5-1"
     order: 1
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-5-5"
@@ -360,7 +360,7 @@
     name: "ISO26585-5-5-2"
     order: 2
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-5-5"
@@ -378,7 +378,7 @@
     name: "ISO26585-6"
     order: 2
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585"
@@ -395,7 +395,7 @@
     name: "ISO26585-6-1"
     order: 1
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-6"
@@ -415,7 +415,7 @@
     name: "ISO26585-6-1-1"
     order: 1
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-6-1"
@@ -433,7 +433,7 @@
     name: "ISO26585-6-2"
     order: 2
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-6"
@@ -450,7 +450,7 @@
     name: "ISO26585-6-2-1"
     order: 1
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-6-2"
@@ -467,7 +467,7 @@
     name: "ISO26585-6-3"
     order: 3
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-6"
@@ -484,7 +484,7 @@
     name: "ISO26585-6-3-1"
     order: 1
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-6-3"
@@ -502,7 +502,7 @@
     name: "ISO26585-6-3-2"
     order: 2
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-6-3"
@@ -519,7 +519,7 @@
     name: "ISO26585-7"
     order: 3
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585"
@@ -536,7 +536,7 @@
     name: "ISO26585-7-1"
     order: 1
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-7"
@@ -558,7 +558,7 @@
     name: "ISO26585-7-1-1"
     order: 1
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-7-1"
@@ -575,7 +575,7 @@
     name: "ISO26585-7-1-2"
     order: 2
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-7-1"
@@ -592,7 +592,7 @@
     name: "ISO26585-7-1-3"
     order: 3
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-7-1"
@@ -612,7 +612,7 @@
     name: "ISO26585-7-2"
     order: 2
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-7"
@@ -630,7 +630,7 @@
     name: "ISO26585-7-2-1"
     order: 1
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-7-2"
@@ -649,7 +649,7 @@
     name: "ISO26585-7-3"
     order: 3
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-7"
@@ -670,7 +670,7 @@
     name: "ISO26585-7-3-1"
     order: 1
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-7-3"
@@ -688,7 +688,7 @@
     name: "ISO26585-7-3-2"
     order: 2
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-7-3"
@@ -706,7 +706,7 @@
     name: "ISO26585-7-3-3"
     order: 3
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-7-3"
@@ -724,7 +724,7 @@
     name: "ISO26585-7-4"
     order: 4
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-7"
@@ -742,7 +742,7 @@
     name: "ISO26585-7-4-1"
     order: 1
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-7-4"
@@ -759,7 +759,7 @@
     name: "ISO26585-7-5"
     order: 5
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-7"
@@ -777,7 +777,7 @@
     name: "ISO26585-7-5-1"
     order: 1
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-7-5"
@@ -794,7 +794,7 @@
     name: "ISO26585-7-5-2"
     order: 2
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-7-5"
@@ -812,7 +812,7 @@
     name: "ISO26585-7-6"
     order: 6
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-7"
@@ -833,7 +833,7 @@
     name: "ISO26585-7-6-1"
     order: 1
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-7-6"
@@ -852,7 +852,7 @@
     name: "ISO26585-7-6-2"
     order: 2
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-7-6"
@@ -870,7 +870,7 @@
     name: "ISO26585-7-7"
     order: 7
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-7"
@@ -892,7 +892,7 @@
     name: "ISO26585-7-7-1"
     order: 1
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-7-7"
@@ -910,7 +910,7 @@
     name: "ISO26585-7-7-2"
     order: 2
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-7-7"
@@ -928,7 +928,7 @@
     name: "ISO26585-7-8"
     order: 8
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-7"
@@ -946,7 +946,7 @@
     name: "ISO26585-7-8-1"
     order: 1
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-7-8"
@@ -965,7 +965,7 @@
     name: "ISO26585-7-8-2"
     order: 2
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-7-8"
@@ -982,7 +982,7 @@
     name: "ISO26585-8"
     order: 4
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585"
@@ -1000,7 +1000,7 @@
     name: "ISO26585-8-1"
     order: 1
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-8"
@@ -1018,7 +1018,7 @@
     name: "ISO26585-8-1-1"
     order: 1
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-8-1"
@@ -1036,7 +1036,7 @@
     name: "ISO26585-8-1-2"
     order: 2
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-8-1"
@@ -1053,7 +1053,7 @@
     name: "ISO26585-8-1-3"
     order: 3
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-8-1"
@@ -1071,7 +1071,7 @@
     name: "ISO26585-8-2"
     order: 2
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-8"
@@ -1088,7 +1088,7 @@
     name: "ISO26585-8-2-1"
     order: 1
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-8-2"
@@ -1105,7 +1105,7 @@
     name: "ISO26585-8-2-2"
     order: 2
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-8-2"
@@ -1121,7 +1121,7 @@
     name: "ISO26585-8-3"
     order: 3
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-8"
@@ -1137,7 +1137,7 @@
     name: "ISO26585-8-3-1"
     order: 1
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-8-3"
@@ -1153,7 +1153,7 @@
     name: "ISO26585-8-3-2"
     order: 2
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-8-3"
@@ -1170,7 +1170,7 @@
     name: "ISO26585-8-3-3"
     order: 3
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-8-3"
@@ -1188,7 +1188,7 @@
     name: "ISO26585-8-3-4"
     order: 4
     framework:
-    - "ISO26585 - Secure Software Development Framework"
+    - "ISO 26585:2026 - Secure software development framework"
     - "2026"
     parent:
     - "ISO26585-8-3"

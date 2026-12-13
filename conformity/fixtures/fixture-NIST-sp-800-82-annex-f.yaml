@@ -3,7 +3,7 @@
 # Source copyright: NIST
 - model: conformity.framework
   fields:
-    name: "SP 800-82 - OT Security Controls (Appendix F)"
+    name: "SP 800-82 - Operational Technology Security - Annex F"
     version: "0"
     publish_by: "NIST"
     type: RECO
@@ -15,7 +15,7 @@
     name: "80082F"
     order: 1
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent: null
     title: NIST SP 800-82 Annex F
@@ -43,7 +43,7 @@
     name: "80082F-AC"
     order: 1
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F"
@@ -59,7 +59,7 @@
     name: "80082F-AC-1"
     order: 1
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-AC"
@@ -78,7 +78,7 @@
     name: "80082F-AC-2"
     order: 2
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-AC"
@@ -96,7 +96,7 @@
     name: "80082F-AC-3"
     order: 3
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-AC"
@@ -114,7 +114,7 @@
     name: "80082F-AC-4"
     order: 4
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-AC"
@@ -132,7 +132,7 @@
     name: "80082F-AC-5"
     order: 5
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-AC"
@@ -150,7 +150,7 @@
     name: "80082F-AC-6"
     order: 6
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-AC"
@@ -168,7 +168,7 @@
     name: "80082F-AC-7"
     order: 7
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-AC"
@@ -185,7 +185,7 @@
     name: "80082F-AC-8"
     order: 8
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-AC"
@@ -203,7 +203,7 @@
     name: "80082F-AC-10"
     order: 9
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-AC"
@@ -220,7 +220,7 @@
     name: "80082F-AC-11"
     order: 10
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-AC"
@@ -237,7 +237,7 @@
     name: "80082F-AC-12"
     order: 11
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-AC"
@@ -254,7 +254,7 @@
     name: "80082F-AC-14"
     order: 12
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-AC"
@@ -272,7 +272,7 @@
     name: "80082F-AC-17"
     order: 13
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-AC"
@@ -289,7 +289,7 @@
     name: "80082F-AC-18"
     order: 14
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-AC"
@@ -306,7 +306,7 @@
     name: "80082F-AC-19"
     order: 15
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-AC"
@@ -323,7 +323,7 @@
     name: "80082F-AC-20"
     order: 16
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-AC"
@@ -340,7 +340,7 @@
     name: "80082F-AC-21"
     order: 17
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-AC"
@@ -358,7 +358,7 @@
     name: "80082F-AC-22"
     order: 18
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-AC"
@@ -376,7 +376,7 @@
     name: "80082F-AT"
     order: 2
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F"
@@ -392,7 +392,7 @@
     name: "80082F-AT-1"
     order: 1
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-AT"
@@ -412,7 +412,7 @@
     name: "80082F-AT-2"
     order: 2
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-AT"
@@ -433,7 +433,7 @@
     name: "80082F-AT-2(2)"
     order: 3
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-AT"
@@ -449,7 +449,7 @@
     name: "80082F-AT-2(3)"
     order: 4
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-AT"
@@ -465,7 +465,7 @@
     name: "80082F-AT-2(4)"
     order: 5
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-AT"
@@ -484,7 +484,7 @@
     name: "80082F-AT-3"
     order: 6
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-AT"
@@ -504,7 +504,7 @@
     name: "80082F-AT-4"
     order: 7
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-AT"
@@ -523,7 +523,7 @@
     name: "80082F-AU"
     order: 3
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F"
@@ -539,7 +539,7 @@
     name: "80082F-AU-1"
     order: 1
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-AU"
@@ -558,7 +558,7 @@
     name: "80082F-AU-2"
     order: 2
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-AU"
@@ -577,7 +577,7 @@
     name: "80082F-AU-3"
     order: 3
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-AU"
@@ -595,7 +595,7 @@
     name: "80082F-AU-4"
     order: 4
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-AU"
@@ -613,7 +613,7 @@
     name: "80082F-AU-5"
     order: 5
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-AU"
@@ -631,7 +631,7 @@
     name: "80082F-AU-6"
     order: 6
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-AU"
@@ -650,7 +650,7 @@
     name: "80082F-AU-7"
     order: 7
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-AU"
@@ -668,7 +668,7 @@
     name: "80082F-AU-8"
     order: 8
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-AU"
@@ -686,7 +686,7 @@
     name: "80082F-AU-9"
     order: 9
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-AU"
@@ -704,7 +704,7 @@
     name: "80082F-AU-10"
     order: 10
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-AU"
@@ -722,7 +722,7 @@
     name: "80082F-AU-11"
     order: 11
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-AU"
@@ -741,7 +741,7 @@
     name: "80082F-AU-12"
     order: 12
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-AU"
@@ -759,7 +759,7 @@
     name: "80082F-CA"
     order: 4
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F"
@@ -775,7 +775,7 @@
     name: "80082F-CA-1"
     order: 1
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-CA"
@@ -795,7 +795,7 @@
     name: "80082F-CA-2"
     order: 2
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-CA"
@@ -816,7 +816,7 @@
     name: "80082F-CA-3"
     order: 3
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-CA"
@@ -837,7 +837,7 @@
     name: "80082F-CA-5"
     order: 4
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-CA"
@@ -857,7 +857,7 @@
     name: "80082F-CA-6"
     order: 5
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-CA"
@@ -877,7 +877,7 @@
     name: "80082F-CA-7"
     order: 6
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-CA"
@@ -897,7 +897,7 @@
     name: "80082F-CA-8"
     order: 7
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-CA"
@@ -917,7 +917,7 @@
     name: "80082F-CA-9"
     order: 8
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-CA"
@@ -936,7 +936,7 @@
     name: "80082F-CM"
     order: 5
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F"
@@ -952,7 +952,7 @@
     name: "80082F-CM-1"
     order: 1
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-CM"
@@ -972,7 +972,7 @@
     name: "80082F-CM-2"
     order: 2
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-CM"
@@ -991,7 +991,7 @@
     name: "80082F-CM-3"
     order: 3
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-CM"
@@ -1010,7 +1010,7 @@
     name: "80082F-CM-4"
     order: 4
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-CM"
@@ -1029,7 +1029,7 @@
     name: "80082F-CM-5"
     order: 5
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-CM"
@@ -1048,7 +1048,7 @@
     name: "80082F-CM-6"
     order: 6
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-CM"
@@ -1067,7 +1067,7 @@
     name: "80082F-CM-7"
     order: 7
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-CM"
@@ -1086,7 +1086,7 @@
     name: "80082F-CM-8"
     order: 8
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-CM"
@@ -1105,7 +1105,7 @@
     name: "80082F-CM-9"
     order: 9
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-CM"
@@ -1124,7 +1124,7 @@
     name: "80082F-CP"
     order: 6
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F"
@@ -1140,7 +1140,7 @@
     name: "80082F-CP-1"
     order: 1
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-CP"
@@ -1160,7 +1160,7 @@
     name: "80082F-CP-2"
     order: 2
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-CP"
@@ -1181,7 +1181,7 @@
     name: "80082F-CP-3"
     order: 3
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-CP"
@@ -1200,7 +1200,7 @@
     name: "80082F-CP-4"
     order: 4
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-CP"
@@ -1219,7 +1219,7 @@
     name: "80082F-CP-6"
     order: 5
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-CP"
@@ -1239,7 +1239,7 @@
     name: "80082F-CP-7"
     order: 6
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-CP"
@@ -1259,7 +1259,7 @@
     name: "80082F-CP-8"
     order: 7
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-CP"
@@ -1279,7 +1279,7 @@
     name: "80082F-CP-9"
     order: 8
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-CP"
@@ -1298,7 +1298,7 @@
     name: "80082F-CP-10"
     order: 9
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-CP"
@@ -1317,7 +1317,7 @@
     name: "80082F-CP-12"
     order: 10
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-CP"
@@ -1338,7 +1338,7 @@
     name: "80082F-IA"
     order: 7
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F"
@@ -1354,7 +1354,7 @@
     name: "80082F-IA-1"
     order: 1
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-IA"
@@ -1373,7 +1373,7 @@
     name: "80082F-IA-2"
     order: 2
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-IA"
@@ -1392,7 +1392,7 @@
     name: "80082F-IA-2(1)"
     order: 3
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-IA"
@@ -1408,7 +1408,7 @@
     name: "80082F-IA-2(2)"
     order: 4
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-IA"
@@ -1424,7 +1424,7 @@
     name: "80082F-IA-2(5)"
     order: 5
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-IA"
@@ -1441,7 +1441,7 @@
     name: "80082F-IA-2(8)"
     order: 6
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-IA"
@@ -1457,7 +1457,7 @@
     name: "80082F-IA-2(12)"
     order: 7
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-IA"
@@ -1473,7 +1473,7 @@
     name: "80082F-IA-3"
     order: 8
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-IA"
@@ -1492,7 +1492,7 @@
     name: "80082F-IA-3(1)"
     order: 9
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-IA"
@@ -1508,7 +1508,7 @@
     name: "80082F-IA-3(4)"
     order: 10
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-IA"
@@ -1524,7 +1524,7 @@
     name: "80082F-IA-4"
     order: 11
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-IA"
@@ -1542,7 +1542,7 @@
     name: "80082F-IA-4(4)"
     order: 12
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-IA"
@@ -1558,7 +1558,7 @@
     name: "80082F-IA-5"
     order: 13
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-IA"
@@ -1577,7 +1577,7 @@
     name: "80082F-IA-5(1)"
     order: 14
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-IA"
@@ -1593,7 +1593,7 @@
     name: "80082F-IA-5(2)"
     order: 15
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-IA"
@@ -1609,7 +1609,7 @@
     name: "80082F-IA-5(6)"
     order: 16
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-IA"
@@ -1625,7 +1625,7 @@
     name: "80082F-IA-6"
     order: 17
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-IA"
@@ -1643,7 +1643,7 @@
     name: "80082F-IA-7"
     order: 18
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-IA"
@@ -1662,7 +1662,7 @@
     name: "80082F-IA-8"
     order: 19
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-IA"
@@ -1680,7 +1680,7 @@
     name: "80082F-IA-8(1)"
     order: 20
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-IA"
@@ -1696,7 +1696,7 @@
     name: "80082F-IA-8(2)"
     order: 21
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-IA"
@@ -1712,7 +1712,7 @@
     name: "80082F-IA-8(4)"
     order: 22
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-IA"
@@ -1728,7 +1728,7 @@
     name: "80082F-IA-11"
     order: 23
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-IA"
@@ -1746,7 +1746,7 @@
     name: "80082F-IA-12"
     order: 24
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-IA"
@@ -1764,7 +1764,7 @@
     name: "80082F-IR"
     order: 8
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F"
@@ -1780,7 +1780,7 @@
     name: "80082F-IR-1"
     order: 1
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-IR"
@@ -1799,7 +1799,7 @@
     name: "80082F-IR-2"
     order: 2
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-IR"
@@ -1817,7 +1817,7 @@
     name: "80082F-IR-3"
     order: 3
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-IR"
@@ -1836,7 +1836,7 @@
     name: "80082F-IR-4"
     order: 4
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-IR"
@@ -1856,7 +1856,7 @@
     name: "80082F-IR-5"
     order: 5
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-IR"
@@ -1875,7 +1875,7 @@
     name: "80082F-IR-6"
     order: 6
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-IR"
@@ -1895,7 +1895,7 @@
     name: "80082F-IR-7"
     order: 7
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-IR"
@@ -1914,7 +1914,7 @@
     name: "80082F-IR-8"
     order: 8
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-IR"
@@ -1933,7 +1933,7 @@
     name: "80082F-MA"
     order: 9
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F"
@@ -1949,7 +1949,7 @@
     name: "80082F-MA-1"
     order: 1
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-MA"
@@ -1969,7 +1969,7 @@
     name: "80082F-MA-2"
     order: 2
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-MA"
@@ -1989,7 +1989,7 @@
     name: "80082F-MA-3"
     order: 3
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-MA"
@@ -2009,7 +2009,7 @@
     name: "80082F-MA-4"
     order: 4
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-MA"
@@ -2029,7 +2029,7 @@
     name: "80082F-MA-5"
     order: 5
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-MA"
@@ -2049,7 +2049,7 @@
     name: "80082F-MA-6"
     order: 6
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-MA"
@@ -2070,7 +2070,7 @@
     name: "80082F-MA-7"
     order: 7
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-MA"
@@ -2091,7 +2091,7 @@
     name: "80082F-MP"
     order: 10
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F"
@@ -2107,7 +2107,7 @@
     name: "80082F-MP-1"
     order: 1
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-MP"
@@ -2127,7 +2127,7 @@
     name: "80082F-MP-2"
     order: 2
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-MP"
@@ -2145,7 +2145,7 @@
     name: "80082F-MP-3"
     order: 3
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-MP"
@@ -2165,7 +2165,7 @@
     name: "80082F-MP-4"
     order: 4
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-MP"
@@ -2184,7 +2184,7 @@
     name: "80082F-MP-5"
     order: 5
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-MP"
@@ -2203,7 +2203,7 @@
     name: "80082F-MP-6"
     order: 6
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-MP"
@@ -2223,7 +2223,7 @@
     name: "80082F-MP-7"
     order: 7
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-MP"
@@ -2242,7 +2242,7 @@
     name: "80082F-PE"
     order: 11
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F"
@@ -2258,7 +2258,7 @@
     name: "80082F-PE-1"
     order: 1
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-PE"
@@ -2279,7 +2279,7 @@
     name: "80082F-PE-2"
     order: 2
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-PE"
@@ -2298,7 +2298,7 @@
     name: "80082F-PE-3"
     order: 3
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-PE"
@@ -2317,7 +2317,7 @@
     name: "80082F-PE-6"
     order: 4
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-PE"
@@ -2335,7 +2335,7 @@
     name: "80082F-PE-8"
     order: 5
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-PE"
@@ -2353,7 +2353,7 @@
     name: "80082F-PE-9"
     order: 6
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-PE"
@@ -2372,7 +2372,7 @@
     name: "80082F-PE-10"
     order: 7
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-PE"
@@ -2391,7 +2391,7 @@
     name: "80082F-PE-11"
     order: 8
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-PE"
@@ -2409,7 +2409,7 @@
     name: "80082F-PE-12"
     order: 9
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-PE"
@@ -2428,7 +2428,7 @@
     name: "80082F-PE-13"
     order: 10
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-PE"
@@ -2447,7 +2447,7 @@
     name: "80082F-PE-14"
     order: 11
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-PE"
@@ -2466,7 +2466,7 @@
     name: "80082F-PE-15"
     order: 12
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-PE"
@@ -2484,7 +2484,7 @@
     name: "80082F-PL"
     order: 12
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F"
@@ -2500,7 +2500,7 @@
     name: "80082F-PL-1"
     order: 1
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-PL"
@@ -2521,7 +2521,7 @@
     name: "80082F-PL-2"
     order: 2
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-PL"
@@ -2542,7 +2542,7 @@
     name: "80082F-PL-4"
     order: 3
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-PL"
@@ -2561,7 +2561,7 @@
     name: "80082F-PL-7"
     order: 4
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-PL"
@@ -2580,7 +2580,7 @@
     name: "80082F-PL-8"
     order: 5
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-PL"
@@ -2599,7 +2599,7 @@
     name: "80082F-PL-9"
     order: 6
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-PL"
@@ -2618,7 +2618,7 @@
     name: "80082F-PL-10"
     order: 7
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-PL"
@@ -2637,7 +2637,7 @@
     name: "80082F-PM"
     order: 13
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F"
@@ -2653,7 +2653,7 @@
     name: "80082F-PM-1"
     order: 1
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-PM"
@@ -2675,7 +2675,7 @@
     name: "80082F-PM-2"
     order: 2
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-PM"
@@ -2694,7 +2694,7 @@
     name: "80082F-PM-3"
     order: 3
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-PM"
@@ -2714,7 +2714,7 @@
     name: "80082F-PM-4"
     order: 4
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-PM"
@@ -2733,7 +2733,7 @@
     name: "80082F-PM-5"
     order: 5
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-PM"
@@ -2752,7 +2752,7 @@
     name: "80082F-PM-6"
     order: 6
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-PM"
@@ -2772,7 +2772,7 @@
     name: "80082F-PS"
     order: 14
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F"
@@ -2788,7 +2788,7 @@
     name: "80082F-PS-1"
     order: 1
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-PS"
@@ -2808,7 +2808,7 @@
     name: "80082F-PS-2"
     order: 2
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-PS"
@@ -2828,7 +2828,7 @@
     name: "80082F-PS-3"
     order: 3
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-PS"
@@ -2847,7 +2847,7 @@
     name: "80082F-PS-4"
     order: 4
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-PS"
@@ -2867,7 +2867,7 @@
     name: "80082F-PS-5"
     order: 5
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-PS"
@@ -2886,7 +2886,7 @@
     name: "80082F-PS-6"
     order: 6
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-PS"
@@ -2906,7 +2906,7 @@
     name: "80082F-PS-7"
     order: 7
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-PS"
@@ -2925,7 +2925,7 @@
     name: "80082F-PS-8"
     order: 8
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-PS"
@@ -2944,7 +2944,7 @@
     name: "80082F-PS-9"
     order: 9
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-PS"
@@ -2964,7 +2964,7 @@
     name: "80082F-RA"
     order: 15
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F"
@@ -2980,7 +2980,7 @@
     name: "80082F-RA-1"
     order: 1
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-RA"
@@ -3000,7 +3000,7 @@
     name: "80082F-RA-2"
     order: 2
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-RA"
@@ -3020,7 +3020,7 @@
     name: "80082F-RA-3"
     order: 3
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-RA"
@@ -3040,7 +3040,7 @@
     name: "80082F-RA-5"
     order: 4
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-RA"
@@ -3061,7 +3061,7 @@
     name: "80082F-RA-9"
     order: 5
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-RA"
@@ -3081,7 +3081,7 @@
     name: "80082F-SA"
     order: 16
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F"
@@ -3097,7 +3097,7 @@
     name: "80082F-SA-1"
     order: 1
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SA"
@@ -3116,7 +3116,7 @@
     name: "80082F-SA-2"
     order: 2
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SA"
@@ -3136,7 +3136,7 @@
     name: "80082F-SA-3"
     order: 3
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SA"
@@ -3156,7 +3156,7 @@
     name: "80082F-SA-4"
     order: 4
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SA"
@@ -3176,7 +3176,7 @@
     name: "80082F-SA-5"
     order: 5
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SA"
@@ -3196,7 +3196,7 @@
     name: "80082F-SC"
     order: 17
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F"
@@ -3212,7 +3212,7 @@
     name: "80082F-SC-1"
     order: 1
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SC"
@@ -3232,7 +3232,7 @@
     name: "80082F-SC-2"
     order: 2
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SC"
@@ -3252,7 +3252,7 @@
     name: "80082F-SC-3"
     order: 3
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SC"
@@ -3272,7 +3272,7 @@
     name: "80082F-SC-4"
     order: 4
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SC"
@@ -3292,7 +3292,7 @@
     name: "80082F-SC-5"
     order: 5
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SC"
@@ -3312,7 +3312,7 @@
     name: "80082F-SC-7"
     order: 6
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SC"
@@ -3331,7 +3331,7 @@
     name: "80082F-SC-8"
     order: 7
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SC"
@@ -3350,7 +3350,7 @@
     name: "80082F-SC-10"
     order: 8
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SC"
@@ -3369,7 +3369,7 @@
     name: "80082F-SC-12"
     order: 9
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SC"
@@ -3389,7 +3389,7 @@
     name: "80082F-SC-15"
     order: 10
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SC"
@@ -3409,7 +3409,7 @@
     name: "80082F-SC-28"
     order: 11
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SC"
@@ -3428,7 +3428,7 @@
     name: "80082F-SC-45"
     order: 12
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SC"
@@ -3448,7 +3448,7 @@
     name: "80082F-SC-47"
     order: 13
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SC"
@@ -3468,7 +3468,7 @@
     name: "80082F-SI"
     order: 18
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F"
@@ -3484,7 +3484,7 @@
     name: "80082F-SI-1"
     order: 1
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SI"
@@ -3504,7 +3504,7 @@
     name: "80082F-SI-2"
     order: 2
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SI"
@@ -3525,7 +3525,7 @@
     name: "80082F-SI-3"
     order: 3
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SI"
@@ -3545,7 +3545,7 @@
     name: "80082F-SI-4"
     order: 4
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SI"
@@ -3565,7 +3565,7 @@
     name: "80082F-SI-5"
     order: 5
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SI"
@@ -3585,7 +3585,7 @@
     name: "80082F-SI-6"
     order: 6
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SI"
@@ -3604,7 +3604,7 @@
     name: "80082F-SI-7"
     order: 7
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SI"
@@ -3623,7 +3623,7 @@
     name: "80082F-SI-8"
     order: 8
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SI"
@@ -3642,7 +3642,7 @@
     name: "80082F-SI-10"
     order: 9
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SI"
@@ -3662,7 +3662,7 @@
     name: "80082F-SI-11"
     order: 10
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SI"
@@ -3681,7 +3681,7 @@
     name: "80082F-SI-12"
     order: 11
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SI"
@@ -3700,7 +3700,7 @@
     name: "80082F-SI-13"
     order: 12
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SI"
@@ -3719,7 +3719,7 @@
     name: "80082F-SR"
     order: 19
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F"
@@ -3735,7 +3735,7 @@
     name: "80082F-SR-1"
     order: 1
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SR"
@@ -3754,7 +3754,7 @@
     name: "80082F-SR-2"
     order: 2
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SR"
@@ -3774,7 +3774,7 @@
     name: "80082F-SR-3"
     order: 3
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SR"
@@ -3793,7 +3793,7 @@
     name: "80082F-SR-5"
     order: 4
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SR"
@@ -3813,7 +3813,7 @@
     name: "80082F-SR-6"
     order: 5
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SR"
@@ -3832,7 +3832,7 @@
     name: "80082F-SR-8"
     order: 6
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SR"
@@ -3853,7 +3853,7 @@
     name: "80082F-SR-9"
     order: 7
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SR"
@@ -3873,7 +3873,7 @@
     name: "80082F-SR-10"
     order: 8
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SR"
@@ -3893,7 +3893,7 @@
     name: "80082F-SR-11"
     order: 9
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SR"
@@ -3913,7 +3913,7 @@
     name: "80082F-SR-12"
     order: 10
     framework:
-    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "SP 800-82 - Operational Technology Security - Annex F"
     - "0"
     parent:
     - "80082F-SR"

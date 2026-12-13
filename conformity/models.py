@@ -198,7 +198,7 @@ class Requirement(MPTTModel):
     A Requirement is not representing the conformity level, see Conformity class.
     """
     objects = RequirementManager()
-    code = models.CharField(max_length=10, blank=True)
+    code = models.CharField(max_length=32, blank=True)
     name = models.CharField(max_length=255, blank=True, unique=True)
     order = models.IntegerField(default=1)
     framework = models.ForeignKey(Framework, on_delete=models.CASCADE, related_name='requirements')
