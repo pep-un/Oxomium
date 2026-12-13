@@ -1,7 +1,6 @@
 name: Docker Publish
 
-# Docker publication is handled by release.yml when a GitHub Release is
-# published. Keep this workflow available for explicit manual publication.
+# Manual development images use a separate tag namespace from releases.
 on:
   workflow_dispatch:
 
@@ -28,8 +27,8 @@ jobs:
         with:
           images: docker.io/pepun/oxomium
           tags: |
-            type=ref,event=branch
-            type=sha
+            type=ref,event=branch,prefix=dev-
+            type=sha,prefix=dev-sha-
           flavor: |
             latest=false
 
