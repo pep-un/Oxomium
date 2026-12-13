@@ -1,12 +1,13 @@
 from cProfile import label
 from random import choices
 
+from taggit.models import Tag
 from auditlog.models import LogEntry
 from django.contrib.auth import get_user_model
 from django.contrib.contenttypes.models import ContentType
 from django.db.models import Q
 from django import forms
-from django_filters import FilterSet, CharFilter, DateFilter, ModelChoiceFilter, ChoiceFilter
+from django_filters import FilterSet, CharFilter, DateFilter, ModelChoiceFilter, ModelMultipleChoiceFilter, ChoiceFilter
 from .models import Action, Attachment, Control, ControlPoint, Conformity, Finding, Requirement, Framework, Organization, Audit, \
     Indicator, IndicatorPoint
 from .services.conformity_associations import associated_queryset
@@ -82,6 +83,7 @@ class ControlPointFilter(FilterSet):
         fields = ['status', 'control', 'control__frequency', 'action']
 
 class FrameworkFilter(FilterSet):
+    tags = ModelMultipleChoiceFilter(field_name='tags', queryset=Tag.objects.order_by('name'), label='Tags', distinct=True)
     name = CharFilter(lookup_expr='icontains', label="Name")
     publish_by = CharFilter(lookup_expr='icontains', label="Publish by")
     type = ChoiceFilter(choices=Framework.Type.choices, label='Type')
@@ -89,7 +91,7 @@ class FrameworkFilter(FilterSet):
 
     class Meta:
         model = Framework
-        fields = [ 'name', 'version', 'language', 'publish_by', 'type' ]
+        fields = [ 'name', 'version', 'language', 'publish_by', 'type', 'tags' ]
 
 class OrganizationFilter(FilterSet):
     name = CharFilter(lookup_expr='icontains', label="Name")

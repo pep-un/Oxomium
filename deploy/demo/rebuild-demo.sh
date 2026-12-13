@@ -282,7 +282,7 @@ for name in ("data", "media", "staticfiles", "run"):
             os.unlink(entry.path)
 ' "$device"
 
-log 'Migrating, loading released fixtures, provisioning demo account and refreshing static files'
+log 'Migrating, loading released frameworks and tags, provisioning demo account and refreshing static files'
 compose run --rm --no-deps -T --entrypoint /bin/sh web -ec \
     'python manage.py migrate --no-input && python manage.py initialize_demo && python manage.py collectstatic --clear --no-input && python manage.py smoke_demo'
 log 'Starting initialized application'

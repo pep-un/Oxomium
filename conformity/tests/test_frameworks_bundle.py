@@ -1,8 +1,11 @@
 from pathlib import Path
+from unittest.mock import patch
 
 import yaml
 from django.core.management import call_command
+from django.core.management.base import CommandError
 from django.test import TestCase
+from taggit.models import Tag
 
 from conformity.models import Conformity, Framework, Organization, Requirement
 
@@ -19,6 +22,12 @@ class FrameworksBundleFixtureTests(TestCase):
         call_command('loadframeworks', verbosity=0)
 
         self.assertEqual(Framework.objects.count(), 38)
+        catalog = yaml.safe_load((fixture_dir / 'framework-tags.yaml').read_text(encoding='utf-8'))
+        self.assertEqual(Tag.objects.count(), len(catalog['tags']))
+        self.assertEqual(set(Framework.objects.values_list('name', flat=True)), set(catalog['frameworks']))
+        for framework in Framework.objects.prefetch_related('tags'):
+            self.assertEqual({tag.slug for tag in framework.tags.all()},
+                             set(catalog['frameworks'][framework.name]), framework.name)
         self.assertEqual(Requirement.objects.count(), 8461)
         self.assertEqual(Organization.objects.count(), 0)
         self.assertEqual(Conformity.objects.count(), 0)
@@ -88,6 +97,8 @@ class FrameworksBundleFixtureTests(TestCase):
             pk=7002,
             name='Existing customer organization',
         )
+        existing_framework.tags.add('Customer-specific')
+        Framework.objects.get(name='ISO 27001').tags.add('Local ISO tag')
         original_existing_tree_id = existing_requirement.tree_id
 
         call_command('loadframeworks', verbosity=0)
@@ -100,6 +111,8 @@ class FrameworksBundleFixtureTests(TestCase):
         iso_root = Requirement.objects.get_by_natural_key('27K1')
 
         self.assertEqual(existing_framework.name, 'Existing customer framework')
+        self.assertEqual(set(existing_framework.tags.names()), {'Customer-specific'})
+        self.assertEqual(set(iso_framework.tags.names()), {'ISO', 'Cybersecurity', 'Local ISO tag'})
         self.assertEqual(existing_requirement.name, 'OLD')
         self.assertEqual(existing_requirement.tree_id, original_existing_tree_id)
         self.assertEqual(existing_organization.name, 'Existing customer organization')
@@ -119,3 +132,15 @@ class FrameworksBundleFixtureTests(TestCase):
         self.assertEqual(Framework.objects.count(), 39)
         self.assertEqual(Requirement.objects.count(), 8462)
         self.assertEqual(Organization.objects.count(), 1)
+
+    def test_tag_failure_rolls_back_framework_import(self):
+        def loader(command, *args, **kwargs):
+            if command == 'loaddata':
+                Framework.objects.create(name='Partial framework')
+            else:
+                raise CommandError('tag import failed')
+
+        with patch('conformity.management.commands.loadframeworks.call_command', side_effect=loader):
+            with self.assertRaisesMessage(CommandError, 'tag import failed'):
+                call_command('loadframeworks', verbosity=0)
+        self.assertFalse(Framework.objects.exists())

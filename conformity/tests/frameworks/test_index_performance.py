@@ -5,7 +5,7 @@ from conformity.views import FrameworkIndexView
 
 
 class FrameworkIndexPerformanceTests(TestCase):
-    def test_terminal_count_matches_existing_helper_in_one_query(self):
+    def test_terminal_count_and_prefetched_tags_in_two_queries(self):
         framework = Framework.objects.create(name='Perf tree framework')
         root = Requirement.objects.create(framework=framework, code='PERF-FW')
         node = Requirement.objects.create(framework=framework, parent=root, code='A')
@@ -15,6 +15,15 @@ class FrameworkIndexPerformanceTests(TestCase):
         single = Framework.objects.create(name='Perf single framework')
         Requirement.objects.create(framework=single, code='PERF-SINGLE')
         expected = {item.pk: item.get_requirements_number() for item in (framework, empty, single)}
-        with self.assertNumQueries(1):
-            actual = {item.pk: item.terminal_count for item in FrameworkIndexView().get_queryset()}
+        framework.tags.add('Performance')
+        single.tags.add('Performance', 'Single')
+        with self.assertNumQueries(2):
+            items = list(FrameworkIndexView().get_queryset())
+            actual = {item.pk: item.terminal_count for item in items}
+            tags = {item.pk: {tag.name for tag in item.tags.all()} for item in items}
         self.assertEqual(actual, expected)
+        self.assertEqual(tags, {
+            framework.pk: {'Performance'},
+            empty.pk: set(),
+            single.pk: {'Performance', 'Single'},
+        })

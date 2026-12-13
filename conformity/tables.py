@@ -243,6 +243,17 @@ class OrganizationTable(BaseRichTable):
 
 
 class FrameworkTable(BaseRichTable):
+    tags = tables.TemplateColumn(
+        verbose_name="Tags",
+        template_code="""
+            {% for tag in record.tags.all %}
+                <span class="badge text-bg-light border me-1 mb-1">{{ tag.name }}</span>
+            {% empty %}
+                <span class="text-muted">—</span>
+            {% endfor %}
+        """,
+        orderable=False,
+    )
     name = tables.Column(
         verbose_name="Name",
         linkify=("conformity:framework_detail", [A("pk")]),
@@ -261,7 +272,7 @@ class FrameworkTable(BaseRichTable):
 
     class Meta(BaseRichTable.Meta):
         model = Framework
-        fields = ("name", "version", "language", "publish_by", "type")
+        fields = ("name", "version", "language", "publish_by", "type", "tags")
 
 
 class ConformityTable(BaseRichTable):

@@ -65,6 +65,24 @@ docker compose ps
 
 The Oxomium container entrypoint runs migrations and `collectstatic` before starting Gunicorn.
 
+## Update tags on existing reference frameworks
+
+After upgrading to a release that supports framework tags, apply the curated catalog to already imported frameworks without reloading their requirements. This is an explicit, repeatable operation that preserves existing tags and matches frameworks by name.
+
+Manual Linux:
+
+```shell
+sudo -u www-data .venv/bin/python manage.py tagframeworks
+```
+
+Docker:
+
+```shell
+docker compose exec web python manage.py tagframeworks
+```
+
+For a new database, use `loadframeworks` instead to import the complete reference bundle including tags. Neither migrations nor ordinary container startup load optional reference data automatically.
+
 ## Production checks
 
 Run Django's deployment checks using the same production configuration as the deployed application:
@@ -87,7 +105,8 @@ Also verify:
 - authentication works;
 - static assets load;
 - the application and reverse-proxy logs contain no new errors;
-- expected data is present after the migration.
+- expected data is present after the migration;
+- bundled frameworks display their curated tags after the explicit import.
 
 For manual deployments:
 

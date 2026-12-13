@@ -53,6 +53,7 @@ SECURE_HSTS_PRELOAD = config('SECURE_HSTS_PRELOAD', default=False, cast=bool)
 
 INSTALLED_APPS = [
     'django_filters',
+    'taggit',
     'auditlog',
     'conformity.apps.ConformityConfig',
     'import_export',

@@ -3,6 +3,7 @@ Customize Django Admin Site to manage my Models instances
 """
 
 from django.contrib import admin
+from taggit.models import Tag
 from django import forms
 from django.db import transaction
 from import_export import resources
@@ -45,8 +46,21 @@ class FrameworkResources(resources.ModelResource):
         model = Framework
 
 
+class FrameworkAdminForm(forms.ModelForm):
+    tags = forms.ModelMultipleChoiceField(
+        queryset=Tag.objects.order_by('name'), required=False,
+        help_text='Select tags from the administrator-managed catalog.',
+    )
+
+    class Meta:
+        model = Framework
+        fields = '__all__'
+
+
 class FrameworkAdmin(ImportExportModelAdmin):
+    form = FrameworkAdminForm
     ressource_class = Framework
+    list_filter = ('tags',)
 
 
 class RequirementResources(resources.ModelResource):

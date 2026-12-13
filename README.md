@@ -36,7 +36,13 @@ cp .env.example .env
 docker compose up --build
 ```
 
-The default Compose file is `compose.yaml`.
+The default Compose file is `compose.yaml`. Once the stack is running, optionally import the bundled reference frameworks and curated tags:
+
+```shell
+docker compose exec web python manage.py loadframeworks
+```
+
+For an existing reference dataset, use `docker compose exec web python manage.py tagframeworks` to add curated tags without reloading requirements.
 
 For production deployments, use an explicit Oxomium release tag instead of `latest` and follow one of the deployment guides above.
 

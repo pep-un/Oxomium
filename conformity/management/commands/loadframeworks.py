@@ -3,13 +3,14 @@ from pathlib import Path
 import yaml
 from django.core.management import call_command
 from django.core.management.base import BaseCommand, CommandError
+from django.db import transaction
 
 
 FIXTURE_DIR = Path(__file__).resolve().parents[2] / 'fixtures'
 
 
 class Command(BaseCommand):
-    help = 'Load all reference frameworks listed in conformity/fixtures/frameworks.yaml.'
+    help = 'Load all bundled reference frameworks and their curated tags.'
 
     def add_arguments(self, parser):
         parser.add_argument('--database', default='default')
@@ -43,9 +44,12 @@ class Command(BaseCommand):
         if missing:
             raise CommandError(f'Missing framework fixture files: {", ".join(missing)}')
 
-        call_command(
-            'loaddata',
-            *(str(path) for path in fixture_paths),
-            database=options['database'],
-            verbosity=options['verbosity'],
-        )
+        with transaction.atomic(using=options['database']):
+            call_command(
+                'loaddata',
+                *(str(path) for path in fixture_paths),
+                database=options['database'],
+                verbosity=options['verbosity'],
+            )
+            call_command('tagframeworks', database=options['database'],
+                         verbosity=options['verbosity'])

@@ -4,7 +4,8 @@ from django.template.loader import render_to_string
 from constance.test import override_config
 from django.urls import reverse
 
-from conformity.models import Action, Audit, Control, ControlPoint, Finding, Organization
+from conformity.models import Action, Audit, Control, ControlPoint, Finding, Framework, Organization
+from taggit.models import Tag
 from conformity.tables import (
     ActionTable, AttachmentTable, AuditLogTable, AuditTable, ConformityTable,
     ControlTable, ControlPointTable, FindingTable, FrameworkTable, OrganizationTable,
@@ -75,6 +76,19 @@ class RichTableConfigurationTests(TestCase):
         self.assertIn("last_result", table.columns)
         self.assertEqual(table.columns["organization"].verbose_name, "Organization")
         self.assertEqual(table.columns["last_result"].verbose_name, "Last result")
+
+    def test_framework_table_renders_tags_and_empty_state(self):
+        tagged = Framework.objects.create(name="Tagged framework")
+        untagged = Framework.objects.create(name="Untagged framework")
+        tagged.tags.add(Tag.objects.create(name="Privacy"))
+        table = FrameworkTable([tagged, untagged])
+        column = table.columns["tags"]
+        self.assertFalse(column.orderable)
+        self.assertEqual(column.verbose_name, "Tags")
+        rendered = [str(row.get_cell("tags")) for row in table.rows]
+        self.assertIn("Privacy", rendered[0])
+        self.assertIn("badge text-bg-light border", rendered[0])
+        self.assertIn("text-muted", rendered[1])
 
     def test_control_point_name_uses_control_title(self):
         self.assertEqual(
