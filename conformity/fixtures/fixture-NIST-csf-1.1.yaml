@@ -3,9 +3,9 @@
 # Source copyright: With the exception of material marked as copyrighted, information presented on NIST sites are considered public information and may be distributed or copied.
 - model: conformity.framework
   fields:
-    name: "NIST Cybersecurity Framework (CSF) 1.1"
-    version: 1
-    publish_by: NIST
+    name: "Cybersecurity Framework (CSF)"
+    version: "1.1"
+    publish_by: "NIST"
     type: RECO
     language: en
     source_url: "https://csrc.nist.gov/pubs/cswp/6/cybersecurity-framework-v11/final"
@@ -15,7 +15,8 @@
     name: "CSF11"
     order: 1
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent: null
     title: NIST CSF v1.1
     description: NIST Cybersecurity Framework
@@ -29,7 +30,8 @@
     name: "CSF11-ID"
     order: 1
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11"
     title: Identify
@@ -44,7 +46,8 @@
     name: "CSF11-ID-AM"
     order: 1
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-ID"
     title: Asset Management
@@ -59,7 +62,8 @@
     name: "CSF11-ID-AM-1"
     order: 1
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-ID-AM"
     title: ID.AM-1
@@ -74,7 +78,8 @@
     name: "CSF11-ID-AM-2"
     order: 2
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-ID-AM"
     title: ID.AM-2
@@ -89,7 +94,8 @@
     name: "CSF11-ID-AM-3"
     order: 3
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-ID-AM"
     title: ID.AM-3
@@ -104,7 +110,8 @@
     name: "CSF11-ID-AM-4"
     order: 4
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-ID-AM"
     title: ID.AM-4
@@ -119,7 +126,8 @@
     name: "CSF11-ID-AM-5"
     order: 5
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-ID-AM"
     title: ID.AM-5
@@ -135,7 +143,8 @@
     name: "CSF11-ID-AM-6"
     order: 6
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-ID-AM"
     title: ID.AM-6
@@ -151,7 +160,8 @@
     name: "CSF11-ID-BE"
     order: 2
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-ID"
     title: Business Environment
@@ -166,7 +176,8 @@
     name: "CSF11-ID-BE-1"
     order: 1
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-ID-BE"
     title: ID.BE-1
@@ -181,7 +192,8 @@
     name: "CSF11-ID-BE-2"
     order: 2
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-ID-BE"
     title: ID.BE-2
@@ -197,7 +209,8 @@
     name: "CSF11-ID-BE-3"
     order: 3
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-ID-BE"
     title: ID.BE-3
@@ -213,7 +226,8 @@
     name: "CSF11-ID-BE-4"
     order: 4
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-ID-BE"
     title: ID.BE-4
@@ -229,7 +243,8 @@
     name: "CSF11-ID-BE-5"
     order: 5
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-ID-BE"
     title: ID.BE-5
@@ -246,7 +261,8 @@
     name: "CSF11-ID-GV"
     order: 3
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-ID"
     title: Governance
@@ -261,7 +277,8 @@
     name: "CSF11-ID-GV-1"
     order: 1
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-ID-GV"
     title: ID.GV-1
@@ -276,7 +293,8 @@
     name: "CSF11-ID-GV-2"
     order: 2
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-ID-GV"
     title: ID.GV-2
@@ -292,7 +310,8 @@
     name: "CSF11-ID-GV-3"
     order: 3
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-ID-GV"
     title: ID.GV-3
@@ -308,7 +327,8 @@
     name: "CSF11-ID-GV-4"
     order: 4
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-ID-GV"
     title: ID.GV-4
@@ -323,7 +343,8 @@
     name: "CSF11-ID-RA"
     order: 4
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-ID"
     title: Risk Assessment
@@ -338,7 +359,8 @@
     name: "CSF11-ID-RA-1"
     order: 1
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-ID-RA"
     title: ID.RA-1
@@ -353,7 +375,8 @@
     name: "CSF11-ID-RA-2"
     order: 2
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-ID-RA"
     title: ID.RA-2
@@ -369,7 +392,8 @@
     name: "CSF11-ID-RA-3"
     order: 3
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-ID-RA"
     title: ID.RA-3
@@ -384,7 +408,8 @@
     name: "CSF11-ID-RA-4"
     order: 4
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-ID-RA"
     title: ID.RA-4
@@ -399,7 +424,8 @@
     name: "CSF11-ID-RA-5"
     order: 5
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-ID-RA"
     title: ID.RA-5
@@ -415,7 +441,8 @@
     name: "CSF11-ID-RA-6"
     order: 6
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-ID-RA"
     title: ID.RA-6
@@ -430,7 +457,8 @@
     name: "CSF11-ID-RM"
     order: 5
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-ID"
     title: Risk Management Strategy
@@ -445,7 +473,8 @@
     name: "CSF11-ID-RM-1"
     order: 1
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-ID-RM"
     title: ID.RM-1
@@ -461,7 +490,8 @@
     name: "CSF11-ID-RM-2"
     order: 2
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-ID-RM"
     title: ID.RM-2
@@ -476,7 +506,8 @@
     name: "CSF11-ID-RM-3"
     order: 3
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-ID-RM"
     title: ID.RM-3
@@ -492,7 +523,8 @@
     name: "CSF11-ID-SC"
     order: 6
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-ID"
     title: Supply Chain Risk Management
@@ -507,7 +539,8 @@
     name: "CSF11-ID-SC-1"
     order: 1
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-ID-SC"
     title: ID.SC-1
@@ -523,7 +556,8 @@
     name: "CSF11-ID-SC-2"
     order: 2
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-ID-SC"
     title: ID.SC-2
@@ -540,7 +574,8 @@
     name: "CSF11-ID-SC-3"
     order: 3
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-ID-SC"
     title: ID.SC-3
@@ -557,7 +592,8 @@
     name: "CSF11-ID-SC-4"
     order: 4
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-ID-SC"
     title: ID.SC-4
@@ -574,7 +610,8 @@
     name: "CSF11-ID-SC-5"
     order: 5
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-ID-SC"
     title: ID.SC-5
@@ -590,7 +627,8 @@
     name: "CSF11-PR"
     order: 2
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11"
     title: Protect
@@ -605,7 +643,8 @@
     name: "CSF11-PR-AC"
     order: 1
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR"
     title: Identity Management, Authentication and Access Control
@@ -620,7 +659,8 @@
     name: "CSF11-PR-AC-1"
     order: 1
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-AC"
     title: PR.AC-1
@@ -636,7 +676,8 @@
     name: "CSF11-PR-AC-2"
     order: 2
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-AC"
     title: PR.AC-2
@@ -651,7 +692,8 @@
     name: "CSF11-PR-AC-3"
     order: 3
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-AC"
     title: PR.AC-3
@@ -666,7 +708,8 @@
     name: "CSF11-PR-AC-4"
     order: 4
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-AC"
     title: PR.AC-4
@@ -682,7 +725,8 @@
     name: "CSF11-PR-AC-5"
     order: 5
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-AC"
     title: PR.AC-5
@@ -698,7 +742,8 @@
     name: "CSF11-PR-AC-6"
     order: 6
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-AC"
     title: PR.AC-6
@@ -713,7 +758,8 @@
     name: "CSF11-PR-AC-7"
     order: 7
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-AC"
     title: PR.AC-7
@@ -730,7 +776,8 @@
     name: "CSF11-PR-AT"
     order: 2
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR"
     title: Awareness and Training
@@ -745,7 +792,8 @@
     name: "CSF11-PR-AT-1"
     order: 1
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-AT"
     title: PR.AT-1
@@ -760,7 +808,8 @@
     name: "CSF11-PR-AT-2"
     order: 2
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-AT"
     title: PR.AT-2
@@ -775,7 +824,8 @@
     name: "CSF11-PR-AT-3"
     order: 3
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-AT"
     title: PR.AT-3
@@ -791,7 +841,8 @@
     name: "CSF11-PR-AT-4"
     order: 4
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-AT"
     title: PR.AT-4
@@ -806,7 +857,8 @@
     name: "CSF11-PR-AT-5"
     order: 5
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-AT"
     title: PR.AT-5
@@ -821,7 +873,8 @@
     name: "CSF11-PR-DS"
     order: 3
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR"
     title: Data Security
@@ -836,7 +889,8 @@
     name: "CSF11-PR-DS-1"
     order: 1
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-DS"
     title: PR.DS-1
@@ -851,7 +905,8 @@
     name: "CSF11-PR-DS-2"
     order: 2
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-DS"
     title: PR.DS-2
@@ -866,7 +921,8 @@
     name: "CSF11-PR-DS-3"
     order: 3
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-DS"
     title: PR.DS-3
@@ -881,7 +937,8 @@
     name: "CSF11-PR-DS-4"
     order: 4
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-DS"
     title: PR.DS-4
@@ -896,7 +953,8 @@
     name: "CSF11-PR-DS-5"
     order: 5
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-DS"
     title: PR.DS-5
@@ -911,7 +969,8 @@
     name: "CSF11-PR-DS-6"
     order: 6
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-DS"
     title: PR.DS-6
@@ -927,7 +986,8 @@
     name: "CSF11-PR-DS-7"
     order: 7
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-DS"
     title: PR.DS-7
@@ -943,7 +1003,8 @@
     name: "CSF11-PR-DS-8"
     order: 8
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-DS"
     title: PR.DS-8
@@ -958,7 +1019,8 @@
     name: "CSF11-PR-IP"
     order: 4
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR"
     title: Information Protection Processes and Procedures
@@ -973,7 +1035,8 @@
     name: "CSF11-PR-IP-1"
     order: 1
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-IP"
     title: PR.IP-1
@@ -990,7 +1053,8 @@
     name: "CSF11-PR-IP-2"
     order: 2
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-IP"
     title: PR.IP-2
@@ -1005,7 +1069,8 @@
     name: "CSF11-PR-IP-3"
     order: 3
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-IP"
     title: PR.IP-3
@@ -1020,7 +1085,8 @@
     name: "CSF11-PR-IP-4"
     order: 4
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-IP"
     title: PR.IP-4
@@ -1035,7 +1101,8 @@
     name: "CSF11-PR-IP-5"
     order: 5
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-IP"
     title: PR.IP-5
@@ -1051,7 +1118,8 @@
     name: "CSF11-PR-IP-6"
     order: 6
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-IP"
     title: PR.IP-6
@@ -1066,7 +1134,8 @@
     name: "CSF11-PR-IP-7"
     order: 7
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-IP"
     title: PR.IP-7
@@ -1081,7 +1150,8 @@
     name: "CSF11-PR-IP-8"
     order: 8
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-IP"
     title: PR.IP-8
@@ -1096,7 +1166,8 @@
     name: "CSF11-PR-IP-9"
     order: 9
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-IP"
     title: PR.IP-9
@@ -1112,7 +1183,8 @@
     name: "CSF11-PR-IP-10"
     order: 10
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-IP"
     title: PR.IP-10
@@ -1127,7 +1199,8 @@
     name: "CSF11-PR-IP-11"
     order: 11
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-IP"
     title: PR.IP-11
@@ -1143,7 +1216,8 @@
     name: "CSF11-PR-IP-12"
     order: 12
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-IP"
     title: PR.IP-12
@@ -1158,7 +1232,8 @@
     name: "CSF11-PR-MA"
     order: 5
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR"
     title: Maintenance
@@ -1173,7 +1248,8 @@
     name: "CSF11-PR-MA-1"
     order: 1
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-MA"
     title: PR.MA-1
@@ -1189,7 +1265,8 @@
     name: "CSF11-PR-MA-2"
     order: 2
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-MA"
     title: PR.MA-2
@@ -1205,7 +1282,8 @@
     name: "CSF11-PR-PT"
     order: 6
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR"
     title: Protective Technology
@@ -1220,7 +1298,8 @@
     name: "CSF11-PR-PT-1"
     order: 1
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-PT"
     title: PR.PT-1
@@ -1236,7 +1315,8 @@
     name: "CSF11-PR-PT-2"
     order: 2
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-PT"
     title: PR.PT-2
@@ -1252,7 +1332,8 @@
     name: "CSF11-PR-PT-3"
     order: 3
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-PT"
     title: PR.PT-3
@@ -1268,7 +1349,8 @@
     name: "CSF11-PR-PT-4"
     order: 4
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-PT"
     title: PR.PT-4
@@ -1283,7 +1365,8 @@
     name: "CSF11-PR-PT-5"
     order: 5
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-PR-PT"
     title: PR.PT-5
@@ -1299,7 +1382,8 @@
     name: "CSF11-DE"
     order: 3
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11"
     title: Detect
@@ -1314,7 +1398,8 @@
     name: "CSF11-DE-AE"
     order: 1
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-DE"
     title: Anomalies and Events
@@ -1329,7 +1414,8 @@
     name: "CSF11-DE-AE-1"
     order: 1
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-DE-AE"
     title: DE.AE-1
@@ -1345,7 +1431,8 @@
     name: "CSF11-DE-AE-2"
     order: 2
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-DE-AE"
     title: DE.AE-2
@@ -1360,7 +1447,8 @@
     name: "CSF11-DE-AE-3"
     order: 3
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-DE-AE"
     title: DE.AE-3
@@ -1376,7 +1464,8 @@
     name: "CSF11-DE-AE-4"
     order: 4
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-DE-AE"
     title: DE.AE-4
@@ -1391,7 +1480,8 @@
     name: "CSF11-DE-AE-5"
     order: 5
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-DE-AE"
     title: DE.AE-5
@@ -1406,7 +1496,8 @@
     name: "CSF11-DE-CM"
     order: 2
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-DE"
     title: Security Continuous Monitoring
@@ -1421,7 +1512,8 @@
     name: "CSF11-DE-CM-1"
     order: 1
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-DE-CM"
     title: DE.CM-1
@@ -1436,7 +1528,8 @@
     name: "CSF11-DE-CM-2"
     order: 2
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-DE-CM"
     title: DE.CM-2
@@ -1452,7 +1545,8 @@
     name: "CSF11-DE-CM-3"
     order: 3
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-DE-CM"
     title: DE.CM-3
@@ -1468,7 +1562,8 @@
     name: "CSF11-DE-CM-4"
     order: 4
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-DE-CM"
     title: DE.CM-4
@@ -1483,7 +1578,8 @@
     name: "CSF11-DE-CM-5"
     order: 5
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-DE-CM"
     title: DE.CM-5
@@ -1498,7 +1594,8 @@
     name: "CSF11-DE-CM-6"
     order: 6
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-DE-CM"
     title: DE.CM-6
@@ -1514,7 +1611,8 @@
     name: "CSF11-DE-CM-7"
     order: 7
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-DE-CM"
     title: DE.CM-7
@@ -1530,7 +1628,8 @@
     name: "CSF11-DE-CM-8"
     order: 8
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-DE-CM"
     title: DE.CM-8
@@ -1545,7 +1644,8 @@
     name: "CSF11-DE-DP"
     order: 3
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-DE"
     title: Detection Processes
@@ -1560,7 +1660,8 @@
     name: "CSF11-DE-DP-1"
     order: 1
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-DE-DP"
     title: DE.DP-1
@@ -1576,7 +1677,8 @@
     name: "CSF11-DE-DP-2"
     order: 2
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-DE-DP"
     title: DE.DP-2
@@ -1591,7 +1693,8 @@
     name: "CSF11-DE-DP-3"
     order: 3
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-DE-DP"
     title: DE.DP-3
@@ -1606,7 +1709,8 @@
     name: "CSF11-DE-DP-4"
     order: 4
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-DE-DP"
     title: DE.DP-4
@@ -1621,7 +1725,8 @@
     name: "CSF11-DE-DP-5"
     order: 5
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-DE-DP"
     title: DE.DP-5
@@ -1636,7 +1741,8 @@
     name: "CSF11-RS"
     order: 4
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11"
     title: Respond
@@ -1651,7 +1757,8 @@
     name: "CSF11-RS-RP"
     order: 1
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-RS"
     title: Response Planning
@@ -1666,7 +1773,8 @@
     name: "CSF11-RS-RP-1"
     order: 1
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-RS-RP"
     title: RS.RP-1
@@ -1681,7 +1789,8 @@
     name: "CSF11-RS-CO"
     order: 2
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-RS"
     title: Communications
@@ -1696,7 +1805,8 @@
     name: "CSF11-RS-CO-1"
     order: 1
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-RS-CO"
     title: RS.CO-1
@@ -1712,7 +1822,8 @@
     name: "CSF11-RS-CO-2"
     order: 2
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-RS-CO"
     title: RS.CO-2
@@ -1727,7 +1838,8 @@
     name: "CSF11-RS-CO-3"
     order: 3
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-RS-CO"
     title: RS.CO-3
@@ -1742,7 +1854,8 @@
     name: "CSF11-RS-CO-4"
     order: 4
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-RS-CO"
     title: RS.CO-4
@@ -1757,7 +1870,8 @@
     name: "CSF11-RS-CO-5"
     order: 5
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-RS-CO"
     title: RS.CO-5
@@ -1773,7 +1887,8 @@
     name: "CSF11-RS-AN"
     order: 3
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-RS"
     title: Analysis
@@ -1788,7 +1903,8 @@
     name: "CSF11-RS-AN-1"
     order: 1
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-RS-AN"
     title: RS.AN-1
@@ -1803,7 +1919,8 @@
     name: "CSF11-RS-AN-2"
     order: 2
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-RS-AN"
     title: RS.AN-2
@@ -1818,7 +1935,8 @@
     name: "CSF11-RS-AN-3"
     order: 3
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-RS-AN"
     title: RS.AN-3
@@ -1833,7 +1951,8 @@
     name: "CSF11-RS-AN-4"
     order: 4
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-RS-AN"
     title: RS.AN-4
@@ -1848,7 +1967,8 @@
     name: "CSF11-RS-AN-5"
     order: 5
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-RS-AN"
     title: RS.AN-5
@@ -1865,7 +1985,8 @@
     name: "CSF11-RS-MI"
     order: 4
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-RS"
     title: Mitigation
@@ -1880,7 +2001,8 @@
     name: "CSF11-RS-MI-1"
     order: 1
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-RS-MI"
     title: RS.MI-1
@@ -1895,7 +2017,8 @@
     name: "CSF11-RS-MI-2"
     order: 2
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-RS-MI"
     title: RS.MI-2
@@ -1910,7 +2033,8 @@
     name: "CSF11-RS-MI-3"
     order: 3
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-RS-MI"
     title: RS.MI-3
@@ -1926,7 +2050,8 @@
     name: "CSF11-RS-IM"
     order: 5
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-RS"
     title: Improvements
@@ -1941,7 +2066,8 @@
     name: "CSF11-RS-IM-1"
     order: 1
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-RS-IM"
     title: RS.IM-1
@@ -1956,7 +2082,8 @@
     name: "CSF11-RS-IM-2"
     order: 2
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-RS-IM"
     title: RS.IM-2
@@ -1971,7 +2098,8 @@
     name: "CSF11-RC"
     order: 5
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11"
     title: Recover
@@ -1986,7 +2114,8 @@
     name: "CSF11-RC-RP"
     order: 1
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-RC"
     title: Recovery Planning
@@ -2001,7 +2130,8 @@
     name: "CSF11-RC-RP-1"
     order: 1
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-RC-RP"
     title: RC.RP-1
@@ -2016,7 +2146,8 @@
     name: "CSF11-RC-IM"
     order: 2
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-RC"
     title: Improvements
@@ -2031,7 +2162,8 @@
     name: "CSF11-RC-IM-1"
     order: 1
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-RC-IM"
     title: RC.IM-1
@@ -2046,7 +2178,8 @@
     name: "CSF11-RC-IM-2"
     order: 2
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-RC-IM"
     title: RC.IM-2
@@ -2061,7 +2194,8 @@
     name: "CSF11-RC-CO"
     order: 3
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-RC"
     title: Communications
@@ -2076,7 +2210,8 @@
     name: "CSF11-RC-CO-1"
     order: 1
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-RC-CO"
     title: RC.CO-1
@@ -2091,7 +2226,8 @@
     name: "CSF11-RC-CO-2"
     order: 2
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-RC-CO"
     title: RC.CO-2
@@ -2106,7 +2242,8 @@
     name: "CSF11-RC-CO-3"
     order: 3
     framework:
-    - "NIST Cybersecurity Framework (CSF) 1.1"
+    - "Cybersecurity Framework (CSF)"
+    - "1.1"
     parent:
     - "CSF11-RC-CO"
     title: RC.CO-3
