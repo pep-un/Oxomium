@@ -24,8 +24,8 @@
                     <span class="small text-muted">No tags</span>
                     {% endfor %}
                 </div>
-                {% if framework.card_summary %}
-                <p class="card-text small text-body-secondary mb-3">{{ framework.card_summary|striptags|truncatechars:220 }}</p>
+                {% if framework.description %}
+                <p class="card-text small text-body-secondary mb-3">{{ framework.description|linebreaksbr }}</p>
                 {% else %}
                 <p class="card-text small text-muted mb-3">No overview available for this framework.</p>
                 {% endif %}

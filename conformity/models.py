@@ -59,6 +59,7 @@ class Framework(models.Model):
     objects = FrameworkManager()
     tags = TaggableManager(blank=True)
     name = models.CharField(max_length=256, unique=True)
+    description = models.TextField(blank=True, default='')
     version = models.IntegerField(default=0)
     publish_by = models.CharField(max_length=256)
     type = models.CharField(max_length=5, choices=Type.choices, default=Type.OTHER)

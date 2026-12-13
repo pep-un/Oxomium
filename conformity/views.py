@@ -7,7 +7,7 @@ from django.core.exceptions import PermissionDenied, ValidationError
 from django.contrib.auth.mixins import LoginRequiredMixin
 from django.contrib.contenttypes.models import ContentType
 from django.db import transaction
-from django.db.models import Count, F, Max, OuterRef, Prefetch, Q, Subquery
+from django.db.models import Count, F, Max, Prefetch, Q
 from django.views.generic import DetailView, ListView, TemplateView
 from django.views.generic.edit import UpdateView, CreateView
 from django_filters import FilterSet
@@ -398,18 +398,8 @@ class FrameworkIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
     template_name = 'conformity/framework_list.html'
 
     def get_queryset(self):
-        # The framework model has no summary field. Only use its root
-        # requirement description; never present an arbitrary control as a
-        # description of the whole standard.
-        root_summary = (
-            Requirement.objects.filter(framework_id=OuterRef("pk"), parent__isnull=True)
-            .exclude(description="")
-            .order_by("order", "pk")
-            .values("description")[:1]
-        )
         return Framework.objects.annotate(
             terminal_count=Count('requirements', filter=Q(requirements__rght=F('requirements__lft') + 1)),
-            card_summary=Subquery(root_summary),
         ).prefetch_related("tags").order_by("name", "pk")
 
 

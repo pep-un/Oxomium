@@ -20,6 +20,12 @@
 {% with tags=framework.tags.all %}
 {% if tags %}<div class="mb-3" aria-label="Framework tags">{% for tag in tags %}<span class="badge text-bg-light border me-1">{{ tag.name }}</span>{% endfor %}</div>{% endif %}
 {% endwith %}
+{% if framework.description %}
+<section class="mb-4" aria-label="Framework overview">
+    <h2 class="h5">Overview</h2>
+    <p>{{ framework.description|linebreaksbr }}</p>
+</section>
+{% endif %}
 
     {% for requirement in framework.get_requirements %}
             {% if requirement.level == 1 %}

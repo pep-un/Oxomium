@@ -25,7 +25,11 @@ class FrameworksBundleFixtureTests(TestCase):
         catalog = yaml.safe_load((fixture_dir / 'framework-tags.yaml').read_text(encoding='utf-8'))
         self.assertEqual(Tag.objects.count(), len(catalog['tags']))
         self.assertEqual(set(Framework.objects.values_list('name', flat=True)), set(catalog['frameworks']))
+        descriptions = yaml.safe_load((fixture_dir / 'framework-descriptions.yaml').read_text(encoding='utf-8'))
+        self.assertEqual(set(descriptions), set(catalog['frameworks']))
         for framework in Framework.objects.prefetch_related('tags'):
+            self.assertEqual(framework.description, descriptions[framework.name])
+            self.assertTrue(framework.description.strip())
             self.assertEqual({tag.slug for tag in framework.tags.all()},
                              set(catalog['frameworks'][framework.name]), framework.name)
         self.assertEqual(Requirement.objects.count(), 8461)
