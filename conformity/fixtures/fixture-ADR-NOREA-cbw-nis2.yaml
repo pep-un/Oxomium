@@ -5,9 +5,9 @@
 # Source copyright: The full license text can be read at: https://creativecommons.org/licenses/by/4.0/.
 - model: conformity.framework
   fields:
-    name: "Cbw (NIS2) Control Framework v1.2"
-    version: 2
-    publish_by: ADR (Auditdienst Rijk) & NOREA
+    name: "Cbw (NIS2) Control Framework"
+    version: "1.2"
+    publish_by: "ADR / NOREA"
     type: RECO
     language: nl
     source_url: "https://www.auditdienstrijk.nl/documenten/2025/september/30/cbw-nis2-control-framework"
@@ -17,7 +17,8 @@
     name: "CNIS"
     order: 1
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent: null
     title: Cbw (NIS2) Control Framework (v1.2)
     description: '## Introductie
@@ -49,7 +50,8 @@
     name: "CNIS-ZA21"
     order: 1
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS"
     title: Zorgplicht (art. 21)
@@ -64,7 +66,8 @@
     name: "CNIS-ZA21-1"
     order: 1
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-ZA21"
     title: Beleid over netwerk en informatiesystemen
@@ -79,7 +82,8 @@
     name: "CNIS-ZA21-1-1"
     order: 1
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-ZA21-1"
     title: '1.1'
@@ -103,7 +107,8 @@
     name: "CNIS-ZA21-2"
     order: 2
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-ZA21"
     title: Beleid over risicomanagement
@@ -118,7 +123,8 @@
     name: "CNIS-ZA21-2-1"
     order: 1
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-ZA21-2"
     title: '2.1'
@@ -142,7 +148,8 @@
     name: "CNIS-ZA21-3"
     order: 3
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-ZA21"
     title: Evaluatie
@@ -157,7 +164,8 @@
     name: "CNIS-ZA21-3-1"
     order: 1
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-ZA21-3"
     title: '3.1'
@@ -175,7 +183,8 @@
     name: "CNIS-ZA21-4"
     order: 4
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-ZA21"
     title: Incidentenbehandeling
@@ -190,7 +199,8 @@
     name: "CNIS-ZA21-4-1"
     order: 1
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-ZA21-4"
     title: '4.1'
@@ -207,7 +217,8 @@
     name: "CNIS-ZA21-4-2"
     order: 2
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-ZA21-4"
     title: '4.2'
@@ -228,7 +239,8 @@
     name: "CNIS-ZA21-5"
     order: 5
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-ZA21"
     title: Bedrijfscontinuïteit en crisisbeheer
@@ -243,7 +255,8 @@
     name: "CNIS-ZA21-5-1"
     order: 1
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-ZA21-5"
     title: '5.1'
@@ -259,7 +272,8 @@
     name: "CNIS-ZA21-5-2"
     order: 2
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-ZA21-5"
     title: '5.2'
@@ -275,7 +289,8 @@
     name: "CNIS-ZA21-5-3"
     order: 3
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-ZA21-5"
     title: '5.3'
@@ -291,7 +306,8 @@
     name: "CNIS-ZA21-6"
     order: 6
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-ZA21"
     title: Beveiliging van de toeleveringsketen
@@ -306,7 +322,8 @@
     name: "CNIS-ZA21-6-1"
     order: 1
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-ZA21-6"
     title: '6.1'
@@ -324,7 +341,8 @@
     name: "CNIS-ZA21-6-2"
     order: 2
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-ZA21-6"
     title: '6.2'
@@ -340,7 +358,8 @@
     name: "CNIS-ZA21-6-3"
     order: 3
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-ZA21-6"
     title: '6.3'
@@ -358,7 +377,8 @@
     name: "CNIS-ZA21-7"
     order: 7
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-ZA21"
     title: Verwerven, ontwikkelen en onderhouden van informatiesystemen
@@ -373,7 +393,8 @@
     name: "CNIS-ZA21-7-1"
     order: 1
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-ZA21-7"
     title: '7.1'
@@ -391,7 +412,8 @@
     name: "CNIS-ZA21-7-2"
     order: 2
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-ZA21-7"
     title: '7.2'
@@ -409,7 +431,8 @@
     name: "CNIS-ZA21-7-3"
     order: 3
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-ZA21-7"
     title: '7.3'
@@ -427,7 +450,8 @@
     name: "CNIS-ZA21-8"
     order: 8
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-ZA21"
     title: Cyberhygiëne en opleidingen
@@ -442,7 +466,8 @@
     name: "CNIS-ZA21-8-1"
     order: 1
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-ZA21-8"
     title: '8.1'
@@ -460,7 +485,8 @@
     name: "CNIS-ZA21-8-2"
     order: 2
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-ZA21-8"
     title: '8.2'
@@ -479,7 +505,8 @@
     name: "CNIS-ZA21-9"
     order: 9
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-ZA21"
     title: Beleid over cryptografie
@@ -494,7 +521,8 @@
     name: "CNIS-ZA21-9-1"
     order: 1
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-ZA21-9"
     title: '9.1'
@@ -511,7 +539,8 @@
     name: "CNIS-ZA21-10"
     order: 10
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-ZA21"
     title: Beveiligingsaspecten t.a.v. personeel
@@ -526,7 +555,8 @@
     name: "CNIS-ZA21-10-1"
     order: 1
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-ZA21-10"
     title: '10.1'
@@ -549,7 +579,8 @@
     name: "CNIS-ZA21-11"
     order: 11
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-ZA21"
     title: Beveiligingsaspecten t.a.v. toegangsbeleid
@@ -564,7 +595,8 @@
     name: "CNIS-ZA21-11-1"
     order: 1
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-ZA21-11"
     title: '11.1'
@@ -585,7 +617,8 @@
     name: "CNIS-ZA21-12"
     order: 12
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-ZA21"
     title: Beveiligingsaspecten t.a.v. beheer van assets
@@ -600,7 +633,8 @@
     name: "CNIS-ZA21-12-1"
     order: 1
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-ZA21-12"
     title: '12.1'
@@ -617,7 +651,8 @@
     name: "CNIS-ZA21-12-2"
     order: 2
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-ZA21-12"
     title: '12.2'
@@ -633,7 +668,8 @@
     name: "CNIS-ZA21-13"
     order: 13
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-ZA21"
     title: Attenderingen, adviezen en informatie
@@ -648,7 +684,8 @@
     name: "CNIS-ZA21-13-1"
     order: 1
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-ZA21-13"
     title: '13.1'
@@ -667,7 +704,8 @@
     name: "CNIS-GA24"
     order: 2
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS"
     title: Governance (art. 24)
@@ -682,7 +720,8 @@
     name: "CNIS-GA24-1"
     order: 1
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-GA24"
     title: Eisen aan de training, de trainer en het certificaat en doel van de training
@@ -697,7 +736,8 @@
     name: "CNIS-GA24-1-14.1"
     order: 1
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-GA24-1"
     title: '14.1'
@@ -718,7 +758,8 @@
     name: "CNIS-GA24-1-14.2"
     order: 2
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-GA24-1"
     title: '14.2'
@@ -735,7 +776,8 @@
     name: "CNIS-MA25"
     order: 3
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS"
     title: Meldplicht (art. 25)
@@ -750,7 +792,8 @@
     name: "CNIS-MA25-1"
     order: 1
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-MA25"
     title: Meldplicht significante incidenten
@@ -765,7 +808,8 @@
     name: "CNIS-MA25-1-15.1"
     order: 1
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-MA25-1"
     title: '15.1'
@@ -781,7 +825,8 @@
     name: "CNIS-MA25-2"
     order: 2
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-MA25"
     title: Vroegtijdige waarschuwing
@@ -796,7 +841,8 @@
     name: "CNIS-MA25-2-16.1"
     order: 1
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-MA25-2"
     title: '16.1'
@@ -820,7 +866,8 @@
     name: "CNIS-MA25-3"
     order: 3
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-MA25"
     title: Nadere regels over meldingen
@@ -835,7 +882,8 @@
     name: "CNIS-MA25-3-17.1"
     order: 1
     framework:
-    - "Cbw (NIS2) Control Framework v1.2"
+    - "Cbw (NIS2) Control Framework"
+    - "1.2"
     parent:
     - "CNIS-MA25-3"
     title: '17.1'
