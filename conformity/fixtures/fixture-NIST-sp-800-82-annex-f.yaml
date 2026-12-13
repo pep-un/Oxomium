@@ -3,9 +3,9 @@
 # Source copyright: NIST
 - model: conformity.framework
   fields:
-    name: "NIST SP 800-82 — Appendix F (OT security controls)"
-    version: 0
-    publish_by: NIST
+    name: "SP 800-82 - OT Security Controls (Appendix F)"
+    version: "0"
+    publish_by: "NIST"
     type: RECO
     language: en
     source_url: "https://doi.org/10.6028/NIST.SP.800-82r3"
@@ -15,7 +15,8 @@
     name: "80082F"
     order: 1
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent: null
     title: NIST SP 800-82 Annex F
     description: 'OT overlay is a partial adaptation of controls and control baselines
@@ -42,7 +43,8 @@
     name: "80082F-AC"
     order: 1
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F"
     title: Access control
@@ -57,7 +59,8 @@
     name: "80082F-AC-1"
     order: 1
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-AC"
     title: Policy and Procedures
@@ -75,7 +78,8 @@
     name: "80082F-AC-2"
     order: 2
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-AC"
     title: Account Management
@@ -92,7 +96,8 @@
     name: "80082F-AC-3"
     order: 3
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-AC"
     title: Access Enforcement
@@ -109,7 +114,8 @@
     name: "80082F-AC-4"
     order: 4
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-AC"
     title: Information Flow Enforcement
@@ -126,7 +132,8 @@
     name: "80082F-AC-5"
     order: 5
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-AC"
     title: Separation of Duties
@@ -143,7 +150,8 @@
     name: "80082F-AC-6"
     order: 6
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-AC"
     title: Least Privilege
@@ -160,7 +168,8 @@
     name: "80082F-AC-7"
     order: 7
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-AC"
     title: Unsuccessful Logon Attempts
@@ -176,7 +185,8 @@
     name: "80082F-AC-8"
     order: 8
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-AC"
     title: System Use Notification
@@ -193,7 +203,8 @@
     name: "80082F-AC-10"
     order: 9
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-AC"
     title: Concurrent Session Control
@@ -209,7 +220,8 @@
     name: "80082F-AC-11"
     order: 10
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-AC"
     title: Device Lock
@@ -225,7 +237,8 @@
     name: "80082F-AC-12"
     order: 11
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-AC"
     title: Session Termination
@@ -241,7 +254,8 @@
     name: "80082F-AC-14"
     order: 12
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-AC"
     title: Permitted Actions Without Identification or Authentication
@@ -258,7 +272,8 @@
     name: "80082F-AC-17"
     order: 13
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-AC"
     title: Remote Access
@@ -274,7 +289,8 @@
     name: "80082F-AC-18"
     order: 14
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-AC"
     title: Wireless Access
@@ -290,7 +306,8 @@
     name: "80082F-AC-19"
     order: 15
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-AC"
     title: Access Control for Mobile Devices
@@ -306,7 +323,8 @@
     name: "80082F-AC-20"
     order: 16
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-AC"
     title: Use of External Systems
@@ -322,7 +340,8 @@
     name: "80082F-AC-21"
     order: 17
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-AC"
     title: Information Sharing
@@ -339,7 +358,8 @@
     name: "80082F-AC-22"
     order: 18
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-AC"
     title: Publicly Accessible Content
@@ -356,7 +376,8 @@
     name: "80082F-AT"
     order: 2
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F"
     title: Awareness and Training
@@ -371,7 +392,8 @@
     name: "80082F-AT-1"
     order: 1
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-AT"
     title: Policy and Procedures
@@ -390,7 +412,8 @@
     name: "80082F-AT-2"
     order: 2
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-AT"
     title: Security Awareness Training
@@ -410,7 +433,8 @@
     name: "80082F-AT-2(2)"
     order: 3
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-AT"
     title: Insider Threat
@@ -425,7 +449,8 @@
     name: "80082F-AT-2(3)"
     order: 4
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-AT"
     title: Social Engineering and Mining
@@ -440,7 +465,8 @@
     name: "80082F-AT-2(4)"
     order: 5
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-AT"
     title: AT-2(4)
@@ -458,7 +484,8 @@
     name: "80082F-AT-3"
     order: 6
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-AT"
     title: Role-Based Training
@@ -477,7 +504,8 @@
     name: "80082F-AT-4"
     order: 7
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-AT"
     title: Training Records
@@ -495,7 +523,8 @@
     name: "80082F-AU"
     order: 3
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F"
     title: Auditing and Accountability
@@ -510,7 +539,8 @@
     name: "80082F-AU-1"
     order: 1
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-AU"
     title: Policy and Procedures
@@ -528,7 +558,8 @@
     name: "80082F-AU-2"
     order: 2
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-AU"
     title: Audit Events
@@ -546,7 +577,8 @@
     name: "80082F-AU-3"
     order: 3
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-AU"
     title: Content of Audit Records
@@ -563,7 +595,8 @@
     name: "80082F-AU-4"
     order: 4
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-AU"
     title: Audit Log Storage Capacity
@@ -580,7 +613,8 @@
     name: "80082F-AU-5"
     order: 5
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-AU"
     title: Response to Audit Logging Process Failures
@@ -597,7 +631,8 @@
     name: "80082F-AU-6"
     order: 6
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-AU"
     title: Audit Record Review, Analysis, and Reporting
@@ -615,7 +650,8 @@
     name: "80082F-AU-7"
     order: 7
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-AU"
     title: Audit Record Reduction and Report Generation
@@ -632,7 +668,8 @@
     name: "80082F-AU-8"
     order: 8
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-AU"
     title: Time Stamps
@@ -649,7 +686,8 @@
     name: "80082F-AU-9"
     order: 9
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-AU"
     title: Protection of Audit Information
@@ -666,7 +704,8 @@
     name: "80082F-AU-10"
     order: 10
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-AU"
     title: Non-repudiation
@@ -683,7 +722,8 @@
     name: "80082F-AU-11"
     order: 11
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-AU"
     title: Audit Record Retention
@@ -701,7 +741,8 @@
     name: "80082F-AU-12"
     order: 12
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-AU"
     title: Audit Generation
@@ -718,7 +759,8 @@
     name: "80082F-CA"
     order: 4
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F"
     title: Assessment, Authorization and Monitoring
@@ -733,7 +775,8 @@
     name: "80082F-CA-1"
     order: 1
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-CA"
     title: Policy and Procedures
@@ -752,7 +795,8 @@
     name: "80082F-CA-2"
     order: 2
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-CA"
     title: Control Assessments
@@ -772,7 +816,8 @@
     name: "80082F-CA-3"
     order: 3
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-CA"
     title: Information Exchange
@@ -792,7 +837,8 @@
     name: "80082F-CA-5"
     order: 4
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-CA"
     title: Plan of Action and Milestones
@@ -811,7 +857,8 @@
     name: "80082F-CA-6"
     order: 5
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-CA"
     title: Authorization
@@ -830,7 +877,8 @@
     name: "80082F-CA-7"
     order: 6
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-CA"
     title: Continuous Monitoring
@@ -849,7 +897,8 @@
     name: "80082F-CA-8"
     order: 7
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-CA"
     title: Penetration Testing
@@ -868,7 +917,8 @@
     name: "80082F-CA-9"
     order: 8
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-CA"
     title: Internal System Connections
@@ -886,7 +936,8 @@
     name: "80082F-CM"
     order: 5
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F"
     title: Configuration management
@@ -901,7 +952,8 @@
     name: "80082F-CM-1"
     order: 1
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-CM"
     title: Policy and Procedures
@@ -920,7 +972,8 @@
     name: "80082F-CM-2"
     order: 2
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-CM"
     title: Baseline Configuration
@@ -938,7 +991,8 @@
     name: "80082F-CM-3"
     order: 3
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-CM"
     title: Configuration Change Control
@@ -956,7 +1010,8 @@
     name: "80082F-CM-4"
     order: 4
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-CM"
     title: Impact Analysis
@@ -974,7 +1029,8 @@
     name: "80082F-CM-5"
     order: 5
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-CM"
     title: Access Restrictions for Change
@@ -992,7 +1048,8 @@
     name: "80082F-CM-6"
     order: 6
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-CM"
     title: Configuration Settings
@@ -1010,7 +1067,8 @@
     name: "80082F-CM-7"
     order: 7
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-CM"
     title: Least Functionality
@@ -1028,7 +1086,8 @@
     name: "80082F-CM-8"
     order: 8
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-CM"
     title: System Component Inventory
@@ -1046,7 +1105,8 @@
     name: "80082F-CM-9"
     order: 9
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-CM"
     title: Configuration Management Plan
@@ -1064,7 +1124,8 @@
     name: "80082F-CP"
     order: 6
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F"
     title: Contingency Planning
@@ -1079,7 +1140,8 @@
     name: "80082F-CP-1"
     order: 1
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-CP"
     title: Policy and Procedures
@@ -1098,7 +1160,8 @@
     name: "80082F-CP-2"
     order: 2
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-CP"
     title: Contingency Plan
@@ -1118,7 +1181,8 @@
     name: "80082F-CP-3"
     order: 3
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-CP"
     title: Contingency Training
@@ -1136,7 +1200,8 @@
     name: "80082F-CP-4"
     order: 4
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-CP"
     title: Contingency Plan Testing
@@ -1154,7 +1219,8 @@
     name: "80082F-CP-6"
     order: 5
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-CP"
     title: Alternate Storage Site
@@ -1173,7 +1239,8 @@
     name: "80082F-CP-7"
     order: 6
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-CP"
     title: Alternate Processing Site
@@ -1192,7 +1259,8 @@
     name: "80082F-CP-8"
     order: 7
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-CP"
     title: Telecommunications Services
@@ -1211,7 +1279,8 @@
     name: "80082F-CP-9"
     order: 8
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-CP"
     title: System Backup
@@ -1229,7 +1298,8 @@
     name: "80082F-CP-10"
     order: 9
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-CP"
     title: System Recovery and Reconstitution
@@ -1247,7 +1317,8 @@
     name: "80082F-CP-12"
     order: 10
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-CP"
     title: Safe Mode
@@ -1267,7 +1338,8 @@
     name: "80082F-IA"
     order: 7
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F"
     title: Identification and Authentication
@@ -1282,7 +1354,8 @@
     name: "80082F-IA-1"
     order: 1
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-IA"
     title: Policy and Procedures
@@ -1300,7 +1373,8 @@
     name: "80082F-IA-2"
     order: 2
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-IA"
     title: Identification and Authentication (Organizational Users)
@@ -1318,7 +1392,8 @@
     name: "80082F-IA-2(1)"
     order: 3
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-IA"
     title: IA-2(1)
@@ -1333,7 +1408,8 @@
     name: "80082F-IA-2(2)"
     order: 4
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-IA"
     title: IA-2(2)
@@ -1348,7 +1424,8 @@
     name: "80082F-IA-2(5)"
     order: 5
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-IA"
     title: IA-2(5)
@@ -1364,7 +1441,8 @@
     name: "80082F-IA-2(8)"
     order: 6
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-IA"
     title: IA-2(8)
@@ -1379,7 +1457,8 @@
     name: "80082F-IA-2(12)"
     order: 7
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-IA"
     title: IA-2(12)
@@ -1394,7 +1473,8 @@
     name: "80082F-IA-3"
     order: 8
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-IA"
     title: Device Identification and Authentication
@@ -1412,7 +1492,8 @@
     name: "80082F-IA-3(1)"
     order: 9
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-IA"
     title: IA-3(1)
@@ -1427,7 +1508,8 @@
     name: "80082F-IA-3(4)"
     order: 10
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-IA"
     title: IA-3(4)
@@ -1442,7 +1524,8 @@
     name: "80082F-IA-4"
     order: 11
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-IA"
     title: Identifier Management
@@ -1459,7 +1542,8 @@
     name: "80082F-IA-4(4)"
     order: 12
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-IA"
     title: IA-4(4)
@@ -1474,7 +1558,8 @@
     name: "80082F-IA-5"
     order: 13
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-IA"
     title: Authenticator Management
@@ -1492,7 +1577,8 @@
     name: "80082F-IA-5(1)"
     order: 14
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-IA"
     title: IA-5(1)
@@ -1507,7 +1593,8 @@
     name: "80082F-IA-5(2)"
     order: 15
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-IA"
     title: IA-5(2)
@@ -1522,7 +1609,8 @@
     name: "80082F-IA-5(6)"
     order: 16
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-IA"
     title: IA-5(6)
@@ -1537,7 +1625,8 @@
     name: "80082F-IA-6"
     order: 17
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-IA"
     title: Authentication Feedback
@@ -1554,7 +1643,8 @@
     name: "80082F-IA-7"
     order: 18
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-IA"
     title: Cryptographic Module Authentication
@@ -1572,7 +1662,8 @@
     name: "80082F-IA-8"
     order: 19
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-IA"
     title: Identification and Authentication (Non-Organizational Users)
@@ -1589,7 +1680,8 @@
     name: "80082F-IA-8(1)"
     order: 20
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-IA"
     title: IA-8(1)
@@ -1604,7 +1696,8 @@
     name: "80082F-IA-8(2)"
     order: 21
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-IA"
     title: IA-8(2)
@@ -1619,7 +1712,8 @@
     name: "80082F-IA-8(4)"
     order: 22
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-IA"
     title: IA-8(4)
@@ -1634,7 +1728,8 @@
     name: "80082F-IA-11"
     order: 23
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-IA"
     title: Re-authentication
@@ -1651,7 +1746,8 @@
     name: "80082F-IA-12"
     order: 24
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-IA"
     title: Identity Proofing
@@ -1668,7 +1764,8 @@
     name: "80082F-IR"
     order: 8
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F"
     title: Incident Response
@@ -1683,7 +1780,8 @@
     name: "80082F-IR-1"
     order: 1
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-IR"
     title: Policy and Procedures
@@ -1701,7 +1799,8 @@
     name: "80082F-IR-2"
     order: 2
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-IR"
     title: Incident Response Training
@@ -1718,7 +1817,8 @@
     name: "80082F-IR-3"
     order: 3
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-IR"
     title: Incident Response Testing
@@ -1736,7 +1836,8 @@
     name: "80082F-IR-4"
     order: 4
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-IR"
     title: Incident Handling
@@ -1755,7 +1856,8 @@
     name: "80082F-IR-5"
     order: 5
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-IR"
     title: Incident Monitoring
@@ -1773,7 +1875,8 @@
     name: "80082F-IR-6"
     order: 6
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-IR"
     title: Incident Reporting
@@ -1792,7 +1895,8 @@
     name: "80082F-IR-7"
     order: 7
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-IR"
     title: Incident Response Assistance
@@ -1810,7 +1914,8 @@
     name: "80082F-IR-8"
     order: 8
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-IR"
     title: Incident Response Plan
@@ -1828,7 +1933,8 @@
     name: "80082F-MA"
     order: 9
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F"
     title: Maintenance
@@ -1843,7 +1949,8 @@
     name: "80082F-MA-1"
     order: 1
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-MA"
     title: Policy and Procedures
@@ -1862,7 +1969,8 @@
     name: "80082F-MA-2"
     order: 2
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-MA"
     title: Controlled Maintenance
@@ -1881,7 +1989,8 @@
     name: "80082F-MA-3"
     order: 3
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-MA"
     title: Maintenance Tools
@@ -1900,7 +2009,8 @@
     name: "80082F-MA-4"
     order: 4
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-MA"
     title: Nonlocal Maintenance
@@ -1919,7 +2029,8 @@
     name: "80082F-MA-5"
     order: 5
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-MA"
     title: Maintenance Personnel
@@ -1938,7 +2049,8 @@
     name: "80082F-MA-6"
     order: 6
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-MA"
     title: Timely Maintenance
@@ -1958,7 +2070,8 @@
     name: "80082F-MA-7"
     order: 7
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-MA"
     title: Field Maintenance
@@ -1978,7 +2091,8 @@
     name: "80082F-MP"
     order: 10
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F"
     title: Media Protection
@@ -1993,7 +2107,8 @@
     name: "80082F-MP-1"
     order: 1
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-MP"
     title: Policy and Procedures
@@ -2012,7 +2127,8 @@
     name: "80082F-MP-2"
     order: 2
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-MP"
     title: Media Access
@@ -2029,7 +2145,8 @@
     name: "80082F-MP-3"
     order: 3
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-MP"
     title: Media Marking
@@ -2048,7 +2165,8 @@
     name: "80082F-MP-4"
     order: 4
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-MP"
     title: Media Storage
@@ -2066,7 +2184,8 @@
     name: "80082F-MP-5"
     order: 5
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-MP"
     title: Media Transport
@@ -2084,7 +2203,8 @@
     name: "80082F-MP-6"
     order: 6
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-MP"
     title: Media Sanitization
@@ -2103,7 +2223,8 @@
     name: "80082F-MP-7"
     order: 7
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-MP"
     title: Media Use
@@ -2121,7 +2242,8 @@
     name: "80082F-PE"
     order: 11
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F"
     title: Physical and Environmental Protection
@@ -2136,7 +2258,8 @@
     name: "80082F-PE-1"
     order: 1
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-PE"
     title: Policy and Procedures
@@ -2156,7 +2279,8 @@
     name: "80082F-PE-2"
     order: 2
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-PE"
     title: Physical Access Authorizations
@@ -2174,7 +2298,8 @@
     name: "80082F-PE-3"
     order: 3
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-PE"
     title: Physical Access Control
@@ -2192,7 +2317,8 @@
     name: "80082F-PE-6"
     order: 4
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-PE"
     title: Monitoring Physical Access
@@ -2209,7 +2335,8 @@
     name: "80082F-PE-8"
     order: 5
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-PE"
     title: Visitor Access Records
@@ -2226,7 +2353,8 @@
     name: "80082F-PE-9"
     order: 6
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-PE"
     title: Power Equipment and Cabling
@@ -2244,7 +2372,8 @@
     name: "80082F-PE-10"
     order: 7
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-PE"
     title: Emergency Shutoff
@@ -2262,7 +2391,8 @@
     name: "80082F-PE-11"
     order: 8
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-PE"
     title: Emergency Power
@@ -2279,7 +2409,8 @@
     name: "80082F-PE-12"
     order: 9
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-PE"
     title: Emergency Lighting
@@ -2297,7 +2428,8 @@
     name: "80082F-PE-13"
     order: 10
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-PE"
     title: Fire Protection
@@ -2315,7 +2447,8 @@
     name: "80082F-PE-14"
     order: 11
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-PE"
     title: Environmental Controls
@@ -2333,7 +2466,8 @@
     name: "80082F-PE-15"
     order: 12
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-PE"
     title: Water Damage Protection
@@ -2350,7 +2484,8 @@
     name: "80082F-PL"
     order: 12
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F"
     title: Planning
@@ -2365,7 +2500,8 @@
     name: "80082F-PL-1"
     order: 1
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-PL"
     title: Policy and Procedures
@@ -2385,7 +2521,8 @@
     name: "80082F-PL-2"
     order: 2
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-PL"
     title: System Security and Privacy Plans
@@ -2405,7 +2542,8 @@
     name: "80082F-PL-4"
     order: 3
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-PL"
     title: Rules of Behavior
@@ -2423,7 +2561,8 @@
     name: "80082F-PL-7"
     order: 4
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-PL"
     title: Concept of Operations
@@ -2441,7 +2580,8 @@
     name: "80082F-PL-8"
     order: 5
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-PL"
     title: Security and Privacy Architecture
@@ -2459,7 +2599,8 @@
     name: "80082F-PL-9"
     order: 6
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-PL"
     title: Centralized Management
@@ -2477,7 +2618,8 @@
     name: "80082F-PL-10"
     order: 7
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-PL"
     title: Baseline Selection
@@ -2495,7 +2637,8 @@
     name: "80082F-PM"
     order: 13
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F"
     title: Organization-Wide Information Security Program Management Controls
@@ -2510,7 +2653,8 @@
     name: "80082F-PM-1"
     order: 1
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-PM"
     title: Information Security Program Plan
@@ -2531,7 +2675,8 @@
     name: "80082F-PM-2"
     order: 2
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-PM"
     title: Information Security Program Leadership Role
@@ -2549,7 +2694,8 @@
     name: "80082F-PM-3"
     order: 3
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-PM"
     title: Information Security and Privacy Resources
@@ -2568,7 +2714,8 @@
     name: "80082F-PM-4"
     order: 4
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-PM"
     title: Plan of Action and Milestones Process
@@ -2586,7 +2733,8 @@
     name: "80082F-PM-5"
     order: 5
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-PM"
     title: System Inventory
@@ -2604,7 +2752,8 @@
     name: "80082F-PM-6"
     order: 6
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-PM"
     title: Measures of Performance
@@ -2623,7 +2772,8 @@
     name: "80082F-PS"
     order: 14
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F"
     title: Personnel Security
@@ -2638,7 +2788,8 @@
     name: "80082F-PS-1"
     order: 1
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-PS"
     title: Policy and Procedures
@@ -2657,7 +2808,8 @@
     name: "80082F-PS-2"
     order: 2
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-PS"
     title: Position Risk Designation
@@ -2676,7 +2828,8 @@
     name: "80082F-PS-3"
     order: 3
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-PS"
     title: Personnel Screening
@@ -2694,7 +2847,8 @@
     name: "80082F-PS-4"
     order: 4
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-PS"
     title: Personnel Termination
@@ -2713,7 +2867,8 @@
     name: "80082F-PS-5"
     order: 5
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-PS"
     title: Personnel Transfer
@@ -2731,7 +2886,8 @@
     name: "80082F-PS-6"
     order: 6
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-PS"
     title: Access Agreements
@@ -2750,7 +2906,8 @@
     name: "80082F-PS-7"
     order: 7
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-PS"
     title: External Personnel Security
@@ -2768,7 +2925,8 @@
     name: "80082F-PS-8"
     order: 8
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-PS"
     title: Personnel Sanctions
@@ -2786,7 +2944,8 @@
     name: "80082F-PS-9"
     order: 9
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-PS"
     title: Position Descriptions
@@ -2805,7 +2964,8 @@
     name: "80082F-RA"
     order: 15
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F"
     title: Risk Assessment
@@ -2820,7 +2980,8 @@
     name: "80082F-RA-1"
     order: 1
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-RA"
     title: Policy and Procedures
@@ -2839,7 +3000,8 @@
     name: "80082F-RA-2"
     order: 2
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-RA"
     title: Security Categorization
@@ -2858,7 +3020,8 @@
     name: "80082F-RA-3"
     order: 3
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-RA"
     title: Risk Assessment
@@ -2877,7 +3040,8 @@
     name: "80082F-RA-5"
     order: 4
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-RA"
     title: Vulnerability Monitoring and Scanning
@@ -2897,7 +3061,8 @@
     name: "80082F-RA-9"
     order: 5
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-RA"
     title: Criticality Analysis
@@ -2916,7 +3081,8 @@
     name: "80082F-SA"
     order: 16
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F"
     title: System and Services Acquisition
@@ -2931,7 +3097,8 @@
     name: "80082F-SA-1"
     order: 1
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SA"
     title: Policy and Procedures
@@ -2949,7 +3116,8 @@
     name: "80082F-SA-2"
     order: 2
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SA"
     title: Allocation of Resources
@@ -2968,7 +3136,8 @@
     name: "80082F-SA-3"
     order: 3
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SA"
     title: System Development Life Cycle
@@ -2987,7 +3156,8 @@
     name: "80082F-SA-4"
     order: 4
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SA"
     title: Acquisition Process
@@ -3006,7 +3176,8 @@
     name: "80082F-SA-5"
     order: 5
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SA"
     title: System Documentation
@@ -3025,7 +3196,8 @@
     name: "80082F-SC"
     order: 17
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F"
     title: System and Communications Protection
@@ -3040,7 +3212,8 @@
     name: "80082F-SC-1"
     order: 1
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SC"
     title: Policy and Procedures
@@ -3059,7 +3232,8 @@
     name: "80082F-SC-2"
     order: 2
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SC"
     title: Separation of System and User Functionality
@@ -3078,7 +3252,8 @@
     name: "80082F-SC-3"
     order: 3
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SC"
     title: Security Function Isolation
@@ -3097,7 +3272,8 @@
     name: "80082F-SC-4"
     order: 4
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SC"
     title: Information in System Shared Resources
@@ -3116,7 +3292,8 @@
     name: "80082F-SC-5"
     order: 5
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SC"
     title: Denial-of-Service Protection
@@ -3135,7 +3312,8 @@
     name: "80082F-SC-7"
     order: 6
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SC"
     title: Boundary Protection
@@ -3153,7 +3331,8 @@
     name: "80082F-SC-8"
     order: 7
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SC"
     title: Transmission Confidentiality and Integrity
@@ -3171,7 +3350,8 @@
     name: "80082F-SC-10"
     order: 8
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SC"
     title: Network Disconnect
@@ -3189,7 +3369,8 @@
     name: "80082F-SC-12"
     order: 9
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SC"
     title: Cryptographic Key Establishment and Management
@@ -3208,7 +3389,8 @@
     name: "80082F-SC-15"
     order: 10
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SC"
     title: Collaborative Computing Devices and Applications
@@ -3227,7 +3409,8 @@
     name: "80082F-SC-28"
     order: 11
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SC"
     title: Protection of Information at Rest
@@ -3245,7 +3428,8 @@
     name: "80082F-SC-45"
     order: 12
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SC"
     title: System Time Synchronization
@@ -3264,7 +3448,8 @@
     name: "80082F-SC-47"
     order: 13
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SC"
     title: Alternate Communications Path
@@ -3283,7 +3468,8 @@
     name: "80082F-SI"
     order: 18
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F"
     title: System and Information Integrity
@@ -3298,7 +3484,8 @@
     name: "80082F-SI-1"
     order: 1
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SI"
     title: Policy and Procedures
@@ -3317,7 +3504,8 @@
     name: "80082F-SI-2"
     order: 2
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SI"
     title: Flaw Remediation
@@ -3337,7 +3525,8 @@
     name: "80082F-SI-3"
     order: 3
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SI"
     title: Malicious Code Protection
@@ -3356,7 +3545,8 @@
     name: "80082F-SI-4"
     order: 4
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SI"
     title: System Monitoring
@@ -3375,7 +3565,8 @@
     name: "80082F-SI-5"
     order: 5
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SI"
     title: Security Alerts, Advisories, and Directives
@@ -3394,7 +3585,8 @@
     name: "80082F-SI-6"
     order: 6
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SI"
     title: Security and Privacy Function Verification
@@ -3412,7 +3604,8 @@
     name: "80082F-SI-7"
     order: 7
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SI"
     title: Software, Firmware, and Information Integrity
@@ -3430,7 +3623,8 @@
     name: "80082F-SI-8"
     order: 8
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SI"
     title: Spam Protection
@@ -3448,7 +3642,8 @@
     name: "80082F-SI-10"
     order: 9
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SI"
     title: Information Input Validation
@@ -3467,7 +3662,8 @@
     name: "80082F-SI-11"
     order: 10
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SI"
     title: Error Handling
@@ -3485,7 +3681,8 @@
     name: "80082F-SI-12"
     order: 11
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SI"
     title: Information Handling and Retention
@@ -3503,7 +3700,8 @@
     name: "80082F-SI-13"
     order: 12
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SI"
     title: Predictable Failure Prevention
@@ -3521,7 +3719,8 @@
     name: "80082F-SR"
     order: 19
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F"
     title: Supply Chain Risk Management
@@ -3536,7 +3735,8 @@
     name: "80082F-SR-1"
     order: 1
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SR"
     title: Policy and Procedures
@@ -3554,7 +3754,8 @@
     name: "80082F-SR-2"
     order: 2
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SR"
     title: Supply Chain Risk Management Plan
@@ -3573,7 +3774,8 @@
     name: "80082F-SR-3"
     order: 3
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SR"
     title: Supply Chain Controls and Processes
@@ -3591,7 +3793,8 @@
     name: "80082F-SR-5"
     order: 4
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SR"
     title: Acquisition Strategies, Tools, and Methods
@@ -3610,7 +3813,8 @@
     name: "80082F-SR-6"
     order: 5
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SR"
     title: Supplier Assessments and Reviews
@@ -3628,7 +3832,8 @@
     name: "80082F-SR-8"
     order: 6
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SR"
     title: Notification Agreements
@@ -3648,7 +3853,8 @@
     name: "80082F-SR-9"
     order: 7
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SR"
     title: Tamper Resistance and Detection
@@ -3667,7 +3873,8 @@
     name: "80082F-SR-10"
     order: 8
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SR"
     title: Inspection of Systems or Components
@@ -3686,7 +3893,8 @@
     name: "80082F-SR-11"
     order: 9
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SR"
     title: Component Authenticity
@@ -3705,7 +3913,8 @@
     name: "80082F-SR-12"
     order: 10
     framework:
-    - "NIST SP 800-82 — Appendix F (OT security controls)"
+    - "SP 800-82 - OT Security Controls (Appendix F)"
+    - "0"
     parent:
     - "80082F-SR"
     title: Component Disposal
