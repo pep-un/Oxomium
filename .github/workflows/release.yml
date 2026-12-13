@@ -1,26 +1,32 @@
 name: Release
 
 on:
-  release:
-    types: [published]
+  workflow_call:
+
+concurrency:
+  group: release-publication
+  cancel-in-progress: false
 
 permissions: {}
 
 jobs:
   release:
     name: Release
+    if: github.ref == 'refs/heads/main'
     permissions:
       contents: write
     runs-on: ubuntu-latest
+    timeout-minutes: 45
     outputs:
-      image_ref: ${{ steps.push.outputs.image_ref }}
+      image_digest: ${{ steps.push.outputs.image_digest }}
+      publish: ${{ steps.version.outputs.publish }}
       release_sha: ${{ steps.revision.outputs.sha }}
+      published_at: ${{ steps.publish.outputs.published_at }}
     env:
       IMAGE: docker.io/pepun/oxomium
-      RELEASE_TAG: ${{ github.event.release.tag_name }}
 
     steps:
-      - name: Checkout released tag
+      - name: Checkout selected main commit
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           ref: ${{ github.sha }}
@@ -35,10 +41,24 @@ jobs:
       - name: Derive release version
         id: version
         shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
         run: |
           set -euo pipefail
+          RELEASE_TAG="v$(cat VERSION)"
+          [[ "$RELEASE_TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+ ]]
           bash scripts/validate_release_tag.sh "$RELEASE_TAG"
-          [[ "$(git rev-parse --verify "refs/tags/$RELEASE_TAG^{commit}")" == "$(git rev-parse HEAD)" ]]
+          echo "RELEASE_TAG=$RELEASE_TAG" >> "$GITHUB_ENV"
+          if git show-ref --verify --quiet "refs/tags/$RELEASE_TAG"; then
+            echo "::notice::Version already tagged; skipping publication"
+            echo "publish=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if gh release view "$RELEASE_TAG" --json isDraft,targetCommitish > existing-release.json; then
+            jq -e --arg sha "$(git rev-parse HEAD)" '.isDraft and .targetCommitish == $sha' existing-release.json
+          fi
+          echo "publish=true" >> "$GITHUB_OUTPUT"
           version="${RELEASE_TAG#v}"
           echo "version=$version" >> "$GITHUB_OUTPUT"
           echo "tarball=oxomium-$version.tar.gz" >> "$GITHUB_OUTPUT"
@@ -46,6 +66,7 @@ jobs:
           echo "docker_sbom=oxomium-$version-docker.sbom.cdx.json" >> "$GITHUB_OUTPUT"
 
       - name: Build source tarball from released commit
+        if: steps.version.outputs.publish == 'true'
         shell: bash
         env:
           VERSION: ${{ steps.version.outputs.version }}
@@ -55,6 +76,7 @@ jobs:
           git archive --format=tar.gz --prefix="oxomium-$VERSION/" --output="$TARBALL" HEAD
 
       - name: Generate tarball SBOM
+        if: steps.version.outputs.publish == 'true'
         uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56 # v0.24.4
         with:
           file: ${{ steps.version.outputs.tarball }}
@@ -64,9 +86,11 @@ jobs:
           upload-release-assets: false
 
       - name: Set up Docker Buildx
+        if: steps.version.outputs.publish == 'true'
         uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
 
       - name: Build final Docker image
+        if: steps.version.outputs.publish == 'true'
         uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
         with:
           context: .
@@ -76,6 +100,7 @@ jobs:
           tags: ${{ env.IMAGE }}:${{ steps.version.outputs.version }}
 
       - name: Scan final image for vulnerabilities
+        if: steps.version.outputs.publish == 'true'
         uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
         with:
           image-ref: ${{ env.IMAGE }}:${{ steps.version.outputs.version }}
@@ -85,13 +110,14 @@ jobs:
           exit-code: 0
 
       - name: Upload Trivy release report
-        if: always()
+        if: always() && steps.version.outputs.publish == 'true'
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: trivy-release-report
           path: trivy-release-report.json
 
       - name: Fail on high or critical vulnerabilities
+        if: steps.version.outputs.publish == 'true'
         shell: bash
         run: |
           set -euo pipefail
@@ -109,6 +135,7 @@ jobs:
           fi
 
       - name: Generate Docker image SBOM
+        if: steps.version.outputs.publish == 'true'
         uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56 # v0.24.4
         with:
           image: ${{ env.IMAGE }}:${{ steps.version.outputs.version }}
@@ -118,6 +145,7 @@ jobs:
           upload-release-assets: false
 
       - name: Generate SHA-256 checksums
+        if: steps.version.outputs.publish == 'true'
         shell: bash
         env:
           TARBALL: ${{ steps.version.outputs.tarball }}
@@ -128,12 +156,14 @@ jobs:
           sha256sum -- "$TARBALL" "$TARBALL_SBOM" "$DOCKER_SBOM" > SHA256SUMS
 
       - name: Log in to Docker Hub
+        if: steps.version.outputs.publish == 'true'
         uses: docker/login-action@81c6f93d4bc991e510b342a00b419b3bb4efc5c6 # v4.7.0
         with:
           username: ${{ secrets.DOCKERHUB_USERNAME }}
           password: ${{ secrets.DOCKERHUB_TOKEN }}
 
       - name: Extract Docker metadata
+        if: steps.version.outputs.publish == 'true'
         id: meta
         uses: docker/metadata-action@dc802804100637a589fabce1cb79ff13a1411302 # v6.2.0
         with:
@@ -146,6 +176,7 @@ jobs:
             latest=auto
 
       - name: Validate Docker release tags
+        if: steps.version.outputs.publish == 'true'
         shell: bash
         env:
           DOCKER_TAGS: ${{ steps.meta.outputs.tags }}
@@ -157,6 +188,7 @@ jobs:
           fi
 
       - name: Tag and push the validated Docker image
+        if: steps.version.outputs.publish == 'true'
         id: push
         shell: bash
         env:
@@ -178,26 +210,56 @@ jobs:
             docker tag "$version_tag" "$tag"
             docker push "$tag"
           done <<< "$DOCKER_TAGS"
-          echo "image_ref=$IMAGE@$digest" >> "$GITHUB_OUTPUT"
+          echo "image_digest=$digest" >> "$GITHUB_OUTPUT"
 
-      - name: Attach release artifacts
-        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
-        with:
-          tag_name: ${{ env.RELEASE_TAG }}
-          fail_on_unmatched_files: true
-          files: |
-            ${{ steps.version.outputs.tarball }}
-            ${{ steps.version.outputs.tarball_sbom }}
-            ${{ steps.version.outputs.docker_sbom }}
-            SHA256SUMS
+      - name: Create draft and attach release artifacts
+        if: steps.version.outputs.publish == 'true'
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RELEASE_SHA: ${{ steps.revision.outputs.sha }}
+          TARBALL: ${{ steps.version.outputs.tarball }}
+          TARBALL_SBOM: ${{ steps.version.outputs.tarball_sbom }}
+          DOCKER_SBOM: ${{ steps.version.outputs.docker_sbom }}
+        run: |
+          set -euo pipefail
+          sha256sum --check SHA256SUMS
+          args=(--draft --target "$RELEASE_SHA" --title "$RELEASE_TAG" --generate-notes)
+          if [[ "$RELEASE_TAG" == *-* ]]; then
+            args+=(--prerelease)
+          fi
+          if gh release view "$RELEASE_TAG" --json isDraft,targetCommitish > existing-release.json; then
+            jq -e --arg sha "$RELEASE_SHA" '.isDraft and .targetCommitish == $sha' existing-release.json
+            gh release upload "$RELEASE_TAG" --clobber "$TARBALL" "$TARBALL_SBOM" "$DOCKER_SBOM" SHA256SUMS
+          else
+            gh release create "$RELEASE_TAG" "${args[@]}" "$TARBALL" "$TARBALL_SBOM" "$DOCKER_SBOM" SHA256SUMS
+          fi
+          gh release view "$RELEASE_TAG" --json assets,isDraft | jq -e --arg a "$TARBALL" --arg b "$TARBALL_SBOM" --arg c "$DOCKER_SBOM" '.isDraft and ([.assets[].name] | sort == ([$a,$b,$c,"SHA256SUMS"] | sort))'
+
+      - name: Publish completed release
+        if: steps.version.outputs.publish == 'true'
+        id: publish
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          gh release edit "$RELEASE_TAG" --draft=false
+          published_at="$(gh release view "$RELEASE_TAG" --json publishedAt --jq .publishedAt)"
+          [[ "$published_at" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$ ]]
+          echo "published_at=$published_at" >> "$GITHUB_OUTPUT"
 
   deploy_demo:
     name: Deploy demo
     needs: release
+    if: needs.release.outputs.publish == 'true'
     permissions:
       contents: read
     uses: ./.github/workflows/deploy-demo.yml
+    secrets: inherit
     with:
-      image_ref: ${{ needs.release.outputs.image_ref }}
+      image_digest: ${{ needs.release.outputs.image_digest }}
       release_sha: ${{ needs.release.outputs.release_sha }}
-      published_at: ${{ github.event.release.published_at }}
+      published_at: ${{ needs.release.outputs.published_at }}

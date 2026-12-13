@@ -19,18 +19,18 @@ To adopt or retire a Python version, update this file first. Pull-request job na
 
 | Workflow | Trigger | Purpose | Python policy | Docker policy |
 | --- | --- | --- | --- | --- |
-| `.github/workflows/ci-branch.yml` | Push to any branch except main | Fast developer feedback | Current only | None |
-| `.github/workflows/ci-pull-request.yml` | Pull request targeting main | Compatibility and merge gate | All supported versions | Lint/config and isolated demo rebuild when Docker files change |
-| `.github/workflows/ci-main.yml` | Push to main | Canonical post-merge integration validation | Django/migrations on all supported versions; Pylint/Sonar on current | Full build, security scan and smoke test |
+| `.github/workflows/ci-branch.yml` | Push to any branch except main and develop | Fast developer feedback | Current only | None |
+| `.github/workflows/ci-pull-request.yml` | Pull request targeting main or develop | Compatibility and merge gate | All supported versions | Lint/config and isolated demo rebuild when Docker files change |
+| `.github/workflows/ci-main.yml` | Push to main or develop; manual retry | Canonical post-merge integration validation | Django/migrations on all supported versions; Pylint/Sonar on current | Full build, security scan and smoke test |
 | `.github/workflows/docker-publish.yml` | Manual `workflow_dispatch` | Explicit Docker Hub publication outside the release flow | N/A | Build and publish |
-| `.github/workflows/release.yml` | Published GitHub Release | Build, scan, publish and attach release artifacts, then call demo CD | N/A | Release build and publication |
+| `.github/workflows/release.yml` | Called by successful main integration CI | Build, scan, push image, attach artifacts to draft, publish immutable release, then call demo CD | N/A | Release build and publication |
 | `.github/workflows/deploy-demo.yml` | `workflow_call` after successful release publication | Rebuild isolated demo with the published registry digest | N/A | Pull only; no build |
 
 CI workflows are intentionally separated by event. A contributor should be able to infer when a workflow runs without first reading its YAML.
 
 ## Branch push CI
 
-`ci-branch.yml` runs on every push to a branch other than `main`. Its purpose is fast feedback before or outside a pull request.
+`ci-branch.yml` runs on every push to a branch other than `main` or `develop`. Its purpose is fast feedback before or outside a pull request.
 
 It runs Django tests, the migration consistency check and Pylint using the `current` Python version from `.github/ci-python-versions.json`.
 
@@ -38,7 +38,7 @@ Older runs for the same branch are cancelled when a newer commit is pushed, avoi
 
 ## Pull-request CI
 
-`ci-pull-request.yml` runs for pull requests targeting `main` and is the merge gate.
+`ci-pull-request.yml` runs for pull requests targeting `main` or `develop` and is the merge gate.
 
 It runs:
 
@@ -99,11 +99,11 @@ Application-only changes and dependency-only changes do not run Docker checks in
 
 ## Main push CI
 
-`ci-main.yml` runs on every push to `main`.
+`ci-main.yml` runs on every push to `main` or `develop`, and can be dispatched manually. Sonar post-merge analysis remains on `main`; PR analysis covers both targets.
 
 Django tests and migration checks run again on every Python version in `supported`, validating the exact integrated state of `main`. Pylint and Sonar use only the configured `current` Python version to avoid repeating low-value static-analysis work across the whole matrix.
 
-Docker validation always runs on `main`, regardless of which files changed. This validates the exact canonical commit after integration.
+Docker validation always runs on both permanent branches, regardless of which files changed. This validates the exact canonical commit after integration.
 
 ## Docker validation on main
 
@@ -193,6 +193,12 @@ hadolint Dockerfile
 ~~~
 
 The full Docker build, vulnerability scan and runtime smoke test are performed on `main`. The targeted demo reconstruction additionally runs before merge on Docker-related PRs.
+
+## Publication and recovery
+
+`VERSION` contains the intended version without the `v` prefix. A new version on `main` invokes the reusable release workflow only after all integration jobs pass. Existing Git tags are skipped, including the historical beta.2 migration baseline. Prereleases never update stable Docker aliases. Manual Docker builds use `dev-` tags.
+
+Retry failed jobs from the original integration run. A draft for the same commit may be reused and its assets replaced before publication; published releases are never edited. A failed demo job can be retried separately. Docker and GitHub publication are not atomic; inspect registry and draft state before retrying a partially completed publication. Do not retry an obsolete version after a newer publication.
 
 ## References
 

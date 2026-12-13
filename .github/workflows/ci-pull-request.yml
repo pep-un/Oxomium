@@ -1,9 +1,10 @@
-name: CI · Pull Request to main
+name: CI · Pull Request
 
 on:
   pull_request:
     branches:
       - main
+      - develop
 
 permissions:
   contents: read
@@ -174,7 +175,7 @@ jobs:
           changed_files="$(git diff --name-only "$BASE_SHA" "$HEAD_SHA")"
           printf '%s\n' "$changed_files"
 
-          if printf '%s\n' "$changed_files" | grep -Eq             '^(Dockerfile$|\.dockerignore$|compose\.ya?ml$|\.env\.example$|docker/|deploy/|conformity/demo\.py$|conformity/management/commands/(initialize_demo|smoke_demo|loadframeworks)\.py$|conformity/fixtures/|oxomium/(settings|urls)\.py$|\.github/workflows/(ci-pull-request|deploy-demo|release)\.yml$)'; then
+          if printf '%s\n' "$changed_files" | grep -Eq             '^(Dockerfile$|\.dockerignore$|compose\.ya?ml$|\.env\.example$|docker/|deploy/|conformity/demo\.py$|conformity/management/commands/(initialize_demo|smoke_demo|loadframeworks)\.py$|conformity/fixtures/|oxomium/(settings|urls)\.py$|\.github/workflows/(ci-main|ci-pull-request|deploy-demo|release)\.yml$)'; then
             echo "docker=true" >> "$GITHUB_OUTPUT"
           else
             echo "docker=false" >> "$GITHUB_OUTPUT"
