@@ -20,7 +20,7 @@ To adopt or retire a Python version, update this file first. Pull-request job na
 | Workflow | Trigger | Purpose | Python policy | Docker policy |
 | --- | --- | --- | --- | --- |
 | `.github/workflows/ci-branch.yml` | Push to any branch except main and develop | Fast developer feedback | Current only | None |
-| `.github/workflows/ci-pull-request.yml` | Pull request targeting main or develop | Compatibility and merge gate | All supported versions | Lint/config and isolated demo rebuild when Docker files change |
+| `.github/workflows/ci-pull-request.yml` | Pull request targeting main or develop | Compatibility and merge gate | All supported versions | Lint/config, demo guard tests and candidate build when Docker files change |
 | `.github/workflows/ci-main.yml` | Push to main or develop; manual retry | Canonical post-merge integration validation | Django/migrations on all supported versions; Pylint/Sonar on current | Full build, security scan and smoke test |
 | `.github/workflows/docker-publish.yml` | Manual `workflow_dispatch` | Explicit Docker Hub publication outside the release flow | N/A | Build and publish |
 | `.github/workflows/release.yml` | Called by successful main integration CI | Build, scan, push image, attach artifacts to draft, publish immutable release, then call demo CD | N/A | Release build and publication |
@@ -46,7 +46,7 @@ It runs:
 - Pylint on every Python version in `supported`;
 - GitHub dependency review;
 - SonarQube/SonarCloud analysis using the current Python version;
-- Docker lint/config validation and isolated demo reconstruction when Docker-related files changed.
+- Docker lint/config validation, demo guard tests and candidate build when Docker-related files changed.
 
 The compatibility matrices use `fail-fast: false` so one incompatible version does not hide results from other supported versions.
 
@@ -72,7 +72,7 @@ These names must not be changed casually. When `supported` changes, update the r
 
 ### Docker checks on pull requests
 
-Pull requests with Docker-related changes build one candidate image solely for isolated demo reconstruction testing. No image is published to an external registry, and no deployment environment or deployment credential is used.
+Pull requests with Docker-related changes build one candidate image for Django system checks. No image is published to an external registry, and no deployment environment or deployment credential is used.
 
 A lightweight `Detect Docker-file changes` job enables `Docker Lint` only when the pull request changes:
 
@@ -91,9 +91,9 @@ The pull-request Docker job runs:
 3. validate the root `compose.yaml`;
 4. validate both deployment Compose files under `deploy/docker/`;
 5. validate the demo Compose definition, shell syntax and isolated demo regression tests (including real disposable volumes);
-6. build one candidate image and exercise complete initial deployment, nightly reconstruction and a second release identity using a local registry and HTTPS proxy on the disposable GitHub-hosted runner with an independent rootless daemon, bounded filesystem and main-daemon witnesses.
+6. build one candidate image and run Django system checks.
 
-This targeted runtime check is an exception to the former lint-only PR policy, approved for #158. The canonical `main` build and image vulnerability scan remain mandatory. No remote host or Docker Hub publication is involved. The ADR-09 integration job provisions a second rootless daemon only on the ephemeral runner, verifies real cgroup limits and same-name main-daemon volumes/container preservation. CI-only local registry connectivity and runner user-namespace prerequisites must not be copied to the production host.
+OCI publication validation runs for relevant image and workflow changes. Full demo deployment is verified on the real server after publication; PRs do not contact that server.
 
 Application-only changes and dependency-only changes do not run Docker checks in the pull request unless the change detector explicitly identifies a demo runtime dependency. The existing required check names are preserved.
 
@@ -122,7 +122,7 @@ Its stages are:
 8. smoke-test the application root and an admin static asset;
 9. tear the Compose stack down.
 
-The Compose image is built once and reused for Django checks, Trivy, the isolated demo reconstruction and the regular smoke test.
+The Compose image is built once and reused for Django checks, Trivy and the regular smoke test.
 
 ## Security and reliability rules
 
@@ -192,7 +192,7 @@ docker compose --project-directory . -f deploy/docker/integrated-nginx.yaml conf
 hadolint Dockerfile
 ~~~
 
-The full Docker build, vulnerability scan and runtime smoke test are performed on `main`. The targeted demo reconstruction additionally runs before merge on Docker-related PRs.
+The full Docker build, vulnerability scan and runtime smoke test are performed on `main`. The actual demo deployment is checked after release publication using HTTPS health and the expected image digest. The restricted SSH connectivity probe is manual only.
 
 ## Publication and recovery
 

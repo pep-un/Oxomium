@@ -170,7 +170,6 @@ jobs:
       - name: Check deployment script syntax
         run: |
           bash -n deploy/demo/rebuild-demo.sh
-          bash -n deploy/demo/tests/e2e-rebuild.sh
           for script in scripts/validate_release_tag.sh deploy/demo/demo-ssh-gate.sh; do
             bash -n "$script"
           done
