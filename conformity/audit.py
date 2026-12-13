@@ -7,7 +7,8 @@ from django.db.models.signals import m2m_changed
 
 
 def log_relation_changes(sender, instance, action, reverse, pk_set, using, *, field, **kwargs):
-    if auditlog_disabled.get() or action not in {'post_add', 'pre_remove', 'pre_clear'}:
+    if (auditlog_disabled.get() or action not in {'post_add', 'pre_remove', 'pre_clear'}
+            or (pk_set is not None and not pk_set)):
         return
     operation = 'add' if action == 'post_add' else 'delete'
     manager = LogEntry.objects.db_manager(using)
