@@ -4,6 +4,7 @@ on:
   push:
     branches-ignore:
       - main
+      - develop
 
 permissions:
   contents: read

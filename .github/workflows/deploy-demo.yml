@@ -3,7 +3,7 @@ name: Deploy · Demo
 on:
   workflow_call:
     inputs:
-      image_ref:
+      image_digest:
         required: true
         type: string
       release_sha:
@@ -27,7 +27,7 @@ jobs:
     timeout-minutes: 35
     environment: demo
     env:
-      IMAGE_REF: ${{ inputs.image_ref }}
+      IMAGE_REF: docker.io/pepun/oxomium@${{ inputs.image_digest }}
       RELEASE_SHA: ${{ inputs.release_sha }}
       PUBLISHED_AT: ${{ inputs.published_at }}
       DEMO_HOST: ${{ vars.DEMO_HOST }}

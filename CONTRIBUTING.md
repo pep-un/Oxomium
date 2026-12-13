@@ -6,7 +6,7 @@ Contributions are welcome. Please keep changes focused, tested, and easy to revi
 
 - Check existing issues and pull requests to avoid duplicate work.
 - Open or reference an issue for significant changes so the scope is clear.
-- Base your work on the latest `main` branch.
+- Base your work on the latest `develop` branch.
 - Keep unrelated refactoring or formatting out of a functional change.
 
 ## Development setup
@@ -66,7 +66,9 @@ See [docs/development/ci.md](docs/development/ci.md) for the complete CI/CD trig
 
 ## Pull requests
 
-- Target `main`.
+- Target `develop` for normal changes; use squash merging for temporary branches.
+- Release PRs target `main` from `develop` and use a merge commit. Keep both permanent branches; merge `main` back into `develop` after publication.
+- Set `VERSION` to a new version before a release PR. Both stable and prerelease versions are published from `main` after successful integration CI. An unchanged version does not publish again.
 - Use a clear title and explain the purpose and scope of the change.
 - Link the relevant issue when one exists.
 - Describe how the change was tested.
