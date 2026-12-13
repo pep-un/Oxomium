@@ -41,6 +41,9 @@ jobs:
       - name: Derive release version
         id: version
         shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
         run: |
           set -euo pipefail
           RELEASE_TAG="v$(cat VERSION)"
@@ -51,6 +54,9 @@ jobs:
             echo "::notice::Version already tagged; skipping publication"
             echo "publish=false" >> "$GITHUB_OUTPUT"
             exit 0
+          fi
+          if gh release view "$RELEASE_TAG" --json isDraft,targetCommitish > existing-release.json; then
+            jq -e --arg sha "$(git rev-parse HEAD)" '.isDraft and .targetCommitish == $sha' existing-release.json
           fi
           echo "publish=true" >> "$GITHUB_OUTPUT"
           version="${RELEASE_TAG#v}"
