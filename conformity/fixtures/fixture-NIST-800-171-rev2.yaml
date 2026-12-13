@@ -10,7 +10,7 @@
     language: en
 - model: conformity.requirement
   fields:
-    code: NISTE6
+    code: "800171R2"
     name: NISTE6
     order: 1
     framework:
@@ -27,7 +27,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node2
+    code: "3.1"
     name: NISTE6-node2
     order: 1
     framework:
@@ -42,7 +42,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.1.1
+    code: "1"
     name: NISTE6-node2-3.1.1
     order: 1
     framework:
@@ -58,7 +58,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.1.2
+    code: "2"
     name: NISTE6-node2-3.1.2
     order: 2
     framework:
@@ -74,7 +74,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.1.3
+    code: "3"
     name: NISTE6-node2-3.1.3
     order: 3
     framework:
@@ -89,7 +89,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.1.4
+    code: "4"
     name: NISTE6-node2-3.1.4
     order: 4
     framework:
@@ -105,7 +105,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.1.5
+    code: "5"
     name: NISTE6-node2-3.1.5
     order: 5
     framework:
@@ -121,7 +121,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.1.6
+    code: "6"
     name: NISTE6-node2-3.1.6
     order: 6
     framework:
@@ -136,7 +136,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.1.7
+    code: "7"
     name: NISTE6-node2-3.1.7
     order: 7
     framework:
@@ -152,7 +152,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.1.8
+    code: "8"
     name: NISTE6-node2-3.1.8
     order: 8
     framework:
@@ -167,7 +167,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.1.9
+    code: "9"
     name: NISTE6-node2-3.1.9
     order: 9
     framework:
@@ -183,7 +183,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.1.10
+    code: "10"
     name: NISTE6-node2-3.1.10
     order: 10
     framework:
@@ -199,7 +199,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.1.11
+    code: "11"
     name: NISTE6-node2-3.1.11
     order: 11
     framework:
@@ -214,7 +214,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.1.12
+    code: "12"
     name: NISTE6-node2-3.1.12
     order: 12
     framework:
@@ -229,7 +229,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.1.13
+    code: "13"
     name: NISTE6-node2-3.1.13
     order: 13
     framework:
@@ -245,7 +245,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.1.14
+    code: "14"
     name: NISTE6-node2-3.1.14
     order: 14
     framework:
@@ -260,7 +260,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.1.15
+    code: "15"
     name: NISTE6-node2-3.1.15
     order: 15
     framework:
@@ -276,7 +276,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.1.16
+    code: "16"
     name: NISTE6-node2-3.1.16
     order: 16
     framework:
@@ -291,7 +291,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.1.17
+    code: "17"
     name: NISTE6-node2-3.1.17
     order: 17
     framework:
@@ -306,7 +306,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.1.18
+    code: "18"
     name: NISTE6-node2-3.1.18
     order: 18
     framework:
@@ -321,7 +321,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.1.19
+    code: "19"
     name: NISTE6-node2-3.1.19
     order: 19
     framework:
@@ -336,7 +336,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.1.20
+    code: "20"
     name: NISTE6-node2-3.1.20
     order: 20
     framework:
@@ -351,7 +351,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.1.21
+    code: "21"
     name: NISTE6-node2-3.1.21
     order: 21
     framework:
@@ -366,7 +366,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.1.22
+    code: "22"
     name: NISTE6-node2-3.1.22
     order: 22
     framework:
@@ -381,7 +381,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node47
+    code: "3.2"
     name: NISTE6-node47
     order: 2
     framework:
@@ -396,7 +396,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.2.1
+    code: "1"
     name: NISTE6-node47-3.2.1
     order: 1
     framework:
@@ -414,7 +414,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.2.2
+    code: "2"
     name: NISTE6-node47-3.2.2
     order: 2
     framework:
@@ -430,7 +430,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.2.3
+    code: "3"
     name: NISTE6-node47-3.2.3
     order: 3
     framework:
@@ -446,7 +446,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node54
+    code: "3.3"
     name: NISTE6-node54
     order: 3
     framework:
@@ -461,7 +461,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.3.1
+    code: "1"
     name: NISTE6-node54-3.3.1
     order: 1
     framework:
@@ -478,7 +478,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.3.2
+    code: "2"
     name: NISTE6-node54-3.3.2
     order: 2
     framework:
@@ -494,7 +494,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.3.3
+    code: "3"
     name: NISTE6-node54-3.3.3
     order: 3
     framework:
@@ -509,7 +509,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.3.4
+    code: "4"
     name: NISTE6-node54-3.3.4
     order: 4
     framework:
@@ -524,7 +524,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.3.5
+    code: "5"
     name: NISTE6-node54-3.3.5
     order: 5
     framework:
@@ -541,7 +541,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.3.6
+    code: "6"
     name: NISTE6-node54-3.3.6
     order: 6
     framework:
@@ -557,7 +557,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.3.7
+    code: "7"
     name: NISTE6-node54-3.3.7
     order: 7
     framework:
@@ -574,7 +574,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.3.8
+    code: "8"
     name: NISTE6-node54-3.3.8
     order: 8
     framework:
@@ -590,7 +590,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.3.9
+    code: "9"
     name: NISTE6-node54-3.3.9
     order: 9
     framework:
@@ -606,7 +606,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node73
+    code: "3.4"
     name: NISTE6-node73
     order: 4
     framework:
@@ -621,7 +621,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.4.1
+    code: "1"
     name: NISTE6-node73-3.4.1
     order: 1
     framework:
@@ -638,7 +638,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.4.2
+    code: "2"
     name: NISTE6-node73-3.4.2
     order: 2
     framework:
@@ -654,7 +654,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.4.3
+    code: "3"
     name: NISTE6-node73-3.4.3
     order: 3
     framework:
@@ -670,7 +670,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.4.4
+    code: "4"
     name: NISTE6-node73-3.4.4
     order: 4
     framework:
@@ -685,7 +685,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.4.5
+    code: "5"
     name: NISTE6-node73-3.4.5
     order: 5
     framework:
@@ -701,7 +701,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.4.6
+    code: "6"
     name: NISTE6-node73-3.4.6
     order: 6
     framework:
@@ -717,7 +717,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.4.7
+    code: "7"
     name: NISTE6-node73-3.4.7
     order: 7
     framework:
@@ -733,7 +733,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.4.8
+    code: "8"
     name: NISTE6-node73-3.4.8
     order: 8
     framework:
@@ -750,7 +750,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.4.9
+    code: "9"
     name: NISTE6-node73-3.4.9
     order: 9
     framework:
@@ -765,7 +765,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node92
+    code: "3.5"
     name: NISTE6-node92
     order: 5
     framework:
@@ -780,7 +780,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.5.1
+    code: "1"
     name: NISTE6-node92-3.5.1
     order: 1
     framework:
@@ -795,7 +795,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.5.2
+    code: "2"
     name: NISTE6-node92-3.5.2
     order: 2
     framework:
@@ -811,7 +811,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.5.3
+    code: "3"
     name: NISTE6-node92-3.5.3
     order: 3
     framework:
@@ -827,7 +827,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.5.4
+    code: "4"
     name: NISTE6-node92-3.5.4
     order: 4
     framework:
@@ -843,7 +843,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.5.5
+    code: "5"
     name: NISTE6-node92-3.5.5
     order: 5
     framework:
@@ -858,7 +858,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.5.6
+    code: "6"
     name: NISTE6-node92-3.5.6
     order: 6
     framework:
@@ -873,7 +873,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.5.7
+    code: "7"
     name: NISTE6-node92-3.5.7
     order: 7
     framework:
@@ -889,7 +889,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.5.8
+    code: "8"
     name: NISTE6-node92-3.5.8
     order: 8
     framework:
@@ -904,7 +904,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.5.9
+    code: "9"
     name: NISTE6-node92-3.5.9
     order: 9
     framework:
@@ -920,7 +920,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.5.10
+    code: "10"
     name: NISTE6-node92-3.5.10
     order: 10
     framework:
@@ -935,7 +935,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.5.11
+    code: "11"
     name: NISTE6-node92-3.5.11
     order: 11
     framework:
@@ -950,7 +950,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node115
+    code: "3.6"
     name: NISTE6-node115
     order: 6
     framework:
@@ -965,7 +965,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.6.1
+    code: "1"
     name: NISTE6-node115-3.6.1
     order: 1
     framework:
@@ -982,7 +982,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.6.2
+    code: "2"
     name: NISTE6-node115-3.6.2
     order: 2
     framework:
@@ -998,7 +998,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.6.3
+    code: "3"
     name: NISTE6-node115-3.6.3
     order: 3
     framework:
@@ -1013,7 +1013,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node122
+    code: "3.7"
     name: NISTE6-node122
     order: 7
     framework:
@@ -1028,7 +1028,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.7.1
+    code: "1"
     name: NISTE6-node122-3.7.1
     order: 1
     framework:
@@ -1043,7 +1043,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.7.2
+    code: "2"
     name: NISTE6-node122-3.7.2
     order: 2
     framework:
@@ -1059,7 +1059,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.7.3
+    code: "3"
     name: NISTE6-node122-3.7.3
     order: 3
     framework:
@@ -1075,7 +1075,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.7.4
+    code: "4"
     name: NISTE6-node122-3.7.4
     order: 4
     framework:
@@ -1091,7 +1091,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.7.5
+    code: "5"
     name: NISTE6-node122-3.7.5
     order: 5
     framework:
@@ -1108,7 +1108,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.7.6
+    code: "6"
     name: NISTE6-node122-3.7.6
     order: 6
     framework:
@@ -1124,7 +1124,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node135
+    code: "3.8"
     name: NISTE6-node135
     order: 8
     framework:
@@ -1139,7 +1139,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.8.1
+    code: "1"
     name: NISTE6-node135-3.8.1
     order: 1
     framework:
@@ -1155,7 +1155,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.8.2
+    code: "2"
     name: NISTE6-node135-3.8.2
     order: 2
     framework:
@@ -1170,7 +1170,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.8.3
+    code: "3"
     name: NISTE6-node135-3.8.3
     order: 3
     framework:
@@ -1186,7 +1186,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.8.4
+    code: "4"
     name: NISTE6-node135-3.8.4
     order: 4
     framework:
@@ -1201,7 +1201,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.8.5
+    code: "5"
     name: NISTE6-node135-3.8.5
     order: 5
     framework:
@@ -1217,7 +1217,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.8.6
+    code: "6"
     name: NISTE6-node135-3.8.6
     order: 6
     framework:
@@ -1234,7 +1234,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.8.7
+    code: "7"
     name: NISTE6-node135-3.8.7
     order: 7
     framework:
@@ -1249,7 +1249,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.8.8
+    code: "8"
     name: NISTE6-node135-3.8.8
     order: 8
     framework:
@@ -1265,7 +1265,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.8.9
+    code: "9"
     name: NISTE6-node135-3.8.9
     order: 9
     framework:
@@ -1280,7 +1280,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node154
+    code: "3.9"
     name: NISTE6-node154
     order: 9
     framework:
@@ -1295,7 +1295,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.9.1
+    code: "1"
     name: NISTE6-node154-3.9.1
     order: 1
     framework:
@@ -1311,7 +1311,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.9.2
+    code: "2"
     name: NISTE6-node154-3.9.2
     order: 2
     framework:
@@ -1327,7 +1327,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node159
+    code: "3.10"
     name: NISTE6-node159
     order: 10
     framework:
@@ -1342,7 +1342,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.10.1
+    code: "1"
     name: NISTE6-node159-3.10.1
     order: 1
     framework:
@@ -1358,7 +1358,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.10.2
+    code: "2"
     name: NISTE6-node159-3.10.2
     order: 2
     framework:
@@ -1374,7 +1374,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.10.3
+    code: "3"
     name: NISTE6-node159-3.10.3
     order: 3
     framework:
@@ -1389,7 +1389,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.10.4
+    code: "4"
     name: NISTE6-node159-3.10.4
     order: 4
     framework:
@@ -1404,7 +1404,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.10.5
+    code: "5"
     name: NISTE6-node159-3.10.5
     order: 5
     framework:
@@ -1419,7 +1419,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.10.6
+    code: "6"
     name: NISTE6-node159-3.10.6
     order: 6
     framework:
@@ -1434,7 +1434,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node172
+    code: "3.11"
     name: NISTE6-node172
     order: 11
     framework:
@@ -1449,7 +1449,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.11.1
+    code: "1"
     name: NISTE6-node172-3.11.1
     order: 1
     framework:
@@ -1467,7 +1467,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.11.2
+    code: "2"
     name: NISTE6-node172-3.11.2
     order: 2
     framework:
@@ -1484,7 +1484,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.11.3
+    code: "3"
     name: NISTE6-node172-3.11.3
     order: 3
     framework:
@@ -1499,7 +1499,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node179
+    code: "3.12"
     name: NISTE6-node179
     order: 12
     framework:
@@ -1514,7 +1514,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.12.1
+    code: "1"
     name: NISTE6-node179-3.12.1
     order: 1
     framework:
@@ -1530,7 +1530,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.12.2
+    code: "2"
     name: NISTE6-node179-3.12.2
     order: 2
     framework:
@@ -1546,7 +1546,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.12.3
+    code: "3"
     name: NISTE6-node179-3.12.3
     order: 3
     framework:
@@ -1562,7 +1562,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.12.4
+    code: "4"
     name: NISTE6-node179-3.12.4
     order: 4
     framework:
@@ -1580,7 +1580,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node188
+    code: "3.13"
     name: NISTE6-node188
     order: 13
     framework:
@@ -1595,7 +1595,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.13.1
+    code: "1"
     name: NISTE6-node188-3.13.1
     order: 1
     framework:
@@ -1612,7 +1612,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.13.2
+    code: "2"
     name: NISTE6-node188-3.13.2
     order: 2
     framework:
@@ -1629,7 +1629,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.13.3
+    code: "3"
     name: NISTE6-node188-3.13.3
     order: 3
     framework:
@@ -1644,7 +1644,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.13.4
+    code: "4"
     name: NISTE6-node188-3.13.4
     order: 4
     framework:
@@ -1660,7 +1660,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.13.5
+    code: "5"
     name: NISTE6-node188-3.13.5
     order: 5
     framework:
@@ -1676,7 +1676,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.13.6
+    code: "6"
     name: NISTE6-node188-3.13.6
     order: 6
     framework:
@@ -1692,7 +1692,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.13.7
+    code: "7"
     name: NISTE6-node188-3.13.7
     order: 7
     framework:
@@ -1709,7 +1709,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.13.8
+    code: "8"
     name: NISTE6-node188-3.13.8
     order: 8
     framework:
@@ -1726,7 +1726,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.13.9
+    code: "9"
     name: NISTE6-node188-3.13.9
     order: 9
     framework:
@@ -1742,7 +1742,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.13.10
+    code: "10"
     name: NISTE6-node188-3.13.10
     order: 10
     framework:
@@ -1758,7 +1758,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.13.11
+    code: "11"
     name: NISTE6-node188-3.13.11
     order: 11
     framework:
@@ -1774,7 +1774,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.13.12
+    code: "12"
     name: NISTE6-node188-3.13.12
     order: 12
     framework:
@@ -1790,7 +1790,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.13.13
+    code: "13"
     name: NISTE6-node188-3.13.13
     order: 13
     framework:
@@ -1805,7 +1805,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.13.14
+    code: "14"
     name: NISTE6-node188-3.13.14
     order: 14
     framework:
@@ -1821,7 +1821,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.13.15
+    code: "15"
     name: NISTE6-node188-3.13.15
     order: 15
     framework:
@@ -1836,7 +1836,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.13.16
+    code: "16"
     name: NISTE6-node188-3.13.16
     order: 16
     framework:
@@ -1851,7 +1851,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node221
+    code: "3.14"
     name: NISTE6-node221
     order: 14
     framework:
@@ -1866,7 +1866,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.14.1
+    code: "1"
     name: NISTE6-node221-3.14.1
     order: 1
     framework:
@@ -1881,7 +1881,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.14.2
+    code: "2"
     name: NISTE6-node221-3.14.2
     order: 2
     framework:
@@ -1897,7 +1897,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.14.3
+    code: "3"
     name: NISTE6-node221-3.14.3
     order: 3
     framework:
@@ -1913,7 +1913,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.14.4
+    code: "4"
     name: NISTE6-node221-3.14.4
     order: 4
     framework:
@@ -1929,7 +1929,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.14.5
+    code: "5"
     name: NISTE6-node221-3.14.5
     order: 5
     framework:
@@ -1945,7 +1945,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.14.6
+    code: "6"
     name: NISTE6-node221-3.14.6
     order: 6
     framework:
@@ -1961,7 +1961,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 3.14.7
+    code: "7"
     name: NISTE6-node221-3.14.7
     order: 7
     framework:
