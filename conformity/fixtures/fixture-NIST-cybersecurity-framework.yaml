@@ -7,7 +7,7 @@
     language: en
 - model: conformity.requirement
   fields:
-    code: NIST
+    code: "CSFLEG"
     name: NIST
     order: 1
     framework:
@@ -21,7 +21,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID
+    code: "ID"
     name: NIST-ID
     order: 1
     framework:
@@ -36,7 +36,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AM
+    code: "AM"
     name: NIST-ID-AM
     order: 1
     framework:
@@ -53,7 +53,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
+    code: "1"
     name: NIST-ID-AM-1
     order: 1
     framework:
@@ -68,7 +68,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
+    code: "2"
     name: NIST-ID-AM-2
     order: 2
     framework:
@@ -83,7 +83,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3'
+    code: "3"
     name: NIST-ID-AM-3
     order: 3
     framework:
@@ -98,7 +98,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4'
+    code: "4"
     name: NIST-ID-AM-4
     order: 4
     framework:
@@ -113,7 +113,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5'
+    code: "5"
     name: NIST-ID-AM-5
     order: 5
     framework:
@@ -129,7 +129,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6'
+    code: "6"
     name: NIST-ID-AM-6
     order: 6
     framework:
@@ -145,7 +145,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: BE
+    code: "BE"
     name: NIST-ID-BE
     order: 2
     framework:
@@ -161,7 +161,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
+    code: "1"
     name: NIST-ID-BE-1
     order: 1
     framework:
@@ -176,7 +176,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
+    code: "2"
     name: NIST-ID-BE-2
     order: 2
     framework:
@@ -191,7 +191,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3'
+    code: "3"
     name: NIST-ID-BE-3
     order: 3
     framework:
@@ -206,7 +206,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4'
+    code: "4"
     name: NIST-ID-BE-4
     order: 4
     framework:
@@ -221,7 +221,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5'
+    code: "5"
     name: NIST-ID-BE-5
     order: 5
     framework:
@@ -237,9 +237,9 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV
+    code: "GV"
     name: NIST-ID-GV
-    order: 2
+    order: 3
     framework:
     - NIST Cybersecurity Framework
     parent:
@@ -253,7 +253,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
+    code: "1"
     name: NIST-ID-GV-1
     order: 1
     framework:
@@ -268,7 +268,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
+    code: "2"
     name: NIST-ID-GV-2
     order: 2
     framework:
@@ -283,7 +283,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3'
+    code: "3"
     name: NIST-ID-GV-3
     order: 3
     framework:
@@ -299,7 +299,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4'
+    code: "4"
     name: NIST-ID-GV-4
     order: 4
     framework:
@@ -314,9 +314,9 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: RA
+    code: "RA"
     name: NIST-ID-RA
-    order: 3
+    order: 4
     framework:
     - NIST Cybersecurity Framework
     parent:
@@ -330,7 +330,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
+    code: "1"
     name: NIST-ID-RA-1
     order: 1
     framework:
@@ -345,7 +345,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
+    code: "2"
     name: NIST-ID-RA-2
     order: 2
     framework:
@@ -360,7 +360,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3'
+    code: "3"
     name: NIST-ID-RA-3
     order: 3
     framework:
@@ -375,7 +375,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4'
+    code: "4"
     name: NIST-ID-RA-4
     order: 4
     framework:
@@ -390,7 +390,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5'
+    code: "5"
     name: NIST-ID-RA-5
     order: 5
     framework:
@@ -405,7 +405,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6'
+    code: "6"
     name: NIST-ID-RA-6
     order: 6
     framework:
@@ -420,9 +420,9 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: RM
+    code: "RM"
     name: NIST-ID-RM
-    order: 4
+    order: 5
     framework:
     - NIST Cybersecurity Framework
     parent:
@@ -436,7 +436,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
+    code: "1"
     name: NIST-ID-RM-1
     order: 1
     framework:
@@ -451,7 +451,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
+    code: "2"
     name: NIST-ID-RM-2
     order: 2
     framework:
@@ -466,7 +466,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3'
+    code: "3"
     name: NIST-ID-RM-3
     order: 3
     framework:
@@ -482,9 +482,9 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SC
+    code: "SC"
     name: NIST-ID-SC
-    order: 5
+    order: 6
     framework:
     - NIST Cybersecurity Framework
     parent:
@@ -499,7 +499,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
+    code: "1"
     name: NIST-ID-SC-1
     order: 1
     framework:
@@ -515,7 +515,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
+    code: "2"
     name: NIST-ID-SC-2
     order: 2
     framework:
@@ -531,7 +531,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3'
+    code: "3"
     name: NIST-ID-SC-3
     order: 3
     framework:
@@ -547,7 +547,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4'
+    code: "4"
     name: NIST-ID-SC-4
     order: 4
     framework:
@@ -563,7 +563,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5'
+    code: "5"
     name: NIST-ID-SC-5
     order: 5
     framework:
@@ -578,7 +578,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR
+    code: "PR"
     name: NIST-PR
     order: 2
     framework:
@@ -593,7 +593,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AC
+    code: "AC"
     name: NIST-PR-AC
     order: 1
     framework:
@@ -609,7 +609,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
+    code: "1"
     name: NIST-PR-AC-1
     order: 1
     framework:
@@ -625,7 +625,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
+    code: "2"
     name: NIST-PR-AC-2
     order: 2
     framework:
@@ -640,7 +640,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3'
+    code: "3"
     name: NIST-PR-AC-3
     order: 3
     framework:
@@ -655,7 +655,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4'
+    code: "4"
     name: NIST-PR-AC-4
     order: 4
     framework:
@@ -671,7 +671,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5'
+    code: "5"
     name: NIST-PR-AC-5
     order: 5
     framework:
@@ -686,7 +686,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6'
+    code: "6"
     name: NIST-PR-AC-6
     order: 6
     framework:
@@ -701,7 +701,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '7'
+    code: "7"
     name: NIST-PR-AC-7
     order: 7
     framework:
@@ -717,7 +717,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AT
+    code: "AT"
     name: NIST-PR-AT
     order: 2
     framework:
@@ -734,7 +734,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
+    code: "1"
     name: NIST-PR-AT-1
     order: 1
     framework:
@@ -749,7 +749,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
+    code: "2"
     name: NIST-PR-AT-2
     order: 2
     framework:
@@ -764,7 +764,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3'
+    code: "3"
     name: NIST-PR-AT-3
     order: 3
     framework:
@@ -779,7 +779,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4'
+    code: "4"
     name: NIST-PR-AT-4
     order: 4
     framework:
@@ -794,7 +794,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5'
+    code: "5"
     name: NIST-PR-AT-5
     order: 5
     framework:
@@ -809,7 +809,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: DS
+    code: "DS"
     name: NIST-PR-DS
     order: 3
     framework:
@@ -825,7 +825,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
+    code: "1"
     name: NIST-PR-DS-1
     order: 1
     framework:
@@ -840,7 +840,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
+    code: "2"
     name: NIST-PR-DS-2
     order: 2
     framework:
@@ -855,7 +855,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3'
+    code: "3"
     name: NIST-PR-DS-3
     order: 3
     framework:
@@ -870,7 +870,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4'
+    code: "4"
     name: NIST-PR-DS-4
     order: 4
     framework:
@@ -885,7 +885,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5'
+    code: "5"
     name: NIST-PR-DS-5
     order: 5
     framework:
@@ -900,7 +900,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6'
+    code: "6"
     name: NIST-PR-DS-6
     order: 6
     framework:
@@ -915,7 +915,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '7'
+    code: "7"
     name: NIST-PR-DS-7
     order: 7
     framework:
@@ -930,7 +930,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '8'
+    code: "8"
     name: NIST-PR-DS-8
     order: 8
     framework:
@@ -945,7 +945,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IP
+    code: "IP"
     name: NIST-PR-IP
     order: 4
     framework:
@@ -962,7 +962,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
+    code: "1"
     name: NIST-PR-IP-1
     order: 1
     framework:
@@ -978,7 +978,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
+    code: "2"
     name: NIST-PR-IP-2
     order: 2
     framework:
@@ -993,7 +993,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3'
+    code: "3"
     name: NIST-PR-IP-3
     order: 3
     framework:
@@ -1008,7 +1008,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4'
+    code: "4"
     name: NIST-PR-IP-4
     order: 4
     framework:
@@ -1023,7 +1023,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5'
+    code: "5"
     name: NIST-PR-IP-5
     order: 5
     framework:
@@ -1038,7 +1038,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6'
+    code: "6"
     name: NIST-PR-IP-6
     order: 6
     framework:
@@ -1053,7 +1053,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '7'
+    code: "7"
     name: NIST-PR-IP-7
     order: 7
     framework:
@@ -1068,7 +1068,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '8'
+    code: "8"
     name: NIST-PR-IP-8
     order: 8
     framework:
@@ -1083,7 +1083,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '9'
+    code: "9"
     name: NIST-PR-IP-9
     order: 9
     framework:
@@ -1099,7 +1099,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '10'
+    code: "10"
     name: NIST-PR-IP-10
     order: 10
     framework:
@@ -1114,7 +1114,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '11'
+    code: "11"
     name: NIST-PR-IP-11
     order: 11
     framework:
@@ -1129,7 +1129,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '12'
+    code: "12"
     name: NIST-PR-IP-12
     order: 12
     framework:
@@ -1144,7 +1144,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MA
+    code: "MA"
     name: NIST-PR-MA
     order: 5
     framework:
@@ -1160,7 +1160,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
+    code: "1"
     name: NIST-PR-MA-1
     order: 1
     framework:
@@ -1175,7 +1175,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
+    code: "2"
     name: NIST-PR-MA-2
     order: 2
     framework:
@@ -1191,7 +1191,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PT
+    code: "PT"
     name: NIST-PR-PT
     order: 6
     framework:
@@ -1207,7 +1207,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
+    code: "1"
     name: NIST-PR-PT-1
     order: 1
     framework:
@@ -1222,7 +1222,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
+    code: "2"
     name: NIST-PR-PT-2
     order: 2
     framework:
@@ -1237,7 +1237,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3'
+    code: "3"
     name: NIST-PR-PT-3
     order: 3
     framework:
@@ -1252,7 +1252,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4'
+    code: "4"
     name: NIST-PR-PT-4
     order: 4
     framework:
@@ -1267,7 +1267,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5'
+    code: "5"
     name: NIST-PR-PT-5
     order: 5
     framework:
@@ -1283,7 +1283,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: DE
+    code: "DE"
     name: NIST-DE
     order: 3
     framework:
@@ -1298,7 +1298,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AE
+    code: "AE"
     name: NIST-DE-AE
     order: 1
     framework:
@@ -1313,7 +1313,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
+    code: "1"
     name: NIST-DE-AE-1
     order: 1
     framework:
@@ -1328,7 +1328,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
+    code: "2"
     name: NIST-DE-AE-2
     order: 2
     framework:
@@ -1343,7 +1343,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3'
+    code: "3"
     name: NIST-DE-AE-3
     order: 3
     framework:
@@ -1358,7 +1358,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4'
+    code: "4"
     name: NIST-DE-AE-4
     order: 4
     framework:
@@ -1373,7 +1373,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5'
+    code: "5"
     name: NIST-DE-AE-5
     order: 5
     framework:
@@ -1388,7 +1388,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM
+    code: "CM"
     name: NIST-DE-CM
     order: 2
     framework:
@@ -1404,7 +1404,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
+    code: "1"
     name: NIST-DE-CM-1
     order: 1
     framework:
@@ -1419,7 +1419,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
+    code: "2"
     name: NIST-DE-CM-2
     order: 2
     framework:
@@ -1434,7 +1434,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3'
+    code: "3"
     name: NIST-DE-CM-3
     order: 3
     framework:
@@ -1449,7 +1449,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4'
+    code: "4"
     name: NIST-DE-CM-4
     order: 4
     framework:
@@ -1464,7 +1464,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5'
+    code: "5"
     name: NIST-DE-CM-5
     order: 5
     framework:
@@ -1479,7 +1479,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6'
+    code: "6"
     name: NIST-DE-CM-6
     order: 6
     framework:
@@ -1494,7 +1494,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '7'
+    code: "7"
     name: NIST-DE-CM-7
     order: 7
     framework:
@@ -1509,7 +1509,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '8'
+    code: "8"
     name: NIST-DE-CM-8
     order: 8
     framework:
@@ -1524,7 +1524,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: DP
+    code: "DP"
     name: NIST-DE-DP
     order: 3
     framework:
@@ -1539,7 +1539,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
+    code: "1"
     name: NIST-DE-DP-1
     order: 1
     framework:
@@ -1554,7 +1554,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
+    code: "2"
     name: NIST-DE-DP-2
     order: 2
     framework:
@@ -1569,7 +1569,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3'
+    code: "3"
     name: NIST-DE-DP-3
     order: 3
     framework:
@@ -1584,7 +1584,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4'
+    code: "4"
     name: NIST-DE-DP-4
     order: 4
     framework:
@@ -1599,7 +1599,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5'
+    code: "5"
     name: NIST-DE-DP-5
     order: 5
     framework:
@@ -1614,7 +1614,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: RS
+    code: "RS"
     name: NIST-RS
     order: 4
     framework:
@@ -1629,7 +1629,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: RP
+    code: "RP"
     name: NIST-RS-RP
     order: 1
     framework:
@@ -1645,9 +1645,9 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
+    code: "1"
     name: NIST-RS-1
-    order: 1
+    order: 2
     framework:
     - NIST Cybersecurity Framework
     parent:
@@ -1660,9 +1660,9 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CO
+    code: "CO"
     name: NIST-RS-CO
-    order: 2
+    order: 3
     framework:
     - NIST Cybersecurity Framework
     parent:
@@ -1676,7 +1676,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
+    code: "1"
     name: NIST-RS-CO-1
     order: 1
     framework:
@@ -1691,7 +1691,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
+    code: "2"
     name: NIST-RS-CO-2
     order: 2
     framework:
@@ -1706,7 +1706,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3'
+    code: "3"
     name: NIST-RS-CO-3
     order: 3
     framework:
@@ -1721,7 +1721,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4'
+    code: "4"
     name: NIST-RS-CO-4
     order: 4
     framework:
@@ -1736,7 +1736,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5'
+    code: "5"
     name: NIST-RS-CO-5
     order: 5
     framework:
@@ -1751,9 +1751,9 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AN
+    code: "AN"
     name: NIST-RS-AN
-    order: 3
+    order: 4
     framework:
     - NIST Cybersecurity Framework
     parent:
@@ -1766,7 +1766,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
+    code: "1"
     name: NIST-RS-AN-1
     order: 1
     framework:
@@ -1781,7 +1781,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
+    code: "2"
     name: NIST-RS-AN-2
     order: 2
     framework:
@@ -1796,7 +1796,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3'
+    code: "3"
     name: NIST-RS-AN-3
     order: 3
     framework:
@@ -1811,7 +1811,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4'
+    code: "4"
     name: NIST-RS-AN-4
     order: 4
     framework:
@@ -1826,7 +1826,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5'
+    code: "5"
     name: NIST-RS-AN-5
     order: 5
     framework:
@@ -1842,9 +1842,9 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MI
+    code: "MI"
     name: NIST-RS-MI
-    order: 4
+    order: 5
     framework:
     - NIST Cybersecurity Framework
     parent:
@@ -1857,7 +1857,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
+    code: "1"
     name: NIST-RS-MI-1
     order: 1
     framework:
@@ -1872,7 +1872,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
+    code: "2"
     name: NIST-RS-MI-2
     order: 2
     framework:
@@ -1887,7 +1887,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3'
+    code: "3"
     name: NIST-RS-MI-3
     order: 3
     framework:
@@ -1902,9 +1902,9 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IM
+    code: "IM"
     name: NIST-RS-IM
-    order: 5
+    order: 6
     framework:
     - NIST Cybersecurity Framework
     parent:
@@ -1918,7 +1918,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
+    code: "1"
     name: NIST-RS-IM-1
     order: 1
     framework:
@@ -1933,7 +1933,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
+    code: "2"
     name: NIST-RS-IM-2
     order: 2
     framework:
@@ -1948,7 +1948,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: RC
+    code: "RC"
     name: NIST-RC
     order: 5
     framework:
@@ -1963,7 +1963,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: RP
+    code: "RP"
     name: NIST-RC-RP
     order: 1
     framework:
@@ -1979,7 +1979,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
+    code: "1"
     name: NIST-RC-RP-1
     order: 1
     framework:
@@ -1994,7 +1994,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IM
+    code: "IM"
     name: NIST-RC-IM
     order: 2
     framework:
@@ -2009,7 +2009,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
+    code: "1"
     name: NIST-RC-IM-1
     order: 1
     framework:
@@ -2024,7 +2024,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
+    code: "2"
     name: NIST-RC-IM-2
     order: 2
     framework:
@@ -2039,7 +2039,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CO
+    code: "CO"
     name: NIST-RC-CO
     order: 3
     framework:
@@ -2055,7 +2055,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
+    code: "1"
     name: NIST-RC-CO-1
     order: 1
     framework:
@@ -2070,7 +2070,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
+    code: "2"
     name: NIST-RC-CO-2
     order: 2
     framework:
@@ -2085,7 +2085,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3'
+    code: "3"
     name: NIST-RC-CO-3
     order: 3
     framework:
