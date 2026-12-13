@@ -20,7 +20,7 @@
     description: Trust Services Criteria for Security, Availability, Processing Integrity, Confidentiality and Privacy.
     level: 0
     lft: 1
-    rght: 160
+    rght: 150
     tree_id: 1
 - model: conformity.requirement
   fields:
@@ -931,7 +931,7 @@
     description: ''
     level: 1
     lft: 112
-    rght: 159
+    rght: 149
     tree_id: 1
 - model: conformity.requirement
   fields:
@@ -1096,137 +1096,47 @@
       to privacy.
     level: 2
     lft: 129
-    rght: 144
+    rght: 130
     tree_id: 1
 - model: conformity.requirement
   fields:
     code: "P6.1"
     name: SOC2-P-P5.2-P6.1
-    order: 1
+    order: 10
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - "SOC2-P-P5.2"
+    - "SOC2-P"
     title: P6.1
     description: The entity discloses personal information to third parties with the
       explicit consent of data subjects, and such consent is obtained prior to disclosure
       to meet the entity’s objectives related to privacy.
-    level: 3
-    lft: 130
-    rght: 131
-    tree_id: 1
-- model: conformity.requirement
-  fields:
-    code: "P6.1.1"
-    name: SOC2-P-P5.2-P6.1.1
-    order: 2
-    framework:
-    - SOC2-2017 Trust Services Criteria
-    parent:
-    - "SOC2-P-P5.2"
-    title: P6.1.1
-    description: Communicates Privacy Policies to Third Parties — Privacy policies
-      or other specific instructions or requirements for handling personal information
-      are communicated to third parties to whom personal information is disclosed.
-    level: 3
-    lft: 132
-    rght: 133
-    tree_id: 1
-- model: conformity.requirement
-  fields:
-    code: "P6.1.2"
-    name: SOC2-P-P5.2-P6.1.2
-    order: 3
-    framework:
-    - SOC2-2017 Trust Services Criteria
-    parent:
-    - "SOC2-P-P5.2"
-    title: P6.1.2
-    description: Discloses Personal Information Only When Appropriate — Personal information
-      is disclosed to third parties only for the purposes for which it was collected
-      or created and only when implicit or explicit consent has been obtained from
-      the data subject, unless a law or regulation specifically requires otherwise.
-    level: 3
-    lft: 134
-    rght: 135
-    tree_id: 1
-- model: conformity.requirement
-  fields:
-    code: "P6.1.3"
-    name: SOC2-P-P5.2-P6.1.3
-    order: 4
-    framework:
-    - SOC2-2017 Trust Services Criteria
-    parent:
-    - "SOC2-P-P5.2"
-    title: P6.1.3
-    description: Discloses Personal Information Only to Appropriate Third Parties
-      — Personal information is disclosed only to third parties who have agreements
-      with the entity to protect personal information in a manner consistent with
-      the relevant aspects of the entity’s privacy notice or other specific instructions
-      or requirements. The entity has procedures in place to evaluate that the third
-      parties have effective controls to meet the terms of the agreement, instructions,
-      or requirements.
-    level: 3
-    lft: 136
-    rght: 137
-    tree_id: 1
-- model: conformity.requirement
-  fields:
-    code: "P6.1.4"
-    name: SOC2-P-P5.2-P6.1.4
-    order: 5
-    framework:
-    - SOC2-2017 Trust Services Criteria
-    parent:
-    - "SOC2-P-P5.2"
-    title: P6.1.4
-    description: Discloses Information to Third Parties for New Purposes and Uses
-      — Personal information is disclosed to third parties for new purposes or uses
-      only with the prior implicit or explicit consent of data subjects.
-    level: 3
-    lft: 138
-    rght: 139
+    level: 2
+    lft: 131
+    rght: 132
     tree_id: 1
 - model: conformity.requirement
   fields:
     code: "P6.2"
     name: SOC2-P-P5.2-P6.2
-    order: 6
+    order: 11
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
-    - "SOC2-P-P5.2"
+    - "SOC2-P"
     title: P6.2
     description: The entity creates and retains a complete, accurate, and timely record
       of authorized disclosures of personal information to meet the entity’s objectives
       related to privacy.
-    level: 3
-    lft: 140
-    rght: 141
-    tree_id: 1
-- model: conformity.requirement
-  fields:
-    code: "P6.2.1"
-    name: SOC2-P-P5.2-P6.2.1
-    order: 7
-    framework:
-    - SOC2-2017 Trust Services Criteria
-    parent:
-    - "SOC2-P-P5.2"
-    title: P6.2.1
-    description: Creates and Retains Record of Authorized Disclosures — The entity
-      creates and maintains a record of authorized disclosures of personal information
-      that is complete, accurate, and timely.
-    level: 3
-    lft: 142
-    rght: 143
+    level: 2
+    lft: 133
+    rght: 134
     tree_id: 1
 - model: conformity.requirement
   fields:
     code: "P6.3"
     name: SOC2-P-P6.3
-    order: 10
+    order: 12
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
@@ -1236,14 +1146,14 @@
       of detected or reported unauthorized disclosures (including breaches) of personal
       information to meet the entity’s objectives related to privacy.
     level: 2
-    lft: 145
-    rght: 146
+    lft: 135
+    rght: 136
     tree_id: 1
 - model: conformity.requirement
   fields:
     code: "P6.4"
     name: SOC2-P-P6.4
-    order: 11
+    order: 13
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
@@ -1254,14 +1164,14 @@
       related to privacy. The entity assesses those parties’ compliance on a periodic
       and as-needed basis and takes corrective action, if necessary.
     level: 2
-    lft: 147
-    rght: 148
+    lft: 137
+    rght: 138
     tree_id: 1
 - model: conformity.requirement
   fields:
     code: "P6.5"
     name: SOC2-P-P6.5
-    order: 12
+    order: 14
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
@@ -1273,14 +1183,14 @@
       are reported to appropriate personnel and acted on in accordance with established
       incident response procedures to meet the entity’s objectives related to privacy.
     level: 2
-    lft: 149
-    rght: 150
+    lft: 139
+    rght: 140
     tree_id: 1
 - model: conformity.requirement
   fields:
     code: "P6.6"
     name: SOC2-P-P6.6
-    order: 13
+    order: 15
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
@@ -1290,14 +1200,14 @@
       data subjects, regulators, and others to meet the entity’s objectives related
       to privacy.
     level: 2
-    lft: 151
-    rght: 152
+    lft: 141
+    rght: 142
     tree_id: 1
 - model: conformity.requirement
   fields:
     code: "P6.7"
     name: SOC2-P-P6.7
-    order: 14
+    order: 16
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
@@ -1308,14 +1218,14 @@
       upon the data subjects’ request, to meet the entity’s objectives related to
       privacy.
     level: 2
-    lft: 153
-    rght: 154
+    lft: 143
+    rght: 144
     tree_id: 1
 - model: conformity.requirement
   fields:
     code: "P7.1"
     name: SOC2-P-P7.1
-    order: 15
+    order: 17
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
@@ -1325,14 +1235,14 @@
       and relevant personal information to meet the entity’s objectives related to
       privacy.
     level: 2
-    lft: 155
-    rght: 156
+    lft: 145
+    rght: 146
     tree_id: 1
 - model: conformity.requirement
   fields:
     code: "P8.1"
     name: SOC2-P-P8.1
-    order: 16
+    order: 18
     framework:
     - SOC2-2017 Trust Services Criteria
     parent:
@@ -1344,6 +1254,6 @@
       objectives related to privacy. Corrections and other necessary actions related
       to identified deficiencies are made or taken in a timely manner.
     level: 2
-    lft: 157
-    rght: 158
+    lft: 147
+    rght: 148
     tree_id: 1
