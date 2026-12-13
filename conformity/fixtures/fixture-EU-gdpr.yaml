@@ -8,6 +8,7 @@
     publish_by: "European Union"
     type: LAW
     language: en
+    source_url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
 - model: conformity.requirement
   fields:
     code: "GDPR"
