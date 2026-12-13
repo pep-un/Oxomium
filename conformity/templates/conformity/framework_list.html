@@ -5,7 +5,7 @@
 {% route_url 'conformity:framework_export' as export_url %}
 {% include "includes/list_toolbar.html" with export_url=export_url filter=filter total_count=result_total_count visible_count=result_visible_count is_paginated=result_is_paginated %}
 
-{% if object_list %}
+{% if result_total_count %}
 <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mb-4" aria-label="Framework cards">
     {% for framework in table.page.object_list %}
     <div class="col">
