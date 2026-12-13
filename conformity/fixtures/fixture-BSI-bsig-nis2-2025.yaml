@@ -8,6 +8,7 @@
     publish_by: Bundesministerium des Innern
     type: LAW
     language: de
+    source_url: "https://www.gesetze-im-internet.de/bsig_2025/BJNR12D0B0025.html"
 - model: conformity.requirement
   fields:
     code: BSIG
