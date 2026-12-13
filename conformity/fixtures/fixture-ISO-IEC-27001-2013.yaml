@@ -3,9 +3,9 @@
 # Source copyright: See https://www.iso.org/standard/27001
 - model: conformity.framework
   fields:
-    name: "ISO/IEC 27001:2013 — Information security management systems (outline)"
-    version: 2013
-    publish_by: ISO/IEC
+    name: "ISO27001 - Information Security Management Systems (Outline)"
+    version: "2013"
+    publish_by: "ISO/IEC"
     type: INT
     language: en
     source_url: "https://www.iso.org/contents/data/standard/05/45/54534.html"
@@ -15,7 +15,8 @@
     name: "ISO27V13"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent: null
     title: International standard ISO/IEC 27001:2013
     description: Information security, cybersecurity and privacy protection — Information
@@ -30,7 +31,8 @@
     name: "ISO27V13-CORE"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13"
     title: Core
@@ -45,7 +47,8 @@
     name: "ISO27V13-CORE-4"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-CORE"
     title: Context of the organization
@@ -60,7 +63,8 @@
     name: "ISO27V13-CORE-4-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-CORE-4"
     title: Understanding the organization and its context
@@ -75,7 +79,8 @@
     name: "ISO27V13-CORE-4-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-CORE-4"
     title: Understanding the needs and expectations of interested parties
@@ -91,7 +96,8 @@
     name: "ISO27V13-CORE-4-3"
     order: 3
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-CORE-4"
     title: Determining the scope of the information security management system
@@ -106,7 +112,8 @@
     name: "ISO27V13-CORE-4-4"
     order: 4
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-CORE-4"
     title: Information security management system
@@ -121,7 +128,8 @@
     name: "ISO27V13-CORE-5"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-CORE"
     title: Leadership
@@ -136,7 +144,8 @@
     name: "ISO27V13-CORE-5-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-CORE-5"
     title: Leadership and commitment
@@ -152,7 +161,8 @@
     name: "ISO27V13-CORE-5-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-CORE-5"
     title: Policy
@@ -167,7 +177,8 @@
     name: "ISO27V13-CORE-5-3"
     order: 3
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-CORE-5"
     title: Organizational roles, responsibilities and authorities
@@ -182,7 +193,8 @@
     name: "ISO27V13-CORE-6"
     order: 3
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-CORE"
     title: Planning
@@ -197,7 +209,8 @@
     name: "ISO27V13-CORE-6-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-CORE-6"
     title: Actions to address risks and opportunities
@@ -212,7 +225,8 @@
     name: "ISO27V13-CORE-6-1-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-CORE-6-1"
     title: General
@@ -228,7 +242,8 @@
     name: "ISO27V13-CORE-6-1-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-CORE-6-1"
     title: Information security risk assessment requirement
@@ -243,7 +258,8 @@
     name: "ISO27V13-CORE-6-1-3"
     order: 3
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-CORE-6-1"
     title: Information security risk treatment
@@ -259,7 +275,8 @@
     name: "ISO27V13-CORE-6-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-CORE-6"
     title: Information security objectives and planning to achieve them
@@ -274,7 +291,8 @@
     name: "ISO27V13-CORE-7"
     order: 4
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-CORE"
     title: Support
@@ -289,7 +307,8 @@
     name: "ISO27V13-CORE-7-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-CORE-7"
     title: Resources
@@ -304,7 +323,8 @@
     name: "ISO27V13-CORE-7-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-CORE-7"
     title: Competence
@@ -319,7 +339,8 @@
     name: "ISO27V13-CORE-7-3"
     order: 3
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-CORE-7"
     title: Awareness
@@ -334,7 +355,8 @@
     name: "ISO27V13-CORE-7-4"
     order: 4
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-CORE-7"
     title: Communication
@@ -349,7 +371,8 @@
     name: "ISO27V13-CORE-7-5"
     order: 5
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-CORE-7"
     title: Documented Information
@@ -364,7 +387,8 @@
     name: "ISO27V13-CORE-7-5-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-CORE-7-5"
     title: General
@@ -379,7 +403,8 @@
     name: "ISO27V13-CORE-7-5-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-CORE-7-5"
     title: Creating and updating documented information
@@ -394,7 +419,8 @@
     name: "ISO27V13-CORE-7-5-3"
     order: 3
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-CORE-7-5"
     title: Control of documented information
@@ -409,7 +435,8 @@
     name: "ISO27V13-CORE-8"
     order: 5
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-CORE"
     title: Operations
@@ -424,7 +451,8 @@
     name: "ISO27V13-CORE-8-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-CORE-8"
     title: Operational planning and control
@@ -439,7 +467,8 @@
     name: "ISO27V13-CORE-8-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-CORE-8"
     title: Information security risk assessment
@@ -454,7 +483,8 @@
     name: "ISO27V13-CORE-8-3"
     order: 3
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-CORE-8"
     title: Information security risk treatment
@@ -469,7 +499,8 @@
     name: "ISO27V13-CORE-9"
     order: 6
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-CORE"
     title: Performance evaluation
@@ -484,7 +515,8 @@
     name: "ISO27V13-CORE-9-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-CORE-9"
     title: Monitoring, measurement, analysis, evaluation
@@ -500,7 +532,8 @@
     name: "ISO27V13-CORE-9-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-CORE-9"
     title: Internal audit
@@ -517,7 +550,8 @@
     name: "ISO27V13-CORE-9-3"
     order: 3
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-CORE-9"
     title: Management review
@@ -536,7 +570,8 @@
     name: "ISO27V13-CORE-10"
     order: 7
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-CORE"
     title: Improvement
@@ -551,7 +586,8 @@
     name: "ISO27V13-CORE-10-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-CORE-10"
     title: Nonconformity and corrective action
@@ -566,7 +602,8 @@
     name: "ISO27V13-CORE-10-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-CORE-10"
     title: Continual improvement
@@ -581,7 +618,8 @@
     name: "ISO27V13-A"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13"
     title: Annex A
@@ -596,7 +634,8 @@
     name: "ISO27V13-A-5"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A"
     title: Information security policies
@@ -611,7 +650,8 @@
     name: "ISO27V13-A-5-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-5"
     title: Management direction for information security
@@ -626,7 +666,8 @@
     name: "ISO27V13-A-5-1-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-5-1"
     title: Policies for information security
@@ -641,7 +682,8 @@
     name: "ISO27V13-A-5-1-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-5-1"
     title: Review of the policies for information security
@@ -656,7 +698,8 @@
     name: "ISO27V13-A-6"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A"
     title: Organization of information security
@@ -671,7 +714,8 @@
     name: "ISO27V13-A-6-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-6"
     title: Internal organization
@@ -686,7 +730,8 @@
     name: "ISO27V13-A-6-1-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-6-1"
     title: Information security roles and responsibilities
@@ -701,7 +746,8 @@
     name: "ISO27V13-A-6-1-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-6-1"
     title: Segregation of duties
@@ -716,7 +762,8 @@
     name: "ISO27V13-A-6-1-3"
     order: 3
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-6-1"
     title: Contact with authorities
@@ -731,7 +778,8 @@
     name: "ISO27V13-A-6-1-4"
     order: 4
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-6-1"
     title: Contact with special interest groups
@@ -746,7 +794,8 @@
     name: "ISO27V13-A-6-1-5"
     order: 5
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-6-1"
     title: Information security in project management
@@ -761,7 +810,8 @@
     name: "ISO27V13-A-6-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-6"
     title: Mobile devices and teleworking
@@ -776,7 +826,8 @@
     name: "ISO27V13-A-6-2-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-6-2"
     title: Mobile device policy
@@ -791,7 +842,8 @@
     name: "ISO27V13-A-6-2-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-6-2"
     title: Teleworking
@@ -806,7 +858,8 @@
     name: "ISO27V13-A-7"
     order: 3
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A"
     title: Human resource security
@@ -821,7 +874,8 @@
     name: "ISO27V13-A-7-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-7"
     title: Prior to employment
@@ -836,7 +890,8 @@
     name: "ISO27V13-A-7-1-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-7-1"
     title: Screening
@@ -851,7 +906,8 @@
     name: "ISO27V13-A-7-1-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-7-1"
     title: Terms and conditions of employment
@@ -866,7 +922,8 @@
     name: "ISO27V13-A-7-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-7"
     title: During employment
@@ -881,7 +938,8 @@
     name: "ISO27V13-A-7-2-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-7-2"
     title: Management responsibilities
@@ -896,7 +954,8 @@
     name: "ISO27V13-A-7-2-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-7-2"
     title: Information security awareness, education and training
@@ -911,7 +970,8 @@
     name: "ISO27V13-A-7-2-3"
     order: 3
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-7-2"
     title: Disciplinary process
@@ -926,7 +986,8 @@
     name: "ISO27V13-A-7-3"
     order: 3
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-7"
     title: Termination and change of employment
@@ -941,7 +1002,8 @@
     name: "ISO27V13-A-7-3-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-7-3"
     title: Termination or change of employment responsibilities
@@ -956,7 +1018,8 @@
     name: "ISO27V13-A-8"
     order: 4
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A"
     title: Asset management
@@ -971,7 +1034,8 @@
     name: "ISO27V13-A-8-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-8"
     title: Responsibility for assets
@@ -986,7 +1050,8 @@
     name: "ISO27V13-A-8-1-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-8-1"
     title: Inventory of assets
@@ -1001,7 +1066,8 @@
     name: "ISO27V13-A-8-1-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-8-1"
     title: Ownership of assets
@@ -1016,7 +1082,8 @@
     name: "ISO27V13-A-8-1-3"
     order: 3
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-8-1"
     title: Acceptable use of assets
@@ -1031,7 +1098,8 @@
     name: "ISO27V13-A-8-1-4"
     order: 4
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-8-1"
     title: Return of assets
@@ -1046,7 +1114,8 @@
     name: "ISO27V13-A-8-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-8"
     title: Information classification
@@ -1061,7 +1130,8 @@
     name: "ISO27V13-A-8-2-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-8-2"
     title: Classification of information
@@ -1076,7 +1146,8 @@
     name: "ISO27V13-A-8-2-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-8-2"
     title: Labelling of information
@@ -1091,7 +1162,8 @@
     name: "ISO27V13-A-8-2-3"
     order: 3
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-8-2"
     title: Handling of assets
@@ -1106,7 +1178,8 @@
     name: "ISO27V13-A-8-3"
     order: 3
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-8"
     title: Media handling
@@ -1121,7 +1194,8 @@
     name: "ISO27V13-A-8-3-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-8-3"
     title: Management of removable media
@@ -1136,7 +1210,8 @@
     name: "ISO27V13-A-8-3-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-8-3"
     title: Disposal of media
@@ -1151,7 +1226,8 @@
     name: "ISO27V13-A-8-3-3"
     order: 3
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-8-3"
     title: Physical media transfer
@@ -1166,7 +1242,8 @@
     name: "ISO27V13-A-9"
     order: 5
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A"
     title: Access control
@@ -1181,7 +1258,8 @@
     name: "ISO27V13-A-9-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-9"
     title: Business requirements of access control
@@ -1196,7 +1274,8 @@
     name: "ISO27V13-A-9-1-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-9-1"
     title: Access control policy
@@ -1211,7 +1290,8 @@
     name: "ISO27V13-A-9-1-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-9-1"
     title: Access to networks and network services
@@ -1226,7 +1306,8 @@
     name: "ISO27V13-A-9-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-9"
     title: User access management
@@ -1241,7 +1322,8 @@
     name: "ISO27V13-A-9-2-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-9-2"
     title: User registration and de-registration
@@ -1256,7 +1338,8 @@
     name: "ISO27V13-A-9-2-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-9-2"
     title: User access provisioning
@@ -1271,7 +1354,8 @@
     name: "ISO27V13-A-9-2-3"
     order: 3
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-9-2"
     title: Management of privileged access rights
@@ -1286,7 +1370,8 @@
     name: "ISO27V13-A-9-2-4"
     order: 4
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-9-2"
     title: Management of secret authentication information of users
@@ -1301,7 +1386,8 @@
     name: "ISO27V13-A-9-2-5"
     order: 5
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-9-2"
     title: Review of user access rights
@@ -1316,7 +1402,8 @@
     name: "ISO27V13-A-9-2-6"
     order: 6
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-9-2"
     title: Removal or adjustment of access rights
@@ -1331,7 +1418,8 @@
     name: "ISO27V13-A-9-3"
     order: 3
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-9"
     title: User responsibilities
@@ -1346,7 +1434,8 @@
     name: "ISO27V13-A-9-3-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-9-3"
     title: Use of secret authentication information
@@ -1361,7 +1450,8 @@
     name: "ISO27V13-A-9-4"
     order: 4
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-9"
     title: System and application access control
@@ -1376,7 +1466,8 @@
     name: "ISO27V13-A-9-4-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-9-4"
     title: Information access restriction
@@ -1391,7 +1482,8 @@
     name: "ISO27V13-A-9-4-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-9-4"
     title: Secure log-on procedures
@@ -1406,7 +1498,8 @@
     name: "ISO27V13-A-9-4-3"
     order: 3
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-9-4"
     title: Password management system
@@ -1421,7 +1514,8 @@
     name: "ISO27V13-A-9-4-4"
     order: 4
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-9-4"
     title: Use of privileged utility programs
@@ -1436,7 +1530,8 @@
     name: "ISO27V13-A-9-4-5"
     order: 5
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-9-4"
     title: Access control to program source code
@@ -1451,7 +1546,8 @@
     name: "ISO27V13-A-10"
     order: 6
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A"
     title: Cryptography
@@ -1466,7 +1562,8 @@
     name: "ISO27V13-A-10-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-10"
     title: Cryptographic controls
@@ -1481,7 +1578,8 @@
     name: "ISO27V13-A-10-1-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-10-1"
     title: Policy on the use of cryptographic controls
@@ -1496,7 +1594,8 @@
     name: "ISO27V13-A-10-1-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-10-1"
     title: Key management
@@ -1511,7 +1610,8 @@
     name: "ISO27V13-A-11"
     order: 7
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A"
     title: Physical and environmental security
@@ -1526,7 +1626,8 @@
     name: "ISO27V13-A-11-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-11"
     title: Secure areas
@@ -1541,7 +1642,8 @@
     name: "ISO27V13-A-11-1-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-11-1"
     title: Physical security perimeter
@@ -1556,7 +1658,8 @@
     name: "ISO27V13-A-11-1-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-11-1"
     title: Physical entry controls
@@ -1571,7 +1674,8 @@
     name: "ISO27V13-A-11-1-3"
     order: 3
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-11-1"
     title: Securing offices, rooms and facilities
@@ -1586,7 +1690,8 @@
     name: "ISO27V13-A-11-1-4"
     order: 4
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-11-1"
     title: Protecting against external and environmental threats
@@ -1601,7 +1706,8 @@
     name: "ISO27V13-A-11-1-5"
     order: 5
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-11-1"
     title: Working in secure areas
@@ -1616,7 +1722,8 @@
     name: "ISO27V13-A-11-1-6"
     order: 6
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-11-1"
     title: Delivery and loading areas
@@ -1631,7 +1738,8 @@
     name: "ISO27V13-A-11-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-11"
     title: Equipment
@@ -1646,7 +1754,8 @@
     name: "ISO27V13-A-11-2-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-11-2"
     title: Equipment siting and protection
@@ -1661,7 +1770,8 @@
     name: "ISO27V13-A-11-2-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-11-2"
     title: Supporting utilities
@@ -1676,7 +1786,8 @@
     name: "ISO27V13-A-11-2-3"
     order: 3
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-11-2"
     title: Cabling security
@@ -1691,7 +1802,8 @@
     name: "ISO27V13-A-11-2-4"
     order: 4
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-11-2"
     title: Equipment maintenance
@@ -1706,7 +1818,8 @@
     name: "ISO27V13-A-11-2-5"
     order: 5
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-11-2"
     title: Removal of assets
@@ -1721,7 +1834,8 @@
     name: "ISO27V13-A-11-2-6"
     order: 6
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-11-2"
     title: Security of equipment and assets off-premises
@@ -1736,7 +1850,8 @@
     name: "ISO27V13-A-11-2-7"
     order: 7
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-11-2"
     title: Secure disposal or reuse of equipment
@@ -1751,7 +1866,8 @@
     name: "ISO27V13-A-11-2-8"
     order: 8
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-11-2"
     title: Unattended user equipment
@@ -1766,7 +1882,8 @@
     name: "ISO27V13-A-11-2-9"
     order: 9
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-11-2"
     title: Clear desk and clear screen policy
@@ -1781,7 +1898,8 @@
     name: "ISO27V13-A-12"
     order: 8
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A"
     title: Operations security
@@ -1796,7 +1914,8 @@
     name: "ISO27V13-A-12-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-12"
     title: Operational procedures and responsibilities
@@ -1811,7 +1930,8 @@
     name: "ISO27V13-A-12-1-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-12-1"
     title: Documented operating procedures
@@ -1826,7 +1946,8 @@
     name: "ISO27V13-A-12-1-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-12-1"
     title: Change management
@@ -1841,7 +1962,8 @@
     name: "ISO27V13-A-12-1-3"
     order: 3
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-12-1"
     title: Capacity management
@@ -1856,7 +1978,8 @@
     name: "ISO27V13-A-12-1-4"
     order: 4
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-12-1"
     title: Separation of development, testing and operational environments
@@ -1871,7 +1994,8 @@
     name: "ISO27V13-A-12-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-12"
     title: Protection from malware
@@ -1886,7 +2010,8 @@
     name: "ISO27V13-A-12-2-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-12-2"
     title: Controls against malware
@@ -1901,7 +2026,8 @@
     name: "ISO27V13-A-12-3"
     order: 3
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-12"
     title: Backup
@@ -1916,7 +2042,8 @@
     name: "ISO27V13-A-12-3-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-12-3"
     title: Information backup
@@ -1931,7 +2058,8 @@
     name: "ISO27V13-A-12-4"
     order: 4
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-12"
     title: Logging and monitoring
@@ -1946,7 +2074,8 @@
     name: "ISO27V13-A-12-4-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-12-4"
     title: Event logging
@@ -1961,7 +2090,8 @@
     name: "ISO27V13-A-12-4-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-12-4"
     title: Protection of log information
@@ -1976,7 +2106,8 @@
     name: "ISO27V13-A-12-4-3"
     order: 3
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-12-4"
     title: Administrator and operator logs
@@ -1991,7 +2122,8 @@
     name: "ISO27V13-A-12-4-4"
     order: 4
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-12-4"
     title: Clock synchronisation
@@ -2006,7 +2138,8 @@
     name: "ISO27V13-A-12-5"
     order: 5
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-12"
     title: Control of operational software
@@ -2021,7 +2154,8 @@
     name: "ISO27V13-A-12-5-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-12-5"
     title: Installation of software on operational systems
@@ -2036,7 +2170,8 @@
     name: "ISO27V13-A-12-6"
     order: 6
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-12"
     title: Technical vulnerability management
@@ -2051,7 +2186,8 @@
     name: "ISO27V13-A-12-6-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-12-6"
     title: Management of technial vulnerabilities
@@ -2066,7 +2202,8 @@
     name: "ISO27V13-A-12-6-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-12-6"
     title: Restrictions on software installation
@@ -2081,7 +2218,8 @@
     name: "ISO27V13-A-12-7"
     order: 7
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-12"
     title: Information systems audit considerations
@@ -2096,7 +2234,8 @@
     name: "ISO27V13-A-12-7-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-12-7"
     title: Information systems audit controls
@@ -2111,7 +2250,8 @@
     name: "ISO27V13-A-13"
     order: 9
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A"
     title: Communications security
@@ -2126,7 +2266,8 @@
     name: "ISO27V13-A-13-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-13"
     title: Network security management
@@ -2141,7 +2282,8 @@
     name: "ISO27V13-A-13-1-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-13-1"
     title: Network controls
@@ -2156,7 +2298,8 @@
     name: "ISO27V13-A-13-1-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-13-1"
     title: Security of network services
@@ -2171,7 +2314,8 @@
     name: "ISO27V13-A-13-1-3"
     order: 3
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-13-1"
     title: Segregation in networks
@@ -2186,7 +2330,8 @@
     name: "ISO27V13-A-13-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-13"
     title: Information transfer
@@ -2201,7 +2346,8 @@
     name: "ISO27V13-A-13-2-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-13-2"
     title: Information transfer policies and procedures
@@ -2216,7 +2362,8 @@
     name: "ISO27V13-A-13-2-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-13-2"
     title: Agreements on information transfer
@@ -2231,7 +2378,8 @@
     name: "ISO27V13-A-13-2-3"
     order: 3
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-13-2"
     title: Electronic messaging
@@ -2246,7 +2394,8 @@
     name: "ISO27V13-A-13-2-4"
     order: 4
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-13-2"
     title: Confidentiality or non-disclosure agreements
@@ -2261,7 +2410,8 @@
     name: "ISO27V13-A-14"
     order: 10
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A"
     title: System acquisition, development and maintenance
@@ -2276,7 +2426,8 @@
     name: "ISO27V13-A-14-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-14"
     title: Security requirements of information systems
@@ -2291,7 +2442,8 @@
     name: "ISO27V13-A-14-1-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-14-1"
     title: Information security requirements analysis and specification
@@ -2306,7 +2458,8 @@
     name: "ISO27V13-A-14-1-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-14-1"
     title: Securing application services on public networks
@@ -2321,7 +2474,8 @@
     name: "ISO27V13-A-14-1-3"
     order: 3
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-14-1"
     title: Protecting application services transactions
@@ -2336,7 +2490,8 @@
     name: "ISO27V13-A-14-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-14"
     title: Security in development and support processes
@@ -2351,7 +2506,8 @@
     name: "ISO27V13-A-14-2-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-14-2"
     title: Secure development policy
@@ -2366,7 +2522,8 @@
     name: "ISO27V13-A-14-2-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-14-2"
     title: System change control procedures
@@ -2381,7 +2538,8 @@
     name: "ISO27V13-A-14-2-3"
     order: 3
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-14-2"
     title: Technical review of applications after operating platform changes
@@ -2396,7 +2554,8 @@
     name: "ISO27V13-A-14-2-4"
     order: 4
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-14-2"
     title: Restrictions on changes to software packages
@@ -2411,7 +2570,8 @@
     name: "ISO27V13-A-14-2-5"
     order: 5
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-14-2"
     title: Secure system engineering principles
@@ -2426,7 +2586,8 @@
     name: "ISO27V13-A-14-2-6"
     order: 6
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-14-2"
     title: Secure development environment
@@ -2441,7 +2602,8 @@
     name: "ISO27V13-A-14-2-7"
     order: 7
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-14-2"
     title: Outsourced development
@@ -2456,7 +2618,8 @@
     name: "ISO27V13-A-14-2-8"
     order: 8
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-14-2"
     title: System security testing
@@ -2471,7 +2634,8 @@
     name: "ISO27V13-A-14-2-9"
     order: 9
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-14-2"
     title: System acceptance testing
@@ -2486,7 +2650,8 @@
     name: "ISO27V13-A-14-3"
     order: 3
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-14"
     title: Test data
@@ -2501,7 +2666,8 @@
     name: "ISO27V13-A-14-3-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-14-3"
     title: Protection of test data
@@ -2516,7 +2682,8 @@
     name: "ISO27V13-A-15"
     order: 11
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A"
     title: Supplier relationships
@@ -2531,7 +2698,8 @@
     name: "ISO27V13-A-15-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-15"
     title: Information security in supplier relationships
@@ -2546,7 +2714,8 @@
     name: "ISO27V13-A-15-1-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-15-1"
     title: Information security policy for supplier relationships
@@ -2561,7 +2730,8 @@
     name: "ISO27V13-A-15-1-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-15-1"
     title: Addressing security within supplier agreements
@@ -2576,7 +2746,8 @@
     name: "ISO27V13-A-15-1-3"
     order: 3
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-15-1"
     title: Information and communication technology supply chain
@@ -2591,7 +2762,8 @@
     name: "ISO27V13-A-15-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-15"
     title: Supplier service delivery management
@@ -2606,7 +2778,8 @@
     name: "ISO27V13-A-15-2-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-15-2"
     title: Monitoring and review of supplier services
@@ -2621,7 +2794,8 @@
     name: "ISO27V13-A-15-2-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-15-2"
     title: Managing changes to supplier services
@@ -2636,7 +2810,8 @@
     name: "ISO27V13-A-16"
     order: 12
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A"
     title: Information security incident management
@@ -2651,7 +2826,8 @@
     name: "ISO27V13-A-16-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-16"
     title: Management of information security incidents and improvements
@@ -2666,7 +2842,8 @@
     name: "ISO27V13-A-16-1-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-16-1"
     title: Responsibilities and procedures
@@ -2681,7 +2858,8 @@
     name: "ISO27V13-A-16-1-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-16-1"
     title: Reporting information security events
@@ -2696,7 +2874,8 @@
     name: "ISO27V13-A-16-1-3"
     order: 3
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-16-1"
     title: Reporting information security weaknesses
@@ -2711,7 +2890,8 @@
     name: "ISO27V13-A-16-1-4"
     order: 4
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-16-1"
     title: Assessment of and decision on information security events
@@ -2726,7 +2906,8 @@
     name: "ISO27V13-A-16-1-5"
     order: 5
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-16-1"
     title: Response to information security incidents
@@ -2741,7 +2922,8 @@
     name: "ISO27V13-A-16-1-6"
     order: 6
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-16-1"
     title: Learning from information security incidents
@@ -2756,7 +2938,8 @@
     name: "ISO27V13-A-16-1-7"
     order: 7
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-16-1"
     title: Collection of evidence
@@ -2771,7 +2954,8 @@
     name: "ISO27V13-A-17"
     order: 13
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A"
     title: Information security aspects of business continuity management
@@ -2786,7 +2970,8 @@
     name: "ISO27V13-A-17-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-17"
     title: Information security continuity
@@ -2801,7 +2986,8 @@
     name: "ISO27V13-A-17-1-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-17-1"
     title: Planning information security continuity
@@ -2816,7 +3002,8 @@
     name: "ISO27V13-A-17-1-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-17-1"
     title: Implementing information security continuity
@@ -2831,7 +3018,8 @@
     name: "ISO27V13-A-17-1-3"
     order: 3
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-17-1"
     title: Verify, review and evaluate information security continuity
@@ -2846,7 +3034,8 @@
     name: "ISO27V13-A-17-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-17"
     title: Redundancies
@@ -2861,7 +3050,8 @@
     name: "ISO27V13-A-17-2-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-17-2"
     title: Availability of information processing facilities
@@ -2876,7 +3066,8 @@
     name: "ISO27V13-A-18"
     order: 14
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A"
     title: Compliance
@@ -2891,7 +3082,8 @@
     name: "ISO27V13-A-18-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-18"
     title: Compliance with legal and contractual requirements
@@ -2906,7 +3098,8 @@
     name: "ISO27V13-A-18-1-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-18-1"
     title: Identification of applicable legislation and contractual requirements
@@ -2921,7 +3114,8 @@
     name: "ISO27V13-A-18-1-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-18-1"
     title: Intellectual property rights
@@ -2936,7 +3130,8 @@
     name: "ISO27V13-A-18-1-3"
     order: 3
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-18-1"
     title: Protection of records
@@ -2951,7 +3146,8 @@
     name: "ISO27V13-A-18-1-4"
     order: 4
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-18-1"
     title: Privacy and protection of personally identifiable information
@@ -2966,7 +3162,8 @@
     name: "ISO27V13-A-18-1-5"
     order: 5
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-18-1"
     title: Regulation of cryptographic controls
@@ -2981,7 +3178,8 @@
     name: "ISO27V13-A-18-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-18"
     title: Information security reviews
@@ -2996,7 +3194,8 @@
     name: "ISO27V13-A-18-2-1"
     order: 1
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-18-2"
     title: Independent review of information security
@@ -3011,7 +3210,8 @@
     name: "ISO27V13-A-18-2-2"
     order: 2
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-18-2"
     title: Compliance with security policies and standards
@@ -3026,7 +3226,8 @@
     name: "ISO27V13-A-18-2-3"
     order: 3
     framework:
-    - "ISO/IEC 27001:2013 — Information security management systems (outline)"
+    - "ISO27001 - Information Security Management Systems (Outline)"
+    - "2013"
     parent:
     - "ISO27V13-A-18-2"
     title: Technical compliance review
