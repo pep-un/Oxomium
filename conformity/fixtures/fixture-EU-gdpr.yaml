@@ -11,8 +11,8 @@
     source_url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
 - model: conformity.requirement
   fields:
-    code: "GDPR - General Data Protection Regulation"
-    name: "GDPR - General Data Protection Regulation"
+    code: "GDPR"
+    name: "GDPR"
     order: 1
     framework:
     - "GDPR - General Data Protection Regulation"
@@ -38,7 +38,7 @@
     - "GDPR - General Data Protection Regulation"
     - "2016"
     parent:
-    - "GDPR - General Data Protection Regulation"
+    - "GDPR"
     title: CHAPTER II
     description: Principles
     level: 1
@@ -1068,7 +1068,7 @@
     - "GDPR - General Data Protection Regulation"
     - "2016"
     parent:
-    - "GDPR - General Data Protection Regulation"
+    - "GDPR"
     title: CHAPTER III
     description: Rights of the data subject
     level: 1
@@ -3560,7 +3560,7 @@
     - "GDPR - General Data Protection Regulation"
     - "2016"
     parent:
-    - "GDPR - General Data Protection Regulation"
+    - "GDPR"
     title: CHAPTER IV
     description: Controller and processor
     level: 1
@@ -7358,7 +7358,7 @@
     - "GDPR - General Data Protection Regulation"
     - "2016"
     parent:
-    - "GDPR - General Data Protection Regulation"
+    - "GDPR"
     title: CHAPTER V
     description: Transfers of personal data to third countries or international organisations
     level: 1
@@ -8656,7 +8656,7 @@
     - "GDPR - General Data Protection Regulation"
     - "2016"
     parent:
-    - "GDPR - General Data Protection Regulation"
+    - "GDPR"
     title: CHAPTER VI
     description: Independent supervisory authorities
     level: 1
@@ -10437,7 +10437,7 @@
     - "GDPR - General Data Protection Regulation"
     - "2016"
     parent:
-    - "GDPR - General Data Protection Regulation"
+    - "GDPR"
     title: CHAPTER VII
     description: Cooperation and consistency
     level: 1
@@ -13059,7 +13059,7 @@
     - "GDPR - General Data Protection Regulation"
     - "2016"
     parent:
-    - "GDPR - General Data Protection Regulation"
+    - "GDPR"
     title: CHAPTER VIII
     description: Remedies, liability and penalties
     level: 1
@@ -14118,7 +14118,7 @@
     - "GDPR - General Data Protection Regulation"
     - "2016"
     parent:
-    - "GDPR - General Data Protection Regulation"
+    - "GDPR"
     title: CHAPTER IX
     description: Provisions relating to specific processing situations
     level: 1
@@ -14540,7 +14540,7 @@
     - "GDPR - General Data Protection Regulation"
     - "2016"
     parent:
-    - "GDPR - General Data Protection Regulation"
+    - "GDPR"
     title: CHAPTER X
     description: Delegated acts and implementing acts
     level: 1
@@ -14734,7 +14734,7 @@
     - "GDPR - General Data Protection Regulation"
     - "2016"
     parent:
-    - "GDPR - General Data Protection Regulation"
+    - "GDPR"
     title: CHAPTER XI
     description: Final provisions
     level: 1
