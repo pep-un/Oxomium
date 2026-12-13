@@ -15,8 +15,10 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import include, path
+from conformity.demo import demo_health
 
 urlpatterns = [
+    path('demo-health/', demo_health, name='demo_health'),
     path('', include('conformity.urls')),
     path('accounts/', include('django.contrib.auth.urls')),
     path('django-backend/', admin.site.urls),

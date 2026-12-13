@@ -27,6 +27,10 @@ The human Product Owner / Project Maintainer retains prioritization, scope appro
 6. Do not merge, deploy, close issues or declare business acceptance without explicit authorization from the responsible human.
 7. For security-sensitive or cross-cutting changes, request the corresponding specialist review; the developer's own review is not a substitute for independent approval.
 
+## Branch and release policy
+
+Base normal work on `develop` and target it in pull requests. Only maintainer-authorized release PRs target `main` from `develop`. A merge into `main` with a new `VERSION` triggers publication after successful CI; treat that merge as deployment authorization and never perform it implicitly.
+
 ## Project-specific commands
 See CONTRIBUTING.md and docs/development/ci.md for the actual supported checks. If a command cannot run, record why and what was checked instead.
 

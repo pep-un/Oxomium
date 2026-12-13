@@ -1,0 +1,3 @@
+# Replace the placeholder with the independently provisioned CI public key.
+# No other SSH keys or authentication methods should be enabled for this account.
+restrict,command="/usr/local/libexec/oxomium-demo-ssh" ssh-ed25519 REPLACE_WITH_CI_PUBLIC_KEY oxomium-demo-ci
