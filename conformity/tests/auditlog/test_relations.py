@@ -123,5 +123,13 @@ class RelationAuditTests(TestCase):
         self.assertFalse(self.org.attachment.exists())
 
     def test_every_business_m2m_field_is_covered(self):
-        fields = {(model, field.name) for model in apps.get_app_config('conformity').get_models() for field in model._meta.local_many_to_many}
+        # django-taggit uses a generic TaggedItem through model, not the regular
+        # Django M2M manager whose m2m_changed signals this audit suite tests.
+        # Tag changes need separate audit coverage if that becomes a requirement.
+        fields = {
+            (model, field.name)
+            for model in apps.get_app_config('conformity').get_models()
+            for field in model._meta.local_many_to_many
+            if not (model is Framework and field.name == 'tags')
+        }
         self.assertEqual(fields, {(type(owner), field) for owner, field, _ in self.cases})
