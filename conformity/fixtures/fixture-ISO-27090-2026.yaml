@@ -3,8 +3,8 @@
 # Source copyright: ISO - You can purchase the standard for full details.
 - model: conformity.framework
   fields:
-    name: "ISO/IEC 27090:2026 — AI security guidance (outline)"
-    version: 2026
+    name: "ISO27090 - Cybersecurity - AI"
+    version: "2026"
     publish_by: "ISO/IEC"
     type: RECO
     language: en
@@ -15,7 +15,8 @@
     name: "ISO27090"
     order: 1
     framework:
-    - "ISO/IEC 27090:2026 — AI security guidance (outline)"
+    - "ISO27090 - Cybersecurity - AI"
+    - "2026"
     parent: null
     title: ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security
       threats and compromises to AI systems outline
@@ -40,7 +41,8 @@
     name: "ISO27090-5"
     order: 1
     framework:
-    - "ISO/IEC 27090:2026 — AI security guidance (outline)"
+    - "ISO27090 - Cybersecurity - AI"
+    - "2026"
     parent:
     - "ISO27090"
     title: Application of information security
@@ -57,7 +59,8 @@
     name: "ISO27090-5-2"
     order: 1
     framework:
-    - "ISO/IEC 27090:2026 — AI security guidance (outline)"
+    - "ISO27090 - Cybersecurity - AI"
+    - "2026"
     parent:
     - "ISO27090-5"
     title: AI governance programme
@@ -74,7 +77,8 @@
     name: "ISO27090-5-3"
     order: 2
     framework:
-    - "ISO/IEC 27090:2026 — AI security guidance (outline)"
+    - "ISO27090 - Cybersecurity - AI"
+    - "2026"
     parent:
     - "ISO27090-5"
     title: Zero trust principles
@@ -91,7 +95,8 @@
     name: "ISO27090-5-4"
     order: 3
     framework:
-    - "ISO/IEC 27090:2026 — AI security guidance (outline)"
+    - "ISO27090 - Cybersecurity - AI"
+    - "2026"
     parent:
     - "ISO27090-5"
     title: Applying software engineering best practices to AI
@@ -108,7 +113,8 @@
     name: "ISO27090-5-5"
     order: 4
     framework:
-    - "ISO/IEC 27090:2026 — AI security guidance (outline)"
+    - "ISO27090 - Cybersecurity - AI"
+    - "2026"
     parent:
     - "ISO27090-5"
     title: Supply chain management
@@ -126,7 +132,8 @@
     name: "ISO27090-5-6"
     order: 5
     framework:
-    - "ISO/IEC 27090:2026 — AI security guidance (outline)"
+    - "ISO27090 - Cybersecurity - AI"
+    - "2026"
     parent:
     - "ISO27090-5"
     title: Threat modelling
@@ -143,7 +150,8 @@
     name: "ISO27090-5-7"
     order: 6
     framework:
-    - "ISO/IEC 27090:2026 — AI security guidance (outline)"
+    - "ISO27090 - Cybersecurity - AI"
+    - "2026"
     parent:
     - "ISO27090-5"
     title: Red teaming
@@ -160,7 +168,8 @@
     name: "ISO27090-6"
     order: 2
     framework:
-    - "ISO/IEC 27090:2026 — AI security guidance (outline)"
+    - "ISO27090 - Cybersecurity - AI"
+    - "2026"
     parent:
     - "ISO27090"
     title: Types of potential compromise to AI systems
@@ -176,7 +185,8 @@
     name: "ISO27090-6-2"
     order: 1
     framework:
-    - "ISO/IEC 27090:2026 — AI security guidance (outline)"
+    - "ISO27090 - Cybersecurity - AI"
+    - "2026"
     parent:
     - "ISO27090-6"
     title: Data poisoning attack
@@ -193,7 +203,8 @@
     name: "ISO27090-6-3"
     order: 2
     framework:
-    - "ISO/IEC 27090:2026 — AI security guidance (outline)"
+    - "ISO27090 - Cybersecurity - AI"
+    - "2026"
     parent:
     - "ISO27090-6"
     title: Evasion attack
@@ -210,7 +221,8 @@
     name: "ISO27090-6-4"
     order: 3
     framework:
-    - "ISO/IEC 27090:2026 — AI security guidance (outline)"
+    - "ISO27090 - Cybersecurity - AI"
+    - "2026"
     parent:
     - "ISO27090-6"
     title: Membership inference
@@ -227,7 +239,8 @@
     name: "ISO27090-6-5"
     order: 4
     framework:
-    - "ISO/IEC 27090:2026 — AI security guidance (outline)"
+    - "ISO27090 - Cybersecurity - AI"
+    - "2026"
     parent:
     - "ISO27090-6"
     title: Model exfiltration
@@ -244,7 +257,8 @@
     name: "ISO27090-6-6"
     order: 5
     framework:
-    - "ISO/IEC 27090:2026 — AI security guidance (outline)"
+    - "ISO27090 - Cybersecurity - AI"
+    - "2026"
     parent:
     - "ISO27090-6"
     title: Model inversion
@@ -261,7 +275,8 @@
     name: "ISO27090-6-7"
     order: 6
     framework:
-    - "ISO/IEC 27090:2026 — AI security guidance (outline)"
+    - "ISO27090 - Cybersecurity - AI"
+    - "2026"
     parent:
     - "ISO27090-6"
     title: Direct model poisoning
@@ -278,7 +293,8 @@
     name: "ISO27090-6-8"
     order: 7
     framework:
-    - "ISO/IEC 27090:2026 — AI security guidance (outline)"
+    - "ISO27090 - Cybersecurity - AI"
+    - "2026"
     parent:
     - "ISO27090-6"
     title: Sensitive model output
@@ -295,7 +311,8 @@
     name: "ISO27090-6-9"
     order: 8
     framework:
-    - "ISO/IEC 27090:2026 — AI security guidance (outline)"
+    - "ISO27090 - Cybersecurity - AI"
+    - "2026"
     parent:
     - "ISO27090-6"
     title: Prompt injection
@@ -312,7 +329,8 @@
     name: "ISO27090-6-10"
     order: 9
     framework:
-    - "ISO/IEC 27090:2026 — AI security guidance (outline)"
+    - "ISO27090 - Cybersecurity - AI"
+    - "2026"
     parent:
     - "ISO27090-6"
     title: Output contains injection attacks
@@ -329,7 +347,8 @@
     name: "ISO27090-6-11"
     order: 10
     framework:
-    - "ISO/IEC 27090:2026 — AI security guidance (outline)"
+    - "ISO27090 - Cybersecurity - AI"
+    - "2026"
     parent:
     - "ISO27090-6"
     title: Considerations for AI systems
@@ -346,7 +365,8 @@
     name: "ISO27090-7"
     order: 3
     framework:
-    - "ISO/IEC 27090:2026 — AI security guidance (outline)"
+    - "ISO27090 - Cybersecurity - AI"
+    - "2026"
     parent:
     - "ISO27090"
     title: Mitigations and their interactions with threats and other applied mitigations
@@ -362,7 +382,8 @@
     name: "ISO27090-7-2"
     order: 1
     framework:
-    - "ISO/IEC 27090:2026 — AI security guidance (outline)"
+    - "ISO27090 - Cybersecurity - AI"
+    - "2026"
     parent:
     - "ISO27090-7"
     title: Conflicting interactions of mitigations
@@ -378,7 +399,8 @@
     name: "ISO27090-7-3"
     order: 2
     framework:
-    - "ISO/IEC 27090:2026 — AI security guidance (outline)"
+    - "ISO27090 - Cybersecurity - AI"
+    - "2026"
     parent:
     - "ISO27090-7"
     title: Continuity of mitigations across the AI life cycle
@@ -394,7 +416,8 @@
     name: "ISO27090-7-4"
     order: 3
     framework:
-    - "ISO/IEC 27090:2026 — AI security guidance (outline)"
+    - "ISO27090 - Cybersecurity - AI"
+    - "2026"
     parent:
     - "ISO27090-7"
     title: Model and mitigation deterioration over time
@@ -411,7 +434,8 @@
     name: "ISO27090-7-5"
     order: 4
     framework:
-    - "ISO/IEC 27090:2026 — AI security guidance (outline)"
+    - "ISO27090 - Cybersecurity - AI"
+    - "2026"
     parent:
     - "ISO27090-7"
     title: Logging and monitoring
@@ -428,7 +452,8 @@
     name: "ISO27090-7-6"
     order: 5
     framework:
-    - "ISO/IEC 27090:2026 — AI security guidance (outline)"
+    - "ISO27090 - Cybersecurity - AI"
+    - "2026"
     parent:
     - "ISO27090-7"
     title: Development environment protection
@@ -444,7 +469,8 @@
     name: "ISO27090-7-7"
     order: 6
     framework:
-    - "ISO/IEC 27090:2026 — AI security guidance (outline)"
+    - "ISO27090 - Cybersecurity - AI"
+    - "2026"
     parent:
     - "ISO27090-7"
     title: Malicious input detection and filtering
@@ -460,7 +486,8 @@
     name: "ISO27090-7-8"
     order: 7
     framework:
-    - "ISO/IEC 27090:2026 — AI security guidance (outline)"
+    - "ISO27090 - Cybersecurity - AI"
+    - "2026"
     parent:
     - "ISO27090-7"
     title: Throttling model use
@@ -477,7 +504,8 @@
     name: "ISO27090-7-9"
     order: 8
     framework:
-    - "ISO/IEC 27090:2026 — AI security guidance (outline)"
+    - "ISO27090 - Cybersecurity - AI"
+    - "2026"
     parent:
     - "ISO27090-7"
     title: Optimising the size of the model
