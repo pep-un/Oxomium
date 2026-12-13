@@ -10,7 +10,7 @@
     language: en
 - model: conformity.requirement
   fields:
-    code: NISTB8
+    code: "80066R2"
     name: NISTB8
     order: 1
     framework:
@@ -27,7 +27,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: NIST
+    code: "HIPAA"
     name: NISTB8-NIST
     order: 1
     framework:
@@ -66,7 +66,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164308A1
+    code: "A1"
     name: NISTB8-NIST-164.308-164308A1
     order: 1
     framework:
@@ -84,7 +84,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node4
+    code: "ACT1"
     name: NISTB8-NIST-164.308-164308A1-node4
     order: 1
     framework:
@@ -118,7 +118,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node6
+    code: "ACT2"
     name: NISTB8-NIST-164.308-164308A1-node6
     order: 2
     framework:
@@ -135,7 +135,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node8
+    code: "SPEC3"
     name: NISTB8-NIST-164.308-164308A1-node8
     order: 3
     framework:
@@ -152,7 +152,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node10
+    code: "ACT3"
     name: NISTB8-NIST-164.308-164308A1-node10
     order: 4
     framework:
@@ -184,7 +184,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node12
+    code: "SPEC5"
     name: NISTB8-NIST-164.308-164308A1-node12
     order: 5
     framework:
@@ -200,7 +200,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node14
+    code: "ACT4"
     name: NISTB8-NIST-164.308-164308A1-node14
     order: 6
     framework:
@@ -223,7 +223,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node16
+    code: "ACT5"
     name: NISTB8-NIST-164.308-164308A1-node16
     order: 7
     framework:
@@ -250,7 +250,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node18
+    code: "ACT6"
     name: NISTB8-NIST-164.308-164308A1-node18
     order: 8
     framework:
@@ -274,7 +274,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node20
+    code: "SPEC9"
     name: NISTB8-NIST-164.308-164308A1-node20
     order: 9
     framework:
@@ -291,7 +291,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node22
+    code: "ACT7"
     name: NISTB8-NIST-164.308-164308A1-node22
     order: 10
     framework:
@@ -312,7 +312,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node24
+    code: "SPEC11"
     name: NISTB8-NIST-164.308-164308A1-node24
     order: 11
     framework:
@@ -329,7 +329,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node26
+    code: "ACT8"
     name: NISTB8-NIST-164.308-164308A1-node26
     order: 12
     framework:
@@ -345,7 +345,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node28
+    code: "ACT9"
     name: NISTB8-NIST-164.308-164308A1-node28
     order: 13
     framework:
@@ -363,7 +363,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164308A2
+    code: "A2"
     name: NISTB8-NIST-164.308-164308A2
     order: 2
     framework:
@@ -382,7 +382,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node31
+    code: "ACT1"
     name: NISTB8-NIST-164.308-164308A2-node31
     order: 1
     framework:
@@ -401,7 +401,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node33
+    code: "ACT2"
     name: NISTB8-NIST-164.308-164308A2-node33
     order: 2
     framework:
@@ -420,7 +420,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164308A3
+    code: "A3"
     name: NISTB8-NIST-164.308-164308A3
     order: 3
     framework:
@@ -441,7 +441,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node36
+    code: "ACT1"
     name: NISTB8-NIST-164.308-164308A3-node36
     order: 1
     framework:
@@ -457,7 +457,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node38
+    code: "SPEC2"
     name: NISTB8-NIST-164.308-164308A3-node38
     order: 2
     framework:
@@ -473,7 +473,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node40
+    code: "ACT2"
     name: NISTB8-NIST-164.308-164308A3-node40
     order: 3
     framework:
@@ -496,7 +496,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node42
+    code: "ACT3"
     name: NISTB8-NIST-164.308-164308A3-node42
     order: 4
     framework:
@@ -517,7 +517,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node44
+    code: "ACT4"
     name: NISTB8-NIST-164.308-164308A3-node44
     order: 5
     framework:
@@ -540,7 +540,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node46
+    code: "SPEC6"
     name: NISTB8-NIST-164.308-164308A3-node46
     order: 6
     framework:
@@ -556,7 +556,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node48
+    code: "ACT5"
     name: NISTB8-NIST-164.308-164308A3-node48
     order: 7
     framework:
@@ -582,7 +582,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node50
+    code: "SPEC8"
     name: NISTB8-NIST-164.308-164308A3-node50
     order: 8
     framework:
@@ -599,7 +599,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164308A4
+    code: "A4"
     name: NISTB8-NIST-164.308-164308A4
     order: 4
     framework:
@@ -618,7 +618,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node53
+    code: "ACT1"
     name: NISTB8-NIST-164.308-164308A4-node53
     order: 1
     framework:
@@ -644,7 +644,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node55
+    code: "SPEC2"
     name: NISTB8-NIST-164.308-164308A4-node55
     order: 2
     framework:
@@ -661,7 +661,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node57
+    code: "ACT2"
     name: NISTB8-NIST-164.308-164308A4-node57
     order: 3
     framework:
@@ -709,7 +709,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node59
+    code: "SPEC4"
     name: NISTB8-NIST-164.308-164308A4-node59
     order: 4
     framework:
@@ -726,7 +726,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node61
+    code: "ACT3"
     name: NISTB8-NIST-164.308-164308A4-node61
     order: 5
     framework:
@@ -758,7 +758,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node63
+    code: "SPEC6"
     name: NISTB8-NIST-164.308-164308A4-node63
     order: 6
     framework:
@@ -776,7 +776,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node65
+    code: "ACT4"
     name: NISTB8-NIST-164.308-164308A4-node65
     order: 7
     framework:
@@ -798,7 +798,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164308A5
+    code: "A5"
     name: NISTB8-NIST-164.308-164308A5
     order: 5
     framework:
@@ -816,7 +816,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node68
+    code: "ACT1"
     name: NISTB8-NIST-164.308-164308A5-node68
     order: 1
     framework:
@@ -841,7 +841,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node70
+    code: "ACT2"
     name: NISTB8-NIST-164.308-164308A5-node70
     order: 2
     framework:
@@ -865,7 +865,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node72
+    code: "ACT3"
     name: NISTB8-NIST-164.308-164308A5-node72
     order: 3
     framework:
@@ -886,7 +886,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node74
+    code: "SPEC4"
     name: NISTB8-NIST-164.308-164308A5-node74
     order: 4
     framework:
@@ -902,7 +902,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node76
+    code: "SPEC5"
     name: NISTB8-NIST-164.308-164308A5-node76
     order: 5
     framework:
@@ -918,7 +918,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node78
+    code: "SPEC6"
     name: NISTB8-NIST-164.308-164308A5-node78
     order: 6
     framework:
@@ -934,7 +934,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node80
+    code: "ACT4"
     name: NISTB8-NIST-164.308-164308A5-node80
     order: 7
     framework:
@@ -964,7 +964,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node82
+    code: "ACT5"
     name: NISTB8-NIST-164.308-164308A5-node82
     order: 8
     framework:
@@ -984,7 +984,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node84
+    code: "ACT6"
     name: NISTB8-NIST-164.308-164308A5-node84
     order: 9
     framework:
@@ -1006,7 +1006,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node86
+    code: "SPEC10"
     name: NISTB8-NIST-164.308-164308A5-node86
     order: 10
     framework:
@@ -1021,7 +1021,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node88
+    code: "ACT7"
     name: NISTB8-NIST-164.308-164308A5-node88
     order: 11
     framework:
@@ -1050,7 +1050,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164308A6
+    code: "A6"
     name: NISTB8-NIST-164.308-164308A6
     order: 6
     framework:
@@ -1067,7 +1067,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node91
+    code: "ACT1"
     name: NISTB8-NIST-164.308-164308A6-node91
     order: 1
     framework:
@@ -1101,7 +1101,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node93
+    code: "ACT2"
     name: NISTB8-NIST-164.308-164308A6-node93
     order: 2
     framework:
@@ -1128,7 +1128,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node95
+    code: "ACT3"
     name: NISTB8-NIST-164.308-164308A6-node95
     order: 3
     framework:
@@ -1167,7 +1167,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node97
+    code: "SPEC4"
     name: NISTB8-NIST-164.308-164308A6-node97
     order: 4
     framework:
@@ -1185,7 +1185,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node99
+    code: "ACT4"
     name: NISTB8-NIST-164.308-164308A6-node99
     order: 5
     framework:
@@ -1210,7 +1210,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164308A7
+    code: "A7"
     name: NISTB8-NIST-164.308-164308A7
     order: 7
     framework:
@@ -1230,7 +1230,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node102
+    code: "ACT1"
     name: NISTB8-NIST-164.308-164308A7-node102
     order: 1
     framework:
@@ -1253,7 +1253,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node104
+    code: "ACT2"
     name: NISTB8-NIST-164.308-164308A7-node104
     order: 2
     framework:
@@ -1294,7 +1294,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node106
+    code: "SPEC3"
     name: NISTB8-NIST-164.308-164308A7-node106
     order: 3
     framework:
@@ -1310,7 +1310,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node108
+    code: "ACT3"
     name: NISTB8-NIST-164.308-164308A7-node108
     order: 4
     framework:
@@ -1330,7 +1330,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node110
+    code: "ACT4"
     name: NISTB8-NIST-164.308-164308A7-node110
     order: 5
     framework:
@@ -1352,7 +1352,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node112
+    code: "ACT5"
     name: NISTB8-NIST-164.308-164308A7-node112
     order: 6
     framework:
@@ -1371,7 +1371,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node114
+    code: "SPEC7"
     name: NISTB8-NIST-164.308-164308A7-node114
     order: 7
     framework:
@@ -1387,7 +1387,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node116
+    code: "SPEC8"
     name: NISTB8-NIST-164.308-164308A7-node116
     order: 8
     framework:
@@ -1403,7 +1403,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node118
+    code: "ACT6"
     name: NISTB8-NIST-164.308-164308A7-node118
     order: 9
     framework:
@@ -1425,7 +1425,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node120
+    code: "SPEC10"
     name: NISTB8-NIST-164.308-164308A7-node120
     order: 10
     framework:
@@ -1442,7 +1442,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node122
+    code: "ACT7"
     name: NISTB8-NIST-164.308-164308A7-node122
     order: 11
     framework:
@@ -1477,7 +1477,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node124
+    code: "SPEC12"
     name: NISTB8-NIST-164.308-164308A7-node124
     order: 12
     framework:
@@ -1493,7 +1493,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164308A8
+    code: "A8"
     name: NISTB8-NIST-164.308-164308A8
     order: 8
     framework:
@@ -1515,7 +1515,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node127
+    code: "ACT1"
     name: NISTB8-NIST-164.308-164308A8-node127
     order: 1
     framework:
@@ -1540,7 +1540,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node129
+    code: "ACT2"
     name: NISTB8-NIST-164.308-164308A8-node129
     order: 2
     framework:
@@ -1584,7 +1584,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node131
+    code: "ACT3"
     name: NISTB8-NIST-164.308-164308A8-node131
     order: 3
     framework:
@@ -1627,7 +1627,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node133
+    code: "ACT4"
     name: NISTB8-NIST-164.308-164308A8-node133
     order: 4
     framework:
@@ -1658,7 +1658,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node135
+    code: "ACT5"
     name: NISTB8-NIST-164.308-164308A8-node135
     order: 5
     framework:
@@ -1682,7 +1682,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164308B1
+    code: "B1"
     name: NISTB8-NIST-164.308-164308B1
     order: 9
     framework:
@@ -1704,7 +1704,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node138
+    code: "ACT1"
     name: NISTB8-NIST-164.308-164308B1-node138
     order: 1
     framework:
@@ -1733,7 +1733,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node140
+    code: "ACT2"
     name: NISTB8-NIST-164.308-164308B1-node140
     order: 2
     framework:
@@ -1753,7 +1753,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node142
+    code: "ACT3"
     name: NISTB8-NIST-164.308-164308B1-node142
     order: 3
     framework:
@@ -1786,7 +1786,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node144
+    code: "SPEC4"
     name: NISTB8-NIST-164.308-164308B1-node144
     order: 4
     framework:
@@ -1824,7 +1824,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164.310(a)
+    code: "A"
     name: NISTB8-NIST-164.310-164.310(a)
     order: 1
     framework:
@@ -1843,7 +1843,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node148
+    code: "ACT1"
     name: NISTB8-NIST-164.310-164.310(a)-node148
     order: 1
     framework:
@@ -1867,7 +1867,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node150
+    code: "ACT2"
     name: NISTB8-NIST-164.310-164.310(a)-node150
     order: 2
     framework:
@@ -1889,7 +1889,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node152
+    code: "ACT3"
     name: NISTB8-NIST-164.310-164.310(a)-node152
     order: 3
     framework:
@@ -1916,7 +1916,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node154
+    code: "SPEC4"
     name: NISTB8-NIST-164.310-164.310(a)-node154
     order: 4
     framework:
@@ -1932,7 +1932,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node156
+    code: "ACT4"
     name: NISTB8-NIST-164.310-164.310(a)-node156
     order: 5
     framework:
@@ -1953,7 +1953,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node158
+    code: "SPEC6"
     name: NISTB8-NIST-164.310-164.310(a)-node158
     order: 6
     framework:
@@ -1970,7 +1970,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node160
+    code: "ACT5"
     name: NISTB8-NIST-164.310-164.310(a)-node160
     order: 7
     framework:
@@ -1987,7 +1987,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node162
+    code: "SPEC8"
     name: NISTB8-NIST-164.310-164.310(a)-node162
     order: 8
     framework:
@@ -2004,7 +2004,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node164
+    code: "ACT6"
     name: NISTB8-NIST-164.310-164.310(a)-node164
     order: 9
     framework:
@@ -2021,7 +2021,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node166
+    code: "SPEC10"
     name: NISTB8-NIST-164.310-164.310(a)-node166
     order: 10
     framework:
@@ -2038,7 +2038,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164.310(b)
+    code: "B"
     name: NISTB8-NIST-164.310-164.310(b)
     order: 2
     framework:
@@ -2058,7 +2058,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node169
+    code: "ACT1"
     name: NISTB8-NIST-164.310-164.310(b)-node169
     order: 1
     framework:
@@ -2089,7 +2089,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node171
+    code: "ACT2"
     name: NISTB8-NIST-164.310-164.310(b)-node171
     order: 2
     framework:
@@ -2105,7 +2105,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node173
+    code: "ACT3"
     name: NISTB8-NIST-164.310-164.310(b)-node173
     order: 3
     framework:
@@ -2126,7 +2126,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164.310(c)
+    code: "C"
     name: NISTB8-NIST-164.310-164.310(c)
     order: 3
     framework:
@@ -2144,7 +2144,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node176
+    code: "ACT1"
     name: NISTB8-NIST-164.310-164.310(c)-node176
     order: 1
     framework:
@@ -2166,7 +2166,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node178
+    code: "ACT2"
     name: NISTB8-NIST-164.310-164.310(c)-node178
     order: 2
     framework:
@@ -2182,7 +2182,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node180
+    code: "ACT3"
     name: NISTB8-NIST-164.310-164.310(c)-node180
     order: 3
     framework:
@@ -2203,7 +2203,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164.310(d)
+    code: "D"
     name: NISTB8-NIST-164.310-164.310(d)
     order: 4
     framework:
@@ -2223,7 +2223,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node183
+    code: "ACT1"
     name: NISTB8-NIST-164.310-164.310(d)-node183
     order: 1
     framework:
@@ -2246,7 +2246,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node185
+    code: "SPEC2"
     name: NISTB8-NIST-164.310-164.310(d)-node185
     order: 2
     framework:
@@ -2262,7 +2262,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node187
+    code: "ACT2"
     name: NISTB8-NIST-164.310-164.310(d)-node187
     order: 3
     framework:
@@ -2289,7 +2289,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node189
+    code: "SPEC4"
     name: NISTB8-NIST-164.310-164.310(d)-node189
     order: 4
     framework:
@@ -2305,7 +2305,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node191
+    code: "ACT3"
     name: NISTB8-NIST-164.310-164.310(d)-node191
     order: 5
     framework:
@@ -2329,7 +2329,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node193
+    code: "SPEC6"
     name: NISTB8-NIST-164.310-164.310(d)-node193
     order: 6
     framework:
@@ -2345,7 +2345,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node195
+    code: "ACT4"
     name: NISTB8-NIST-164.310-164.310(d)-node195
     order: 7
     framework:
@@ -2365,7 +2365,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node197
+    code: "SPEC8"
     name: NISTB8-NIST-164.310-164.310(d)-node197
     order: 8
     framework:
@@ -2399,7 +2399,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164.312(a)
+    code: "A"
     name: NISTB8-NIST-164.312-164.312(a)
     order: 1
     framework:
@@ -2419,7 +2419,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node201
+    code: "ACT1"
     name: NISTB8-NIST-164.312-164.312(a)-node201
     order: 1
     framework:
@@ -2442,7 +2442,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node203
+    code: "ACT2"
     name: NISTB8-NIST-164.312-164.312(a)-node203
     order: 2
     framework:
@@ -2466,7 +2466,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node205
+    code: "ACT3"
     name: NISTB8-NIST-164.312-164.312(a)-node205
     order: 3
     framework:
@@ -2489,7 +2489,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node207
+    code: "SPEC4"
     name: NISTB8-NIST-164.312-164.312(a)-node207
     order: 4
     framework:
@@ -2505,7 +2505,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node209
+    code: "ACT4"
     name: NISTB8-NIST-164.312-164.312(a)-node209
     order: 5
     framework:
@@ -2524,7 +2524,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node211
+    code: "ACT5"
     name: NISTB8-NIST-164.312-164.312(a)-node211
     order: 6
     framework:
@@ -2540,7 +2540,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node213
+    code: "ACT6"
     name: NISTB8-NIST-164.312-164.312(a)-node213
     order: 7
     framework:
@@ -2567,7 +2567,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node215
+    code: "ACT7"
     name: NISTB8-NIST-164.312-164.312(a)-node215
     order: 8
     framework:
@@ -2587,7 +2587,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node217
+    code: "SPEC9"
     name: NISTB8-NIST-164.312-164.312(a)-node217
     order: 9
     framework:
@@ -2603,7 +2603,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node219
+    code: "ACT8"
     name: NISTB8-NIST-164.312-164.312(a)-node219
     order: 10
     framework:
@@ -2619,7 +2619,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node221
+    code: "SPEC11"
     name: NISTB8-NIST-164.312-164.312(a)-node221
     order: 11
     framework:
@@ -2635,7 +2635,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node223
+    code: "SPEC12"
     name: NISTB8-NIST-164.312-164.312(a)-node223
     order: 12
     framework:
@@ -2651,7 +2651,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node225
+    code: "ACT9"
     name: NISTB8-NIST-164.312-164.312(a)-node225
     order: 13
     framework:
@@ -2671,7 +2671,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164.312(b)
+    code: "B"
     name: NISTB8-NIST-164.312-164.312(b)
     order: 2
     framework:
@@ -2690,7 +2690,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node228
+    code: "ACT1"
     name: NISTB8-NIST-164.312-164.312(b)-node228
     order: 1
     framework:
@@ -2711,7 +2711,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node230
+    code: "ACT2"
     name: NISTB8-NIST-164.312-164.312(b)-node230
     order: 2
     framework:
@@ -2728,7 +2728,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node232
+    code: "ACT3"
     name: NISTB8-NIST-164.312-164.312(b)-node232
     order: 3
     framework:
@@ -2744,7 +2744,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node234
+    code: "ACT4"
     name: NISTB8-NIST-164.312-164.312(b)-node234
     order: 4
     framework:
@@ -2764,7 +2764,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node236
+    code: "ACT5"
     name: NISTB8-NIST-164.312-164.312(b)-node236
     order: 5
     framework:
@@ -2781,7 +2781,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164.312(c)
+    code: "C"
     name: NISTB8-NIST-164.312-164.312(c)
     order: 3
     framework:
@@ -2799,7 +2799,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node239
+    code: "ACT1"
     name: NISTB8-NIST-164.312-164.312(c)-node239
     order: 1
     framework:
@@ -2819,7 +2819,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node241
+    code: "ACT2"
     name: NISTB8-NIST-164.312-164.312(c)-node241
     order: 2
     framework:
@@ -2843,7 +2843,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node243
+    code: "ACT3"
     name: NISTB8-NIST-164.312-164.312(c)-node243
     order: 3
     framework:
@@ -2859,7 +2859,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node245
+    code: "ACT4"
     name: NISTB8-NIST-164.312-164.312(c)-node245
     order: 4
     framework:
@@ -2879,7 +2879,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node247
+    code: "ACT5"
     name: NISTB8-NIST-164.312-164.312(c)-node247
     order: 5
     framework:
@@ -2898,7 +2898,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node249
+    code: "SPEC6"
     name: NISTB8-NIST-164.312-164.312(c)-node249
     order: 6
     framework:
@@ -2914,7 +2914,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node251
+    code: "ACT6"
     name: NISTB8-NIST-164.312-164.312(c)-node251
     order: 7
     framework:
@@ -2935,7 +2935,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164.312(d)
+    code: "D"
     name: NISTB8-NIST-164.312-164.312(d)
     order: 4
     framework:
@@ -2953,7 +2953,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node254
+    code: "ACT1"
     name: NISTB8-NIST-164.312-164.312(d)-node254
     order: 1
     framework:
@@ -2981,7 +2981,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node256
+    code: "ACT2"
     name: NISTB8-NIST-164.312-164.312(d)-node256
     order: 2
     framework:
@@ -3006,7 +3006,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node258
+    code: "ACT3"
     name: NISTB8-NIST-164.312-164.312(d)-node258
     order: 3
     framework:
@@ -3026,7 +3026,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164312E1
+    code: "E1"
     name: NISTB8-NIST-164.312-164312E1
     order: 5
     framework:
@@ -3045,7 +3045,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node261
+    code: "ACT1"
     name: NISTB8-NIST-164.312-164312E1-node261
     order: 1
     framework:
@@ -3070,7 +3070,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node263
+    code: "ACT2"
     name: NISTB8-NIST-164.312-164312E1-node263
     order: 2
     framework:
@@ -3097,7 +3097,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node265
+    code: "ACT3"
     name: NISTB8-NIST-164.312-164312E1-node265
     order: 3
     framework:
@@ -3113,7 +3113,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node267
+    code: "SPEC4"
     name: NISTB8-NIST-164.312-164312E1-node267
     order: 4
     framework:
@@ -3129,7 +3129,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node269
+    code: "ACT4"
     name: NISTB8-NIST-164.312-164312E1-node269
     order: 5
     framework:
@@ -3144,7 +3144,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node271
+    code: "SPEC6"
     name: NISTB8-NIST-164.312-164312E1-node271
     order: 6
     framework:
@@ -3178,7 +3178,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164.314(a)
+    code: "A"
     name: NISTB8-NIST-164.314-164.314(a)
     order: 1
     framework:
@@ -3204,7 +3204,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node275
+    code: "ACT1"
     name: NISTB8-NIST-164.314-164.314(a)-node275
     order: 1
     framework:
@@ -3228,7 +3228,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node277
+    code: "SPEC2"
     name: NISTB8-NIST-164.314-164.314(a)-node277
     order: 2
     framework:
@@ -3247,7 +3247,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node279
+    code: "ACT2"
     name: NISTB8-NIST-164.314-164.314(a)-node279
     order: 3
     framework:
@@ -3266,7 +3266,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node281
+    code: "SPEC4"
     name: NISTB8-NIST-164.314-164.314(a)-node281
     order: 4
     framework:
@@ -3284,7 +3284,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node283
+    code: "ACT3"
     name: NISTB8-NIST-164.314-164.314(a)-node283
     order: 5
     framework:
@@ -3309,7 +3309,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node285
+    code: "SPEC6"
     name: NISTB8-NIST-164.314-164.314(a)-node285
     order: 6
     framework:
@@ -3325,7 +3325,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node287
+    code: "ACT4"
     name: NISTB8-NIST-164.314-164.314(a)-node287
     order: 7
     framework:
@@ -3341,7 +3341,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node289
+    code: "SPEC8"
     name: NISTB8-NIST-164.314-164.314(a)-node289
     order: 8
     framework:
@@ -3357,7 +3357,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node291
+    code: "ACT5"
     name: NISTB8-NIST-164.314-164.314(a)-node291
     order: 9
     framework:
@@ -3375,7 +3375,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node293
+    code: "SPEC10"
     name: NISTB8-NIST-164.314-164.314(a)-node293
     order: 10
     framework:
@@ -3393,7 +3393,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164.314(b)
+    code: "B"
     name: NISTB8-NIST-164.314-164.314(b)
     order: 2
     framework:
@@ -3415,7 +3415,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node296
+    code: "ACT1"
     name: NISTB8-NIST-164.314-164.314(b)-node296
     order: 1
     framework:
@@ -3435,7 +3435,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node298
+    code: "SPEC2"
     name: NISTB8-NIST-164.314-164.314(b)-node298
     order: 2
     framework:
@@ -3454,7 +3454,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node300
+    code: "ACT2"
     name: NISTB8-NIST-164.314-164.314(b)-node300
     order: 3
     framework:
@@ -3472,7 +3472,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node302
+    code: "SPEC4"
     name: NISTB8-NIST-164.314-164.314(b)-node302
     order: 4
     framework:
@@ -3490,7 +3490,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node304
+    code: "ACT3"
     name: NISTB8-NIST-164.314-164.314(b)-node304
     order: 5
     framework:
@@ -3508,7 +3508,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node306
+    code: "SPEC6"
     name: NISTB8-NIST-164.314-164.314(b)-node306
     order: 6
     framework:
@@ -3525,7 +3525,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node308
+    code: "ACT4"
     name: NISTB8-NIST-164.314-164.314(b)-node308
     order: 7
     framework:
@@ -3550,7 +3550,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node310
+    code: "SPEC8"
     name: NISTB8-NIST-164.314-164.314(b)-node310
     order: 8
     framework:
@@ -3589,7 +3589,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164.316(a)
+    code: "A"
     name: NISTB8-NIST-164.316-164.316(a)
     order: 1
     framework:
@@ -3613,7 +3613,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node314
+    code: "ACT1"
     name: NISTB8-NIST-164.316-164.316(a)-node314
     order: 1
     framework:
@@ -3637,7 +3637,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node316
+    code: "ACT2"
     name: NISTB8-NIST-164.316-164.316(a)-node316
     order: 2
     framework:
@@ -3654,7 +3654,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164.316(b)
+    code: "B"
     name: NISTB8-NIST-164.316-164.316(b)
     order: 2
     framework:
@@ -3675,7 +3675,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node319
+    code: "ACT1"
     name: NISTB8-NIST-164.316-164.316(b)-node319
     order: 1
     framework:
@@ -3704,7 +3704,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node321
+    code: "ACT2"
     name: NISTB8-NIST-164.316-164.316(b)-node321
     order: 2
     framework:
@@ -3721,7 +3721,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node323
+    code: "SPEC3"
     name: NISTB8-NIST-164.316-164.316(b)-node323
     order: 3
     framework:
@@ -3738,7 +3738,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node325
+    code: "ACT3"
     name: NISTB8-NIST-164.316-164.316(b)-node325
     order: 4
     framework:
@@ -3754,7 +3754,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node327
+    code: "SPEC5"
     name: NISTB8-NIST-164.316-164.316(b)-node327
     order: 5
     framework:
@@ -3770,7 +3770,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node329
+    code: "ACT4"
     name: NISTB8-NIST-164.316-164.316(b)-node329
     order: 6
     framework:
@@ -3786,7 +3786,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node331
+    code: "SPEC7"
     name: NISTB8-NIST-164.316-164.316(b)-node331
     order: 7
     framework:
