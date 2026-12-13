@@ -8,6 +8,7 @@
     publish_by: NIST
     type: RECO
     language: en
+    source_url: "https://csrc.nist.gov/pubs/cswp/6/cybersecurity-framework-v11/final"
 - model: conformity.requirement
   fields:
     code: "CSF11"
