@@ -4,7 +4,7 @@ import taggit.managers
 
 class Migration(migrations.Migration):
     dependencies = [
-        ('taggit', '0006_rename_taggeditem_content_type_object_id_taggit_taggeditem_content_type_object_id_idx'),
+        ('taggit', '0001_initial'),
         ('conformity', '0076_conformity_requirement_not_null'),
     ]
 
