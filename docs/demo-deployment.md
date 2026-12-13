@@ -116,7 +116,7 @@ Retain existing Nginx TLS configuration. Use nginx.conf.example with the new sto
 
 The rebuild verifies trusted files, state, storage identity and bounds, daemon socket/security options/data-root, exact digest, safe rendered Compose configuration and absence of unrelated consumers of demo bind mounts. It locks state and preflights the candidate with no real secrets or mounts, then probes actual bind mount device and write access. It stops the demo project, verifies no project containers remain, and clears only contents of the four fixed bind mounts using the unprivileged application identity. Symlinks are unlinked; unexpected nested devices fail. No Docker volume deletion, global prune or arbitrary host rm. The runtime is trusted; the check does not defend against an administrator or another Docker-authorized process racing the reset.
 
-Migrations, existing loadframeworks, demo-data.yaml, account initialization, static regeneration and authenticated smoke test precede startup. Then verify actual running image, cgroup limits and HTTPS 200 with expected digest (no redirect downgrade or insecure certificate bypass).
+Migrations, `loadframeworks` (including the curated framework tag catalog), `demo-data.yaml`, account initialization, static regeneration and authenticated smoke test precede startup. Then verify actual running image, cgroup limits and HTTPS 200 with expected digest (no redirect downgrade or insecure certificate bypass).
 
 Enable the system timer only after a successful initial deployment:
 

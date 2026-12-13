@@ -75,6 +75,14 @@ sudo -u www-data .venv/bin/python manage.py collectstatic --no-input
 sudo -u www-data .venv/bin/python manage.py createsuperuser
 ```
 
+Optionally import the bundled reference frameworks and their curated tags:
+
+```shell
+sudo -u www-data .venv/bin/python manage.py loadframeworks
+```
+
+For existing reference frameworks, use `tagframeworks` instead to add tags without reloading requirements.
+
 ## 5. Install the systemd units
 
 ```shell

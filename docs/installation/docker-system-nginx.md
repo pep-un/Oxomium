@@ -35,11 +35,13 @@ The image entrypoint runs migrations and `collectstatic` before Gunicorn starts.
 
 ## 3. Import optional data
 
-Load the reference frameworks into the application database:
+Load the reference frameworks and their curated tags into the application database:
 
 ```shell
 docker compose exec web python manage.py loadframeworks
 ```
+
+For an existing reference dataset, use `docker compose exec web python manage.py tagframeworks` to add curated tags without reloading requirements. Container startup does not import optional reference data automatically.
 
 For a demo or test instance only, load the fictional organizations and assessment data separately:
 
