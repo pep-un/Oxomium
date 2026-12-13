@@ -3,8 +3,8 @@
 # Source copyright: European law
 - model: conformity.framework
   fields:
-    name: "NIS2 — Directive (EU) 2022/2555 (Article 21)"
-    version: 2022
+    name: "NIS2 Directive"
+    version: "2022"
     publish_by: "European Union"
     type: LAW
     language: en
@@ -15,7 +15,8 @@
     name: "NIS2"
     order: 1
     framework:
-    - "NIS2 — Directive (EU) 2022/2555 (Article 21)"
+    - "NIS2 Directive"
+    - "2022"
     parent: null
     title: NIS 2 directive requirements
     description: Requirements from article 21 of directive 2022/2555 of the european
@@ -31,7 +32,8 @@
     name: "NIS2-ART21"
     order: 1
     framework:
-    - "NIS2 — Directive (EU) 2022/2555 (Article 21)"
+    - "NIS2 Directive"
+    - "2022"
     parent:
     - "NIS2"
     title: Article 21
@@ -46,7 +48,8 @@
     name: "NIS2-ART21-1"
     order: 1
     framework:
-    - "NIS2 — Directive (EU) 2022/2555 (Article 21)"
+    - "NIS2 Directive"
+    - "2022"
     parent:
     - "NIS2-ART21"
     title: '21.1'
@@ -66,7 +69,8 @@
     name: "NIS2-ART21-1-sp2"
     order: 1
     framework:
-    - "NIS2 — Directive (EU) 2022/2555 (Article 21)"
+    - "NIS2 Directive"
+    - "2022"
     parent:
     - "NIS2-ART21-1"
     title: 21.1.sp2
@@ -84,7 +88,8 @@
     name: "NIS2-ART21-2"
     order: 2
     framework:
-    - "NIS2 — Directive (EU) 2022/2555 (Article 21)"
+    - "NIS2 Directive"
+    - "2022"
     parent:
     - "NIS2-ART21"
     title: '21.2'
@@ -102,7 +107,8 @@
     name: "NIS2-ART21-2-a"
     order: 1
     framework:
-    - "NIS2 — Directive (EU) 2022/2555 (Article 21)"
+    - "NIS2 Directive"
+    - "2022"
     parent:
     - "NIS2-ART21-2"
     title: 21.2.a
@@ -117,7 +123,8 @@
     name: "NIS2-ART21-2-b"
     order: 2
     framework:
-    - "NIS2 — Directive (EU) 2022/2555 (Article 21)"
+    - "NIS2 Directive"
+    - "2022"
     parent:
     - "NIS2-ART21-2"
     title: 21.2.b
@@ -132,7 +139,8 @@
     name: "NIS2-ART21-2-c"
     order: 3
     framework:
-    - "NIS2 — Directive (EU) 2022/2555 (Article 21)"
+    - "NIS2 Directive"
+    - "2022"
     parent:
     - "NIS2-ART21-2"
     title: 21.2.c
@@ -148,7 +156,8 @@
     name: "NIS2-ART21-2-d"
     order: 4
     framework:
-    - "NIS2 — Directive (EU) 2022/2555 (Article 21)"
+    - "NIS2 Directive"
+    - "2022"
     parent:
     - "NIS2-ART21-2"
     title: 21.2.d
@@ -164,7 +173,8 @@
     name: "NIS2-ART21-2-e"
     order: 5
     framework:
-    - "NIS2 — Directive (EU) 2022/2555 (Article 21)"
+    - "NIS2 Directive"
+    - "2022"
     parent:
     - "NIS2-ART21-2"
     title: 21.2.e
@@ -180,7 +190,8 @@
     name: "NIS2-ART21-2-f"
     order: 6
     framework:
-    - "NIS2 — Directive (EU) 2022/2555 (Article 21)"
+    - "NIS2 Directive"
+    - "2022"
     parent:
     - "NIS2-ART21-2"
     title: 21.2.f
@@ -196,7 +207,8 @@
     name: "NIS2-ART21-2-g"
     order: 7
     framework:
-    - "NIS2 — Directive (EU) 2022/2555 (Article 21)"
+    - "NIS2 Directive"
+    - "2022"
     parent:
     - "NIS2-ART21-2"
     title: 21.2.g
@@ -211,7 +223,8 @@
     name: "NIS2-ART21-2-h"
     order: 8
     framework:
-    - "NIS2 — Directive (EU) 2022/2555 (Article 21)"
+    - "NIS2 Directive"
+    - "2022"
     parent:
     - "NIS2-ART21-2"
     title: 21.2.h
@@ -227,7 +240,8 @@
     name: "NIS2-ART21-2-i"
     order: 9
     framework:
-    - "NIS2 — Directive (EU) 2022/2555 (Article 21)"
+    - "NIS2 Directive"
+    - "2022"
     parent:
     - "NIS2-ART21-2"
     title: 21.2.i
@@ -242,7 +256,8 @@
     name: "NIS2-ART21-2-j"
     order: 10
     framework:
-    - "NIS2 — Directive (EU) 2022/2555 (Article 21)"
+    - "NIS2 Directive"
+    - "2022"
     parent:
     - "NIS2-ART21-2"
     title: 21.2.j
@@ -259,7 +274,8 @@
     name: "NIS2-ART21-3"
     order: 3
     framework:
-    - "NIS2 — Directive (EU) 2022/2555 (Article 21)"
+    - "NIS2 Directive"
+    - "2022"
     parent:
     - "NIS2-ART21"
     title: '21.3'
@@ -282,7 +298,8 @@
     name: "NIS2-ART21-4"
     order: 4
     framework:
-    - "NIS2 — Directive (EU) 2022/2555 (Article 21)"
+    - "NIS2 Directive"
+    - "2022"
     parent:
     - "NIS2-ART21"
     title: '21.4'
@@ -299,7 +316,8 @@
     name: "NIS2-ART21-5"
     order: 5
     framework:
-    - "NIS2 — Directive (EU) 2022/2555 (Article 21)"
+    - "NIS2 Directive"
+    - "2022"
     parent:
     - "NIS2-ART21"
     title: '21.5'
