@@ -1,4 +1,4 @@
-# Curated flat tags for reference frameworks. Apply after loadframeworks with: python manage.py tagframeworks
+# Curated flat tags for reference frameworks. Loaded automatically by loadframeworks; use tagframeworks to update existing frameworks only.
 tags:
   cybersecurity: "Cybersecurity"
   privacy: "Privacy"

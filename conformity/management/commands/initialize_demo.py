@@ -35,6 +35,8 @@ class Command(BaseCommand):
             raise CommandError('The released demo fixture is missing.')
         if not (FIXTURE_DIR / 'frameworks.yaml').is_file():
             raise CommandError('The released reference manifest is missing.')
+        if not (FIXTURE_DIR / 'framework-tags.yaml').is_file():
+            raise CommandError('The released framework tag catalog is missing.')
         if options['check_config']:
             return
 
