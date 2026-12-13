@@ -7,7 +7,7 @@
     language: en
 - model: conformity.requirement
   fields:
-    code: 27K1
+    code: "ISO27S22"
     name: 27K1
     order: 1
     framework:
@@ -36,7 +36,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4.1'
+    code: "1"
     name: 27K1-4-4.1
     order: 1
     framework:
@@ -51,7 +51,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4.2'
+    code: "2"
     name: 27K1-4-4.2
     order: 2
     framework:
@@ -66,7 +66,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4.3'
+    code: "3"
     name: 27K1-4-4.3
     order: 3
     framework:
@@ -81,7 +81,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4.4'
+    code: "4"
     name: 27K1-4-4.4
     order: 4
     framework:
@@ -111,7 +111,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5.1'
+    code: "1"
     name: 27K1-5-5.1
     order: 1
     framework:
@@ -126,7 +126,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5.2'
+    code: "2"
     name: 27K1-5-5.2
     order: 2
     framework:
@@ -141,7 +141,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5.3'
+    code: "3"
     name: 27K1-5-5.3
     order: 3
     framework:
@@ -171,7 +171,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6.1'
+    code: "1"
     name: 27K1-6-6.1
     order: 1
     framework:
@@ -186,7 +186,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6.2'
+    code: "2"
     name: 27K1-6-6.2
     order: 2
     framework:
@@ -201,7 +201,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6.3'
+    code: "3"
     name: 27K1-6-6.3
     order: 3
     framework:
@@ -231,7 +231,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '7.1'
+    code: "1"
     name: 27K1-7-7.1
     order: 1
     framework:
@@ -246,7 +246,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '7.2'
+    code: "2"
     name: 27K1-7-7.2
     order: 2
     framework:
@@ -261,7 +261,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '7.3'
+    code: "3"
     name: 27K1-7-7.3
     order: 3
     framework:
@@ -276,7 +276,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '7.4'
+    code: "4"
     name: 27K1-7-7.4
     order: 4
     framework:
@@ -291,7 +291,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '7.5'
+    code: "5"
     name: 27K1-7-7.5
     order: 5
     framework:
@@ -321,7 +321,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '8.1'
+    code: "1"
     name: 27K1-8-8.1
     order: 1
     framework:
@@ -336,7 +336,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '8.2'
+    code: "2"
     name: 27K1-8-8.2
     order: 2
     framework:
@@ -351,7 +351,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '8.3'
+    code: "3"
     name: 27K1-8-8.3
     order: 3
     framework:
@@ -381,7 +381,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '9.1'
+    code: "1"
     name: 27K1-9-9.1
     order: 1
     framework:
@@ -396,7 +396,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '9.2'
+    code: "2"
     name: 27K1-9-9.2
     order: 2
     framework:
@@ -411,7 +411,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '9.3'
+    code: "3"
     name: 27K1-9-9.3
     order: 3
     framework:
@@ -441,7 +441,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '10.1'
+    code: "1"
     name: 27K1-10-10.1
     order: 1
     framework:
@@ -456,7 +456,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '10.2'
+    code: "2"
     name: 27K1-10-10.2
     order: 2
     framework:
