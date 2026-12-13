@@ -1,9 +1,10 @@
-name: CI · Pull Request to main
+name: CI · Pull Request
 
 on:
   pull_request:
     branches:
       - main
+      - develop
 
 permissions:
   contents: read
@@ -140,10 +141,14 @@ jobs:
         if: ${{ env.SONAR_TOKEN != '' }}
         run: |
           coverage run manage.py test
+          coverage run --append -m unittest discover -s deploy/demo/tests
+          coverage report --include='conformity/demo.py,conformity/management/commands/initialize_demo.py,conformity/management/commands/smoke_demo.py' --show-missing
           coverage xml
       - name: SonarCloud Scan
         if: ${{ env.SONAR_TOKEN != '' }}
         uses: SonarSource/sonarqube-scan-action@70bad232163b09d998ea0707ee80c0ec80798c16 # v8
+        with:
+          args: -Dsonar.qualitygate.wait=true -Dsonar.qualitygate.timeout=300
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
@@ -171,7 +176,7 @@ jobs:
           changed_files="$(git diff --name-only "$BASE_SHA" "$HEAD_SHA")"
           printf '%s\n' "$changed_files"
 
-          if printf '%s\n' "$changed_files" | grep -Eq             '^(Dockerfile|\.dockerignore|compose\.ya?ml|\.env\.example|docker/|deploy/)'; then
+          if printf '%s\n' "$changed_files" | grep -Eq             '^(Dockerfile$|\.dockerignore$|compose\.ya?ml$|\.env\.example$|docker/|deploy/|conformity/demo\.py$|conformity/management/commands/(initialize_demo|smoke_demo|loadframeworks)\.py$|conformity/fixtures/|oxomium/(settings|urls)\.py$|\.github/workflows/(ci-main|ci-pull-request|deploy-demo|release)\.yml$)'; then
             echo "docker=true" >> "$GITHUB_OUTPUT"
           else
             echo "docker=false" >> "$GITHUB_OUTPUT"
@@ -204,6 +209,42 @@ jobs:
           docker compose config --quiet
           docker compose --project-directory . -f deploy/docker/system-nginx.yaml config --quiet
           docker compose --project-directory . -f deploy/docker/integrated-nginx.yaml config --quiet
+          cp deploy/demo/env.example deploy/demo/.env
+          docker compose --env-file deploy/demo/.env -f deploy/demo/compose.yaml config --quiet
+          rm deploy/demo/.env
+
+  demo_unit_tests:
+    name: Demo Unit Tests
+    needs: changes
+    if: ${{ needs.changes.outputs.docker == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - name: Check deployment script syntax
+        run: |
+          bash -n deploy/demo/rebuild-demo.sh
+          bash -n deploy/demo/tests/e2e-rebuild.sh
+          for script in scripts/validate_release_tag.sh deploy/demo/demo-ssh-gate.sh; do
+            bash -n "$script"
+          done
+      - name: Run deployment unit and Docker guard tests
+        run: RUN_REAL_DOCKER_TESTS=1 python3 -m unittest discover -s deploy/demo/tests
+
+  docker_build:
+    name: Docker Build
+    needs: changes
+    if: ${{ needs.changes.outputs.docker == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - name: Build candidate image
+        run: docker build --tag oxomium:ci-demo .
+      - name: Run Django system checks
+        run: docker run --rm -e SECRET_KEY --entrypoint python oxomium:ci-demo manage.py check
 
   oci_validation:
     name: OCI Publication Validation
