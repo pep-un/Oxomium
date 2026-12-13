@@ -8,6 +8,7 @@
     publish_by: "ISO/IEC"
     type: RECO
     language: en
+    source_url: "https://www.iso.org/standard/27090"
 - model: conformity.requirement
   fields:
     code: "ISO27090"
