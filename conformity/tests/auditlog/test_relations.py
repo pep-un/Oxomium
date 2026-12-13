@@ -8,6 +8,7 @@ from django.contrib.auth import get_user_model
 from django.core.files.uploadedfile import SimpleUploadedFile
 from django.db import transaction
 from django.test import TestCase, override_settings
+from taggit.models import Tag
 
 from conformity.models import (
     Action, Attachment, Audit, Conformity, Control, ControlPoint, Finding,
@@ -86,6 +87,33 @@ class RelationAuditTests(TestCase):
                 relation.clear()
                 self.assertFalse(LogEntry.objects.get_for_object(owner).exists())
 
+    def test_framework_tags_are_audited_without_spurious_events(self):
+        framework = self.frameworks[0]
+        privacy = Tag.objects.create(name='Privacy')
+        security = Tag.objects.create(name='Cybersecurity')
+        with set_actor(self.user):
+            LogEntry.objects.all().delete()
+            framework.tags.add(privacy)
+            self.assert_event(framework, 'tags', 'add', [privacy])
+            LogEntry.objects.all().delete()
+
+            # Taggit emits m2m_changed even when no tag is added.
+            framework.tags.add(privacy)
+            framework.tags.remove(security.name)
+            self.assertFalse(LogEntry.objects.get_for_object(framework).exists())
+
+            framework.tags.add(security)
+            self.assert_event(framework, 'tags', 'add', [security])
+            LogEntry.objects.all().delete()
+            framework.tags.remove(privacy.name)
+            self.assert_event(framework, 'tags', 'delete', [privacy])
+            LogEntry.objects.all().delete()
+            framework.tags.clear()
+            self.assert_event(framework, 'tags', 'delete', [security])
+            LogEntry.objects.all().delete()
+            framework.tags.clear()
+            self.assertFalse(LogEntry.objects.get_for_object(framework).exists())
+
     def test_reverse_framework_events_belong_to_each_organization(self):
         other = Organization.objects.create(name='Other')
         framework = self.frameworks[0]
@@ -123,13 +151,13 @@ class RelationAuditTests(TestCase):
         self.assertFalse(self.org.attachment.exists())
 
     def test_every_business_m2m_field_is_covered(self):
-        # django-taggit uses a generic TaggedItem through model, not the regular
-        # Django M2M manager whose m2m_changed signals this audit suite tests.
-        # Tag changes need separate audit coverage if that becomes a requirement.
         fields = {
             (model, field.name)
             for model in apps.get_app_config('conformity').get_models()
             for field in model._meta.local_many_to_many
-            if not (model is Framework and field.name == 'tags')
         }
-        self.assertEqual(fields, {(type(owner), field) for owner, field, _ in self.cases})
+        # Taggit uses its own manager, so the add/remove/clear behavior is
+        # covered by test_framework_tags_are_audited_without_spurious_events.
+        covered = {(type(owner), field) for owner, field, _ in self.cases}
+        covered.add((Framework, 'tags'))
+        self.assertEqual(fields, covered)
