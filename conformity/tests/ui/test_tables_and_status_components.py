@@ -103,6 +103,7 @@ class FrameworkCardListTests(TestCase):
         cls.user = get_user_model().objects.create_user(username="card-list")
         cls.framework = Framework.objects.create(
             name="Framework card test", publish_by="Example publisher",
+            language="fr", version=2025, type=Framework.Type.INTERNATIONAL,
             description="A dedicated framework overview for assessing privacy risks.",
         )
         cls.framework.tags.add(Tag.objects.create(name="Privacy"))
@@ -119,6 +120,13 @@ class FrameworkCardListTests(TestCase):
         self.assertContains(response, 'aria-label="Framework cards"')
         self.assertContains(response, "Framework card test")
         self.assertContains(response, "Example publisher")
+        self.assertContains(response, "French")
+        self.assertContains(response, "Version 2025")
+        self.assertContains(response, "International Standard")
+        self.assertContains(response, "0 requirements")
+        self.assertContains(response, "framework-card-header")
+        self.assertContains(response, "framework-card-description")
+        self.assertContains(response, "framework-card-footer")
         self.assertContains(response, "Privacy")
         self.assertContains(response, self.framework.description)
 

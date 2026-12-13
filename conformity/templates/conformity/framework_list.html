@@ -9,33 +9,38 @@
 <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mb-4" aria-label="Framework cards">
     {% for framework in table.page.object_list %}
     <div class="col">
-        <article class="card h-100 shadow-sm">
-            <div class="card-body d-flex flex-column">
-                <h2 class="h5 card-title mb-2">
-                    <a class="stretched-link text-decoration-none" href="{% url 'conformity:framework_detail' framework.pk %}">{{ framework.name }}</a>
+        <article class="card framework-card h-100 shadow-sm">
+            <header class="card-header framework-card-header bg-primary-subtle text-primary-emphasis py-3">
+                <h2 class="h5 card-title mb-2 fw-semibold">
+                    <a class="stretched-link text-reset text-decoration-none" href="{% url 'conformity:framework_detail' framework.pk %}">{{ framework.name }}</a>
                 </h2>
-                <p class="text-muted small mb-2">
-                    {% if framework.publish_by %}Published by {{ framework.publish_by }}{% else %}Publisher not specified{% endif %}
-                </p>
-                <div class="mb-2" aria-label="Framework tags">
+                <div class="d-flex flex-wrap align-items-center gap-2 small" aria-label="Publisher and language">
+                    <span><i class="bi bi-building me-1" aria-hidden="true"></i>{% if framework.publish_by %}{{ framework.publish_by }}{% else %}Publisher not specified{% endif %}</span>
+                    <span class="opacity-50" aria-hidden="true">·</span>
+                    <span><i class="bi bi-translate me-1" aria-hidden="true"></i><span class="visually-hidden">Language: </span>{{ framework.get_language_display|default:"Not specified" }}</span>
+                </div>
+            </header>
+            <div class="card-body">
+                <div class="d-flex flex-wrap gap-1 mb-3" aria-label="Framework tags">
                     {% for tag in framework.tags.all %}
-                    <span class="badge text-bg-light border me-1 mb-1">{{ tag.name }}</span>
+                    <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis border border-primary-subtle">{{ tag.name }}</span>
                     {% empty %}
                     <span class="small text-muted">No tags</span>
                     {% endfor %}
                 </div>
                 {% if framework.description %}
-                <p class="card-text small text-body-secondary mb-3">{{ framework.description|linebreaksbr }}</p>
+                <p class="card-text framework-card-description small mb-0">{{ framework.description|linebreaksbr }}</p>
                 {% else %}
-                <p class="card-text small text-muted mb-3">No overview available for this framework.</p>
+                <p class="card-text small text-muted fst-italic mb-0">No overview available for this framework.</p>
                 {% endif %}
-                <div class="mt-auto d-flex flex-wrap gap-2 small text-muted border-top pt-2">
-                    <span>{{ framework.get_type_display }}</span>
-                    <span aria-hidden="true">·</span>
-                    <span>{{ framework.terminal_count }} requirements</span>
-                    {% if framework.version %}<span aria-hidden="true">·</span><span>Version {{ framework.version }}</span>{% endif %}
-                </div>
             </div>
+            <footer class="card-footer framework-card-footer bg-body-tertiary py-3">
+                <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 small">
+                    <span class="badge bg-secondary-subtle text-secondary-emphasis border border-secondary-subtle text-wrap text-start">{{ framework.get_type_display }}</span>
+                    <span class="text-body-secondary"><i class="bi bi-tag me-1" aria-hidden="true"></i>Version {{ framework.version|default:"—" }}</span>
+                    <span class="fw-semibold text-primary-emphasis"><i class="bi bi-list-check me-1" aria-hidden="true"></i>{{ framework.terminal_count }} requirements</span>
+                </div>
+            </footer>
         </article>
     </div>
     {% endfor %}

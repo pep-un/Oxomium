@@ -358,3 +358,41 @@
 
 .conformity-tree th:nth-child(5) { width: 5rem; }
 .conformity-tree th:last-child { width: 6rem; }
+
+/* Framework explorer: visually separate identity, overview and metadata. */
+.framework-card {
+    border-top: 3px solid var(--bs-primary);
+    transition: box-shadow .15s ease, border-color .15s ease;
+}
+
+.framework-card:hover,
+.framework-card:focus-within {
+    border-color: var(--bs-primary);
+    box-shadow: var(--bs-box-shadow) !important;
+}
+
+.framework-card-header {
+    border-bottom: 1px solid var(--bs-primary-border-subtle);
+    overflow-wrap: anywhere;
+}
+
+.framework-card-header a:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+    border-radius: var(--bs-border-radius-sm);
+}
+
+.framework-card-description {
+    text-align: justify;
+    line-height: 1.65;
+    overflow-wrap: anywhere;
+}
+
+.framework-card-footer {
+    border-top: 1px solid var(--bs-border-color);
+    overflow-wrap: anywhere;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .framework-card { transition: none; }
+}
