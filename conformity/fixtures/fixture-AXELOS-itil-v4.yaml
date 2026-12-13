@@ -3,9 +3,9 @@
 # Source copyright: © AXELOS Limited 2019. ITIL® est une marque déposée d'AXELOS Limited.
 - model: conformity.framework
   fields:
-    name: "ITIL 4 Management Practices"
-    version: 4
-    publish_by: AXELOS Limited
+    name: "ITIL - Management Practices"
+    version: "4"
+    publish_by: "AXELOS"
     type: RECO
     language: fr
     source_url: "https://www.peoplecert.org/news-and-announcements/2023/itil-4-management-practices-2023"
@@ -15,7 +15,8 @@
     name: "ITIL4"
     order: 1
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent: null
     title: ITIL 4 Management Practices
     description: Référentiel complet des 34 pratiques de gestion d'ITIL 4 pour le
@@ -30,7 +31,8 @@
     name: "ITIL4-ROOT"
     order: 1
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent:
     - "ITIL4"
     title: ITIL 4 Management Practices
@@ -45,7 +47,8 @@
     name: "ITIL4-ROOT-GEN"
     order: 1
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent:
     - "ITIL4-ROOT"
     title: Pratiques de gestion générale
@@ -60,7 +63,8 @@
     name: "ITIL4-ROOT-GEN-01"
     order: 1
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent:
     - "ITIL4-ROOT-GEN"
     title: Gestion de l’architecture
@@ -76,7 +80,8 @@
     name: "ITIL4-ROOT-GEN-02"
     order: 2
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent:
     - "ITIL4-ROOT-GEN"
     title: Amélioration continue
@@ -92,7 +97,8 @@
     name: "ITIL4-ROOT-GEN-03"
     order: 3
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent:
     - "ITIL4-ROOT-GEN"
     title: Gestion de la sécurité de l’information
@@ -108,7 +114,8 @@
     name: "ITIL4-ROOT-GEN-04"
     order: 4
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent:
     - "ITIL4-ROOT-GEN"
     title: Gestion des connaissances
@@ -124,7 +131,8 @@
     name: "ITIL4-ROOT-GEN-05"
     order: 5
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent:
     - "ITIL4-ROOT-GEN"
     title: Mesure et rapports
@@ -139,7 +147,8 @@
     name: "ITIL4-ROOT-GEN-06"
     order: 6
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent:
     - "ITIL4-ROOT-GEN"
     title: Gestion du changement organisationnel
@@ -155,7 +164,8 @@
     name: "ITIL4-ROOT-GEN-07"
     order: 7
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent:
     - "ITIL4-ROOT-GEN"
     title: Gestion de portefeuille
@@ -170,7 +180,8 @@
     name: "ITIL4-ROOT-GEN-08"
     order: 8
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent:
     - "ITIL4-ROOT-GEN"
     title: Gestion des projets
@@ -185,7 +196,8 @@
     name: "ITIL4-ROOT-GEN-09"
     order: 9
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent:
     - "ITIL4-ROOT-GEN"
     title: Gestion des relations
@@ -200,7 +212,8 @@
     name: "ITIL4-ROOT-GEN-10"
     order: 10
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent:
     - "ITIL4-ROOT-GEN"
     title: Gestion des risques
@@ -215,7 +228,8 @@
     name: "ITIL4-ROOT-GEN-11"
     order: 11
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent:
     - "ITIL4-ROOT-GEN"
     title: Gestion financière des services
@@ -230,7 +244,8 @@
     name: "ITIL4-ROOT-GEN-12"
     order: 12
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent:
     - "ITIL4-ROOT-GEN"
     title: Gestion de la stratégie
@@ -245,7 +260,8 @@
     name: "ITIL4-ROOT-GEN-13"
     order: 13
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent:
     - "ITIL4-ROOT-GEN"
     title: Gestion des fournisseurs
@@ -260,7 +276,8 @@
     name: "ITIL4-ROOT-GEN-14"
     order: 14
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent:
     - "ITIL4-ROOT-GEN"
     title: Gestion des effectifs et des talents
@@ -275,7 +292,8 @@
     name: "ITIL4-ROOT-SVC"
     order: 2
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent:
     - "ITIL4-ROOT"
     title: Pratiques de gestion de services
@@ -291,7 +309,8 @@
     name: "ITIL4-ROOT-SVC-01"
     order: 1
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent:
     - "ITIL4-ROOT-SVC"
     title: Gestion de la disponibilité
@@ -307,7 +326,8 @@
     name: "ITIL4-ROOT-SVC-02"
     order: 2
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent:
     - "ITIL4-ROOT-SVC"
     title: Business analysis
@@ -322,7 +342,8 @@
     name: "ITIL4-ROOT-SVC-03"
     order: 3
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent:
     - "ITIL4-ROOT-SVC"
     title: Gestion de la capacité et de la performance
@@ -338,7 +359,8 @@
     name: "ITIL4-ROOT-SVC-04"
     order: 4
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent:
     - "ITIL4-ROOT-SVC"
     title: Contrôle des changements
@@ -353,7 +375,8 @@
     name: "ITIL4-ROOT-SVC-05"
     order: 5
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent:
     - "ITIL4-ROOT-SVC"
     title: Gestion des incidents
@@ -368,7 +391,8 @@
     name: "ITIL4-ROOT-SVC-06"
     order: 6
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent:
     - "ITIL4-ROOT-SVC"
     title: Gestion des actifs informatiques
@@ -383,7 +407,8 @@
     name: "ITIL4-ROOT-SVC-07"
     order: 7
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent:
     - "ITIL4-ROOT-SVC"
     title: Surveillance et gestion des événements
@@ -398,7 +423,8 @@
     name: "ITIL4-ROOT-SVC-08"
     order: 8
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent:
     - "ITIL4-ROOT-SVC"
     title: Gestion des problèmes
@@ -413,7 +439,8 @@
     name: "ITIL4-ROOT-SVC-09"
     order: 9
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent:
     - "ITIL4-ROOT-SVC"
     title: Gestion des mises en production
@@ -429,7 +456,8 @@
     name: "ITIL4-ROOT-SVC-10"
     order: 10
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent:
     - "ITIL4-ROOT-SVC"
     title: Gestion du catalogue des services
@@ -444,7 +472,8 @@
     name: "ITIL4-ROOT-SVC-11"
     order: 11
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent:
     - "ITIL4-ROOT-SVC"
     title: Gestion de la configuration des services
@@ -459,7 +488,8 @@
     name: "ITIL4-ROOT-SVC-12"
     order: 12
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent:
     - "ITIL4-ROOT-SVC"
     title: Gestion de la continuité des services
@@ -474,7 +504,8 @@
     name: "ITIL4-ROOT-SVC-13"
     order: 13
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent:
     - "ITIL4-ROOT-SVC"
     title: Conception des services
@@ -489,7 +520,8 @@
     name: "ITIL4-ROOT-SVC-14"
     order: 14
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent:
     - "ITIL4-ROOT-SVC"
     title: Centre de services
@@ -504,7 +536,8 @@
     name: "ITIL4-ROOT-SVC-15"
     order: 15
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent:
     - "ITIL4-ROOT-SVC"
     title: Gestion des niveaux de service
@@ -519,7 +552,8 @@
     name: "ITIL4-ROOT-SVC-16"
     order: 16
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent:
     - "ITIL4-ROOT-SVC"
     title: Gestion des demandes de service
@@ -534,7 +568,8 @@
     name: "ITIL4-ROOT-SVC-17"
     order: 17
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent:
     - "ITIL4-ROOT-SVC"
     title: Validation et test des services
@@ -549,7 +584,8 @@
     name: "ITIL4-ROOT-TECH"
     order: 3
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent:
     - "ITIL4-ROOT"
     title: Pratiques de gestion technique
@@ -565,7 +601,8 @@
     name: "ITIL4-ROOT-TECH-GDDP"
     order: 1
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent:
     - "ITIL4-ROOT-TECH"
     title: Gestion des déploiements
@@ -580,7 +617,8 @@
     name: "ITIL4-ROOT-TECH-GDLI"
     order: 2
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent:
     - "ITIL4-ROOT-TECH"
     title: Gestion de l’infrastructure et des plates-formes
@@ -595,7 +633,8 @@
     name: "ITIL4-ROOT-TECH-DVEG"
     order: 3
     framework:
-    - "ITIL 4 Management Practices"
+    - "ITIL - Management Practices"
+    - "4"
     parent:
     - "ITIL4-ROOT-TECH"
     title: Développement et gestion des logiciels
