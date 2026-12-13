@@ -10,8 +10,8 @@
     language: en
 - model: conformity.requirement
   fields:
-    code: ISO2
-    name: ISO2
+    code: "ISO22301"
+    name: "ISO22301"
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
@@ -28,13 +28,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4'
-    name: ISO2-4
+    code: "4"
+    name: "ISO22301-4"
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2
+    - "ISO22301"
     title: Context of the organization
     description: ''
     level: 1
@@ -43,13 +43,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4.1'
-    name: ISO2-4-4.1
+    code: "1"
+    name: "ISO22301-4-1"
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-4
+    - "ISO22301-4"
     title: Understanding the organization and its context
     description: Determine internal and external issues relevant to BCMS purpose and
       outcomes.
@@ -59,13 +59,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4.2'
-    name: ISO2-4-4.2
+    code: "2"
+    name: "ISO22301-4-2"
     order: 2
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-4
+    - "ISO22301-4"
     title: Understanding the needs and expectations of interested parties
     description: Identify needs and expectations of interested parties relevant to
       BCMS.
@@ -75,13 +75,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.2.1
-    name: ISO2-4-4.2-4.2.1
+    code: "1"
+    name: "ISO22301-4-2-1"
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-4-4.2
+    - "ISO22301-4-2"
     title: General
     description: Determine interested parties that are relevant to the BCMS and their
       requirements.
@@ -91,13 +91,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.2.2
-    name: ISO2-4-4.2-4.2.2
+    code: "2"
+    name: "ISO22301-4-2-2"
     order: 2
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-4-4.2
+    - "ISO22301-4-2"
     title: Legal and regulatory requirements
     description: Determine applicable legal, regulatory and other requirements related
       to BCMS.
@@ -107,13 +107,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4.3'
-    name: ISO2-4-4.3
+    code: "3"
+    name: "ISO22301-4-3"
     order: 3
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-4
+    - "ISO22301-4"
     title: Determining the scope of the business continuity management system
     description: ''
     level: 2
@@ -122,13 +122,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.3.1
-    name: ISO2-4-4.3-4.3.1
+    code: "1"
+    name: "ISO22301-4-3-1"
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-4-4.3
+    - "ISO22301-4-3"
     title: General
     description: Determine BCMS boundaries and applicability considering context and
       requirements.
@@ -138,13 +138,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 4.3.2
-    name: ISO2-4-4.3-4.3.2
+    code: "2"
+    name: "ISO22301-4-3-2"
     order: 2
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-4-4.3
+    - "ISO22301-4-3"
     title: Scope of the business continuity management system
     description: Maintain documented information defining the BCMS scope.
     level: 3
@@ -153,13 +153,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4.4'
-    name: ISO2-4-4.4
+    code: "4"
+    name: "ISO22301-4-4"
     order: 4
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-4
+    - "ISO22301-4"
     title: Business continuity management system
     description: ''
     level: 2
@@ -168,13 +168,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5'
-    name: ISO2-5
+    code: "5"
+    name: "ISO22301-5"
     order: 2
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2
+    - "ISO22301"
     title: Leadership
     description: ''
     level: 1
@@ -183,13 +183,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5.1'
-    name: ISO2-5-5.1
+    code: "1"
+    name: "ISO22301-5-1"
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-5
+    - "ISO22301-5"
     title: Leadership and commitment
     description: Top management shall demonstrate leadership and commitment to BCMS
       effectiveness.
@@ -199,13 +199,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5.2'
-    name: ISO2-5-5.2
+    code: "2"
+    name: "ISO22301-5-2"
     order: 2
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-5
+    - "ISO22301-5"
     title: Policy
     description: ''
     level: 2
@@ -214,13 +214,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 5.2.1
-    name: ISO2-5-5.2-5.2.1
+    code: "1"
+    name: "ISO22301-5-2-1"
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-5-5.2
+    - "ISO22301-5-2"
     title: Establishing the business continuity policy
     description: Establish a business continuity policy aligned with strategic direction.
     level: 3
@@ -229,13 +229,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 5.2.2
-    name: ISO2-5-5.2-5.2.2
+    code: "2"
+    name: "ISO22301-5-2-2"
     order: 2
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-5-5.2
+    - "ISO22301-5-2"
     title: Communicating the business continuity policy
     description: Communicate the policy within the organization and make it available
       externally.
@@ -245,13 +245,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5.3'
-    name: ISO2-5-5.3
+    code: "3"
+    name: "ISO22301-5-3"
     order: 3
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-5
+    - "ISO22301-5"
     title: Roles, responsibilities and authorities
     description: Assign and communicate BCMS roles, responsibilities and authorities.
     level: 2
@@ -260,13 +260,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6'
-    name: ISO2-6
+    code: "6"
+    name: "ISO22301-6"
     order: 3
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2
+    - "ISO22301"
     title: Planning
     description: ''
     level: 1
@@ -275,13 +275,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6.1'
-    name: ISO2-6-6.1
+    code: "1"
+    name: "ISO22301-6-1"
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-6
+    - "ISO22301-6"
     title: Actions to address risks and opportunities
     description: ''
     level: 2
@@ -290,13 +290,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.1.1
-    name: ISO2-6-6.1-6.1.1
+    code: "1"
+    name: "ISO22301-6-1-1"
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-6-6.1
+    - "ISO22301-6-1"
     title: Determining risks and opportunities
     description: Determine risks and opportunities that need to be addressed to ensure
       BCMS achieves outcomes.
@@ -306,13 +306,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.1.2
-    name: ISO2-6-6.1-6.1.2
+    code: "2"
+    name: "ISO22301-6-1-2"
     order: 2
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-6-6.1
+    - "ISO22301-6-1"
     title: Addressing risks and opportunities
     description: Plan actions to address risks and integrate them into BCMS processes.
     level: 3
@@ -321,13 +321,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6.2'
-    name: ISO2-6-6.2
+    code: "2"
+    name: "ISO22301-6-2"
     order: 2
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-6
+    - "ISO22301-6"
     title: Business continuity objectives and planning to achieve them
     description: ''
     level: 2
@@ -336,13 +336,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.2.1
-    name: ISO2-6-6.2-6.2.1
+    code: "1"
+    name: "ISO22301-6-2-1"
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-6-6.2
+    - "ISO22301-6-2"
     title: Establishing business continuity objectives
     description: Establish measurable business continuity objectives consistent with
       the policy.
@@ -352,13 +352,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.2.2
-    name: ISO2-6-6.2-6.2.2
+    code: "2"
+    name: "ISO22301-6-2-2"
     order: 2
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-6-6.2
+    - "ISO22301-6-2"
     title: Determining business continuity objectives
     description: Plan how objectives will be achieved and monitored.
     level: 3
@@ -367,13 +367,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6.3'
-    name: ISO2-6-6.3
+    code: "3"
+    name: "ISO22301-6-3"
     order: 3
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-6
+    - "ISO22301-6"
     title: Planning changes to the business continuity management system
     description: Carry out BCMS changes in a planned and controlled manner.
     level: 2
@@ -382,13 +382,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '7'
-    name: ISO2-7
+    code: "7"
+    name: "ISO22301-7"
     order: 4
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2
+    - "ISO22301"
     title: Support
     description: ''
     level: 1
@@ -397,13 +397,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '7.1'
-    name: ISO2-7-7.1
+    code: "1"
+    name: "ISO22301-7-1"
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-7
+    - "ISO22301-7"
     title: Resources
     description: Determine and provide resources needed for the BCMS.
     level: 2
@@ -412,13 +412,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '7.2'
-    name: ISO2-7-7.2
+    code: "2"
+    name: "ISO22301-7-2"
     order: 2
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-7
+    - "ISO22301-7"
     title: Competence
     description: Ensure personnel are competent on the basis of education, training,
       or experience.
@@ -428,13 +428,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '7.3'
-    name: ISO2-7-7.3
+    code: "3"
+    name: "ISO22301-7-3"
     order: 3
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-7
+    - "ISO22301-7"
     title: Awareness
     description: Ensure awareness of BCMS policy, roles and potential impact of nonconformity.
     level: 2
@@ -443,13 +443,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '7.4'
-    name: ISO2-7-7.4
+    code: "4"
+    name: "ISO22301-7-4"
     order: 4
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-7
+    - "ISO22301-7"
     title: Communication
     description: Determine internal and external communications relevant to BCMS.
     level: 2
@@ -458,13 +458,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '7.5'
-    name: ISO2-7-7.5
+    code: "5"
+    name: "ISO22301-7-5"
     order: 5
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-7
+    - "ISO22301-7"
     title: Documented information
     description: ''
     level: 2
@@ -473,13 +473,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 7.5.1
-    name: ISO2-7-7.5-7.5.1
+    code: "1"
+    name: "ISO22301-7-5-1"
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-7-7.5
+    - "ISO22301-7-5"
     title: General
     description: Ensure BCMS documentation includes required information for effectiveness.
     level: 3
@@ -488,13 +488,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 7.5.2
-    name: ISO2-7-7.5-7.5.2
+    code: "2"
+    name: "ISO22301-7-5-2"
     order: 2
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-7-7.5
+    - "ISO22301-7-5"
     title: Creating and updating
     description: Ensure documented information is properly created and updated.
     level: 3
@@ -503,13 +503,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 7.5.3
-    name: ISO2-7-7.5-7.5.3
+    code: "3"
+    name: "ISO22301-7-5-3"
     order: 3
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-7-7.5
+    - "ISO22301-7-5"
     title: Control of documented information
     description: Control BCMS documents to ensure availability, integrity and confidentiality.
     level: 3
@@ -518,13 +518,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '8'
-    name: ISO2-8
+    code: "8"
+    name: "ISO22301-8"
     order: 5
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2
+    - "ISO22301"
     title: Operation
     description: ''
     level: 1
@@ -533,13 +533,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '8.1'
-    name: ISO2-8-8.1
+    code: "1"
+    name: "ISO22301-8-1"
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-8
+    - "ISO22301-8"
     title: Operational planning and control
     description: Plan, implement, and control processes to meet BCMS requirements.
     level: 2
@@ -548,13 +548,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '8.2'
-    name: ISO2-8-8.2
+    code: "2"
+    name: "ISO22301-8-2"
     order: 2
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-8
+    - "ISO22301-8"
     title: Business impact analysis and risk assessment
     description: ''
     level: 2
@@ -563,13 +563,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.2.1
-    name: ISO2-8-8.2-8.2.1
+    code: "1"
+    name: "ISO22301-8-2-1"
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-8-8.2
+    - "ISO22301-8-2"
     title: General
     description: Establish and maintain processes for BIA and risk assessment.
     level: 3
@@ -578,13 +578,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.2.2
-    name: ISO2-8-8.2-8.2.2
+    code: "2"
+    name: "ISO22301-8-2-2"
     order: 2
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-8-8.2
+    - "ISO22301-8-2"
     title: Business impact analysis
     description: Conduct a Business Impact Analysis to determine priorities and impacts.
     level: 3
@@ -593,13 +593,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.2.3
-    name: ISO2-8-8.2-8.2.3
+    code: "3"
+    name: "ISO22301-8-2-3"
     order: 3
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-8-8.2
+    - "ISO22301-8-2"
     title: Risk assessment
     description: Conduct risk assessment to identify and evaluate threats to continuity.
     level: 3
@@ -608,13 +608,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '8.3'
-    name: ISO2-8-8.3
+    code: "3"
+    name: "ISO22301-8-3"
     order: 3
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-8
+    - "ISO22301-8"
     title: Business continuity strategies and solutions
     description: ''
     level: 2
@@ -623,13 +623,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.3.1
-    name: ISO2-8-8.3-8.3.1
+    code: "1"
+    name: "ISO22301-8-3-1"
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-8-8.3
+    - "ISO22301-8-3"
     title: General
     description: Determine strategies and solutions to ensure continuity and recovery.
     level: 3
@@ -638,13 +638,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.3.2
-    name: ISO2-8-8.3-8.3.2
+    code: "2"
+    name: "ISO22301-8-3-2"
     order: 2
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-8-8.3
+    - "ISO22301-8-3"
     title: Identification of strategies and solutions
     description: Identify potential continuity strategies and solutions.
     level: 3
@@ -653,13 +653,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.3.3
-    name: ISO2-8-8.3-8.3.3
+    code: "3"
+    name: "ISO22301-8-3-3"
     order: 3
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-8-8.3
+    - "ISO22301-8-3"
     title: Selection of strategies and solutions
     description: Select appropriate strategies and solutions for implementation.
     level: 3
@@ -668,13 +668,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.3.4
-    name: ISO2-8-8.3-8.3.4
+    code: "4"
+    name: "ISO22301-8-3-4"
     order: 4
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-8-8.3
+    - "ISO22301-8-3"
     title: Resource requirements
     description: Identify and document resource requirements for continuity solutions.
     level: 3
@@ -683,13 +683,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.3.5
-    name: ISO2-8-8.3-8.3.5
+    code: "5"
+    name: "ISO22301-8-3-5"
     order: 5
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-8-8.3
+    - "ISO22301-8-3"
     title: Implementation of solutions
     description: Implement chosen continuity and recovery solutions.
     level: 3
@@ -698,13 +698,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '8.4'
-    name: ISO2-8-8.4
+    code: "4"
+    name: "ISO22301-8-4"
     order: 4
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-8
+    - "ISO22301-8"
     title: Business continuity plans and procedures
     description: ''
     level: 2
@@ -713,13 +713,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.4.1
-    name: ISO2-8-8.4-8.4.1
+    code: "1"
+    name: "ISO22301-8-4-1"
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-8-8.4
+    - "ISO22301-8-4"
     title: General
     description: Establish and implement business continuity procedures and plans.
     level: 3
@@ -728,13 +728,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.4.2
-    name: ISO2-8-8.4-8.4.2
+    code: "2"
+    name: "ISO22301-8-4-2"
     order: 2
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-8-8.4
+    - "ISO22301-8-4"
     title: Response structure
     description: Define structure and responsibilities for response management.
     level: 3
@@ -743,13 +743,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.4.3
-    name: ISO2-8-8.4-8.4.3
+    code: "3"
+    name: "ISO22301-8-4-3"
     order: 3
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-8-8.4
+    - "ISO22301-8-4"
     title: Warning and communication
     description: Establish warning and communication procedures during disruptions.
     level: 3
@@ -758,13 +758,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.4.4
-    name: ISO2-8-8.4-8.4.4
+    code: "4"
+    name: "ISO22301-8-4-4"
     order: 4
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-8-8.4
+    - "ISO22301-8-4"
     title: Business continuity plans
     description: Maintain documented business continuity plans addressing recovery
       steps.
@@ -774,13 +774,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 8.4.5
-    name: ISO2-8-8.4-8.4.5
+    code: "5"
+    name: "ISO22301-8-4-5"
     order: 5
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-8-8.4
+    - "ISO22301-8-4"
     title: Recovery
     description: Define recovery activities and ensure post-disruption resumption
       of operations.
@@ -790,13 +790,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '8.5'
-    name: ISO2-8-8.5
+    code: "5"
+    name: "ISO22301-8-5"
     order: 5
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-8
+    - "ISO22301-8"
     title: Exercise programme
     description: Develop, implement and maintain an exercise programme to test capabilities.
     level: 2
@@ -805,13 +805,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '8.6'
-    name: ISO2-8-8.6
+    code: "6"
+    name: "ISO22301-8-6"
     order: 6
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-8
+    - "ISO22301-8"
     title: Evaluation of business continuity documentation and capabilities
     description: Evaluate BC documentation and capabilities to ensure effectiveness.
     level: 2
@@ -820,13 +820,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '9'
-    name: ISO2-9
+    code: "9"
+    name: "ISO22301-9"
     order: 6
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2
+    - "ISO22301"
     title: Performance evaluation
     description: ''
     level: 1
@@ -835,13 +835,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '9.1'
-    name: ISO2-9-9.1
+    code: "1"
+    name: "ISO22301-9-1"
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-9
+    - "ISO22301-9"
     title: Monitoring, measurement, analysis and evaluation
     description: Monitor, measure, analyze and evaluate BCMS performance and effectiveness.
     level: 2
@@ -850,13 +850,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '9.2'
-    name: ISO2-9-9.2
+    code: "2"
+    name: "ISO22301-9-2"
     order: 2
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-9
+    - "ISO22301-9"
     title: Internal audit
     description: ''
     level: 2
@@ -865,13 +865,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.2.1
-    name: ISO2-9-9.2-9.2.1
+    code: "1"
+    name: "ISO22301-9-2-1"
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-9-9.2
+    - "ISO22301-9-2"
     title: General
     description: Plan and conduct internal audits at planned intervals.
     level: 3
@@ -880,13 +880,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.2.2
-    name: ISO2-9-9.2-9.2.2
+    code: "2"
+    name: "ISO22301-9-2-2"
     order: 2
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-9-9.2
+    - "ISO22301-9-2"
     title: Audit programme(s)
     description: Establish, implement and maintain an internal audit programme.
     level: 3
@@ -895,13 +895,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '9.3'
-    name: ISO2-9-9.3
+    code: "3"
+    name: "ISO22301-9-3"
     order: 3
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-9
+    - "ISO22301-9"
     title: Management review
     description: ''
     level: 2
@@ -910,13 +910,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.3.1
-    name: ISO2-9-9.3-9.3.1
+    code: "1"
+    name: "ISO22301-9-3-1"
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-9-9.3
+    - "ISO22301-9-3"
     title: General
     description: Top management shall review BCMS at planned intervals.
     level: 3
@@ -925,13 +925,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.3.2
-    name: ISO2-9-9.3-9.3.2
+    code: "2"
+    name: "ISO22301-9-3-2"
     order: 2
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-9-9.3
+    - "ISO22301-9-3"
     title: Management review input
     description: Management review shall include required input elements.
     level: 3
@@ -940,13 +940,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.3.3
-    name: ISO2-9-9.3-9.3.3
+    code: "3"
+    name: "ISO22301-9-3-3"
     order: 3
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-9-9.3
+    - "ISO22301-9-3"
     title: Management review outputs
     description: Management review shall produce outputs for improvement and change.
     level: 3
@@ -955,13 +955,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '10'
-    name: ISO2-10
+    code: "10"
+    name: "ISO22301-10"
     order: 7
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2
+    - "ISO22301"
     title: Improvement
     description: ''
     level: 1
@@ -970,13 +970,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '10.1'
-    name: ISO2-10-10.1
+    code: "1"
+    name: "ISO22301-10-1"
     order: 1
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-10
+    - "ISO22301-10"
     title: Nonconformity and corrective action
     description: Address nonconformities through corrective actions and review effectiveness.
     level: 2
@@ -985,13 +985,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '10.2'
-    name: ISO2-10-10.2
+    code: "2"
+    name: "ISO22301-10-2"
     order: 2
     framework:
     - ISO 22301:2019 — Business continuity management systems — Requirements outline
     parent:
-    - ISO2-10
+    - "ISO22301-10"
     title: Continual improvement
     description: Continually improve the BCMS for suitability, adequacy and effectiveness.
     level: 2

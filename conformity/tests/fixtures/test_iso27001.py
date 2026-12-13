@@ -11,7 +11,7 @@ class ISO27001FixtureTests(TestCase):
         framework = Framework.objects.get(name='ISO 27001')
         self.assertEqual(framework.version, 2022)
         self.assertEqual(Requirement.objects.filter(framework=framework).count(), 31)
-        self.assertTrue(Requirement.objects.filter(name='27K1-4-4.1').exists())
+        self.assertTrue(Requirement.objects.filter(name='ISO27001-4-1').exists())
         self.assertFalse(Requirement.objects.filter(code='A.5.1').exists())
 
     def test_annex_fixture_loads_separately_and_merges_with_clauses(self):
@@ -26,7 +26,7 @@ class ISO27001FixtureTests(TestCase):
 
         call_command('loaddata', 'conformity/fixtures/fixture-ISO-27001-2022-clauses.yaml')
 
-        root = Requirement.objects.get(framework=framework, code='27K1')
+        root = Requirement.objects.get(framework=framework, code='ISO27001')
         self.assertEqual(Framework.objects.filter(name='ISO 27001').count(), 1)
         self.assertEqual(Requirement.objects.filter(framework=framework).count(), 129)
         self.assertEqual(root.get_descendants().count(), 128)
@@ -43,7 +43,7 @@ class ISO27001FixtureTests(TestCase):
         root = Requirement.objects.create(
             pk=7001,
             framework=framework,
-            code='27K1',
+            code='ISO27001',
             title='Information security management systems',
         )
         existing_framework = Framework.objects.create(

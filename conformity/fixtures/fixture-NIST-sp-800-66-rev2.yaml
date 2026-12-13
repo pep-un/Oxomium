@@ -10,8 +10,8 @@
     language: en
 - model: conformity.requirement
   fields:
-    code: NISTB8
-    name: NISTB8
+    code: "NISTB8"
+    name: "NISTB8"
     order: 1
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
@@ -27,13 +27,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: NIST
-    name: NISTB8-NIST
+    code: "NIST"
+    name: "NISTB8-NIST"
     order: 1
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8
+    - "NISTB8"
     title: NIST SP-800-66 rev2 (HIPAA)
     description: 'Implementing the Health Insurance Portability and Accountability
       Act (HIPAA) Security Rule: A Cybersecurity Resource Guide, 2.0.0
@@ -45,13 +45,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '164.308'
-    name: NISTB8-NIST-164.308
+    code: "164.308"
+    name: "NISTB8-NIST-164.308"
     order: 1
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST
+    - "NISTB8-NIST"
     title: '164.308'
     description: 'Administrative Safeguards:
 
@@ -66,13 +66,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164308A1
-    name: NISTB8-NIST-164.308-164308A1
+    code: "164308A1"
+    name: "NISTB8-NIST-164.308-164308A1"
     order: 1
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308
+    - "NISTB8-NIST-164.308"
     title: 164.308(a)(1)
     description: 'Security Management Process:
 
@@ -84,13 +84,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node4
-    name: NISTB8-NIST-164.308-164308A1-node4
+    code: "1"
+    name: "NISTB8-NIST-164.308-164308A1-1"
     order: 1
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A1
+    - "NISTB8-NIST-164.308-164308A1"
     title: 1. Identify all ePHI and Relevant Information Systems
     description: 'Identify where ePHI is generated within the organization, where
       it enters the organization, where it moves within the organization, where it
@@ -118,13 +118,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node6
-    name: NISTB8-NIST-164.308-164308A1-node6
+    code: "2"
+    name: "NISTB8-NIST-164.308-164308A1-2"
     order: 2
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A1
+    - "NISTB8-NIST-164.308-164308A1"
     title: 2. Conduct Risk Assessment
     description: Conduct an accurate and thorough assessment of the potential risks
       and vulnerabilities to the confidentiality, integrity, and availability of ePHI
@@ -135,14 +135,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node8
-    name: NISTB8-NIST-164.308-164308A1-node8
+    code: "RISK"
+    name: "NISTB8-NIST-164.308-164308A1-RISK"
     order: 3
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A1
-    title: Implementation Specification (Required)
+    - "NISTB8-NIST-164.308-164308A1"
+    title: "RISK — Implementation Specification (Required)"
     description: Conduct an accurate and thorough assessment of the potential risks
       and vulnerabilities to the confidentiality, integrity, and availability of ePHI
       held by the covered entity or business associate.
@@ -152,13 +152,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node10
-    name: NISTB8-NIST-164.308-164308A1-node10
+    code: "3"
+    name: "NISTB8-NIST-164.308-164308A1-3"
     order: 4
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A1
+    - "NISTB8-NIST-164.308-164308A1"
     title: 3. Implement a Risk Management Program
     description: 'Implement security measures sufficient to reduce risks and vulnerabilities
       to a reasonable and appropriate level to comply with §164.306(a).
@@ -184,14 +184,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node12
-    name: NISTB8-NIST-164.308-164308A1-node12
+    code: "RISKMGMT"
+    name: "NISTB8-NIST-164.308-164308A1-RISKMGMT"
     order: 5
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A1
-    title: Implementation Specification (Required)
+    - "NISTB8-NIST-164.308-164308A1"
+    title: "RISKMGMT — Implementation Specification (Required)"
     description: Implement security measures sufficient to reduce risks and vulnerabilities
       to a reasonable and appropriate level to comply with §164.306(a)
     level: 4
@@ -200,13 +200,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node14
-    name: NISTB8-NIST-164.308-164308A1-node14
+    code: "4"
+    name: "NISTB8-NIST-164.308-164308A1-4"
     order: 6
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A1
+    - "NISTB8-NIST-164.308-164308A1"
     title: 4. Acquire IT Systems and Services
     description: 'Regulated entities should consider how cloud services and other
       third-party IT system and service offerings can both assist regulated entities
@@ -223,13 +223,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node16
-    name: NISTB8-NIST-164.308-164308A1-node16
+    code: "5"
+    name: "NISTB8-NIST-164.308-164308A1-5"
     order: 7
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A1
+    - "NISTB8-NIST-164.308-164308A1"
     title: 5. Create and Deploy Policies and Procedures
     description: 'Implement the decisions concerning the management, operational,
       and technical controls selected to mitigate identified risks.
@@ -250,13 +250,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node18
-    name: NISTB8-NIST-164.308-164308A1-node18
+    code: "6"
+    name: "NISTB8-NIST-164.308-164308A1-6"
     order: 8
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A1
+    - "NISTB8-NIST-164.308-164308A1"
     title: 6. Develop and Implement a Sanction Policy
     description: 'Apply appropriate sanctions against workforce members who fail to
       comply with the security policies and procedures of the covered entity or business
@@ -274,14 +274,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node20
-    name: NISTB8-NIST-164.308-164308A1-node20
+    code: "SANCTION"
+    name: "NISTB8-NIST-164.308-164308A1-SANCTION"
     order: 9
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A1
-    title: Implementation Specification (Required)
+    - "NISTB8-NIST-164.308-164308A1"
+    title: "SANCTION — Implementation Specification (Required)"
     description: Apply appropriate sanctions against workforce members who fail to
       comply with the security policies and procedures of the covered entity or business
       associate
@@ -291,13 +291,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node22
-    name: NISTB8-NIST-164.308-164308A1-node22
+    code: "7"
+    name: "NISTB8-NIST-164.308-164308A1-7"
     order: 10
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A1
+    - "NISTB8-NIST-164.308-164308A1"
     title: 7. Develop and Deploy the Information System Activity Review Process
     description: 'Implement procedures to regularly review records of information
       system activity, such as audit logs, access reports, and security incident tracking
@@ -312,14 +312,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node24
-    name: NISTB8-NIST-164.308-164308A1-node24
+    code: "REVIEW"
+    name: "NISTB8-NIST-164.308-164308A1-REVIEW"
     order: 11
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A1
-    title: Implementation Specification (Required)
+    - "NISTB8-NIST-164.308-164308A1"
+    title: "REVIEW — Implementation Specification (Required)"
     description: Implement procedures to regularly review records of information system
       activity, such as audit logs, access reports, and security incident tracking
       reports.
@@ -329,13 +329,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node26
-    name: NISTB8-NIST-164.308-164308A1-node26
+    code: "8"
+    name: "NISTB8-NIST-164.308-164308A1-8"
     order: 12
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A1
+    - "NISTB8-NIST-164.308-164308A1"
     title: 8. Develop Appropriate Standard Operating Procedures
     description: Determine the types of audit trail data and monitoring procedures
       that will be needed to derive exception reports.
@@ -345,13 +345,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node28
-    name: NISTB8-NIST-164.308-164308A1-node28
+    code: "9"
+    name: "NISTB8-NIST-164.308-164308A1-9"
     order: 13
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A1
+    - "NISTB8-NIST-164.308-164308A1"
     title: 9. Implement the Information System Activity Review and Audit Process
     description: 'Activate the necessary review process.
 
@@ -363,13 +363,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164308A2
-    name: NISTB8-NIST-164.308-164308A2
+    code: "164308A2"
+    name: "NISTB8-NIST-164.308-164308A2"
     order: 2
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308
+    - "NISTB8-NIST-164.308"
     title: 164.308(a)(2)
     description: 'Assigned Security Responsibility:
 
@@ -382,13 +382,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node31
-    name: NISTB8-NIST-164.308-164308A2-node31
+    code: "1"
+    name: "NISTB8-NIST-164.308-164308A2-1"
     order: 1
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A2
+    - "NISTB8-NIST-164.308-164308A2"
     title: 1. Select a Security Official to be Assigned Responsibility for HIPAA Security
     description: 'Identify the individual who has final responsibility for security.
 
@@ -401,13 +401,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node33
-    name: NISTB8-NIST-164.308-164308A2-node33
+    code: "2"
+    name: "NISTB8-NIST-164.308-164308A2-2"
     order: 2
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A2
+    - "NISTB8-NIST-164.308-164308A2"
     title: 2. Assign and Document the Individual’s Responsibility
     description: 'Document the assignment to one individual’s responsibilities in
       a job description.
@@ -420,13 +420,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164308A3
-    name: NISTB8-NIST-164.308-164308A3
+    code: "164308A3"
+    name: "NISTB8-NIST-164.308-164308A3"
     order: 3
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308
+    - "NISTB8-NIST-164.308"
     title: 164.308(a)(3)
     description: 'Workforce Security:
 
@@ -441,13 +441,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node36
-    name: NISTB8-NIST-164.308-164308A3-node36
+    code: "1"
+    name: "NISTB8-NIST-164.308-164308A3-1"
     order: 1
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A3
+    - "NISTB8-NIST-164.308-164308A3"
     title: 1. Implement Policies and Procedures for Authorization and/or Supervision
     description: Implement procedures for the authorization and/or supervision of
       workforce members who work with ePHI or in locations where it might be accessed.
@@ -457,14 +457,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node38
-    name: NISTB8-NIST-164.308-164308A3-node38
+    code: "AUTH"
+    name: "NISTB8-NIST-164.308-164308A3-AUTH"
     order: 2
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A3
-    title: Implementation Specification (Addressable)
+    - "NISTB8-NIST-164.308-164308A3"
+    title: "AUTH — Implementation Specification (Addressable)"
     description: Implement procedures for the authorization and/or supervision of
       workforce members who work with ePHI or in locations where it might be accessed.
     level: 4
@@ -473,13 +473,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node40
-    name: NISTB8-NIST-164.308-164308A3-node40
+    code: "2"
+    name: "NISTB8-NIST-164.308-164308A3-2"
     order: 3
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A3
+    - "NISTB8-NIST-164.308-164308A3"
     title: 2. Establish Clear Job Descriptions and Responsibilities
     description: 'Define roles and responsibilities for all job functions.
 
@@ -496,13 +496,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node42
-    name: NISTB8-NIST-164.308-164308A3-node42
+    code: "3"
+    name: "NISTB8-NIST-164.308-164308A3-3"
     order: 4
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A3
+    - "NISTB8-NIST-164.308-164308A3"
     title: 3. Establish Criteria and Procedures for Hiring and Assigning Tasks
     description: 'Ensure that staff members have the necessary knowledge, skills,
       and abilities to fulfill particular roles (e.g., positions involving access
@@ -517,13 +517,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node44
-    name: NISTB8-NIST-164.308-164308A3-node44
+    code: "4"
+    name: "NISTB8-NIST-164.308-164308A3-4"
     order: 5
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A3
+    - "NISTB8-NIST-164.308-164308A3"
     title: 4. Establish a Workforce Clearance Procedure
     description: 'Implement procedures to determine that the access of a workforce
       member to ePHI is appropriate.
@@ -540,14 +540,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node46
-    name: NISTB8-NIST-164.308-164308A3-node46
+    code: "CLEARANCE"
+    name: "NISTB8-NIST-164.308-164308A3-CLEARANCE"
     order: 6
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A3
-    title: Implementation Specification (Addressable)
+    - "NISTB8-NIST-164.308-164308A3"
+    title: "CLEARANCE — Implementation Specification (Addressable)"
     description: Implement procedures to determine that the access of a workforce
       member to ePHI is appropriate.
     level: 4
@@ -556,13 +556,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node48
-    name: NISTB8-NIST-164.308-164308A3-node48
+    code: "5"
+    name: "NISTB8-NIST-164.308-164308A3-5"
     order: 7
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A3
+    - "NISTB8-NIST-164.308-164308A3"
     title: 5. Establish Termination Procedures
     description: 'Implement procedures for terminating access to ePHI when the employment
       of or other arrangement with a workforce member ends or as required by determinations
@@ -582,14 +582,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node50
-    name: NISTB8-NIST-164.308-164308A3-node50
+    code: "TERMINATE"
+    name: "NISTB8-NIST-164.308-164308A3-TERMINATE"
     order: 8
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A3
-    title: Implementation Specification (Addressable)
+    - "NISTB8-NIST-164.308-164308A3"
+    title: "TERMINATE — Implementation Specification (Addressable)"
     description: Implement procedures for terminating access to ePHI when the employment
       of or other arrangement with a workforce member ends or as required by determinations
       made as specified in §164.308(a)(3)(ii)(B).
@@ -599,13 +599,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164308A4
-    name: NISTB8-NIST-164.308-164308A4
+    code: "164308A4"
+    name: "NISTB8-NIST-164.308-164308A4"
     order: 4
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308
+    - "NISTB8-NIST-164.308"
     title: 164.308(a)(4)
     description: 'Information Access Management:
 
@@ -618,13 +618,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node53
-    name: NISTB8-NIST-164.308-164308A4-node53
+    code: "1"
+    name: "NISTB8-NIST-164.308-164308A4-1"
     order: 1
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A4
+    - "NISTB8-NIST-164.308-164308A4"
     title: 1. Isolate Healthcare Clearinghouse Functions
     description: 'If a healthcare clearinghouse is part of a larger organization,
       the clearinghouse must implement policies and procedures that protect the ePHI
@@ -644,14 +644,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node55
-    name: NISTB8-NIST-164.308-164308A4-node55
+    code: "ISOLATE"
+    name: "NISTB8-NIST-164.308-164308A4-ISOLATE"
     order: 2
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A4
-    title: Implementation Specification (Required)
+    - "NISTB8-NIST-164.308-164308A4"
+    title: "ISOLATE — Implementation Specification (Required)"
     description: If a healthcare clearinghouse is part of a larger organization, the
       clearinghouse must implement policies and procedures that protect the ePHI of
       the clearinghouse from unauthorized access by the larger organization.
@@ -661,13 +661,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node57
-    name: NISTB8-NIST-164.308-164308A4-node57
+    code: "2"
+    name: "NISTB8-NIST-164.308-164308A4-2"
     order: 3
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A4
+    - "NISTB8-NIST-164.308-164308A4"
     title: 2. Implement Policies and Procedures for Authorizing Access
     description: 'Implement policies and procedures for granting access to ePHI, such
       as through access to a workstation, transaction, program, process, or other
@@ -709,14 +709,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node59
-    name: NISTB8-NIST-164.308-164308A4-node59
+    code: "ACCESS"
+    name: "NISTB8-NIST-164.308-164308A4-ACCESS"
     order: 4
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A4
-    title: Implementation Specification (Addressable)
+    - "NISTB8-NIST-164.308-164308A4"
+    title: "ACCESS — Implementation Specification (Addressable)"
     description: Implement policies and procedures for granting access to ePHI, such
       as through access to a workstation, transaction, program, process, or other
       mechanism.
@@ -726,13 +726,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node61
-    name: NISTB8-NIST-164.308-164308A4-node61
+    code: "3"
+    name: "NISTB8-NIST-164.308-164308A4-3"
     order: 5
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A4
+    - "NISTB8-NIST-164.308-164308A4"
     title: 3. Implement Policies and Procedures for Access Establishment and Modification
     description: 'Implement policies and procedures that – based on the covered entity
       or business associate’s access authorization policies – establish, document,
@@ -758,14 +758,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node63
-    name: NISTB8-NIST-164.308-164308A4-node63
+    code: "MODIFY"
+    name: "NISTB8-NIST-164.308-164308A4-MODIFY"
     order: 6
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A4
-    title: Implementation Specification (Addressable)
+    - "NISTB8-NIST-164.308-164308A4"
+    title: "MODIFY — Implementation Specification (Addressable)"
     description: Implement policies and procedures that – based on the covered entity
       or business associate’s access authorization policies – establish, document,
       review, and modify a user's right of access to a workstation, transaction, program,
@@ -776,13 +776,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node65
-    name: NISTB8-NIST-164.308-164308A4-node65
+    code: "4"
+    name: "NISTB8-NIST-164.308-164308A4-4"
     order: 7
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A4
+    - "NISTB8-NIST-164.308-164308A4"
     title: 4. Evaluate Existing Security Measures Related to Access Controls
     description: 'Evaluate the security features of access controls that are already
       in place or those of any planned for implementation, as appropriate.
@@ -798,13 +798,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164308A5
-    name: NISTB8-NIST-164.308-164308A5
+    code: "164308A5"
+    name: "NISTB8-NIST-164.308-164308A5"
     order: 5
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308
+    - "NISTB8-NIST-164.308"
     title: 164.308(a)(5)
     description: 'Security Awareness and Training:
 
@@ -816,13 +816,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node68
-    name: NISTB8-NIST-164.308-164308A5-node68
+    code: "1"
+    name: "NISTB8-NIST-164.308-164308A5-1"
     order: 1
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A5
+    - "NISTB8-NIST-164.308-164308A5"
     title: 1. Conduct a Training Needs Assessment
     description: 'Determine the training needs of the organization.
 
@@ -841,13 +841,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node70
-    name: NISTB8-NIST-164.308-164308A5-node70
+    code: "2"
+    name: "NISTB8-NIST-164.308-164308A5-2"
     order: 2
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A5
+    - "NISTB8-NIST-164.308-164308A5"
     title: 2. Develop and Approve a Training Strategy and a Plan
     description: 'Address the specific HIPAA policies that require security awareness
       and training in the security awareness and training program.
@@ -865,13 +865,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node72
-    name: NISTB8-NIST-164.308-164308A5-node72
+    code: "3"
+    name: "NISTB8-NIST-164.308-164308A5-3"
     order: 3
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A5
+    - "NISTB8-NIST-164.308-164308A5"
     title: 3. Protection from Malicious Software, Login Monitoring, and Password Management
     description: 'As reasonable and appropriate, train workforce members regarding
       procedures for:
@@ -886,14 +886,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node74
-    name: NISTB8-NIST-164.308-164308A5-node74
+    code: "MALWARE"
+    name: "NISTB8-NIST-164.308-164308A5-MALWARE"
     order: 4
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A5
-    title: Implementation Specification (Protection from Malicious Software)
+    - "NISTB8-NIST-164.308-164308A5"
+    title: "MALWARE — Implementation Specification (Protection from Malicious Software)"
     description: 'As reasonable and appropriate, train workforce members regarding
       procedures for:'
     level: 4
@@ -902,14 +902,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node76
-    name: NISTB8-NIST-164.308-164308A5-node76
+    code: "LOGIN"
+    name: "NISTB8-NIST-164.308-164308A5-LOGIN"
     order: 5
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A5
-    title: Implementation Specification (Log-in Monitoring)
+    - "NISTB8-NIST-164.308-164308A5"
+    title: "LOGIN — Implementation Specification (Log-in Monitoring)"
     description: 'As reasonable and appropriate, train workforce members regarding
       procedures for:'
     level: 4
@@ -918,14 +918,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node78
-    name: NISTB8-NIST-164.308-164308A5-node78
+    code: "PASSWORD"
+    name: "NISTB8-NIST-164.308-164308A5-PASSWORD"
     order: 6
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A5
-    title: Implementation Specification (Password Management)
+    - "NISTB8-NIST-164.308-164308A5"
+    title: "PASSWORD — Implementation Specification (Password Management)"
     description: 'As reasonable and appropriate, train workforce members regarding
       procedures for:'
     level: 4
@@ -934,13 +934,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node80
-    name: NISTB8-NIST-164.308-164308A5-node80
+    code: "4"
+    name: "NISTB8-NIST-164.308-164308A5-4"
     order: 7
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A5
+    - "NISTB8-NIST-164.308-164308A5"
     title: 4. Develop Appropriate Awareness and Training Content, Materials, and Methods
     description: 'Select topics to be included in the training materials, and consider
       current and relevant topics (e.g., phishing, email security) for the protection
@@ -964,13 +964,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node82
-    name: NISTB8-NIST-164.308-164308A5-node82
+    code: "5"
+    name: "NISTB8-NIST-164.308-164308A5-5"
     order: 8
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A5
+    - "NISTB8-NIST-164.308-164308A5"
     title: 5. Implement the Training
     description: 'Schedule and conduct the training outlined in the strategy and plan.
 
@@ -984,13 +984,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node84
-    name: NISTB8-NIST-164.308-164308A5-node84
+    code: "6"
+    name: "NISTB8-NIST-164.308-164308A5-6"
     order: 9
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A5
+    - "NISTB8-NIST-164.308-164308A5"
     title: 6. Implement Security Reminders
     description: 'Implement periodic security updates.
 
@@ -1006,14 +1006,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node86
-    name: NISTB8-NIST-164.308-164308A5-node86
+    code: "REMINDERS"
+    name: "NISTB8-NIST-164.308-164308A5-REMINDERS"
     order: 10
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A5
-    title: Implementation Specification (Addressable)
+    - "NISTB8-NIST-164.308-164308A5"
+    title: "REMINDERS — Implementation Specification (Addressable)"
     description: Implement periodic security updates.
     level: 4
     lft: 91
@@ -1021,13 +1021,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node88
-    name: NISTB8-NIST-164.308-164308A5-node88
+    code: "7"
+    name: "NISTB8-NIST-164.308-164308A5-7"
     order: 11
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A5
+    - "NISTB8-NIST-164.308-164308A5"
     title: 7. Monitor and Evaluate the Training Plan
     description: 'Keep the security awareness and training program current.
 
@@ -1050,13 +1050,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164308A6
-    name: NISTB8-NIST-164.308-164308A6
+    code: "164308A6"
+    name: "NISTB8-NIST-164.308-164308A6"
     order: 6
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308
+    - "NISTB8-NIST-164.308"
     title: 164.308(a)(6)
     description: 'Security Incident Procedures:
 
@@ -1067,13 +1067,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node91
-    name: NISTB8-NIST-164.308-164308A6-node91
+    code: "1"
+    name: "NISTB8-NIST-164.308-164308A6-1"
     order: 1
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A6
+    - "NISTB8-NIST-164.308-164308A6"
     title: 1. Determine the Goals of Incident Response
     description: 'Gain an understanding as to what constitutes a true security incident.
       Under the HIPAA Security Rule, a security incident is the attempted or successful
@@ -1101,13 +1101,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node93
-    name: NISTB8-NIST-164.308-164308A6-node93
+    code: "2"
+    name: "NISTB8-NIST-164.308-164308A6-2"
     order: 2
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A6
+    - "NISTB8-NIST-164.308-164308A6"
     title: 2. Develop and Deploy an Incident Response Team or Other Reasonable and
       Appropriate Response Mechanism
     description: 'Determine whether the size, scope, mission, and other aspects of
@@ -1128,13 +1128,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node95
-    name: NISTB8-NIST-164.308-164308A6-node95
+    code: "3"
+    name: "NISTB8-NIST-164.308-164308A6-3"
     order: 3
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A6
+    - "NISTB8-NIST-164.308-164308A6"
     title: 3. Develop and Implement Policy and Procedures to Respond to and Report
       Security Incidents
     description: 'Identify and respond to suspected or known security incidents; mitigate,
@@ -1167,14 +1167,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node97
-    name: NISTB8-NIST-164.308-164308A6-node97
+    code: "INCIDENT"
+    name: "NISTB8-NIST-164.308-164308A6-INCIDENT"
     order: 4
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A6
-    title: Implementation Specification (Required)
+    - "NISTB8-NIST-164.308-164308A6"
+    title: "INCIDENT — Implementation Specification (Required)"
     description: Identify and respond to suspected or known security incidents; mitigate,
       to the extent practicable, harmful effects of security incidents that are known
       to the covered entity or business associate; and document security incidents
@@ -1185,13 +1185,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node99
-    name: NISTB8-NIST-164.308-164308A6-node99
+    code: "4"
+    name: "NISTB8-NIST-164.308-164308A6-4"
     order: 5
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A6
+    - "NISTB8-NIST-164.308-164308A6"
     title: 4. Incorporate Post-Incident Analysis into Updates and Revisions
     description: 'Measure effectiveness and update security incident response procedures
       to reflect lessons learned, and identify actions to take that will improve security
@@ -1210,13 +1210,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164308A7
-    name: NISTB8-NIST-164.308-164308A7
+    code: "164308A7"
+    name: "NISTB8-NIST-164.308-164308A7"
     order: 7
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308
+    - "NISTB8-NIST-164.308"
     title: 164.308(a)(7)
     description: 'Contingency Plan:
 
@@ -1230,13 +1230,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node102
-    name: NISTB8-NIST-164.308-164308A7-node102
+    code: "1"
+    name: "NISTB8-NIST-164.308-164308A7-1"
     order: 1
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A7
+    - "NISTB8-NIST-164.308-164308A7"
     title: 1. Develop a Contingency Planning Policy
     description: 'Define the organization’s overall contingency objectives.
 
@@ -1253,13 +1253,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node104
-    name: NISTB8-NIST-164.308-164308A7-node104
+    code: "2"
+    name: "NISTB8-NIST-164.308-164308A7-2"
     order: 2
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A7
+    - "NISTB8-NIST-164.308-164308A7"
     title: 2. Conduct an Applications and Data Criticality Analysis
     description: 'Assess the relative criticality of specific applications and data
       in support of other Contingency Plan components.
@@ -1294,14 +1294,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node106
-    name: NISTB8-NIST-164.308-164308A7-node106
+    code: "CRITICAL"
+    name: "NISTB8-NIST-164.308-164308A7-CRITICAL"
     order: 3
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A7
-    title: Implementation Specification (Addressable)
+    - "NISTB8-NIST-164.308-164308A7"
+    title: "CRITICAL — Implementation Specification (Addressable)"
     description: Assess the relative criticality of specific applications and data
       in support of other Contingency Plan components.
     level: 4
@@ -1310,13 +1310,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node108
-    name: NISTB8-NIST-164.308-164308A7-node108
+    code: "3"
+    name: "NISTB8-NIST-164.308-164308A7-3"
     order: 4
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A7
+    - "NISTB8-NIST-164.308-164308A7"
     title: 3. Identify Preventive Measures
     description: 'Identify preventive measures for each defined scenario that could
       result in the loss of a critical service operation involving the use of ePHI.
@@ -1330,13 +1330,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node110
-    name: NISTB8-NIST-164.308-164308A7-node110
+    code: "4"
+    name: "NISTB8-NIST-164.308-164308A7-4"
     order: 5
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A7
+    - "NISTB8-NIST-164.308-164308A7"
     title: 4. Develop Recovery Strategy
     description: 'Finalize the set of contingency procedures that should be invoked
       for all identified impacts, including emergency mode operation. The strategy
@@ -1352,13 +1352,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node112
-    name: NISTB8-NIST-164.308-164308A7-node112
+    code: "5"
+    name: "NISTB8-NIST-164.308-164308A7-5"
     order: 6
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A7
+    - "NISTB8-NIST-164.308-164308A7"
     title: 5. Data Backup Plan and Disaster Recovery Plan
     description: 'Establish and implement procedures to create and maintain retrievable
       exact copies of ePHI.
@@ -1371,14 +1371,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node114
-    name: NISTB8-NIST-164.308-164308A7-node114
+    code: "BACKUP"
+    name: "NISTB8-NIST-164.308-164308A7-BACKUP"
     order: 7
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A7
-    title: Implementation Specification (Required)
+    - "NISTB8-NIST-164.308-164308A7"
+    title: "BACKUP — Implementation Specification (Required)"
     description: Establish and implement procedures to create and maintain retrievable
       exact copies of ePHI.
     level: 4
@@ -1387,14 +1387,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node116
-    name: NISTB8-NIST-164.308-164308A7-node116
+    code: "RECOVERY"
+    name: "NISTB8-NIST-164.308-164308A7-RECOVERY"
     order: 8
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A7
-    title: Implementation Specification (Required)
+    - "NISTB8-NIST-164.308-164308A7"
+    title: "RECOVERY — Implementation Specification (Required)"
     description: Establish (and implement as needed) procedures to restore any loss
       of data.
     level: 4
@@ -1403,13 +1403,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node118
-    name: NISTB8-NIST-164.308-164308A7-node118
+    code: "6"
+    name: "NISTB8-NIST-164.308-164308A7-6"
     order: 9
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A7
+    - "NISTB8-NIST-164.308-164308A7"
     title: 6. Develop and Implement an Emergency Mode Operation Plan
     description: 'Establish (and implement as needed) procedures to enable the continuation
       of critical business processes to protect the security of ePHI while operating
@@ -1425,14 +1425,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node120
-    name: NISTB8-NIST-164.308-164308A7-node120
+    code: "EMERGENCY"
+    name: "NISTB8-NIST-164.308-164308A7-EMERGENCY"
     order: 10
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A7
-    title: Implementation Specification (Required)
+    - "NISTB8-NIST-164.308-164308A7"
+    title: "EMERGENCY — Implementation Specification (Required)"
     description: Establish (and implement as needed) procedures to enable the continuation
       of critical business processes to protect the security of ePHI while operating
       in emergency mode.
@@ -1442,13 +1442,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node122
-    name: NISTB8-NIST-164.308-164308A7-node122
+    code: "7"
+    name: "NISTB8-NIST-164.308-164308A7-7"
     order: 11
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A7
+    - "NISTB8-NIST-164.308-164308A7"
     title: 7. Testing and Revision Procedure
     description: 'Implement procedures for the periodic testing and revision of contingency
       plans.
@@ -1477,14 +1477,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node124
-    name: NISTB8-NIST-164.308-164308A7-node124
+    code: "TEST"
+    name: "NISTB8-NIST-164.308-164308A7-TEST"
     order: 12
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A7
-    title: Implementation Specification (Addressable)
+    - "NISTB8-NIST-164.308-164308A7"
+    title: "TEST — Implementation Specification (Addressable)"
     description: Implement procedures for the periodic testing and revision of contingency
       plans.
     level: 4
@@ -1493,13 +1493,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164308A8
-    name: NISTB8-NIST-164.308-164308A8
+    code: "164308A8"
+    name: "NISTB8-NIST-164.308-164308A8"
     order: 8
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308
+    - "NISTB8-NIST-164.308"
     title: 164.308(a)(8)
     description: 'Evaluation:
 
@@ -1515,13 +1515,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node127
-    name: NISTB8-NIST-164.308-164308A8-node127
+    code: "1"
+    name: "NISTB8-NIST-164.308-164308A8-1"
     order: 1
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A8
+    - "NISTB8-NIST-164.308-164308A8"
     title: 1. Determine Whether Internal or External Evaluation is Most Appropriate
     description: 'Decide whether the evaluation will be conducted with internal staff
       resources or external consultants.
@@ -1540,13 +1540,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node129
-    name: NISTB8-NIST-164.308-164308A8-node129
+    code: "2"
+    name: "NISTB8-NIST-164.308-164308A8-2"
     order: 2
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A8
+    - "NISTB8-NIST-164.308-164308A8"
     title: 2. Develop Standards and Measurements for Reviewing All Standards and Implementation
       Specifications of the Security Rule
     description: 'Develop and document organizational policies and procedures for
@@ -1584,13 +1584,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node131
-    name: NISTB8-NIST-164.308-164308A8-node131
+    code: "3"
+    name: "NISTB8-NIST-164.308-164308A8-3"
     order: 3
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A8
+    - "NISTB8-NIST-164.308-164308A8"
     title: 3. Conduct Evaluation
     description: 'Determine in advance what departments and/or staff will participate
       in the evaluation.
@@ -1627,13 +1627,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node133
-    name: NISTB8-NIST-164.308-164308A8-node133
+    code: "4"
+    name: "NISTB8-NIST-164.308-164308A8-4"
     order: 4
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A8
+    - "NISTB8-NIST-164.308-164308A8"
     title: 4. Document Results
     description: 'Document each evaluation finding, as well as remediation options,
       recommendations, and decisions.
@@ -1658,13 +1658,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node135
-    name: NISTB8-NIST-164.308-164308A8-node135
+    code: "5"
+    name: "NISTB8-NIST-164.308-164308A8-5"
     order: 5
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308A8
+    - "NISTB8-NIST-164.308-164308A8"
     title: 5. Repeat Evaluations Periodically
     description: 'Establish the frequency of evaluations, and consider the sensitivity
       of the ePHI controlled by the organization as well as the organization''s size,
@@ -1682,13 +1682,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164308B1
-    name: NISTB8-NIST-164.308-164308B1
+    code: "164308B1"
+    name: "NISTB8-NIST-164.308-164308B1"
     order: 9
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308
+    - "NISTB8-NIST-164.308"
     title: 164.308(b)(1)
     description: 'Business Associate Contracts and Other Arrangements:
 
@@ -1704,13 +1704,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node138
-    name: NISTB8-NIST-164.308-164308B1-node138
+    code: "1"
+    name: "NISTB8-NIST-164.308-164308B1-1"
     order: 1
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308B1
+    - "NISTB8-NIST-164.308-164308B1"
     title: 1. Identify Entities that are Business Associates Under the HIPAA Security
       Rule
     description: 'Identify the individual or department who will be responsible for
@@ -1733,13 +1733,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node140
-    name: NISTB8-NIST-164.308-164308B1-node140
+    code: "2"
+    name: "NISTB8-NIST-164.308-164308B1-2"
     order: 2
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308B1
+    - "NISTB8-NIST-164.308-164308B1"
     title: 2. Establish a Process for Measuring Contract Performance and Terminating
       the Contract if Security Requirements Are Not Being Met
     description: 'Maintain clear lines of communication between covered entities and
@@ -1753,13 +1753,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node142
-    name: NISTB8-NIST-164.308-164308B1-node142
+    code: "3"
+    name: "NISTB8-NIST-164.308-164308B1-3"
     order: 3
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308B1
+    - "NISTB8-NIST-164.308-164308B1"
     title: 3. Written Contract or Other Arrangement
     description: 'Document the satisfactory assurances required by this standard through
       a written contract or other arrangement with the business associate that meets
@@ -1786,14 +1786,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node144
-    name: NISTB8-NIST-164.308-164308B1-node144
+    code: "CONTRACT"
+    name: "NISTB8-NIST-164.308-164308B1-CONTRACT"
     order: 4
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.308-164308B1
-    title: Implementation Specification (Required)
+    - "NISTB8-NIST-164.308-164308B1"
+    title: "CONTRACT — Implementation Specification (Required)"
     description: Document the satisfactory assurances required by this standard through
       a written contract or other arrangement with the business associate that meets
       the applicable requirements of §164.314(a). Readers may find useful resources
@@ -1805,13 +1805,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '164.310'
-    name: NISTB8-NIST-164.310
+    code: "164.310"
+    name: "NISTB8-NIST-164.310"
     order: 2
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST
+    - "NISTB8-NIST"
     title: '164.310'
     description: 'Physical Safeguards:
 
@@ -1824,13 +1824,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164.310(a)
-    name: NISTB8-NIST-164.310-164.310(a)
+    code: "164.310(a)"
+    name: "NISTB8-NIST-164.310-164.310(a)"
     order: 1
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.310
+    - "NISTB8-NIST-164.310"
     title: 164.310(a)
     description: 'Facility Access Controls:
 
@@ -1843,13 +1843,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node148
-    name: NISTB8-NIST-164.310-164.310(a)-node148
+    code: "1"
+    name: "NISTB8-NIST-164.310-164.310(a)-1"
     order: 1
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.310-164.310(a)
+    - "NISTB8-NIST-164.310-164.310(a)"
     title: 1. Conduct an Analysis of Existing Physical Security Vulnerabilities
     description: 'Inventory facilities and identify shortfalls and/or vulnerabilities
       in current physical security capabilities.
@@ -1867,13 +1867,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node150
-    name: NISTB8-NIST-164.310-164.310(a)-node150
+    code: "2"
+    name: "NISTB8-NIST-164.310-164.310(a)-2"
     order: 2
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.310-164.310(a)
+    - "NISTB8-NIST-164.310-164.310(a)"
     title: 2. Identify Corrective Measures
     description: 'Identify and assign responsibility for the measures and activities
       necessary to correct deficiencies, and ensure that proper physical access is
@@ -1889,13 +1889,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node152
-    name: NISTB8-NIST-164.310-164.310(a)-node152
+    code: "3"
+    name: "NISTB8-NIST-164.310-164.310(a)-3"
     order: 3
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.310-164.310(a)
+    - "NISTB8-NIST-164.310-164.310(a)"
     title: 3. Develop a Facility Security Plan
     description: 'Implement policies and procedures to safeguard the facility and
       the equipment therein from unauthorized physical access, tampering, and theft.
@@ -1916,14 +1916,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node154
-    name: NISTB8-NIST-164.310-164.310(a)-node154
+    code: "FACILITY"
+    name: "NISTB8-NIST-164.310-164.310(a)-FACILITY"
     order: 4
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.310-164.310(a)
-    title: Implementation Specification (Addressable)
+    - "NISTB8-NIST-164.310-164.310(a)"
+    title: "FACILITY — Implementation Specification (Addressable)"
     description: Implement policies and procedures to safeguard the facility and the
       equipment therein from unauthorized physical access, tampering, and theft.
     level: 4
@@ -1932,13 +1932,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node156
-    name: NISTB8-NIST-164.310-164.310(a)-node156
+    code: "4"
+    name: "NISTB8-NIST-164.310-164.310(a)-4"
     order: 5
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.310-164.310(a)
+    - "NISTB8-NIST-164.310-164.310(a)"
     title: 4. Develop Access Control and Validation Procedures
     description: 'Implement procedures to control and validate a person''s access
       to facilities based on their role or function, including visitor control and
@@ -1953,14 +1953,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node158
-    name: NISTB8-NIST-164.310-164.310(a)-node158
+    code: "VALIDATE"
+    name: "NISTB8-NIST-164.310-164.310(a)-VALIDATE"
     order: 6
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.310-164.310(a)
-    title: Implementation Specification (Addressable)
+    - "NISTB8-NIST-164.310-164.310(a)"
+    title: "VALIDATE — Implementation Specification (Addressable)"
     description: Implement procedures to control and validate a person's access to
       facilities based on their role or function, including visitor control and control
       of access to software programs for testing and revision.
@@ -1970,13 +1970,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node160
-    name: NISTB8-NIST-164.310-164.310(a)-node160
+    code: "5"
+    name: "NISTB8-NIST-164.310-164.310(a)-5"
     order: 7
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.310-164.310(a)
+    - "NISTB8-NIST-164.310-164.310(a)"
     title: 5. Establish Contingency Operations Procedures
     description: Establish (and implement as needed) procedures that allow facility
       access in support of the restoration of lost data under the Disaster Recovery
@@ -1987,14 +1987,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node162
-    name: NISTB8-NIST-164.310-164.310(a)-node162
+    code: "CONTING"
+    name: "NISTB8-NIST-164.310-164.310(a)-CONTING"
     order: 8
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.310-164.310(a)
-    title: Implementation Specification (Addressable)
+    - "NISTB8-NIST-164.310-164.310(a)"
+    title: "CONTING — Implementation Specification (Addressable)"
     description: Establish (and implement as needed) procedures that allow facility
       access in support of the restoration of lost data under the Disaster Recovery
       Plan and Emergency Mode Operations Plan in the event of an emergency.
@@ -2004,13 +2004,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node164
-    name: NISTB8-NIST-164.310-164.310(a)-node164
+    code: "6"
+    name: "NISTB8-NIST-164.310-164.310(a)-6"
     order: 9
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.310-164.310(a)
+    - "NISTB8-NIST-164.310-164.310(a)"
     title: 6. Maintain Maintenance Records
     description: Implement policies and procedures to document repairs and modifications
       to the physical components of a facility that are related to security (e.g.,
@@ -2021,14 +2021,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node166
-    name: NISTB8-NIST-164.310-164.310(a)-node166
+    code: "RECORDS"
+    name: "NISTB8-NIST-164.310-164.310(a)-RECORDS"
     order: 10
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.310-164.310(a)
-    title: Implementation Specification (Addressable)
+    - "NISTB8-NIST-164.310-164.310(a)"
+    title: "RECORDS — Implementation Specification (Addressable)"
     description: Implement policies and procedures to document repairs and modifications
       to the physical components of a facility that are related to security (e.g.,
       hardware, walls, doors, and locks).
@@ -2038,13 +2038,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164.310(b)
-    name: NISTB8-NIST-164.310-164.310(b)
+    code: "164.310(b)"
+    name: "NISTB8-NIST-164.310-164.310(b)"
     order: 2
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.310
+    - "NISTB8-NIST-164.310"
     title: 164.310(b)
     description: 'Workstation Use:
 
@@ -2058,13 +2058,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node169
-    name: NISTB8-NIST-164.310-164.310(b)-node169
+    code: "1"
+    name: "NISTB8-NIST-164.310-164.310(b)-1"
     order: 1
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.310-164.310(b)
+    - "NISTB8-NIST-164.310-164.310(b)"
     title: 1. Identify Workstation and Device Types and Functions or Uses
     description: 'Inventory workstations and devices that create, store, process or
       transmit ePHI. Be sure to consider the multitude of computing devices (e.g.,
@@ -2089,13 +2089,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node171
-    name: NISTB8-NIST-164.310-164.310(b)-node171
+    code: "2"
+    name: "NISTB8-NIST-164.310-164.310(b)-2"
     order: 2
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.310-164.310(b)
+    - "NISTB8-NIST-164.310-164.310(b)"
     title: 2. Identify the Expected Performance of Each Type of Workstation and Device
     description: Develop and document policies and procedures related to the proper
       use and performance of devices that create, store, process, or transmit ePHI.
@@ -2105,13 +2105,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node173
-    name: NISTB8-NIST-164.310-164.310(b)-node173
+    code: "3"
+    name: "NISTB8-NIST-164.310-164.310(b)-3"
     order: 3
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.310-164.310(b)
+    - "NISTB8-NIST-164.310-164.310(b)"
     title: 3. Analyze Physical Surroundings for Physical Attributes
     description: 'Ensure that any risks associated with a device’s surroundings are
       known and analyzed for possible negative impacts.
@@ -2126,13 +2126,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164.310(c)
-    name: NISTB8-NIST-164.310-164.310(c)
+    code: "164.310(c)"
+    name: "NISTB8-NIST-164.310-164.310(c)"
     order: 3
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.310
+    - "NISTB8-NIST-164.310"
     title: 164.310(c)
     description: 'Workstation Security:
 
@@ -2144,13 +2144,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node176
-    name: NISTB8-NIST-164.310-164.310(c)-node176
+    code: "1"
+    name: "NISTB8-NIST-164.310-164.310(c)-1"
     order: 1
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.310-164.310(c)
+    - "NISTB8-NIST-164.310-164.310(c)"
     title: 1. Identify All Methods of Physical Access to Workstations and Devices
     description: 'Document the different ways that users access workstations and other
       devices that create, store, process, or transmit ePHI. Be sure to consider the
@@ -2166,13 +2166,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node178
-    name: NISTB8-NIST-164.310-164.310(c)-node178
+    code: "2"
+    name: "NISTB8-NIST-164.310-164.310(c)-2"
     order: 2
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.310-164.310(c)
+    - "NISTB8-NIST-164.310-164.310(c)"
     title: 2. Analyze the Risks Associated with Each Type of Access
     description: Determine which type of access identified in Key Activity 1 poses
       the greatest threat to the security of ePHI.
@@ -2182,13 +2182,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node180
-    name: NISTB8-NIST-164.310-164.310(c)-node180
+    code: "3"
+    name: "NISTB8-NIST-164.310-164.310(c)-3"
     order: 3
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.310-164.310(c)
+    - "NISTB8-NIST-164.310-164.310(c)"
     title: 3. Identify and Implement Physical Safeguards for Workstations and Devices
     description: 'Implement physical safeguards and other security measures to minimize
       the possibility of inappropriate access to ePHI through computing devices.
@@ -2203,13 +2203,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164.310(d)
-    name: NISTB8-NIST-164.310-164.310(d)
+    code: "164.310(d)"
+    name: "NISTB8-NIST-164.310-164.310(d)"
     order: 4
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.310
+    - "NISTB8-NIST-164.310"
     title: 164.310(d)
     description: 'Device and Media Controls:
 
@@ -2223,13 +2223,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node183
-    name: NISTB8-NIST-164.310-164.310(d)-node183
+    code: "1"
+    name: "NISTB8-NIST-164.310-164.310(d)-1"
     order: 1
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.310-164.310(d)
+    - "NISTB8-NIST-164.310-164.310(d)"
     title: 1. Implement Methods for the Final Disposal of ePHI
     description: 'Implement policies and procedures to address the final disposition
       of ePHI and/or the hardware or electronic media on which it is stored.
@@ -2246,14 +2246,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node185
-    name: NISTB8-NIST-164.310-164.310(d)-node185
+    code: "DISPOSAL"
+    name: "NISTB8-NIST-164.310-164.310(d)-DISPOSAL"
     order: 2
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.310-164.310(d)
-    title: Implementation Specification (Required)
+    - "NISTB8-NIST-164.310-164.310(d)"
+    title: "DISPOSAL — Implementation Specification (Required)"
     description: Implement policies and procedures to address the final disposition
       of ePHI and/or the hardware or electronic media on which it is stored.
     level: 4
@@ -2262,13 +2262,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node187
-    name: NISTB8-NIST-164.310-164.310(d)-node187
+    code: "2"
+    name: "NISTB8-NIST-164.310-164.310(d)-2"
     order: 3
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.310-164.310(d)
+    - "NISTB8-NIST-164.310-164.310(d)"
     title: 2. Develop and Implement Procedures for the Reuse of Electronic Media
     description: 'Implement procedures for the removal of ePHI from electronic media
       before the media become available for reuse.
@@ -2289,14 +2289,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node189
-    name: NISTB8-NIST-164.310-164.310(d)-node189
+    code: "REUSE"
+    name: "NISTB8-NIST-164.310-164.310(d)-REUSE"
     order: 4
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.310-164.310(d)
-    title: Implementation Specification (Required)
+    - "NISTB8-NIST-164.310-164.310(d)"
+    title: "REUSE — Implementation Specification (Required)"
     description: Implement procedures for the removal of ePHI from electronic media
       before the media become available for reuse.
     level: 4
@@ -2305,13 +2305,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node191
-    name: NISTB8-NIST-164.310-164.310(d)-node191
+    code: "3"
+    name: "NISTB8-NIST-164.310-164.310(d)-3"
     order: 5
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.310-164.310(d)
+    - "NISTB8-NIST-164.310-164.310(d)"
     title: 3. Maintain Accountability for Hardware and Electronic Media
     description: 'Maintain a record of the movements of hardware and electronic media
       and any person responsible for them.
@@ -2329,14 +2329,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node193
-    name: NISTB8-NIST-164.310-164.310(d)-node193
+    code: "TRACK"
+    name: "NISTB8-NIST-164.310-164.310(d)-TRACK"
     order: 6
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.310-164.310(d)
-    title: Implementation Specification (Addressable)
+    - "NISTB8-NIST-164.310-164.310(d)"
+    title: "TRACK — Implementation Specification (Addressable)"
     description: Maintain a record of the movements of hardware and electronic media
       and any person responsible for them.
     level: 4
@@ -2345,13 +2345,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node195
-    name: NISTB8-NIST-164.310-164.310(d)-node195
+    code: "4"
+    name: "NISTB8-NIST-164.310-164.310(d)-4"
     order: 7
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.310-164.310(d)
+    - "NISTB8-NIST-164.310-164.310(d)"
     title: 4. Develop Data Backup and Storage Procedures
     description: 'Create a retrievable exact copy of ePHI, when needed, before movement
       of equipment.
@@ -2365,14 +2365,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node197
-    name: NISTB8-NIST-164.310-164.310(d)-node197
+    code: "COPY"
+    name: "NISTB8-NIST-164.310-164.310(d)-COPY"
     order: 8
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.310-164.310(d)
-    title: Implementation Specification (Addressable)
+    - "NISTB8-NIST-164.310-164.310(d)"
+    title: "COPY — Implementation Specification (Addressable)"
     description: Create a retrievable exact copy of ePHI, when needed, before movement
       of equipment.
     level: 4
@@ -2381,13 +2381,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '164.312'
-    name: NISTB8-NIST-164.312
+    code: "164.312"
+    name: "NISTB8-NIST-164.312"
     order: 3
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST
+    - "NISTB8-NIST"
     title: '164.312'
     description: 'Technical Safeguards:
 
@@ -2399,13 +2399,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164.312(a)
-    name: NISTB8-NIST-164.312-164.312(a)
+    code: "164.312(a)"
+    name: "NISTB8-NIST-164.312-164.312(a)"
     order: 1
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312
+    - "NISTB8-NIST-164.312"
     title: 164.312(a)
     description: 'Access Control:
 
@@ -2419,13 +2419,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node201
-    name: NISTB8-NIST-164.312-164.312(a)-node201
+    code: "1"
+    name: "NISTB8-NIST-164.312-164.312(a)-1"
     order: 1
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312-164.312(a)
+    - "NISTB8-NIST-164.312-164.312(a)"
     title: 1. Analyze Workloads and Operations to Identify the Access Needs of All
       Users
     description: 'Identify an approach for access control.
@@ -2442,13 +2442,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node203
-    name: NISTB8-NIST-164.312-164.312(a)-node203
+    code: "2"
+    name: "NISTB8-NIST-164.312-164.312(a)-2"
     order: 2
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312-164.312(a)
+    - "NISTB8-NIST-164.312-164.312(a)"
     title: 2. Identify Technical Access Control Capabilities
     description: 'Determine the access control capabilities of all systems with ePHI.
 
@@ -2466,13 +2466,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node205
-    name: NISTB8-NIST-164.312-164.312(a)-node205
+    code: "3"
+    name: "NISTB8-NIST-164.312-164.312(a)-3"
     order: 3
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312-164.312(a)
+    - "NISTB8-NIST-164.312-164.312(a)"
     title: 3. Ensure that All System Users Have Been Assigned a Unique Identifier
     description: 'Assign a unique name and/or number for identifying and tracking
       user identity.
@@ -2489,14 +2489,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node207
-    name: NISTB8-NIST-164.312-164.312(a)-node207
+    code: "USERID"
+    name: "NISTB8-NIST-164.312-164.312(a)-USERID"
     order: 4
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312-164.312(a)
-    title: Implementation Specification (Required)
+    - "NISTB8-NIST-164.312-164.312(a)"
+    title: "USERID — Implementation Specification (Required)"
     description: Assign a unique name and/or number for identifying and tracking user
       identity.
     level: 4
@@ -2505,13 +2505,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node209
-    name: NISTB8-NIST-164.312-164.312(a)-node209
+    code: "4"
+    name: "NISTB8-NIST-164.312-164.312(a)-4"
     order: 5
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312-164.312(a)
+    - "NISTB8-NIST-164.312-164.312(a)"
     title: 4. Develop Access Control Policy  and Procedures
     description: 'Establish a formal policy for access control that will guide the
       development of procedures.
@@ -2524,13 +2524,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node211
-    name: NISTB8-NIST-164.312-164.312(a)-node211
+    code: "5"
+    name: "NISTB8-NIST-164.312-164.312(a)-5"
     order: 6
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312-164.312(a)
+    - "NISTB8-NIST-164.312-164.312(a)"
     title: 5. Implement Access Control Procedures Using Selected Hardware and Software
     description: Implement the policy and procedures using existing or additional
       hardware or software solutions.
@@ -2540,13 +2540,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node213
-    name: NISTB8-NIST-164.312-164.312(a)-node213
+    code: "6"
+    name: "NISTB8-NIST-164.312-164.312(a)-6"
     order: 7
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312-164.312(a)
+    - "NISTB8-NIST-164.312-164.312(a)"
     title: 6. Review and Update Access for Users and Processes
     description: 'Enforce the policy and procedures as a matter of ongoing operations.
 
@@ -2567,13 +2567,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node215
-    name: NISTB8-NIST-164.312-164.312(a)-node215
+    code: "7"
+    name: "NISTB8-NIST-164.312-164.312(a)-7"
     order: 8
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312-164.312(a)
+    - "NISTB8-NIST-164.312-164.312(a)"
     title: 7. Establish an Emergency Access Procedure
     description: 'Establish (and implement as needed) procedures for obtaining necessary
       electronic protected health information during an emergency.
@@ -2587,14 +2587,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node217
-    name: NISTB8-NIST-164.312-164.312(a)-node217
+    code: "EMERGENCY"
+    name: "NISTB8-NIST-164.312-164.312(a)-EMERGENCY"
     order: 9
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312-164.312(a)
-    title: Implementation Specification (Required)
+    - "NISTB8-NIST-164.312-164.312(a)"
+    title: "EMERGENCY — Implementation Specification (Required)"
     description: Establish (and implement as needed) procedures for obtaining necessary
       electronic protected health information during an emergency.
     level: 4
@@ -2603,13 +2603,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node219
-    name: NISTB8-NIST-164.312-164.312(a)-node219
+    code: "8"
+    name: "NISTB8-NIST-164.312-164.312(a)-8"
     order: 10
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312-164.312(a)
+    - "NISTB8-NIST-164.312-164.312(a)"
     title: 8. Automatic Logoff and Encryption and Decryption
     description: 'Consider whether the addressable implementation specifications of
       this standard are reasonable and appropriate:'
@@ -2619,14 +2619,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node221
-    name: NISTB8-NIST-164.312-164.312(a)-node221
+    code: "LOGOFF"
+    name: "NISTB8-NIST-164.312-164.312(a)-LOGOFF"
     order: 11
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312-164.312(a)
-    title: Implementation Specification (Automatic Logoff)
+    - "NISTB8-NIST-164.312-164.312(a)"
+    title: "LOGOFF — Implementation Specification (Automatic Logoff)"
     description: 'Consider whether the addressable implementation specifications of
       this standard are reasonable and appropriate:'
     level: 4
@@ -2635,14 +2635,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node223
-    name: NISTB8-NIST-164.312-164.312(a)-node223
+    code: "CRYPT"
+    name: "NISTB8-NIST-164.312-164.312(a)-CRYPT"
     order: 12
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312-164.312(a)
-    title: Implementation Specification (Encryption and Decryption)
+    - "NISTB8-NIST-164.312-164.312(a)"
+    title: "CRYPT — Implementation Specification (Encryption and Decryption)"
     description: 'Consider whether the addressable implementation specifications of
       this standard are reasonable and appropriate:'
     level: 4
@@ -2651,13 +2651,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node225
-    name: NISTB8-NIST-164.312-164.312(a)-node225
+    code: "9"
+    name: "NISTB8-NIST-164.312-164.312(a)-9"
     order: 13
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312-164.312(a)
+    - "NISTB8-NIST-164.312-164.312(a)"
     title: 9. Terminate Access if it is No Longer Required
     description: 'Ensure that access to ePHI is terminated if the access is no longer
       authorized.
@@ -2671,13 +2671,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164.312(b)
-    name: NISTB8-NIST-164.312-164.312(b)
+    code: "164.312(b)"
+    name: "NISTB8-NIST-164.312-164.312(b)"
     order: 2
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312
+    - "NISTB8-NIST-164.312"
     title: 164.312(b)
     description: 'Audit Controls:
 
@@ -2690,13 +2690,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node228
-    name: NISTB8-NIST-164.312-164.312(b)-node228
+    code: "1"
+    name: "NISTB8-NIST-164.312-164.312(b)-1"
     order: 1
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312-164.312(b)
+    - "NISTB8-NIST-164.312-164.312(b)"
     title: 1. Determine the Activities that Will Be Tracked or Audited
     description: 'Determine the appropriate scope of audit controls that will be necessary
       in information systems that contain or use ePHI based on the regulated entity’s
@@ -2711,13 +2711,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node230
-    name: NISTB8-NIST-164.312-164.312(b)-node230
+    code: "2"
+    name: "NISTB8-NIST-164.312-164.312(b)-2"
     order: 2
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312-164.312(b)
+    - "NISTB8-NIST-164.312-164.312(b)"
     title: 2. Select the Tools that Will Be Deployed for Auditing and System Activity
       Reviews
     description: Evaluate existing system capabilities and determine whether any changes
@@ -2728,13 +2728,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node232
-    name: NISTB8-NIST-164.312-164.312(b)-node232
+    code: "3"
+    name: "NISTB8-NIST-164.312-164.312(b)-3"
     order: 3
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312-164.312(b)
+    - "NISTB8-NIST-164.312-164.312(b)"
     title: 3. Develop and Deploy the Information System Activity Review/Audit Policy
     description: Document and communicate to the workforce the organization’s decisions
       on audits and reviews.
@@ -2744,13 +2744,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node234
-    name: NISTB8-NIST-164.312-164.312(b)-node234
+    code: "4"
+    name: "NISTB8-NIST-164.312-164.312(b)-4"
     order: 4
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312-164.312(b)
+    - "NISTB8-NIST-164.312-164.312(b)"
     title: 4. Develop Appropriate Standard Operating Procedures
     description: 'Determine the types of audit trail data and monitoring procedures
       that will be needed to derive exception reports.
@@ -2764,13 +2764,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node236
-    name: NISTB8-NIST-164.312-164.312(b)-node236
+    code: "5"
+    name: "NISTB8-NIST-164.312-164.312(b)-5"
     order: 5
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312-164.312(b)
+    - "NISTB8-NIST-164.312-164.312(b)"
     title: 5. Implement the Audit/System Activity Review Process
     description: 'Activate the necessary audit system.
 
@@ -2781,13 +2781,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164.312(c)
-    name: NISTB8-NIST-164.312-164.312(c)
+    code: "164.312(c)"
+    name: "NISTB8-NIST-164.312-164.312(c)"
     order: 3
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312
+    - "NISTB8-NIST-164.312"
     title: 164.312(c)
     description: 'Integrity:
 
@@ -2799,13 +2799,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node239
-    name: NISTB8-NIST-164.312-164.312(c)-node239
+    code: "1"
+    name: "NISTB8-NIST-164.312-164.312(c)-1"
     order: 1
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312-164.312(c)
+    - "NISTB8-NIST-164.312-164.312(c)"
     title: 1. Identify All Users Who Have Been Authorized to Access ePHI
     description: 'Identify all approved users with the ability to alter or destroy
       ePHI, if reasonable and appropriate.
@@ -2819,13 +2819,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node241
-    name: NISTB8-NIST-164.312-164.312(c)-node241
+    code: "2"
+    name: "NISTB8-NIST-164.312-164.312(c)-2"
     order: 2
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312-164.312(c)
+    - "NISTB8-NIST-164.312-164.312(c)"
     title: 2. Identify Any Possible Unauthorized Sources that May Be Able to Intercept
       the Information and Modify It
     description: 'Identify scenarios that may result in modification to the ePHI by
@@ -2843,13 +2843,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node243
-    name: NISTB8-NIST-164.312-164.312(c)-node243
+    code: "3"
+    name: "NISTB8-NIST-164.312-164.312(c)-3"
     order: 3
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312-164.312(c)
+    - "NISTB8-NIST-164.312-164.312(c)"
     title: 3. Develop the Integrity Policy and Requirements
     description: Establish a formal written set of integrity requirements based on
       the results of the analysis completed in Key Activities 1 and 2.
@@ -2859,13 +2859,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node245
-    name: NISTB8-NIST-164.312-164.312(c)-node245
+    code: "4"
+    name: "NISTB8-NIST-164.312-164.312(c)-4"
     order: 4
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312-164.312(c)
+    - "NISTB8-NIST-164.312-164.312(c)"
     title: 4. Implement Procedures to Address These Requirements
     description: 'Identify and implement methods that will be used to protect ePHI
       from unauthorized modification.
@@ -2879,13 +2879,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node247
-    name: NISTB8-NIST-164.312-164.312(c)-node247
+    code: "5"
+    name: "NISTB8-NIST-164.312-164.312(c)-5"
     order: 5
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312-164.312(c)
+    - "NISTB8-NIST-164.312-164.312(c)"
     title: 5. Implement a Mechanism to Authenticate ePHI
     description: 'Implement electronic mechanisms to corroborate that ePHI has not
       been altered or destroyed in an unauthorized manner.
@@ -2898,14 +2898,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node249
-    name: NISTB8-NIST-164.312-164.312(c)-node249
+    code: "AUTHENTIC"
+    name: "NISTB8-NIST-164.312-164.312(c)-AUTHENTIC"
     order: 6
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312-164.312(c)
-    title: Implementation Specification (Addressable)
+    - "NISTB8-NIST-164.312-164.312(c)"
+    title: "AUTHENTIC — Implementation Specification (Addressable)"
     description: Implement electronic mechanisms to corroborate that ePHI has not
       been altered or destroyed in an unauthorized manner.
     level: 4
@@ -2914,13 +2914,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node251
-    name: NISTB8-NIST-164.312-164.312(c)-node251
+    code: "6"
+    name: "NISTB8-NIST-164.312-164.312(c)-6"
     order: 7
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312-164.312(c)
+    - "NISTB8-NIST-164.312-164.312(c)"
     title: 6. Establish a Monitoring Process to Assess How the Implemented Process
       is Working
     description: 'Review existing processes to determine whether objectives are being
@@ -2935,13 +2935,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164.312(d)
-    name: NISTB8-NIST-164.312-164.312(d)
+    code: "164.312(d)"
+    name: "NISTB8-NIST-164.312-164.312(d)"
     order: 4
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312
+    - "NISTB8-NIST-164.312"
     title: 164.312(d)
     description: 'Person or Entity Authentication:
 
@@ -2953,13 +2953,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node254
-    name: NISTB8-NIST-164.312-164.312(d)-node254
+    code: "1"
+    name: "NISTB8-NIST-164.312-164.312(d)-1"
     order: 1
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312-164.312(d)
+    - "NISTB8-NIST-164.312-164.312(d)"
     title: 1. Determine Authentication Applicability to Current Systems/Applications
     description: 'Identify the methods available for authentication. Under the HIPAA
       Security Rule, authentication is the corroboration that a person is the one
@@ -2981,13 +2981,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node256
-    name: NISTB8-NIST-164.312-164.312(d)-node256
+    code: "2"
+    name: "NISTB8-NIST-164.312-164.312(d)-2"
     order: 2
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312-164.312(d)
+    - "NISTB8-NIST-164.312-164.312(d)"
     title: 2. Evaluate Available Authentication Options
     description: 'Weigh the relative advantages and disadvantages of commonly used
       authentication approaches.
@@ -3006,13 +3006,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node258
-    name: NISTB8-NIST-164.312-164.312(d)-node258
+    code: "3"
+    name: "NISTB8-NIST-164.312-164.312(d)-3"
     order: 3
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312-164.312(d)
+    - "NISTB8-NIST-164.312-164.312(d)"
     title: 3. Select and Implement   Authentication Options
     description: 'Consider the results of the analysis conducted under Key Activity
       2, and select appropriate authentication methods based on the results of the
@@ -3026,13 +3026,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164312E1
-    name: NISTB8-NIST-164.312-164312E1
+    code: "164312E1"
+    name: "NISTB8-NIST-164.312-164312E1"
     order: 5
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312
+    - "NISTB8-NIST-164.312"
     title: 164.312(e)(1)
     description: 'Transmission Security:
 
@@ -3045,13 +3045,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node261
-    name: NISTB8-NIST-164.312-164312E1-node261
+    code: "1"
+    name: "NISTB8-NIST-164.312-164312E1-1"
     order: 1
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312-164312E1
+    - "NISTB8-NIST-164.312-164312E1"
     title: 1. Identify Any Possible Unauthorized Sources that May Be Able to Intercept
       and/or Modify the Information
     description: 'Identify all pathways by which ePHI will be transmitted into, within,
@@ -3070,13 +3070,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node263
-    name: NISTB8-NIST-164.312-164312E1-node263
+    code: "2"
+    name: "NISTB8-NIST-164.312-164312E1-2"
     order: 2
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312-164312E1
+    - "NISTB8-NIST-164.312-164312E1"
     title: 2. Develop and Implement Transmission Security Policy and Procedures
     description: 'Establish a formal written set of requirements for transmitting
       ePHI.
@@ -3097,13 +3097,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node265
-    name: NISTB8-NIST-164.312-164312E1-node265
+    code: "3"
+    name: "NISTB8-NIST-164.312-164312E1-3"
     order: 3
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312-164312E1
+    - "NISTB8-NIST-164.312-164312E1"
     title: 3. Implement Integrity Controls
     description: Implement security measures to ensure that electronically transmitted
       ePHI is not improperly modified without detection until disposed of.
@@ -3113,14 +3113,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node267
-    name: NISTB8-NIST-164.312-164312E1-node267
+    code: "INTEGRITY"
+    name: "NISTB8-NIST-164.312-164312E1-INTEGRITY"
     order: 4
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312-164312E1
-    title: Implementation Specification (Addressable)
+    - "NISTB8-NIST-164.312-164312E1"
+    title: "INTEGRITY — Implementation Specification (Addressable)"
     description: Implement security measures to ensure that electronically transmitted
       ePHI is not improperly modified without detection until disposed of.
     level: 4
@@ -3129,13 +3129,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node269
-    name: NISTB8-NIST-164.312-164312E1-node269
+    code: "4"
+    name: "NISTB8-NIST-164.312-164312E1-4"
     order: 5
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312-164312E1
+    - "NISTB8-NIST-164.312-164312E1"
     title: 4. Implement Encryption
     description: Implement a mechanism to encrypt ePHI whenever appropriate.
     level: 4
@@ -3144,14 +3144,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node271
-    name: NISTB8-NIST-164.312-164312E1-node271
+    code: "CRYPT"
+    name: "NISTB8-NIST-164.312-164312E1-CRYPT"
     order: 6
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.312-164312E1
-    title: Implementation Specification (Addressable)
+    - "NISTB8-NIST-164.312-164312E1"
+    title: "CRYPT — Implementation Specification (Addressable)"
     description: Implement a mechanism to encrypt ePHI whenever appropriate.
     level: 4
     lft: 291
@@ -3159,13 +3159,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '164.314'
-    name: NISTB8-NIST-164.314
+    code: "164.314"
+    name: "NISTB8-NIST-164.314"
     order: 4
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST
+    - "NISTB8-NIST"
     title: '164.314'
     description: 'Organizational Requirements:
 
@@ -3178,13 +3178,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164.314(a)
-    name: NISTB8-NIST-164.314-164.314(a)
+    code: "164.314(a)"
+    name: "NISTB8-NIST-164.314-164.314(a)"
     order: 1
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.314
+    - "NISTB8-NIST-164.314"
     title: 164.314(a)
     description: 'Business Associate Contracts or Other Arrangements:
 
@@ -3204,13 +3204,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node275
-    name: NISTB8-NIST-164.314-164.314(a)-node275
+    code: "1"
+    name: "NISTB8-NIST-164.314-164.314(a)-1"
     order: 1
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.314-164.314(a)
+    - "NISTB8-NIST-164.314-164.314(a)"
     title: 1. Contract Must Provide that Business Associates Will Comply with the
       Applicable Requirements of the Security Rule
     description: 'Contracts between covered entities and business associates must
@@ -3228,14 +3228,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node277
-    name: NISTB8-NIST-164.314-164.314(a)-node277
+    code: "CONTRACT"
+    name: "NISTB8-NIST-164.314-164.314(a)-CONTRACT"
     order: 2
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.314-164.314(a)
-    title: Implementation Specification (Required)
+    - "NISTB8-NIST-164.314-164.314(a)"
+    title: "CONTRACT — Implementation Specification (Required)"
     description: Contracts between covered entities and business associates must provide
       that business associates will implement administrative, physical, and technical
       safeguards that reasonably and appropriately protect the confidentiality, integrity,
@@ -3247,13 +3247,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node279
-    name: NISTB8-NIST-164.314-164.314(a)-node279
+    code: "2"
+    name: "NISTB8-NIST-164.314-164.314(a)-2"
     order: 3
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.314-164.314(a)
+    - "NISTB8-NIST-164.314-164.314(a)"
     title: 2. Contract Must Provide that the Business Associates Enter into Contracts
       with Subcontractors to Ensure the Protection of ePHI
     description: In accordance with § 164.308(b)(2), ensure that any subcontractors
@@ -3266,14 +3266,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node281
-    name: NISTB8-NIST-164.314-164.314(a)-node281
+    code: "SUBCON"
+    name: "NISTB8-NIST-164.314-164.314(a)-SUBCON"
     order: 4
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.314-164.314(a)
-    title: Implementation Specification (Required)
+    - "NISTB8-NIST-164.314-164.314(a)"
+    title: "SUBCON — Implementation Specification (Required)"
     description: In accordance with § 164.308(b)(2), ensure that any subcontractors
       that create, receive, maintain, or transmit ePHI on behalf of the business associate
       agree to comply with the applicable requirements of this subpart by entering
@@ -3284,13 +3284,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node283
-    name: NISTB8-NIST-164.314-164.314(a)-node283
+    code: "3"
+    name: "NISTB8-NIST-164.314-164.314(a)-3"
     order: 5
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.314-164.314(a)
+    - "NISTB8-NIST-164.314-164.314(a)"
     title: 3. Contract Must Provide that Business Associates will Report Security
       Incidents
     description: 'Report to the covered entity any security incident of which it becomes
@@ -3309,14 +3309,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node285
-    name: NISTB8-NIST-164.314-164.314(a)-node285
+    code: "REPORT"
+    name: "NISTB8-NIST-164.314-164.314(a)-REPORT"
     order: 6
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.314-164.314(a)
-    title: Implementation Specification (Required)
+    - "NISTB8-NIST-164.314-164.314(a)"
+    title: "REPORT — Implementation Specification (Required)"
     description: Report to the covered entity any security incident of which it becomes
       aware, including breaches of unsecured PHI as required by § 164.410.
     level: 4
@@ -3325,13 +3325,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node287
-    name: NISTB8-NIST-164.314-164.314(a)-node287
+    code: "4"
+    name: "NISTB8-NIST-164.314-164.314(a)-4"
     order: 7
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.314-164.314(a)
+    - "NISTB8-NIST-164.314-164.314(a)"
     title: 4. Other Arrangements
     description: The covered entity complies with paragraph (a)(1) of this section
       if it has another arrangement in place that meets the requirements of § 164.504(e)(3).
@@ -3341,14 +3341,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node289
-    name: NISTB8-NIST-164.314-164.314(a)-node289
+    code: "ARRANGE"
+    name: "NISTB8-NIST-164.314-164.314(a)-ARRANGE"
     order: 8
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.314-164.314(a)
-    title: Implementation Specification (Required)
+    - "NISTB8-NIST-164.314-164.314(a)"
+    title: "ARRANGE — Implementation Specification (Required)"
     description: The covered entity complies with paragraph (a)(1) of this section
       if it has another arrangement in place that meets the requirements of § 164.504(e)(3).
     level: 4
@@ -3357,13 +3357,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node291
-    name: NISTB8-NIST-164.314-164.314(a)-node291
+    code: "5"
+    name: "NISTB8-NIST-164.314-164.314(a)-5"
     order: 9
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.314-164.314(a)
+    - "NISTB8-NIST-164.314-164.314(a)"
     title: 5. Business Associate Contracts with Subcontractors
     description: The requirements of paragraphs (a)(2)(i) and (a)(2)(ii) of this section
       apply to the contract or other arrangement between a business associate and
@@ -3375,14 +3375,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node293
-    name: NISTB8-NIST-164.314-164.314(a)-node293
+    code: "SUBCONREQ"
+    name: "NISTB8-NIST-164.314-164.314(a)-SUBCONREQ"
     order: 10
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.314-164.314(a)
-    title: Implementation Specification (Required)
+    - "NISTB8-NIST-164.314-164.314(a)"
+    title: "SUBCONREQ — Implementation Specification (Required)"
     description: The requirements of paragraphs (a)(2)(i) and (a)(2)(ii) of this section
       apply to the contract or other arrangement between a business associate and
       a subcontractor in the same manner as such requirements apply to contracts or
@@ -3393,13 +3393,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164.314(b)
-    name: NISTB8-NIST-164.314-164.314(b)
+    code: "164.314(b)"
+    name: "NISTB8-NIST-164.314-164.314(b)"
     order: 2
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.314
+    - "NISTB8-NIST-164.314"
     title: 164.314(b)
     description: 'Requirements for Group Health Plans:
 
@@ -3415,13 +3415,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node296
-    name: NISTB8-NIST-164.314-164.314(b)-node296
+    code: "1"
+    name: "NISTB8-NIST-164.314-164.314(b)-1"
     order: 1
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.314-164.314(b)
+    - "NISTB8-NIST-164.314-164.314(b)"
     title: 1. Amend Plan Documents of the Group Health Plan to Address the Plan Sponsor’s
       Security of ePHI
     description: Amend the plan documents to incorporate provisions to require the
@@ -3435,14 +3435,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node298
-    name: NISTB8-NIST-164.314-164.314(b)-node298
+    code: "SPONSOR"
+    name: "NISTB8-NIST-164.314-164.314(b)-SPONSOR"
     order: 2
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.314-164.314(b)
-    title: Implementation Specification (Required)
+    - "NISTB8-NIST-164.314-164.314(b)"
+    title: "SPONSOR — Implementation Specification (Required)"
     description: Amend the plan documents to incorporate provisions to require the
       plan sponsor to implement administrative, technical, and physical safeguards
       that will reasonably and appropriately protect the confidentiality, integrity,
@@ -3454,13 +3454,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node300
-    name: NISTB8-NIST-164.314-164.314(b)-node300
+    code: "2"
+    name: "NISTB8-NIST-164.314-164.314(b)-2"
     order: 3
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.314-164.314(b)
+    - "NISTB8-NIST-164.314-164.314(b)"
     title: 2. Amend Plan Documents of the Group Health Plan to Address Adequate Separation
     description: Amend the plan documents to incorporate provisions to require the
       plan sponsor to ensure that the adequate separation between the group health
@@ -3472,14 +3472,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node302
-    name: NISTB8-NIST-164.314-164.314(b)-node302
+    code: "SEPARATE"
+    name: "NISTB8-NIST-164.314-164.314(b)-SEPARATE"
     order: 4
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.314-164.314(b)
-    title: Implementation Specification (Required)
+    - "NISTB8-NIST-164.314-164.314(b)"
+    title: "SEPARATE — Implementation Specification (Required)"
     description: Amend the plan documents to incorporate provisions to require the
       plan sponsor to ensure that the adequate separation between the group health
       plan and plan sponsor required by §164.504(f)(2)(iii) is supported by reasonable
@@ -3490,13 +3490,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node304
-    name: NISTB8-NIST-164.314-164.314(b)-node304
+    code: "3"
+    name: "NISTB8-NIST-164.314-164.314(b)-3"
     order: 5
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.314-164.314(b)
+    - "NISTB8-NIST-164.314-164.314(b)"
     title: 3. Amend Plan Documents of the Group Health Plan to Address the Security
       of ePHI Supplied to the Plan Sponsors’ Agents and Subcontractors
     description: Amend plan documents to incorporate provisions to require the plan
@@ -3508,14 +3508,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node306
-    name: NISTB8-NIST-164.314-164.314(b)-node306
+    code: "SECURITY"
+    name: "NISTB8-NIST-164.314-164.314(b)-SECURITY"
     order: 6
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.314-164.314(b)
-    title: Implementation Specification (Required)
+    - "NISTB8-NIST-164.314-164.314(b)"
+    title: "SECURITY — Implementation Specification (Required)"
     description: Amend plan documents to incorporate provisions to require the plan
       sponsor to ensure that any agent to whom it provides ePHI agrees to implement
       reasonable and appropriate security measures to protect the ePHI.
@@ -3525,13 +3525,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node308
-    name: NISTB8-NIST-164.314-164.314(b)-node308
+    code: "4"
+    name: "NISTB8-NIST-164.314-164.314(b)-4"
     order: 7
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.314-164.314(b)
+    - "NISTB8-NIST-164.314-164.314(b)"
     title: 4. Amend Plan Documents of Group Health Plans to Address the Reporting
       of Security Incidents
     description: 'Amend plan documents to incorporate provisions to require the plan
@@ -3550,14 +3550,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node310
-    name: NISTB8-NIST-164.314-164.314(b)-node310
+    code: "REPORT"
+    name: "NISTB8-NIST-164.314-164.314(b)-REPORT"
     order: 8
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.314-164.314(b)
-    title: Implementation Specification (Required)
+    - "NISTB8-NIST-164.314-164.314(b)"
+    title: "REPORT — Implementation Specification (Required)"
     description: Amend plan documents to incorporate provisions to require the plan
       sponsor to report any security incident of which it becomes aware to the group
       health plan.
@@ -3567,13 +3567,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '164.316'
-    name: NISTB8-NIST-164.316
+    code: "164.316"
+    name: "NISTB8-NIST-164.316"
     order: 5
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST
+    - "NISTB8-NIST"
     title: '164.316'
     description: 'Policies and Procedures and Documentation Requirements:
 
@@ -3589,13 +3589,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164.316(a)
-    name: NISTB8-NIST-164.316-164.316(a)
+    code: "164.316(a)"
+    name: "NISTB8-NIST-164.316-164.316(a)"
     order: 1
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.316
+    - "NISTB8-NIST-164.316"
     title: 164.316(a)
     description: 'Policies and Procedures:
 
@@ -3613,13 +3613,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node314
-    name: NISTB8-NIST-164.316-164.316(a)-node314
+    code: "1"
+    name: "NISTB8-NIST-164.316-164.316(a)-1"
     order: 1
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.316-164.316(a)
+    - "NISTB8-NIST-164.316-164.316(a)"
     title: 1. Create and Deploy Policies and Procedures
     description: 'Implement reasonable and appropriate policies and procedures to
       comply with the standards, implementation specifications, and other requirements
@@ -3637,13 +3637,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node316
-    name: NISTB8-NIST-164.316-164.316(a)-node316
+    code: "2"
+    name: "NISTB8-NIST-164.316-164.316(a)-2"
     order: 2
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.316-164.316(a)
+    - "NISTB8-NIST-164.316-164.316(a)"
     title: 2. Update the Documentation of the Policy and Procedures
     description: Change policies and procedures as is reasonable and appropriate at
       any time, provided that the changes are documented and implemented in accordance
@@ -3654,13 +3654,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 164.316(b)
-    name: NISTB8-NIST-164.316-164.316(b)
+    code: "164.316(b)"
+    name: "NISTB8-NIST-164.316-164.316(b)"
     order: 2
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.316
+    - "NISTB8-NIST-164.316"
     title: 164.316(b)
     description: 'Documentation:
 
@@ -3675,13 +3675,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node319
-    name: NISTB8-NIST-164.316-164.316(b)-node319
+    code: "1"
+    name: "NISTB8-NIST-164.316-164.316(b)-1"
     order: 1
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.316-164.316(b)
+    - "NISTB8-NIST-164.316-164.316(b)"
     title: 1. Draft, Maintain, and Update Required Documentation
     description: 'Document decisions concerning the management, operational, and technical
       controls selected to mitigate identified risks.
@@ -3704,13 +3704,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node321
-    name: NISTB8-NIST-164.316-164.316(b)-node321
+    code: "2"
+    name: "NISTB8-NIST-164.316-164.316(b)-2"
     order: 2
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.316-164.316(b)
+    - "NISTB8-NIST-164.316-164.316(b)"
     title: 2. Retain Documentation for at Least Six Years
     description: Retain documentation required by paragraph (b)(1) of this section
       for six years from the date of its creation or the date when it last was in
@@ -3721,14 +3721,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node323
-    name: NISTB8-NIST-164.316-164.316(b)-node323
+    code: "RETAIN"
+    name: "NISTB8-NIST-164.316-164.316(b)-RETAIN"
     order: 3
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.316-164.316(b)
-    title: Implementation Specification (Required)
+    - "NISTB8-NIST-164.316-164.316(b)"
+    title: "RETAIN — Implementation Specification (Required)"
     description: Retain documentation required by paragraph (b)(1) of this section
       for six years from the date of its creation or the date when it last was in
       effect, whichever is later.
@@ -3738,13 +3738,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node325
-    name: NISTB8-NIST-164.316-164.316(b)-node325
+    code: "3"
+    name: "NISTB8-NIST-164.316-164.316(b)-3"
     order: 4
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.316-164.316(b)
+    - "NISTB8-NIST-164.316-164.316(b)"
     title: 3. Ensure that Documentation is Available to Those Responsible for Implementation
     description: Make documentation available to those persons responsible for implementing
       the procedures to which the documentation pertains.
@@ -3754,14 +3754,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node327
-    name: NISTB8-NIST-164.316-164.316(b)-node327
+    code: "AVAILABLE"
+    name: "NISTB8-NIST-164.316-164.316(b)-AVAILABLE"
     order: 5
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.316-164.316(b)
-    title: Implementation Specification (Required)
+    - "NISTB8-NIST-164.316-164.316(b)"
+    title: "AVAILABLE — Implementation Specification (Required)"
     description: Make documentation available to those persons responsible for implementing
       the procedures to which the documentation pertains.
     level: 4
@@ -3770,13 +3770,13 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node329
-    name: NISTB8-NIST-164.316-164.316(b)-node329
+    code: "4"
+    name: "NISTB8-NIST-164.316-164.316(b)-4"
     order: 6
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.316-164.316(b)
+    - "NISTB8-NIST-164.316-164.316(b)"
     title: 4. Update Documentation as Required
     description: Review documentation periodically and update as needed in response
       to environmental or operational changes that affect the security of the ePHI.
@@ -3786,14 +3786,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: node331
-    name: NISTB8-NIST-164.316-164.316(b)-node331
+    code: "UPDATE"
+    name: "NISTB8-NIST-164.316-164.316(b)-UPDATE"
     order: 7
     framework:
     - NIST SP-800-66 rev2 (HIPAA)
     parent:
-    - NISTB8-NIST-164.316-164.316(b)
-    title: Implementation Specification (Required)
+    - "NISTB8-NIST-164.316-164.316(b)"
+    title: "UPDATE — Implementation Specification (Required)"
     description: Review documentation periodically and update as needed in response
       to environmental or operational changes that affect the security of the ePHI.
     level: 4
