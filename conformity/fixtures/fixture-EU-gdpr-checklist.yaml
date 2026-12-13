@@ -40,6 +40,7 @@
     publish_by: "gdpr.eu"
     type: RECO
     language: en
+    source_url: "https://gdpr.eu/checklist/"
 - model: conformity.requirement
   fields:
     code: "GDPRCHK"
