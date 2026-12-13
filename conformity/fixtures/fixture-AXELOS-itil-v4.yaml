@@ -8,6 +8,7 @@
     publish_by: AXELOS Limited
     type: RECO
     language: fr
+    source_url: "https://www.peoplecert.org/news-and-announcements/2023/itil-4-management-practices-2023"
 - model: conformity.requirement
   fields:
     code: "ITIL4"
