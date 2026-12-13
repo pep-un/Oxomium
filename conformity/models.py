@@ -85,6 +85,26 @@ class Framework(models.Model):
     def type_label(self):
         return self.get_type_display()
 
+    @property
+    def card_color(self):
+        return {
+            self.Type.INTERNATIONAL: 'primary',
+            self.Type.LAW: 'warning',
+            self.Type.NATIONAL: 'info',
+            self.Type.TECHNICAL: 'success',
+            self.Type.RECOMMENDATION: 'success',
+            self.Type.POLICY: 'dark',
+        }.get(self.type, 'secondary')
+
+    @property
+    def card_identifier(self):
+        code = getattr(self, 'short_code', None)
+        if code == 'RRFR':
+            return 'ReCyF'
+        if code in ('ISO27001L', 'ISO27001O'):
+            return 'ISO27001'
+        return code or ''.join(word[0].upper() for word in self.name.split() if word)[:8] or 'FW'
+
     def get_requirements(self):
         """return all non-root requirements for this framework"""
         return (Requirement.objects
