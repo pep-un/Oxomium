@@ -10,7 +10,7 @@
     language: en
 - model: conformity.requirement
   fields:
-    code: ESME
+    code: "ENISACRA"
     name: ESME
     order: 1
     framework:
@@ -47,7 +47,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1.1'
+    code: "1"
     name: ESME-1-1.1
     order: 1
     framework:
@@ -62,7 +62,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1.2'
+    code: "2"
     name: ESME-1-1.2
     order: 2
     framework:
@@ -77,7 +77,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1.3'
+    code: "3"
     name: ESME-1-1.3
     order: 3
     framework:
@@ -92,7 +92,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1.4'
+    code: "4"
     name: ESME-1-1.4
     order: 4
     framework:
@@ -107,7 +107,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1.5'
+    code: "5"
     name: ESME-1-1.5
     order: 5
     framework:
@@ -137,7 +137,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2.1'
+    code: "1"
     name: ESME-2-2.1
     order: 1
     framework:
@@ -152,7 +152,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2.2'
+    code: "2"
     name: ESME-2-2.2
     order: 2
     framework:
@@ -167,7 +167,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2.3'
+    code: "3"
     name: ESME-2-2.3
     order: 3
     framework:
@@ -182,7 +182,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2.4'
+    code: "4"
     name: ESME-2-2.4
     order: 4
     framework:
@@ -197,7 +197,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2.5'
+    code: "5"
     name: ESME-2-2.5
     order: 5
     framework:
@@ -227,7 +227,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3.1'
+    code: "1"
     name: ESME-3-3.1
     order: 1
     framework:
@@ -242,7 +242,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3.2'
+    code: "2"
     name: ESME-3-3.2
     order: 2
     framework:
@@ -257,7 +257,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3.3'
+    code: "3"
     name: ESME-3-3.3
     order: 3
     framework:
@@ -272,7 +272,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3.4'
+    code: "4"
     name: ESME-3-3.4
     order: 4
     framework:
@@ -287,7 +287,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3.5'
+    code: "5"
     name: ESME-3-3.5
     order: 5
     framework:
@@ -317,7 +317,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4.1'
+    code: "1"
     name: ESME-4-4.1
     order: 1
     framework:
@@ -332,7 +332,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4.2'
+    code: "2"
     name: ESME-4-4.2
     order: 2
     framework:
@@ -347,7 +347,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4.3'
+    code: "3"
     name: ESME-4-4.3
     order: 3
     framework:
@@ -362,7 +362,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4.4'
+    code: "4"
     name: ESME-4-4.4
     order: 4
     framework:
@@ -377,7 +377,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4.5'
+    code: "5"
     name: ESME-4-4.5
     order: 5
     framework:
@@ -407,7 +407,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5.1'
+    code: "1"
     name: ESME-5-5.1
     order: 1
     framework:
@@ -422,7 +422,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5.2'
+    code: "2"
     name: ESME-5-5.2
     order: 2
     framework:
@@ -437,7 +437,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5.3'
+    code: "3"
     name: ESME-5-5.3
     order: 3
     framework:
@@ -452,7 +452,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5.4'
+    code: "4"
     name: ESME-5-5.4
     order: 4
     framework:
@@ -467,7 +467,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5.5'
+    code: "5"
     name: ESME-5-5.5
     order: 5
     framework:
