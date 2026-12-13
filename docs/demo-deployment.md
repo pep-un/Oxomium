@@ -96,7 +96,7 @@ Enable the deployment socket only when explicitly authorizing installation and r
 
 The socket admits a bounded number of concurrent connections; the rebuild lock serializes release, nightly and manual operations. A malformed request cannot choose the command, file paths or Docker context. A compromised deployment key can still cause repeated legitimate resets; revoke it promptly and monitor request rates.
 
-Create GitHub Environment demo and protect trusted release tags and approvals, especially for the initial deployment.
+Create GitHub Environment demo and protect the trusted main branch and approvals, especially for the initial deployment.
 
 | Name | Type | Meaning |
 | --- | --- | --- |
@@ -137,7 +137,7 @@ Nightly uses state/deployed-release. A failed destructive rebuild leaves state/r
 
 The ordinary PR pipeline separates Docker Lint (Hadolint and Compose validation), Docker Build (candidate image and Django system checks), and Demo Unit Tests (shell syntax, simulated failures, real Compose and foreign bind-consumer guard tests). Main CI keeps the existing Docker Validation check for image build, vulnerability scanning and application smoke testing, with separate lint and demo tests. Existing SonarCloud thresholds remain unchanged.
 
-The independent Demo Integration workflow is opt-in: run it manually once the workflow is on the default branch, or apply the `demo-integration` label to a pull request. Remove that label to stop automatically scheduling integration on subsequent commits. This workflow does not use deployment secrets or contact Dysprosium. It installs host-matched Docker CE 29.10.2 and Compose 5.8.1 on an ephemeral Ubuntu 24.04 runner and exercises the existing local registry, two daemon identities, SSH/systemd, bounded storage, HTTPS and initial/nightly/second-digest rebuild harness. An integration failure is not a lint failure. The harness is retained, and its result is not waived by a successful ordinary PR pipeline.
+Full demo deployment is verified on the real demo server after successful release publication. The deployment workflow checks HTTPS health and the expected image digest. The restricted SSH connectivity probe remains available manually. Pull requests do not contact the demo server. The former isolated full reconstruction harness is no longer run or maintained.
 
 Before authorizing the first public deployment, perform a controlled acceptance test on the prepared demo installation using an approved compatible image pinned by digest. Confirm the target and disposable-data scope, the SSH restriction, Nginx/TLS, initial reconstruction, effective resource limits and isolation, account/fixture readiness, a nightly reset and data/media/session removal, and the survival of unrelated containers. Keep the nightly timer disabled until a successful initial deployment is recorded. Do not mark the acceptance criteria complete solely because lint, build and unit tests pass.
 
