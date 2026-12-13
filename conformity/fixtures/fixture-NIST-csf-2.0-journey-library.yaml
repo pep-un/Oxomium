@@ -3,9 +3,9 @@
 # Source copyright: Threat scenarios and reference controls are original content informed by NIST SP 800-30 Rev.1, NIST CSF 2.0, and MITRE ATT&CK. NIST CSF 2.0 framework content is public domain per NIST policy. MITRE ATT&CK is used under CC BY 4.0. Packaged for use with the intuitem/CISO Assistant platform.
 - model: conformity.framework
   fields:
-    name: "NIST CSF 2.0 — Journey Threat and Control Library"
-    version: 2
-    publish_by: "CISO Assistant (community library)"
+    name: "CSF - Journey Threat and Control Library"
+    version: "2.0"
+    publish_by: "CISO Assistant"
     type: RECO
     language: en
 - model: conformity.requirement
@@ -14,7 +14,8 @@
     name: "CSFJOURNEY"
     order: 1
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent: null
     title: NIST CSF 2.0 — Journey Threat and Control Library
     description: Threat and reference control library supporting the NIST CSF 2.0
@@ -32,7 +33,8 @@
     name: "CSFJOURNEY-RC.GV-01"
     order: 1
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: Cybersecurity Governance Charter and Policy
@@ -50,7 +52,8 @@
     name: "CSFJOURNEY-RC.GV-02"
     order: 2
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: Risk Appetite and Risk Tolerance Statements
@@ -67,7 +70,8 @@
     name: "CSFJOURNEY-RC.GV-03"
     order: 3
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: Cybersecurity Roles, Responsibilities, and Authorities
@@ -85,7 +89,8 @@
     name: "CSFJOURNEY-RC.GV-04"
     order: 4
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: Cybersecurity Policy Lifecycle Management
@@ -103,7 +108,8 @@
     name: "CSFJOURNEY-RC.GV-05"
     order: 5
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: Supply Chain Risk Management Programme
@@ -122,7 +128,8 @@
     name: "CSFJOURNEY-RC.GV-06"
     order: 6
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: Cybersecurity Performance Measurement and Oversight
@@ -140,7 +147,8 @@
     name: "CSFJOURNEY-RC.ID-01"
     order: 7
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: Comprehensive Asset Inventory
@@ -158,7 +166,8 @@
     name: "CSFJOURNEY-RC.ID-02"
     order: 8
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: Network Topology and Data Flow Documentation
@@ -175,7 +184,8 @@
     name: "CSFJOURNEY-RC.ID-03"
     order: 9
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: Vulnerability Management Programme
@@ -193,7 +203,8 @@
     name: "CSFJOURNEY-RC.ID-04"
     order: 10
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: Cyber Threat Intelligence Integration
@@ -211,7 +222,8 @@
     name: "CSFJOURNEY-RC.ID-05"
     order: 11
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: Cybersecurity Improvement and Lessons Learned
@@ -229,7 +241,8 @@
     name: "CSFJOURNEY-RC.PR-01"
     order: 12
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: Multi-Factor Authentication Deployment
@@ -247,7 +260,8 @@
     name: "CSFJOURNEY-RC.PR-02"
     order: 13
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: Identity and Credential Lifecycle Management
@@ -265,7 +279,8 @@
     name: "CSFJOURNEY-RC.PR-03"
     order: 14
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: Least Privilege and Privileged Account Separation
@@ -283,7 +298,8 @@
     name: "CSFJOURNEY-RC.PR-04"
     order: 15
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: Security Awareness and Training Programme
@@ -302,7 +318,8 @@
     name: "CSFJOURNEY-RC.PR-05"
     order: 16
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: Data Protection and Encryption Controls
@@ -320,7 +337,8 @@
     name: "CSFJOURNEY-RC.PR-06"
     order: 17
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: Backup and Recovery Controls
@@ -338,7 +356,8 @@
     name: "CSFJOURNEY-RC.PR-07"
     order: 18
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: Vulnerability and Patch Management
@@ -357,7 +376,8 @@
     name: "CSFJOURNEY-RC.PR-08"
     order: 19
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: Security Log Collection and Management
@@ -375,7 +395,8 @@
     name: "CSFJOURNEY-RC.PR-09"
     order: 20
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: Network Segmentation and Access Controls
@@ -393,7 +414,8 @@
     name: "CSFJOURNEY-RC.DE-01"
     order: 21
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: Continuous Monitoring and Anomaly Detection
@@ -412,7 +434,8 @@
     name: "CSFJOURNEY-RC.DE-02"
     order: 22
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: Adverse Event Analysis and Incident Declaration
@@ -430,7 +453,8 @@
     name: "CSFJOURNEY-RC.DE-03"
     order: 23
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: Malicious Code Detection and Prevention
@@ -448,7 +472,8 @@
     name: "CSFJOURNEY-RC.RS-01"
     order: 24
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: Incident Response Plan
@@ -467,7 +492,8 @@
     name: "CSFJOURNEY-RC.RS-02"
     order: 25
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: Incident Analysis and Forensic Evidence Preservation
@@ -485,7 +511,8 @@
     name: "CSFJOURNEY-RC.RS-03"
     order: 26
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: Incident Communication and Notification Procedures
@@ -504,7 +531,8 @@
     name: "CSFJOURNEY-RC.RS-04"
     order: 27
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: Incident Containment and Eradication
@@ -522,7 +550,8 @@
     name: "CSFJOURNEY-RC.RC-01"
     order: 28
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: Incident Recovery Plan Execution
@@ -542,7 +571,8 @@
     name: "CSFJOURNEY-RC.RC-02"
     order: 29
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: Business Continuity and Disaster Recovery Plans
@@ -561,7 +591,8 @@
     name: "CSFJOURNEY-RC.RC-03"
     order: 30
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: Recovery Communication and Public Updates
@@ -579,7 +610,8 @@
     name: "CSFJOURNEY-T-GV-01"
     order: 31
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: Inadequate Cybersecurity Governance and Accountability
@@ -599,7 +631,8 @@
     name: "CSFJOURNEY-T-ID-01"
     order: 32
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: Unknown or Unmanaged Assets Exploited
@@ -619,7 +652,8 @@
     name: "CSFJOURNEY-T-PR-01"
     order: 33
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: Credential Theft via Phishing or Social Engineering
@@ -639,7 +673,8 @@
     name: "CSFJOURNEY-T-PR-02"
     order: 34
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: Exploitation of Unpatched Software or Systems
@@ -659,7 +694,8 @@
     name: "CSFJOURNEY-T-PR-03"
     order: 35
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: Supply Chain or Third-Party Compromise
@@ -679,7 +715,8 @@
     name: "CSFJOURNEY-T-DE-01"
     order: 36
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: Undetected Intrusion and Lateral Movement
@@ -700,7 +737,8 @@
     name: "CSFJOURNEY-T-RS-01"
     order: 37
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: Ransomware Deployment and Business Disruption
@@ -721,7 +759,8 @@
     name: "CSFJOURNEY-T-RC-01"
     order: 38
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: Failure to Recover from a Significant Cyber Incident
@@ -741,7 +780,8 @@
     name: "CSFJOURNEY-NIST"
     order: 39
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY"
     title: NIST CSF v2.0 — Journey
@@ -757,7 +797,8 @@
     name: "CSFJOURNEY-NIST-GV"
     order: 1
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST"
     title: GOVERN
@@ -773,7 +814,8 @@
     name: "CSFJOURNEY-NIST-GV-OC"
     order: 1
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-GV"
     title: Organizational Context
@@ -789,7 +831,8 @@
     name: "CSFJOURNEY-NIST-GV-OC-GV.OC-01"
     order: 1
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-GV-OC"
     title: GV.OC-01
@@ -805,7 +848,8 @@
     name: "CSFJOURNEY-NIST-GV-OC-GV.OC-02"
     order: 2
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-GV-OC"
     title: GV.OC-02
@@ -822,7 +866,8 @@
     name: "CSFJOURNEY-NIST-GV-OC-GV.OC-03"
     order: 3
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-GV-OC"
     title: GV.OC-03
@@ -838,7 +883,8 @@
     name: "CSFJOURNEY-NIST-GV-OC-GV.OC-04"
     order: 4
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-GV-OC"
     title: GV.OC-04
@@ -854,7 +900,8 @@
     name: "CSFJOURNEY-NIST-GV-OC-GV.OC-05"
     order: 5
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-GV-OC"
     title: GV.OC-05
@@ -870,7 +917,8 @@
     name: "CSFJOURNEY-NIST-GV-RM"
     order: 2
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-GV"
     title: Risk Management Strategy
@@ -887,7 +935,8 @@
     name: "CSFJOURNEY-NIST-GV-RM-GV.RM-01"
     order: 1
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-GV-RM"
     title: GV.RM-01
@@ -903,7 +952,8 @@
     name: "CSFJOURNEY-NIST-GV-RM-GV.RM-02"
     order: 2
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-GV-RM"
     title: GV.RM-02
@@ -919,7 +969,8 @@
     name: "CSFJOURNEY-NIST-GV-RM-GV.RM-03"
     order: 3
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-GV-RM"
     title: GV.RM-03
@@ -935,7 +986,8 @@
     name: "CSFJOURNEY-NIST-GV-RM-GV.RM-04"
     order: 4
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-GV-RM"
     title: GV.RM-04
@@ -951,7 +1003,8 @@
     name: "CSFJOURNEY-NIST-GV-RM-GV.RM-05"
     order: 5
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-GV-RM"
     title: GV.RM-05
@@ -967,7 +1020,8 @@
     name: "CSFJOURNEY-NIST-GV-RM-GV.RM-06"
     order: 6
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-GV-RM"
     title: GV.RM-06
@@ -983,7 +1037,8 @@
     name: "CSFJOURNEY-NIST-GV-RM-GV.RM-07"
     order: 7
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-GV-RM"
     title: GV.RM-07
@@ -999,7 +1054,8 @@
     name: "CSFJOURNEY-NIST-GV-RR"
     order: 3
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-GV"
     title: Roles, Responsibilities, and Authorities
@@ -1016,7 +1072,8 @@
     name: "CSFJOURNEY-NIST-GV-RR-GV.RR-01"
     order: 1
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-GV-RR"
     title: GV.RR-01
@@ -1032,7 +1089,8 @@
     name: "CSFJOURNEY-NIST-GV-RR-GV.RR-02"
     order: 2
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-GV-RR"
     title: GV.RR-02
@@ -1048,7 +1106,8 @@
     name: "CSFJOURNEY-NIST-GV-RR-GV.RR-03"
     order: 3
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-GV-RR"
     title: GV.RR-03
@@ -1064,7 +1123,8 @@
     name: "CSFJOURNEY-NIST-GV-RR-GV.RR-04"
     order: 4
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-GV-RR"
     title: GV.RR-04
@@ -1079,7 +1139,8 @@
     name: "CSFJOURNEY-NIST-GV-PO"
     order: 4
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-GV"
     title: Policy
@@ -1095,7 +1156,8 @@
     name: "CSFJOURNEY-NIST-GV-PO-GV.PO-01"
     order: 1
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-GV-PO"
     title: GV.PO-01
@@ -1111,7 +1173,8 @@
     name: "CSFJOURNEY-NIST-GV-PO-GV.PO-02"
     order: 2
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-GV-PO"
     title: GV.PO-02
@@ -1128,7 +1191,8 @@
     name: "CSFJOURNEY-NIST-GV-OV"
     order: 5
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-GV"
     title: Oversight
@@ -1145,7 +1209,8 @@
     name: "CSFJOURNEY-NIST-GV-OV-GV.OV-01"
     order: 1
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-GV-OV"
     title: GV.OV-01
@@ -1161,7 +1226,8 @@
     name: "CSFJOURNEY-NIST-GV-OV-GV.OV-02"
     order: 2
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-GV-OV"
     title: GV.OV-02
@@ -1177,7 +1243,8 @@
     name: "CSFJOURNEY-NIST-GV-OV-GV.OV-03"
     order: 3
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-GV-OV"
     title: GV.OV-03
@@ -1193,7 +1260,8 @@
     name: "CSFJOURNEY-NIST-GV-SC"
     order: 6
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-GV"
     title: Cybersecurity Supply Chain Risk Management
@@ -1209,7 +1277,8 @@
     name: "CSFJOURNEY-NIST-GV-SC-GV.SC-01"
     order: 1
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-GV-SC"
     title: GV.SC-01
@@ -1225,7 +1294,8 @@
     name: "CSFJOURNEY-NIST-GV-SC-GV.SC-02"
     order: 2
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-GV-SC"
     title: GV.SC-02
@@ -1241,7 +1311,8 @@
     name: "CSFJOURNEY-NIST-GV-SC-GV.SC-03"
     order: 3
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-GV-SC"
     title: GV.SC-03
@@ -1257,7 +1328,8 @@
     name: "CSFJOURNEY-NIST-GV-SC-GV.SC-04"
     order: 4
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-GV-SC"
     title: GV.SC-04
@@ -1272,7 +1344,8 @@
     name: "CSFJOURNEY-NIST-GV-SC-GV.SC-05"
     order: 5
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-GV-SC"
     title: GV.SC-05
@@ -1289,7 +1362,8 @@
     name: "CSFJOURNEY-NIST-GV-SC-GV.SC-06"
     order: 6
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-GV-SC"
     title: GV.SC-06
@@ -1305,7 +1379,8 @@
     name: "CSFJOURNEY-NIST-GV-SC-GV.SC-07"
     order: 7
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-GV-SC"
     title: GV.SC-07
@@ -1322,7 +1397,8 @@
     name: "CSFJOURNEY-NIST-GV-SC-GV.SC-08"
     order: 8
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-GV-SC"
     title: GV.SC-08
@@ -1338,7 +1414,8 @@
     name: "CSFJOURNEY-NIST-GV-SC-GV.SC-09"
     order: 9
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-GV-SC"
     title: GV.SC-09
@@ -1355,7 +1432,8 @@
     name: "CSFJOURNEY-NIST-GV-SC-GV.SC-10"
     order: 10
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-GV-SC"
     title: GV.SC-10
@@ -1371,7 +1449,8 @@
     name: "CSFJOURNEY-NIST-ID"
     order: 2
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST"
     title: IDENTIFY
@@ -1386,7 +1465,8 @@
     name: "CSFJOURNEY-NIST-ID-AM"
     order: 1
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-ID"
     title: Asset Management
@@ -1403,7 +1483,8 @@
     name: "CSFJOURNEY-NIST-ID-AM-ID.AM-01"
     order: 1
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-ID-AM"
     title: ID.AM-01
@@ -1418,7 +1499,8 @@
     name: "CSFJOURNEY-NIST-ID-AM-ID.AM-02"
     order: 2
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-ID-AM"
     title: ID.AM-02
@@ -1434,7 +1516,8 @@
     name: "CSFJOURNEY-NIST-ID-AM-ID.AM-03"
     order: 3
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-ID-AM"
     title: ID.AM-03
@@ -1450,7 +1533,8 @@
     name: "CSFJOURNEY-NIST-ID-AM-ID.AM-04"
     order: 4
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-ID-AM"
     title: ID.AM-04
@@ -1465,7 +1549,8 @@
     name: "CSFJOURNEY-NIST-ID-AM-ID.AM-05"
     order: 5
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-ID-AM"
     title: ID.AM-05
@@ -1481,7 +1566,8 @@
     name: "CSFJOURNEY-NIST-ID-AM-ID.AM-07"
     order: 6
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-ID-AM"
     title: ID.AM-07
@@ -1497,7 +1583,8 @@
     name: "CSFJOURNEY-NIST-ID-AM-ID.AM-08"
     order: 7
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-ID-AM"
     title: ID.AM-08
@@ -1513,7 +1600,8 @@
     name: "CSFJOURNEY-NIST-ID-RA"
     order: 2
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-ID"
     title: Risk Assessment
@@ -1529,7 +1617,8 @@
     name: "CSFJOURNEY-NIST-ID-RA-ID.RA-01"
     order: 1
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-ID-RA"
     title: ID.RA-01
@@ -1544,7 +1633,8 @@
     name: "CSFJOURNEY-NIST-ID-RA-ID.RA-02"
     order: 2
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-ID-RA"
     title: ID.RA-02
@@ -1560,7 +1650,8 @@
     name: "CSFJOURNEY-NIST-ID-RA-ID.RA-03"
     order: 3
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-ID-RA"
     title: ID.RA-03
@@ -1576,7 +1667,8 @@
     name: "CSFJOURNEY-NIST-ID-RA-ID.RA-04"
     order: 4
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-ID-RA"
     title: ID.RA-04
@@ -1592,7 +1684,8 @@
     name: "CSFJOURNEY-NIST-ID-RA-ID.RA-05"
     order: 5
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-ID-RA"
     title: ID.RA-05
@@ -1608,7 +1701,8 @@
     name: "CSFJOURNEY-NIST-ID-RA-ID.RA-06"
     order: 6
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-ID-RA"
     title: ID.RA-06
@@ -1623,7 +1717,8 @@
     name: "CSFJOURNEY-NIST-ID-RA-ID.RA-07"
     order: 7
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-ID-RA"
     title: ID.RA-07
@@ -1639,7 +1734,8 @@
     name: "CSFJOURNEY-NIST-ID-RA-ID.RA-08"
     order: 8
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-ID-RA"
     title: ID.RA-08
@@ -1655,7 +1751,8 @@
     name: "CSFJOURNEY-NIST-ID-RA-ID.RA-09"
     order: 9
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-ID-RA"
     title: ID.RA-09
@@ -1671,7 +1768,8 @@
     name: "CSFJOURNEY-NIST-ID-RA-ID.RA-10"
     order: 10
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-ID-RA"
     title: ID.RA-10
@@ -1686,7 +1784,8 @@
     name: "CSFJOURNEY-NIST-ID-IM"
     order: 3
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-ID"
     title: Improvement
@@ -1702,7 +1801,8 @@
     name: "CSFJOURNEY-NIST-ID-IM-ID.IM-01"
     order: 1
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-ID-IM"
     title: ID.IM-01
@@ -1717,7 +1817,8 @@
     name: "CSFJOURNEY-NIST-ID-IM-ID.IM-02"
     order: 2
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-ID-IM"
     title: ID.IM-02
@@ -1733,7 +1834,8 @@
     name: "CSFJOURNEY-NIST-ID-IM-ID.IM-03"
     order: 3
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-ID-IM"
     title: ID.IM-03
@@ -1749,7 +1851,8 @@
     name: "CSFJOURNEY-NIST-ID-IM-ID.IM-04"
     order: 4
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-ID-IM"
     title: ID.IM-04
@@ -1765,7 +1868,8 @@
     name: "CSFJOURNEY-NIST-PR"
     order: 3
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST"
     title: PROTECT
@@ -1780,7 +1884,8 @@
     name: "CSFJOURNEY-NIST-PR-AA"
     order: 1
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-PR"
     title: Identity Management, Authentication, and Access Control
@@ -1797,7 +1902,8 @@
     name: "CSFJOURNEY-NIST-PR-AA-PR.AA-01"
     order: 1
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-PR-AA"
     title: PR.AA-01
@@ -1813,7 +1919,8 @@
     name: "CSFJOURNEY-NIST-PR-AA-PR.AA-02"
     order: 2
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-PR-AA"
     title: PR.AA-02
@@ -1829,7 +1936,8 @@
     name: "CSFJOURNEY-NIST-PR-AA-PR.AA-03"
     order: 3
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-PR-AA"
     title: PR.AA-03
@@ -1844,7 +1952,8 @@
     name: "CSFJOURNEY-NIST-PR-AA-PR.AA-04"
     order: 4
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-PR-AA"
     title: PR.AA-04
@@ -1859,7 +1968,8 @@
     name: "CSFJOURNEY-NIST-PR-AA-PR.AA-05"
     order: 5
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-PR-AA"
     title: PR.AA-05
@@ -1876,7 +1986,8 @@
     name: "CSFJOURNEY-NIST-PR-AA-PR.AA-06"
     order: 6
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-PR-AA"
     title: PR.AA-06
@@ -1892,7 +2003,8 @@
     name: "CSFJOURNEY-NIST-PR-AT"
     order: 2
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-PR"
     title: Awareness and Training
@@ -1908,7 +2020,8 @@
     name: "CSFJOURNEY-NIST-PR-AT-PR.AT-01"
     order: 1
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-PR-AT"
     title: PR.AT-01
@@ -1925,7 +2038,8 @@
     name: "CSFJOURNEY-NIST-PR-AT-PR.AT-02"
     order: 2
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-PR-AT"
     title: PR.AT-02
@@ -1942,7 +2056,8 @@
     name: "CSFJOURNEY-NIST-PR-DS"
     order: 3
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-PR"
     title: Data Security
@@ -1958,7 +2073,8 @@
     name: "CSFJOURNEY-NIST-PR-DS-PR.DS-01"
     order: 1
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-PR-DS"
     title: PR.DS-01
@@ -1974,7 +2090,8 @@
     name: "CSFJOURNEY-NIST-PR-DS-PR.DS-02"
     order: 2
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-PR-DS"
     title: PR.DS-02
@@ -1990,7 +2107,8 @@
     name: "CSFJOURNEY-NIST-PR-DS-PR.DS-10"
     order: 3
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-PR-DS"
     title: PR.DS-10
@@ -2006,7 +2124,8 @@
     name: "CSFJOURNEY-NIST-PR-DS-PR.DS-11"
     order: 4
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-PR-DS"
     title: PR.DS-11
@@ -2021,7 +2140,8 @@
     name: "CSFJOURNEY-NIST-PR-PS"
     order: 4
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-PR"
     title: Platform Security
@@ -2037,7 +2157,8 @@
     name: "CSFJOURNEY-NIST-PR-PS-PR.PS-01"
     order: 1
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-PR-PS"
     title: PR.PS-01
@@ -2052,7 +2173,8 @@
     name: "CSFJOURNEY-NIST-PR-PS-PR.PS-02"
     order: 2
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-PR-PS"
     title: PR.PS-02
@@ -2067,7 +2189,8 @@
     name: "CSFJOURNEY-NIST-PR-PS-PR.PS-03"
     order: 3
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-PR-PS"
     title: PR.PS-03
@@ -2082,7 +2205,8 @@
     name: "CSFJOURNEY-NIST-PR-PS-PR.PS-04"
     order: 4
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-PR-PS"
     title: PR.PS-04
@@ -2097,7 +2221,8 @@
     name: "CSFJOURNEY-NIST-PR-PS-PR.PS-05"
     order: 5
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-PR-PS"
     title: PR.PS-05
@@ -2112,7 +2237,8 @@
     name: "CSFJOURNEY-NIST-PR-PS-PR.PS-06"
     order: 6
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-PR-PS"
     title: PR.PS-06
@@ -2128,7 +2254,8 @@
     name: "CSFJOURNEY-NIST-PR-IR"
     order: 5
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-PR"
     title: Technology Infrastructure Resilience
@@ -2145,7 +2272,8 @@
     name: "CSFJOURNEY-NIST-PR-IR-PR.IR-01"
     order: 1
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-PR-IR"
     title: PR.IR-01
@@ -2161,7 +2289,8 @@
     name: "CSFJOURNEY-NIST-PR-IR-PR.IR-02"
     order: 2
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-PR-IR"
     title: PR.IR-02
@@ -2177,7 +2306,8 @@
     name: "CSFJOURNEY-NIST-PR-IR-PR.IR-03"
     order: 3
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-PR-IR"
     title: PR.IR-03
@@ -2193,7 +2323,8 @@
     name: "CSFJOURNEY-NIST-PR-IR-PR.IR-04"
     order: 4
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-PR-IR"
     title: PR.IR-04
@@ -2208,7 +2339,8 @@
     name: "CSFJOURNEY-NIST-DE"
     order: 4
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST"
     title: DETECT
@@ -2223,7 +2355,8 @@
     name: "CSFJOURNEY-NIST-DE-CM"
     order: 1
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-DE"
     title: Continuous Monitoring
@@ -2239,7 +2372,8 @@
     name: "CSFJOURNEY-NIST-DE-CM-DE.CM-01"
     order: 1
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-DE-CM"
     title: DE.CM-01
@@ -2255,7 +2389,8 @@
     name: "CSFJOURNEY-NIST-DE-CM-DE.CM-02"
     order: 2
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-DE-CM"
     title: DE.CM-02
@@ -2271,7 +2406,8 @@
     name: "CSFJOURNEY-NIST-DE-CM-DE.CM-03"
     order: 3
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-DE-CM"
     title: DE.CM-03
@@ -2287,7 +2423,8 @@
     name: "CSFJOURNEY-NIST-DE-CM-DE.CM-06"
     order: 4
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-DE-CM"
     title: DE.CM-06
@@ -2303,7 +2440,8 @@
     name: "CSFJOURNEY-NIST-DE-CM-DE.CM-09"
     order: 5
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-DE-CM"
     title: DE.CM-09
@@ -2319,7 +2457,8 @@
     name: "CSFJOURNEY-NIST-DE-AE"
     order: 2
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-DE"
     title: Adverse Event Analysis
@@ -2335,7 +2474,8 @@
     name: "CSFJOURNEY-NIST-DE-AE-DE.AE-02"
     order: 1
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-DE-AE"
     title: DE.AE-02
@@ -2351,7 +2491,8 @@
     name: "CSFJOURNEY-NIST-DE-AE-DE.AE-03"
     order: 2
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-DE-AE"
     title: DE.AE-03
@@ -2366,7 +2507,8 @@
     name: "CSFJOURNEY-NIST-DE-AE-DE.AE-04"
     order: 3
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-DE-AE"
     title: DE.AE-04
@@ -2381,7 +2523,8 @@
     name: "CSFJOURNEY-NIST-DE-AE-DE.AE-06"
     order: 4
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-DE-AE"
     title: DE.AE-06
@@ -2397,7 +2540,8 @@
     name: "CSFJOURNEY-NIST-DE-AE-DE.AE-07"
     order: 5
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-DE-AE"
     title: DE.AE-07
@@ -2413,7 +2557,8 @@
     name: "CSFJOURNEY-NIST-DE-AE-DE.AE-08"
     order: 6
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-DE-AE"
     title: DE.AE-08
@@ -2429,7 +2574,8 @@
     name: "CSFJOURNEY-NIST-RS"
     order: 5
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST"
     title: RESPOND
@@ -2444,7 +2590,8 @@
     name: "CSFJOURNEY-NIST-RS-MA"
     order: 1
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-RS"
     title: Incident Management
@@ -2459,7 +2606,8 @@
     name: "CSFJOURNEY-NIST-RS-MA-RS.MA-01"
     order: 1
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-RS-MA"
     title: RS.MA-01
@@ -2475,7 +2623,8 @@
     name: "CSFJOURNEY-NIST-RS-MA-RS.MA-02"
     order: 2
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-RS-MA"
     title: RS.MA-02
@@ -2490,7 +2639,8 @@
     name: "CSFJOURNEY-NIST-RS-MA-RS.MA-03"
     order: 3
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-RS-MA"
     title: RS.MA-03
@@ -2505,7 +2655,8 @@
     name: "CSFJOURNEY-NIST-RS-MA-RS.MA-04"
     order: 4
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-RS-MA"
     title: RS.MA-04
@@ -2520,7 +2671,8 @@
     name: "CSFJOURNEY-NIST-RS-MA-RS.MA-05"
     order: 5
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-RS-MA"
     title: RS.MA-05
@@ -2535,7 +2687,8 @@
     name: "CSFJOURNEY-NIST-RS-AN"
     order: 2
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-RS"
     title: Incident Analysis
@@ -2551,7 +2704,8 @@
     name: "CSFJOURNEY-NIST-RS-AN-RS.AN-03"
     order: 1
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-RS-AN"
     title: RS.AN-03
@@ -2567,7 +2721,8 @@
     name: "CSFJOURNEY-NIST-RS-AN-RS.AN-06"
     order: 2
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-RS-AN"
     title: RS.AN-06
@@ -2583,7 +2738,8 @@
     name: "CSFJOURNEY-NIST-RS-AN-RS.AN-07"
     order: 3
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-RS-AN"
     title: RS.AN-07
@@ -2599,7 +2755,8 @@
     name: "CSFJOURNEY-NIST-RS-AN-RS.AN-08"
     order: 4
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-RS-AN"
     title: RS.AN-08
@@ -2614,7 +2771,8 @@
     name: "CSFJOURNEY-NIST-RS-CO"
     order: 3
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-RS"
     title: Incident Response Reporting and Communication
@@ -2630,7 +2788,8 @@
     name: "CSFJOURNEY-NIST-RS-CO-RS.CO-02"
     order: 1
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-RS-CO"
     title: RS.CO-02
@@ -2645,7 +2804,8 @@
     name: "CSFJOURNEY-NIST-RS-CO-RS.CO-03"
     order: 2
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-RS-CO"
     title: RS.CO-03
@@ -2660,7 +2820,8 @@
     name: "CSFJOURNEY-NIST-RS-MI"
     order: 4
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-RS"
     title: Incident Mitigation
@@ -2676,7 +2837,8 @@
     name: "CSFJOURNEY-NIST-RS-MI-RS.MI-01"
     order: 1
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-RS-MI"
     title: RS.MI-01
@@ -2691,7 +2853,8 @@
     name: "CSFJOURNEY-NIST-RS-MI-RS.MI-02"
     order: 2
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-RS-MI"
     title: RS.MI-02
@@ -2706,7 +2869,8 @@
     name: "CSFJOURNEY-NIST-RC"
     order: 6
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST"
     title: RECOVER
@@ -2721,7 +2885,8 @@
     name: "CSFJOURNEY-NIST-RC-RP"
     order: 1
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-RC"
     title: Incident Recovery Plan Execution
@@ -2737,7 +2902,8 @@
     name: "CSFJOURNEY-NIST-RC-RP-RC.RP-01"
     order: 1
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-RC-RP"
     title: RC.RP-01
@@ -2753,7 +2919,8 @@
     name: "CSFJOURNEY-NIST-RC-RP-RC.RP-02"
     order: 2
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-RC-RP"
     title: RC.RP-02
@@ -2768,7 +2935,8 @@
     name: "CSFJOURNEY-NIST-RC-RP-RC.RP-03"
     order: 3
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-RC-RP"
     title: RC.RP-03
@@ -2784,7 +2952,8 @@
     name: "CSFJOURNEY-NIST-RC-RP-RC.RP-04"
     order: 4
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-RC-RP"
     title: RC.RP-04
@@ -2800,7 +2969,8 @@
     name: "CSFJOURNEY-NIST-RC-RP-RC.RP-05"
     order: 5
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-RC-RP"
     title: RC.RP-05
@@ -2816,7 +2986,8 @@
     name: "CSFJOURNEY-NIST-RC-RP-RC.RP-06"
     order: 6
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-RC-RP"
     title: RC.RP-06
@@ -2832,7 +3003,8 @@
     name: "CSFJOURNEY-NIST-RC-CO"
     order: 2
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-RC"
     title: Incident Recovery Communication
@@ -2848,7 +3020,8 @@
     name: "CSFJOURNEY-NIST-RC-CO-RC.CO-03"
     order: 1
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-RC-CO"
     title: RC.CO-03
@@ -2864,7 +3037,8 @@
     name: "CSFJOURNEY-NIST-RC-CO-RC.CO-04"
     order: 2
     framework:
-    - "NIST CSF 2.0 — Journey Threat and Control Library"
+    - "CSF - Journey Threat and Control Library"
+    - "2.0"
     parent:
     - "CSFJOURNEY-NIST-RC-CO"
     title: RC.CO-04
