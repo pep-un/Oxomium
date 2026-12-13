@@ -97,6 +97,41 @@ class RichTableConfigurationTests(TestCase):
         )
 
 
+class FrameworkCardListTests(TestCase):
+    @classmethod
+    def setUpTestData(cls):
+        cls.user = get_user_model().objects.create_user(username="card-list")
+        cls.framework = Framework.objects.create(
+            name="Framework card test", publish_by="Example publisher",
+        )
+        cls.framework.tags.add(Tag.objects.create(name="Privacy"))
+
+    def setUp(self):
+        self.client.force_login(self.user)
+
+    def test_cards_show_existing_metadata_and_respect_tag_filter(self):
+        response = self.client.get(
+            reverse("conformity:framework_index"),
+            {"tags": str(self.framework.tags.first().pk)},
+        )
+        self.assertEqual(response.status_code, 200)
+        self.assertContains(response, 'aria-label="Framework cards"')
+        self.assertContains(response, "Framework card test")
+        self.assertContains(response, "Example publisher")
+        self.assertContains(response, "Privacy")
+        self.assertContains(response, "No overview available for this framework.")
+
+    def test_empty_tag_filter_shows_empty_state(self):
+        other_tag = Tag.objects.create(name="Not applicable")
+        response = self.client.get(
+            reverse("conformity:framework_index"),
+            {"tags": str(other_tag.pk)},
+        )
+        self.assertEqual(response.status_code, 200)
+        self.assertNotContains(response, 'aria-label="Framework cards"')
+        self.assertContains(response, "No frameworks match the current filters.")
+
+
 class ActionStatusComponentTests(TestCase):
     def test_action_status_width_matches_table_context(self):
         for status in Action.Status.values:
