@@ -3,7 +3,7 @@
 # Source copyright: © 2023 Association of International Certified Professional Accountants®
 - model: conformity.framework
   fields:
-    name: SOC2-2017 Trust Services Criteria
+    name: "AICPA Trust Services Criteria 2017"
     version: 2017
     publish_by: AICPA
     type: TECH
@@ -11,10 +11,10 @@
 - model: conformity.requirement
   fields:
     code: "SOC2"
-    name: SOC2
+    name: "SOC2"
     order: 1
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent: null
     title: SOC2-2017 Trust Services Criteria
     description: Trust Services Criteria for Security, Availability, Processing Integrity, Confidentiality and Privacy.
@@ -25,10 +25,10 @@
 - model: conformity.requirement
   fields:
     code: "CC1"
-    name: SOC2-CE
+    name: "SOC2-CC1"
     order: 1
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2"
     title: Control Environment
@@ -40,12 +40,12 @@
 - model: conformity.requirement
   fields:
     code: "1"
-    name: SOC2-CE-CC1.1
+    name: "SOC2-CC1-1"
     order: 1
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
-    - "SOC2-CE"
+    - "SOC2-CC1"
     title: COSO Principle 1
     description: The entity demonstrates a commitment to integrity and ethical values.
     level: 2
@@ -55,12 +55,12 @@
 - model: conformity.requirement
   fields:
     code: "2"
-    name: SOC2-CE-CC1.2
+    name: "SOC2-CC1-2"
     order: 2
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
-    - "SOC2-CE"
+    - "SOC2-CC1"
     title: COSO Principle 2
     description: The board of directors demonstrates independence from management
       and exercises oversight of the development and performance of internal control.
@@ -71,12 +71,12 @@
 - model: conformity.requirement
   fields:
     code: "3"
-    name: SOC2-CE-CC1.3
+    name: "SOC2-CC1-3"
     order: 3
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
-    - "SOC2-CE"
+    - "SOC2-CC1"
     title: COSO Principle 3
     description: Management establishes, with board oversight, structures, reporting
       lines, and appropriate authorities and responsibilities in the pursuit of objectives.
@@ -87,12 +87,12 @@
 - model: conformity.requirement
   fields:
     code: "4"
-    name: SOC2-CE-CC1.4
+    name: "SOC2-CC1-4"
     order: 4
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
-    - "SOC2-CE"
+    - "SOC2-CC1"
     title: COSO Principle 4
     description: The entity demonstrates a commitment to attract, develop, and retain
       competent individuals in alignment with objectives.
@@ -103,12 +103,12 @@
 - model: conformity.requirement
   fields:
     code: "5"
-    name: SOC2-CE-CC1.5
+    name: "SOC2-CC1-5"
     order: 5
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
-    - "SOC2-CE"
+    - "SOC2-CC1"
     title: COSO Principle 5
     description: The entity holds individuals accountable for their internal control
       responsibilities in the pursuit of objectives.
@@ -119,10 +119,10 @@
 - model: conformity.requirement
   fields:
     code: "CC2"
-    name: SOC2-CC2
+    name: "SOC2-CC2"
     order: 2
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2"
     title: Communication and Information
@@ -134,10 +134,10 @@
 - model: conformity.requirement
   fields:
     code: "1"
-    name: SOC2-CC2-CC2.1
+    name: "SOC2-CC2-1"
     order: 1
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-CC2"
     title: COSO Principle 13
@@ -150,10 +150,10 @@
 - model: conformity.requirement
   fields:
     code: "2"
-    name: SOC2-CC2-CC2.2
+    name: "SOC2-CC2-2"
     order: 2
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-CC2"
     title: COSO Principle 14
@@ -167,10 +167,10 @@
 - model: conformity.requirement
   fields:
     code: "3"
-    name: SOC2-CC2-CC2.3
+    name: "SOC2-CC2-3"
     order: 3
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-CC2"
     title: COSO Principle 15
@@ -183,10 +183,10 @@
 - model: conformity.requirement
   fields:
     code: "CC3"
-    name: SOC2-CC3
+    name: "SOC2-CC3"
     order: 3
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2"
     title: Risk Assessment
@@ -198,10 +198,10 @@
 - model: conformity.requirement
   fields:
     code: "1"
-    name: SOC2-CC3-CC3.1
+    name: "SOC2-CC3-1"
     order: 1
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-CC3"
     title: COSO Principle 6
@@ -214,10 +214,10 @@
 - model: conformity.requirement
   fields:
     code: "2"
-    name: SOC2-CC3-CC3.2
+    name: "SOC2-CC3-2"
     order: 2
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-CC3"
     title: COSO Principle 7
@@ -231,10 +231,10 @@
 - model: conformity.requirement
   fields:
     code: "3"
-    name: SOC2-CC3-CC3.3
+    name: "SOC2-CC3-3"
     order: 3
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-CC3"
     title: COSO Principle 8
@@ -247,10 +247,10 @@
 - model: conformity.requirement
   fields:
     code: "4"
-    name: SOC2-CC3-CC3.4
+    name: "SOC2-CC3-4"
     order: 4
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-CC3"
     title: COSO Principle 9
@@ -263,10 +263,10 @@
 - model: conformity.requirement
   fields:
     code: "CC4"
-    name: SOC2-CC4
+    name: "SOC2-CC4"
     order: 4
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2"
     title: Monitoring Activities
@@ -278,10 +278,10 @@
 - model: conformity.requirement
   fields:
     code: "1"
-    name: SOC2-CC4-CC4.1
+    name: "SOC2-CC4-1"
     order: 1
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-CC4"
     title: COSO Principle 16
@@ -295,10 +295,10 @@
 - model: conformity.requirement
   fields:
     code: "2"
-    name: SOC2-CC4-CC4.2
+    name: "SOC2-CC4-2"
     order: 2
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-CC4"
     title: COSO Principle 17
@@ -312,10 +312,10 @@
 - model: conformity.requirement
   fields:
     code: "CC5"
-    name: SOC2-CC5
+    name: "SOC2-CC5"
     order: 5
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2"
     title: Control Activities
@@ -327,10 +327,10 @@
 - model: conformity.requirement
   fields:
     code: "1"
-    name: SOC2-CC5-CC5.1
+    name: "SOC2-CC5-1"
     order: 1
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-CC5"
     title: COSO Principle 10
@@ -343,10 +343,10 @@
 - model: conformity.requirement
   fields:
     code: "2"
-    name: SOC2-CC5-CC5.2
+    name: "SOC2-CC5-2"
     order: 2
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-CC5"
     title: COSO Principle 11
@@ -359,10 +359,10 @@
 - model: conformity.requirement
   fields:
     code: "3"
-    name: SOC2-CC5-CC5.3
+    name: "SOC2-CC5-3"
     order: 3
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-CC5"
     title: COSO Principle 12
@@ -375,10 +375,10 @@
 - model: conformity.requirement
   fields:
     code: "CC6"
-    name: SOC2-CC6
+    name: "SOC2-CC6"
     order: 6
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2"
     title: Logical and Physical Access Controls
@@ -390,10 +390,10 @@
 - model: conformity.requirement
   fields:
     code: "1"
-    name: SOC2-CC6-CC6.1
+    name: "SOC2-CC6-1"
     order: 1
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-CC6"
     title: CC6.1
@@ -407,10 +407,10 @@
 - model: conformity.requirement
   fields:
     code: "2"
-    name: SOC2-CC6-CC6.2
+    name: "SOC2-CC6-2"
     order: 2
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-CC6"
     title: CC6.2
@@ -426,10 +426,10 @@
 - model: conformity.requirement
   fields:
     code: "3"
-    name: SOC2-CC6-CC6.3
+    name: "SOC2-CC6-3"
     order: 3
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-CC6"
     title: CC6.3
@@ -444,10 +444,10 @@
 - model: conformity.requirement
   fields:
     code: "4"
-    name: SOC2-CC6-CC6.4
+    name: "SOC2-CC6-4"
     order: 4
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-CC6"
     title: CC6.4
@@ -462,10 +462,10 @@
 - model: conformity.requirement
   fields:
     code: "5"
-    name: SOC2-CC6-CC6.5
+    name: "SOC2-CC6-5"
     order: 5
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-CC6"
     title: CC6.5
@@ -479,10 +479,10 @@
 - model: conformity.requirement
   fields:
     code: "6"
-    name: SOC2-CC6-CC6.6
+    name: "SOC2-CC6-6"
     order: 6
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-CC6"
     title: CC6.6
@@ -495,10 +495,10 @@
 - model: conformity.requirement
   fields:
     code: "7"
-    name: SOC2-CC6-CC6.7
+    name: "SOC2-CC6-7"
     order: 7
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-CC6"
     title: CC6.7
@@ -512,10 +512,10 @@
 - model: conformity.requirement
   fields:
     code: "8"
-    name: SOC2-CC6-CC6.8
+    name: "SOC2-CC6-8"
     order: 8
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-CC6"
     title: CC6.8
@@ -529,10 +529,10 @@
 - model: conformity.requirement
   fields:
     code: "CC7"
-    name: SOC2-CC7
+    name: "SOC2-CC7"
     order: 7
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2"
     title: System Operations
@@ -544,10 +544,10 @@
 - model: conformity.requirement
   fields:
     code: "1"
-    name: SOC2-CC7-CC7.1
+    name: "SOC2-CC7-1"
     order: 1
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-CC7"
     title: CC7.1
@@ -561,10 +561,10 @@
 - model: conformity.requirement
   fields:
     code: "2"
-    name: SOC2-CC7-CC7.2
+    name: "SOC2-CC7-2"
     order: 2
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-CC7"
     title: CC7.2
@@ -579,10 +579,10 @@
 - model: conformity.requirement
   fields:
     code: "3"
-    name: SOC2-CC7-CC7.3
+    name: "SOC2-CC7-3"
     order: 3
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-CC7"
     title: CC7.3
@@ -596,10 +596,10 @@
 - model: conformity.requirement
   fields:
     code: "4"
-    name: SOC2-CC7-CC7.4
+    name: "SOC2-CC7-4"
     order: 4
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-CC7"
     title: CC7.4
@@ -613,10 +613,10 @@
 - model: conformity.requirement
   fields:
     code: "5"
-    name: SOC2-CC7-CC7.5
+    name: "SOC2-CC7-5"
     order: 5
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-CC7"
     title: CC7.5
@@ -629,10 +629,10 @@
 - model: conformity.requirement
   fields:
     code: "CC8"
-    name: SOC2-CC8
+    name: "SOC2-CC8"
     order: 8
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2"
     title: Change Management
@@ -644,10 +644,10 @@
 - model: conformity.requirement
   fields:
     code: "1"
-    name: SOC2-CC8-CC8.1
+    name: "SOC2-CC8-1"
     order: 1
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-CC8"
     title: CC8.1
@@ -661,10 +661,10 @@
 - model: conformity.requirement
   fields:
     code: "CC9"
-    name: SOC2-CC9
+    name: "SOC2-CC9"
     order: 9
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2"
     title: Risk Mitigation
@@ -676,10 +676,10 @@
 - model: conformity.requirement
   fields:
     code: "1"
-    name: SOC2-CC9-CC9.1
+    name: "SOC2-CC9-1"
     order: 1
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-CC9"
     title: CC9.1
@@ -692,10 +692,10 @@
 - model: conformity.requirement
   fields:
     code: "2"
-    name: SOC2-CC9-CC9.2
+    name: "SOC2-CC9-2"
     order: 2
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-CC9"
     title: CC9.2
@@ -708,10 +708,10 @@
 - model: conformity.requirement
   fields:
     code: "A"
-    name: SOC2-A
+    name: "SOC2-A"
     order: 10
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2"
     title: Additional Criteria for Availability
@@ -723,10 +723,10 @@
 - model: conformity.requirement
   fields:
     code: "A1.1"
-    name: SOC2-A-A1.1
+    name: "SOC2-A-A1.1"
     order: 1
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-A"
     title: A1.1
@@ -741,10 +741,10 @@
 - model: conformity.requirement
   fields:
     code: "A1.2"
-    name: SOC2-A-A1.2
+    name: "SOC2-A-A1.2"
     order: 2
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-A"
     title: A1.2
@@ -758,10 +758,10 @@
 - model: conformity.requirement
   fields:
     code: "A1.3"
-    name: SOC2-A-A1.3
+    name: "SOC2-A-A1.3"
     order: 3
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-A"
     title: A1.3
@@ -774,10 +774,10 @@
 - model: conformity.requirement
   fields:
     code: "C"
-    name: SOC2-C
+    name: "SOC2-C"
     order: 11
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2"
     title: Additional Criteria for Confidentiality
@@ -789,10 +789,10 @@
 - model: conformity.requirement
   fields:
     code: "C1.1"
-    name: SOC2-C-C1.1
+    name: "SOC2-C-C1.1"
     order: 1
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-C"
     title: C1.1
@@ -805,10 +805,10 @@
 - model: conformity.requirement
   fields:
     code: "C1.2"
-    name: SOC2-C-C1.2
+    name: "SOC2-C-C1.2"
     order: 2
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-C"
     title: C1.2
@@ -821,10 +821,10 @@
 - model: conformity.requirement
   fields:
     code: "PI1"
-    name: SOC2-PI1
+    name: "SOC2-PI1"
     order: 12
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2"
     title: Additional Criteria for Processing Integrity
@@ -836,10 +836,10 @@
 - model: conformity.requirement
   fields:
     code: "1"
-    name: SOC2-PI1-PI1.1
+    name: "SOC2-PI1-1"
     order: 1
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-PI1"
     title: PI1.1
@@ -854,10 +854,10 @@
 - model: conformity.requirement
   fields:
     code: "2"
-    name: SOC2-PI1-PI1.2
+    name: "SOC2-PI1-2"
     order: 2
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-PI1"
     title: PI1.2
@@ -871,10 +871,10 @@
 - model: conformity.requirement
   fields:
     code: "3"
-    name: SOC2-PI1-PI1.3
+    name: "SOC2-PI1-3"
     order: 3
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-PI1"
     title: PI1.3
@@ -887,10 +887,10 @@
 - model: conformity.requirement
   fields:
     code: "4"
-    name: SOC2-PI1-PI1.4
+    name: "SOC2-PI1-4"
     order: 4
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-PI1"
     title: PI1.4
@@ -904,10 +904,10 @@
 - model: conformity.requirement
   fields:
     code: "5"
-    name: SOC2-PI1-PI1.5
+    name: "SOC2-PI1-5"
     order: 5
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-PI1"
     title: PI1.5
@@ -921,10 +921,10 @@
 - model: conformity.requirement
   fields:
     code: "P"
-    name: SOC2-P
+    name: "SOC2-P"
     order: 13
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2"
     title: Additional Criteria for Privacy
@@ -936,10 +936,10 @@
 - model: conformity.requirement
   fields:
     code: "P1.1"
-    name: SOC2-P-P1.1
+    name: "SOC2-P-P1.1"
     order: 1
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-P"
     title: P1.1
@@ -955,10 +955,10 @@
 - model: conformity.requirement
   fields:
     code: "P2.1"
-    name: SOC2-P-P2.1
+    name: "SOC2-P-P2.1"
     order: 2
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-P"
     title: P2.1
@@ -978,10 +978,10 @@
 - model: conformity.requirement
   fields:
     code: "P3.1"
-    name: SOC2-P-P3.1
+    name: "SOC2-P-P3.1"
     order: 3
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-P"
     title: P3.1
@@ -994,10 +994,10 @@
 - model: conformity.requirement
   fields:
     code: "P3.2"
-    name: SOC2-P-P3.2
+    name: "SOC2-P-P3.2"
     order: 4
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-P"
     title: P3.2
@@ -1013,10 +1013,10 @@
 - model: conformity.requirement
   fields:
     code: "P4.1"
-    name: SOC2-P-P4.1
+    name: "SOC2-P-P4.1"
     order: 5
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-P"
     title: P4.1
@@ -1029,10 +1029,10 @@
 - model: conformity.requirement
   fields:
     code: "P4.2"
-    name: SOC2-P-P4.2
+    name: "SOC2-P-P4.2"
     order: 6
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-P"
     title: P4.2
@@ -1045,10 +1045,10 @@
 - model: conformity.requirement
   fields:
     code: "P4.3"
-    name: SOC2-P-P4.3
+    name: "SOC2-P-P4.3"
     order: 7
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-P"
     title: P4.3
@@ -1061,10 +1061,10 @@
 - model: conformity.requirement
   fields:
     code: "P5.1"
-    name: SOC2-P-P5.1
+    name: "SOC2-P-P5.1"
     order: 8
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-P"
     title: P5.1
@@ -1081,10 +1081,10 @@
 - model: conformity.requirement
   fields:
     code: "P5.2"
-    name: SOC2-P-P5.2
+    name: "SOC2-P-P5.2"
     order: 9
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-P"
     title: P5.2
@@ -1101,10 +1101,10 @@
 - model: conformity.requirement
   fields:
     code: "P6.1"
-    name: SOC2-P-P5.2-P6.1
+    name: "SOC2-P-P6.1"
     order: 10
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-P"
     title: P6.1
@@ -1118,10 +1118,10 @@
 - model: conformity.requirement
   fields:
     code: "P6.2"
-    name: SOC2-P-P5.2-P6.2
+    name: "SOC2-P-P6.2"
     order: 11
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-P"
     title: P6.2
@@ -1135,10 +1135,10 @@
 - model: conformity.requirement
   fields:
     code: "P6.3"
-    name: SOC2-P-P6.3
+    name: "SOC2-P-P6.3"
     order: 12
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-P"
     title: P6.3
@@ -1152,10 +1152,10 @@
 - model: conformity.requirement
   fields:
     code: "P6.4"
-    name: SOC2-P-P6.4
+    name: "SOC2-P-P6.4"
     order: 13
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-P"
     title: P6.4
@@ -1170,10 +1170,10 @@
 - model: conformity.requirement
   fields:
     code: "P6.5"
-    name: SOC2-P-P6.5
+    name: "SOC2-P-P6.5"
     order: 14
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-P"
     title: P6.5
@@ -1189,10 +1189,10 @@
 - model: conformity.requirement
   fields:
     code: "P6.6"
-    name: SOC2-P-P6.6
+    name: "SOC2-P-P6.6"
     order: 15
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-P"
     title: P6.6
@@ -1206,10 +1206,10 @@
 - model: conformity.requirement
   fields:
     code: "P6.7"
-    name: SOC2-P-P6.7
+    name: "SOC2-P-P6.7"
     order: 16
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-P"
     title: P6.7
@@ -1224,10 +1224,10 @@
 - model: conformity.requirement
   fields:
     code: "P7.1"
-    name: SOC2-P-P7.1
+    name: "SOC2-P-P7.1"
     order: 17
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-P"
     title: P7.1
@@ -1241,10 +1241,10 @@
 - model: conformity.requirement
   fields:
     code: "P8.1"
-    name: SOC2-P-P8.1
+    name: "SOC2-P-P8.1"
     order: 18
     framework:
-    - SOC2-2017 Trust Services Criteria
+    - "AICPA Trust Services Criteria 2017"
     parent:
     - "SOC2-P"
     title: P8.1
