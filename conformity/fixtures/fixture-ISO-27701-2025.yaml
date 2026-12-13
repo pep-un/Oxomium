@@ -11,7 +11,7 @@
     language: en
 - model: conformity.requirement
   fields:
-    code: ISO221
+    code: "ISO27701"
     name: ISO221
     order: 1
     framework:
@@ -47,7 +47,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4.1'
+    code: "1"
     name: ISO221-4-4.1
     order: 1
     framework:
@@ -64,7 +64,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4.2'
+    code: "2"
     name: ISO221-4-4.2
     order: 2
     framework:
@@ -82,7 +82,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4.3'
+    code: "3"
     name: ISO221-4-4.3
     order: 3
     framework:
@@ -99,7 +99,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4.4'
+    code: "4"
     name: ISO221-4-4.4
     order: 4
     framework:
@@ -131,7 +131,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5.1'
+    code: "1"
     name: ISO221-5-5.1
     order: 1
     framework:
@@ -148,7 +148,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5.2'
+    code: "2"
     name: ISO221-5-5.2
     order: 2
     framework:
@@ -165,7 +165,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5.3'
+    code: "3"
     name: ISO221-5-5.3
     order: 3
     framework:
@@ -197,7 +197,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6.1'
+    code: "1"
     name: ISO221-6-6.1
     order: 1
     framework:
@@ -213,7 +213,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.1.1
+    code: "1"
     name: ISO221-6-6.1-6.1.1
     order: 1
     framework:
@@ -230,7 +230,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.1.2
+    code: "2"
     name: ISO221-6-6.1-6.1.2
     order: 2
     framework:
@@ -247,7 +247,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 6.1.3
+    code: "3"
     name: ISO221-6-6.1-6.1.3
     order: 3
     framework:
@@ -264,7 +264,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6.2'
+    code: "2"
     name: ISO221-6-6.2
     order: 2
     framework:
@@ -280,7 +280,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6.3'
+    code: "3"
     name: ISO221-6-6.3
     order: 3
     framework:
@@ -312,7 +312,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '7.1'
+    code: "1"
     name: ISO221-7-7.1
     order: 1
     framework:
@@ -328,7 +328,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '7.2'
+    code: "2"
     name: ISO221-7-7.2
     order: 2
     framework:
@@ -344,7 +344,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '7.3'
+    code: "3"
     name: ISO221-7-7.3
     order: 3
     framework:
@@ -361,7 +361,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '7.4'
+    code: "4"
     name: ISO221-7-7.4
     order: 4
     framework:
@@ -377,7 +377,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '7.5'
+    code: "5"
     name: ISO221-7-7.5
     order: 5
     framework:
@@ -393,7 +393,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 7.5.1
+    code: "1"
     name: ISO221-7-7.5-7.5.1
     order: 1
     framework:
@@ -410,7 +410,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 7.5.2
+    code: "2"
     name: ISO221-7-7.5-7.5.2
     order: 2
     framework:
@@ -427,7 +427,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 7.5.3
+    code: "3"
     name: ISO221-7-7.5-7.5.3
     order: 3
     framework:
@@ -460,7 +460,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '8.1'
+    code: "1"
     name: ISO221-8-8.1
     order: 1
     framework:
@@ -477,7 +477,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '8.2'
+    code: "2"
     name: ISO221-8-8.2
     order: 2
     framework:
@@ -494,7 +494,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '8.3'
+    code: "3"
     name: ISO221-8-8.3
     order: 3
     framework:
@@ -526,7 +526,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '9.1'
+    code: "1"
     name: ISO221-9-9.1
     order: 1
     framework:
@@ -543,7 +543,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '9.2'
+    code: "2"
     name: ISO221-9-9.2
     order: 2
     framework:
@@ -559,7 +559,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.2.1
+    code: "1"
     name: ISO221-9-9.2-9.2.1
     order: 1
     framework:
@@ -576,7 +576,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.2.2
+    code: "2"
     name: ISO221-9-9.2-9.2.2
     order: 2
     framework:
@@ -592,7 +592,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '9.3'
+    code: "3"
     name: ISO221-9-9.3
     order: 3
     framework:
@@ -608,7 +608,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.3.1
+    code: "1"
     name: ISO221-9-9.3-9.3.1
     order: 1
     framework:
@@ -625,7 +625,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.3.2
+    code: "2"
     name: ISO221-9-9.3-9.3.2
     order: 2
     framework:
@@ -641,7 +641,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: 9.3.3
+    code: "3"
     name: ISO221-9-9.3-9.3.3
     order: 3
     framework:
@@ -673,7 +673,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '10.1'
+    code: "1"
     name: ISO221-10-10.1
     order: 1
     framework:
@@ -690,7 +690,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '10.2'
+    code: "2"
     name: ISO221-10-10.2
     order: 2
     framework:
@@ -723,7 +723,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.1.2
+    code: "2"
     name: ISO221-A.1-A.1.2
     order: 1
     framework:
@@ -739,7 +739,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.1.2.2
+    code: "2"
     name: ISO221-A.1-A.1.2-A.1.2.2
     order: 1
     framework:
@@ -755,7 +755,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.1.2.3
+    code: "3"
     name: ISO221-A.1-A.1.2-A.1.2.3
     order: 2
     framework:
@@ -772,7 +772,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.1.2.4
+    code: "4"
     name: ISO221-A.1-A.1.2-A.1.2.4
     order: 3
     framework:
@@ -788,7 +788,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.1.2.5
+    code: "5"
     name: ISO221-A.1-A.1.2-A.1.2.5
     order: 4
     framework:
@@ -804,7 +804,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.1.2.6
+    code: "6"
     name: ISO221-A.1-A.1.2-A.1.2.6
     order: 5
     framework:
@@ -820,7 +820,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.1.2.7
+    code: "7"
     name: ISO221-A.1-A.1.2-A.1.2.7
     order: 6
     framework:
@@ -836,7 +836,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.1.2.8
+    code: "8"
     name: ISO221-A.1-A.1.2-A.1.2.8
     order: 7
     framework:
@@ -853,7 +853,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.1.2.9
+    code: "9"
     name: ISO221-A.1-A.1.2-A.1.2.9
     order: 8
     framework:
@@ -869,7 +869,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.1.3
+    code: "3"
     name: ISO221-A.1-A.1.3
     order: 2
     framework:
@@ -885,7 +885,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.1.3.2
+    code: "2"
     name: ISO221-A.1-A.1.3-A.1.3.2
     order: 1
     framework:
@@ -902,7 +902,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.1.3.3
+    code: "3"
     name: ISO221-A.1-A.1.3-A.1.3.3
     order: 2
     framework:
@@ -918,7 +918,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.1.3.4
+    code: "4"
     name: ISO221-A.1-A.1.3-A.1.3.4
     order: 3
     framework:
@@ -934,7 +934,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.1.3.5
+    code: "5"
     name: ISO221-A.1-A.1.3-A.1.3.5
     order: 4
     framework:
@@ -950,7 +950,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.1.3.6
+    code: "6"
     name: ISO221-A.1-A.1.3-A.1.3.6
     order: 5
     framework:
@@ -966,7 +966,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.1.3.7
+    code: "7"
     name: ISO221-A.1-A.1.3-A.1.3.7
     order: 6
     framework:
@@ -982,7 +982,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.1.3.8
+    code: "8"
     name: ISO221-A.1-A.1.3-A.1.3.8
     order: 7
     framework:
@@ -998,7 +998,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.1.3.9
+    code: "9"
     name: ISO221-A.1-A.1.3-A.1.3.9
     order: 8
     framework:
@@ -1014,7 +1014,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.1.3.10
+    code: "10"
     name: ISO221-A.1-A.1.3-A.1.3.10
     order: 9
     framework:
@@ -1030,7 +1030,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.1.3.11
+    code: "11"
     name: ISO221-A.1-A.1.3-A.1.3.11
     order: 10
     framework:
@@ -1046,7 +1046,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.1.4
+    code: "4"
     name: ISO221-A.1-A.1.4
     order: 3
     framework:
@@ -1063,7 +1063,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.1.4.2
+    code: "2"
     name: ISO221-A.1-A.1.4-A.1.4.2
     order: 1
     framework:
@@ -1080,7 +1080,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.1.4.3
+    code: "3"
     name: ISO221-A.1-A.1.4-A.1.4.3
     order: 2
     framework:
@@ -1097,7 +1097,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.1.4.4
+    code: "4"
     name: ISO221-A.1-A.1.4-A.1.4.4
     order: 3
     framework:
@@ -1113,7 +1113,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.1.4.5
+    code: "5"
     name: ISO221-A.1-A.1.4-A.1.4.5
     order: 4
     framework:
@@ -1130,7 +1130,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.1.4.6
+    code: "6"
     name: ISO221-A.1-A.1.4-A.1.4.6
     order: 5
     framework:
@@ -1146,7 +1146,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.1.4.7
+    code: "7"
     name: ISO221-A.1-A.1.4-A.1.4.7
     order: 6
     framework:
@@ -1162,7 +1162,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.1.4.8
+    code: "8"
     name: ISO221-A.1-A.1.4-A.1.4.8
     order: 7
     framework:
@@ -1178,7 +1178,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.1.4.9
+    code: "9"
     name: ISO221-A.1-A.1.4-A.1.4.9
     order: 8
     framework:
@@ -1194,7 +1194,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.1.4.10
+    code: "10"
     name: ISO221-A.1-A.1.4-A.1.4.10
     order: 9
     framework:
@@ -1210,7 +1210,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.1.5
+    code: "5"
     name: ISO221-A.1-A.1.5
     order: 4
     framework:
@@ -1226,7 +1226,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.1.5.2
+    code: "2"
     name: ISO221-A.1-A.1.5-A.1.5.2
     order: 1
     framework:
@@ -1242,7 +1242,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.1.5.3
+    code: "3"
     name: ISO221-A.1-A.1.5-A.1.5.3
     order: 2
     framework:
@@ -1259,7 +1259,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.1.5.4
+    code: "4"
     name: ISO221-A.1-A.1.5-A.1.5.4
     order: 3
     framework:
@@ -1275,7 +1275,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.1.5.5
+    code: "5"
     name: ISO221-A.1-A.1.5-A.1.5.5
     order: 4
     framework:
@@ -1309,7 +1309,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.2.2
+    code: "2"
     name: ISO221-A.2-A.2.2
     order: 1
     framework:
@@ -1325,7 +1325,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.2.2.2
+    code: "2"
     name: ISO221-A.2-A.2.2-A.2.2.2
     order: 1
     framework:
@@ -1342,7 +1342,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.2.2.3
+    code: "3"
     name: ISO221-A.2-A.2.2-A.2.2.3
     order: 2
     framework:
@@ -1358,7 +1358,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.2.2.4
+    code: "4"
     name: ISO221-A.2-A.2.2-A.2.2.4
     order: 3
     framework:
@@ -1375,7 +1375,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.2.2.5
+    code: "5"
     name: ISO221-A.2-A.2.2-A.2.2.5
     order: 4
     framework:
@@ -1392,7 +1392,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.2.2.6
+    code: "6"
     name: ISO221-A.2-A.2.2-A.2.2.6
     order: 5
     framework:
@@ -1409,7 +1409,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.2.2.7
+    code: "7"
     name: ISO221-A.2-A.2.2-A.2.2.7
     order: 6
     framework:
@@ -1425,7 +1425,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.2.3
+    code: "3"
     name: ISO221-A.2-A.2.3
     order: 2
     framework:
@@ -1441,7 +1441,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.2.3.2
+    code: "2"
     name: ISO221-A.2-A.2.3-A.2.3.2
     order: 1
     framework:
@@ -1458,7 +1458,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.2.4
+    code: "4"
     name: ISO221-A.2-A.2.4
     order: 3
     framework:
@@ -1475,7 +1475,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.2.4.2
+    code: "2"
     name: ISO221-A.2-A.2.4-A.2.4.2
     order: 1
     framework:
@@ -1491,7 +1491,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.2.4.3
+    code: "3"
     name: ISO221-A.2-A.2.4-A.2.4.3
     order: 2
     framework:
@@ -1508,7 +1508,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.2.4.4
+    code: "4"
     name: ISO221-A.2-A.2.4-A.2.4.4
     order: 3
     framework:
@@ -1524,7 +1524,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.2.5
+    code: "5"
     name: ISO221-A.2-A.2.5
     order: 4
     framework:
@@ -1540,7 +1540,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.2.5.2
+    code: "2"
     name: ISO221-A.2-A.2.5-A.2.5.2
     order: 1
     framework:
@@ -1556,7 +1556,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.2.5.3
+    code: "3"
     name: ISO221-A.2-A.2.5-A.2.5.3
     order: 2
     framework:
@@ -1573,7 +1573,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.2.5.4
+    code: "4"
     name: ISO221-A.2-A.2.5-A.2.5.4
     order: 3
     framework:
@@ -1589,7 +1589,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.2.5.5
+    code: "5"
     name: ISO221-A.2-A.2.5-A.2.5.5
     order: 4
     framework:
@@ -1606,7 +1606,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.2.5.6
+    code: "6"
     name: ISO221-A.2-A.2.5-A.2.5.6
     order: 5
     framework:
@@ -1623,7 +1623,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.2.5.7
+    code: "7"
     name: ISO221-A.2-A.2.5-A.2.5.7
     order: 6
     framework:
@@ -1639,7 +1639,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.2.5.8
+    code: "8"
     name: ISO221-A.2-A.2.5-A.2.5.8
     order: 7
     framework:
@@ -1656,7 +1656,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.2.5.9
+    code: "9"
     name: ISO221-A.2-A.2.5-A.2.5.9
     order: 8
     framework:
@@ -1690,7 +1690,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.3.3
+    code: "3"
     name: ISO221-A.3-A.3.3
     order: 1
     framework:
@@ -1706,7 +1706,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.3.4
+    code: "4"
     name: ISO221-A.3-A.3.4
     order: 2
     framework:
@@ -1722,7 +1722,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.3.5
+    code: "5"
     name: ISO221-A.3-A.3.5
     order: 3
     framework:
@@ -1738,7 +1738,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.3.6
+    code: "6"
     name: ISO221-A.3-A.3.6
     order: 4
     framework:
@@ -1754,7 +1754,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.3.7
+    code: "7"
     name: ISO221-A.3-A.3.7
     order: 5
     framework:
@@ -1771,7 +1771,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.3.8
+    code: "8"
     name: ISO221-A.3-A.3.8
     order: 6
     framework:
@@ -1787,7 +1787,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.3.9
+    code: "9"
     name: ISO221-A.3-A.3.9
     order: 7
     framework:
@@ -1804,7 +1804,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.3.10
+    code: "10"
     name: ISO221-A.3-A.3.10
     order: 8
     framework:
@@ -1820,7 +1820,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.3.11
+    code: "11"
     name: ISO221-A.3-A.3.11
     order: 9
     framework:
@@ -1836,7 +1836,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.3.12
+    code: "12"
     name: ISO221-A.3-A.3.12
     order: 10
     framework:
@@ -1853,7 +1853,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.3.13
+    code: "13"
     name: ISO221-A.3-A.3.13
     order: 11
     framework:
@@ -1870,7 +1870,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.3.14
+    code: "14"
     name: ISO221-A.3-A.3.14
     order: 12
     framework:
@@ -1887,7 +1887,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.3.15
+    code: "15"
     name: ISO221-A.3-A.3.15
     order: 13
     framework:
@@ -1904,7 +1904,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.3.16
+    code: "16"
     name: ISO221-A.3-A.3.16
     order: 14
     framework:
@@ -1920,7 +1920,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.3.17
+    code: "17"
     name: ISO221-A.3-A.3.17
     order: 15
     framework:
@@ -1936,7 +1936,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.3.18
+    code: "18"
     name: ISO221-A.3-A.3.18
     order: 16
     framework:
@@ -1952,7 +1952,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.3.19
+    code: "19"
     name: ISO221-A.3-A.3.19
     order: 17
     framework:
@@ -1968,7 +1968,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.3.20
+    code: "20"
     name: ISO221-A.3-A.3.20
     order: 18
     framework:
@@ -1985,7 +1985,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.3.21
+    code: "21"
     name: ISO221-A.3-A.3.21
     order: 19
     framework:
@@ -2001,7 +2001,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.3.22
+    code: "22"
     name: ISO221-A.3-A.3.22
     order: 20
     framework:
@@ -2018,7 +2018,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.3.23
+    code: "23"
     name: ISO221-A.3-A.3.23
     order: 21
     framework:
@@ -2034,7 +2034,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.3.24
+    code: "24"
     name: ISO221-A.3-A.3.24
     order: 22
     framework:
@@ -2050,7 +2050,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.3.25
+    code: "25"
     name: ISO221-A.3-A.3.25
     order: 23
     framework:
@@ -2067,7 +2067,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.3.26
+    code: "26"
     name: ISO221-A.3-A.3.26
     order: 24
     framework:
@@ -2084,7 +2084,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.3.27
+    code: "27"
     name: ISO221-A.3-A.3.27
     order: 25
     framework:
@@ -2101,7 +2101,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.3.28
+    code: "28"
     name: ISO221-A.3-A.3.28
     order: 26
     framework:
@@ -2118,7 +2118,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.3.29
+    code: "29"
     name: ISO221-A.3-A.3.29
     order: 27
     framework:
@@ -2134,7 +2134,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.3.30
+    code: "30"
     name: ISO221-A.3-A.3.30
     order: 28
     framework:
@@ -2150,7 +2150,7 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: A.3.31
+    code: "31"
     name: ISO221-A.3-A.3.31
     order: 29
     framework:
