@@ -92,6 +92,7 @@ TEMPLATES = [
             'context_processors': [
                 'constance.context_processors.config',
                 'conformity.demo.demo_context',
+                'conformity.context_processors.application_version',
                 'django.template.context_processors.debug',
                 'django.template.context_processors.request',
                 'django.contrib.auth.context_processors.auth',
