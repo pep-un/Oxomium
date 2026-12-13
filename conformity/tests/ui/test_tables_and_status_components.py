@@ -146,6 +146,7 @@ class FrameworkCardListTests(TestCase):
         for icon in ("bi-building", "bi-translate", "bi-tag", "bi-bookmark"):
             self.assertContains(response, icon)
         self.assertContains(response, "Privacy")
+        Framework.objects.create(name="Framework without overview")
         response = self.client.get(reverse("conformity:framework_index"))
         self.assertContains(response, "No overview available for this framework.")
 
@@ -157,7 +158,7 @@ class FrameworkCardListTests(TestCase):
         )
         self.assertEqual(response.status_code, 200)
         self.assertNotContains(response, 'aria-label="Framework cards"')
-        self.assertContains(response, "No frameworks match the current filters.")
+        self.assertContains(response, "No results match the active filters.")
 
 
 class ActionStatusComponentTests(TestCase):

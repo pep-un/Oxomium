@@ -7,7 +7,8 @@
 
 {% if result_total_count %}
 <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mb-4" aria-label="Framework cards">
-    {% for framework in table.page.object_list %}
+    {% for row in table.page.object_list %}
+    {% with framework=row.record %}
     <div class="col">
         <article class="card framework-card border-top border-{{ framework.card_color }} h-100 shadow-sm">
             <header class="card-header framework-card-header bg-{{ framework.card_color }}-subtle text-{{ framework.card_color }}-emphasis py-3">
@@ -53,6 +54,7 @@
             </footer>
         </article>
     </div>
+    {% endwith %}
     {% endfor %}
 </div>
 {% if table.page.has_other_pages %}
