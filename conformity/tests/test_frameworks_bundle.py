@@ -19,7 +19,7 @@ class FrameworksBundleFixtureTests(TestCase):
         call_command('loadframeworks', verbosity=0)
 
         self.assertEqual(Framework.objects.count(), 38)
-        self.assertEqual(Requirement.objects.count(), 8461)
+        self.assertEqual(Requirement.objects.count(), 7070)
         self.assertEqual(Organization.objects.count(), 0)
         self.assertEqual(Conformity.objects.count(), 0)
         self.assertFalse(Framework.objects.filter(name='Oxomium Demonstration Security Framework').exists())
@@ -41,21 +41,21 @@ class FrameworksBundleFixtureTests(TestCase):
                     )
 
         iso_framework = Framework.objects.get_by_natural_key('ISO 27001')
-        iso_root = Requirement.objects.get_by_natural_key('27K1')
+        iso_root = Requirement.objects.get_by_natural_key('ISO27S22')
         self.assertEqual(iso_root.framework, iso_framework)
         self.assertEqual(iso_framework.version, 2022)
         self.assertEqual(iso_framework.type, Framework.Type.INTERNATIONAL)
         self.assertEqual(iso_root.get_descendants().count(), 128)
-        self.assertTrue(Requirement.objects.get_by_natural_key('27K1-4-4.1'))
-        self.assertTrue(Requirement.objects.get_by_natural_key('27K1-ANXA-A.5-A.5.1'))
+        self.assertTrue(Requirement.objects.get_by_natural_key('ISO27S22-4-1'))
+        self.assertTrue(Requirement.objects.get_by_natural_key('ISO27S22-A-5-1'))
 
         itil_framework = Framework.objects.get(name='ITIL 4 Management Practices')
         self.assertEqual(itil_framework.version, 4)
-        nis2_framework = Framework.objects.get(name='NIS 2 directive requirements')
-        self.assertEqual(nis2_framework.version, 2)
+        nis2_framework = Framework.objects.get(name='NIS2 — Directive (EU) 2022/2555 (Article 21)')
+        self.assertEqual(nis2_framework.version, 2022)
         self.assertEqual(nis2_framework.type, Framework.Type.LAW)
         self.assertEqual(
-            Framework.objects.get(name='EU Artificial Intelligence Act (AI Act)').type,
+            Framework.objects.get(name='Artificial Intelligence Act (AI Act) — Regulation (EU) 2024/1689').type,
             Framework.Type.LAW,
         )
 
@@ -65,7 +65,7 @@ class FrameworksBundleFixtureTests(TestCase):
             'conformity/fixtures/fixture-ISO-27001-2022-clauses.yaml',
             verbosity=0,
         )
-        existing_clause = Requirement.objects.get_by_natural_key('27K1-4-4.1')
+        existing_clause = Requirement.objects.get_by_natural_key('ISO27S22-4-1')
         original_clause_tree = (
             existing_clause.pk,
             existing_clause.level,
@@ -97,7 +97,7 @@ class FrameworksBundleFixtureTests(TestCase):
         existing_organization.refresh_from_db()
         existing_clause.refresh_from_db()
         iso_framework = Framework.objects.get_by_natural_key('ISO 27001')
-        iso_root = Requirement.objects.get_by_natural_key('27K1')
+        iso_root = Requirement.objects.get_by_natural_key('ISO27S22')
 
         self.assertEqual(existing_framework.name, 'Existing customer framework')
         self.assertEqual(existing_requirement.name, 'OLD')
@@ -117,5 +117,5 @@ class FrameworksBundleFixtureTests(TestCase):
         self.assertEqual(Framework.objects.filter(name='ISO 27001').count(), 1)
         self.assertEqual(Requirement.objects.filter(framework=iso_framework).count(), 129)
         self.assertEqual(Framework.objects.count(), 39)
-        self.assertEqual(Requirement.objects.count(), 8462)
+        self.assertEqual(Requirement.objects.count(), 7071)
         self.assertEqual(Organization.objects.count(), 1)
