@@ -35,8 +35,8 @@
 # Source copyright: This Agreement shall be governed in all respects by the substantive laws of Switzerland. Any controversy, claim, or dispute arising out of or relating to the Agreement shall be subject to the jurisdiction of the competent courts of the Canton of Geneva, the jurisdiction of the Swiss Federal Court being expressly reserved.
 - model: conformity.framework
   fields:
-    name: "GDPR checklist for data controllers (gdpr.eu)"
-    version: 0
+    name: "GDPR - Controller Checklist"
+    version: "0"
     publish_by: "gdpr.eu"
     type: RECO
     language: en
@@ -47,7 +47,8 @@
     name: "GDPRCHK"
     order: 1
     framework:
-    - "GDPR checklist for data controllers (gdpr.eu)"
+    - "GDPR - Controller Checklist"
+    - "0"
     parent: null
     title: GDPR checklist for data controllers
     description: GDPR.EU checklist for data controllers  (https://gdpr.eu/checklist/)
@@ -61,7 +62,8 @@
     name: "GDPRCHK-LBT"
     order: 1
     framework:
-    - "GDPR checklist for data controllers (gdpr.eu)"
+    - "GDPR - Controller Checklist"
+    - "0"
     parent:
     - "GDPRCHK"
     title: Lawful basis and transparency
@@ -76,7 +78,8 @@
     name: "GDPRCHK-LBT-01"
     order: 1
     framework:
-    - "GDPR checklist for data controllers (gdpr.eu)"
+    - "GDPR - Controller Checklist"
+    - "0"
     parent:
     - "GDPRCHK-LBT"
     title: Conduct an information audit to determine what information you process
@@ -103,7 +106,8 @@
     name: "GDPRCHK-LBT-02"
     order: 2
     framework:
-    - "GDPR checklist for data controllers (gdpr.eu)"
+    - "GDPR - Controller Checklist"
+    - "0"
     parent:
     - "GDPRCHK-LBT"
     title: Have a legal justification for your data processing activities.
@@ -125,7 +129,8 @@
     name: "GDPRCHK-LBT-03"
     order: 3
     framework:
-    - "GDPR checklist for data controllers (gdpr.eu)"
+    - "GDPR - Controller Checklist"
+    - "0"
     parent:
     - "GDPRCHK-LBT"
     title: Provide clear information about your data processing and legal justification
@@ -147,7 +152,8 @@
     name: "GDPRCHK-SEC"
     order: 2
     framework:
-    - "GDPR checklist for data controllers (gdpr.eu)"
+    - "GDPR - Controller Checklist"
+    - "0"
     parent:
     - "GDPRCHK"
     title: Data security
@@ -162,7 +168,8 @@
     name: "GDPRCHK-SEC-01"
     order: 1
     framework:
-    - "GDPR checklist for data controllers (gdpr.eu)"
+    - "GDPR - Controller Checklist"
+    - "0"
     parent:
     - "GDPRCHK-SEC"
     title: Take data protection into account at all times, from the moment you begin
@@ -186,7 +193,8 @@
     name: "GDPRCHK-SEC-02"
     order: 2
     framework:
-    - "GDPR checklist for data controllers (gdpr.eu)"
+    - "GDPR - Controller Checklist"
+    - "0"
     parent:
     - "GDPRCHK-SEC"
     title: Encrypt, pseudonymize, or anonymize personal data wherever possible.
@@ -204,7 +212,8 @@
     name: "GDPRCHK-SEC-03"
     order: 3
     framework:
-    - "GDPR checklist for data controllers (gdpr.eu)"
+    - "GDPR - Controller Checklist"
+    - "0"
     parent:
     - "GDPRCHK-SEC"
     title: Create an internal security policy for your team members, and build awareness
@@ -225,7 +234,8 @@
     name: "GDPRCHK-SEC-04"
     order: 4
     framework:
-    - "GDPR checklist for data controllers (gdpr.eu)"
+    - "GDPR - Controller Checklist"
+    - "0"
     parent:
     - "GDPRCHK-SEC"
     title: Know when to conduct a data protection impact assessment, and have a process
@@ -248,7 +258,8 @@
     name: "GDPRCHK-SEC-05"
     order: 5
     framework:
-    - "GDPR checklist for data controllers (gdpr.eu)"
+    - "GDPR - Controller Checklist"
+    - "0"
     parent:
     - "GDPRCHK-SEC"
     title: Have a process in place to notify the authorities and your data subjects
@@ -272,7 +283,8 @@
     name: "GDPRCHK-GOV"
     order: 3
     framework:
-    - "GDPR checklist for data controllers (gdpr.eu)"
+    - "GDPR - Controller Checklist"
+    - "0"
     parent:
     - "GDPRCHK"
     title: Accountability and governance
@@ -287,7 +299,8 @@
     name: "GDPRCHK-GOV-01"
     order: 1
     framework:
-    - "GDPR checklist for data controllers (gdpr.eu)"
+    - "GDPR - Controller Checklist"
+    - "0"
     parent:
     - "GDPRCHK-GOV"
     title: Designate someone responsible for ensuring GDPR compliance across your
@@ -306,7 +319,8 @@
     name: "GDPRCHK-GOV-02"
     order: 2
     framework:
-    - "GDPR checklist for data controllers (gdpr.eu)"
+    - "GDPR - Controller Checklist"
+    - "0"
     parent:
     - "GDPRCHK-GOV"
     title: Sign a data processing agreement between your organization and any third
@@ -327,7 +341,8 @@
     name: "GDPRCHK-GOV-03"
     order: 3
     framework:
-    - "GDPR checklist for data controllers (gdpr.eu)"
+    - "GDPR - Controller Checklist"
+    - "0"
     parent:
     - "GDPRCHK-GOV"
     title: If your organization is outside the EU, appoint a representative within
@@ -350,7 +365,8 @@
     name: "GDPRCHK-GOV-04"
     order: 4
     framework:
-    - "GDPR checklist for data controllers (gdpr.eu)"
+    - "GDPR - Controller Checklist"
+    - "0"
     parent:
     - "GDPRCHK-GOV"
     title: Appoint a Data Protection Officer (if necessary)
@@ -369,7 +385,8 @@
     name: "GDPRCHK-RIGHTS"
     order: 4
     framework:
-    - "GDPR checklist for data controllers (gdpr.eu)"
+    - "GDPR - Controller Checklist"
+    - "0"
     parent:
     - "GDPRCHK"
     title: Privacy rights
@@ -384,7 +401,8 @@
     name: "GDPRCHK-RIGHTS-01"
     order: 1
     framework:
-    - "GDPR checklist for data controllers (gdpr.eu)"
+    - "GDPR - Controller Checklist"
+    - "0"
     parent:
     - "GDPRCHK-RIGHTS"
     title: It's easy for your customers to request and receive all the information
@@ -406,7 +424,8 @@
     name: "GDPRCHK-RIGHTS-02"
     order: 2
     framework:
-    - "GDPR checklist for data controllers (gdpr.eu)"
+    - "GDPR - Controller Checklist"
+    - "0"
     parent:
     - "GDPRCHK-RIGHTS"
     title: It's easy for your customers to correct or update inaccurate or incomplete
@@ -426,7 +445,8 @@
     name: "GDPRCHK-RIGHTS-03"
     order: 3
     framework:
-    - "GDPR checklist for data controllers (gdpr.eu)"
+    - "GDPR - Controller Checklist"
+    - "0"
     parent:
     - "GDPRCHK-RIGHTS"
     title: It's easy for your customers to request to have their personal data deleted.
@@ -445,7 +465,8 @@
     name: "GDPRCHK-RIGHTS-04"
     order: 4
     framework:
-    - "GDPR checklist for data controllers (gdpr.eu)"
+    - "GDPR - Controller Checklist"
+    - "0"
     parent:
     - "GDPRCHK-RIGHTS"
     title: It's easy for your customers to ask you to stop processing their data.
@@ -465,7 +486,8 @@
     name: "GDPRCHK-RIGHTS-05"
     order: 5
     framework:
-    - "GDPR checklist for data controllers (gdpr.eu)"
+    - "GDPR - Controller Checklist"
+    - "0"
     parent:
     - "GDPRCHK-RIGHTS"
     title: It's easy for your customers to receive a copy of their personal data in
@@ -485,7 +507,8 @@
     name: "GDPRCHK-RIGHTS-06"
     order: 6
     framework:
-    - "GDPR checklist for data controllers (gdpr.eu)"
+    - "GDPR - Controller Checklist"
+    - "0"
     parent:
     - "GDPRCHK-RIGHTS"
     title: It's easy for your customers to object to you processing their data.
@@ -503,7 +526,8 @@
     name: "GDPRCHK-RIGHTS-07"
     order: 7
     framework:
-    - "GDPR checklist for data controllers (gdpr.eu)"
+    - "GDPR - Controller Checklist"
+    - "0"
     parent:
     - "GDPRCHK-RIGHTS"
     title: If you make decisions about people based on automated processes, you have
