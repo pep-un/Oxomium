@@ -126,7 +126,7 @@ class FrameworkCardListTests(TestCase):
         self.assertContains(response, "International Standard")
         self.assertContains(response, "0 requirements")
         self.assertContains(response, "framework-card-header")
-        self.assertContains(response, "framework-card-identifier badge rounded-1 bg-body-secondary text-body border")
+        self.assertContains(response, "framework-card-identifier badge rounded-1 text-bg-primary")
         self.assertContains(response, "framework-card-header bg-body-tertiary text-body")
         self.assertContains(response, "badge rounded-pill bg-body-tertiary text-body-secondary border")
         self.assertContains(response, "small text-body-secondary framework-card-requirement-count")
@@ -210,11 +210,11 @@ class FrameworkCardListTests(TestCase):
         self.assertContains(response, 'href="{}"'.format(
             reverse("conformity:framework_detail", args=[framework.pk])), count=1)
 
-    def test_cards_use_neutral_colors_for_different_framework_types(self):
+    def test_cards_use_consistent_colors_for_different_framework_types(self):
         Framework.objects.create(name="Legal framework", type=Framework.Type.LAW)
         response = self.client.get(reverse("conformity:framework_index"))
         self.assertContains(response, "framework-card-header bg-body-tertiary text-body", count=2)
-        self.assertContains(response, "framework-card-identifier badge rounded-1 bg-body-secondary text-body border", count=2)
+        self.assertContains(response, "framework-card-identifier badge rounded-1 text-bg-primary", count=2)
         self.assertContains(response, "btn btn-primary px-4 py-2 framework-card-read-more", count=2)
         self.assertNotContains(response, "framework-card border-top")
         self.assertNotContains(response, "framework-card-header bg-warning-subtle")

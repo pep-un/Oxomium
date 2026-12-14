@@ -12,7 +12,7 @@
     <div class="col">
         <article class="card framework-card h-100 shadow-sm">
             <header class="card-header framework-card-header bg-body-tertiary text-body py-3">
-                <span class="framework-card-identifier badge rounded-1 bg-body-secondary text-body border mb-2" aria-label="Framework identifier: {{ framework.card_identifier }}">{{ framework.card_identifier }}</span>
+                <span class="framework-card-identifier badge rounded-1 text-bg-primary mb-2" aria-label="Framework identifier: {{ framework.card_identifier }}">{{ framework.card_identifier }}</span>
                 <h2 class="h5 card-title mb-2 fw-semibold">{{ framework.name }}</h2>
                 <div class="d-flex flex-wrap align-items-center gap-2 small text-body-secondary framework-card-metadata" aria-label="Framework metadata">
                     <span><i class="bi bi-calendar me-1" aria-hidden="true"></i>Version {{ framework.version|default:"—" }}</span>
