@@ -1,17 +1,18 @@
 - model: conformity.framework
   fields:
-    name: NIST Cybersecurity Framework
-    version: 1
-    publish_by: NIST
-    type: NAT
+    name: "Cybersecurity Framework - Legacy"
+    version: "1"
+    publish_by: "NIST"
+    type: RECO
     language: en
 - model: conformity.requirement
   fields:
-    code: NIST
-    name: NIST
+    code: "CSFLEG"
+    name: "CSFLEG"
     order: 1
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent: null
     title: NIST Framework
     description: ''
@@ -21,13 +22,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID
-    name: NIST-ID
+    code: "ID"
+    name: "CSFLEG-ID"
     order: 1
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST
+    - "CSFLEG"
     title: Identity
     description: ''
     level: 1
@@ -36,13 +38,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AM
-    name: NIST-ID-AM
+    code: "AM"
+    name: "CSFLEG-ID-AM"
     order: 1
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-ID
+    - "CSFLEG-ID"
     title: Asset Management
     description: The data, personnel, devices, systems, and facilities that enable the organization to achieve business purposes
       are identified and managed consistent with their relative importance to organizational objectives and the organization’s
@@ -53,13 +56,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
-    name: NIST-ID-AM-1
+    code: "1"
+    name: "CSFLEG-ID-AM-1"
     order: 1
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-ID-AM
+    - "CSFLEG-ID-AM"
     title: Physical devices and systems within the organization are inventoried
     description: ''
     level: 3
@@ -68,13 +72,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
-    name: NIST-ID-AM-2
+    code: "2"
+    name: "CSFLEG-ID-AM-2"
     order: 2
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-ID-AM
+    - "CSFLEG-ID-AM"
     title: Software platforms and applications within the organization are inventoried
     description: ''
     level: 3
@@ -83,13 +88,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3'
-    name: NIST-ID-AM-3
+    code: "3"
+    name: "CSFLEG-ID-AM-3"
     order: 3
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-ID-AM
+    - "CSFLEG-ID-AM"
     title: Organizational communication and data flows are mapped
     description: ''
     level: 3
@@ -98,13 +104,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4'
-    name: NIST-ID-AM-4
+    code: "4"
+    name: "CSFLEG-ID-AM-4"
     order: 4
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-ID-AM
+    - "CSFLEG-ID-AM"
     title: External information systems are catalogued
     description: ''
     level: 3
@@ -113,13 +120,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5'
-    name: NIST-ID-AM-5
+    code: "5"
+    name: "CSFLEG-ID-AM-5"
     order: 5
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-ID-AM
+    - "CSFLEG-ID-AM"
     title: Resources (e.g., hardware, devices, data, time, personnel, and software) are prioritized based on their classification,
       criticality, and business value
     description: ''
@@ -129,13 +137,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6'
-    name: NIST-ID-AM-6
+    code: "6"
+    name: "CSFLEG-ID-AM-6"
     order: 6
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-ID-AM
+    - "CSFLEG-ID-AM"
     title: Cybersecurity roles and responsibilities for the entire workforce and third-party stakeholders (e.g., suppliers,
       customers, partners) are established
     description: ''
@@ -145,13 +154,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: BE
-    name: NIST-ID-BE
+    code: "BE"
+    name: "CSFLEG-ID-BE"
     order: 2
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-ID
+    - "CSFLEG-ID"
     title: Business Environment
     description: The organization’s mission, objectives, stakeholders, and activities are understood and prioritized; this
       information is used to inform cybersecurity roles, responsibilities, and risk management decisions.
@@ -161,13 +171,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
-    name: NIST-ID-BE-1
+    code: "1"
+    name: "CSFLEG-ID-BE-1"
     order: 1
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-ID-BE
+    - "CSFLEG-ID-BE"
     title: The organization’s role in the supply chain is identified and communicated
     description: ''
     level: 3
@@ -176,13 +187,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
-    name: NIST-ID-BE-2
+    code: "2"
+    name: "CSFLEG-ID-BE-2"
     order: 2
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-ID-BE
+    - "CSFLEG-ID-BE"
     title: The organization’s place in critical infrastructure and its industry sector is identified and communicated
     description: ''
     level: 3
@@ -191,13 +203,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3'
-    name: NIST-ID-BE-3
+    code: "3"
+    name: "CSFLEG-ID-BE-3"
     order: 3
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-ID-BE
+    - "CSFLEG-ID-BE"
     title: Priorities for organizational mission, objectives, and activities are established and communicated
     description: ''
     level: 3
@@ -206,13 +219,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4'
-    name: NIST-ID-BE-4
+    code: "4"
+    name: "CSFLEG-ID-BE-4"
     order: 4
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-ID-BE
+    - "CSFLEG-ID-BE"
     title: Dependencies and critical functions for delivery of critical services are established
     description: ''
     level: 3
@@ -221,13 +235,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5'
-    name: NIST-ID-BE-5
+    code: "5"
+    name: "CSFLEG-ID-BE-5"
     order: 5
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-ID-BE
+    - "CSFLEG-ID-BE"
     title: Resilience requirements to support delivery of critical services are established for all operating states (e.g.
       under duress/attack, during recovery, normal operations)
     description: ''
@@ -237,13 +252,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV
-    name: NIST-ID-GV
-    order: 2
+    code: "GV"
+    name: "CSFLEG-ID-GV"
+    order: 3
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-ID
+    - "CSFLEG-ID"
     title: Governance
     description: The policies, procedures, and processes to manage and monitor the organization’s regulatory, legal, risk,
       environmental, and operational requirements are understood and inform the management of cybersecurity risk.
@@ -253,13 +269,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
-    name: NIST-ID-GV-1
+    code: "1"
+    name: "CSFLEG-ID-GV-1"
     order: 1
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-ID-GV
+    - "CSFLEG-ID-GV"
     title: Organizational cybersecurity policy is established and communicated
     description: ''
     level: 3
@@ -268,13 +285,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
-    name: NIST-ID-GV-2
+    code: "2"
+    name: "CSFLEG-ID-GV-2"
     order: 2
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-ID-GV
+    - "CSFLEG-ID-GV"
     title: Cybersecurity roles and responsibilities are coordinated and aligned with internal roles and external partners
     description: ''
     level: 3
@@ -283,13 +301,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3'
-    name: NIST-ID-GV-3
+    code: "3"
+    name: "CSFLEG-ID-GV-3"
     order: 3
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-ID-GV
+    - "CSFLEG-ID-GV"
     title: Legal and regulatory requirements regarding cybersecurity, including privacy and civil liberties obligations, are
       understood and managed
     description: ''
@@ -299,13 +318,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4'
-    name: NIST-ID-GV-4
+    code: "4"
+    name: "CSFLEG-ID-GV-4"
     order: 4
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-ID-GV
+    - "CSFLEG-ID-GV"
     title: Governance and risk management processes address cybersecurity risks
     description: ''
     level: 3
@@ -314,13 +334,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: RA
-    name: NIST-ID-RA
-    order: 3
+    code: "RA"
+    name: "CSFLEG-ID-RA"
+    order: 4
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-ID
+    - "CSFLEG-ID"
     title: Risk Assessment
     description: The organization understands the cybersecurity risk to organizational operations (including mission, functions,
       image, or reputation), organizational assets, and individuals.
@@ -330,13 +351,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
-    name: NIST-ID-RA-1
+    code: "1"
+    name: "CSFLEG-ID-RA-1"
     order: 1
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-ID-RA
+    - "CSFLEG-ID-RA"
     title: Asset vulnerabilities are identified and documented
     description: ''
     level: 3
@@ -345,13 +367,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
-    name: NIST-ID-RA-2
+    code: "2"
+    name: "CSFLEG-ID-RA-2"
     order: 2
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-ID-RA
+    - "CSFLEG-ID-RA"
     title: Cyber threat intelligence is received from information sharing forums and sources
     description: ''
     level: 3
@@ -360,13 +383,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3'
-    name: NIST-ID-RA-3
+    code: "3"
+    name: "CSFLEG-ID-RA-3"
     order: 3
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-ID-RA
+    - "CSFLEG-ID-RA"
     title: Threats, both internal and external, are identified and documented
     description: ''
     level: 3
@@ -375,13 +399,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4'
-    name: NIST-ID-RA-4
+    code: "4"
+    name: "CSFLEG-ID-RA-4"
     order: 4
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-ID-RA
+    - "CSFLEG-ID-RA"
     title: Potential business impacts and likelihoods are identified
     description: ''
     level: 3
@@ -390,13 +415,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5'
-    name: NIST-ID-RA-5
+    code: "5"
+    name: "CSFLEG-ID-RA-5"
     order: 5
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-ID-RA
+    - "CSFLEG-ID-RA"
     title: Threats, vulnerabilities, likelihoods, and impacts are used to determine risk
     description: ''
     level: 3
@@ -405,13 +431,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6'
-    name: NIST-ID-RA-6
+    code: "6"
+    name: "CSFLEG-ID-RA-6"
     order: 6
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-ID-RA
+    - "CSFLEG-ID-RA"
     title: Risk responses are identified and prioritized
     description: ''
     level: 3
@@ -420,13 +447,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: RM
-    name: NIST-ID-RM
-    order: 4
+    code: "RM"
+    name: "CSFLEG-ID-RM"
+    order: 5
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-ID
+    - "CSFLEG-ID"
     title: Risk Management Strategy
     description: The organization’s priorities, constraints, risk tolerances, and assumptions are established and used to
       support operational risk decisions.
@@ -436,13 +464,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
-    name: NIST-ID-RM-1
+    code: "1"
+    name: "CSFLEG-ID-RM-1"
     order: 1
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-ID-RM
+    - "CSFLEG-ID-RM"
     title: Risk management processes are established, managed, and agreed to by organizational stakeholders
     description: ''
     level: 3
@@ -451,13 +480,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
-    name: NIST-ID-RM-2
+    code: "2"
+    name: "CSFLEG-ID-RM-2"
     order: 2
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-ID-RM
+    - "CSFLEG-ID-RM"
     title: Organizational risk tolerance is determined and clearly expressed
     description: ''
     level: 3
@@ -466,13 +496,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3'
-    name: NIST-ID-RM-3
+    code: "3"
+    name: "CSFLEG-ID-RM-3"
     order: 3
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-ID-RM
+    - "CSFLEG-ID-RM"
     title: The organization’s determination of risk tolerance is informed by its role in critical infrastructure and sector
       specific risk analysis
     description: ''
@@ -482,13 +513,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SC
-    name: NIST-ID-SC
-    order: 5
+    code: "SC"
+    name: "CSFLEG-ID-SC"
+    order: 6
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-ID
+    - "CSFLEG-ID"
     title: Supply Chain Risk Management
     description: The organization’s priorities, constraints, risk tolerances, and assumptions are established and used to
       support risk decisions associated with managing supply chain risk. The organization has established and implemented
@@ -499,13 +531,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
-    name: NIST-ID-SC-1
+    code: "1"
+    name: "CSFLEG-ID-SC-1"
     order: 1
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-ID-SC
+    - "CSFLEG-ID-SC"
     title: Cyber supply chain risk management processes are identified, established, assessed, managed, and agreed to by organizational
       stakeholders
     description: ''
@@ -515,13 +548,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
-    name: NIST-ID-SC-2
+    code: "2"
+    name: "CSFLEG-ID-SC-2"
     order: 2
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-ID-SC
+    - "CSFLEG-ID-SC"
     title: Suppliers and third party partners of information systems, components, and services are identified, prioritized,
       and assessed using a cyber supply chain risk assessment process
     description: ''
@@ -531,13 +565,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3'
-    name: NIST-ID-SC-3
+    code: "3"
+    name: "CSFLEG-ID-SC-3"
     order: 3
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-ID-SC
+    - "CSFLEG-ID-SC"
     title: Contracts with suppliers and third-party partners are used to implement appropriate measures designed to meet the
       objectives of an organization’s cybersecurity program and Cyber Supply Chain Risk Management Plan.
     description: ''
@@ -547,13 +582,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4'
-    name: NIST-ID-SC-4
+    code: "4"
+    name: "CSFLEG-ID-SC-4"
     order: 4
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-ID-SC
+    - "CSFLEG-ID-SC"
     title: Suppliers and third-party partners are routinely assessed using audits, test results, or other forms of evaluations
       to confirm they are meeting their contractual obligations.
     description: ''
@@ -563,13 +599,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5'
-    name: NIST-ID-SC-5
+    code: "5"
+    name: "CSFLEG-ID-SC-5"
     order: 5
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-ID-SC
+    - "CSFLEG-ID-SC"
     title: Response and recovery planning and testing are conducted with suppliers and third-party providers
     description: ''
     level: 3
@@ -578,13 +615,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR
-    name: NIST-PR
+    code: "PR"
+    name: "CSFLEG-PR"
     order: 2
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST
+    - "CSFLEG"
     title: Protect
     description: ''
     level: 1
@@ -593,13 +631,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AC
-    name: NIST-PR-AC
+    code: "AC"
+    name: "CSFLEG-PR-AC"
     order: 1
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR
+    - "CSFLEG-PR"
     title: Identity Management, Authentication and Access Control
     description: Access to physical and logical assets and associated facilities is limited to authorized users, processes,
       and devices, and is managed consistent with the assessed risk of unauthorized access to authorized activities and transactions.
@@ -609,13 +648,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
-    name: NIST-PR-AC-1
+    code: "1"
+    name: "CSFLEG-PR-AC-1"
     order: 1
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-AC
+    - "CSFLEG-PR-AC"
     title: Identities and credentials are issued, managed, verified, revoked, and audited for authorized devices, users and
       processes
     description: ''
@@ -625,13 +665,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
-    name: NIST-PR-AC-2
+    code: "2"
+    name: "CSFLEG-PR-AC-2"
     order: 2
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-AC
+    - "CSFLEG-PR-AC"
     title: Physical access to assets is managed and protected
     description: ''
     level: 3
@@ -640,13 +681,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3'
-    name: NIST-PR-AC-3
+    code: "3"
+    name: "CSFLEG-PR-AC-3"
     order: 3
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-AC
+    - "CSFLEG-PR-AC"
     title: Remote access is managed
     description: ''
     level: 3
@@ -655,13 +697,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4'
-    name: NIST-PR-AC-4
+    code: "4"
+    name: "CSFLEG-PR-AC-4"
     order: 4
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-AC
+    - "CSFLEG-PR-AC"
     title: Access permissions and authorizations are managed, incorporating the principles of least privilege and separation
       of duties
     description: ''
@@ -671,13 +714,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5'
-    name: NIST-PR-AC-5
+    code: "5"
+    name: "CSFLEG-PR-AC-5"
     order: 5
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-AC
+    - "CSFLEG-PR-AC"
     title: Network integrity is protected (e.g., network segregation, network segmentation)
     description: ''
     level: 3
@@ -686,13 +730,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6'
-    name: NIST-PR-AC-6
+    code: "6"
+    name: "CSFLEG-PR-AC-6"
     order: 6
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-AC
+    - "CSFLEG-PR-AC"
     title: Identities are proofed and bound to credentials and asserted in interactions
     description: ''
     level: 3
@@ -701,13 +746,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '7'
-    name: NIST-PR-AC-7
+    code: "7"
+    name: "CSFLEG-PR-AC-7"
     order: 7
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-AC
+    - "CSFLEG-PR-AC"
     title: Users, devices, and other assets are authenticated (e.g., single-factor, multi-factor) commensurate with the risk
       of the transaction (e.g., individuals’ security and privacy risks and other organizational risks)
     description: ''
@@ -717,13 +763,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AT
-    name: NIST-PR-AT
+    code: "AT"
+    name: "CSFLEG-PR-AT"
     order: 2
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR
+    - "CSFLEG-PR"
     title: Awareness and Training
     description: The organization’s personnel and partners are provided cybersecurity awareness education and are trained
       to perform their cybersecurity-related duties and responsibilities consistent with related policies, procedures, and
@@ -734,13 +781,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
-    name: NIST-PR-AT-1
+    code: "1"
+    name: "CSFLEG-PR-AT-1"
     order: 1
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-AT
+    - "CSFLEG-PR-AT"
     title: All users are informed and trained
     description: ''
     level: 3
@@ -749,13 +797,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
-    name: NIST-PR-AT-2
+    code: "2"
+    name: "CSFLEG-PR-AT-2"
     order: 2
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-AT
+    - "CSFLEG-PR-AT"
     title: Privileged users understand their roles and responsibilities
     description: ''
     level: 3
@@ -764,13 +813,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3'
-    name: NIST-PR-AT-3
+    code: "3"
+    name: "CSFLEG-PR-AT-3"
     order: 3
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-AT
+    - "CSFLEG-PR-AT"
     title: Third-party stakeholders (e.g., suppliers, customers, partners) understand their roles and responsibilities
     description: ''
     level: 3
@@ -779,13 +829,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4'
-    name: NIST-PR-AT-4
+    code: "4"
+    name: "CSFLEG-PR-AT-4"
     order: 4
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-AT
+    - "CSFLEG-PR-AT"
     title: Senior executives understand their roles and responsibilities
     description: ''
     level: 3
@@ -794,13 +845,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5'
-    name: NIST-PR-AT-5
+    code: "5"
+    name: "CSFLEG-PR-AT-5"
     order: 5
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-AT
+    - "CSFLEG-PR-AT"
     title: Physical and cybersecurity personnel understand their roles and responsibilities
     description: ''
     level: 3
@@ -809,13 +861,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: DS
-    name: NIST-PR-DS
+    code: "DS"
+    name: "CSFLEG-PR-DS"
     order: 3
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR
+    - "CSFLEG-PR"
     title: Data Security
     description: Information and records (data) are managed consistent with the organization’s risk strategy to protect the
       confidentiality, integrity, and availability of information.
@@ -825,13 +878,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
-    name: NIST-PR-DS-1
+    code: "1"
+    name: "CSFLEG-PR-DS-1"
     order: 1
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-DS
+    - "CSFLEG-PR-DS"
     title: Data-at-rest is protected
     description: ''
     level: 3
@@ -840,13 +894,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
-    name: NIST-PR-DS-2
+    code: "2"
+    name: "CSFLEG-PR-DS-2"
     order: 2
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-DS
+    - "CSFLEG-PR-DS"
     title: Data-in-transit is protected
     description: ''
     level: 3
@@ -855,13 +910,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3'
-    name: NIST-PR-DS-3
+    code: "3"
+    name: "CSFLEG-PR-DS-3"
     order: 3
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-DS
+    - "CSFLEG-PR-DS"
     title: Assets are formally managed throughout removal, transfers, and disposition
     description: ''
     level: 3
@@ -870,13 +926,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4'
-    name: NIST-PR-DS-4
+    code: "4"
+    name: "CSFLEG-PR-DS-4"
     order: 4
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-DS
+    - "CSFLEG-PR-DS"
     title: Adequate capacity to ensure availability is maintained
     description: ''
     level: 3
@@ -885,13 +942,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5'
-    name: NIST-PR-DS-5
+    code: "5"
+    name: "CSFLEG-PR-DS-5"
     order: 5
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-DS
+    - "CSFLEG-PR-DS"
     title: Protections against data leaks are implemented
     description: ''
     level: 3
@@ -900,13 +958,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6'
-    name: NIST-PR-DS-6
+    code: "6"
+    name: "CSFLEG-PR-DS-6"
     order: 6
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-DS
+    - "CSFLEG-PR-DS"
     title: Integrity checking mechanisms are used to verify software, firmware, and information integrity
     description: ''
     level: 3
@@ -915,13 +974,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '7'
-    name: NIST-PR-DS-7
+    code: "7"
+    name: "CSFLEG-PR-DS-7"
     order: 7
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-DS
+    - "CSFLEG-PR-DS"
     title: The development and testing environment(s) are separate from the production environment
     description: ''
     level: 3
@@ -930,13 +990,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '8'
-    name: NIST-PR-DS-8
+    code: "8"
+    name: "CSFLEG-PR-DS-8"
     order: 8
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-DS
+    - "CSFLEG-PR-DS"
     title: Integrity checking mechanisms are used to verify hardware integrity
     description: ''
     level: 3
@@ -945,13 +1006,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IP
-    name: NIST-PR-IP
+    code: "IP"
+    name: "CSFLEG-PR-IP"
     order: 4
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR
+    - "CSFLEG-PR"
     title: Information Protection Processes and Procedures
     description: Security policies (that address purpose, scope, roles, responsibilities, management commitment, and coordination
       among organizational entities), processes, and procedures are maintained and used to manage protection of information
@@ -962,13 +1024,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
-    name: NIST-PR-IP-1
+    code: "1"
+    name: "CSFLEG-PR-IP-1"
     order: 1
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-IP
+    - "CSFLEG-PR-IP"
     title: A baseline configuration of information technology/industrial control systems is created and maintained incorporating
       security principles (e.g. concept of least functionality)
     description: ''
@@ -978,13 +1041,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
-    name: NIST-PR-IP-2
+    code: "2"
+    name: "CSFLEG-PR-IP-2"
     order: 2
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-IP
+    - "CSFLEG-PR-IP"
     title: A System Development Life Cycle to manage systems is implemented
     description: ''
     level: 3
@@ -993,13 +1057,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3'
-    name: NIST-PR-IP-3
+    code: "3"
+    name: "CSFLEG-PR-IP-3"
     order: 3
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-IP
+    - "CSFLEG-PR-IP"
     title: Configuration change control processes are in place
     description: ''
     level: 3
@@ -1008,13 +1073,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4'
-    name: NIST-PR-IP-4
+    code: "4"
+    name: "CSFLEG-PR-IP-4"
     order: 4
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-IP
+    - "CSFLEG-PR-IP"
     title: Backups of information are conducted, maintained, and tested
     description: ''
     level: 3
@@ -1023,13 +1089,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5'
-    name: NIST-PR-IP-5
+    code: "5"
+    name: "CSFLEG-PR-IP-5"
     order: 5
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-IP
+    - "CSFLEG-PR-IP"
     title: Policy and regulations regarding the physical operating environment for organizational assets are met
     description: ''
     level: 3
@@ -1038,13 +1105,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6'
-    name: NIST-PR-IP-6
+    code: "6"
+    name: "CSFLEG-PR-IP-6"
     order: 6
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-IP
+    - "CSFLEG-PR-IP"
     title: Data is destroyed according to policy
     description: ''
     level: 3
@@ -1053,13 +1121,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '7'
-    name: NIST-PR-IP-7
+    code: "7"
+    name: "CSFLEG-PR-IP-7"
     order: 7
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-IP
+    - "CSFLEG-PR-IP"
     title: Protection processes are improved
     description: ''
     level: 3
@@ -1068,13 +1137,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '8'
-    name: NIST-PR-IP-8
+    code: "8"
+    name: "CSFLEG-PR-IP-8"
     order: 8
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-IP
+    - "CSFLEG-PR-IP"
     title: Effectiveness of protection technologies is shared
     description: ''
     level: 3
@@ -1083,13 +1153,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '9'
-    name: NIST-PR-IP-9
+    code: "9"
+    name: "CSFLEG-PR-IP-9"
     order: 9
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-IP
+    - "CSFLEG-PR-IP"
     title: Response plans (Incident Response and Business Continuity) and recovery plans (Incident Recovery and Disaster Recovery)
       are in place and managed
     description: ''
@@ -1099,13 +1170,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '10'
-    name: NIST-PR-IP-10
+    code: "10"
+    name: "CSFLEG-PR-IP-10"
     order: 10
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-IP
+    - "CSFLEG-PR-IP"
     title: Response and recovery plans are tested
     description: ''
     level: 3
@@ -1114,13 +1186,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '11'
-    name: NIST-PR-IP-11
+    code: "11"
+    name: "CSFLEG-PR-IP-11"
     order: 11
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-IP
+    - "CSFLEG-PR-IP"
     title: Cybersecurity is included in human resources practices (e.g., unprovisioning, personnel screening)
     description: ''
     level: 3
@@ -1129,13 +1202,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '12'
-    name: NIST-PR-IP-12
+    code: "12"
+    name: "CSFLEG-PR-IP-12"
     order: 12
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-IP
+    - "CSFLEG-PR-IP"
     title: A vulnerability management plan is developed and implemented
     description: ''
     level: 3
@@ -1144,13 +1218,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MA
-    name: NIST-PR-MA
+    code: "MA"
+    name: "CSFLEG-PR-MA"
     order: 5
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR
+    - "CSFLEG-PR"
     title: Maintenance
     description: Maintenance and repairs of industrial control and information system components are performed consistent
       with policies and procedures.
@@ -1160,13 +1235,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
-    name: NIST-PR-MA-1
+    code: "1"
+    name: "CSFLEG-PR-MA-1"
     order: 1
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-MA
+    - "CSFLEG-PR-MA"
     title: Maintenance and repair of organizational assets are performed and logged, with approved and controlled tools
     description: ''
     level: 3
@@ -1175,13 +1251,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
-    name: NIST-PR-MA-2
+    code: "2"
+    name: "CSFLEG-PR-MA-2"
     order: 2
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-MA
+    - "CSFLEG-PR-MA"
     title: Remote maintenance of organizational assets is approved, logged, and performed in a manner that prevents unauthorized
       access
     description: ''
@@ -1191,13 +1268,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PT
-    name: NIST-PR-PT
+    code: "PT"
+    name: "CSFLEG-PR-PT"
     order: 6
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR
+    - "CSFLEG-PR"
     title: Protective Technology
     description: Technical security solutions are managed to ensure the security and resilience of systems and assets, consistent
       with related policies, procedures, and agreements.
@@ -1207,13 +1285,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
-    name: NIST-PR-PT-1
+    code: "1"
+    name: "CSFLEG-PR-PT-1"
     order: 1
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-PT
+    - "CSFLEG-PR-PT"
     title: Audit/log records are determined, documented, implemented, and reviewed in accordance with policy
     description: ''
     level: 3
@@ -1222,13 +1301,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
-    name: NIST-PR-PT-2
+    code: "2"
+    name: "CSFLEG-PR-PT-2"
     order: 2
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-PT
+    - "CSFLEG-PR-PT"
     title: Removable media is protected and its use restricted according to policy
     description: ''
     level: 3
@@ -1237,13 +1317,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3'
-    name: NIST-PR-PT-3
+    code: "3"
+    name: "CSFLEG-PR-PT-3"
     order: 3
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-PT
+    - "CSFLEG-PR-PT"
     title: The principle of least functionality is incorporated by configuring systems to provide only essential capabilities
     description: ''
     level: 3
@@ -1252,13 +1333,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4'
-    name: NIST-PR-PT-4
+    code: "4"
+    name: "CSFLEG-PR-PT-4"
     order: 4
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-PT
+    - "CSFLEG-PR-PT"
     title: Communications and control networks are protected
     description: ''
     level: 3
@@ -1267,13 +1349,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5'
-    name: NIST-PR-PT-5
+    code: "5"
+    name: "CSFLEG-PR-PT-5"
     order: 5
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-PR-PT
+    - "CSFLEG-PR-PT"
     title: Mechanisms (e.g., failsafe, load balancing, hot swap) are implemented to achieve resilience requirements in normal
       and adverse situations
     description: ''
@@ -1283,13 +1366,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: DE
-    name: NIST-DE
+    code: "DE"
+    name: "CSFLEG-DE"
     order: 3
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST
+    - "CSFLEG"
     title: Detect
     description: ''
     level: 1
@@ -1298,13 +1382,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AE
-    name: NIST-DE-AE
+    code: "AE"
+    name: "CSFLEG-DE-AE"
     order: 1
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-DE
+    - "CSFLEG-DE"
     title: Anomalies and Events
     description: Anomalous activity is detected and the potential impact of events is understood.
     level: 2
@@ -1313,13 +1398,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
-    name: NIST-DE-AE-1
+    code: "1"
+    name: "CSFLEG-DE-AE-1"
     order: 1
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-DE-AE
+    - "CSFLEG-DE-AE"
     title: A baseline of network operations and expected data flows for users and systems is established and managed
     description: ''
     level: 3
@@ -1328,13 +1414,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
-    name: NIST-DE-AE-2
+    code: "2"
+    name: "CSFLEG-DE-AE-2"
     order: 2
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-DE-AE
+    - "CSFLEG-DE-AE"
     title: Detected events are analyzed to understand attack targets and methods
     description: ''
     level: 3
@@ -1343,13 +1430,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3'
-    name: NIST-DE-AE-3
+    code: "3"
+    name: "CSFLEG-DE-AE-3"
     order: 3
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-DE-AE
+    - "CSFLEG-DE-AE"
     title: Event data are collected and correlated from multiple sources and sensors
     description: ''
     level: 3
@@ -1358,13 +1446,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4'
-    name: NIST-DE-AE-4
+    code: "4"
+    name: "CSFLEG-DE-AE-4"
     order: 4
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-DE-AE
+    - "CSFLEG-DE-AE"
     title: Impact of events is determined
     description: ''
     level: 3
@@ -1373,13 +1462,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5'
-    name: NIST-DE-AE-5
+    code: "5"
+    name: "CSFLEG-DE-AE-5"
     order: 5
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-DE-AE
+    - "CSFLEG-DE-AE"
     title: Incident alert thresholds are established
     description: ''
     level: 3
@@ -1388,13 +1478,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM
-    name: NIST-DE-CM
+    code: "CM"
+    name: "CSFLEG-DE-CM"
     order: 2
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-DE
+    - "CSFLEG-DE"
     title: Security Continuous Monitoring
     description: The information system and assets are monitored to identify cybersecurity events and verify the effectiveness
       of protective measures.
@@ -1404,13 +1495,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
-    name: NIST-DE-CM-1
+    code: "1"
+    name: "CSFLEG-DE-CM-1"
     order: 1
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-DE-CM
+    - "CSFLEG-DE-CM"
     title: The network is monitored to detect potential cybersecurity events
     description: ''
     level: 3
@@ -1419,13 +1511,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
-    name: NIST-DE-CM-2
+    code: "2"
+    name: "CSFLEG-DE-CM-2"
     order: 2
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-DE-CM
+    - "CSFLEG-DE-CM"
     title: The physical environment is monitored to detect potential cybersecurity events
     description: ''
     level: 3
@@ -1434,13 +1527,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3'
-    name: NIST-DE-CM-3
+    code: "3"
+    name: "CSFLEG-DE-CM-3"
     order: 3
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-DE-CM
+    - "CSFLEG-DE-CM"
     title: Personnel activity is monitored to detect potential cybersecurity events
     description: ''
     level: 3
@@ -1449,13 +1543,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4'
-    name: NIST-DE-CM-4
+    code: "4"
+    name: "CSFLEG-DE-CM-4"
     order: 4
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-DE-CM
+    - "CSFLEG-DE-CM"
     title: Malicious code is detected
     description: ''
     level: 3
@@ -1464,13 +1559,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5'
-    name: NIST-DE-CM-5
+    code: "5"
+    name: "CSFLEG-DE-CM-5"
     order: 5
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-DE-CM
+    - "CSFLEG-DE-CM"
     title: Unauthorized mobile code is detected
     description: ''
     level: 3
@@ -1479,13 +1575,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6'
-    name: NIST-DE-CM-6
+    code: "6"
+    name: "CSFLEG-DE-CM-6"
     order: 6
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-DE-CM
+    - "CSFLEG-DE-CM"
     title: External service provider activity is monitored to detect potential cybersecurity events
     description: ''
     level: 3
@@ -1494,13 +1591,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '7'
-    name: NIST-DE-CM-7
+    code: "7"
+    name: "CSFLEG-DE-CM-7"
     order: 7
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-DE-CM
+    - "CSFLEG-DE-CM"
     title: Monitoring for unauthorized personnel, connections, devices, and software is performed
     description: ''
     level: 3
@@ -1509,13 +1607,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '8'
-    name: NIST-DE-CM-8
+    code: "8"
+    name: "CSFLEG-DE-CM-8"
     order: 8
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-DE-CM
+    - "CSFLEG-DE-CM"
     title: Vulnerability scans are performed
     description: ''
     level: 3
@@ -1524,13 +1623,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: DP
-    name: NIST-DE-DP
+    code: "DP"
+    name: "CSFLEG-DE-DP"
     order: 3
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-DE
+    - "CSFLEG-DE"
     title: Detection Processes
     description: Detection processes and procedures are maintained and tested to ensure awareness of anomalous events.
     level: 2
@@ -1539,13 +1639,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
-    name: NIST-DE-DP-1
+    code: "1"
+    name: "CSFLEG-DE-DP-1"
     order: 1
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-DE-DP
+    - "CSFLEG-DE-DP"
     title: Roles and responsibilities for detection are well defined to ensure accountability
     description: ''
     level: 3
@@ -1554,13 +1655,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
-    name: NIST-DE-DP-2
+    code: "2"
+    name: "CSFLEG-DE-DP-2"
     order: 2
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-DE-DP
+    - "CSFLEG-DE-DP"
     title: Detection activities comply with all applicable requirements
     description: ''
     level: 3
@@ -1569,13 +1671,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3'
-    name: NIST-DE-DP-3
+    code: "3"
+    name: "CSFLEG-DE-DP-3"
     order: 3
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-DE-DP
+    - "CSFLEG-DE-DP"
     title: Detection processes are tested
     description: ''
     level: 3
@@ -1584,13 +1687,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4'
-    name: NIST-DE-DP-4
+    code: "4"
+    name: "CSFLEG-DE-DP-4"
     order: 4
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-DE-DP
+    - "CSFLEG-DE-DP"
     title: Event detection information is communicated
     description: ''
     level: 3
@@ -1599,13 +1703,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5'
-    name: NIST-DE-DP-5
+    code: "5"
+    name: "CSFLEG-DE-DP-5"
     order: 5
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-DE-DP
+    - "CSFLEG-DE-DP"
     title: Detection processes are continuously improved
     description: ''
     level: 3
@@ -1614,13 +1719,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: RS
-    name: NIST-RS
+    code: "RS"
+    name: "CSFLEG-RS"
     order: 4
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST
+    - "CSFLEG"
     title: Respond
     description: ''
     level: 1
@@ -1629,13 +1735,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: RP
-    name: NIST-RS-RP
+    code: "RP"
+    name: "CSFLEG-RS-RP"
     order: 1
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-RS
+    - "CSFLEG-RS"
     title: Response Planning
     description: Response processes and procedures are executed and maintained, to ensure response to detected cybersecurity
       incidents.
@@ -1645,13 +1752,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
-    name: NIST-RS-1
-    order: 1
+    code: "1"
+    name: "CSFLEG-RS-1"
+    order: 2
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-RS
+    - "CSFLEG-RS"
     title: Response plan is executed during or after an incident
     description: ''
     level: 2
@@ -1660,13 +1768,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CO
-    name: NIST-RS-CO
-    order: 2
+    code: "CO"
+    name: "CSFLEG-RS-CO"
+    order: 3
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-RS
+    - "CSFLEG-RS"
     title: Communications
     description: Response activities are coordinated with internal and external stakeholders (e.g. external support from law
       enforcement agencies).
@@ -1676,13 +1785,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
-    name: NIST-RS-CO-1
+    code: "1"
+    name: "CSFLEG-RS-CO-1"
     order: 1
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-RS-CO
+    - "CSFLEG-RS-CO"
     title: Personnel know their roles and order of operations when a response is needed
     description: ''
     level: 3
@@ -1691,13 +1801,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
-    name: NIST-RS-CO-2
+    code: "2"
+    name: "CSFLEG-RS-CO-2"
     order: 2
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-RS-CO
+    - "CSFLEG-RS-CO"
     title: Incidents are reported consistent with established criteria
     description: ''
     level: 3
@@ -1706,13 +1817,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3'
-    name: NIST-RS-CO-3
+    code: "3"
+    name: "CSFLEG-RS-CO-3"
     order: 3
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-RS-CO
+    - "CSFLEG-RS-CO"
     title: Information is shared consistent with response plans
     description: ''
     level: 3
@@ -1721,13 +1833,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4'
-    name: NIST-RS-CO-4
+    code: "4"
+    name: "CSFLEG-RS-CO-4"
     order: 4
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-RS-CO
+    - "CSFLEG-RS-CO"
     title: Coordination with stakeholders occurs consistent with response plans
     description: ''
     level: 3
@@ -1736,13 +1849,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5'
-    name: NIST-RS-CO-5
+    code: "5"
+    name: "CSFLEG-RS-CO-5"
     order: 5
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-RS-CO
+    - "CSFLEG-RS-CO"
     title: Voluntary information sharing occurs with external stakeholders to achieve broader cybersecurity situational awareness
     description: ''
     level: 3
@@ -1751,13 +1865,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AN
-    name: NIST-RS-AN
-    order: 3
+    code: "AN"
+    name: "CSFLEG-RS-AN"
+    order: 4
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-RS
+    - "CSFLEG-RS"
     title: Analysis
     description: Analysis is conducted to ensure effective response and support recovery activities.
     level: 2
@@ -1766,13 +1881,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
-    name: NIST-RS-AN-1
+    code: "1"
+    name: "CSFLEG-RS-AN-1"
     order: 1
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-RS-AN
+    - "CSFLEG-RS-AN"
     title: Notifications from detection systems are investigated
     description: ''
     level: 3
@@ -1781,13 +1897,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
-    name: NIST-RS-AN-2
+    code: "2"
+    name: "CSFLEG-RS-AN-2"
     order: 2
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-RS-AN
+    - "CSFLEG-RS-AN"
     title: The impact of the incident is understood
     description: ''
     level: 3
@@ -1796,13 +1913,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3'
-    name: NIST-RS-AN-3
+    code: "3"
+    name: "CSFLEG-RS-AN-3"
     order: 3
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-RS-AN
+    - "CSFLEG-RS-AN"
     title: Forensics are performed
     description: ''
     level: 3
@@ -1811,13 +1929,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4'
-    name: NIST-RS-AN-4
+    code: "4"
+    name: "CSFLEG-RS-AN-4"
     order: 4
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-RS-AN
+    - "CSFLEG-RS-AN"
     title: Incidents are categorized consistent with response plans
     description: ''
     level: 3
@@ -1826,13 +1945,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5'
-    name: NIST-RS-AN-5
+    code: "5"
+    name: "CSFLEG-RS-AN-5"
     order: 5
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-RS-AN
+    - "CSFLEG-RS-AN"
     title: Processes are established to receive, analyze and respond to vulnerabilities disclosed to the organization from
       internal and external sources (e.g. internal testing, security bulletins, or security researchers)
     description: ''
@@ -1842,13 +1962,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MI
-    name: NIST-RS-MI
-    order: 4
+    code: "MI"
+    name: "CSFLEG-RS-MI"
+    order: 5
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-RS
+    - "CSFLEG-RS"
     title: Mitigation
     description: Activities are performed to prevent expansion of an event, mitigate its effects, and resolve the incident.
     level: 2
@@ -1857,13 +1978,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
-    name: NIST-RS-MI-1
+    code: "1"
+    name: "CSFLEG-RS-MI-1"
     order: 1
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-RS-MI
+    - "CSFLEG-RS-MI"
     title: Incidents are contained
     description: ''
     level: 3
@@ -1872,13 +1994,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
-    name: NIST-RS-MI-2
+    code: "2"
+    name: "CSFLEG-RS-MI-2"
     order: 2
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-RS-MI
+    - "CSFLEG-RS-MI"
     title: Incidents are mitigated
     description: ''
     level: 3
@@ -1887,13 +2010,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3'
-    name: NIST-RS-MI-3
+    code: "3"
+    name: "CSFLEG-RS-MI-3"
     order: 3
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-RS-MI
+    - "CSFLEG-RS-MI"
     title: Newly identified vulnerabilities are mitigated or documented as accepted risks
     description: ''
     level: 3
@@ -1902,13 +2026,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IM
-    name: NIST-RS-IM
-    order: 5
+    code: "IM"
+    name: "CSFLEG-RS-IM"
+    order: 6
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-RS
+    - "CSFLEG-RS"
     title: Improvements
     description: Organizational response activities are improved by incorporating lessons learned from current and previous
       detection/response activities.
@@ -1918,13 +2043,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
-    name: NIST-RS-IM-1
+    code: "1"
+    name: "CSFLEG-RS-IM-1"
     order: 1
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-RS-IM
+    - "CSFLEG-RS-IM"
     title: Response plans incorporate lessons learned
     description: ''
     level: 3
@@ -1933,13 +2059,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
-    name: NIST-RS-IM-2
+    code: "2"
+    name: "CSFLEG-RS-IM-2"
     order: 2
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-RS-IM
+    - "CSFLEG-RS-IM"
     title: Response strategies are updated
     description: ''
     level: 3
@@ -1948,13 +2075,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: RC
-    name: NIST-RC
+    code: "RC"
+    name: "CSFLEG-RC"
     order: 5
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST
+    - "CSFLEG"
     title: Recover
     description: ''
     level: 1
@@ -1963,13 +2091,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: RP
-    name: NIST-RC-RP
+    code: "RP"
+    name: "CSFLEG-RC-RP"
     order: 1
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-RC
+    - "CSFLEG-RC"
     title: Recovery Planning
     description: Recovery processes and procedures are executed and maintained to ensure restoration of systems or assets
       affected by cybersecurity incidents.
@@ -1979,13 +2108,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
-    name: NIST-RC-RP-1
+    code: "1"
+    name: "CSFLEG-RC-RP-1"
     order: 1
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-RC-RP
+    - "CSFLEG-RC-RP"
     title: Recovery plan is executed during or after a cybersecurity incident
     description: ''
     level: 3
@@ -1994,13 +2124,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IM
-    name: NIST-RC-IM
+    code: "IM"
+    name: "CSFLEG-RC-IM"
     order: 2
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-RC
+    - "CSFLEG-RC"
     title: Improvements
     description: Recovery planning and processes are improved by incorporating lessons learned into future activities.
     level: 2
@@ -2009,13 +2140,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
-    name: NIST-RC-IM-1
+    code: "1"
+    name: "CSFLEG-RC-IM-1"
     order: 1
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-RC-IM
+    - "CSFLEG-RC-IM"
     title: Recovery plans incorporate lessons learned
     description: ''
     level: 3
@@ -2024,13 +2156,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
-    name: NIST-RC-IM-2
+    code: "2"
+    name: "CSFLEG-RC-IM-2"
     order: 2
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-RC-IM
+    - "CSFLEG-RC-IM"
     title: Recovery strategies are updated
     description: ''
     level: 3
@@ -2039,13 +2172,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CO
-    name: NIST-RC-CO
+    code: "CO"
+    name: "CSFLEG-RC-CO"
     order: 3
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-RC
+    - "CSFLEG-RC"
     title: Communications
     description: Restoration activities are coordinated with internal and external parties (e.g.  coordinating centers, Internet
       Service Providers, owners of attacking systems, victims, other CSIRTs, and vendors).
@@ -2055,13 +2189,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1'
-    name: NIST-RC-CO-1
+    code: "1"
+    name: "CSFLEG-RC-CO-1"
     order: 1
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-RC-CO
+    - "CSFLEG-RC-CO"
     title: Public relations are managed
     description: ''
     level: 3
@@ -2070,13 +2205,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2'
-    name: NIST-RC-CO-2
+    code: "2"
+    name: "CSFLEG-RC-CO-2"
     order: 2
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-RC-CO
+    - "CSFLEG-RC-CO"
     title: Reputation is repaired after an incident
     description: ''
     level: 3
@@ -2085,13 +2221,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3'
-    name: NIST-RC-CO-3
+    code: "3"
+    name: "CSFLEG-RC-CO-3"
     order: 3
     framework:
-    - NIST Cybersecurity Framework
+    - "Cybersecurity Framework - Legacy"
+    - "1"
     parent:
-    - NIST-RC-CO
+    - "CSFLEG-RC-CO"
     title: Recovery activities are communicated to internal and external stakeholders as well as executive and management
       teams
     description: ''

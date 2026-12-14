@@ -3,20 +3,22 @@
 # Source copyright: ISO - You can purchase the standard for full details.
 - model: conformity.framework
   fields:
-    name: ISO 9001:2015 — Quality management systems — Requirements outline
-    version: 2015
-    publish_by: ISO
+    name: "ISO 9001:2015 - Quality management systems"
+    version: "2015"
+    publish_by: "ISO"
     type: INT
     language: en
+    source_url: "https://www.iso.org/standard/62085.html"
 - model: conformity.requirement
   fields:
     code: "ISO9001"
     name: "ISO9001"
     order: 1
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent: null
-    title: ISO 9001:2015 — Quality management systems — Requirements outline
+    title: "ISO 9001:2015 - Quality management systems"
     description: Outline of ISO 9001:2015 on quality management systems.
     level: 0
     lft: 1
@@ -24,11 +26,12 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: "4"
+    code: '4'
     name: "ISO9001-4"
     order: 1
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001"
     title: Context of the organization
@@ -43,7 +46,8 @@
     name: "ISO9001-4-1"
     order: 1
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-4"
     title: Understanding the organization and its context
@@ -60,7 +64,8 @@
     name: "ISO9001-4-2"
     order: 2
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-4"
     title: Understanding the needs and expectations of interested parties
@@ -76,7 +81,8 @@
     name: "ISO9001-4-3"
     order: 3
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-4"
     title: Determining the scope of the QMS
@@ -92,7 +98,8 @@
     name: "ISO9001-4-4"
     order: 4
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-4"
     title: Quality management system and its processes
@@ -105,11 +112,12 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: "5"
+    code: '5'
     name: "ISO9001-5"
     order: 2
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001"
     title: Leadership
@@ -124,7 +132,8 @@
     name: "ISO9001-5-1"
     order: 1
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-5"
     title: Leadership and commitment
@@ -139,7 +148,8 @@
     name: "ISO9001-5-1-1"
     order: 1
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-5-1"
     title: General
@@ -156,7 +166,8 @@
     name: "ISO9001-5-1-2"
     order: 2
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-5-1"
     title: Customer focus
@@ -172,7 +183,8 @@
     name: "ISO9001-5-2"
     order: 2
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-5"
     title: Policy
@@ -187,7 +199,8 @@
     name: "ISO9001-5-2-1"
     order: 1
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-5-2"
     title: Establishing the quality policy
@@ -204,7 +217,8 @@
     name: "ISO9001-5-2-2"
     order: 2
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-5-2"
     title: Communicating the quality policy
@@ -220,7 +234,8 @@
     name: "ISO9001-5-3"
     order: 3
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-5"
     title: Organizational roles, responsibilities and authorities
@@ -233,11 +248,12 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: "6"
+    code: '6'
     name: "ISO9001-6"
     order: 3
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001"
     title: Planning
@@ -252,7 +268,8 @@
     name: "ISO9001-6-1"
     order: 1
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-6"
     title: Actions to address risks and opportunities
@@ -269,7 +286,8 @@
     name: "ISO9001-6-2"
     order: 2
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-6"
     title: Quality objectives and planning to achieve them
@@ -284,7 +302,8 @@
     name: "ISO9001-6-2-1"
     order: 1
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-6-2"
     title: Establishing quality objectives
@@ -300,7 +319,8 @@
     name: "ISO9001-6-2-2"
     order: 2
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-6-2"
     title: Planning actions to achieve the objectives
@@ -316,7 +336,8 @@
     name: "ISO9001-6-3"
     order: 3
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-6"
     title: Planning of changes
@@ -328,11 +349,12 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: "7"
+    code: '7'
     name: "ISO9001-7"
     order: 4
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001"
     title: Support
@@ -347,7 +369,8 @@
     name: "ISO9001-7-1"
     order: 1
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-7"
     title: Resources
@@ -362,7 +385,8 @@
     name: "ISO9001-7-1-1"
     order: 1
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-7-1"
     title: General
@@ -378,7 +402,8 @@
     name: "ISO9001-7-1-2"
     order: 2
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-7-1"
     title: People
@@ -394,7 +419,8 @@
     name: "ISO9001-7-1-3"
     order: 3
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-7-1"
     title: Infrastructure
@@ -410,7 +436,8 @@
     name: "ISO9001-7-1-4"
     order: 4
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-7-1"
     title: Environment for the operation of processes
@@ -426,7 +453,8 @@
     name: "ISO9001-7-1-5"
     order: 5
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-7-1"
     title: Monitoring and measuring resources
@@ -444,7 +472,8 @@
     name: "ISO9001-7-1-6"
     order: 6
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-7-1"
     title: Organizational knowledge
@@ -460,7 +489,8 @@
     name: "ISO9001-7-2"
     order: 2
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-7"
     title: Competence
@@ -476,7 +506,8 @@
     name: "ISO9001-7-3"
     order: 3
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-7"
     title: Awareness
@@ -492,7 +523,8 @@
     name: "ISO9001-7-4"
     order: 4
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-7"
     title: Communication
@@ -508,7 +540,8 @@
     name: "ISO9001-7-5"
     order: 5
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-7"
     title: Documented information
@@ -523,7 +556,8 @@
     name: "ISO9001-7-5-1"
     order: 1
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-7-5"
     title: General
@@ -539,7 +573,8 @@
     name: "ISO9001-7-5-2"
     order: 2
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-7-5"
     title: Creating and updating
@@ -555,7 +590,8 @@
     name: "ISO9001-7-5-3"
     order: 3
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-7-5"
     title: Control of documented information
@@ -568,11 +604,12 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: "8"
+    code: '8'
     name: "ISO9001-8"
     order: 5
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001"
     title: Operation
@@ -587,7 +624,8 @@
     name: "ISO9001-8-1"
     order: 1
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-8"
     title: Operational planning and control
@@ -603,7 +641,8 @@
     name: "ISO9001-8-2"
     order: 2
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-8"
     title: Requirements for products and services
@@ -618,7 +657,8 @@
     name: "ISO9001-8-2-1"
     order: 1
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-8-2"
     title: Customer communication
@@ -634,7 +674,8 @@
     name: "ISO9001-8-2-2"
     order: 2
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-8-2"
     title: Determining the requirements for products and services
@@ -651,7 +692,8 @@
     name: "ISO9001-8-2-3"
     order: 3
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-8-2"
     title: Review of the requirements for products and services
@@ -668,7 +710,8 @@
     name: "ISO9001-8-2-4"
     order: 4
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-8-2"
     title: Changes to requirements for products and services
@@ -684,7 +727,8 @@
     name: "ISO9001-8-3"
     order: 3
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-8"
     title: Design and development of products and services
@@ -699,7 +743,8 @@
     name: "ISO9001-8-3-1"
     order: 1
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-8-3"
     title: General
@@ -714,7 +759,8 @@
     name: "ISO9001-8-3-2"
     order: 2
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-8-3"
     title: Design and development planning
@@ -731,7 +777,8 @@
     name: "ISO9001-8-3-3"
     order: 3
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-8-3"
     title: Design and development inputs
@@ -748,7 +795,8 @@
     name: "ISO9001-8-3-4"
     order: 4
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-8-3"
     title: Design and development controls
@@ -764,7 +812,8 @@
     name: "ISO9001-8-3-5"
     order: 5
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-8-3"
     title: Design and development outputs
@@ -781,7 +830,8 @@
     name: "ISO9001-8-3-6"
     order: 6
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-8-3"
     title: Design and development changes
@@ -797,7 +847,8 @@
     name: "ISO9001-8-4"
     order: 4
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-8"
     title: Control of externally provided processes, products and services
@@ -812,7 +863,8 @@
     name: "ISO9001-8-4-1"
     order: 1
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-8-4"
     title: General
@@ -828,7 +880,8 @@
     name: "ISO9001-8-4-2"
     order: 2
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-8-4"
     title: Type and extent of control
@@ -845,7 +898,8 @@
     name: "ISO9001-8-4-3"
     order: 3
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-8-4"
     title: Information for external providers
@@ -861,7 +915,8 @@
     name: "ISO9001-8-5"
     order: 5
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-8"
     title: Production and service provision
@@ -876,7 +931,8 @@
     name: "ISO9001-8-5-1"
     order: 1
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-8-5"
     title: Control of production and service provision
@@ -893,7 +949,8 @@
     name: "ISO9001-8-5-2"
     order: 2
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-8-5"
     title: Identification and traceability
@@ -910,7 +967,8 @@
     name: "ISO9001-8-5-3"
     order: 3
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-8-5"
     title: Property belonging to customers or external providers
@@ -926,7 +984,8 @@
     name: "ISO9001-8-5-4"
     order: 4
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-8-5"
     title: Preservation
@@ -942,7 +1001,8 @@
     name: "ISO9001-8-5-5"
     order: 5
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-8-5"
     title: Post-delivery activities
@@ -959,7 +1019,8 @@
     name: "ISO9001-8-5-6"
     order: 6
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-8-5"
     title: Control of changes
@@ -975,7 +1036,8 @@
     name: "ISO9001-8-6"
     order: 6
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-8"
     title: Release of products and services
@@ -991,7 +1053,8 @@
     name: "ISO9001-8-7"
     order: 7
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-8"
     title: Control of nonconforming outputs
@@ -1004,11 +1067,12 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: "9"
+    code: '9'
     name: "ISO9001-9"
     order: 6
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001"
     title: Performance evaluation
@@ -1023,7 +1087,8 @@
     name: "ISO9001-9-1"
     order: 1
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-9"
     title: Monitoring, measurement, analysis and evaluation
@@ -1038,7 +1103,8 @@
     name: "ISO9001-9-1-1"
     order: 1
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-9-1"
     title: General
@@ -1054,7 +1120,8 @@
     name: "ISO9001-9-1-2"
     order: 2
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-9-1"
     title: Customer satisfaction
@@ -1070,7 +1137,8 @@
     name: "ISO9001-9-1-3"
     order: 3
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-9-1"
     title: Analysis and evaluation
@@ -1087,7 +1155,8 @@
     name: "ISO9001-9-2"
     order: 2
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-9"
     title: Internal audit
@@ -1102,7 +1171,8 @@
     name: "ISO9001-9-2-1"
     order: 1
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-9-2"
     title: General
@@ -1118,7 +1188,8 @@
     name: "ISO9001-9-2-2"
     order: 2
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-9-2"
     title: Audit programme
@@ -1135,7 +1206,8 @@
     name: "ISO9001-9-3"
     order: 3
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-9"
     title: Management review
@@ -1150,7 +1222,8 @@
     name: "ISO9001-9-3-1"
     order: 1
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-9-3"
     title: General
@@ -1166,7 +1239,8 @@
     name: "ISO9001-9-3-2"
     order: 2
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-9-3"
     title: Management review inputs
@@ -1183,7 +1257,8 @@
     name: "ISO9001-9-3-3"
     order: 3
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-9-3"
     title: Management review outputs
@@ -1195,11 +1270,12 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: "10"
+    code: '10'
     name: "ISO9001-10"
     order: 7
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001"
     title: Improvement
@@ -1214,7 +1290,8 @@
     name: "ISO9001-10-1"
     order: 1
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-10"
     title: General
@@ -1231,7 +1308,8 @@
     name: "ISO9001-10-2"
     order: 2
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-10"
     title: Nonconformity and corrective action
@@ -1248,7 +1326,8 @@
     name: "ISO9001-10-3"
     order: 3
     framework:
-    - ISO 9001:2015 — Quality management systems — Requirements outline
+    - "ISO 9001:2015 - Quality management systems"
+    - "2015"
     parent:
     - "ISO9001-10"
     title: Continual improvement

@@ -6,6 +6,7 @@ from django.core.management.base import BaseCommand, CommandError
 from django.db import transaction
 
 from conformity.models import Framework
+from conformity.services.framework_catalog import catalog_entries, matching_frameworks
 
 
 FIXTURE = Path(__file__).resolve().parents[2] / 'fixtures' / 'framework-descriptions.yaml'
@@ -22,18 +23,19 @@ class Command(BaseCommand):
             descriptions = yaml.safe_load(FIXTURE.read_text(encoding='utf-8'))
         except (OSError, yaml.YAMLError) as exc:
             raise CommandError(f'Cannot load framework descriptions: {exc}') from exc
-        if not isinstance(descriptions, dict) or not descriptions or any(
-            not isinstance(name, str) or not isinstance(description, str) or not description.strip()
-            for name, description in descriptions.items()
-        ):
+        try:
+            entries = catalog_entries(descriptions)
+        except ValueError as exc:
+            raise CommandError('Expected non-empty framework descriptions by name.') from exc
+        if not entries or any(not isinstance(description, str) or not description.strip() for _, _, description in entries):
             raise CommandError('Expected non-empty framework descriptions by name.')
 
         database = options['database']
         with transaction.atomic(using=database):
             count = sum(
-                Framework.objects.using(database).filter(name=name, description='').update(
+                matching_frameworks(Framework.objects.using(database), name, version).filter(description='').update(
                     description=description,
                 )
-                for name, description in descriptions.items()
+                for name, version, description in entries
             )
         self.stdout.write(self.style.SUCCESS(f'Filled descriptions for {count} frameworks.'))

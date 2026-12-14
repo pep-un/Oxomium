@@ -6,6 +6,7 @@ from django.core.management.base import BaseCommand, CommandError
 from django.db import transaction
 from taggit.models import Tag
 from conformity.models import Framework
+from conformity.services.framework_catalog import catalog_entries, matching_frameworks
 
 FIXTURE = Path(__file__).resolve().parents[2] / 'fixtures' / 'framework-tags.yaml'
 
@@ -26,7 +27,11 @@ class Command(BaseCommand):
         labels, assignments = data['tags'], data['frameworks']
         if any(not isinstance(slug, str) or not isinstance(name, str) for slug, name in labels.items()):
             raise CommandError('Invalid tag catalog.')
-        if any(not isinstance(name, str) or not isinstance(slugs, list) or any(slug not in labels for slug in slugs) for name, slugs in assignments.items()):
+        try:
+            entries = catalog_entries(assignments)
+        except ValueError as exc:
+            raise CommandError('Framework references an unknown tag.') from exc
+        if any(not isinstance(slugs, list) or any(not isinstance(slug, str) or slug not in labels for slug in slugs) for _, _, slugs in entries):
             raise CommandError('Framework references an unknown tag.')
         database = options['database']
         with transaction.atomic(using=database):
@@ -35,8 +40,8 @@ class Command(BaseCommand):
                 tag, _ = Tag.objects.using(database).get_or_create(slug=slug, defaults={'name': name})
                 tags[slug] = tag
             count = 0
-            for name, slugs in assignments.items():
-                framework = Framework.objects.using(database).filter(name=name).first()
+            for name, version, slugs in entries:
+                framework = matching_frameworks(Framework.objects.using(database), name, version).first()
                 if framework is None:
                     continue  # Optional reference framework not loaded yet.
                 framework.tags.add(*(tags[slug] for slug in slugs))

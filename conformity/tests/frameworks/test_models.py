@@ -15,7 +15,7 @@ from statistics import mean
 class FrameworkModelTest(TestCase):
 
     def setUp(self):
-        self.framework = Framework.objects.create(name='Test Framework', version=1, publish_by='Test Publisher',
+        self.framework = Framework.objects.create(name='Test Framework', version='1', publish_by='Test Publisher',
                                             type=Framework.Type.INTERNATIONAL)
 
     def test_description_is_optional_and_persisted(self):
@@ -27,11 +27,11 @@ class FrameworkModelTest(TestCase):
 
     def test_str_representation(self):
         """Test the string representation of the Framework model"""
-        self.assertEqual(str(self.framework), 'Test Framework')
+        self.assertEqual(str(self.framework), 'Test Framework (1)')
 
     def test_natural_key(self):
         """Test the natural key of the Framework model"""
-        self.assertEqual(self.framework.natural_key(), ('Test Framework',))
+        self.assertEqual(self.framework.natural_key(), ('Test Framework', '1'))
 
     def test_get_by_natural_key_does_not_exist(self):
         with self.assertRaises(Framework.DoesNotExist):
@@ -61,26 +61,44 @@ class FrameworkModelTest(TestCase):
         first_requirements = self.framework.get_first_requirements()
         self.assertEqual(list(first_requirements), [])
 
-    def test_unique_name(self):
-        """Test if the name field is unique"""
-        framework = Framework(name='Test Framework', version=1, publish_by='Test Publisher', type=Framework.Type.INTERNATIONAL)
+    def test_unique_name_and_version(self):
+        """Test that the name and version are unique together"""
+        framework = Framework(name='Test Framework', version='1', publish_by='Test Publisher', type=Framework.Type.INTERNATIONAL)
         with self.assertRaises(IntegrityError):
             framework.save()
 
+    def test_same_name_different_versions(self):
+        second = Framework.objects.create(name=self.framework.name, version='1.1')
+        self.assertEqual(second.natural_key(), ('Test Framework', '1.1'))
+        self.assertEqual(Framework.objects.get_by_natural_key('Test Framework', '1'), self.framework)
+        self.assertEqual(Framework.objects.get_by_natural_key('Test Framework', '1.1'), second)
+        with self.assertRaises(Framework.MultipleObjectsReturned):
+            Framework.objects.get_by_natural_key('Test Framework')
+
+    def test_legacy_natural_key_for_unambiguous_name(self):
+        self.assertEqual(Framework.objects.get_by_natural_key('Test Framework'), self.framework)
+
+    def test_optional_source_url_is_persisted(self):
+        self.assertEqual(self.framework.source_url, '')
+        self.framework.source_url = 'https://example.org/publication'
+        self.framework.save()
+        self.framework.refresh_from_db()
+        self.assertEqual(self.framework.source_url, 'https://example.org/publication')
+
     def test_default_version(self):
-        """Test if the version field has a default value of 0"""
+        """Test if the version field has a default value of the string 0"""
         framework = Framework.objects.create(
             name='Test Framework 2',
             publish_by='Test Publisher 2',
             type=Framework.Type.NATIONAL
         )
-        self.assertEqual(framework.version, 0)
+        self.assertEqual(framework.version, '0')
 
     def test_default_type(self):
         """Test if the type field has a default value of 'OTHER'"""
         framework = Framework.objects.create(
             name='Test Framework 3',
-            version=1,
+            version='1',
             publish_by='Test Publisher 3',
         )
         self.assertEqual(framework.type, Framework.Type.OTHER)
