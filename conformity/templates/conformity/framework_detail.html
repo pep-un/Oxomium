@@ -19,10 +19,10 @@
     {% for tag in framework.tags.all %}
     <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis border border-primary-subtle">{{ tag.name }}</span>
     {% endfor %}
+    {% if framework.source_url %}
+    <a class="btn btn-sm btn-outline-secondary rounded-pill framework-source-link" href="{{ framework.source_url }}" target="_blank" rel="noopener noreferrer" aria-label="Official source for {{ framework.name }} (opens in a new tab)"><i class="bi bi-box-arrow-up-right me-1" aria-hidden="true"></i>Official source</a>
+    {% endif %}
 </div>
-{% if framework.source_url %}
-<p class="mb-3"><a href="{{ framework.source_url }}" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right me-1" aria-hidden="true"></i>Original publication</a></p>
-{% endif %}
 {% if framework.description %}
 <section class="mb-4" aria-label="Framework overview">
     <h2 class="h5">Overview</h2>

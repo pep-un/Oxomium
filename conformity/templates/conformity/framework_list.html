@@ -43,15 +43,15 @@
                 {% else %}
                 <p class="card-text small text-muted fst-italic mb-0">No overview available for this framework.</p>
                 {% endif %}
-                <div class="mt-auto pt-3 text-center">
-                    <a class="btn btn-{{ framework.card_color }} px-4 py-2 framework-card-read-more" href="{% url 'conformity:framework_detail' framework.pk %}" aria-label="Read more about {{ framework.name }}"><i class="bi bi-book me-2" aria-hidden="true"></i>Read more<i class="bi bi-arrow-right ms-2" aria-hidden="true"></i></a>
+                <div class="mt-auto pt-3 d-flex flex-wrap align-items-center justify-content-center gap-2" aria-label="Framework actions">
+                    <a class="btn btn-{{ framework.card_color }} framework-card-action" href="{% url 'conformity:framework_detail' framework.pk %}" aria-label="View {{ framework.terminal_count }} requirement{{ framework.terminal_count|pluralize }} for {{ framework.name }}"><i class="bi bi-list-check me-1" aria-hidden="true"></i>{{ framework.terminal_count }} requirement{{ framework.terminal_count|pluralize }}</a>
+                    {% if framework.source_url %}
+                    <a class="btn btn-outline-secondary framework-card-action" href="{{ framework.source_url }}" target="_blank" rel="noopener noreferrer" aria-label="Official source for {{ framework.name }} (opens in a new tab)"><i class="bi bi-box-arrow-up-right me-1" aria-hidden="true"></i>Official source</a>
+                    {% else %}
+                    <button class="btn btn-outline-secondary framework-card-action" type="button" disabled title="No official source available"><i class="bi bi-box-arrow-up-right me-1" aria-hidden="true"></i>Official source unavailable</button>
+                    {% endif %}
                 </div>
             </div>
-            <footer class="card-footer framework-card-footer bg-body-tertiary py-3">
-                <div class="d-flex flex-wrap align-items-center justify-content-center gap-2 small">
-                    <span class="fw-semibold text-{{ framework.card_color }}-emphasis"><i class="bi bi-list-check me-1" aria-hidden="true"></i>{{ framework.terminal_count }} requirements</span>
-                </div>
-            </footer>
         </article>
     </div>
     {% endwith %}
