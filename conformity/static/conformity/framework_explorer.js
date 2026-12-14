@@ -24,6 +24,33 @@
         }))
     }));
     let previousOpen = null;
+    let activeSection = null;
+    let scrollUpdatePending = false;
+
+    function setActiveSection(section) {
+        if (section === activeSection) return;
+        if (activeSection) links.get(activeSection.dataset.section).removeAttribute('aria-current');
+        activeSection = section;
+        if (section) links.get(section.dataset.section).setAttribute('aria-current', 'location');
+    }
+
+    function updateActiveSection() {
+        scrollUpdatePending = false;
+        const visible = sections.filter(section => !section.classList.contains('d-none'));
+        const offset = (document.querySelector('header.navbar')?.getBoundingClientRect().bottom || 0) + 32;
+        let current = visible[0] || null;
+        for (const section of visible) {
+            if (section.getBoundingClientRect().top > offset) break;
+            current = section;
+        }
+        setActiveSection(current);
+    }
+
+    function scheduleActiveSection() {
+        if (scrollUpdatePending) return;
+        scrollUpdatePending = true;
+        window.requestAnimationFrame(updateActiveSection);
+    }
 
     function show(element, visible) {
         element.classList.toggle('d-none', !visible);
@@ -41,6 +68,7 @@
             previousOpen = null;
             status.textContent = '';
             show(noResults, false);
+            scheduleActiveSection();
             return;
         }
         if (!previousOpen) previousOpen = sections.map(section => section.open);
@@ -68,6 +96,7 @@
         }
         status.textContent = count + (count === 1 ? ' matching entry' : ' matching entries');
         show(noResults, count === 0);
+        scheduleActiveSection();
     }
 
     function revealHash() {
@@ -112,5 +141,9 @@
         });
     });
     window.addEventListener('hashchange', revealHash);
+    window.addEventListener('scroll', scheduleActiveSection, {passive: true});
+    window.addEventListener('resize', scheduleActiveSection);
+    sections.forEach(section => section.addEventListener('toggle', scheduleActiveSection));
     if (window.location.hash) revealHash();
+    scheduleActiveSection();
 })();

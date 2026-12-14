@@ -12,7 +12,7 @@
 {% block content %}
 <section class="card shadow-sm mb-4" aria-label="Framework overview">
     <div class="card-body">
-        <span class="framework-card-identifier badge rounded-1 bg-body-secondary text-body border mb-3">{{ framework.card_identifier }}</span>
+        <span class="framework-card-identifier badge rounded-1 bg-primary-subtle text-primary-emphasis border border-primary-subtle mb-3">{{ framework.card_identifier }}</span>
         <div class="d-flex flex-wrap align-items-center gap-2 mb-3 detail-metadata" aria-label="Framework metadata and tags">
             <span class="badge text-bg-secondary text-wrap"><i class="bi bi-calendar me-1" aria-hidden="true"></i>Version: {{ framework.version|default:'-' }}</span>
             <span class="badge text-bg-secondary text-wrap"><i class="bi bi-translate me-1" aria-hidden="true"></i>Language: {{ framework.get_language_display|default:'-' }}</span>
@@ -40,11 +40,11 @@
         <div class="d-flex flex-wrap gap-4 border-top pt-3" aria-label="Framework statistics">
             <div>
                 <span class="d-block small text-body-secondary">Requirements</span>
-                <strong class="fs-4" data-terminal-count>{{ explorer_terminal_count }}</strong>
+                <strong class="fs-4 text-primary-emphasis" data-terminal-count>{{ explorer_terminal_count }}</strong>
             </div>
             <div>
                 <span class="d-block small text-body-secondary">Sections</span>
-                <strong class="fs-4" data-section-count>{{ explorer_section_count }}</strong>
+                <strong class="fs-4 text-primary-emphasis" data-section-count>{{ explorer_section_count }}</strong>
             </div>
         </div>
     </div>
@@ -85,7 +85,7 @@
             <details class="card framework-section mb-3" id="requirement-{{ section.pk }}" data-section="{{ section.pk }}" open>
                 <summary class="card-header bg-body-tertiary framework-section-summary">
                     <span class="framework-section-heading">
-                        <span class="framework-requirement-code">{{ section.code }}</span>
+                        <span class="framework-requirement-code framework-section-code">{{ section.code }}</span>
                         <span class="fw-semibold">{{ section.title }}</span>
                     </span>
                     <span class="small text-body-secondary text-nowrap">{{ section.terminal_count }} requirement{{ section.terminal_count|pluralize }}</span>
