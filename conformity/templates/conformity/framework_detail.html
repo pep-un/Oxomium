@@ -1,55 +1,134 @@
 {% extends "conformity/main.html" %}
-{% load ui_tags %}
+{% load ui_tags static %}
 
 {% block header %}
 <div class="w-100">
     {% url 'conformity:framework_index' as back_url %}
-    {% include "includes/detail_header.html" with back_url=back_url back_label="Back to frameworks" detail_title=framework.name edit_url="" %}
+    {% include "includes/detail_header.html" with back_url=back_url back_label="Back to frameworks" detail_title=framework.name edit_url="" title_badge_template="includes/framework_identifier.html" %}
 
 </div>
 {% endblock %}
 
 {% block content %}
-
-<div class="d-flex flex-wrap align-items-center gap-2 mb-3 detail-metadata" aria-label="Framework metadata and tags">
-    <span class="badge text-bg-secondary text-wrap"><i class="bi bi-building me-1" aria-hidden="true"></i>Published by: {{ framework.publish_by|default:'-' }}</span>
-    <span class="badge text-bg-secondary text-wrap"><i class="bi bi-translate me-1" aria-hidden="true"></i>Language: {{ framework.get_language_display|default:'-' }}</span>
-    <span class="badge text-bg-secondary text-wrap"><i class="bi bi-tag me-1" aria-hidden="true"></i>Version: {{ framework.version|default:'-' }}</span>
-    <span class="badge text-bg-secondary text-wrap"><i class="bi bi-bookmark me-1" aria-hidden="true"></i>Type: {{ framework.get_type_display }}</span>
-    {% for tag in framework.tags.all %}
-    <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis border border-primary-subtle">{{ tag.name }}</span>
-    {% endfor %}
-</div>
-{% if framework.source_url %}
-<p class="mb-3"><a href="{{ framework.source_url }}" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right me-1" aria-hidden="true"></i>Original publication</a></p>
-{% endif %}
-{% if framework.description %}
-<section class="mb-4" aria-label="Framework overview">
-    <h2 class="h5">Overview</h2>
-    <p>{{ framework.description|linebreaksbr }}</p>
-</section>
-{% endif %}
-
-    {% for requirement in framework.get_requirements %}
-            {% if requirement.level == 1 %}
-                <h2 class="h4"><button class="btn btn-sm rounded-pill border border-0 text-bg-primary" disabled>{{ requirement.full_path }}</button> {{ requirement.title }}</h2>
-                <p class="ms-1">{{ requirement.description  | linebreaksbr }}</p>
-            {% elif requirement.level == 2 %}
-                <h3 class="h5 ms-1"><button class="btn btn-sm rounded-pill border border-0 text-bg-info" disabled>{{ requirement.full_path }}</button> {{ requirement.title }}</h3>
-                <p class="ms-2">{{ requirement.description  | linebreaksbr }}</p>
-            {% else %}
-                <h4 class="h6 ms-4"><button class="btn btn-sm rounded-pill border border-0 text-bg-secondary" disabled>{{ requirement.full_path }}</button> {{ requirement.title }}</h4>
-                <p class="ms-5">{{ requirement.description  | linebreaksbr }}</p>
-            {% endif %}
-
-    {% empty %}
-        <div class="alert alert-info" role="alert">
-          No requirement defined for this framework.
+<section class="card shadow-sm mb-4" aria-label="Framework overview">
+    <div class="card-body">
+        <div class="d-flex flex-wrap align-items-center gap-2 mb-3 detail-metadata" aria-label="Framework metadata and tags">
+            <span class="badge rounded-pill bg-body-tertiary text-body-secondary border text-wrap"><i class="bi bi-calendar me-1" aria-hidden="true"></i>Version: {{ framework.version|default:'-' }}</span>
+            <span class="badge rounded-pill bg-body-tertiary text-body-secondary border text-wrap"><i class="bi bi-translate me-1" aria-hidden="true"></i>Language: {{ framework.get_language_display|default:'-' }}</span>
+            <span class="badge rounded-pill bg-body-tertiary text-body-secondary border text-wrap"><i class="bi bi-journal-bookmark me-1" aria-hidden="true"></i>Type: {{ framework.get_type_display }}</span>
+            <span class="badge rounded-pill bg-body-tertiary text-body-secondary border text-wrap"><i class="bi bi-building me-1" aria-hidden="true"></i>Published by: {{ framework.publish_by|default:'-' }}</span>
+            {% for tag in framework.tags.all %}
+            <span class="badge rounded-pill bg-body-tertiary text-body-secondary border">{{ tag.name }}</span>
+            {% endfor %}
         </div>
-    {% endfor %}
+        <h2 class="h5">Overview</h2>
+        {% if framework.description %}
+        <p class="mb-3">{{ framework.description|linebreaksbr }}</p>
+        {% else %}
+        <p class="text-body-secondary mb-3">No overview available for this framework.</p>
+        {% endif %}
+        {% if explorer_root_notes %}
+        <details class="small mb-3">
+            <summary class="text-body-secondary">Publication context</summary>
+            {% for note in explorer_root_notes %}
+            <p class="fw-semibold mt-2 mb-1">{{ note.title }}</p>
+            <p class="mb-2">{{ note.description|linebreaksbr }}</p>
+            {% endfor %}
+        </details>
+        {% endif %}
+    </div>
+    <footer class="card-footer bg-body d-flex flex-wrap align-items-center justify-content-between gap-3 py-3" aria-label="Framework overview actions">
+        <div class="d-flex flex-wrap align-items-center gap-4" aria-label="Framework statistics">
+            <div>
+                <span class="d-block small text-body-secondary">Requirements</span>
+                <strong class="fs-4 text-primary-emphasis" data-terminal-count>{{ explorer_terminal_count }}</strong>
+            </div>
+            <div>
+                <span class="d-block small text-body-secondary">Sections</span>
+                <strong class="fs-4 text-primary-emphasis" data-section-count>{{ explorer_section_count }}</strong>
+            </div>
+        </div>
+        {% if framework.source_url %}
+        <a href="{{ framework.source_url }}" class="btn btn-outline-secondary flex-shrink-0 ms-auto framework-source-link" target="_blank" rel="noopener noreferrer" aria-label="Official source for {{ framework.name }} (opens in a new tab)">
+            <i class="bi bi-box-arrow-up-right me-1" aria-hidden="true"></i>Official source
+        </a>
+        {% endif %}
+    </footer>
+</section>
 
-    <br />
-
-    {% include "includes/attachment_panel.html" with attachments=framework.attachment.all %}
-
+<section id="framework-explorer" class="mb-4" aria-labelledby="framework-requirements-heading">
+    <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
+        <h2 id="framework-requirements-heading" class="h4 mb-0">Requirements</h2>
+        <span class="small text-body-secondary">{{ explorer_terminal_count }} terminal requirement{{ explorer_terminal_count|pluralize }}</span>
+    </div>
+    {% if explorer_sections %}
+    <div class="d-none mb-3" data-explorer-tools>
+        <label for="framework-search" class="visually-hidden">Search requirements</label>
+        <div class="d-flex flex-wrap align-items-center gap-2">
+            <div class="input-group flex-grow-1 framework-search-group">
+                <span class="input-group-text"><i class="bi bi-search" aria-hidden="true"></i></span>
+                <input type="search" class="form-control" id="framework-search" placeholder="Search by code, title or description...">
+            </div>
+            <button type="button" class="btn btn-sm btn-outline-secondary" data-expand-all><i class="bi bi-arrows-expand me-1" aria-hidden="true"></i>Expand all</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary" data-collapse-all><i class="bi bi-arrows-collapse me-1" aria-hidden="true"></i>Collapse all</button>
+        </div>
+        <p class="small text-body-secondary mb-0 mt-2" role="status" data-search-status></p>
+    </div>
+    <div class="framework-explorer-layout">
+        <nav class="framework-contents card" aria-label="Framework contents">
+            <div class="card-header bg-body-tertiary fw-semibold">Contents</div>
+            <div class="list-group list-group-flush">
+                {% for section in explorer_sections %}
+                <a class="list-group-item list-group-item-action small" data-section-link="{{ section.pk }}" href="#requirement-{{ section.pk }}">
+                    <span class="d-block fw-semibold">{{ section.code }}</span>
+                    {% if section.title %}<span>{{ section.title }}</span>{% endif %}
+                </a>
+                {% endfor %}
+            </div>
+        </nav>
+        <div class="framework-explorer-sections">
+            {% for section in explorer_sections %}
+            <details class="card framework-section mb-3" id="requirement-{{ section.pk }}" data-section="{{ section.pk }}" open>
+                <summary class="card-header bg-body-tertiary framework-section-summary">
+                    <span class="framework-section-heading">
+                        <span class="framework-requirement-code framework-section-code text-bg-primary">{{ section.code }}</span>
+                        <span class="fw-semibold">{{ section.title }}</span>
+                    </span>
+                    <span class="small text-body-secondary text-nowrap">{{ section.terminal_count }} requirement{{ section.terminal_count|pluralize }}</span>
+                </summary>
+                <div class="card-body">
+                    <div class="d-flex align-items-start gap-2 mb-2" data-section-content>
+                        <div class="flex-grow-1 framework-requirement-description" data-section-description>{{ section.description|linebreaksbr }}</div>
+                        <a class="framework-requirement-link" href="#requirement-{{ section.pk }}" data-copy-link aria-label="Direct link to {{ section.code }}" title="Copy direct link"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="d-none small" data-link-feedback aria-hidden="true"></span></a>
+                    </div>
+                    {% for row in section.rows %}
+                    <article id="requirement-{{ row.pk }}" class="framework-requirement-row framework-depth-{{ row.depth }}" data-requirement-row="{{ row.pk }}" data-parent="{{ row.parent_id }}">
+                        <div class="d-flex align-items-start gap-2">
+                            <div class="flex-grow-1 framework-requirement-body">
+                                <h3 class="h6 mb-2"><span class="framework-requirement-code me-1{% if row.depth == 1 %} framework-requirement-code-outline{% elif row.depth >= 2 %} framework-requirement-code-muted{% endif %}">{{ row.code }}</span> {{ row.title }}</h3>
+                                {% if row.description %}
+                                <div class="framework-requirement-description">{{ row.description|linebreaksbr }}</div>
+                                {% endif %}
+                            </div>
+                            <a class="framework-requirement-link" href="#requirement-{{ row.pk }}" data-copy-link aria-label="Direct link to {{ row.code }}" title="Copy direct link"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="d-none small" data-link-feedback aria-hidden="true"></span></a>
+                        </div>
+                    </article>
+                    {% endfor %}
+                </div>
+            </details>
+            {% endfor %}
+            <div class="alert alert-secondary d-none" data-no-results>No requirements match your search.</div>
+        </div>
+    </div>
+    <div class="visually-hidden" role="status" data-copy-status></div>
+    {% else %}
+    <div class="alert alert-info" role="alert">No requirement defined for this framework.</div>
+    {% endif %}
+</section>
+{% with attachments=framework.attachment.all %}
+    {% if attachments %}
+        {% include "includes/attachment_panel.html" with attachments=attachments %}
+    {% endif %}
+{% endwith %}
+<script src="{% static 'conformity/framework_explorer.js' %}" defer></script>
 {% endblock %}

@@ -18,7 +18,6 @@ from django.utils import timezone
 from auditlog.models import LogEntry
 from import_export.formats import base_formats
 from import_export.resources import ModelResource
-from mptt.templatetags.mptt_tags import cache_tree_children
 
 from .filterset import ActionFilter, ControlFilter, ControlPointFilter, FrameworkFilter, OrganizationFilter, \
     ConformityFilter, AuditFilter, FindingFilter, IndicatorFilter, AttachmentFilter, AuditLogFilter
@@ -33,6 +32,7 @@ from .services.conformity_associations import associated_queryset, association_t
 from .services.conformity_tree import build_conformity_tree
 from .services.conformity_index import populate_index_counts
 from .services.control_index import populate_control_paths
+from .services.framework_explorer import build_framework_explorer
 from urllib.parse import urlencode
 from datetime import timedelta, timezone as datetime_timezone
 from django.utils.dateparse import parse_datetime
@@ -397,6 +397,11 @@ class FrameworkIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
     filterset_class = FrameworkFilter
     template_name = 'conformity/framework_list.html'
 
+    def get_paginate_by(self, table_data):
+        # The responsive card grid has 1, 2 or 3 columns; six fills every layout.
+        page_size = max(1, super().get_paginate_by(table_data))
+        return ((page_size + 5) // 6) * 6
+
     def get_queryset(self):
         root_code = Requirement.objects.filter(framework_id=OuterRef('pk'), parent__isnull=True).order_by('order', 'pk').values('code')[:1]
         return Framework.objects.annotate(
@@ -408,11 +413,9 @@ class FrameworkIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
 class FrameworkDetailView(LoginRequiredMixin, DetailView):
     model = Framework
 
-    # Not used yet, to be fixed (issue with recursetree)
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
-        qs = Requirement.objects.for_framework(self.object).with_tree_relations().in_tree_order()
-        context['requirement_list'] = cache_tree_children(qs)
+        context.update(build_framework_explorer(self.object))
         return context
 
 

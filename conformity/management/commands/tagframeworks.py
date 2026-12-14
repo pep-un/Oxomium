@@ -2,17 +2,37 @@
 from pathlib import Path
 
 import yaml
+from django.contrib.contenttypes.models import ContentType
 from django.core.management.base import BaseCommand, CommandError
 from django.db import transaction
-from taggit.models import Tag
+from taggit.models import Tag, TaggedItem
 from conformity.models import Framework
 from conformity.services.framework_catalog import catalog_entries, matching_frameworks
 
 FIXTURE = Path(__file__).resolve().parents[2] / 'fixtures' / 'framework-tags.yaml'
+# Publisher labels are redundant with Framework.publish_by, not thematic tags.
+RETIRED_TAGS = {
+    'european-union': 'European Union',
+    'nist': 'NIST',
+    'iso': 'ISO',
+}
+
+
+def remove_retired_framework_tags(database):
+    """Remove obsolete framework associations, preserving tags used elsewhere."""
+    content_type = ContentType.objects.db_manager(database).get_for_model(Framework)
+    for slug, name in RETIRED_TAGS.items():
+        tag = Tag.objects.using(database).filter(slug=slug, name=name).first()
+        if tag is None:
+            continue
+        items = TaggedItem.objects.using(database).filter(tag_id=tag.pk)
+        items.filter(content_type_id=content_type.pk).delete()
+        if not items.exists():
+            Tag.objects.using(database).filter(pk=tag.pk).delete()
 
 
 class Command(BaseCommand):
-    help = 'Create curated tags and assign them to known reference frameworks.'
+    help = 'Assign curated tags and remove retired publisher tags from frameworks.'
 
     def add_arguments(self, parser):
         parser.add_argument('--database', default='default')
@@ -35,6 +55,7 @@ class Command(BaseCommand):
             raise CommandError('Framework references an unknown tag.')
         database = options['database']
         with transaction.atomic(using=database):
+            remove_retired_framework_tags(database)
             tags = {}
             for slug, name in labels.items():
                 tag, _ = Tag.objects.using(database).get_or_create(slug=slug, defaults={'name': name})

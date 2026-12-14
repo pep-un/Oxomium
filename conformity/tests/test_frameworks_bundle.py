@@ -28,6 +28,8 @@ class FrameworksBundleFixtureTests(TestCase):
         tags_by_key = {(name, version): slugs for name, version, slugs in catalog_entries(catalog['frameworks'])}
         descriptions_by_key = {(name, version): value for name, version, value in catalog_entries(descriptions)}
         self.assertEqual(Tag.objects.count(), len(catalog['tags']))
+        self.assertEqual(len(catalog['tags']), 7)
+        self.assertFalse(Tag.objects.filter(slug__in=['nist', 'iso', 'european-union']).exists())
         self.assertEqual(set(Framework.objects.values_list('name', 'version')), set(tags_by_key))
         self.assertEqual(set(descriptions_by_key), set(tags_by_key))
         for framework in Framework.objects.prefetch_related('tags'):
@@ -139,7 +141,7 @@ class FrameworksBundleFixtureTests(TestCase):
 
         self.assertEqual(existing_framework.name, 'Existing customer framework')
         self.assertEqual(set(existing_framework.tags.names()), {'Customer-specific'})
-        self.assertEqual(set(iso_framework.tags.names()), {'ISO', 'Cybersecurity', 'Local ISO tag'})
+        self.assertEqual(set(iso_framework.tags.names()), {'Cybersecurity', 'Local ISO tag'})
         self.assertEqual(existing_requirement.name, 'OLD')
         self.assertEqual(existing_requirement.tree_id, original_existing_tree_id)
         self.assertEqual(existing_organization.name, 'Existing customer organization')

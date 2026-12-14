@@ -38,7 +38,7 @@ class DemoInitializationTests(TestCase):
         self.assertGreater(Framework.objects.count(), 1)
         self.assertTrue(Framework.objects.get(name='ISO 27001:2022 - Information security management systems', version='2022').description)
         self.assertEqual(set(Framework.objects.get(name='ISO 27001:2022 - Information security management systems', version='2022').tags.names()),
-                         {'ISO', 'Cybersecurity'})
+                         {'Cybersecurity'})
         self.assertEqual(Organization.objects.count(), 3)
         self.assertTrue(Requirement.objects.filter(name='DEMO').exists())
         self.assertTrue(self.client.login(username='demo', password='demo-test-password'))

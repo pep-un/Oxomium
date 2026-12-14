@@ -3,9 +3,6 @@ tags:
   cybersecurity: "Cybersecurity"
   privacy: "Privacy"
   artificial-intelligence: "Artificial Intelligence"
-  european-union: "European Union"
-  nist: "NIST"
-  iso: "ISO"
   financial-services: "Financial Services"
   healthcare: "Healthcare"
   compliance: "Compliance"
@@ -25,60 +22,60 @@ frameworks:
   "NIS2 - BSI-Gesetz (BSIG)":
     "2025": ["cybersecurity","operational-resilience","compliance"]
   "SME Cyber Resilience Maturity Assessment":
-    "0": ["cybersecurity","european-union","operational-resilience"]
+    "0": ["cybersecurity","operational-resilience"]
   "Artificial Intelligence Act":
-    "2024": ["artificial-intelligence","european-union","compliance"]
+    "2024": ["artificial-intelligence","compliance"]
   "Critical Entities Resilience Directive":
-    "2022": ["european-union","operational-resilience","compliance"]
+    "2022": ["operational-resilience","compliance"]
   "Cyber Resilience Act - Annexes":
-    "2024": ["cybersecurity","european-union","compliance"]
+    "2024": ["cybersecurity","compliance"]
   "GDPR - General Data Protection Regulation":
-    "2016": ["privacy","european-union","compliance"]
+    "2016": ["privacy","compliance"]
   "GDPR - Checklist for data controllers":
-    "0": ["privacy","european-union","compliance"]
+    "0": ["privacy","compliance"]
   "NIS2 - Directive":
-    "2022": ["cybersecurity","european-union","operational-resilience","compliance"]
+    "2022": ["cybersecurity","operational-resilience","compliance"]
   "NIS2 - Implementing Regulation":
-    "2024": ["cybersecurity","european-union","compliance"]
+    "2024": ["cybersecurity","compliance"]
   "ISO 22301:2019 - Business continuity management systems":
-    "2019": ["iso","operational-resilience"]
+    "2019": ["operational-resilience"]
   "ISO 27001:2022 - Information security management systems":
-    "2022": ["iso","cybersecurity"]
+    "2022": ["cybersecurity"]
   "ISO 27001:2022 - Annex A - Information security controls":
-    "2022": ["iso","cybersecurity"]
+    "2022": ["cybersecurity"]
   "ISO 27090:2026 - Artificial intelligence security":
-    "2026": ["iso","cybersecurity","artificial-intelligence"]
+    "2026": ["cybersecurity","artificial-intelligence"]
   "ISO 27701:2025 - Privacy information management systems":
-    "2025": ["iso","privacy"]
+    "2025": ["privacy"]
   "ISO 42001:2023 - Artificial intelligence management systems":
-    "2023": ["iso","artificial-intelligence"]
+    "2023": ["artificial-intelligence"]
   "ISO 9001:2015 - Quality management systems":
-    "2015": ["iso","compliance"]
+    "2015": ["compliance"]
   "ISO 26585:2026 - Secure software development framework":
-    "2026": ["iso"]
+    "2026": []
   "ISO 27001:2013 - Information security management systems":
-    "2013": ["iso","cybersecurity"]
+    "2013": ["cybersecurity"]
   "NIS2 - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams":
-    "2": ["cybersecurity","european-union","compliance"]
+    "2": ["cybersecurity","compliance"]
   "SP 800-171 - Protecting Controlled Unclassified Information":
-    "2": ["nist","cybersecurity"]
-    "3": ["nist","cybersecurity"]
+    "2": ["cybersecurity"]
+    "3": ["cybersecurity"]
   "AI Risk Management Framework":
-    "1.0": ["nist","artificial-intelligence"]
+    "1.0": ["artificial-intelligence"]
   "Cybersecurity Framework":
-    "1.1": ["nist","cybersecurity"]
-    "2.0": ["nist","cybersecurity"]
+    "1.1": ["cybersecurity"]
+    "2.0": ["cybersecurity"]
   "Cybersecurity Framework - Legacy":
-    "1": ["nist","cybersecurity"]
+    "1": ["cybersecurity"]
   "Privacy Framework":
-    "1.0": ["nist","privacy"]
+    "1.0": ["privacy"]
   "SP 800-53 - Security and Privacy Controls":
-    "5": ["nist","cybersecurity","privacy"]
+    "5": ["cybersecurity","privacy"]
   "SP 800-66 - HIPAA Security Rule":
-    "2": ["nist","healthcare","privacy","cybersecurity"]
+    "2": ["healthcare","privacy","cybersecurity"]
   "SP 800-82 - Operational Technology Security - Annex F":
-    "0": ["nist","cybersecurity","operational-resilience"]
+    "0": ["cybersecurity","operational-resilience"]
   "Secure Software Development Framework (SSDF)":
-    "1.1": ["nist","cybersecurity"]
+    "1.1": ["cybersecurity"]
   "Payment Card Industry Data Security Standard (PCI DSS)":
     "4.0.1": ["cybersecurity","financial-services","compliance"]
