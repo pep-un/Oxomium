@@ -8,6 +8,11 @@
         </h1>
         {% if title_badge_template %}<span class="title-classification flex-shrink-0">{% include title_badge_template %}</span>{% endif %}
     </div>
+    {% if source_url %}
+        <a href="{{ source_url }}" class="btn btn-outline-secondary flex-shrink-0 framework-source-link" target="_blank" rel="noopener noreferrer" aria-label="Official source for {{ detail_title }} (opens in a new tab)">
+            <i class="bi bi-box-arrow-up-right me-1" aria-hidden="true"></i>Official source
+        </a>
+    {% endif %}
     {% if edit_url %}
         <a href="{{ edit_url }}" class="btn btn-primary flex-shrink-0 detail-edit-link">
             <i class="bi bi-pencil-square me-1" aria-hidden="true"></i> Edit

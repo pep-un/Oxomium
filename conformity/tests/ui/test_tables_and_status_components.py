@@ -128,16 +128,21 @@ class FrameworkCardListTests(TestCase):
         self.assertContains(response, "framework-card-header")
         self.assertContains(response, "framework-card-avatar text-bg-primary")
         self.assertContains(response, "Framework identifier: FCT")
-        self.assertContains(response, "btn btn-primary framework-card-action")
+        self.assertContains(response, "btn btn-primary px-4 py-2 framework-card-read-more")
         self.assertContains(response, "framework-card-description")
         self.assertNotContains(response, "framework-card-footer")
         self.assertNotContains(response, '<footer class="card-footer')
         self.assertContains(response, 'aria-label="Framework metadata"')
         self.assertContains(response, 'aria-label="Framework actions"')
-        self.assertContains(response, 'aria-label="View 0 requirements for Framework card test"')
-        self.assertContains(response, 'href="https://example.org/publication" target="_blank" rel="noopener noreferrer"')
-        self.assertContains(response, 'aria-label="Official source for Framework card test (opens in a new tab)"')
-        self.assertNotContains(response, "framework-card-read-more")
+        self.assertContains(response, 'aria-label="Read more about Framework card test"')
+        self.assertContains(response, 'framework-card-read-more')
+        self.assertContains(response, 'Read more')
+        self.assertContains(response, 'framework-card-requirement-count')
+        self.assertNotContains(response, 'https://example.org/publication')
+        self.assertNotContains(response, 'Official source')
+        html = response.content.decode()
+        metadata = html.split('aria-label="Framework metadata">', 1)[1].split('</div>', 1)[0]
+        self.assertIn('0 requirements', metadata)
         self.assertContains(response, 'href="{}"'.format(
             reverse("conformity:framework_detail", args=[self.framework.pk])), count=1)
         self.assertNotContains(response, "stretched-link")
@@ -150,7 +155,12 @@ class FrameworkCardListTests(TestCase):
         self.assertContains(response, 'aria-label="Framework metadata and tags"')
         self.assertContains(response, 'href="https://example.org/publication"')
         self.assertContains(response, 'Official source')
-        self.assertContains(response, 'btn btn-sm btn-outline-secondary rounded-pill framework-source-link')
+        self.assertContains(response, 'btn btn-outline-secondary flex-shrink-0 framework-source-link')
+        html = response.content.decode()
+        header = html.split('class="detail-header ', 1)[1].split('aria-label="Framework metadata and tags"', 1)[0]
+        self.assertIn('framework-source-link', header)
+        metadata = html.split('aria-label="Framework metadata and tags">', 1)[1].split('</div>', 1)[0]
+        self.assertNotIn('framework-source-link', metadata)
         self.assertContains(response, 'aria-label="Official source for Framework card test (opens in a new tab)"')
         self.assertContains(response, 'rel="noopener noreferrer"')
 
@@ -166,28 +176,30 @@ class FrameworkCardListTests(TestCase):
         response = self.client.get(reverse("conformity:framework_detail", args=[framework.pk]))
         self.assertNotContains(response, "framework-source-link")
 
-    def test_card_source_action_is_disabled_when_url_is_missing(self):
+    def test_card_without_source_keeps_read_more(self):
         framework = Framework.objects.create(name="Framework without publication")
         tag = Tag.objects.create(name="No source")
         framework.tags.add(tag)
         response = self.client.get(reverse("conformity:framework_index"), {"tags": str(tag.pk)})
-        self.assertContains(response, "Official source unavailable")
-        self.assertContains(response, 'type="button" disabled title="No official source available"')
+        self.assertNotContains(response, "Official source")
+        self.assertContains(response, 'aria-label="Read more about Framework without publication"')
         self.assertNotContains(response, 'target="_blank" rel="noopener noreferrer"')
         self.assertContains(response, 'href="{}"'.format(
             reverse("conformity:framework_detail", args=[framework.pk])), count=1)
 
-    def test_card_count_links_to_details_and_counts_terminal_requirements(self):
+    def test_card_metadata_counts_terminal_requirements(self):
         root = Requirement.objects.create(framework=self.framework, code="FCT")
         Requirement.objects.create(framework=self.framework, parent=root, code="A")
         url = reverse("conformity:framework_detail", args=[self.framework.pk])
         response = self.client.get(reverse("conformity:framework_index"))
-        self.assertContains(response, 'href="{}" aria-label="View 1 requirement for Framework card test"'.format(url))
-        self.assertContains(response, '1 requirement</a>')
+        self.assertContains(response, 'href="{}" aria-label="Read more about Framework card test"'.format(url))
+        metadata = response.content.decode().split('aria-label="Framework metadata">', 1)[1].split('</div>', 1)[0]
+        self.assertIn('1 requirement</span>', metadata)
         Requirement.objects.create(framework=self.framework, parent=root, code="B")
         response = self.client.get(reverse("conformity:framework_index"))
-        self.assertContains(response, 'href="{}" aria-label="View 2 requirements for Framework card test"'.format(url))
-        self.assertContains(response, '2 requirements</a>')
+        self.assertContains(response, 'href="{}" aria-label="Read more about Framework card test"'.format(url))
+        metadata = response.content.decode().split('aria-label="Framework metadata">', 1)[1].split('</div>', 1)[0]
+        self.assertIn('2 requirements</span>', metadata)
 
     def test_empty_tag_filter_shows_empty_state(self):
         other_tag = Tag.objects.create(name="Not applicable")

@@ -4,7 +4,7 @@
 {% block header %}
 <div class="w-100">
     {% url 'conformity:framework_index' as back_url %}
-    {% include "includes/detail_header.html" with back_url=back_url back_label="Back to frameworks" detail_title=framework.name edit_url="" %}
+    {% include "includes/detail_header.html" with back_url=back_url back_label="Back to frameworks" detail_title=framework.name edit_url="" source_url=framework.source_url %}
 
 </div>
 {% endblock %}
@@ -19,9 +19,6 @@
     {% for tag in framework.tags.all %}
     <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis border border-primary-subtle">{{ tag.name }}</span>
     {% endfor %}
-    {% if framework.source_url %}
-    <a class="btn btn-sm btn-outline-secondary rounded-pill framework-source-link" href="{{ framework.source_url }}" target="_blank" rel="noopener noreferrer" aria-label="Official source for {{ framework.name }} (opens in a new tab)"><i class="bi bi-box-arrow-up-right me-1" aria-hidden="true"></i>Official source</a>
-    {% endif %}
 </div>
 {% if framework.description %}
 <section class="mb-4" aria-label="Framework overview">

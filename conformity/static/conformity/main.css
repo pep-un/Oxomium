@@ -374,10 +374,14 @@
     overflow-wrap: anywhere;
 }
 
-.framework-card-action:focus-visible,
+.framework-card-read-more:focus-visible,
 .framework-source-link:focus-visible {
     outline: 2px solid currentColor;
     outline-offset: 3px;
+}
+
+.framework-card-read-more {
+    min-width: 9rem;
 }
 
 .framework-card-description {
