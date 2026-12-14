@@ -50,6 +50,8 @@ class FrameworkExplorerTests(TestCase):
         self.assertContains(response, 'class="framework-requirement-code framework-section-code"', count=3)
         self.assertContains(response, f'id="requirement-{self.leaf.pk}"', count=1)
         self.assertContains(response, f'href="#requirement-{self.leaf.pk}"')
+        self.assertContains(response, 'title="Copy direct link"')
+        self.assertContains(response, 'data-link-feedback', count=5)
         self.assertContains(response, 'Searchable leaf content')
         self.assertContains(response, 'Root context')
         self.assertContains(response, 'framework_explorer.js')

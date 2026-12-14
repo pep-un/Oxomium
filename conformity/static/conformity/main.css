@@ -475,12 +475,20 @@
 .framework-requirement-row:last-child { padding-bottom: 0; }
 .framework-requirement-description { line-height: 1.65; }
 .framework-requirement-link {
-    color: var(--bs-secondary-color);
+    display: inline-flex;
+    align-items: center;
+    gap: .25rem;
+    color: var(--bs-primary-text-emphasis);
     flex-shrink: 0;
-    padding: .15rem .35rem;
+    padding: .25rem .4rem;
     border-radius: var(--bs-border-radius-sm);
+    text-decoration: none;
+    cursor: pointer;
 }
-.framework-requirement-link:hover { color: var(--bs-primary); }
+.framework-requirement-link:hover {
+    color: var(--bs-primary-text-emphasis);
+    background: var(--bs-primary-bg-subtle);
+}
 .framework-requirement-row:target, .framework-section:target { outline: 2px solid var(--bs-primary); outline-offset: 2px; }
 .framework-section-summary:focus-visible, .framework-requirement-link:focus-visible {
     outline: 2px solid var(--bs-primary);

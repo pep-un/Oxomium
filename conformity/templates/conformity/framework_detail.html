@@ -93,7 +93,7 @@
                 <div class="card-body">
                     <div class="d-flex align-items-start gap-2 mb-2" data-section-content>
                         <div class="flex-grow-1 framework-requirement-description" data-section-description>{{ section.description|linebreaksbr }}</div>
-                        <a class="framework-requirement-link" href="#requirement-{{ section.pk }}" data-copy-link aria-label="Direct link to {{ section.code }}" title="Copy direct link"><i class="bi bi-link-45deg" aria-hidden="true"></i></a>
+                        <a class="framework-requirement-link" href="#requirement-{{ section.pk }}" data-copy-link aria-label="Direct link to {{ section.code }}" title="Copy direct link"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="d-none small" data-link-feedback aria-hidden="true"></span></a>
                     </div>
                     {% for row in section.rows %}
                     <article id="requirement-{{ row.pk }}" class="framework-requirement-row framework-depth-{{ row.depth }}" data-requirement-row="{{ row.pk }}" data-parent="{{ row.parent_id }}">
@@ -104,7 +104,7 @@
                                 <div class="framework-requirement-description">{{ row.description|linebreaksbr }}</div>
                                 {% endif %}
                             </div>
-                            <a class="framework-requirement-link" href="#requirement-{{ row.pk }}" data-copy-link aria-label="Direct link to {{ row.code }}" title="Copy direct link"><i class="bi bi-link-45deg" aria-hidden="true"></i></a>
+                            <a class="framework-requirement-link" href="#requirement-{{ row.pk }}" data-copy-link aria-label="Direct link to {{ row.code }}" title="Copy direct link"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="d-none small" data-link-feedback aria-hidden="true"></span></a>
                         </div>
                     </article>
                     {% endfor %}

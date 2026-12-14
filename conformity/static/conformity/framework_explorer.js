@@ -26,6 +26,24 @@
     let previousOpen = null;
     let activeSection = null;
     let scrollUpdatePending = false;
+    const feedbackTimers = new WeakMap();
+
+    function showLinkFeedback(link, copied) {
+        const feedback = link.querySelector('[data-link-feedback]');
+        const icon = link.querySelector('i');
+        const message = copied ? 'Copied' : 'Link ready';
+        feedback.textContent = message;
+        feedback.classList.remove('d-none');
+        icon.classList.toggle('bi-link-45deg', !copied);
+        icon.classList.toggle('bi-check2', copied);
+        copyStatus.textContent = copied ? 'Direct link copied.' : 'Direct link available in the address bar.';
+        window.clearTimeout(feedbackTimers.get(link));
+        feedbackTimers.set(link, window.setTimeout(() => {
+            feedback.classList.add('d-none');
+            icon.classList.remove('bi-check2');
+            icon.classList.add('bi-link-45deg');
+        }, 2500));
+    }
 
     function setActiveSection(section) {
         if (section === activeSection) return;
@@ -130,14 +148,18 @@
             if (section) section.open = true;
         }
         const link = event.target.closest('[data-copy-link]');
-        if (!link || !navigator.clipboard || !navigator.clipboard.writeText) return;
-        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
         event.preventDefault();
+        // Keep the current search and scroll position while making the fragment shareable.
+        if (window.location.hash !== link.hash) window.history.pushState(null, '', link.hash);
+        if (!navigator.clipboard || !navigator.clipboard.writeText) {
+            showLinkFeedback(link, false);
+            return;
+        }
         navigator.clipboard.writeText(link.href).then(() => {
-            copyStatus.textContent = 'Direct link copied.';
-            link.title = 'Link copied';
+            showLinkFeedback(link, true);
         }).catch(() => {
-            window.location.hash = link.hash;
+            showLinkFeedback(link, false);
         });
     });
     window.addEventListener('hashchange', revealHash);
