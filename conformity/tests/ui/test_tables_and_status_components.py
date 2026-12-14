@@ -126,15 +126,15 @@ class FrameworkCardListTests(TestCase):
         self.assertContains(response, "International Standard")
         self.assertContains(response, "0 requirements")
         self.assertContains(response, "framework-card-header")
-        self.assertContains(response, "framework-card-avatar bg-body-secondary text-body border")
+        self.assertContains(response, "framework-card-identifier badge rounded-1 bg-body-secondary text-body border")
         self.assertContains(response, "framework-card-header bg-body-tertiary text-body")
         self.assertContains(response, "badge rounded-pill bg-body-tertiary text-body-secondary border")
         self.assertContains(response, "small text-body-secondary framework-card-requirement-count")
         self.assertContains(response, "Framework identifier: FCT")
         self.assertContains(response, "btn btn-primary px-4 py-2 framework-card-read-more")
         self.assertContains(response, "framework-card-description")
-        self.assertNotContains(response, "framework-card-footer")
-        self.assertNotContains(response, '<footer class="card-footer')
+        self.assertContains(response, '<footer class="card-footer framework-card-footer bg-body')
+        self.assertNotContains(response, "framework-card-avatar")
         self.assertContains(response, 'aria-label="Framework metadata"')
         self.assertContains(response, 'aria-label="Framework actions"')
         self.assertContains(response, 'aria-label="Read more about Framework card test"')
@@ -146,9 +146,15 @@ class FrameworkCardListTests(TestCase):
         html = response.content.decode()
         metadata = html.split('aria-label="Framework metadata">', 1)[1].split('</div>', 1)[0]
         self.assertNotIn('0 requirements', metadata)
-        actions = html.split('aria-label="Framework actions">', 1)[1].split('</div>', 1)[0]
+        for icon in ("bi-building", "bi-translate", "bi-calendar", "bi-journal-bookmark"):
+            self.assertIn(icon, metadata)
+        self.assertNotIn("bi-tag", metadata)
+        self.assertNotIn("bi-bookmark", metadata)
+        actions = html.split('aria-label="Framework actions">', 1)[1].split('</footer>', 1)[0]
         self.assertIn('0 requirements', actions)
         self.assertLess(actions.index('framework-card-requirement-count'), actions.index('framework-card-read-more'))
+        self.assertIn('bi-arrow-right', actions)
+        self.assertNotIn('bi-book me-2', actions)
         self.assertContains(response, 'href="{}"'.format(
             reverse("conformity:framework_detail", args=[self.framework.pk])), count=1)
         self.assertNotContains(response, "stretched-link")
@@ -170,7 +176,7 @@ class FrameworkCardListTests(TestCase):
         self.assertContains(response, 'aria-label="Official source for Framework card test (opens in a new tab)"')
         self.assertContains(response, 'rel="noopener noreferrer"')
 
-        for icon in ("bi-building", "bi-translate", "bi-tag", "bi-bookmark"):
+        for icon in ("bi-building", "bi-translate", "bi-calendar", "bi-journal-bookmark"):
             self.assertContains(response, icon)
         self.assertContains(response, "Privacy")
         Framework.objects.create(name="Framework without overview")
@@ -197,7 +203,7 @@ class FrameworkCardListTests(TestCase):
         Framework.objects.create(name="Legal framework", type=Framework.Type.LAW)
         response = self.client.get(reverse("conformity:framework_index"))
         self.assertContains(response, "framework-card-header bg-body-tertiary text-body", count=2)
-        self.assertContains(response, "framework-card-avatar bg-body-secondary text-body border", count=2)
+        self.assertContains(response, "framework-card-identifier badge rounded-1 bg-body-secondary text-body border", count=2)
         self.assertContains(response, "btn btn-primary px-4 py-2 framework-card-read-more", count=2)
         self.assertNotContains(response, "framework-card border-top")
         self.assertNotContains(response, "framework-card-header bg-warning-subtle")
@@ -208,12 +214,12 @@ class FrameworkCardListTests(TestCase):
         url = reverse("conformity:framework_detail", args=[self.framework.pk])
         response = self.client.get(reverse("conformity:framework_index"))
         self.assertContains(response, 'href="{}" aria-label="Read more about Framework card test"'.format(url))
-        actions = response.content.decode().split('aria-label="Framework actions">', 1)[1].split('</div>', 1)[0]
+        actions = response.content.decode().split('aria-label="Framework actions">', 1)[1].split('</footer>', 1)[0]
         self.assertIn('1 requirement</span>', actions)
         Requirement.objects.create(framework=self.framework, parent=root, code="B")
         response = self.client.get(reverse("conformity:framework_index"))
         self.assertContains(response, 'href="{}" aria-label="Read more about Framework card test"'.format(url))
-        actions = response.content.decode().split('aria-label="Framework actions">', 1)[1].split('</div>', 1)[0]
+        actions = response.content.decode().split('aria-label="Framework actions">', 1)[1].split('</footer>', 1)[0]
         self.assertIn('2 requirements</span>', actions)
 
     def test_empty_tag_filter_shows_empty_state(self):

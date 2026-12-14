@@ -12,22 +12,13 @@
     <div class="col">
         <article class="card framework-card h-100 shadow-sm">
             <header class="card-header framework-card-header bg-body-tertiary text-body py-3">
-                <div class="d-flex align-items-center gap-3">
-                    <span class="framework-card-avatar bg-body-secondary text-body border" aria-label="Framework identifier: {{ framework.card_identifier }}">{{ framework.card_identifier }}</span>
-                    <div class="framework-card-heading flex-grow-1">
-                <h2 class="h5 card-title mb-2 fw-semibold">
-                    {{ framework.name }}
-                </h2>
-                <div class="d-flex flex-wrap align-items-center gap-2 small text-body-secondary" aria-label="Framework metadata">
-                    <span><i class="bi bi-building me-1" aria-hidden="true"></i>{% if framework.publish_by %}{{ framework.publish_by }}{% else %}Publisher not specified{% endif %}</span>
-                    <span class="opacity-50" aria-hidden="true">·</span>
+                <span class="framework-card-identifier badge rounded-1 bg-body-secondary text-body border mb-2" aria-label="Framework identifier: {{ framework.card_identifier }}">{{ framework.card_identifier }}</span>
+                <h2 class="h5 card-title mb-2 fw-semibold">{{ framework.name }}</h2>
+                <div class="d-flex flex-wrap align-items-center gap-2 small text-body-secondary framework-card-metadata" aria-label="Framework metadata">
+                    <span><i class="bi bi-building me-1" aria-hidden="true"></i><span class="visually-hidden">Publisher: </span>{% if framework.publish_by %}{{ framework.publish_by }}{% else %}Publisher not specified{% endif %}</span>
                     <span><i class="bi bi-translate me-1" aria-hidden="true"></i><span class="visually-hidden">Language: </span>{{ framework.get_language_display|default:"Not specified" }}</span>
-                    <span class="opacity-50" aria-hidden="true">·</span>
-                    <span><i class="bi bi-tag me-1" aria-hidden="true"></i>Version {{ framework.version|default:"—" }}</span>
-                    <span class="opacity-50" aria-hidden="true">·</span>
-                    <span><i class="bi bi-bookmark me-1" aria-hidden="true"></i><span class="visually-hidden">Type: </span>{{ framework.get_type_display }}</span>
-                </div>
-                    </div>
+                    <span><i class="bi bi-calendar me-1" aria-hidden="true"></i>Version {{ framework.version|default:"—" }}</span>
+                    <span><i class="bi bi-journal-bookmark me-1" aria-hidden="true"></i><span class="visually-hidden">Type: </span>{{ framework.get_type_display }}</span>
                 </div>
             </header>
             <div class="card-body d-flex flex-column">
@@ -43,11 +34,11 @@
                 {% else %}
                 <p class="card-text small text-muted fst-italic mb-0">No overview available for this framework.</p>
                 {% endif %}
-                <div class="mt-auto pt-3 d-flex flex-wrap align-items-center justify-content-between gap-2" aria-label="Framework actions">
-                    <span class="small text-body-secondary framework-card-requirement-count"><i class="bi bi-list-check me-1" aria-hidden="true"></i>{{ framework.terminal_count }} requirement{{ framework.terminal_count|pluralize }}</span>
-                    <a class="btn btn-primary px-4 py-2 framework-card-read-more" href="{% url 'conformity:framework_detail' framework.pk %}" aria-label="Read more about {{ framework.name }}"><i class="bi bi-book me-2" aria-hidden="true"></i>Read more<i class="bi bi-arrow-right ms-2" aria-hidden="true"></i></a>
-                </div>
             </div>
+            <footer class="card-footer framework-card-footer bg-body d-flex flex-wrap align-items-center justify-content-between gap-2 py-3" aria-label="Framework actions">
+                <span class="small text-body-secondary framework-card-requirement-count"><i class="bi bi-list-check me-1" aria-hidden="true"></i>{{ framework.terminal_count }} requirement{{ framework.terminal_count|pluralize }}</span>
+                <a class="btn btn-primary px-4 py-2 framework-card-read-more" href="{% url 'conformity:framework_detail' framework.pk %}" aria-label="Read more about {{ framework.name }}">Read more<i class="bi bi-arrow-right ms-2" aria-hidden="true"></i></a>
+            </footer>
         </article>
     </div>
     {% endwith %}

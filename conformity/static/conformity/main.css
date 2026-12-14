@@ -393,18 +393,19 @@
     .framework-card { transition: none; }
 }
 
-.framework-card-avatar {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex: 0 0 4.5rem;
-    width: 4.5rem;
-    height: 4.5rem;
-    border-radius: 50%;
-    font-size: .75rem;
-    font-weight: 700;
-    text-align: center;
+.framework-card-identifier {
+    max-width: 100%;
+    white-space: normal;
     overflow-wrap: anywhere;
-    padding: .3rem;
 }
-.framework-card-heading { min-width: 0; }
+
+.framework-card-metadata > span {
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+}
+
+.framework-card-footer {
+    border-top: 1px solid var(--bs-border-color);
+    overflow-wrap: anywhere;
+}
