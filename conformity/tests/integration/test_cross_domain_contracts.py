@@ -344,9 +344,16 @@ class CrossDomainContractTests(TestCase):
         framework_view.object = self.framework
         framework_view.request = self.factory.get("/")
         framework_view.kwargs = {"pk": self.framework.pk}
-        self.assertIn(self.root, list(
-            framework_view.get_context_data(object=self.framework)["requirement_list"]
-        ))
+        context = framework_view.get_context_data(object=self.framework)
+        self.assertEqual(context["explorer_terminal_count"], 1)
+        self.assertEqual(context["explorer_section_count"], 1)
+        sections = context["explorer_sections"]
+        self.assertEqual(len(sections), 1)
+        self.assertEqual(sections[0]["pk"], self.leaf.pk)
+        self.assertEqual(sections[0]["code"], "ROOT-LEAF")
+        self.assertEqual(sections[0]["title"], self.leaf.title)
+        self.assertEqual(sections[0]["terminal_count"], 1)
+        self.assertEqual(self.framework.short_code, self.root.code)
 
         control_view = ControlIndexView()
         control_view.request = self.factory.get("/")
