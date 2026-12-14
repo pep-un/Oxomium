@@ -146,8 +146,9 @@ class FrameworkCardListTests(TestCase):
         html = response.content.decode()
         metadata = html.split('aria-label="Framework metadata">', 1)[1].split('</div>', 1)[0]
         self.assertNotIn('0 requirements', metadata)
-        for icon in ("bi-building", "bi-translate", "bi-calendar", "bi-journal-bookmark"):
-            self.assertIn(icon, metadata)
+        icons = ("bi-calendar", "bi-translate", "bi-journal-bookmark", "bi-building")
+        positions = [metadata.index(icon) for icon in icons]
+        self.assertEqual(positions, sorted(positions))
         self.assertNotIn("bi-tag", metadata)
         self.assertNotIn("bi-bookmark", metadata)
         actions = html.split('aria-label="Framework actions">', 1)[1].split('</footer>', 1)[0]
@@ -176,8 +177,9 @@ class FrameworkCardListTests(TestCase):
         self.assertContains(response, 'aria-label="Official source for Framework card test (opens in a new tab)"')
         self.assertContains(response, 'rel="noopener noreferrer"')
 
-        for icon in ("bi-building", "bi-translate", "bi-calendar", "bi-journal-bookmark"):
-            self.assertContains(response, icon)
+        icons = ("bi-calendar", "bi-translate", "bi-journal-bookmark", "bi-building")
+        positions = [metadata.index(icon) for icon in icons]
+        self.assertEqual(positions, sorted(positions))
         self.assertContains(response, "Privacy")
         Framework.objects.create(name="Framework without overview")
         response = self.client.get(reverse("conformity:framework_index"))

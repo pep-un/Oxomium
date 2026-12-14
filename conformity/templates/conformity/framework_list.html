@@ -15,10 +15,10 @@
                 <span class="framework-card-identifier badge rounded-1 bg-body-secondary text-body border mb-2" aria-label="Framework identifier: {{ framework.card_identifier }}">{{ framework.card_identifier }}</span>
                 <h2 class="h5 card-title mb-2 fw-semibold">{{ framework.name }}</h2>
                 <div class="d-flex flex-wrap align-items-center gap-2 small text-body-secondary framework-card-metadata" aria-label="Framework metadata">
-                    <span><i class="bi bi-building me-1" aria-hidden="true"></i><span class="visually-hidden">Publisher: </span>{% if framework.publish_by %}{{ framework.publish_by }}{% else %}Publisher not specified{% endif %}</span>
-                    <span><i class="bi bi-translate me-1" aria-hidden="true"></i><span class="visually-hidden">Language: </span>{{ framework.get_language_display|default:"Not specified" }}</span>
                     <span><i class="bi bi-calendar me-1" aria-hidden="true"></i>Version {{ framework.version|default:"—" }}</span>
+                    <span><i class="bi bi-translate me-1" aria-hidden="true"></i><span class="visually-hidden">Language: </span>{{ framework.get_language_display|default:"Not specified" }}</span>
                     <span><i class="bi bi-journal-bookmark me-1" aria-hidden="true"></i><span class="visually-hidden">Type: </span>{{ framework.get_type_display }}</span>
+                    <span><i class="bi bi-building me-1" aria-hidden="true"></i><span class="visually-hidden">Publisher: </span>{% if framework.publish_by %}{{ framework.publish_by }}{% else %}Publisher not specified{% endif %}</span>
                 </div>
             </header>
             <div class="card-body d-flex flex-column">
