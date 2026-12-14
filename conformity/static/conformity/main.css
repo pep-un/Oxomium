@@ -393,6 +393,12 @@
     .framework-card { transition: none; }
 }
 
+.framework-card-heading > h2 {
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+}
+
 .framework-card-identifier {
     max-width: 100%;
     white-space: normal;

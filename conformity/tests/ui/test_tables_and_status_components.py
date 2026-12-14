@@ -144,6 +144,10 @@ class FrameworkCardListTests(TestCase):
         self.assertNotContains(response, 'https://example.org/publication')
         self.assertNotContains(response, 'Official source')
         html = response.content.decode()
+        heading = html.split('class="framework-card-heading ', 1)[1].split('</div>', 1)[0]
+        self.assertIn('Framework card test</h2>', heading)
+        self.assertIn('Framework identifier: FCT', heading)
+        self.assertLess(heading.index('</h2>'), heading.index('framework-card-identifier'))
         metadata = html.split('aria-label="Framework metadata">', 1)[1].split('</div>', 1)[0]
         self.assertNotIn('0 requirements', metadata)
         icons = ("bi-calendar", "bi-translate", "bi-journal-bookmark", "bi-building")
