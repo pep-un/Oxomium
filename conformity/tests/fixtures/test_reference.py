@@ -14,7 +14,7 @@ class ReferenceFixtureTests(TestCase):
             call_command('loaddata', f'conformity/fixtures/{fixture}')
 
         self.assertEqual(Framework.objects.count(), 3)
-        self.assertEqual(Requirement.objects.count(), 180)
+        self.assertEqual(Requirement.objects.count(), 175)
         self.assertTrue(Requirement.objects.filter(name='GHIS-TRAIN-OPS').exists())
-        self.assertTrue(Requirement.objects.filter(name='NIST-ID-AM-1').exists())
+        self.assertTrue(Requirement.objects.filter(name='CSFLEG-ID-AM-1').exists())
         self.assertTrue(Requirement.objects.filter(name='TEST-A-1').exists())

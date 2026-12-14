@@ -148,16 +148,17 @@ class FrameworkCardListTests(TestCase):
         self.assertContains(response, 'Original publication')
         self.assertContains(response, 'rel="noopener noreferrer"')
 
-    def test_framework_detail_without_source_url(self):
-        framework = Framework.objects.create(name="Framework without publication")
-        response = self.client.get(reverse("conformity:framework_detail", args=[framework.pk]))
-        self.assertNotContains(response, "Original publication")
         for icon in ("bi-building", "bi-translate", "bi-tag", "bi-bookmark"):
             self.assertContains(response, icon)
         self.assertContains(response, "Privacy")
         Framework.objects.create(name="Framework without overview")
         response = self.client.get(reverse("conformity:framework_index"))
         self.assertContains(response, "No overview available for this framework.")
+
+    def test_framework_detail_without_source_url(self):
+        framework = Framework.objects.create(name="Framework without publication")
+        response = self.client.get(reverse("conformity:framework_detail", args=[framework.pk]))
+        self.assertNotContains(response, "Original publication")
 
     def test_empty_tag_filter_shows_empty_state(self):
         other_tag = Tag.objects.create(name="Not applicable")

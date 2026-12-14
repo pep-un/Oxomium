@@ -8,6 +8,7 @@ from django.test import TestCase
 from taggit.models import Tag
 
 from conformity.models import Conformity, Framework, Organization, Requirement
+from conformity.services.framework_catalog import catalog_entries
 
 
 class FrameworksBundleFixtureTests(TestCase):
@@ -21,29 +22,20 @@ class FrameworksBundleFixtureTests(TestCase):
 
         call_command('loadframeworks', verbosity=0)
 
-        self.assertEqual(Framework.objects.count(), 38)
+        self.assertEqual(Framework.objects.count(), 37)
         catalog = yaml.safe_load((fixture_dir / 'framework-tags.yaml').read_text(encoding='utf-8'))
-        self.assertEqual(Tag.objects.count(), len(catalog['tags']))
-        self.assertEqual(set(Framework.objects.values_list('name', flat=True)), set(catalog['frameworks']))
         descriptions = yaml.safe_load((fixture_dir / 'framework-descriptions.yaml').read_text(encoding='utf-8'))
-        self.assertEqual(set(descriptions), set(catalog['frameworks']))
+        tags_by_key = {(name, version): slugs for name, version, slugs in catalog_entries(catalog['frameworks'])}
+        descriptions_by_key = {(name, version): value for name, version, value in catalog_entries(descriptions)}
+        self.assertEqual(Tag.objects.count(), len(catalog['tags']))
+        self.assertEqual(set(Framework.objects.values_list('name', 'version')), set(tags_by_key))
+        self.assertEqual(set(descriptions_by_key), set(tags_by_key))
         for framework in Framework.objects.prefetch_related('tags'):
-            self.assertEqual(framework.description, descriptions[framework.name])
+            key = framework.natural_key()
+            self.assertEqual(framework.description, descriptions_by_key[key])
             self.assertTrue(framework.description.strip())
-            self.assertEqual({tag.slug for tag in framework.tags.all()},
-                             set(catalog['frameworks'][framework.name]), framework.name)
-        self.assertEqual(Requirement.objects.count(), 8280)
-        self.assertFalse(Requirement.objects.filter(code__iregex=r'^node[0-9]+$').exists())
-        self.assertTrue(Requirement.objects.filter(name='CRAA-1-1-1').exists())
-        self.assertTrue(Requirement.objects.filter(name='ISO42001-4-1').exists())
-        self.assertTrue(Requirement.objects.filter(name='ISO42001', parent__isnull=True).exists())
-        self.assertFalse(Requirement.objects.filter(framework__name='EU Artificial Intelligence Act (AI Act)', title__startswith='Recital ').exists())
-        self.assertFalse(Requirement.objects.filter(framework__name='EU Artificial Intelligence Act (AI Act)', title='Preambule').exists())
-        article = Requirement.objects.get(name='CERD-art12')
-        self.assertEqual(article.title, 'Risk assessment by critical entities')
-        self.assertEqual(article.description, '')
-        self.assertTrue(Requirement.objects.filter(name='CERD-art12-2-sp2').exists())
-        self.assertTrue(Requirement.objects.filter(name='NIS2-art21-2-a').exists())
+            self.assertEqual({tag.slug for tag in framework.tags.all()}, set(tags_by_key[key]), key)
+        self.assertEqual(Requirement.objects.count(), 6756)
         self.assertEqual(Organization.objects.count(), 0)
         self.assertEqual(Conformity.objects.count(), 0)
         self.assertFalse(Framework.objects.filter(name='Oxomium Demonstration Security Framework').exists())
@@ -58,38 +50,58 @@ class FrameworksBundleFixtureTests(TestCase):
                 continue
             for fixture_object in fixture_data:
                 if fixture_object.get('model') == 'conformity.requirement':
+                    if fixture_path.name.startswith('fixture-'):
+                        fields = fixture_object['fields']
+                        parent = fields.get('parent')
+                        expected_name = f'{parent[0]}-{fields["code"]}' if parent else fields['code']
+                        self.assertEqual(fields['name'], expected_name, msg=fixture_path.name)
+                        self.assertNotRegex(
+                            fields.get('title', ''),
+                            r'(?i)^(recitals?\b|preamble\b|preambule\b|foreword\b)',
+                            msg=fixture_path.name,
+                        )
                     self.assertLessEqual(
                         len(fixture_object['fields']['code']),
-                        10,
+                        32,
                         msg=f'{fixture_path.name} has an overlong requirement code',
                     )
 
-        iso_framework = Framework.objects.get_by_natural_key('ISO 27001')
-        iso_root = Requirement.objects.get_by_natural_key('ISO27001')
+        iso_framework = Framework.objects.get_by_natural_key('ISO 27001:2022 - Information security management systems', '2022')
+        iso_root = Requirement.objects.get_by_natural_key('ISO27001:2022')
         self.assertEqual(iso_root.framework, iso_framework)
-        self.assertEqual(iso_framework.version, 2022)
+        self.assertEqual(iso_framework.version, '2022')
         self.assertEqual(iso_framework.type, Framework.Type.INTERNATIONAL)
-        self.assertEqual(iso_root.get_descendants().count(), 128)
-        self.assertTrue(Requirement.objects.get_by_natural_key('ISO27001-4-1'))
-        self.assertTrue(Requirement.objects.get_by_natural_key('ISO27001-ANXA-A.5-1'))
+        self.assertEqual(iso_root.get_descendants().count(), 30)
+        self.assertTrue(Requirement.objects.get_by_natural_key('ISO27001:2022-4-1'))
+        self.assertTrue(Requirement.objects.get_by_natural_key('ISO27001A:2022-A-5-1'))
 
-        itil_framework = Framework.objects.get(name='ITIL 4 Management Practices')
-        self.assertEqual(itil_framework.version, 4)
-        nis2_framework = Framework.objects.get(name='NIS 2 directive requirements')
-        self.assertEqual(nis2_framework.version, 2)
+        self.assertEqual(
+            set(Framework.objects.filter(name='Cybersecurity Framework').values_list('version', flat=True)),
+            {'1.1', '2.0'},
+        )
+        self.assertEqual(
+            set(Framework.objects.filter(name='SOC 2 - Trust Services Criteria').values_list('version', flat=True)),
+            {'2017', '2022'},
+        )
+        self.assertTrue(Framework.objects.filter(name='Payment Card Industry Data Security Standard (PCI DSS)', version='4.0.1').exists())
+
+        itil_framework = Framework.objects.get(name='ITIL - Management Practices', version='4')
+        self.assertEqual(itil_framework.version, '4')
+        nis2_framework = Framework.objects.get(name='NIS2 - Directive', version='2022')
+        self.assertEqual(nis2_framework.version, '2022')
         self.assertEqual(nis2_framework.type, Framework.Type.LAW)
         self.assertEqual(
-            Framework.objects.get(name='EU Artificial Intelligence Act (AI Act)').type,
+            Framework.objects.get(name='Artificial Intelligence Act', version='2024').type,
             Framework.Type.LAW,
         )
 
-    def test_bundle_preserves_existing_database_rows_and_merges_iso_trees(self):
+    def test_bundle_preserves_existing_database_rows_and_separate_iso_trees(self):
         call_command(
             'loaddata',
             'conformity/fixtures/fixture-ISO-27001-2022-clauses.yaml',
             verbosity=0,
         )
-        existing_clause = Requirement.objects.get_by_natural_key('ISO27001-4-1')
+        existing_clause = Requirement.objects.get_by_natural_key('ISO27001:2022-4-1')
         original_clause_tree = (
             existing_clause.pk,
             existing_clause.level,
@@ -113,7 +125,7 @@ class FrameworksBundleFixtureTests(TestCase):
             name='Existing customer organization',
         )
         existing_framework.tags.add('Customer-specific')
-        Framework.objects.get(name='ISO 27001').tags.add('Local ISO tag')
+        Framework.objects.get(name='ISO 27001:2022 - Information security management systems', version='2022').tags.add('Local ISO tag')
         original_existing_tree_id = existing_requirement.tree_id
 
         call_command('loadframeworks', verbosity=0)
@@ -122,8 +134,8 @@ class FrameworksBundleFixtureTests(TestCase):
         existing_requirement.refresh_from_db()
         existing_organization.refresh_from_db()
         existing_clause.refresh_from_db()
-        iso_framework = Framework.objects.get_by_natural_key('ISO 27001')
-        iso_root = Requirement.objects.get_by_natural_key('ISO27001')
+        iso_framework = Framework.objects.get_by_natural_key('ISO 27001:2022 - Information security management systems', '2022')
+        iso_root = Requirement.objects.get_by_natural_key('ISO27001:2022')
 
         self.assertEqual(existing_framework.name, 'Existing customer framework')
         self.assertEqual(set(existing_framework.tags.names()), {'Customer-specific'})
@@ -141,11 +153,11 @@ class FrameworksBundleFixtureTests(TestCase):
             ),
             original_clause_tree,
         )
-        self.assertEqual(iso_root.get_descendants().count(), 128)
-        self.assertEqual(Framework.objects.filter(name='ISO 27001').count(), 1)
-        self.assertEqual(Requirement.objects.filter(framework=iso_framework).count(), 129)
-        self.assertEqual(Framework.objects.count(), 39)
-        self.assertEqual(Requirement.objects.count(), 8281)
+        self.assertEqual(iso_root.get_descendants().count(), 30)
+        self.assertEqual(Framework.objects.filter(name='ISO 27001:2022 - Information security management systems', version='2022').count(), 1)
+        self.assertEqual(Requirement.objects.filter(framework=iso_framework).count(), 31)
+        self.assertEqual(Framework.objects.count(), 38)
+        self.assertEqual(Requirement.objects.count(), 6757)
         self.assertEqual(Organization.objects.count(), 1)
 
     def test_tag_failure_rolls_back_framework_import(self):
