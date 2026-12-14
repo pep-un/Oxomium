@@ -28,7 +28,7 @@ class FrameworkTagCatalogTests(TestCase):
             set(framework.tags.names()), {'Cybersecurity', 'Customer-specific'},
         )
         self.assertFalse(custom.tags.exists())
-        self.assertEqual(Tag.objects.count(), 11)
+        self.assertEqual(Tag.objects.count(), 8)
         self.assertEqual(Tag.objects.filter(slug='cybersecurity').count(), 1)
         self.assertEqual(output.getvalue().count('Assigned curated tags to 1 frameworks.'), 2)
 
@@ -39,9 +39,25 @@ class FrameworkTagCatalogTests(TestCase):
 
         call_command('tagframeworks', verbosity=0)
 
-        self.assertEqual(set(first.tags.names()), {'NIST', 'Cybersecurity'})
-        self.assertEqual(set(second.tags.names()), {'NIST', 'Cybersecurity'})
+        self.assertEqual(set(first.tags.names()), {'Cybersecurity'})
+        self.assertEqual(set(second.tags.names()), {'Cybersecurity'})
         self.assertFalse(unknown.tags.exists())
+
+    def test_retired_publisher_tags_removed_without_affecting_other_tags(self):
+        framework = Framework.objects.create(name='Cybersecurity Framework', version='2.0',
+                                             publish_by='NIST')
+        custom = Framework.objects.create(name='Custom framework')
+        framework.tags.add('NIST', 'ISO', 'European Union', 'Customer-specific')
+        custom.tags.add('ISO', 'Custom topic')
+
+        for _ in range(2):
+            call_command('tagframeworks', verbosity=0)
+
+        self.assertEqual(set(framework.tags.names()), {'Cybersecurity', 'Customer-specific'})
+        self.assertEqual(set(custom.tags.names()), {'Custom topic'})
+        self.assertFalse(Tag.objects.filter(slug__in=['nist', 'iso', 'european-union']).exists())
+        framework.refresh_from_db()
+        self.assertEqual(framework.publish_by, 'NIST')
 
     def test_invalid_fixtures_are_rejected_without_writes(self):
         cases = (
