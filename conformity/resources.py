@@ -174,7 +174,7 @@ class AttachmentResource(resources.ModelResource):
 class FrameworkResource(resources.ModelResource):
     class Meta:
         model = Framework
-        fields = ("name", "version", "language", "publish_by", "type", "description")
+        fields = ("name", "version", "language", "publish_by", "type", "description", "source_url")
 
     def dehydrate_language(self, obj):
         return obj.get_language_display()
