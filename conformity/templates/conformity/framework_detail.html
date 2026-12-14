@@ -4,7 +4,7 @@
 {% block header %}
 <div class="w-100">
     {% url 'conformity:framework_index' as back_url %}
-    {% include "includes/detail_header.html" with back_url=back_url back_label="Back to frameworks" detail_title=framework.name edit_url="" source_url=framework.source_url %}
+    {% include "includes/detail_header.html" with back_url=back_url back_label="Back to frameworks" detail_title=framework.name edit_url="" title_badge_template="includes/framework_identifier.html" %}
 
 </div>
 {% endblock %}
@@ -12,12 +12,11 @@
 {% block content %}
 <section class="card shadow-sm mb-4" aria-label="Framework overview">
     <div class="card-body">
-        <span class="framework-card-identifier badge rounded-1 bg-primary-subtle text-primary-emphasis border border-primary-subtle mb-3">{{ framework.card_identifier }}</span>
         <div class="d-flex flex-wrap align-items-center gap-2 mb-3 detail-metadata" aria-label="Framework metadata and tags">
-            <span class="badge text-bg-secondary text-wrap"><i class="bi bi-calendar me-1" aria-hidden="true"></i>Version: {{ framework.version|default:'-' }}</span>
-            <span class="badge text-bg-secondary text-wrap"><i class="bi bi-translate me-1" aria-hidden="true"></i>Language: {{ framework.get_language_display|default:'-' }}</span>
-            <span class="badge text-bg-secondary text-wrap"><i class="bi bi-journal-bookmark me-1" aria-hidden="true"></i>Type: {{ framework.get_type_display }}</span>
-            <span class="badge text-bg-secondary text-wrap"><i class="bi bi-building me-1" aria-hidden="true"></i>Published by: {{ framework.publish_by|default:'-' }}</span>
+            <span class="badge rounded-pill bg-body-tertiary text-body-secondary border text-wrap"><i class="bi bi-calendar me-1" aria-hidden="true"></i>Version: {{ framework.version|default:'-' }}</span>
+            <span class="badge rounded-pill bg-body-tertiary text-body-secondary border text-wrap"><i class="bi bi-translate me-1" aria-hidden="true"></i>Language: {{ framework.get_language_display|default:'-' }}</span>
+            <span class="badge rounded-pill bg-body-tertiary text-body-secondary border text-wrap"><i class="bi bi-journal-bookmark me-1" aria-hidden="true"></i>Type: {{ framework.get_type_display }}</span>
+            <span class="badge rounded-pill bg-body-tertiary text-body-secondary border text-wrap"><i class="bi bi-building me-1" aria-hidden="true"></i>Published by: {{ framework.publish_by|default:'-' }}</span>
             {% for tag in framework.tags.all %}
             <span class="badge rounded-pill bg-body-tertiary text-body-secondary border">{{ tag.name }}</span>
             {% endfor %}
@@ -37,7 +36,9 @@
             {% endfor %}
         </details>
         {% endif %}
-        <div class="d-flex flex-wrap gap-4 border-top pt-3" aria-label="Framework statistics">
+    </div>
+    <footer class="card-footer bg-body d-flex flex-wrap align-items-center justify-content-between gap-3 py-3" aria-label="Framework overview actions">
+        <div class="d-flex flex-wrap align-items-center gap-4" aria-label="Framework statistics">
             <div>
                 <span class="d-block small text-body-secondary">Requirements</span>
                 <strong class="fs-4 text-primary-emphasis" data-terminal-count>{{ explorer_terminal_count }}</strong>
@@ -47,7 +48,12 @@
                 <strong class="fs-4 text-primary-emphasis" data-section-count>{{ explorer_section_count }}</strong>
             </div>
         </div>
-    </div>
+        {% if framework.source_url %}
+        <a href="{{ framework.source_url }}" class="btn btn-outline-secondary flex-shrink-0 ms-auto framework-source-link" target="_blank" rel="noopener noreferrer" aria-label="Official source for {{ framework.name }} (opens in a new tab)">
+            <i class="bi bi-box-arrow-up-right me-1" aria-hidden="true"></i>Official source
+        </a>
+        {% endif %}
+    </footer>
 </section>
 
 <section id="framework-explorer" class="mb-4" aria-labelledby="framework-requirements-heading">

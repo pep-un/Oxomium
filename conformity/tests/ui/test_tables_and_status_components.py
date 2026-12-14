@@ -168,12 +168,19 @@ class FrameworkCardListTests(TestCase):
         self.assertContains(response, 'aria-label="Framework metadata and tags"')
         self.assertContains(response, 'href="https://example.org/publication"')
         self.assertContains(response, 'Official source')
-        self.assertContains(response, 'btn btn-outline-secondary flex-shrink-0 framework-source-link')
+        self.assertContains(response, 'btn btn-outline-secondary flex-shrink-0 ms-auto framework-source-link')
         html = response.content.decode()
-        header = html.split('class="detail-header ', 1)[1].split('aria-label="Framework metadata and tags"', 1)[0]
-        self.assertIn('framework-source-link', header)
+        header = html.split('class="detail-header ', 1)[1].split('aria-label="Framework overview"', 1)[0]
+        self.assertIn('framework-detail-identifier', header)
+        self.assertIn('Framework identifier: FCT', header)
+        self.assertNotIn('framework-source-link', header)
         metadata = html.split('aria-label="Framework metadata and tags">', 1)[1].split('</div>', 1)[0]
         self.assertNotIn('framework-source-link', metadata)
+        self.assertEqual(metadata.count('badge rounded-pill bg-body-tertiary text-body-secondary border'), 5)
+        footer = html.split('aria-label="Framework overview actions">', 1)[1].split('</footer>', 1)[0]
+        self.assertIn('framework-source-link', footer)
+        self.assertLess(footer.index('data-terminal-count'), footer.index('data-section-count'))
+        self.assertLess(footer.index('data-section-count'), footer.index('framework-source-link'))
         self.assertContains(response, 'aria-label="Official source for Framework card test (opens in a new tab)"')
         self.assertContains(response, 'rel="noopener noreferrer"')
 
@@ -189,6 +196,8 @@ class FrameworkCardListTests(TestCase):
         framework = Framework.objects.create(name="Framework without publication")
         response = self.client.get(reverse("conformity:framework_detail", args=[framework.pk]))
         self.assertNotContains(response, "framework-source-link")
+        self.assertContains(response, 'aria-label="Framework overview actions"')
+        self.assertContains(response, 'data-terminal-count')
 
     def test_card_without_source_keeps_read_more(self):
         framework = Framework.objects.create(name="Framework without publication")
