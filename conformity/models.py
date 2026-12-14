@@ -31,8 +31,10 @@ def language_choices():
 
 
 class FrameworkManager(models.Manager):
-    def get_by_natural_key(self, name):
-        return self.get(name=name)
+    def get_by_natural_key(self, name, version=None):
+        if version is None:
+            return self.get(name=name)
+        return self.get(name=name, version=str(version))
 
 
 class Framework(models.Model):
@@ -58,24 +60,29 @@ class Framework(models.Model):
 
     objects = FrameworkManager()
     tags = TaggableManager(blank=True)
-    name = models.CharField(max_length=256, unique=True)
+    name = models.CharField(max_length=256)
     description = models.TextField(blank=True, default='')
-    version = models.IntegerField(default=0)
+    version = models.CharField(max_length=64, default='0')
+    source_url = models.URLField(max_length=2048, blank=True, default='', verbose_name=_('Original publication URL'))
     publish_by = models.CharField(max_length=256)
     type = models.CharField(max_length=5, choices=Type.choices, default=Type.OTHER)
     attachment = models.ManyToManyField('Attachment', blank=True, related_name='frameworks')
     language = models.CharField(max_length=2, choices=language_choices, default='en')
 
     class Meta:
-        ordering = ['name']
+        ordering = ['name', 'version']
+        constraints = [
+            models.UniqueConstraint(fields=['name', 'version'], name='uq_framework_name_version'),
+        ]
         verbose_name = 'framework'
         verbose_name_plural = 'frameworks'
 
     def __str__(self):
-        return str(self.name)
+        version = str(self.version)
+        return f'{self.name} ({version})' if version and version != '0' else self.name
 
     def natural_key(self):
-        return (self.name,)
+        return (self.name, str(self.version))
 
     def get_type(self):
         """return the readable version of the Framework Type"""
@@ -213,7 +220,7 @@ class Requirement(MPTTModel):
     A Requirement is not representing the conformity level, see Conformity class.
     """
     objects = RequirementManager()
-    code = models.CharField(max_length=10, blank=True)
+    code = models.CharField(max_length=32, blank=True)
     name = models.CharField(max_length=255, blank=True, unique=True)
     order = models.IntegerField(default=1)
     framework = models.ForeignKey(Framework, on_delete=models.CASCADE, related_name='requirements')
