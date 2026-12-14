@@ -397,6 +397,11 @@ class FrameworkIndexView(LoginRequiredMixin, RichTableMixin, FilterView):
     filterset_class = FrameworkFilter
     template_name = 'conformity/framework_list.html'
 
+    def get_paginate_by(self, table_data):
+        # The responsive card grid has 1, 2 or 3 columns; six fills every layout.
+        page_size = max(1, super().get_paginate_by(table_data))
+        return ((page_size + 5) // 6) * 6
+
     def get_queryset(self):
         root_code = Requirement.objects.filter(framework_id=OuterRef('pk'), parent__isnull=True).order_by('order', 'pk').values('code')[:1]
         return Framework.objects.annotate(
