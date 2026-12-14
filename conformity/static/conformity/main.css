@@ -361,7 +361,6 @@
 
 /* Framework explorer: visually separate identity, overview and metadata. */
 .framework-card {
-    border-top-width: 3px !important;
     transition: box-shadow .15s ease, border-color .15s ease;
 }
 
