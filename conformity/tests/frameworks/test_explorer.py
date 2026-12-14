@@ -45,11 +45,13 @@ class FrameworkExplorerTests(TestCase):
         self.assertContains(response, 'data-collapse-all')
         self.assertContains(response, 'data-terminal-count>3</strong>')
         self.assertContains(response, 'data-section-count>3</strong>')
-        self.assertContains(response, 'framework-detail-identifier')
+        self.assertContains(response, 'framework-detail-identifier badge rounded-1 text-bg-primary')
         self.assertContains(response, 'Framework identifier: EXPL')
         self.assertContains(response, 'aria-label="Framework overview actions"')
         self.assertContains(response, 'class="fs-4 text-primary-emphasis" data-terminal-count')
-        self.assertContains(response, 'class="framework-requirement-code framework-section-code"', count=3)
+        self.assertContains(response, 'class="framework-requirement-code framework-section-code text-bg-primary"', count=3)
+        self.assertContains(response, 'class="framework-requirement-code me-1">EXPL-A-1</span>')
+        self.assertContains(response, 'class="framework-requirement-code me-1 framework-requirement-code-outline">EXPL-A-1-a</span>')
         self.assertContains(response, f'id="requirement-{self.leaf.pk}"', count=1)
         self.assertContains(response, f'href="#requirement-{self.leaf.pk}"')
         self.assertContains(response, 'title="Copy direct link"')
@@ -58,6 +60,15 @@ class FrameworkExplorerTests(TestCase):
         self.assertContains(response, 'Root context')
         self.assertContains(response, 'framework_explorer.js')
         self.assertNotContains(response, 'No attachment')
+
+    def test_deep_requirement_badges_use_neutral_style(self):
+        Requirement.objects.create(framework=self.framework, parent=self.leaf, code='i')
+        self.client.force_login(self.user)
+        response = self.client.get(reverse('conformity:framework_detail', args=[self.framework.pk]))
+        self.assertContains(
+            response,
+            'class="framework-requirement-code me-1 framework-requirement-code-muted">EXPL-A-1-a-i</span>',
+        )
 
     def test_empty_framework(self):
         self.client.force_login(self.user)

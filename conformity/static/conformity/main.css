@@ -462,9 +462,17 @@
     font-weight: 600;
 }
 .framework-section-code {
-    background: var(--bs-primary);
     border-color: var(--bs-primary);
-    color: #fff;
+}
+.framework-requirement-code-outline {
+    background: transparent;
+    border-color: var(--bs-primary-border-subtle);
+    color: var(--bs-primary-text-emphasis);
+}
+.framework-requirement-code-muted {
+    background: var(--bs-tertiary-bg);
+    border-color: var(--bs-border-color);
+    color: var(--bs-secondary-color);
 }
 .framework-contents .list-group-item[aria-current="location"] {
     background: var(--bs-primary-bg-subtle);

@@ -91,7 +91,7 @@
             <details class="card framework-section mb-3" id="requirement-{{ section.pk }}" data-section="{{ section.pk }}" open>
                 <summary class="card-header bg-body-tertiary framework-section-summary">
                     <span class="framework-section-heading">
-                        <span class="framework-requirement-code framework-section-code">{{ section.code }}</span>
+                        <span class="framework-requirement-code framework-section-code text-bg-primary">{{ section.code }}</span>
                         <span class="fw-semibold">{{ section.title }}</span>
                     </span>
                     <span class="small text-body-secondary text-nowrap">{{ section.terminal_count }} requirement{{ section.terminal_count|pluralize }}</span>
@@ -105,7 +105,7 @@
                     <article id="requirement-{{ row.pk }}" class="framework-requirement-row framework-depth-{{ row.depth }}" data-requirement-row="{{ row.pk }}" data-parent="{{ row.parent_id }}">
                         <div class="d-flex align-items-start gap-2">
                             <div class="flex-grow-1 framework-requirement-body">
-                                <h3 class="h6 mb-2"><span class="framework-requirement-code me-1">{{ row.code }}</span> {{ row.title }}</h3>
+                                <h3 class="h6 mb-2"><span class="framework-requirement-code me-1{% if row.depth == 1 %} framework-requirement-code-outline{% elif row.depth >= 2 %} framework-requirement-code-muted{% endif %}">{{ row.code }}</span> {{ row.title }}</h3>
                                 {% if row.description %}
                                 <div class="framework-requirement-description">{{ row.description|linebreaksbr }}</div>
                                 {% endif %}
