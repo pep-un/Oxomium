@@ -35,18 +35,20 @@
 # Source copyright: This Agreement shall be governed in all respects by the substantive laws of Switzerland. Any controversy, claim, or dispute arising out of or relating to the Agreement shall be subject to the jurisdiction of the competent courts of the Canton of Geneva, the jurisdiction of the Swiss Federal Court being expressly reserved.
 - model: conformity.framework
   fields:
-    name: GDPR checklist for data controllers
-    version: 0
-    publish_by: GDPR.EU
+    name: "GDPR - Checklist for data controllers"
+    version: "0"
+    publish_by: "GDPR.eu"
     type: RECO
     language: en
+    source_url: "https://gdpr.eu/checklist/"
 - model: conformity.requirement
   fields:
-    code: "GDPR"
-    name: "GDPR"
+    code: "GDPR-CL"
+    name: "GDPR-CL"
     order: 1
     framework:
-    - GDPR checklist for data controllers
+    - "GDPR - Checklist for data controllers"
+    - "0"
     parent: null
     title: GDPR checklist for data controllers
     description: GDPR.EU checklist for data controllers  (https://gdpr.eu/checklist/)
@@ -56,13 +58,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: "LAW"
-    name: "GDPR-LAW"
+    code: "LBT"
+    name: "GDPR-CL-LBT"
     order: 1
     framework:
-    - GDPR checklist for data controllers
+    - "GDPR - Checklist for data controllers"
+    - "0"
     parent:
-    - "GDPR"
+    - "GDPR-CL"
     title: Lawful basis and transparency
     description: ''
     level: 1
@@ -71,13 +74,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: "AUDIT"
-    name: "GDPR-LAW-AUDIT"
+    code: "01"
+    name: "GDPR-CL-LBT-01"
     order: 1
     framework:
-    - GDPR checklist for data controllers
+    - "GDPR - Checklist for data controllers"
+    - "0"
     parent:
-    - "GDPR-LAW"
+    - "GDPR-CL-LBT"
     title: Conduct an information audit to determine what information you process
       and who has access to it.
     description: 'Organizations that have at least 250 employees or conduct higher-risk
@@ -98,13 +102,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: "BASIS"
-    name: "GDPR-LAW-BASIS"
+    code: "02"
+    name: "GDPR-CL-LBT-02"
     order: 2
     framework:
-    - GDPR checklist for data controllers
+    - "GDPR - Checklist for data controllers"
+    - "0"
     parent:
-    - "GDPR-LAW"
+    - "GDPR-CL-LBT"
     title: Have a legal justification for your data processing activities.
     description: Processing of data is illegal under the GDPR unless you can justify
       it according to one of six conditions listed in Article 6. There are other provisions
@@ -120,13 +125,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: "NOTICE"
-    name: "GDPR-LAW-NOTICE"
+    code: "03"
+    name: "GDPR-CL-LBT-03"
     order: 3
     framework:
-    - GDPR checklist for data controllers
+    - "GDPR - Checklist for data controllers"
+    - "0"
     parent:
-    - "GDPR-LAW"
+    - "GDPR-CL-LBT"
     title: Provide clear information about your data processing and legal justification
       in your privacy policy.
     description: You need to tell people that you're collecting their data and why
@@ -143,12 +149,13 @@
 - model: conformity.requirement
   fields:
     code: "SEC"
-    name: "GDPR-SEC"
+    name: "GDPR-CL-SEC"
     order: 2
     framework:
-    - GDPR checklist for data controllers
+    - "GDPR - Checklist for data controllers"
+    - "0"
     parent:
-    - "GDPR"
+    - "GDPR-CL"
     title: Data security
     description: ''
     level: 1
@@ -157,13 +164,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: "DESIGN"
-    name: "GDPR-SEC-DESIGN"
+    code: "01"
+    name: "GDPR-CL-SEC-01"
     order: 1
     framework:
-    - GDPR checklist for data controllers
+    - "GDPR - Checklist for data controllers"
+    - "0"
     parent:
-    - "GDPR-SEC"
+    - "GDPR-CL-SEC"
     title: Take data protection into account at all times, from the moment you begin
       developing a product to each time you process data.
     description: You must follow the principles of "data protection by design and
@@ -181,13 +189,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: "CRYPT"
-    name: "GDPR-SEC-CRYPT"
+    code: "02"
+    name: "GDPR-CL-SEC-02"
     order: 2
     framework:
-    - GDPR checklist for data controllers
+    - "GDPR - Checklist for data controllers"
+    - "0"
     parent:
-    - "GDPR-SEC"
+    - "GDPR-CL-SEC"
     title: Encrypt, pseudonymize, or anonymize personal data wherever possible.
     description: Most of the productivity tools used by businesses are now available
       with end-to-end encryption built in, including email, messaging, notes, and
@@ -199,13 +208,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: "POLICY"
-    name: "GDPR-SEC-POLICY"
+    code: "03"
+    name: "GDPR-CL-SEC-03"
     order: 3
     framework:
-    - GDPR checklist for data controllers
+    - "GDPR - Checklist for data controllers"
+    - "0"
     parent:
-    - "GDPR-SEC"
+    - "GDPR-CL-SEC"
     title: Create an internal security policy for your team members, and build awareness
       about data protection.
     description: Even if your technical security is strong, operational security can
@@ -220,13 +230,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: "DPIA"
-    name: "GDPR-SEC-DPIA"
+    code: "04"
+    name: "GDPR-CL-SEC-04"
     order: 4
     framework:
-    - GDPR checklist for data controllers
+    - "GDPR - Checklist for data controllers"
+    - "0"
     parent:
-    - "GDPR-SEC"
+    - "GDPR-CL-SEC"
     title: Know when to conduct a data protection impact assessment, and have a process
       in place to carry it out.
     description: A data protection impact assessment (aka privacy impact assessment)
@@ -243,13 +254,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: "BREACH"
-    name: "GDPR-SEC-BREACH"
+    code: "05"
+    name: "GDPR-CL-SEC-05"
     order: 5
     framework:
-    - GDPR checklist for data controllers
+    - "GDPR - Checklist for data controllers"
+    - "0"
     parent:
-    - "GDPR-SEC"
+    - "GDPR-CL-SEC"
     title: Have a process in place to notify the authorities and your data subjects
       in the event of a data breach.
     description: If there's a data breach and personal data is exposed, you are required
@@ -268,12 +280,13 @@
 - model: conformity.requirement
   fields:
     code: "GOV"
-    name: "GDPR-GOV"
+    name: "GDPR-CL-GOV"
     order: 3
     framework:
-    - GDPR checklist for data controllers
+    - "GDPR - Checklist for data controllers"
+    - "0"
     parent:
-    - "GDPR"
+    - "GDPR-CL"
     title: Accountability and governance
     description: ''
     level: 1
@@ -282,13 +295,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: "OWNER"
-    name: "GDPR-GOV-OWNER"
+    code: "01"
+    name: "GDPR-CL-GOV-01"
     order: 1
     framework:
-    - GDPR checklist for data controllers
+    - "GDPR - Checklist for data controllers"
+    - "0"
     parent:
-    - "GDPR-GOV"
+    - "GDPR-CL-GOV"
     title: Designate someone responsible for ensuring GDPR compliance across your
       organization.
     description: Another part of "data protection by design and by default" (article
@@ -301,13 +315,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: "DPA"
-    name: "GDPR-GOV-DPA"
+    code: "02"
+    name: "GDPR-CL-GOV-02"
     order: 2
     framework:
-    - GDPR checklist for data controllers
+    - "GDPR - Checklist for data controllers"
+    - "0"
     parent:
-    - "GDPR-GOV"
+    - "GDPR-CL-GOV"
     title: Sign a data processing agreement between your organization and any third
       parties that process personal data on your behalf.
     description: This includes any third-party services that handle the personal data
@@ -322,13 +337,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: "EUREP"
-    name: "GDPR-GOV-EUREP"
+    code: "03"
+    name: "GDPR-CL-GOV-03"
     order: 3
     framework:
-    - GDPR checklist for data controllers
+    - "GDPR - Checklist for data controllers"
+    - "0"
     parent:
-    - "GDPR-GOV"
+    - "GDPR-CL-GOV"
     title: If your organization is outside the EU, appoint a representative within
       one of the EU member states.
     description: If you process data relating to people in one particular member state,
@@ -345,13 +361,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: "DPO"
-    name: "GDPR-GOV-DPO"
+    code: "04"
+    name: "GDPR-CL-GOV-04"
     order: 4
     framework:
-    - GDPR checklist for data controllers
+    - "GDPR - Checklist for data controllers"
+    - "0"
     parent:
-    - "GDPR-GOV"
+    - "GDPR-CL-GOV"
     title: Appoint a Data Protection Officer (if necessary)
     description: There are three circumstances in which organizations are required
       to have a Data Protection Officer (DPO), but it's not a bad idea to have one
@@ -365,12 +382,13 @@
 - model: conformity.requirement
   fields:
     code: "RIGHTS"
-    name: "GDPR-RIGHTS"
+    name: "GDPR-CL-RIGHTS"
     order: 4
     framework:
-    - GDPR checklist for data controllers
+    - "GDPR - Checklist for data controllers"
+    - "0"
     parent:
-    - "GDPR"
+    - "GDPR-CL"
     title: Privacy rights
     description: ''
     level: 1
@@ -379,13 +397,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: "ACCESS"
-    name: "GDPR-RIGHTS-ACCESS"
+    code: "01"
+    name: "GDPR-CL-RIGHTS-01"
     order: 1
     framework:
-    - GDPR checklist for data controllers
+    - "GDPR - Checklist for data controllers"
+    - "0"
     parent:
-    - "GDPR-RIGHTS"
+    - "GDPR-CL-RIGHTS"
     title: It's easy for your customers to request and receive all the information
       you have about them.
     description: People have the right to see what personal data you have about them (Article
@@ -401,13 +420,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: "RECTIFY"
-    name: "GDPR-RIGHTS-RECTIFY"
+    code: "02"
+    name: "GDPR-CL-RIGHTS-02"
     order: 2
     framework:
-    - GDPR checklist for data controllers
+    - "GDPR - Checklist for data controllers"
+    - "0"
     parent:
-    - "GDPR-RIGHTS"
+    - "GDPR-CL-RIGHTS"
     title: It's easy for your customers to correct or update inaccurate or incomplete
       information.
     description: Do your best to keep data up to date by putting a data quality process
@@ -421,13 +441,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: "ERASE"
-    name: "GDPR-RIGHTS-ERASE"
+    code: "03"
+    name: "GDPR-CL-RIGHTS-03"
     order: 3
     framework:
-    - GDPR checklist for data controllers
+    - "GDPR - Checklist for data controllers"
+    - "0"
     parent:
-    - "GDPR-RIGHTS"
+    - "GDPR-CL-RIGHTS"
     title: It's easy for your customers to request to have their personal data deleted.
     description: People generally have the right to ask you to delete all the personal
       data you have about them, and you have to honor their request within about a
@@ -440,13 +461,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: "RESTRICT"
-    name: "GDPR-RIGHTS-RESTRICT"
+    code: "04"
+    name: "GDPR-CL-RIGHTS-04"
     order: 4
     framework:
-    - GDPR checklist for data controllers
+    - "GDPR - Checklist for data controllers"
+    - "0"
     parent:
-    - "GDPR-RIGHTS"
+    - "GDPR-CL-RIGHTS"
     title: It's easy for your customers to ask you to stop processing their data.
     description: Your data subjects can request to restrict or stop processing of
       their data (Article 18) if certain grounds apply, mainly if there's some dispute
@@ -460,13 +482,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: "PORTABLE"
-    name: "GDPR-RIGHTS-PORTABLE"
+    code: "05"
+    name: "GDPR-CL-RIGHTS-05"
     order: 5
     framework:
-    - GDPR checklist for data controllers
+    - "GDPR - Checklist for data controllers"
+    - "0"
     parent:
-    - "GDPR-RIGHTS"
+    - "GDPR-CL-RIGHTS"
     title: It's easy for your customers to receive a copy of their personal data in
       a format that can be easily transferred to another company.
     description: This means that you should be able to send their personal data (Article
@@ -480,13 +503,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: "OBJECT"
-    name: "GDPR-RIGHTS-OBJECT"
+    code: "06"
+    name: "GDPR-CL-RIGHTS-06"
     order: 6
     framework:
-    - GDPR checklist for data controllers
+    - "GDPR - Checklist for data controllers"
+    - "0"
     parent:
-    - "GDPR-RIGHTS"
+    - "GDPR-CL-RIGHTS"
     title: It's easy for your customers to object to you processing their data.
     description: If you're processing their data for the purposes of direct marketing,
       you have to stop processing it immediately (Article 21) for that purpose. Otherwise,
@@ -498,13 +522,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: "AUTOMATED"
-    name: "GDPR-RIGHTS-AUTOMATED"
+    code: "07"
+    name: "GDPR-CL-RIGHTS-07"
     order: 7
     framework:
-    - GDPR checklist for data controllers
+    - "GDPR - Checklist for data controllers"
+    - "0"
     parent:
-    - "GDPR-RIGHTS"
+    - "GDPR-CL-RIGHTS"
     title: If you make decisions about people based on automated processes, you have
       a procedure to protect their rights.
     description: Some types of organizations use automated processes (Article 22)

@@ -3,18 +3,20 @@
 # Source copyright: NIST
 - model: conformity.framework
   fields:
-    name: NIST SP 800-82 Annex F
-    version: 0
-    publish_by: NIST
-    type: NAT
+    name: "SP 800-82 - Operational Technology Security - Annex F"
+    version: "0"
+    publish_by: "NIST"
+    type: RECO
     language: en
+    source_url: "https://doi.org/10.6028/NIST.SP.800-82r3"
 - model: conformity.requirement
   fields:
-    code: NIST78
-    name: NIST78
+    code: "80082F"
+    name: "80082F"
     order: 1
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent: null
     title: NIST SP 800-82 Annex F
     description: 'OT overlay is a partial adaptation of controls and control baselines
@@ -38,12 +40,13 @@
 - model: conformity.requirement
   fields:
     code: AC
-    name: NIST78-AC
+    name: "80082F-AC"
     order: 1
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78
+    - "80082F"
     title: Access control
     description: ''
     level: 1
@@ -52,13 +55,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AC-1
-    name: NIST78-AC-AC-1
+    code: "1"
+    name: "80082F-AC-1"
     order: 1
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-AC
+    - "80082F-AC"
     title: Policy and Procedures
     description: "Establishment of an access control policy and procedures aligned\
       \ with operational technology (OT) requirements. \n Define an access management\
@@ -70,13 +74,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AC-2
-    name: NIST78-AC-AC-2
+    code: "2"
+    name: "80082F-AC-2"
     order: 2
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-AC
+    - "80082F-AC"
     title: Account Management
     description: "Management of user accounts and their permissions on OT systems.\
       \ \n Restrict the creation of new accounts.  \n Deactivate inactive accounts.\
@@ -87,13 +92,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AC-3
-    name: NIST78-AC-AC-3
+    code: "3"
+    name: "80082F-AC-3"
     order: 3
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-AC
+    - "80082F-AC"
     title: Access Enforcement
     description: "Implement mechanisms to limit and enforce access restrictions on\
       \ OT resources. \n Use hardware and software mechanisms to control access. \n\
@@ -104,13 +110,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AC-4
-    name: NIST78-AC-AC-4
+    code: "4"
+    name: "80082F-AC-4"
     order: 4
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-AC
+    - "80082F-AC"
     title: Information Flow Enforcement
     description: "Implementation of controls to regulate the flow of information between\
       \ OT systems and other IT systems. \n Define data filtering rules between IT\
@@ -121,13 +128,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AC-5
-    name: NIST78-AC-AC-5
+    code: "5"
+    name: "80082F-AC-5"
     order: 5
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-AC
+    - "80082F-AC"
     title: Separation of Duties
     description: "Prevent a user from having complete control over a critical process.\
       \ \n Assign roles and responsibilities in a manner that avoids conflict of interest.\
@@ -138,13 +146,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AC-6
-    name: NIST78-AC-AC-6
+    code: "6"
+    name: "80082F-AC-6"
     order: 6
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-AC
+    - "80082F-AC"
     title: Least Privilege
     description: "Strict privilege limitation of OT users and systems to minimize\
       \ risk. \n Restrict access to only necessary resources. \n  Disable accounts\
@@ -155,13 +164,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AC-7
-    name: NIST78-AC-AC-7
+    code: "7"
+    name: "80082F-AC-7"
     order: 7
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-AC
+    - "80082F-AC"
     title: Unsuccessful Logon Attempts
     description: "Implemented restrictions on repeated login attempts. \n Record and\
       \ report failed login attempts. \n  Apply a temporary lock."
@@ -171,13 +181,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AC-8
-    name: NIST78-AC-AC-8
+    code: "8"
+    name: "80082F-AC-8"
     order: 8
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-AC
+    - "80082F-AC"
     title: System Use Notification
     description: "Inform users of the terms of use of the OT system before logging\
       \ in. \n Display a notification message before each connection.  \n Require\
@@ -188,13 +199,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AC-10
-    name: NIST78-AC-AC-10
+    code: "10"
+    name: "80082F-AC-10"
     order: 9
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-AC
+    - "80082F-AC"
     title: Concurrent Session Control
     description: "Limiting the number of active sessions for a user. \n Set a limit\
       \ on the number of concurrent connections. \n  Audit and monitor active sessions."
@@ -204,13 +216,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AC-11
-    name: NIST78-AC-AC-11
+    code: "11"
+    name: "80082F-AC-11"
     order: 10
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-AC
+    - "80082F-AC"
     title: Device Lock
     description: "Securing OT terminals in case of inactivity. \n Set up an automatic\
       \ screen lock.  \n Restrict physical access to endpoints."
@@ -220,13 +233,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AC-12
-    name: NIST78-AC-AC-12
+    code: "12"
+    name: "80082F-AC-12"
     order: 11
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-AC
+    - "80082F-AC"
     title: Session Termination
     description: "Automatic closure of non-active sessions. \n Set a maximum amount\
       \ of idle time before closing. \n  Restrict persistent sessions."
@@ -236,13 +250,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AC-14
-    name: NIST78-AC-AC-14
+    code: "14"
+    name: "80082F-AC-14"
     order: 12
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-AC
+    - "80082F-AC"
     title: Permitted Actions Without Identification or Authentication
     description: "Identifying actions that can be performed without authentication.\
       \ \n Limit anonymous access to low-risk transactions only.  \n Require authentication\
@@ -253,13 +268,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AC-17
-    name: NIST78-AC-AC-17
+    code: "17"
+    name: "80082F-AC-17"
     order: 13
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-AC
+    - "80082F-AC"
     title: Remote Access
     description: "Remote access control to OT systems.  \n Restrict remote access\
       \ to only authorized individuals.  \n Implement two-factor authentication."
@@ -269,13 +285,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AC-18
-    name: NIST78-AC-AC-18
+    code: "18"
+    name: "80082F-AC-18"
     order: 14
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-AC
+    - "80082F-AC"
     title: Wireless Access
     description: "Regulation of wireless connections on OT networks. \n Restrict the\
       \ use of Wi-Fi connections.  \n Enforce WPA3 encryption and strong authentication."
@@ -285,13 +302,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AC-19
-    name: NIST78-AC-AC-19
+    code: "19"
+    name: "80082F-AC-19"
     order: 15
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-AC
+    - "80082F-AC"
     title: Access Control for Mobile Devices
     description: "Management of access to OT systems via mobile devices.  \n Prohibit\
       \ unauthorized access to OT systems from mobile devices. \n  Apply full encryption."
@@ -301,13 +319,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AC-20
-    name: NIST78-AC-AC-20
+    code: "20"
+    name: "80082F-AC-20"
     order: 16
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-AC
+    - "80082F-AC"
     title: Use of External Systems
     description: "Control of interactions between OT and external systems. \n Limit\
       \ connections to trusted external systems.  \n Enforce strict device filtering."
@@ -317,13 +336,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AC-21
-    name: NIST78-AC-AC-21
+    code: "21"
+    name: "80082F-AC-21"
     order: 17
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-AC
+    - "80082F-AC"
     title: Information Sharing
     description: "Management of information exchanges between OT and IT systems. \n\
       \ Define control procedures before any OT data is shared. \n  Apply encryption\
@@ -334,13 +354,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AC-22
-    name: NIST78-AC-AC-22
+    code: "22"
+    name: "80082F-AC-22"
     order: 18
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-AC
+    - "80082F-AC"
     title: Publicly Accessible Content
     description: "Protect sensitive OT information from public exposure. \n Verify\
       \ that the information published does not contain sensitive data. Apply audit\
@@ -352,12 +373,13 @@
 - model: conformity.requirement
   fields:
     code: AT
-    name: NIST78-AT
+    name: "80082F-AT"
     order: 2
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78
+    - "80082F"
     title: Awareness and Training
     description: ''
     level: 1
@@ -366,13 +388,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AT-1
-    name: NIST78-AT-AT-1
+    code: "1"
+    name: "80082F-AT-1"
     order: 1
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-AT
+    - "80082F-AT"
     title: Policy and Procedures
     description: "Definition of cybersecurity awareness and training policies and\
       \ procedures adapted to OT (Operational Technology) environments.  \n Must include\
@@ -385,13 +408,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AT-2
-    name: NIST78-AT-AT-2
+    code: "2"
+    name: "80082F-AT-2"
     order: 2
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-AT
+    - "80082F-AT"
     title: Security Awareness Training
     description: "Cybersecurity awareness training including EO-specific policies,\
       \ security trends, and vulnerabilities.  \n Must be done during onboarding and\
@@ -405,13 +429,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AT-2(2)
-    name: NIST78-AT-AT-2(2)
+    code: "2(2)"
+    name: "80082F-AT-2(2)"
     order: 3
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-AT
+    - "80082F-AT"
     title: Insider Threat
     description: Specific training on insider threat and detection of suspicious behavior.
     level: 2
@@ -420,13 +445,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AT-2(3)
-    name: NIST78-AT-AT-2(3)
+    code: "2(3)"
+    name: "80082F-AT-2(3)"
     order: 4
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-AT
+    - "80082F-AT"
     title: Social Engineering and Mining
     description: Awareness of social engineering attacks and attempts to gather information.,
     level: 2
@@ -435,13 +461,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AT-2(4)
-    name: NIST78-AT-AT-2(4)
+    code: "2(4)"
+    name: "80082F-AT-2(4)"
     order: 5
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-AT
+    - "80082F-AT"
     title: AT-2(4)
     description: "Training on the recognition of abnormal behaviour in the EO.  \n\
       \  Example: A PLC remains in programming mode when it should be in execution\
@@ -453,13 +480,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AT-3
-    name: NIST78-AT-AT-3
+    code: "3"
+    name: "80082F-AT-3"
     order: 6
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-AT
+    - "80082F-AT"
     title: Role-Based Training
     description: "Specialized training for the different roles involved in managing\
       \ OT systems. \n  Suitable for operators, engineers, supervisors, administrators,\
@@ -472,13 +500,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AT-4
-    name: NIST78-AT-AT-4
+    code: "4"
+    name: "80082F-AT-4"
     order: 7
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-AT
+    - "80082F-AT"
     title: Training Records
     description: "Maintaining training records to ensure compliance with regulatory\
       \ requirements and internal policies.   \n Implement a training management system.\
@@ -491,12 +520,13 @@
 - model: conformity.requirement
   fields:
     code: AU
-    name: NIST78-AU
+    name: "80082F-AU"
     order: 3
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78
+    - "80082F"
     title: Auditing and Accountability
     description: ''
     level: 1
@@ -505,13 +535,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AU-1
-    name: NIST78-AU-AU-1
+    code: "1"
+    name: "80082F-AU-1"
     order: 1
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-AU
+    - "80082F-AU"
     title: Policy and Procedures
     description: "This requires organizations to define, document, and maintain policies\
       \ and procedures for auditing and accountability of OT systems. \n Develop EO-specific\
@@ -523,13 +554,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AU-2
-    name: NIST78-AU-AU-2
+    code: "2"
+    name: "80082F-AU-2"
     order: 2
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-AU
+    - "80082F-AU"
     title: Audit Events
     description: "Helps record critical events to ensure traceability and analysis\
       \ of suspicious activity. \n Include specific OT events like configuration changes,\
@@ -541,13 +573,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AU-3
-    name: NIST78-AU-AU-3
+    code: "3"
+    name: "80082F-AU-3"
     order: 3
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-AU
+    - "80082F-AU"
     title: Content of Audit Records
     description: "Defines the information that should be included in audit logs. \n\
       \ Ensure that the logs contain the date, time, user identity, event, and system\
@@ -558,13 +591,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AU-4
-    name: NIST78-AU-AU-4
+    code: "4"
+    name: "80082F-AU-4"
     order: 4
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-AU
+    - "80082F-AU"
     title: Audit Log Storage Capacity
     description: "Ensures that audit logs are stored adequately to prevent the loss\
       \ of critical information. \n Deploy redundant and secure storage solutions.\
@@ -575,13 +609,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AU-5
-    name: NIST78-AU-AU-5
+    code: "5"
+    name: "80082F-AU-5"
     order: 5
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-AU
+    - "80082F-AU"
     title: Response to Audit Logging Process Failures
     description: "Implements measures to detect and respond to logging system failures.\
       \ \n Set up alerts when logging fails.  \n Establish a recovery plan for log\
@@ -592,13 +627,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AU-6
-    name: NIST78-AU-AU-6
+    code: "6"
+    name: "80082F-AU-6"
     order: 6
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-AU
+    - "80082F-AU"
     title: Audit Record Review, Analysis, and Reporting
     description: "Requires regular review and analysis of audit logs for anomalous\
       \ behavior. \n Automate log analysis via SIEM tools.  \n Correlate OT and IT\
@@ -610,13 +646,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AU-7
-    name: NIST78-AU-AU-7
+    code: "7"
+    name: "80082F-AU-7"
     order: 7
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-AU
+    - "80082F-AU"
     title: Audit Record Reduction and Report Generation
     description: "Allows you to filter audit logs for easy analysis. \n Implement\
       \ analysis tools that enable the correlation and visualization of critical events.\
@@ -627,13 +664,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AU-8
-    name: NIST78-AU-AU-8
+    code: "8"
+    name: "80082F-AU-8"
     order: 8
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-AU
+    - "80082F-AU"
     title: Time Stamps
     description: "Ensures that all recorded events are properly time-stamped to enable\
       \ reliable correlation. \n Synchronize system clocks with a trusted time source.\
@@ -644,13 +682,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AU-9
-    name: NIST78-AU-AU-9
+    code: "9"
+    name: "80082F-AU-9"
     order: 9
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-AU
+    - "80082F-AU"
     title: Protection of Audit Information
     description: "Ensures that audit information is protected from tampering and unauthorized\
       \ access. \n Store logs on separate, protected systems.  \n Use encryption to\
@@ -661,13 +700,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AU-10
-    name: NIST78-AU-AU-10
+    code: "10"
+    name: "80082F-AU-10"
     order: 10
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-AU
+    - "80082F-AU"
     title: Non-repudiation
     description: "Prevents a user from denying an action performed on the system.\
       \ \n Implement digital signatures for critical events.  \n Ensure logging of\
@@ -678,13 +718,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AU-11
-    name: NIST78-AU-AU-11
+    code: "11"
+    name: "80082F-AU-11"
     order: 11
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-AU
+    - "80082F-AU"
     title: Audit Record Retention
     description: "Sets the retention period for audit logs to meet legal and organizational\
       \ requirements.c \n Determine the retention period based on internal policies\
@@ -696,13 +737,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: AU-12
-    name: NIST78-AU-AU-12
+    code: "12"
+    name: "80082F-AU-12"
     order: 12
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-AU
+    - "80082F-AU"
     title: Audit Generation
     description: "Requires all systems to generate audit logs to ensure traceability\
       \ of actions. \n Integrate OT systems into the organization's logging scope.\
@@ -714,12 +756,13 @@
 - model: conformity.requirement
   fields:
     code: CA
-    name: NIST78-CA
+    name: "80082F-CA"
     order: 4
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78
+    - "80082F"
     title: Assessment, Authorization and Monitoring
     description: ''
     level: 1
@@ -728,13 +771,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CA-1
-    name: NIST78-CA-CA-1
+    code: "1"
+    name: "80082F-CA-1"
     order: 1
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-CA
+    - "80082F-CA"
     title: Policy and Procedures
     description: "This requires the establishment and implementation of specific policies\
       \ and procedures for the assessment, authorization and monitoring of EO systems.\
@@ -747,13 +791,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CA-2
-    name: NIST78-CA-CA-2
+    code: "2"
+    name: "80082F-CA-2"
     order: 2
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-CA
+    - "80082F-CA"
     title: Control Assessments
     description: "Control assessments are performed to determine whether security\
       \ and privacy controls are well implemented and functioning properly. \n Conduct\
@@ -767,13 +812,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CA-3
-    name: NIST78-CA-CA-3
+    code: "3"
+    name: "80082F-CA-3"
     order: 3
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-CA
+    - "80082F-CA"
     title: Information Exchange
     description: "The exchange of information between OTs and other systems must be\
       \ controlled to minimize the risks associated with external connections. \n\
@@ -787,13 +833,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CA-5
-    name: NIST78-CA-CA-5
+    code: "5"
+    name: "80082F-CA-5"
     order: 4
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-CA
+    - "80082F-CA"
     title: Plan of Action and Milestones
     description: "Allows organizations to establish a plan to address identified security\
       \ gaps. \n Identify and document security vulnerabilities that need to be patched.\
@@ -806,13 +853,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CA-6
-    name: NIST78-CA-CA-6
+    code: "6"
+    name: "80082F-CA-6"
     order: 5
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-CA
+    - "80082F-CA"
     title: Authorization
     description: "The authorization of a system is based on a risk analysis and validation\
       \ that security measures are in place before operating it. \n Define a formal\
@@ -825,13 +873,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CA-7
-    name: NIST78-CA-CA-7
+    code: "7"
+    name: "80082F-CA-7"
     order: 6
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-CA
+    - "80082F-CA"
     title: Continuous Monitoring
     description: "Provide continuous monitoring of OT systems for anomalies or deviations\
       \ in security controls. \n Implement an ongoing monitoring program that includes\
@@ -844,13 +893,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CA-8
-    name: NIST78-CA-CA-8
+    code: "8"
+    name: "80082F-CA-8"
     order: 7
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-CA
+    - "80082F-CA"
     title: Penetration Testing
     description: "Penetration tests are performed to identify potential vulnerabilities\
       \ in OT systems. \n Carefully plan testing to avoid impacts to operations. \n\
@@ -863,13 +913,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CA-9
-    name: NIST78-CA-CA-9
+    code: "9"
+    name: "80082F-CA-9"
     order: 8
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-CA
+    - "80082F-CA"
     title: Internal System Connections
     description: "Internal connections to the OTs must be checked and documented.\
       \ \n Define a procedure for the secure destruction of critical components. \
@@ -882,12 +933,13 @@
 - model: conformity.requirement
   fields:
     code: CM
-    name: NIST78-CM
+    name: "80082F-CM"
     order: 5
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78
+    - "80082F"
     title: Configuration management
     description: ''
     level: 1
@@ -896,13 +948,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM-1
-    name: NIST78-CM-CM-1
+    code: "1"
+    name: "80082F-CM-1"
     order: 1
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-CM
+    - "80082F-CM"
     title: Policy and Procedures
     description: "Policy and Procedures Description: Establish and document a policy\
       \ and procedures for managing OT configurations. \n   Develop a configuration\
@@ -915,13 +968,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM-2
-    name: NIST78-CM-CM-2
+    code: "2"
+    name: "80082F-CM-2"
     order: 2
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-CM
+    - "80082F-CM"
     title: Baseline Configuration
     description: "Baseline Configuration Description: Maintain a baseline for OT systems.\
       \  \n Document the initial system configurations and compare them to the current\
@@ -933,13 +987,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM-3
-    name: NIST78-CM-CM-3
+    code: "3"
+    name: "80082F-CM-3"
     order: 3
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-CM
+    - "80082F-CM"
     title: Configuration Change Control
     description: "Manage changes to OT configurations through a formal process.  \
       \ \n Establish a process for requesting and approving configuration changes.\
@@ -951,13 +1006,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM-4
-    name: NIST78-CM-CM-4
+    code: "4"
+    name: "80082F-CM-4"
     order: 4
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-CM
+    - "80082F-CM"
     title: Impact Analysis
     description: "Analyze the impacts of configuration changes on the security and\
       \ availability of OT systems.  \n Perform tests in a separate environment before\
@@ -969,13 +1025,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM-5
-    name: NIST78-CM-CM-5
+    code: "5"
+    name: "80082F-CM-5"
     order: 5
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-CM
+    - "80082F-CM"
     title: Access Restrictions for Change
     description: "Limit access to critical configurations to prevent unauthorized\
       \ changes.  \n  Use mode switches on programmable logic controllers (PLCs) to\
@@ -987,13 +1044,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM-6
-    name: NIST78-CM-CM-6
+    code: "6"
+    name: "80082F-CM-6"
     order: 6
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-CM
+    - "80082F-CM"
     title: Configuration Settings
     description: "Define, apply, and verify configuration settings for OT systems.\
       \  \n  Centralize the management of configuration settings.  \n Set up alerts\
@@ -1005,13 +1063,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM-7
-    name: NIST78-CM-CM-7
+    code: "7"
+    name: "80082F-CM-7"
     order: 7
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-CM
+    - "80082F-CM"
     title: Least Functionality
     description: "Reducing the functionality of OT systems to what is strictly necessary.\
       \   \n Disable non-essential ports and services on devices.  \n Enforce an explicit\
@@ -1023,13 +1082,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM-8
-    name: NIST78-CM-CM-8
+    code: "8"
+    name: "80082F-CM-8"
     order: 8
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-CM
+    - "80082F-CM"
     title: System Component Inventory
     description: "Maintain an accurate inventory of OT system hardware and software\
       \ components.   \n Update inventory when adding or removing components.  \n\
@@ -1041,13 +1101,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM-9
-    name: NIST78-CM-CM-9
+    code: "9"
+    name: "80082F-CM-9"
     order: 9
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-CM
+    - "80082F-CM"
     title: Configuration Management Plan
     description: "Define a configuration management plan that includes responsibilities\
       \ and methodologies applied.   \n Write a document detailing configuration management\
@@ -1060,12 +1121,13 @@
 - model: conformity.requirement
   fields:
     code: CP
-    name: NIST78-CP
+    name: "80082F-CP"
     order: 6
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78
+    - "80082F"
     title: Contingency Planning
     description: ''
     level: 1
@@ -1074,13 +1136,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CP-1
-    name: NIST78-CP-CP-1
+    code: "1"
+    name: "80082F-CP-1"
     order: 1
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-CP
+    - "80082F-CP"
     title: Policy and Procedures
     description: "Establish contingency planning policies and procedures specific\
       \ to OT systems. \n  Develop a written policy that details continuity plans\
@@ -1093,13 +1156,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CP-2
-    name: NIST78-CP-CP-2
+    code: "2"
+    name: "80082F-CP-2"
     order: 2
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-CP
+    - "80082F-CP"
     title: Contingency Plan
     description: "Implement a detailed contingency plan for the resumption of operations\
       \ in the event of an incident affecting OT systems. \n  \n  Write an OT contingency\
@@ -1113,13 +1177,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CP-3
-    name: NIST78-CP-CP-3
+    code: "3"
+    name: "80082F-CP-3"
     order: 3
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-CP
+    - "80082F-CP"
     title: Contingency Training
     description: "Train OT staff on contingency procedures. \n  \n  Organize training\
       \ sessions for OT operators on incident management. \n  Conduct regular testing\
@@ -1131,13 +1196,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CP-4
-    name: NIST78-CP-CP-4
+    code: "4"
+    name: "80082F-CP-4"
     order: 4
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-CP
+    - "80082F-CP"
     title: Contingency Plan Testing
     description: "Conduct tests and exercises of the contingency plan to ensure its\
       \ effectiveness. \n  \n  Conduct annual contingency plan tests (CP-4(1)). \n\
@@ -1149,13 +1215,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CP-6
-    name: NIST78-CP-CP-6
+    code: "6"
+    name: "80082F-CP-6"
     order: 5
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-CP
+    - "80082F-CP"
     title: Alternate Storage Site
     description: "Provide a secondary storage site for critical data and equipment.\
       \ \n  \n  Identify a secure remote site to store backups and critical equipment.\
@@ -1168,13 +1235,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CP-7
-    name: NIST78-CP-CP-7
+    code: "7"
+    name: "80082F-CP-7"
     order: 6
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-CP
+    - "80082F-CP"
     title: Alternate Processing Site
     description: "Provide a secondary site to ensure business continuity in the event\
       \ of a primary site outage. \n  \n  Establish a secondary infrastructure that\
@@ -1187,13 +1255,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CP-8
-    name: NIST78-CP-CP-8
+    code: "8"
+    name: "80082F-CP-8"
     order: 7
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-CP
+    - "80082F-CP"
     title: Telecommunications Services
     description: "Ensure critical communication services remain functional in the\
       \ event of a disaster. \n  \n  Have alternative telecommunications providers\
@@ -1206,13 +1275,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CP-9
-    name: NIST78-CP-CP-9
+    code: "9"
+    name: "80082F-CP-9"
     order: 8
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-CP
+    - "80082F-CP"
     title: System Backup
     description: "Perform regular and secure backups of OT systems and configurations.\
       \ \n  \n  Define an automated backup policy with a frequency adapted to OT needs.\
@@ -1224,13 +1294,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CP-10
-    name: NIST78-CP-CP-10
+    code: "10"
+    name: "80082F-CP-10"
     order: 9
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-CP
+    - "80082F-CP"
     title: System Recovery and Reconstitution
     description: "Prepare procedures for the rapid recovery of systems after an incident.\
       \ \n  \n  Define a clear recovery strategy for each type of outage or incident.\
@@ -1242,13 +1313,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CP-12
-    name: NIST78-CP-CP-12
+    code: "12"
+    name: "80082F-CP-12"
     order: 10
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-CP
+    - "80082F-CP"
     title: Safe Mode
     description: "Establish a secure mode of operation that allows OT systems to continue\
       \ operating with limited capabilities in the event of a major incident. \n \
@@ -1263,12 +1335,13 @@
 - model: conformity.requirement
   fields:
     code: IA
-    name: NIST78-IA
+    name: "80082F-IA"
     order: 7
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78
+    - "80082F"
     title: Identification and Authentication
     description: ''
     level: 1
@@ -1277,13 +1350,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-1
-    name: NIST78-IA-IA-1
+    code: "1"
+    name: "80082F-IA-1"
     order: 1
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-IA
+    - "80082F-IA"
     title: Policy and Procedures
     description: "Establishes policies and procedures for managing identification\
       \ and authentication in an OT environment. \n   \n Define clear roles and responsibilities\
@@ -1295,13 +1369,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-2
-    name: NIST78-IA-IA-2
+    code: "2"
+    name: "80082F-IA-2"
     order: 2
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-IA
+    - "80082F-IA"
     title: Identification and Authentication (Organizational Users)
     description: "Ensures that only authorized users can access OT systems. \n  \n\
       \ Implement multi-factor authentication (MFA) for sensitive accounts. \n Restrict\
@@ -1313,13 +1388,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-2(1)
-    name: NIST78-IA-IA-2(1)
+    code: "2(1)"
+    name: "80082F-IA-2(1)"
     order: 3
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-IA
+    - "80082F-IA"
     title: IA-2(1)
     description: Require MFA for manager accounts.
     level: 2
@@ -1328,13 +1404,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-2(2)
-    name: NIST78-IA-IA-2(2)
+    code: "2(2)"
+    name: "80082F-IA-2(2)"
     order: 4
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-IA
+    - "80082F-IA"
     title: IA-2(2)
     description: Extend MFA to standard users.
     level: 2
@@ -1343,13 +1420,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-2(5)
-    name: NIST78-IA-IA-2(5)
+    code: "2(5)"
+    name: "80082F-IA-2(5)"
     order: 5
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-IA
+    - "80082F-IA"
     title: IA-2(5)
     description: Allow individual authentication while allowing group authentication
       under certain conditions.
@@ -1359,13 +1437,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-2(8)
-    name: NIST78-IA-IA-2(8)
+    code: "2(8)"
+    name: "80082F-IA-2(8)"
     order: 6
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-IA
+    - "80082F-IA"
     title: IA-2(8)
     description: Prevent replay attacks via cryptographic mechanisms.
     level: 2
@@ -1374,13 +1453,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-2(12)
-    name: NIST78-IA-IA-2(12)
+    code: "2(12)"
+    name: "80082F-IA-2(12)"
     order: 7
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-IA
+    - "80082F-IA"
     title: IA-2(12)
     description: Accept secure identification cards (e.g. PIV cards) when applicable.
     level: 2
@@ -1389,13 +1469,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-3
-    name: NIST78-IA-IA-3
+    code: "3"
+    name: "80082F-IA-3"
     order: 8
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-IA
+    - "80082F-IA"
     title: Device Identification and Authentication
     description: "Ensures that devices connecting to OT systems are authenticated.\
       \ \n  \n Implement authentication of OT devices before they can communicate.\
@@ -1407,13 +1488,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-3(1)
-    name: NIST78-IA-IA-3(1)
+    code: "3(1)"
+    name: "80082F-IA-3(1)"
     order: 9
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-IA
+    - "80082F-IA"
     title: IA-3(1)
     description: Two-way authentication via cryptography.
     level: 2
@@ -1422,13 +1504,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-3(4)
-    name: NIST78-IA-IA-3(4)
+    code: "3(4)"
+    name: "80082F-IA-3(4)"
     order: 10
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-IA
+    - "80082F-IA"
     title: IA-3(4)
     description: Verify the integrity of devices before they are connected.
     level: 2
@@ -1437,13 +1520,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-4
-    name: NIST78-IA-IA-4
+    code: "4"
+    name: "80082F-IA-4"
     order: 11
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-IA
+    - "80082F-IA"
     title: Identifier Management
     description: "Manage user and system credentials. \n  \n Assign unique identifiers\
       \ to each user and device. \n Implement restrictions on the reuse of credentials.\
@@ -1454,13 +1538,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-4(4)
-    name: NIST78-IA-IA-4(4)
+    code: "4(4)"
+    name: "80082F-IA-4(4)"
     order: 12
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-IA
+    - "80082F-IA"
     title: IA-4(4)
     description: Indicate the status of users (e.g. employees, contractors, visitors).
     level: 2
@@ -1469,13 +1554,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-5
-    name: NIST78-IA-IA-5
+    code: "5"
+    name: "80082F-IA-5"
     order: 13
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-IA
+    - "80082F-IA"
     title: Authenticator Management
     description: "Management of authentication mechanisms used to protect access to\
       \ systems. \n   \n Enforce robust password management policies (length, complexity,\
@@ -1487,13 +1573,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-5(1)
-    name: NIST78-IA-IA-5(1)
+    code: "5(1)"
+    name: "80082F-IA-5(1)"
     order: 14
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-IA
+    - "80082F-IA"
     title: IA-5(1)
     description: Enforce strict password policies.
     level: 2
@@ -1502,13 +1589,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-5(2)
-    name: NIST78-IA-IA-5(2)
+    code: "5(2)"
+    name: "80082F-IA-5(2)"
     order: 15
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-IA
+    - "80082F-IA"
     title: IA-5(2)
     description: Use of public key authentication.
     level: 2
@@ -1517,13 +1605,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-5(6)
-    name: NIST78-IA-IA-5(6)
+    code: "5(6)"
+    name: "80082F-IA-5(6)"
     order: 16
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-IA
+    - "80082F-IA"
     title: IA-5(6)
     description: Protects authentication means from compromise.
     level: 2
@@ -1532,13 +1621,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-6
-    name: NIST78-IA-IA-6
+    code: "6"
+    name: "80082F-IA-6"
     order: 17
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-IA
+    - "80082F-IA"
     title: Authentication Feedback
     description: "Restricts the display of authentication information to prevent accidental\
       \ leaks. \n  \n Hide on-screen password entries. \n Prevent reuse of authentication\
@@ -1549,13 +1639,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-7
-    name: NIST78-IA-IA-7
+    code: "7"
+    name: "80082F-IA-7"
     order: 18
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-IA
+    - "80082F-IA"
     title: Cryptographic Module Authentication
     description: "Verifies the authenticity of the cryptographic modules used. \n\
       \  \n Ensure that cryptographic modules are certified and compliant with standards\
@@ -1567,13 +1658,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-8
-    name: NIST78-IA-IA-8
+    code: "8"
+    name: "80082F-IA-8"
     order: 19
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-IA
+    - "80082F-IA"
     title: Identification and Authentication (Non-Organizational Users)
     description: "Manage authentication of external users accessing OT systems. \n\
       \  \n Implement specific controls for third-party access. \n Require MFA for\
@@ -1584,13 +1676,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-8(1)
-    name: NIST78-IA-IA-8(1)
+    code: "8(1)"
+    name: "80082F-IA-8(1)"
     order: 20
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-IA
+    - "80082F-IA"
     title: IA-8(1)
     description: Accept PIV cards from other agencies.
     level: 2
@@ -1599,13 +1692,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-8(2)
-    name: NIST78-IA-IA-8(2)
+    code: "8(2)"
+    name: "80082F-IA-8(2)"
     order: 21
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-IA
+    - "80082F-IA"
     title: IA-8(2)
     description: Accept third-party authenticators.
     level: 2
@@ -1614,13 +1708,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-8(4)
-    name: NIST78-IA-IA-8(4)
+    code: "8(4)"
+    name: "80082F-IA-8(4)"
     order: 22
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-IA
+    - "80082F-IA"
     title: IA-8(4)
     description: Apply standardized authentication profiles.
     level: 2
@@ -1629,13 +1724,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-11
-    name: NIST78-IA-IA-11
+    code: "11"
+    name: "80082F-IA-11"
     order: 23
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-IA
+    - "80082F-IA"
     title: Re-authentication
     description: "Requires re-authentication after a period of inactivity or during\
       \ sensitive actions. \n  \n Enforce re-authentication after a certain session\
@@ -1646,13 +1742,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IA-12
-    name: NIST78-IA-IA-12
+    code: "12"
+    name: "80082F-IA-12"
     order: 24
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-IA
+    - "80082F-IA"
     title: Identity Proofing
     description: "Verifies users' identities before they register. \n  \n Implement\
       \ multi-step identity verification procedures. \n Require documentary proof\
@@ -1664,12 +1761,13 @@
 - model: conformity.requirement
   fields:
     code: IR
-    name: NIST78-IR
+    name: "80082F-IR"
     order: 8
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78
+    - "80082F"
     title: Incident Response
     description: ''
     level: 1
@@ -1678,13 +1776,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IR-1
-    name: NIST78-IR-IR-1
+    code: "1"
+    name: "80082F-IR-1"
     order: 1
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-IR
+    - "80082F-IR"
     title: Policy and Procedures
     description: "Establish a clear policy and procedures for incident management.\
       \ \n  \n Define EO-specific procedures for responding to incidents. \n Ensure\
@@ -1696,13 +1795,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IR-2
-    name: NIST78-IR-IR-2
+    code: "2"
+    name: "80082F-IR-2"
     order: 2
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-IR
+    - "80082F-IR"
     title: Incident Response Training
     description: "Training of staff on best practices in incident response. \n Organize\
       \ regular training sessions for OT teams. \n Conduct simulated incidents (IR-2(1)).\
@@ -1713,13 +1813,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IR-3
-    name: NIST78-IR-IR-3
+    code: "3"
+    name: "80082F-IR-3"
     order: 3
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-IR
+    - "80082F-IR"
     title: Incident Response Testing
     description: "Test the ability of systems and teams to respond to incidents. \n\
       \  \n Conduct hands-on incident management exercises. \n Coordinate these tests\
@@ -1731,13 +1832,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IR-4
-    name: NIST78-IR-IR-4
+    code: "4"
+    name: "80082F-IR-4"
     order: 4
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-IR
+    - "80082F-IR"
     title: Incident Handling
     description: "Manage incidents in real time to limit their impact. \n  \n Implement\
       \ automation processes (IR-4(1)). \n Correlate incident information to other\
@@ -1750,13 +1852,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IR-5
-    name: NIST78-IR-IR-5
+    code: "5"
+    name: "80082F-IR-5"
     order: 5
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-IR
+    - "80082F-IR"
     title: Incident Monitoring
     description: "Actively monitor for security incidents. \n  \n Deploy automated\
       \ incident collection and analysis tools (IR-5(1)). \n Continuously monitor\
@@ -1768,13 +1871,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IR-6
-    name: NIST78-IR-IR-6
+    code: "6"
+    name: "80082F-IR-6"
     order: 6
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-IR
+    - "80082F-IR"
     title: Incident Reporting
     description: "Formalize incident reporting to internal and external stakeholders.\
       \ \n  \n Ensure rapid escalation of incidents to the teams concerned. \n Automate\
@@ -1787,13 +1891,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IR-7
-    name: NIST78-IR-IR-7
+    code: "7"
+    name: "80082F-IR-7"
     order: 7
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-IR
+    - "80082F-IR"
     title: Incident Response Assistance
     description: "Provide support to assist OT teams with incident management. \n\
       \  \n Set up a help desk for OT incidents. \n Automate information management\
@@ -1805,13 +1910,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: IR-8
-    name: NIST78-IR-IR-8
+    code: "8"
+    name: "80082F-IR-8"
     order: 8
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-IR
+    - "80082F-IR"
     title: Incident Response Plan
     description: "Develop a detailed plan to organize incident response. \n  \n Define\
       \ the roles and responsibilities of staff. \n Create an incident response workflow.\
@@ -1824,12 +1930,13 @@
 - model: conformity.requirement
   fields:
     code: MA
-    name: NIST78-MA
+    name: "80082F-MA"
     order: 9
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78
+    - "80082F"
     title: Maintenance
     description: ''
     level: 1
@@ -1838,13 +1945,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MA-1
-    name: NIST78-MA-MA-1
+    code: "1"
+    name: "80082F-MA-1"
     order: 1
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-MA
+    - "80082F-MA"
     title: Policy and Procedures
     description: "Defines maintenance policies and procedures specific to OT environments.\
       \ \n  Tailors these policies to the unique needs of industrial systems. \n \
@@ -1857,13 +1965,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MA-2
-    name: NIST78-MA-MA-2
+    code: "2"
+    name: "80082F-MA-2"
     order: 2
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-MA
+    - "80082F-MA"
     title: Controlled Maintenance
     description: "Ensures that equipment maintenance is planned, authorized, and tracked.\
       \ \n  Preserves the integrity and safety of OT components during interventions.\
@@ -1876,13 +1985,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MA-3
-    name: NIST78-MA-MA-3
+    code: "3"
+    name: "80082F-MA-3"
     order: 3
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-MA
+    - "80082F-MA"
     title: Maintenance Tools
     description: "Controls the use of maintenance tools to avoid the risk of compromise.\
       \ \n  Includes monitoring of storage media and external devices used during\
@@ -1895,13 +2005,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MA-4
-    name: NIST78-MA-MA-4
+    code: "4"
+    name: "80082F-MA-4"
     order: 4
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-MA
+    - "80082F-MA"
     title: Nonlocal Maintenance
     description: "Manages maintenance interventions carried out remotely via secure\
       \ connections. \n  Implements mechanisms for monitoring and tracing remote access.\
@@ -1914,13 +2025,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MA-5
-    name: NIST78-MA-MA-5
+    code: "5"
+    name: "80082F-MA-5"
     order: 5
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-MA
+    - "80082F-MA"
     title: Maintenance Personnel
     description: "Ensures that only authorized individuals can perform maintenance\
       \ on OT systems. \n  Involves background checks and assigning specific permissions.\
@@ -1933,13 +2045,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MA-6
-    name: NIST78-MA-MA-6
+    code: "6"
+    name: "80082F-MA-6"
     order: 6
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-MA
+    - "80082F-MA"
     title: Timely Maintenance
     description: "Ensures that maintenance operations are carried out in a timely\
       \ manner to avoid critical failures. \n  Prevents failures through preventive\
@@ -1953,13 +2066,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MA-7
-    name: NIST78-MA-MA-7
+    code: "7"
+    name: "80082F-MA-7"
     order: 7
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-MA
+    - "80082F-MA"
     title: Field Maintenance
     description: "Manages maintenance interventions carried out directly in the field\
       \ (off-site). \n  Involves specific precautions for sensitive or critical OT\
@@ -1974,12 +2088,13 @@
 - model: conformity.requirement
   fields:
     code: MP
-    name: NIST78-MP
+    name: "80082F-MP"
     order: 10
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78
+    - "80082F"
     title: Media Protection
     description: ''
     level: 1
@@ -1988,13 +2103,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MP-1
-    name: NIST78-MP-MP-1
+    code: "1"
+    name: "80082F-MP-1"
     order: 1
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-MP
+    - "80082F-MP"
     title: Policy and Procedures
     description: "Establishes policies and procedures to manage and protect media\
       \ containing sensitive information, including those in OT environments. \n \
@@ -2007,13 +2123,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MP-2
-    name: NIST78-MP-MP-2
+    code: "2"
+    name: "80082F-MP-2"
     order: 2
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-MP
+    - "80082F-MP"
     title: Media Access
     description: "Controls access to physical and digital media to prevent unauthorized\
       \ access. \n  \n Restrict access to media to authorized users only. \n Implement\
@@ -2024,13 +2141,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MP-3
-    name: NIST78-MP-MP-3
+    code: "3"
+    name: "80082F-MP-3"
     order: 3
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-MP
+    - "80082F-MP"
     title: Media Marking
     description: "Ensures that media containing sensitive information is properly\
       \ labeled to prevent data leakage and mismanagement. \n  \n Clearly label all\
@@ -2043,13 +2161,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MP-4
-    name: NIST78-MP-MP-4
+    code: "4"
+    name: "80082F-MP-4"
     order: 4
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-MP
+    - "80082F-MP"
     title: Media Storage
     description: "Defines measures to securely store physical and digital media to\
       \ prevent unauthorized access or alteration. \n  \n Store sensitive media in\
@@ -2061,13 +2180,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MP-5
-    name: NIST78-MP-MP-5
+    code: "5"
+    name: "80082F-MP-5"
     order: 5
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-MP
+    - "80082F-MP"
     title: Media Transport
     description: "Establishes secure transport protocols to prevent data exposure\
       \ when moving media. \n  \n Encrypt the data stored on the media being transported.\
@@ -2079,13 +2199,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MP-6
-    name: NIST78-MP-MP-6
+    code: "6"
+    name: "80082F-MP-6"
     order: 6
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-MP
+    - "80082F-MP"
     title: Media Sanitization
     description: "Ensures that media is properly cleaned or destroyed before disposal\
       \ or reuse to prevent unauthorized data recovery. \n  \n Apply standards-compliant\
@@ -2098,13 +2219,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: MP-7
-    name: NIST78-MP-MP-7
+    code: "7"
+    name: "80082F-MP-7"
     order: 7
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-MP
+    - "80082F-MP"
     title: Media Use
     description: "Sets restrictions on media usage to prevent data leakage and malware\
       \ infections. \n  \n Prohibit the use of unauthorized removable media on OT\
@@ -2117,12 +2239,13 @@
 - model: conformity.requirement
   fields:
     code: PE
-    name: NIST78-PE
+    name: "80082F-PE"
     order: 11
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78
+    - "80082F"
     title: Physical and Environmental Protection
     description: ''
     level: 1
@@ -2131,13 +2254,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PE-1
-    name: NIST78-PE-PE-1
+    code: "1"
+    name: "80082F-PE-1"
     order: 1
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-PE
+    - "80082F-PE"
     title: Policy and Procedures
     description: "Defines policies and procedures for the physical and environmental\
       \ protection of OT systems. This includes regulatory aspects and EO-specific\
@@ -2151,13 +2275,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PE-2
-    name: NIST78-PE-PE-2
+    code: "2"
+    name: "80082F-PE-2"
     order: 2
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-PE
+    - "80082F-PE"
     title: Physical Access Authorizations
     description: "Manages physical access authorization to areas containing critical\
       \ OT equipment. \n  \n  Set up an allowlist to restrict access to OT areas.\
@@ -2169,13 +2294,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PE-3
-    name: NIST78-PE-PE-3
+    code: "3"
+    name: "80082F-PE-3"
     order: 3
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-PE
+    - "80082F-PE"
     title: Physical Access Control
     description: "Implements physical controls to restrict and monitor access to OT\
       \ facilities. \n  \n  Install physical barriers (secure gates, fences, etc.).\
@@ -2187,13 +2313,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PE-6
-    name: NIST78-PE-PE-6
+    code: "6"
+    name: "80082F-PE-6"
     order: 4
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-PE
+    - "80082F-PE"
     title: Monitoring Physical Access
     description: "Monitors physical access to OT systems and infrastructure. \n  \n\
       \  Use intrusion sensors and alarms. \n  Provide real-time video monitoring.\
@@ -2204,13 +2331,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PE-8
-    name: NIST78-PE-PE-8
+    code: "8"
+    name: "80082F-PE-8"
     order: 5
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-PE
+    - "80082F-PE"
     title: Visitor Access Records
     description: "Records visitor access to sensitive areas. \n  \n  Maintain a visitor\
       \ log with identity and reason for visit. \n  Supervise visits by authorized\
@@ -2221,13 +2349,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PE-9
-    name: NIST78-PE-PE-9
+    code: "9"
+    name: "80082F-PE-9"
     order: 6
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-PE
+    - "80082F-PE"
     title: Power Equipment and Cabling
     description: "Secures electrical equipment and wiring from damage and sabotage.\
       \ \n  \n  Use cable trays that are secure and protected from interference. \n\
@@ -2239,13 +2368,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PE-10
-    name: NIST78-PE-PE-10
+    code: "10"
+    name: "80082F-PE-10"
     order: 7
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-PE
+    - "80082F-PE"
     title: Emergency Shutoff
     description: "Allows for the emergency shutdown of certain critical OT systems\
       \ in the event of an incident. \n  \n  Implement emergency shutdown procedures.\
@@ -2257,13 +2387,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PE-11
-    name: NIST78-PE-PE-11
+    code: "11"
+    name: "80082F-PE-11"
     order: 8
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-PE
+    - "80082F-PE"
     title: Emergency Power
     description: "Manages backup power for critical OT systems. \n  Install backup\
       \ UPS and generators. \n  Test the automatic failover capability regularly.\
@@ -2274,13 +2405,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PE-12
-    name: NIST78-PE-PE-12
+    code: "12"
+    name: "80082F-PE-12"
     order: 9
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-PE
+    - "80082F-PE"
     title: Emergency Lighting
     description: "Provides emergency lighting in the event of a power outage. \n \
       \ \n  Install stand-alone emergency lights. \n  Periodically check the capacity\
@@ -2292,13 +2424,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PE-13
-    name: NIST78-PE-PE-13
+    code: "13"
+    name: "80082F-PE-13"
     order: 10
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-PE
+    - "80082F-PE"
     title: Fire Protection
     description: "Protects OT installations from fire hazards. \n  \n  Install smoke\
       \ detectors and sprinklers. \n  Ensure that fire suppression systems are suitable\
@@ -2310,13 +2443,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PE-14
-    name: NIST78-PE-PE-14
+    code: "14"
+    name: "80082F-PE-14"
     order: 11
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-PE
+    - "80082F-PE"
     title: Environmental Controls
     description: "Manages temperature, humidity and other environmental parameters.\
       \ \n  \n  Install HVAC systems suitable for OT infrastructures. \n  Monitor\
@@ -2328,13 +2462,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PE-15
-    name: NIST78-PE-PE-15
+    code: "15"
+    name: "80082F-PE-15"
     order: 12
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-PE
+    - "80082F-PE"
     title: Water Damage Protection
     description: "Prevents water damage to OT equipment. \n  \n  Install leak sensors\
       \ and automatic shut-off valves. \n  Ensure that wiring and equipment are protected\
@@ -2346,12 +2481,13 @@
 - model: conformity.requirement
   fields:
     code: PL
-    name: NIST78-PL
+    name: "80082F-PL"
     order: 12
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78
+    - "80082F"
     title: Planning
     description: ''
     level: 1
@@ -2360,13 +2496,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PL-1
-    name: NIST78-PL-PL-1
+    code: "1"
+    name: "80082F-PL-1"
     order: 1
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-PL
+    - "80082F-PL"
     title: Policy and Procedures
     description: "This control requires the establishment of security policies and\
       \ procedures that are appropriate for OT environments and how they interact\
@@ -2380,13 +2517,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PL-2
-    name: NIST78-PL-PL-2
+    code: "2"
+    name: "80082F-PL-2"
     order: 2
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-PL
+    - "80082F-PL"
     title: System Security and Privacy Plans
     description: "Develop and maintain a security and privacy plan for OT systems,\
       \ to ensure consistency in risk management. \n  \n  Develop an OT security planning\
@@ -2400,13 +2538,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PL-4
-    name: NIST78-PL-PL-4
+    code: "4"
+    name: "80082F-PL-4"
     order: 3
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-PL
+    - "80082F-PL"
     title: Rules of Behavior
     description: "Define rules of behavior to be followed to ensure the secure use\
       \ of OT systems. \n  \n  Establish a clear access and usage policy for OT users.\
@@ -2418,13 +2557,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PL-7
-    name: NIST78-PL-PL-7
+    code: "7"
+    name: "80082F-PL-7"
     order: 4
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-PL
+    - "80082F-PL"
     title: Concept of Operations
     description: "Document known operational procedures and analyze their relationship\
       \ with IT and OT technologies. \n  \n  Write a reference document detailing\
@@ -2436,13 +2576,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PL-8
-    name: NIST78-PL-PL-8
+    code: "8"
+    name: "80082F-PL-8"
     order: 5
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-PL
+    - "80082F-PL"
     title: Security and Privacy Architecture
     description: "Establish a robust security and privacy architecture for OT systems.\
       \ \n  \n  Implement a \"Defense in Depth\" approach. \n  Segment OT networks\
@@ -2454,13 +2595,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PL-9
-    name: NIST78-PL-PL-9
+    code: "9"
+    name: "80082F-PL-9"
     order: 6
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-PL
+    - "80082F-PL"
     title: Centralized Management
     description: "Centrally manage OT security, including breach remediation, malware\
       \ protection, and event logging. \n  \n  Implement a centralized OT vulnerability\
@@ -2472,13 +2614,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PL-10
-    name: NIST78-PL-PL-10
+    code: "10"
+    name: "80082F-PL-10"
     order: 7
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-PL
+    - "80082F-PL"
     title: Baseline Selection
     description: "Select an appropriate security baseline based on OT risks and constraints.\
       \ \n  \n  Define minimum security standards for OT equipment and infrastructure.\
@@ -2491,12 +2634,13 @@
 - model: conformity.requirement
   fields:
     code: PM
-    name: NIST78-PM
+    name: "80082F-PM"
     order: 13
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78
+    - "80082F"
     title: Organization-Wide Information Security Program Management Controls
     description: ''
     level: 1
@@ -2505,13 +2649,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PM-1
-    name: NIST78-PM-PM-1
+    code: "1"
+    name: "80082F-PM-1"
     order: 1
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-PM
+    - "80082F-PM"
     title: Information Security Program Plan
     description: "The information security program plan defines the structure, objectives,\
       \ resources, and responsibilities to ensure the ongoing management of cyber\
@@ -2526,13 +2671,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PM-2
-    name: NIST78-PM-PM-2
+    code: "2"
+    name: "80082F-PM-2"
     order: 2
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-PM
+    - "80082F-PM"
     title: Information Security Program Leadership Role
     description: "Refers to a manager or team responsible for leading and managing\
       \ the information security program. \n  \n  Appoint a cybersecurity program\
@@ -2544,13 +2690,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PM-3
-    name: NIST78-PM-PM-3
+    code: "3"
+    name: "80082F-PM-3"
     order: 3
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-PM
+    - "80082F-PM"
     title: Information Security and Privacy Resources
     description: "Ensure the availability of the necessary resources (human, financial\
       \ and technological) for the implementation of the security program. \n  \n\
@@ -2563,13 +2710,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PM-4
-    name: NIST78-PM-PM-4
+    code: "4"
+    name: "80082F-PM-4"
     order: 4
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-PM
+    - "80082F-PM"
     title: Plan of Action and Milestones Process
     description: "Defines a formal process for identifying, tracking, and resolving\
       \ cybersecurity gaps. \n  \n  Establish a register of risks and corrective actions.\
@@ -2581,13 +2729,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PM-5
-    name: NIST78-PM-PM-5
+    code: "5"
+    name: "80082F-PM-5"
     order: 5
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-PM
+    - "80082F-PM"
     title: System Inventory
     description: "Maintain an accurate inventory of information systems and OT equipment.\
       \ \n  \n  Document all OT and IT assets in a centralized ledger. \n  Ensure\
@@ -2599,13 +2748,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PM-6
-    name: NIST78-PM-PM-6
+    code: "6"
+    name: "80082F-PM-6"
     order: 6
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-PM
+    - "80082F-PM"
     title: Measures of Performance
     description: "Establish indicators to measure the effectiveness of the security\
       \ program. \n  \n  Define KPIs (Key Performance Indicators) to track compliance\
@@ -2619,12 +2769,13 @@
 - model: conformity.requirement
   fields:
     code: PS
-    name: NIST78-PS
+    name: "80082F-PS"
     order: 14
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78
+    - "80082F"
     title: Personnel Security
     description: ''
     level: 1
@@ -2633,13 +2784,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PS-1
-    name: NIST78-PS-PS-1
+    code: "1"
+    name: "80082F-PS-1"
     order: 1
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-PS
+    - "80082F-PS"
     title: Policy and Procedures
     description: "Establish policies and procedures for the management of personnel\
       \ security, including responsibilities and processes for the selection, hiring,\
@@ -2652,13 +2804,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PS-2
-    name: NIST78-PS-PS-2
+    code: "2"
+    name: "80082F-PS-2"
     order: 2
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-PS
+    - "80082F-PS"
     title: Position Risk Designation
     description: "Identify critical positions and assign a level of risk based on\
       \ their responsibilities and access to sensitive resources.  \n Use industry-specific\
@@ -2671,13 +2824,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PS-3
-    name: NIST78-PS-PS-3
+    code: "3"
+    name: "80082F-PS-3"
     order: 3
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-PS
+    - "80082F-PS"
     title: Personnel Screening
     description: "Conduct background checks on employees and contractors based on\
       \ their level of access to OT systems. \n   \n Implement a pre-employment background\
@@ -2689,13 +2843,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PS-4
-    name: NIST78-PS-PS-4
+    code: "4"
+    name: "80082F-PS-4"
     order: 4
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-PS
+    - "80082F-PS"
     title: Personnel Termination
     description: "Define a secure employee departure management process to minimize\
       \ security risks related to unauthorized residual access. \n   \n Immediately\
@@ -2708,13 +2863,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PS-5
-    name: NIST78-PS-PS-5
+    code: "5"
+    name: "80082F-PS-5"
     order: 5
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-PS
+    - "80082F-PS"
     title: Personnel Transfer
     description: "Manage the internal transfer of employees to adapt their access\
       \ privileges to their new responsibilities. \n   \n Update the access rights\
@@ -2726,13 +2882,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PS-6
-    name: NIST78-PS-PS-6
+    code: "6"
+    name: "80082F-PS-6"
     order: 6
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-PS
+    - "80082F-PS"
     title: Access Agreements
     description: "Ensure that any employee or contractor with access to OT systems\
       \ understands and agrees to the security requirements and associated responsibilities.\
@@ -2745,13 +2902,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PS-7
-    name: NIST78-PS-PS-7
+    code: "7"
+    name: "80082F-PS-7"
     order: 7
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-PS
+    - "80082F-PS"
     title: External Personnel Security
     description: "Apply specific controls for external service providers, subcontractors\
       \ and consultants with access to critical infrastructure. \n   \n Impose background\
@@ -2763,13 +2921,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PS-8
-    name: NIST78-PS-PS-8
+    code: "8"
+    name: "80082F-PS-8"
     order: 8
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-PS
+    - "80082F-PS"
     title: Personnel Sanctions
     description: "Define a disciplinary framework for non-compliance with security\
       \ policies. \n   \n Establish a clear disciplinary procedure. \n Communicate\
@@ -2781,13 +2940,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PS-9
-    name: NIST78-PS-PS-9
+    code: "9"
+    name: "80082F-PS-9"
     order: 9
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-PS
+    - "80082F-PS"
     title: Position Descriptions
     description: "Ensure that each job description includes security responsibilities\
       \ and requirements for the protection of critical assets. \n   \n Add a safety\
@@ -2801,12 +2961,13 @@
 - model: conformity.requirement
   fields:
     code: RA
-    name: NIST78-RA
+    name: "80082F-RA"
     order: 15
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78
+    - "80082F"
     title: Risk Assessment
     description: ''
     level: 1
@@ -2815,13 +2976,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: RA-1
-    name: NIST78-RA-RA-1
+    code: "1"
+    name: "80082F-RA-1"
     order: 1
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-RA
+    - "80082F-RA"
     title: Policy and Procedures
     description: "Define a policy and procedures for assessing cybersecurity risks\
       \ in an OT environment. \n Develop a policy adapted to OT systems, taking into\
@@ -2834,13 +2996,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: RA-2
-    name: NIST78-RA-RA-2
+    code: "2"
+    name: "80082F-RA-2"
     order: 2
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-RA
+    - "80082F-RA"
     title: Security Categorization
     description: "Determine the level of impact of OT systems based on potential threats\
       \ and operational requirements. \n Use Process Hazard Analysis (PHA) and Functional\
@@ -2853,13 +3016,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: RA-3
-    name: NIST78-RA-RA-3
+    code: "3"
+    name: "80082F-RA-3"
     order: 3
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-RA
+    - "80082F-RA"
     title: Risk Assessment
     description: "Identify and assess cybersecurity risks based on potential threats,\
       \ vulnerabilities, and impacts. \n Perform regular risk assessments by integrating\
@@ -2872,13 +3036,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: RA-5
-    name: NIST78-RA-RA-5
+    code: "5"
+    name: "80082F-RA-5"
     order: 4
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-RA
+    - "80082F-RA"
     title: Vulnerability Monitoring and Scanning
     description: "Implement mechanisms to monitor and detect vulnerabilities in OT\
       \ systems. \n Perform vulnerability scans with tools adapted to OT environments\
@@ -2892,13 +3057,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: RA-9
-    name: NIST78-RA-RA-9
+    code: "9"
+    name: "80082F-RA-9"
     order: 5
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-RA
+    - "80082F-RA"
     title: Criticality Analysis
     description: "Determine the critical components of an OT environment and their\
       \ impact in the event of a failure or attack. \n Define criticality criteria\
@@ -2912,12 +3078,13 @@
 - model: conformity.requirement
   fields:
     code: SA
-    name: NIST78-SA
+    name: "80082F-SA"
     order: 16
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78
+    - "80082F"
     title: System and Services Acquisition
     description: ''
     level: 1
@@ -2926,13 +3093,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SA-1
-    name: NIST78-SA-SA-1
+    code: "1"
+    name: "80082F-SA-1"
     order: 1
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SA
+    - "80082F-SA"
     title: Policy and Procedures
     description: "Establish policies and procedures to ensure that the procurement\
       \ of systems and services takes into account OT security. \n Write a policy\
@@ -2944,13 +3112,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SA-2
-    name: NIST78-SA-SA-2
+    code: "2"
+    name: "80082F-SA-2"
     order: 2
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SA
+    - "80082F-SA"
     title: Allocation of Resources
     description: "Determine the financial, human and technical resources required\
       \ to ensure the security of acquisitions. \n Assess costs and needs to secure\
@@ -2963,13 +3132,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SA-3
-    name: NIST78-SA-SA-3
+    code: "3"
+    name: "80082F-SA-3"
     order: 3
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SA
+    - "80082F-SA"
     title: System Development Life Cycle
     description: "Ensure that cybersecurity is integrated into every phase of the\
       \ OT systems lifecycle. \n Define a lifecycle management process that takes\
@@ -2982,13 +3152,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SA-4
-    name: NIST78-SA-SA-4
+    code: "4"
+    name: "80082F-SA-4"
     order: 4
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SA
+    - "80082F-SA"
     title: Acquisition Process
     description: "Manage acquisitions to include cybersecurity requirements by design\
       \ of OT systems. \n Include cybersecurity clauses in acquisition contracts.\
@@ -3001,13 +3172,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SA-5
-    name: NIST78-SA-SA-5
+    code: "5"
+    name: "80082F-SA-5"
     order: 5
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SA
+    - "80082F-SA"
     title: System Documentation
     description: "Ensure complete documentation of acquired systems to ensure their\
       \ secure management. \n Require vendors to provide documentation detailing the\
@@ -3021,12 +3193,13 @@
 - model: conformity.requirement
   fields:
     code: SC
-    name: NIST78-SC
+    name: "80082F-SC"
     order: 17
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78
+    - "80082F"
     title: System and Communications Protection
     description: ''
     level: 1
@@ -3035,13 +3208,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SC-1
-    name: NIST78-SC-SC-1
+    code: "1"
+    name: "80082F-SC-1"
     order: 1
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SC
+    - "80082F-SC"
     title: Policy and Procedures
     description: "Define policies and procedures to ensure the protection of OT systems\
       \ and communications. \n Develop a policy that incorporates the specific requirements\
@@ -3054,13 +3228,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SC-2
-    name: NIST78-SC-SC-2
+    code: "2"
+    name: "80082F-SC-2"
     order: 2
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SC
+    - "80082F-SC"
     title: Separation of System and User Functionality
     description: "Ensure the separation of administrative and operational functions\
       \ of OT systems to minimize the risk of intrusion. \n Set up separate accounts\
@@ -3073,13 +3248,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SC-3
-    name: NIST78-SC-SC-3
+    code: "3"
+    name: "80082F-SC-3"
     order: 3
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SC
+    - "80082F-SC"
     title: Security Function Isolation
     description: "Ensure the isolation of security functions to prevent them from\
       \ being compromised by unauthorized users. \n Implement secure architectures\
@@ -3092,13 +3268,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SC-4
-    name: NIST78-SC-SC-4
+    code: "4"
+    name: "80082F-SC-4"
     order: 4
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SC
+    - "80082F-SC"
     title: Information in System Shared Resources
     description: "Prevent sensitive information from leaking when resources are shared\
       \ between different processes. \n Restrict access to critical information to\
@@ -3111,13 +3288,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SC-5
-    name: NIST78-SC-SC-5
+    code: "5"
+    name: "80082F-SC-5"
     order: 5
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SC
+    - "80082F-SC"
     title: Denial-of-Service Protection
     description: "Protect OT systems from DoS attacks that can disrupt critical operations.\
       \ \n Prioritize protection against DoS attacks based on OT risk analysis. \n\
@@ -3130,13 +3308,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SC-7
-    name: NIST78-SC-SC-7
+    code: "7"
+    name: "80082F-SC-7"
     order: 6
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SC
+    - "80082F-SC"
     title: Boundary Protection
     description: "Secure OT system boundaries to prevent unauthorized access. \n Segment\
       \ OT and IT networks with separate security zones. \n Deploy secure gateways\
@@ -3148,13 +3327,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SC-8
-    name: NIST78-SC-SC-8
+    code: "8"
+    name: "80082F-SC-8"
     order: 7
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SC
+    - "80082F-SC"
     title: Transmission Confidentiality and Integrity
     description: "Ensure the confidentiality and integrity of OT communications in\
       \ transit. \n Implement encryption protocols for sensitive communications. \n\
@@ -3166,13 +3346,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SC-10
-    name: NIST78-SC-SC-10
+    code: "10"
+    name: "80082F-SC-10"
     order: 8
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SC
+    - "80082F-SC"
     title: Network Disconnect
     description: "Manage network disconnection based on risk and operational needs.\
       \ \n Define scenarios for secure disconnection in the event of an incident.\
@@ -3184,13 +3365,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SC-12
-    name: NIST78-SC-SC-12
+    code: "12"
+    name: "80082F-SC-12"
     order: 9
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SC
+    - "80082F-SC"
     title: Cryptographic Key Establishment and Management
     description: "Ensure effective management of cryptographic keys used to secure\
       \ OT communications. \n Establish a key management process that aligns with\
@@ -3203,13 +3385,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SC-15
-    name: NIST78-SC-SC-15
+    code: "15"
+    name: "80082F-SC-15"
     order: 10
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SC
+    - "80082F-SC"
     title: Collaborative Computing Devices and Applications
     description: "Manage the risks of using collaborative applications in an OT environment.\
       \ \n Restrict the use of collaborative tools that could compromise the security\
@@ -3222,13 +3405,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SC-28
-    name: NIST78-SC-SC-28
+    code: "28"
+    name: "80082F-SC-28"
     order: 11
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SC
+    - "80082F-SC"
     title: Protection of Information at Rest
     description: "Ensure the protection of sensitive data stored in OT systems. \n\
       \ Use encryption of sensitive data stored on industrial systems. \n Restrict\
@@ -3240,13 +3424,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SC-45
-    name: NIST78-SC-SC-45
+    code: "45"
+    name: "80082F-SC-45"
     order: 12
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SC
+    - "80082F-SC"
     title: System Time Synchronization
     description: "Ensure synchronization of OT system clocks to ensure consistency\
       \ of events and audit logs. \n Use reliable reference time sources (e.g., GPS,\
@@ -3259,13 +3444,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SC-47
-    name: NIST78-SC-SC-47
+    code: "47"
+    name: "80082F-SC-47"
     order: 13
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SC
+    - "80082F-SC"
     title: Alternate Communications Path
     description: "Implement communication alternatives to ensure business continuity\
       \ in the event of an incident. \n Define backup communication paths to ensure\
@@ -3279,12 +3465,13 @@
 - model: conformity.requirement
   fields:
     code: SI
-    name: NIST78-SI
+    name: "80082F-SI"
     order: 18
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78
+    - "80082F"
     title: System and Information Integrity
     description: ''
     level: 1
@@ -3293,13 +3480,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SI-1
-    name: NIST78-SI-SI-1
+    code: "1"
+    name: "80082F-SI-1"
     order: 1
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SI
+    - "80082F-SI"
     title: Policy and Procedures
     description: "Establish specific policies and procedures to ensure the integrity\
       \ of OT systems and information. \n Develop policies that take into account\
@@ -3312,13 +3500,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SI-2
-    name: NIST78-SI-SI-2
+    code: "2"
+    name: "80082F-SI-2"
     order: 2
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SI
+    - "80082F-SI"
     title: Flaw Remediation
     description: "Identify, remediate, and manage vulnerabilities in OT systems while\
       \ minimizing the impact on availability. \n Implement validation and testing\
@@ -3332,13 +3521,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SI-3
-    name: NIST78-SI-SI-3
+    code: "3"
+    name: "80082F-SI-3"
     order: 3
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SI
+    - "80082F-SI"
     title: Malicious Code Protection
     description: "Deploy malware protections without impacting critical OT system\
       \ operations. \n Check that the protection mechanisms do not affect the performance\
@@ -3351,13 +3541,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SI-4
-    name: NIST78-SI-SI-4
+    code: "4"
+    name: "80082F-SI-4"
     order: 4
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SI
+    - "80082F-SI"
     title: System Monitoring
     description: "Implement monitoring mechanisms to detect suspicious activity and\
       \ threats in real-time. \n Deploy monitoring solutions adapted to OT environments\
@@ -3370,13 +3561,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SI-5
-    name: NIST78-SI-SI-5
+    code: "5"
+    name: "80082F-SI-5"
     order: 5
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SI
+    - "80082F-SI"
     title: Security Alerts, Advisories, and Directives
     description: "Ensure effective updating and dissemination of OT cybersecurity\
       \ alerts and recommendations. \n Use cybersecurity alerts published by specialized\
@@ -3389,13 +3581,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SI-6
-    name: NIST78-SI-SI-6
+    code: "6"
+    name: "80082F-SI-6"
     order: 6
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SI
+    - "80082F-SI"
     title: Security and Privacy Function Verification
     description: "Validate the effectiveness of the security mechanisms put in place\
       \ on OT systems. \n Plan periodic security tests in accordance with operational\
@@ -3407,13 +3600,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SI-7
-    name: NIST78-SI-SI-7
+    code: "7"
+    name: "80082F-SI-7"
     order: 7
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SI
+    - "80082F-SI"
     title: Software, Firmware, and Information Integrity
     description: "Ensure that software and firmware used in OT systems have not been\
       \ tampered with. \n Use digital signatures and integrity validation mechanisms.\
@@ -3425,13 +3619,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SI-8
-    name: NIST78-SI-SI-8
+    code: "8"
+    name: "80082F-SI-8"
     order: 8
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SI
+    - "80082F-SI"
     title: Spam Protection
     description: "Prevent the intrusion of spam and other forms of unwanted traffic\
       \ into OT systems. \n Disable non-essential features like email and web browsing\
@@ -3443,13 +3638,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SI-10
-    name: NIST78-SI-SI-10
+    code: "10"
+    name: "80082F-SI-10"
     order: 9
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SI
+    - "80082F-SI"
     title: Information Input Validation
     description: "Ensure that data entered into OT systems is valid and does not contain\
       \ malicious content. \n Verify input data on critical interfaces (e.g. SCADA,\
@@ -3462,13 +3658,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SI-11
-    name: NIST78-SI-SI-11
+    code: "11"
+    name: "80082F-SI-11"
     order: 10
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SI
+    - "80082F-SI"
     title: Error Handling
     description: "Ensure error handling that does not disclose sensitive information\
       \ on OT systems. \n Define error handling mechanisms specific to OT environments.\
@@ -3480,13 +3677,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SI-12
-    name: NIST78-SI-SI-12
+    code: "12"
+    name: "80082F-SI-12"
     order: 11
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SI
+    - "80082F-SI"
     title: Information Handling and Retention
     description: "Ensure the retention of critical information for the continuity\
       \ and security of OT operations. \n Define retention and archiving policies\
@@ -3498,13 +3696,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SI-13
-    name: NIST78-SI-SI-13
+    code: "13"
+    name: "80082F-SI-13"
     order: 12
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SI
+    - "80082F-SI"
     title: Predictable Failure Prevention
     description: "Identify and mitigate potential causes of outages in OT systems.\
       \ \n Implement mechanisms to monitor hardware and software failures. \n Perform\
@@ -3517,12 +3716,13 @@
 - model: conformity.requirement
   fields:
     code: SR
-    name: NIST78-SR
+    name: "80082F-SR"
     order: 19
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78
+    - "80082F"
     title: Supply Chain Risk Management
     description: ''
     level: 1
@@ -3531,13 +3731,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SR-1
-    name: NIST78-SR-SR-1
+    code: "1"
+    name: "80082F-SR-1"
     order: 1
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SR
+    - "80082F-SR"
     title: Policy and Procedures
     description: "Develop policies and procedures to manage risks related to the supply\
       \ chain of OT components. \n Integrate cybersecurity controls into vendor selection.\
@@ -3549,13 +3750,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SR-2
-    name: NIST78-SR-SR-2
+    code: "2"
+    name: "80082F-SR-2"
     order: 2
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SR
+    - "80082F-SR"
     title: Supply Chain Risk Management Plan
     description: "Establish a structured supply chain risk management plan, incorporating\
       \ the identification and mitigation of potential threats. \n Identify critical\
@@ -3568,13 +3770,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SR-3
-    name: NIST78-SR-SR-3
+    code: "3"
+    name: "80082F-SR-3"
     order: 3
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SR
+    - "80082F-SR"
     title: Supply Chain Controls and Processes
     description: "Implement secure processes to minimize risk from third-party suppliers\
       \ and components. \n Diversify suppliers to avoid failures common to a single\
@@ -3586,13 +3789,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SR-5
-    name: NIST78-SR-SR-5
+    code: "5"
+    name: "80082F-SR-5"
     order: 4
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SR
+    - "80082F-SR"
     title: Acquisition Strategies, Tools, and Methods
     description: "Develop robust acquisition strategies to ensure the availability\
       \ of critical components of OT systems. \n Maintain a stock of critical spare\
@@ -3605,13 +3809,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SR-6
-    name: NIST78-SR-SR-6
+    code: "6"
+    name: "80082F-SR-6"
     order: 5
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SR
+    - "80082F-SR"
     title: Supplier Assessments and Reviews
     description: "Conduct periodic vendor assessments to ensure compliance with OT\
       \ security requirements. \n Assess vendor cybersecurity posture through compliance\
@@ -3623,13 +3828,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SR-8
-    name: NIST78-SR-SR-8
+    code: "8"
+    name: "80082F-SR-8"
     order: 6
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SR
+    - "80082F-SR"
     title: Notification Agreements
     description: "Establish agreements with vendors to ensure transparency and timely\
       \ communication in the event of vulnerabilities or security incidents. \n Require\
@@ -3643,13 +3849,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SR-9
-    name: NIST78-SR-SR-9
+    code: "9"
+    name: "80082F-SR-9"
     order: 7
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SR
+    - "80082F-SR"
     title: Tamper Resistance and Detection
     description: "Implement measures to detect any physical or software tampering\
       \ with OT components throughout their lifecycle. \n Verify the integrity of\
@@ -3662,13 +3869,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SR-10
-    name: NIST78-SR-SR-10
+    code: "10"
+    name: "80082F-SR-10"
     order: 8
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SR
+    - "80082F-SR"
     title: Inspection of Systems or Components
     description: "Implement a process for systematically inspecting components before\
       \ they are integrated into OT systems. \n Require compliance certifications\
@@ -3681,13 +3889,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SR-11
-    name: NIST78-SR-SR-11
+    code: "11"
+    name: "80082F-SR-11"
     order: 9
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SR
+    - "80082F-SR"
     title: Component Authenticity
     description: "Ensure that components used in OT systems are authentic and free\
       \ of counterfeits. \n Implement authenticity validation processes, including\
@@ -3700,13 +3909,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: SR-12
-    name: NIST78-SR-SR-12
+    code: "12"
+    name: "80082F-SR-12"
     order: 10
     framework:
-    - NIST SP 800-82 Annex F
+    - "SP 800-82 - Operational Technology Security - Annex F"
+    - "0"
     parent:
-    - NIST78-SR
+    - "80082F-SR"
     title: Component Disposal
     description: "Ensure secure disposal of obsolete or compromised OT components\
       \ to prevent unauthorized reuse. \n Define a procedure for the secure destruction\

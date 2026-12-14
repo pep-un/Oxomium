@@ -5,18 +5,20 @@
 # Source copyright: The full license text can be read at: https://creativecommons.org/licenses/by/4.0/.
 - model: conformity.framework
   fields:
-    name: Cbw (NIS2) Control Framework (v1.2)
-    version: 2
-    publish_by: ADR (Auditdienst Rijk) & NOREA
-    type: LAW
+    name: "NIS2 - Cbw Control Framework"
+    version: "1.2"
+    publish_by: "ADR / NOREA"
+    type: RECO
     language: nl
+    source_url: "https://www.auditdienstrijk.nl/documenten/2025/september/30/cbw-nis2-control-framework"
 - model: conformity.requirement
   fields:
     code: CNIS
-    name: CNIS
+    name: "CNIS"
     order: 1
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent: null
     title: Cbw (NIS2) Control Framework (v1.2)
     description: '## Introductie
@@ -45,12 +47,13 @@
 - model: conformity.requirement
   fields:
     code: ZA21
-    name: CNIS-ZA21
+    name: "CNIS-ZA21"
     order: 1
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS
+    - "CNIS"
     title: Zorgplicht (art. 21)
     description: ''
     level: 1
@@ -60,12 +63,13 @@
 - model: conformity.requirement
   fields:
     code: '1'
-    name: CNIS-ZA21-1
+    name: "CNIS-ZA21-1"
     order: 1
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-ZA21
+    - "CNIS-ZA21"
     title: Beleid over netwerk en informatiesystemen
     description: ''
     level: 2
@@ -74,13 +78,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '1.1'
-    name: CNIS-ZA21-1-1.1
+    code: "1"
+    name: "CNIS-ZA21-1-1"
     order: 1
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-ZA21-1
+    - "CNIS-ZA21-1"
     title: '1.1'
     description: 'Komt overeen met D.1: beleid in ISMS evaluatie
 
@@ -99,12 +104,13 @@
 - model: conformity.requirement
   fields:
     code: '2'
-    name: CNIS-ZA21-2
+    name: "CNIS-ZA21-2"
     order: 2
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-ZA21
+    - "CNIS-ZA21"
     title: Beleid over risicomanagement
     description: ''
     level: 2
@@ -113,13 +119,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '2.1'
-    name: CNIS-ZA21-2-2.1
+    code: "1"
+    name: "CNIS-ZA21-2-1"
     order: 1
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-ZA21-2
+    - "CNIS-ZA21-2"
     title: '2.1'
     description: 'De entiteit heeft een risicomanagementbeleid met betrekking tot
       de beveiliging van haar netwerk- en informatiesystemen. Dit beleid omvat ten
@@ -138,12 +145,13 @@
 - model: conformity.requirement
   fields:
     code: '3'
-    name: CNIS-ZA21-3
+    name: "CNIS-ZA21-3"
     order: 3
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-ZA21
+    - "CNIS-ZA21"
     title: Evaluatie
     description: ''
     level: 2
@@ -152,13 +160,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '3.1'
-    name: CNIS-ZA21-3-3.1
+    code: "1"
+    name: "CNIS-ZA21-3-1"
     order: 1
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-ZA21-3
+    - "CNIS-ZA21-3"
     title: '3.1'
     description: De entiteit evalueert periodiek de doeltreffendheid van de maatregelen
       die zij heeft genomen en de effecten ervan in de praktijk, en legt het resultaat
@@ -171,12 +180,13 @@
 - model: conformity.requirement
   fields:
     code: '4'
-    name: CNIS-ZA21-4
+    name: "CNIS-ZA21-4"
     order: 4
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-ZA21
+    - "CNIS-ZA21"
     title: Incidentenbehandeling
     description: ''
     level: 2
@@ -185,13 +195,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4.1'
-    name: CNIS-ZA21-4-4.1
+    code: "1"
+    name: "CNIS-ZA21-4-1"
     order: 1
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-ZA21-4
+    - "CNIS-ZA21-4"
     title: '4.1'
     description: De entiteit heeft een incident managementbeleid dat wordt gecommuniceerd
       en geïmplementeerd. In dit beleid worden de rollen, verantwoordelijkheden en
@@ -202,13 +213,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '4.2'
-    name: CNIS-ZA21-4-4.2
+    code: "2"
+    name: "CNIS-ZA21-4-2"
     order: 2
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-ZA21-4
+    - "CNIS-ZA21-4"
     title: '4.2'
     description: De entiteit heeft processen en procedures om relevante activiteiten,
       handelingen en gebeurtenissen in haar netwerk- en informatiesystemen te monitoren
@@ -224,12 +236,13 @@
 - model: conformity.requirement
   fields:
     code: '5'
-    name: CNIS-ZA21-5
+    name: "CNIS-ZA21-5"
     order: 5
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-ZA21
+    - "CNIS-ZA21"
     title: Bedrijfscontinuïteit en crisisbeheer
     description: ''
     level: 2
@@ -238,13 +251,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5.1'
-    name: CNIS-ZA21-5-5.1
+    code: "1"
+    name: "CNIS-ZA21-5-1"
     order: 1
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-ZA21-5
+    - "CNIS-ZA21-5"
     title: '5.1'
     description: De entiteit heeft een bedrijfscontinuïteitbeleid met betrekking tot
       haar netwerk- en informatiesystemen.
@@ -254,13 +268,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5.2'
-    name: CNIS-ZA21-5-5.2
+    code: "2"
+    name: "CNIS-ZA21-5-2"
     order: 2
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-ZA21-5
+    - "CNIS-ZA21-5"
     title: '5.2'
     description: De entiteit heeft een bedrijfscontinuiteitsplan en een herstelplan.
       De entiteit past ze toe in geval van een incident en test de plannen periodiek.
@@ -270,13 +285,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '5.3'
-    name: CNIS-ZA21-5-5.3
+    code: "3"
+    name: "CNIS-ZA21-5-3"
     order: 3
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-ZA21-5
+    - "CNIS-ZA21-5"
     title: '5.3'
     description: De entiteit heeft een crisisbeheersingsplan en test en beoefent dit
       plan periodiek.
@@ -287,12 +303,13 @@
 - model: conformity.requirement
   fields:
     code: '6'
-    name: CNIS-ZA21-6
+    name: "CNIS-ZA21-6"
     order: 6
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-ZA21
+    - "CNIS-ZA21"
     title: Beveiliging van de toeleveringsketen
     description: ''
     level: 2
@@ -301,13 +318,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6.1'
-    name: CNIS-ZA21-6-6.1
+    code: "1"
+    name: "CNIS-ZA21-6-1"
     order: 1
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-ZA21-6
+    - "CNIS-ZA21-6"
     title: '6.1'
     description: De entiteit heeft beleid over de beveiliging en maatregelen van de
       toeleveringsketen. De entiteit bepaalt in dat beleid haar omgang met afhankelijkheden
@@ -319,13 +337,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6.2'
-    name: CNIS-ZA21-6-6.2
+    code: "2"
+    name: "CNIS-ZA21-6-2"
     order: 2
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-ZA21-6
+    - "CNIS-ZA21-6"
     title: '6.2'
     description: De entiteit toetst periodiek of rechtstreekse (diensten)leveranciers
       voldoen aan de beveiligingseisen.
@@ -335,13 +354,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '6.3'
-    name: CNIS-ZA21-6-6.3
+    code: "3"
+    name: "CNIS-ZA21-6-3"
     order: 3
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-ZA21-6
+    - "CNIS-ZA21-6"
     title: '6.3'
     description: De entiteit heeft een volledige en actuele inventaris van haar leveranciers
       en dienstverleners en houdt deze bij. De entiteit houdt bij welke producten
@@ -354,12 +374,13 @@
 - model: conformity.requirement
   fields:
     code: '7'
-    name: CNIS-ZA21-7
+    name: "CNIS-ZA21-7"
     order: 7
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-ZA21
+    - "CNIS-ZA21"
     title: Verwerven, ontwikkelen en onderhouden van informatiesystemen
     description: ''
     level: 2
@@ -368,13 +389,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '7.1'
-    name: CNIS-ZA21-7-7.1
+    code: "1"
+    name: "CNIS-ZA21-7-1"
     order: 1
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-ZA21-7
+    - "CNIS-ZA21-7"
     title: '7.1'
     description: De entiteit heeft, op basis van de beveilingseisen (zie 2.1), beleid
       voor het mitigeren en beheersen van risico’s die voortvloeien uit het verwerven
@@ -386,13 +408,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '7.2'
-    name: CNIS-ZA21-7-7.2
+    code: "2"
+    name: "CNIS-ZA21-7-2"
     order: 2
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-ZA21-7
+    - "CNIS-ZA21-7"
     title: '7.2'
     description: De entiteit heeft (indien van toepassing) processen en procedures
       voor de veilige ontwikkeling van haar netwerk- en informatiesystemen. Deze processen
@@ -404,13 +427,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '7.3'
-    name: CNIS-ZA21-7-7.3
+    code: "3"
+    name: "CNIS-ZA21-7-3"
     order: 3
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-ZA21-7
+    - "CNIS-ZA21-7"
     title: '7.3'
     description: De entiteit heeft processen en procedures voor het onderhoud en beheer
       van haar netwerk- en informatiesystemen. Deze processen en procedures hebben
@@ -423,12 +447,13 @@
 - model: conformity.requirement
   fields:
     code: '8'
-    name: CNIS-ZA21-8
+    name: "CNIS-ZA21-8"
     order: 8
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-ZA21
+    - "CNIS-ZA21"
     title: Cyberhygiëne en opleidingen
     description: ''
     level: 2
@@ -437,13 +462,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '8.1'
-    name: CNIS-ZA21-8-8.1
+    code: "1"
+    name: "CNIS-ZA21-8-1"
     order: 1
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-ZA21-8
+    - "CNIS-ZA21-8"
     title: '8.1'
     description: De entiteit zorgt ervoor dat haar personeel en andere binnen de entiteit
       werkzame personen zich bewust zijn van de risico’s met betrekking tot de netwerk-
@@ -455,13 +481,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '8.2'
-    name: CNIS-ZA21-8-8.2
+    code: "2"
+    name: "CNIS-ZA21-8-2"
     order: 2
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-ZA21-8
+    - "CNIS-ZA21-8"
     title: '8.2'
     description: De entiteit wijst het personeel en andere binnen de entiteit werkzame
       personen aan waarvan de rollen, verantwoordelijkheden en bevoegdheden vaardigheden
@@ -475,12 +502,13 @@
 - model: conformity.requirement
   fields:
     code: '9'
-    name: CNIS-ZA21-9
+    name: "CNIS-ZA21-9"
     order: 9
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-ZA21
+    - "CNIS-ZA21"
     title: Beleid over cryptografie
     description: ''
     level: 2
@@ -489,13 +517,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '9.1'
-    name: CNIS-ZA21-9-9.1
+    code: "1"
+    name: "CNIS-ZA21-9-1"
     order: 1
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-ZA21-9
+    - "CNIS-ZA21-9"
     title: '9.1'
     description: De entiteit heeft beleid over het gebruik van cryptografie en heeft
       om dit beleid uit te voeren vastgestelde processen en procedures voor het gebruik
@@ -507,12 +536,13 @@
 - model: conformity.requirement
   fields:
     code: '10'
-    name: CNIS-ZA21-10
+    name: "CNIS-ZA21-10"
     order: 10
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-ZA21
+    - "CNIS-ZA21"
     title: Beveiligingsaspecten t.a.v. personeel
     description: ''
     level: 2
@@ -521,13 +551,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '10.1'
-    name: CNIS-ZA21-10-10.1
+    code: "1"
+    name: "CNIS-ZA21-10-1"
     order: 1
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-ZA21-10
+    - "CNIS-ZA21-10"
     title: '10.1'
     description: 'De entiteit wijst het personeel en andere binnen de entiteit werkzame
       personen aan die worden belast met rollen, verantwoordelijkheden en bevoegdheden
@@ -545,12 +576,13 @@
 - model: conformity.requirement
   fields:
     code: '11'
-    name: CNIS-ZA21-11
+    name: "CNIS-ZA21-11"
     order: 11
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-ZA21
+    - "CNIS-ZA21"
     title: Beveiligingsaspecten t.a.v. toegangsbeleid
     description: ''
     level: 2
@@ -559,13 +591,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '11.1'
-    name: CNIS-ZA21-11-11.1
+    code: "1"
+    name: "CNIS-ZA21-11-1"
     order: 1
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-ZA21-11
+    - "CNIS-ZA21-11"
     title: '11.1'
     description: 'De entiteit heeft logische en fysieke toegangsbeveiligingsbeleid.
       Het beleid omvat in ieder geval het uitgeven, monitoren, gebruiken, wijzigen
@@ -581,12 +614,13 @@
 - model: conformity.requirement
   fields:
     code: '12'
-    name: CNIS-ZA21-12
+    name: "CNIS-ZA21-12"
     order: 12
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-ZA21
+    - "CNIS-ZA21"
     title: Beveiligingsaspecten t.a.v. beheer van assets
     description: ''
     level: 2
@@ -595,13 +629,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '12.1'
-    name: CNIS-ZA21-12-12.1
+    code: "1"
+    name: "CNIS-ZA21-12-1"
     order: 1
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-ZA21-12
+    - "CNIS-ZA21-12"
     title: '12.1'
     description: De entiteit heeft beleid voor het beheer van haar assets die zij
       voor haar werkzaamheden of voor het verlenen van haar diensten gebruikt en heeft
@@ -612,13 +647,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '12.2'
-    name: CNIS-ZA21-12-12.2
+    code: "2"
+    name: "CNIS-ZA21-12-2"
     order: 2
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-ZA21-12
+    - "CNIS-ZA21-12"
     title: '12.2'
     description: De entiteit heeft een volledige en actuele inventaris van haar assests
       en houdt deze bij.
@@ -629,12 +665,13 @@
 - model: conformity.requirement
   fields:
     code: '13'
-    name: CNIS-ZA21-13
+    name: "CNIS-ZA21-13"
     order: 13
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-ZA21
+    - "CNIS-ZA21"
     title: Attenderingen, adviezen en informatie
     description: ''
     level: 2
@@ -643,13 +680,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: '13.1'
-    name: CNIS-ZA21-13-13.1
+    code: "1"
+    name: "CNIS-ZA21-13-1"
     order: 1
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-ZA21-13
+    - "CNIS-ZA21-13"
     title: '13.1'
     description: De entiteit verwerkt alle adviezen en informatie over relevante kwetsbaarheden
       of cyberdreigingen die relevant zijn voor de beveiliging van haar netwerk- en
@@ -663,12 +701,13 @@
 - model: conformity.requirement
   fields:
     code: GA24
-    name: CNIS-GA24
+    name: "CNIS-GA24"
     order: 2
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS
+    - "CNIS"
     title: Governance (art. 24)
     description: ''
     level: 1
@@ -678,12 +717,13 @@
 - model: conformity.requirement
   fields:
     code: '1'
-    name: CNIS-GA24-1
+    name: "CNIS-GA24-1"
     order: 1
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-GA24
+    - "CNIS-GA24"
     title: Eisen aan de training, de trainer en het certificaat en doel van de training
     description: ''
     level: 2
@@ -693,12 +733,13 @@
 - model: conformity.requirement
   fields:
     code: '14.1'
-    name: CNIS-GA24-1-14.1
+    name: "CNIS-GA24-1-14.1"
     order: 1
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-GA24-1
+    - "CNIS-GA24-1"
     title: '14.1'
     description: Het bestuur van de entiteit is, naar aanleiding van een training,
       in staat om risico’s voor de beveiliging van netwerk- en informatiesystemen
@@ -714,12 +755,13 @@
 - model: conformity.requirement
   fields:
     code: '14.2'
-    name: CNIS-GA24-1-14.2
+    name: "CNIS-GA24-1-14.2"
     order: 2
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-GA24-1
+    - "CNIS-GA24-1"
     title: '14.2'
     description: Ieder lid van het bestuur van een entiteit voldoet binnen twee jaar
       aan de trainingseisen. Daarnaast houdt ieder bestuurslid de kennis aantoonbaar
@@ -731,12 +773,13 @@
 - model: conformity.requirement
   fields:
     code: MA25
-    name: CNIS-MA25
+    name: "CNIS-MA25"
     order: 3
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS
+    - "CNIS"
     title: Meldplicht (art. 25)
     description: ''
     level: 1
@@ -746,12 +789,13 @@
 - model: conformity.requirement
   fields:
     code: '1'
-    name: CNIS-MA25-1
+    name: "CNIS-MA25-1"
     order: 1
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-MA25
+    - "CNIS-MA25"
     title: Meldplicht significante incidenten
     description: ''
     level: 2
@@ -761,12 +805,13 @@
 - model: conformity.requirement
   fields:
     code: '15.1'
-    name: CNIS-MA25-1-15.1
+    name: "CNIS-MA25-1-15.1"
     order: 1
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-MA25-1
+    - "CNIS-MA25-1"
     title: '15.1'
     description: De entiteit meldt ieder significant incident aan haar CSIRT en de
       bevoegde autoriteit.
@@ -777,12 +822,13 @@
 - model: conformity.requirement
   fields:
     code: '2'
-    name: CNIS-MA25-2
+    name: "CNIS-MA25-2"
     order: 2
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-MA25
+    - "CNIS-MA25"
     title: Vroegtijdige waarschuwing
     description: ''
     level: 2
@@ -792,12 +838,13 @@
 - model: conformity.requirement
   fields:
     code: '16.1'
-    name: CNIS-MA25-2-16.1
+    name: "CNIS-MA25-2-16.1"
     order: 1
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-MA25-2
+    - "CNIS-MA25-2"
     title: '16.1'
     description: 'De entiteit meldt de significante incidenten in drie fasen: 1) de
       eerste (vroegtijdige) melding vindt onverwijld plaats of, indien dat niet mogelijk
@@ -816,12 +863,13 @@
 - model: conformity.requirement
   fields:
     code: '3'
-    name: CNIS-MA25-3
+    name: "CNIS-MA25-3"
     order: 3
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-MA25
+    - "CNIS-MA25"
     title: Nadere regels over meldingen
     description: ''
     level: 2
@@ -831,12 +879,13 @@
 - model: conformity.requirement
   fields:
     code: '17.1'
-    name: CNIS-MA25-3-17.1
+    name: "CNIS-MA25-3-17.1"
     order: 1
     framework:
-    - Cbw (NIS2) Control Framework (v1.2)
+    - "NIS2 - Cbw Control Framework"
+    - "1.2"
     parent:
-    - CNIS-MA25-3
+    - "CNIS-MA25-3"
     title: '17.1'
     description: De entiteit brengt, in het geval van een significant incident, de
       ontvangers van haar diensten zo snel mogelijk op de hoogte wanneer het incident

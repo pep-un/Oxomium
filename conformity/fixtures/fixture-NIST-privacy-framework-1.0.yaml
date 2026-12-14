@@ -3,18 +3,20 @@
 # Source copyright: With the exception of material marked as copyrighted, information presented on NIST sites are considered public information and may be distributed or copied.
 - model: conformity.framework
   fields:
-    name: NIST PRIVACY FRAMEWORK 1.0
-    version: 1
-    publish_by: NIST
-    type: NAT
+    name: "Privacy Framework"
+    version: "1.0"
+    publish_by: "NIST"
+    type: RECO
     language: en
+    source_url: "https://doi.org/10.6028/NIST.CSWP.01162020"
 - model: conformity.requirement
   fields:
-    code: NIST62
-    name: NIST62
+    code: "NISTPF"
+    name: "NISTPF"
     order: 1
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent: null
     title: NIST PRIVACY FRAMEWORK 1.0
     description: NIST Privacy Framework
@@ -25,12 +27,13 @@
 - model: conformity.requirement
   fields:
     code: ID-P
-    name: NIST62-ID-P
+    name: "NISTPF-ID-P"
     order: 1
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62
+    - "NISTPF"
     title: IDENTIFY-P
     description: Develop the organizational understanding to manage privacy risk for
       individuals arising from data processing.
@@ -40,13 +43,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.IM-P
-    name: NIST62-ID-P-ID.IM-P
+    code: "IM-P"
+    name: "NISTPF-ID-P-IM-P"
     order: 1
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-ID-P
+    - "NISTPF-ID-P"
     title: Inventory and Mapping
     description: Data processing by systems, products, or services is understood and
       informs the management of privacy risk.
@@ -56,13 +60,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.IM-P1
-    name: NIST62-ID-P-ID.IM-P-ID.IM-P1
+    code: "1"
+    name: "NISTPF-ID-P-IM-P-1"
     order: 1
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-ID-P-ID.IM-P
+    - "NISTPF-ID-P-IM-P"
     title: ID.IM-P1
     description: Systems/products/services that process data are inventoried.
     level: 3
@@ -71,13 +76,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.IM-P2
-    name: NIST62-ID-P-ID.IM-P-ID.IM-P2
+    code: "2"
+    name: "NISTPF-ID-P-IM-P-2"
     order: 2
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-ID-P-ID.IM-P
+    - "NISTPF-ID-P-IM-P"
     title: ID.IM-P2
     description: Owners or operators (e.g., the organization or third parties such
       as service providers, partners, customers, and developers) and their roles with
@@ -89,13 +95,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.IM-P3
-    name: NIST62-ID-P-ID.IM-P-ID.IM-P3
+    code: "3"
+    name: "NISTPF-ID-P-IM-P-3"
     order: 3
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-ID-P-ID.IM-P
+    - "NISTPF-ID-P-IM-P"
     title: ID.IM-P3
     description: Categories of individuals (e.g., customers, employees or prospective
       employees, consumers) whose data are being processed are inventoried.
@@ -105,13 +112,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.IM-P4
-    name: NIST62-ID-P-ID.IM-P-ID.IM-P4
+    code: "4"
+    name: "NISTPF-ID-P-IM-P-4"
     order: 4
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-ID-P-ID.IM-P
+    - "NISTPF-ID-P-IM-P"
     title: ID.IM-P4
     description: Data actions of the systems/products/services are inventoried.
     level: 3
@@ -120,13 +128,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.IM-P5
-    name: NIST62-ID-P-ID.IM-P-ID.IM-P5
+    code: "5"
+    name: "NISTPF-ID-P-IM-P-5"
     order: 5
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-ID-P-ID.IM-P
+    - "NISTPF-ID-P-IM-P"
     title: ID.IM-P5
     description: The purposes for the data actions are inventoried.
     level: 3
@@ -135,13 +144,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.IM-P6
-    name: NIST62-ID-P-ID.IM-P-ID.IM-P6
+    code: "6"
+    name: "NISTPF-ID-P-IM-P-6"
     order: 6
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-ID-P-ID.IM-P
+    - "NISTPF-ID-P-IM-P"
     title: ID.IM-P6
     description: Data elements within the data actions are inventoried.
     level: 3
@@ -150,13 +160,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.IM-P7
-    name: NIST62-ID-P-ID.IM-P-ID.IM-P7
+    code: "7"
+    name: "NISTPF-ID-P-IM-P-7"
     order: 7
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-ID-P-ID.IM-P
+    - "NISTPF-ID-P-IM-P"
     title: ID.IM-P7
     description: The data processing environment is identified (e.g., geographic location,
       internal, cloud, third parties).
@@ -166,13 +177,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.IM-P8
-    name: NIST62-ID-P-ID.IM-P-ID.IM-P8
+    code: "8"
+    name: "NISTPF-ID-P-IM-P-8"
     order: 8
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-ID-P-ID.IM-P
+    - "NISTPF-ID-P-IM-P"
     title: ID.IM-P8
     description: Data processing is mapped, illustrating the data actions and associated
       data elements for systems/products/services, including components; roles of
@@ -184,13 +196,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.BE-P
-    name: NIST62-ID-P-ID.BE-P
+    code: "BE-P"
+    name: "NISTPF-ID-P-BE-P"
     order: 2
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-ID-P
+    - "NISTPF-ID-P"
     title: Business Environment
     description: The organization’s mission, objectives, stakeholders, and activities
       are understood and prioritized; this information is used to inform privacy roles,
@@ -201,13 +214,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.BE-P1
-    name: NIST62-ID-P-ID.BE-P-ID.BE-P1
+    code: "1"
+    name: "NISTPF-ID-P-BE-P-1"
     order: 1
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-ID-P-ID.BE-P
+    - "NISTPF-ID-P-BE-P"
     title: ID.BE-P1
     description: The organization’s role(s) in the data processing ecosystem are identified
       and communicated.
@@ -217,13 +231,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.BE-P2
-    name: NIST62-ID-P-ID.BE-P-ID.BE-P2
+    code: "2"
+    name: "NISTPF-ID-P-BE-P-2"
     order: 2
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-ID-P-ID.BE-P
+    - "NISTPF-ID-P-BE-P"
     title: ID.BE-P2
     description: Priorities for organizational mission, objectives, and activities
       are established and communicated.
@@ -233,13 +248,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.BE-P3
-    name: NIST62-ID-P-ID.BE-P-ID.BE-P3
+    code: "3"
+    name: "NISTPF-ID-P-BE-P-3"
     order: 3
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-ID-P-ID.BE-P
+    - "NISTPF-ID-P-BE-P"
     title: ID.BE-P3
     description: Systems/products/services that support organizational priorities
       are identified and key requirements communicated.
@@ -249,13 +265,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.RA-P
-    name: NIST62-ID-P-ID.RA-P
+    code: "RA-P"
+    name: "NISTPF-ID-P-RA-P"
     order: 3
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-ID-P
+    - "NISTPF-ID-P"
     title: Risk Assessment
     description: The organization understands the privacy risks to individuals and
       how such privacy risks may create follow-on impacts on organizational operations,
@@ -267,13 +284,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.RA-P1
-    name: NIST62-ID-P-ID.RA-P-ID.RA-P1
+    code: "1"
+    name: "NISTPF-ID-P-RA-P-1"
     order: 1
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-ID-P-ID.RA-P
+    - "NISTPF-ID-P-RA-P"
     title: ID.RA-P1
     description: 'Contextual factors related to the systems/products/services and
       the data actions are identified (e.g., individuals’ demographics and privacy
@@ -285,13 +303,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.RA-P2
-    name: NIST62-ID-P-ID.RA-P-ID.RA-P2
+    code: "2"
+    name: "NISTPF-ID-P-RA-P-2"
     order: 2
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-ID-P-ID.RA-P
+    - "NISTPF-ID-P-RA-P"
     title: ID.RA-P2
     description: Data analytic inputs and outputs are identified and evaluated for
       bias.
@@ -301,13 +320,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.RA-P3
-    name: NIST62-ID-P-ID.RA-P-ID.RA-P3
+    code: "3"
+    name: "NISTPF-ID-P-RA-P-3"
     order: 3
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-ID-P-ID.RA-P
+    - "NISTPF-ID-P-RA-P"
     title: ID.RA-P3
     description: 'Potential problematic data actions and associated problems are identified. '
     level: 3
@@ -316,13 +336,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.RA-P4
-    name: NIST62-ID-P-ID.RA-P-ID.RA-P4
+    code: "4"
+    name: "NISTPF-ID-P-RA-P-4"
     order: 4
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-ID-P-ID.RA-P
+    - "NISTPF-ID-P-RA-P"
     title: ID.RA-P4
     description: Problematic data actions, likelihoods, and impacts are used to determine
       and prioritize risk.
@@ -332,13 +353,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.RA-P5
-    name: NIST62-ID-P-ID.RA-P-ID.RA-P5
+    code: "5"
+    name: "NISTPF-ID-P-RA-P-5"
     order: 5
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-ID-P-ID.RA-P
+    - "NISTPF-ID-P-RA-P"
     title: ID.RA-P5
     description: Risk responses are identified, prioritized, and implemented.
     level: 3
@@ -347,13 +369,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.DE-P
-    name: NIST62-ID-P-ID.DE-P
+    code: "DE-P"
+    name: "NISTPF-ID-P-DE-P"
     order: 4
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-ID-P
+    - "NISTPF-ID-P"
     title: Data Processing Ecosystem Risk Management
     description: The organization’s priorities, constraints, risk tolerance, and assumptions
       are established and used to support risk decisions associated with managing
@@ -366,13 +389,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.DE-P1
-    name: NIST62-ID-P-ID.DE-P-ID.DE-P1
+    code: "1"
+    name: "NISTPF-ID-P-DE-P-1"
     order: 1
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-ID-P-ID.DE-P
+    - "NISTPF-ID-P-DE-P"
     title: ID.DE-P1
     description: Data processing ecosystem risk management policies, processes, and
       procedures are identified, established, assessed, managed, and agreed to by
@@ -383,13 +407,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.DE-P2
-    name: NIST62-ID-P-ID.DE-P-ID.DE-P2
+    code: "2"
+    name: "NISTPF-ID-P-DE-P-2"
     order: 2
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-ID-P-ID.DE-P
+    - "NISTPF-ID-P-DE-P"
     title: ID.DE-P2
     description: Data processing ecosystem parties (e.g., service providers, customers,
       partners, product manufacturers, application developers) are identified, prioritized,
@@ -400,13 +425,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.DE-P3
-    name: NIST62-ID-P-ID.DE-P-ID.DE-P3
+    code: "3"
+    name: "NISTPF-ID-P-DE-P-3"
     order: 3
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-ID-P-ID.DE-P
+    - "NISTPF-ID-P-DE-P"
     title: ID.DE-P3
     description: 'Contracts with data processing ecosystem parties are used to implement
       appropriate measures designed to meet the objectives of an organization’s privacy
@@ -417,13 +443,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.DE-P4
-    name: NIST62-ID-P-ID.DE-P-ID.DE-P4
+    code: "4"
+    name: "NISTPF-ID-P-DE-P-4"
     order: 4
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-ID-P-ID.DE-P
+    - "NISTPF-ID-P-DE-P"
     title: ID.DE-P4
     description: 'Interoperability frameworks or similar multi-party approaches are
       used to manage data processing ecosystem privacy risks. '
@@ -433,13 +460,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: ID.DE-P5
-    name: NIST62-ID-P-ID.DE-P-ID.DE-P5
+    code: "5"
+    name: "NISTPF-ID-P-DE-P-5"
     order: 5
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-ID-P-ID.DE-P
+    - "NISTPF-ID-P-DE-P"
     title: ID.DE-P5
     description: Data processing ecosystem parties are routinely assessed using audits,
       test results, or other forms of evaluations to confirm they are meeting their
@@ -451,12 +479,13 @@
 - model: conformity.requirement
   fields:
     code: GV-P
-    name: NIST62-GV-P
+    name: "NISTPF-GV-P"
     order: 2
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62
+    - "NISTPF"
     title: GOVERN-P
     description: Develop and implement the organizational governance structure to
       enable an ongoing understanding of the organization’s risk management priorities that
@@ -467,13 +496,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.PO-P
-    name: NIST62-GV-P-GV.PO-P
+    code: "PO-P"
+    name: "NISTPF-GV-P-PO-P"
     order: 1
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-GV-P
+    - "NISTPF-GV-P"
     title: Governance Policies, Processes, and Procedures
     description: The policies, processes, and procedures to manage and monitor the
       organization’s regulatory, legal, risk, environmental, and operational requirements
@@ -484,13 +514,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.PO-P1
-    name: NIST62-GV-P-GV.PO-P-GV.PO-P1
+    code: "1"
+    name: "NISTPF-GV-P-PO-P-1"
     order: 1
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-GV-P-GV.PO-P
+    - "NISTPF-GV-P-PO-P"
     title: GV.PO-P1
     description: Organizational privacy values and policies (e.g., conditions on data
       processing such as data uses or retention periods, individuals’ prerogatives
@@ -501,13 +532,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.PO-P2
-    name: NIST62-GV-P-GV.PO-P-GV.PO-P2
+    code: "2"
+    name: "NISTPF-GV-P-PO-P-2"
     order: 2
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-GV-P-GV.PO-P
+    - "NISTPF-GV-P-PO-P"
     title: GV.PO-P2
     description: Processes to instill organizational privacy values within system/product/service
       development and operations are established and in place.
@@ -517,13 +549,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.PO-P3
-    name: NIST62-GV-P-GV.PO-P-GV.PO-P3
+    code: "3"
+    name: "NISTPF-GV-P-PO-P-3"
     order: 3
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-GV-P-GV.PO-P
+    - "NISTPF-GV-P-PO-P"
     title: GV.PO-P3
     description: 'Roles and responsibilities for the workforce are established with
       respect to privacy. '
@@ -533,13 +566,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.PO-P4
-    name: NIST62-GV-P-GV.PO-P-GV.PO-P4
+    code: "4"
+    name: "NISTPF-GV-P-PO-P-4"
     order: 4
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-GV-P-GV.PO-P
+    - "NISTPF-GV-P-PO-P"
     title: GV.PO-P4
     description: Privacy roles and responsibilities are coordinated and aligned with
       third-party stakeholders (e.g., service providers, customers, partners).
@@ -549,13 +583,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.PO-P5
-    name: NIST62-GV-P-GV.PO-P-GV.PO-P5
+    code: "5"
+    name: "NISTPF-GV-P-PO-P-5"
     order: 5
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-GV-P-GV.PO-P
+    - "NISTPF-GV-P-PO-P"
     title: GV.PO-P5
     description: Legal, regulatory, and contractual requirements regarding privacy
       are understood and managed.
@@ -565,13 +600,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.PO-P6
-    name: NIST62-GV-P-GV.PO-P-GV.PO-P6
+    code: "6"
+    name: "NISTPF-GV-P-PO-P-6"
     order: 6
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-GV-P-GV.PO-P
+    - "NISTPF-GV-P-PO-P"
     title: GV.PO-P6
     description: Governance and risk management policies, processes, and procedures
       address privacy risks.
@@ -581,13 +617,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.RM-P
-    name: NIST62-GV-P-GV.RM-P
+    code: "RM-P"
+    name: "NISTPF-GV-P-RM-P"
     order: 2
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-GV-P
+    - "NISTPF-GV-P"
     title: Risk Management Strategy
     description: The organization’s priorities, constraints, risk tolerances, and
       assumptions are established and used to support operational risk decisions.
@@ -597,13 +634,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.RM-P1
-    name: NIST62-GV-P-GV.RM-P-GV.RM-P1
+    code: "1"
+    name: "NISTPF-GV-P-RM-P-1"
     order: 1
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-GV-P-GV.RM-P
+    - "NISTPF-GV-P-RM-P"
     title: GV.RM-P1
     description: Risk management processes are established, managed, and agreed to
       by organizational stakeholders.
@@ -613,13 +651,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.RM-P2
-    name: NIST62-GV-P-GV.RM-P-GV.RM-P2
+    code: "2"
+    name: "NISTPF-GV-P-RM-P-2"
     order: 2
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-GV-P-GV.RM-P
+    - "NISTPF-GV-P-RM-P"
     title: GV.RM-P2
     description: Organizational risk tolerance is determined and clearly expressed.
     level: 3
@@ -628,13 +667,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.RM-P3
-    name: NIST62-GV-P-GV.RM-P-GV.RM-P3
+    code: "3"
+    name: "NISTPF-GV-P-RM-P-3"
     order: 3
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-GV-P-GV.RM-P
+    - "NISTPF-GV-P-RM-P"
     title: GV.RM-P3
     description: The organization’s determination of risk tolerance is informed by
       its role(s) in the data processing ecosystem.
@@ -644,13 +684,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.AT-P
-    name: NIST62-GV-P-GV.AT-P
+    code: "AT-P"
+    name: "NISTPF-GV-P-AT-P"
     order: 3
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-GV-P
+    - "NISTPF-GV-P"
     title: Awareness and Training
     description: The organization’s workforce and third parties engaged in data processing
       are provided privacy awareness education and are trained to perform their privacy-related
@@ -662,13 +703,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.AT-P1
-    name: NIST62-GV-P-GV.AT-P-GV.AT-P1
+    code: "1"
+    name: "NISTPF-GV-P-AT-P-1"
     order: 1
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-GV-P-GV.AT-P
+    - "NISTPF-GV-P-AT-P"
     title: GV.AT-P1
     description: 'The workforce is informed and trained on its roles and responsibilities. '
     level: 3
@@ -677,13 +719,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.AT-P2
-    name: NIST62-GV-P-GV.AT-P-GV.AT-P2
+    code: "2"
+    name: "NISTPF-GV-P-AT-P-2"
     order: 2
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-GV-P-GV.AT-P
+    - "NISTPF-GV-P-AT-P"
     title: GV.AT-P2
     description: Senior executives understand their roles and responsibilities.
     level: 3
@@ -692,13 +735,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.AT-P3
-    name: NIST62-GV-P-GV.AT-P-GV.AT-P3
+    code: "3"
+    name: "NISTPF-GV-P-AT-P-3"
     order: 3
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-GV-P-GV.AT-P
+    - "NISTPF-GV-P-AT-P"
     title: GV.AT-P3
     description: Privacy personnel understand their roles and responsibilities.
     level: 3
@@ -707,13 +751,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.AT-P4
-    name: NIST62-GV-P-GV.AT-P-GV.AT-P4
+    code: "4"
+    name: "NISTPF-GV-P-AT-P-4"
     order: 4
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-GV-P-GV.AT-P
+    - "NISTPF-GV-P-AT-P"
     title: GV.AT-P4
     description: Third parties (e.g., service providers, customers, partners) understand
       their roles and responsibilities.
@@ -723,13 +768,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.MT-P
-    name: NIST62-GV-P-GV.MT-P
+    code: "MT-P"
+    name: "NISTPF-GV-P-MT-P"
     order: 4
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-GV-P
+    - "NISTPF-GV-P"
     title: Monitoring and Review
     description: The policies, processes, and procedures for ongoing review of the
       organization’s privacy posture are understood and inform the management of privacy
@@ -740,13 +786,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.MT-P1
-    name: NIST62-GV-P-GV.MT-P-GV.MT-P1
+    code: "1"
+    name: "NISTPF-GV-P-MT-P-1"
     order: 1
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-GV-P-GV.MT-P
+    - "NISTPF-GV-P-MT-P"
     title: GV.MT-P1
     description: Privacy risk is re-evaluated on an ongoing basis and as key factors,
       including the organization’s business environment (e.g., introduction of new
@@ -758,13 +805,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.MT-P2
-    name: NIST62-GV-P-GV.MT-P-GV.MT-P2
+    code: "2"
+    name: "NISTPF-GV-P-MT-P-2"
     order: 2
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-GV-P-GV.MT-P
+    - "NISTPF-GV-P-MT-P"
     title: GV.MT-P2
     description: 'Privacy values, policies, and training are reviewed and any updates
       are communicated. '
@@ -774,13 +822,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.MT-P3
-    name: NIST62-GV-P-GV.MT-P-GV.MT-P3
+    code: "3"
+    name: "NISTPF-GV-P-MT-P-3"
     order: 3
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-GV-P-GV.MT-P
+    - "NISTPF-GV-P-MT-P"
     title: GV.MT-P3
     description: Policies, processes, and procedures for assessing compliance with
       legal requirements and privacy policies are established and in place.
@@ -790,13 +839,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.MT-P4
-    name: NIST62-GV-P-GV.MT-P-GV.MT-P4
+    code: "4"
+    name: "NISTPF-GV-P-MT-P-4"
     order: 4
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-GV-P-GV.MT-P
+    - "NISTPF-GV-P-MT-P"
     title: GV.MT-P4
     description: Policies, processes, and procedures for communicating progress on
       managing privacy risks are established and in place.
@@ -806,13 +856,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.MT-P5
-    name: NIST62-GV-P-GV.MT-P-GV.MT-P5
+    code: "5"
+    name: "NISTPF-GV-P-MT-P-5"
     order: 5
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-GV-P-GV.MT-P
+    - "NISTPF-GV-P-MT-P"
     title: GV.MT-P5
     description: Policies, processes, and procedures are established and in place
       to receive, analyze, and respond to problematic data actions disclosed to the
@@ -824,13 +875,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.MT-P6
-    name: NIST62-GV-P-GV.MT-P-GV.MT-P6
+    code: "6"
+    name: "NISTPF-GV-P-MT-P-6"
     order: 6
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-GV-P-GV.MT-P
+    - "NISTPF-GV-P-MT-P"
     title: GV.MT-P6
     description: Policies, processes, and procedures incorporate lessons learned from
       problematic data actions.
@@ -840,13 +892,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: GV.MT-P7
-    name: NIST62-GV-P-GV.MT-P-GV.MT-P7
+    code: "7"
+    name: "NISTPF-GV-P-MT-P-7"
     order: 7
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-GV-P-GV.MT-P
+    - "NISTPF-GV-P-MT-P"
     title: GV.MT-P7
     description: Policies, processes, and procedures for receiving, tracking, and
       responding to complaints, concerns, and questions from individuals about organizational
@@ -858,12 +911,13 @@
 - model: conformity.requirement
   fields:
     code: CT-P
-    name: NIST62-CT-P
+    name: "NISTPF-CT-P"
     order: 3
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62
+    - "NISTPF"
     title: CONTROL-P
     description: Develop and implement appropriate activities to enable organizations
       or individuals to manage data with sufficient granularity to manage privacy
@@ -874,13 +928,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.PO-P
-    name: NIST62-CT-P-CT.PO-P
+    code: "PO-P"
+    name: "NISTPF-CT-P-PO-P"
     order: 1
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-CT-P
+    - "NISTPF-CT-P"
     title: Data Processing Policies, Processes, and Procedures
     description: Policies, processes, and procedures are maintained and used to manage
       data processing (e.g., purpose, scope, roles and responsibilities in the data
@@ -892,13 +947,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.PO-P1
-    name: NIST62-CT-P-CT.PO-P-CT.PO-P1
+    code: "1"
+    name: "NISTPF-CT-P-PO-P-1"
     order: 1
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-CT-P-CT.PO-P
+    - "NISTPF-CT-P-PO-P"
     title: CT.PO-P1
     description: Policies, processes, and procedures for authorizing data processing
       (e.g., organizational decisions, individual consent), revoking authorizations,
@@ -909,13 +965,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.PO-P2
-    name: NIST62-CT-P-CT.PO-P-CT.PO-P2
+    code: "2"
+    name: "NISTPF-CT-P-PO-P-2"
     order: 2
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-CT-P-CT.PO-P
+    - "NISTPF-CT-P-PO-P"
     title: CT.PO-P2
     description: Policies, processes, and procedures for enabling data review, transfer,
       sharing or disclosure, alteration, and deletion are established and in place
@@ -926,13 +983,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.PO-P3
-    name: NIST62-CT-P-CT.PO-P-CT.PO-P3
+    code: "3"
+    name: "NISTPF-CT-P-PO-P-3"
     order: 3
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-CT-P-CT.PO-P
+    - "NISTPF-CT-P-PO-P"
     title: CT.PO-P3
     description: Policies, processes, and procedures for enabling individuals’ data
       processing preferences and requests are established and in place.
@@ -942,13 +1000,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.PO-P4
-    name: NIST62-CT-P-CT.PO-P-CT.PO-P4
+    code: "4"
+    name: "NISTPF-CT-P-PO-P-4"
     order: 4
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-CT-P-CT.PO-P
+    - "NISTPF-CT-P-PO-P"
     title: CT.PO-P4
     description: A data life cycle to manage data is aligned and implemented with
       the system development life cycle to manage systems.
@@ -958,13 +1017,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.DM-P
-    name: NIST62-CT-P-CT.DM-P
+    code: "DM-P"
+    name: "NISTPF-CT-P-DM-P"
     order: 2
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-CT-P
+    - "NISTPF-CT-P"
     title: Data Processing Management
     description: 'Data are managed consistent with the organization’s risk strategy
       to protect individuals’ privacy, increase manageability, and enable the implementation
@@ -975,13 +1035,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.DM-P1
-    name: NIST62-CT-P-CT.DM-P-CT.DM-P1
+    code: "1"
+    name: "NISTPF-CT-P-DM-P-1"
     order: 1
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-CT-P-CT.DM-P
+    - "NISTPF-CT-P-DM-P"
     title: CT.DM-P1
     description: Data elements can be accessed for review.
     level: 3
@@ -990,13 +1051,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.DM-P2
-    name: NIST62-CT-P-CT.DM-P-CT.DM-P2
+    code: "2"
+    name: "NISTPF-CT-P-DM-P-2"
     order: 2
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-CT-P-CT.DM-P
+    - "NISTPF-CT-P-DM-P"
     title: CT.DM-P2
     description: Data elements can be accessed for transmission or disclosure.
     level: 3
@@ -1005,13 +1067,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.DM-P3
-    name: NIST62-CT-P-CT.DM-P-CT.DM-P3
+    code: "3"
+    name: "NISTPF-CT-P-DM-P-3"
     order: 3
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-CT-P-CT.DM-P
+    - "NISTPF-CT-P-DM-P"
     title: CT.DM-P3
     description: Data elements can be accessed for alteration.
     level: 3
@@ -1020,13 +1083,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.DM-P4
-    name: NIST62-CT-P-CT.DM-P-CT.DM-P4
+    code: "4"
+    name: "NISTPF-CT-P-DM-P-4"
     order: 4
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-CT-P-CT.DM-P
+    - "NISTPF-CT-P-DM-P"
     title: CT.DM-P4
     description: Data elements can be accessed for deletion.
     level: 3
@@ -1035,13 +1099,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.DM-P5
-    name: NIST62-CT-P-CT.DM-P-CT.DM-P5
+    code: "5"
+    name: "NISTPF-CT-P-DM-P-5"
     order: 5
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-CT-P-CT.DM-P
+    - "NISTPF-CT-P-DM-P"
     title: CT.DM-P5
     description: Data are destroyed according to policy.
     level: 3
@@ -1050,13 +1115,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.DM-P6
-    name: NIST62-CT-P-CT.DM-P-CT.DM-P6
+    code: "6"
+    name: "NISTPF-CT-P-DM-P-6"
     order: 6
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-CT-P-CT.DM-P
+    - "NISTPF-CT-P-DM-P"
     title: CT.DM-P6
     description: Data are transmitted using standardized formats.
     level: 3
@@ -1065,13 +1131,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.DM-P7
-    name: NIST62-CT-P-CT.DM-P-CT.DM-P7
+    code: "7"
+    name: "NISTPF-CT-P-DM-P-7"
     order: 7
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-CT-P-CT.DM-P
+    - "NISTPF-CT-P-DM-P"
     title: CT.DM-P7
     description: Mechanisms for transmitting processing permissions and related data
       values with data elements are established and in place.
@@ -1081,13 +1148,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.DM-P8
-    name: NIST62-CT-P-CT.DM-P-CT.DM-P8
+    code: "8"
+    name: "NISTPF-CT-P-DM-P-8"
     order: 8
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-CT-P-CT.DM-P
+    - "NISTPF-CT-P-DM-P"
     title: CT.DM-P8
     description: Audit/log records are determined, documented, implemented, and reviewed
       in accordance with policy and incorporating the principle of data minimization.
@@ -1097,13 +1165,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.DM-P9
-    name: NIST62-CT-P-CT.DM-P-CT.DM-P9
+    code: "9"
+    name: "NISTPF-CT-P-DM-P-9"
     order: 9
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-CT-P-CT.DM-P
+    - "NISTPF-CT-P-DM-P"
     title: CT.DM-P9
     description: Technical measures implemented to manage data processing are tested
       and assessed.
@@ -1113,13 +1182,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.DM-P10
-    name: NIST62-CT-P-CT.DM-P-CT.DM-P10
+    code: "10"
+    name: "NISTPF-CT-P-DM-P-10"
     order: 10
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-CT-P-CT.DM-P
+    - "NISTPF-CT-P-DM-P"
     title: CT.DM-P10
     description: Stakeholder privacy preferences are included in algorithmic design
       objectives and outputs are evaluated against these preferences.
@@ -1129,13 +1199,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.DP-P
-    name: NIST62-CT-P-CT.DP-P
+    code: "DP-P"
+    name: "NISTPF-CT-P-DP-P"
     order: 3
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-CT-P
+    - "NISTPF-CT-P"
     title: Disassociated Processing
     description: Data processing solutions increase disassociability consistent with
       the organization’s risk strategy to protect individuals’ privacy and enable
@@ -1146,13 +1217,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.DP-P1
-    name: NIST62-CT-P-CT.DP-P-CT.DP-P1
+    code: "1"
+    name: "NISTPF-CT-P-DP-P-1"
     order: 1
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-CT-P-CT.DP-P
+    - "NISTPF-CT-P-DP-P"
     title: CT.DP-P1
     description: Data are processed to limit observability and linkability (e.g.,
       data actions take place on local devices, privacy-preserving cryptography).
@@ -1162,13 +1234,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.DP-P2
-    name: NIST62-CT-P-CT.DP-P-CT.DP-P2
+    code: "2"
+    name: "NISTPF-CT-P-DP-P-2"
     order: 2
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-CT-P-CT.DP-P
+    - "NISTPF-CT-P-DP-P"
     title: CT.DP-P2
     description: Data are processed to limit the identification of individuals (e.g.,
       de-identification privacy techniques, tokenization).
@@ -1178,13 +1251,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.DP-P3
-    name: NIST62-CT-P-CT.DP-P-CT.DP-P3
+    code: "3"
+    name: "NISTPF-CT-P-DP-P-3"
     order: 3
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-CT-P-CT.DP-P
+    - "NISTPF-CT-P-DP-P"
     title: CT.DP-P3
     description: Data are processed to limit the formulation of inferences about individuals’
       behavior or activities (e.g., data processing is decentralized, distributed
@@ -1195,13 +1269,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.DP-P4
-    name: NIST62-CT-P-CT.DP-P-CT.DP-P4
+    code: "4"
+    name: "NISTPF-CT-P-DP-P-4"
     order: 4
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-CT-P-CT.DP-P
+    - "NISTPF-CT-P-DP-P"
     title: CT.DP-P4
     description: 'System or device configurations permit selective collection or disclosure
       of data elements. '
@@ -1211,13 +1286,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CT.DP-P5
-    name: NIST62-CT-P-CT.DP-P-CT.DP-P5
+    code: "5"
+    name: "NISTPF-CT-P-DP-P-5"
     order: 5
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-CT-P-CT.DP-P
+    - "NISTPF-CT-P-DP-P"
     title: CT.DP-P5
     description: Attribute references are substituted for attribute values.
     level: 3
@@ -1227,12 +1303,13 @@
 - model: conformity.requirement
   fields:
     code: CM-P
-    name: NIST62-CM-P
+    name: "NISTPF-CM-P"
     order: 4
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62
+    - "NISTPF"
     title: COMMUNICATE-P
     description: Develop and implement appropriate activities to enable organizations
       and individuals to have a reliable understanding and engage in a dialogue about
@@ -1243,13 +1320,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM.PO-P
-    name: NIST62-CM-P-CM.PO-P
+    code: "PO-P"
+    name: "NISTPF-CM-P-PO-P"
     order: 1
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-CM-P
+    - "NISTPF-CM-P"
     title: Communication Policies, Processes, and Procedures
     description: Policies, processes, and procedures are maintained and used to increase
       transparency of the organization’s data processing practices (e.g., purpose,
@@ -1261,13 +1339,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM.PO-P1
-    name: NIST62-CM-P-CM.PO-P-CM.PO-P1
+    code: "1"
+    name: "NISTPF-CM-P-PO-P-1"
     order: 1
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-CM-P-CM.PO-P
+    - "NISTPF-CM-P-PO-P"
     title: CM.PO-P1
     description: Transparency policies, processes, and procedures for communicating
       data processing purposes, practices, and associated privacy risks are established
@@ -1278,13 +1357,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM.PO-P2
-    name: NIST62-CM-P-CM.PO-P-CM.PO-P2
+    code: "2"
+    name: "NISTPF-CM-P-PO-P-2"
     order: 2
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-CM-P-CM.PO-P
+    - "NISTPF-CM-P-PO-P"
     title: CM.PO-P2
     description: Roles and responsibilities (e.g., public relations) for communicating
       data processing purposes, practices, and associated privacy risks are established.
@@ -1294,13 +1374,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM.AW-P
-    name: NIST62-CM-P-CM.AW-P
+    code: "AW-P"
+    name: "NISTPF-CM-P-AW-P"
     order: 2
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-CM-P
+    - "NISTPF-CM-P"
     title: Data Processing Awareness
     description: 'Individuals and organizations have reliable knowledge about data
       processing practices and associated privacy risks, and effective mechanisms
@@ -1312,13 +1393,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM.AW-P1
-    name: NIST62-CM-P-CM.AW-P-CM.AW-P1
+    code: "1"
+    name: "NISTPF-CM-P-AW-P-1"
     order: 1
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-CM-P-CM.AW-P
+    - "NISTPF-CM-P-AW-P"
     title: CM.AW-P1
     description: Mechanisms (e.g., notices, internal or public reports) for communicating
       data processing purposes, practices, associated privacy risks, and options for
@@ -1330,13 +1412,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM.AW-P2
-    name: NIST62-CM-P-CM.AW-P-CM.AW-P2
+    code: "2"
+    name: "NISTPF-CM-P-AW-P-2"
     order: 2
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-CM-P-CM.AW-P
+    - "NISTPF-CM-P-AW-P"
     title: CM.AW-P2
     description: Mechanisms for obtaining feedback from individuals (e.g., surveys
       or focus groups) about data processing and associated privacy risks are established
@@ -1347,13 +1430,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM.AW-P3
-    name: NIST62-CM-P-CM.AW-P-CM.AW-P3
+    code: "3"
+    name: "NISTPF-CM-P-AW-P-3"
     order: 3
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-CM-P-CM.AW-P
+    - "NISTPF-CM-P-AW-P"
     title: CM.AW-P3
     description: System/product/service design enables data processing visibility.
     level: 3
@@ -1362,13 +1446,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM.AW-P4
-    name: NIST62-CM-P-CM.AW-P-CM.AW-P4
+    code: "4"
+    name: "NISTPF-CM-P-AW-P-4"
     order: 4
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-CM-P-CM.AW-P
+    - "NISTPF-CM-P-AW-P"
     title: CM.AW-P4
     description: Records of data disclosures and sharing are maintained and can be
       accessed for review or transmission/disclosure.
@@ -1378,13 +1463,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM.AW-P5
-    name: NIST62-CM-P-CM.AW-P-CM.AW-P5
+    code: "5"
+    name: "NISTPF-CM-P-AW-P-5"
     order: 5
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-CM-P-CM.AW-P
+    - "NISTPF-CM-P-AW-P"
     title: CM.AW-P5
     description: Data corrections or deletions can be communicated to individuals
       or organizations (e.g., data sources) in the data processing ecosystem.
@@ -1394,13 +1480,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM.AW-P6
-    name: NIST62-CM-P-CM.AW-P-CM.AW-P6
+    code: "6"
+    name: "NISTPF-CM-P-AW-P-6"
     order: 6
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-CM-P-CM.AW-P
+    - "NISTPF-CM-P-AW-P"
     title: CM.AW-P6
     description: Data provenance and lineage are maintained and can be accessed for
       review or transmission/disclosure.
@@ -1410,13 +1497,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM.AW-P7
-    name: NIST62-CM-P-CM.AW-P-CM.AW-P7
+    code: "7"
+    name: "NISTPF-CM-P-AW-P-7"
     order: 7
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-CM-P-CM.AW-P
+    - "NISTPF-CM-P-AW-P"
     title: CM.AW-P7
     description: Impacted individuals and organizations are notified about a privacy
       breach or event.
@@ -1426,13 +1514,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: CM.AW-P8
-    name: NIST62-CM-P-CM.AW-P-CM.AW-P8
+    code: "8"
+    name: "NISTPF-CM-P-AW-P-8"
     order: 8
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-CM-P-CM.AW-P
+    - "NISTPF-CM-P-AW-P"
     title: CM.AW-P8
     description: Individuals are provided with mitigation mechanisms (e.g., credit
       monitoring, consent withdrawal, data alteration or deletion) to address impacts
@@ -1444,12 +1533,13 @@
 - model: conformity.requirement
   fields:
     code: PR-P
-    name: NIST62-PR-P
+    name: "NISTPF-PR-P"
     order: 5
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62
+    - "NISTPF"
     title: PROTECT-P
     description: Develop and implement appropriate data processing safeguards.
     level: 1
@@ -1458,13 +1548,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.PO-P
-    name: NIST62-PR-P-PR.PO-P
+    code: "PO-P"
+    name: "NISTPF-PR-P-PO-P"
     order: 1
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-PR-P
+    - "NISTPF-PR-P"
     title: Data Protection Policies, Processes, and Procedures
     description: Security and privacy policies (e.g., purpose, scope, roles and responsibilities
       in the data processing ecosystem, and management commitment), processes, and
@@ -1475,13 +1566,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.PO-P1
-    name: NIST62-PR-P-PR.PO-P-PR.PO-P1
+    code: "1"
+    name: "NISTPF-PR-P-PO-P-1"
     order: 1
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-PR-P-PR.PO-P
+    - "NISTPF-PR-P-PO-P"
     title: PR.PO-P1
     description: A baseline configuration of information technology is created and
       maintained incorporating security principles (e.g., concept of least functionality).
@@ -1491,13 +1583,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.PO-P2
-    name: NIST62-PR-P-PR.PO-P-PR.PO-P2
+    code: "2"
+    name: "NISTPF-PR-P-PO-P-2"
     order: 2
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-PR-P-PR.PO-P
+    - "NISTPF-PR-P-PO-P"
     title: PR.PO-P2
     description: Configuration change control processes are established and in place.
     level: 3
@@ -1506,13 +1599,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.PO-P3
-    name: NIST62-PR-P-PR.PO-P-PR.PO-P3
+    code: "3"
+    name: "NISTPF-PR-P-PO-P-3"
     order: 3
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-PR-P-PR.PO-P
+    - "NISTPF-PR-P-PO-P"
     title: PR.PO-P3
     description: Backups of information are conducted, maintained, and tested.
     level: 3
@@ -1521,13 +1615,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.PO-P4
-    name: NIST62-PR-P-PR.PO-P-PR.PO-P4
+    code: "4"
+    name: "NISTPF-PR-P-PO-P-4"
     order: 4
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-PR-P-PR.PO-P
+    - "NISTPF-PR-P-PO-P"
     title: PR.PO-P4
     description: Policy and regulations regarding the physical operating environment
       for organizational assets are met.
@@ -1537,13 +1632,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.PO-P5
-    name: NIST62-PR-P-PR.PO-P-PR.PO-P5
+    code: "5"
+    name: "NISTPF-PR-P-PO-P-5"
     order: 5
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-PR-P-PR.PO-P
+    - "NISTPF-PR-P-PO-P"
     title: PR.PO-P5
     description: Protection processes are improved.
     level: 3
@@ -1552,13 +1648,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.PO-P6
-    name: NIST62-PR-P-PR.PO-P-PR.PO-P6
+    code: "6"
+    name: "NISTPF-PR-P-PO-P-6"
     order: 6
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-PR-P-PR.PO-P
+    - "NISTPF-PR-P-PO-P"
     title: PR.PO-P6
     description: Effectiveness of protection technologies is shared.
     level: 3
@@ -1567,13 +1664,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.PO-P7
-    name: NIST62-PR-P-PR.PO-P-PR.PO-P7
+    code: "7"
+    name: "NISTPF-PR-P-PO-P-7"
     order: 7
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-PR-P-PR.PO-P
+    - "NISTPF-PR-P-PO-P"
     title: PR.PO-P7
     description: Response plans (Incident Response and Business Continuity) and recovery
       plans (Incident Recovery and Disaster Recovery) are established, in place, and
@@ -1584,13 +1682,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.PO-P8
-    name: NIST62-PR-P-PR.PO-P-PR.PO-P8
+    code: "8"
+    name: "NISTPF-PR-P-PO-P-8"
     order: 8
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-PR-P-PR.PO-P
+    - "NISTPF-PR-P-PO-P"
     title: PR.PO-P8
     description: Response and recovery plans are tested.
     level: 3
@@ -1599,13 +1698,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.PO-P9
-    name: NIST62-PR-P-PR.PO-P-PR.PO-P9
+    code: "9"
+    name: "NISTPF-PR-P-PO-P-9"
     order: 9
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-PR-P-PR.PO-P
+    - "NISTPF-PR-P-PO-P"
     title: PR.PO-P9
     description: Privacy procedures are included in human resources practices (e.g.,
       deprovisioning, personnel screening).
@@ -1615,13 +1715,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.PO-P10
-    name: NIST62-PR-P-PR.PO-P-PR.PO-P10
+    code: "10"
+    name: "NISTPF-PR-P-PO-P-10"
     order: 10
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-PR-P-PR.PO-P
+    - "NISTPF-PR-P-PO-P"
     title: PR.PO-P10
     description: A vulnerability management plan is developed and implemented.
     level: 3
@@ -1630,13 +1731,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.AC-P
-    name: NIST62-PR-P-PR.AC-P
+    code: "AC-P"
+    name: "NISTPF-PR-P-AC-P"
     order: 2
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-PR-P
+    - "NISTPF-PR-P"
     title: Identity Management, Authentication, and Access Control
     description: Access to data and devices is limited to authorized individuals,
       processes, and devices, and is managed consistent with the assessed risk of
@@ -1647,13 +1749,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.AC-P1
-    name: NIST62-PR-P-PR.AC-P-PR.AC-P1
+    code: "1"
+    name: "NISTPF-PR-P-AC-P-1"
     order: 1
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-PR-P-PR.AC-P
+    - "NISTPF-PR-P-AC-P"
     title: PR.AC-P1
     description: Identities and credentials are issued, managed, verified, revoked,
       and audited for authorized individuals, processes, and devices.
@@ -1663,13 +1766,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.AC-P2
-    name: NIST62-PR-P-PR.AC-P-PR.AC-P2
+    code: "2"
+    name: "NISTPF-PR-P-AC-P-2"
     order: 2
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-PR-P-PR.AC-P
+    - "NISTPF-PR-P-AC-P"
     title: PR.AC-P2
     description: Physical access to data and devices is managed.
     level: 3
@@ -1678,13 +1782,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.AC-P3
-    name: NIST62-PR-P-PR.AC-P-PR.AC-P3
+    code: "3"
+    name: "NISTPF-PR-P-AC-P-3"
     order: 3
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-PR-P-PR.AC-P
+    - "NISTPF-PR-P-AC-P"
     title: PR.AC-P3
     description: Remote access is managed.
     level: 3
@@ -1693,13 +1798,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.AC-P4
-    name: NIST62-PR-P-PR.AC-P-PR.AC-P4
+    code: "4"
+    name: "NISTPF-PR-P-AC-P-4"
     order: 4
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-PR-P-PR.AC-P
+    - "NISTPF-PR-P-AC-P"
     title: PR.AC-P4
     description: Access permissions and authorizations are managed, incorporating
       the principles of least privilege and separation of duties.
@@ -1709,13 +1815,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.AC-P5
-    name: NIST62-PR-P-PR.AC-P-PR.AC-P5
+    code: "5"
+    name: "NISTPF-PR-P-AC-P-5"
     order: 5
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-PR-P-PR.AC-P
+    - "NISTPF-PR-P-AC-P"
     title: PR.AC-P5
     description: Network integrity is protected (e.g., network segregation, network
       segmentation).
@@ -1725,13 +1832,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.AC-P6
-    name: NIST62-PR-P-PR.AC-P-PR.AC-P6
+    code: "6"
+    name: "NISTPF-PR-P-AC-P-6"
     order: 6
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-PR-P-PR.AC-P
+    - "NISTPF-PR-P-AC-P"
     title: PR.AC-P6
     description: Individuals and devices are proofed and bound to credentials, and
       authenticated commensurate with the risk of the transaction (e.g., individuals’
@@ -1742,13 +1850,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.DS-P
-    name: NIST62-PR-P-PR.DS-P
+    code: "DS-P"
+    name: "NISTPF-PR-P-DS-P"
     order: 3
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-PR-P
+    - "NISTPF-PR-P"
     title: Data Security
     description: Data are managed consistent with the organization’s risk strategy
       to protect individuals’ privacy and maintain data confidentiality, integrity,
@@ -1759,13 +1868,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.DS-P1
-    name: NIST62-PR-P-PR.DS-P-PR.DS-P1
+    code: "1"
+    name: "NISTPF-PR-P-DS-P-1"
     order: 1
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-PR-P-PR.DS-P
+    - "NISTPF-PR-P-DS-P"
     title: PR.DS-P1
     description: Data-at-rest are protected.
     level: 3
@@ -1774,13 +1884,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.DS-P2
-    name: NIST62-PR-P-PR.DS-P-PR.DS-P2
+    code: "2"
+    name: "NISTPF-PR-P-DS-P-2"
     order: 2
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-PR-P-PR.DS-P
+    - "NISTPF-PR-P-DS-P"
     title: PR.DS-P2
     description: Data-in-transit are protected.
     level: 3
@@ -1789,13 +1900,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.DS-P3
-    name: NIST62-PR-P-PR.DS-P-PR.DS-P3
+    code: "3"
+    name: "NISTPF-PR-P-DS-P-3"
     order: 3
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-PR-P-PR.DS-P
+    - "NISTPF-PR-P-DS-P"
     title: PR.DS-P3
     description: Systems/products/services and associated data are formally managed
       throughout removal, transfers, and disposition.
@@ -1805,13 +1917,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.DS-P4
-    name: NIST62-PR-P-PR.DS-P-PR.DS-P4
+    code: "4"
+    name: "NISTPF-PR-P-DS-P-4"
     order: 4
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-PR-P-PR.DS-P
+    - "NISTPF-PR-P-DS-P"
     title: PR.DS-P4
     description: Adequate capacity to ensure availability is maintained.
     level: 3
@@ -1820,13 +1933,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.DS-P5
-    name: NIST62-PR-P-PR.DS-P-PR.DS-P5
+    code: "5"
+    name: "NISTPF-PR-P-DS-P-5"
     order: 5
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-PR-P-PR.DS-P
+    - "NISTPF-PR-P-DS-P"
     title: PR.DS-P5
     description: Protections against data leaks are implemented.
     level: 3
@@ -1835,13 +1949,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.DS-P6
-    name: NIST62-PR-P-PR.DS-P-PR.DS-P6
+    code: "6"
+    name: "NISTPF-PR-P-DS-P-6"
     order: 6
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-PR-P-PR.DS-P
+    - "NISTPF-PR-P-DS-P"
     title: PR.DS-P6
     description: Integrity checking mechanisms are used to verify software, firmware,
       and information integrity.
@@ -1851,13 +1966,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.DS-P7
-    name: NIST62-PR-P-PR.DS-P-PR.DS-P7
+    code: "7"
+    name: "NISTPF-PR-P-DS-P-7"
     order: 7
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-PR-P-PR.DS-P
+    - "NISTPF-PR-P-DS-P"
     title: PR.DS-P7
     description: The development and testing environment(s) are separate from the
       production environment.
@@ -1867,13 +1983,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.DS-P8
-    name: NIST62-PR-P-PR.DS-P-PR.DS-P8
+    code: "8"
+    name: "NISTPF-PR-P-DS-P-8"
     order: 8
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-PR-P-PR.DS-P
+    - "NISTPF-PR-P-DS-P"
     title: PR.DS-P8
     description: Integrity checking mechanisms are used to verify hardware integrity.
     level: 3
@@ -1882,13 +1999,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.MA-P
-    name: NIST62-PR-P-PR.MA-P
+    code: "MA-P"
+    name: "NISTPF-PR-P-MA-P"
     order: 4
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-PR-P
+    - "NISTPF-PR-P"
     title: Maintenance
     description: System maintenance and repairs are performed consistent with policies,
       processes, and procedures.
@@ -1898,13 +2016,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.MA-P1
-    name: NIST62-PR-P-PR.MA-P-PR.MA-P1
+    code: "1"
+    name: "NISTPF-PR-P-MA-P-1"
     order: 1
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-PR-P-PR.MA-P
+    - "NISTPF-PR-P-MA-P"
     title: PR.MA-P1
     description: Maintenance and repair of organizational assets are performed and
       logged, with approved and controlled tools.
@@ -1914,13 +2033,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.MA-P2
-    name: NIST62-PR-P-PR.MA-P-PR.MA-P2
+    code: "2"
+    name: "NISTPF-PR-P-MA-P-2"
     order: 2
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-PR-P-PR.MA-P
+    - "NISTPF-PR-P-MA-P"
     title: PR.MA-P2
     description: Remote maintenance of organizational assets is approved, logged,
       and performed in a manner that prevents unauthorized access.
@@ -1930,13 +2050,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.PT-P
-    name: NIST62-PR-P-PR.PT-P
+    code: "PT-P"
+    name: "NISTPF-PR-P-PT-P"
     order: 5
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-PR-P
+    - "NISTPF-PR-P"
     title: Protective Technology
     description: Technical security solutions are managed to ensure the security and
       resilience of systems/products/services and associated data, consistent with
@@ -1947,13 +2068,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.PT-P1
-    name: NIST62-PR-P-PR.PT-P-PR.PT-P1
+    code: "1"
+    name: "NISTPF-PR-P-PT-P-1"
     order: 1
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-PR-P-PR.PT-P
+    - "NISTPF-PR-P-PT-P"
     title: PR.PT-P1
     description: Removable media is protected and its use restricted according to
       policy.
@@ -1963,13 +2085,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.PT-P2
-    name: NIST62-PR-P-PR.PT-P-PR.PT-P2
+    code: "2"
+    name: "NISTPF-PR-P-PT-P-2"
     order: 2
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-PR-P-PR.PT-P
+    - "NISTPF-PR-P-PT-P"
     title: PR.PT-P2
     description: The principle of least functionality is incorporated by configuring
       systems to provide only essential capabilities.
@@ -1979,13 +2102,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.PT-P3
-    name: NIST62-PR-P-PR.PT-P-PR.PT-P3
+    code: "3"
+    name: "NISTPF-PR-P-PT-P-3"
     order: 3
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-PR-P-PR.PT-P
+    - "NISTPF-PR-P-PT-P"
     title: PR.PT-P3
     description: Communications and control networks are protected.
     level: 3
@@ -1994,13 +2118,14 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: PR.PT-P4
-    name: NIST62-PR-P-PR.PT-P-PR.PT-P4
+    code: "4"
+    name: "NISTPF-PR-P-PT-P-4"
     order: 4
     framework:
-    - NIST PRIVACY FRAMEWORK 1.0
+    - "Privacy Framework"
+    - "1.0"
     parent:
-    - NIST62-PR-P-PR.PT-P
+    - "NISTPF-PR-P-PT-P"
     title: PR.PT-P4
     description: Mechanisms (e.g., failsafe, load balancing, hot swap) are implemented
       to achieve resilience requirements in normal and adverse situations.

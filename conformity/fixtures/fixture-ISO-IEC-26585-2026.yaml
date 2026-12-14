@@ -3,20 +3,22 @@
 # Source copyright: This is the outline of the ISO/IEC 26585:2026 standard (clause titles). Descriptions are taken from NIST SP 800-218, which is public information. You can purchase the full standard from https://www.iso.org/standard/93532.html
 - model: conformity.framework
   fields:
-    name: International standard ISO/IEC 26585:2026
-    version: 2026
-    publish_by: ISO/IEC
+    name: "ISO 26585:2026 - Secure software development framework"
+    version: "2026"
+    publish_by: "ISO"
     type: INT
     language: en
+    source_url: "https://www.iso.org/standard/93532.html"
 - model: conformity.requirement
   fields:
     code: "ISO26585"
     name: "ISO26585"
     order: 1
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent: null
-    title: ISO/IEC 26585:2026 — Secure software development framework
+    title: "ISO 26585:2026 - Secure software development framework"
     description: Information technology — Cybersecurity — Secure software development
       framework. A core set of high-level secure software development practices that
       can be integrated into any SDLC. Adopted under the JTC 1 PAS procedure from
@@ -27,11 +29,12 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: "5"
+    code: '5'
     name: "ISO26585-5"
     order: 1
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585"
     title: Prepare the Organization
@@ -49,7 +52,8 @@
     name: "ISO26585-5-1"
     order: 1
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-5"
     title: Define Security Requirements for Software Development
@@ -69,7 +73,8 @@
     name: "ISO26585-5-1-1"
     order: 1
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-5-1"
     title: Identify and document security requirements for software development infrastructures
@@ -87,7 +92,8 @@
     name: "ISO26585-5-1-2"
     order: 2
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-5-1"
     title: Identify and document security requirements for developed software
@@ -103,7 +109,8 @@
     name: "ISO26585-5-1-3"
     order: 3
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-5-1"
     title: Communicate requirements
@@ -120,7 +127,8 @@
     name: "ISO26585-5-2"
     order: 2
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-5"
     title: Implement Roles and Responsibilities
@@ -137,7 +145,8 @@
     name: "ISO26585-5-2-1"
     order: 1
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-5-2"
     title: Update role definitions
@@ -154,7 +163,8 @@
     name: "ISO26585-5-2-2"
     order: 2
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-5-2"
     title: Provide training
@@ -171,7 +181,8 @@
     name: "ISO26585-5-2-3"
     order: 3
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-5-2"
     title: Obtain and convey management commitment
@@ -188,7 +199,8 @@
     name: "ISO26585-5-3"
     order: 3
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-5"
     title: Implement Supporting Toolchains
@@ -208,7 +220,8 @@
     name: "ISO26585-5-3-1"
     order: 1
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-5-3"
     title: Specify tools
@@ -225,7 +238,8 @@
     name: "ISO26585-5-3-2"
     order: 2
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-5-3"
     title: Secure tools and toolchains
@@ -241,7 +255,8 @@
     name: "ISO26585-5-3-3"
     order: 3
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-5-3"
     title: Configure tools to generate artifacts
@@ -257,7 +272,8 @@
     name: "ISO26585-5-4"
     order: 4
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-5"
     title: Define and Use Criteria for Software Security Checks
@@ -274,7 +290,8 @@
     name: "ISO26585-5-4-1"
     order: 1
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-5-4"
     title: Define security check criteria
@@ -290,7 +307,8 @@
     name: "ISO26585-5-4-2"
     order: 2
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-5-4"
     title: Gather and safeguard information for security checks
@@ -306,7 +324,8 @@
     name: "ISO26585-5-5"
     order: 5
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-5"
     title: Implement and Maintain Secure Environments for Software Development
@@ -325,7 +344,8 @@
     name: "ISO26585-5-5-1"
     order: 1
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-5-5"
     title: Separate and protect environments
@@ -340,7 +360,8 @@
     name: "ISO26585-5-5-2"
     order: 2
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-5-5"
     title: Secure and harden endpoints
@@ -353,11 +374,12 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: "6"
+    code: '6'
     name: "ISO26585-6"
     order: 2
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585"
     title: Protect the Software
@@ -373,7 +395,8 @@
     name: "ISO26585-6-1"
     order: 1
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-6"
     title: Protect All Forms of Code from Unauthorized Access and Tampering
@@ -392,7 +415,8 @@
     name: "ISO26585-6-1-1"
     order: 1
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-6-1"
     title: Securely store code
@@ -409,7 +433,8 @@
     name: "ISO26585-6-2"
     order: 2
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-6"
     title: Provide a Mechanism for Verifying Software Release Integrity
@@ -425,7 +450,8 @@
     name: "ISO26585-6-2-1"
     order: 1
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-6-2"
     title: Share software integrity verification information
@@ -441,7 +467,8 @@
     name: "ISO26585-6-3"
     order: 3
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-6"
     title: Archive and Protect Each Software Release
@@ -457,7 +484,8 @@
     name: "ISO26585-6-3-1"
     order: 1
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-6-3"
     title: Retain software releases
@@ -474,7 +502,8 @@
     name: "ISO26585-6-3-2"
     order: 2
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-6-3"
     title: Track software provenance data
@@ -486,11 +515,12 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: "7"
+    code: '7'
     name: "ISO26585-7"
     order: 3
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585"
     title: Produce Well-Secured Software
@@ -506,7 +536,8 @@
     name: "ISO26585-7-1"
     order: 1
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-7"
     title: Design Software to Meet Security Requirements and Mitigate Security Risks
@@ -527,7 +558,8 @@
     name: "ISO26585-7-1-1"
     order: 1
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-7-1"
     title: Model the security risk
@@ -543,7 +575,8 @@
     name: "ISO26585-7-1-2"
     order: 2
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-7-1"
     title: Track design decisions
@@ -559,7 +592,8 @@
     name: "ISO26585-7-1-3"
     order: 3
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-7-1"
     title: Use standardized security features and services
@@ -578,7 +612,8 @@
     name: "ISO26585-7-2"
     order: 2
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-7"
     title: Review the Software Design to Verify Compliance with Security Requirements
@@ -595,7 +630,8 @@
     name: "ISO26585-7-2-1"
     order: 1
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-7-2"
     title: Validate the software design
@@ -613,7 +649,8 @@
     name: "ISO26585-7-3"
     order: 3
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-7"
     title: Reuse Existing, Well-Secured Software When Feasible Instead of Duplicating
@@ -633,7 +670,8 @@
     name: "ISO26585-7-3-1"
     order: 1
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-7-3"
     title: Maintain well-secured third-party software components
@@ -650,7 +688,8 @@
     name: "ISO26585-7-3-2"
     order: 2
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-7-3"
     title: Create and maintain well-secured in-house software components
@@ -667,7 +706,8 @@
     name: "ISO26585-7-3-3"
     order: 3
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-7-3"
     title: Verify security of third-party software components
@@ -684,7 +724,8 @@
     name: "ISO26585-7-4"
     order: 4
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-7"
     title: Create Source Code by Adhering to Secure Coding Practices
@@ -701,7 +742,8 @@
     name: "ISO26585-7-4-1"
     order: 1
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-7-4"
     title: Follow appropriate secure coding practices
@@ -717,7 +759,8 @@
     name: "ISO26585-7-5"
     order: 5
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-7"
     title: Configure the Compilation, Interpreter, and Build Processes to Improve
@@ -734,7 +777,8 @@
     name: "ISO26585-7-5-1"
     order: 1
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-7-5"
     title: Choose compiler, interpreter, and build tools
@@ -750,7 +794,8 @@
     name: "ISO26585-7-5-2"
     order: 2
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-7-5"
     title: Configure compiler, interpreter, and build tools
@@ -767,7 +812,8 @@
     name: "ISO26585-7-6"
     order: 6
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-7"
     title: Review and/or Analyze Human-Readable Code to Identify Vulnerabilities and
@@ -787,7 +833,8 @@
     name: "ISO26585-7-6-1"
     order: 1
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-7-6"
     title: Determine when to review or analyze code
@@ -805,7 +852,8 @@
     name: "ISO26585-7-6-2"
     order: 2
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-7-6"
     title: Review and analyze code
@@ -822,7 +870,8 @@
     name: "ISO26585-7-7"
     order: 7
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-7"
     title: Test Executable Code to Identify Vulnerabilities and Verify Compliance
@@ -843,7 +892,8 @@
     name: "ISO26585-7-7-1"
     order: 1
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-7-7"
     title: Determine when and how to test code
@@ -860,7 +910,8 @@
     name: "ISO26585-7-7-2"
     order: 2
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-7-7"
     title: Test code
@@ -877,7 +928,8 @@
     name: "ISO26585-7-8"
     order: 8
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-7"
     title: Configure Software to Have Secure Settings by Default
@@ -894,7 +946,8 @@
     name: "ISO26585-7-8-1"
     order: 1
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-7-8"
     title: Define a secure baseline
@@ -912,7 +965,8 @@
     name: "ISO26585-7-8-2"
     order: 2
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-7-8"
     title: Implement and document the secure baseline
@@ -924,11 +978,12 @@
     tree_id: 1
 - model: conformity.requirement
   fields:
-    code: "8"
+    code: '8'
     name: "ISO26585-8"
     order: 4
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585"
     title: Respond to Vulnerabilities
@@ -945,7 +1000,8 @@
     name: "ISO26585-8-1"
     order: 1
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-8"
     title: Identify and Confirm Vulnerabilities on an Ongoing Basis
@@ -962,7 +1018,8 @@
     name: "ISO26585-8-1-1"
     order: 1
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-8-1"
     title: Investigate vulnerability reports
@@ -979,7 +1036,8 @@
     name: "ISO26585-8-1-2"
     order: 2
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-8-1"
     title: Evaluate software for vulnerabilities
@@ -995,7 +1053,8 @@
     name: "ISO26585-8-1-3"
     order: 3
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-8-1"
     title: Implement vulnerability disclosure and remediation
@@ -1012,7 +1071,8 @@
     name: "ISO26585-8-2"
     order: 2
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-8"
     title: Assess, Prioritize, and Remediate Vulnerabilities
@@ -1028,7 +1088,8 @@
     name: "ISO26585-8-2-1"
     order: 1
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-8-2"
     title: Analyze vulnerabilities
@@ -1044,7 +1105,8 @@
     name: "ISO26585-8-2-2"
     order: 2
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-8-2"
     title: Implement risk responses
@@ -1059,7 +1121,8 @@
     name: "ISO26585-8-3"
     order: 3
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-8"
     title: Analyze Vulnerabilities to Identify Their Root Causes
@@ -1074,7 +1137,8 @@
     name: "ISO26585-8-3-1"
     order: 1
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-8-3"
     title: Determine root causes
@@ -1089,7 +1153,8 @@
     name: "ISO26585-8-3-2"
     order: 2
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-8-3"
     title: Identify patterns with root causes
@@ -1105,7 +1170,8 @@
     name: "ISO26585-8-3-3"
     order: 3
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-8-3"
     title: Eradicate similar vulnerabilities
@@ -1122,7 +1188,8 @@
     name: "ISO26585-8-3-4"
     order: 4
     framework:
-    - International standard ISO/IEC 26585:2026
+    - "ISO 26585:2026 - Secure software development framework"
+    - "2026"
     parent:
     - "ISO26585-8-3"
     title: Update the SDLC process
