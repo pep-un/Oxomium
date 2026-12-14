@@ -32,6 +32,17 @@ class FrameworkTagCatalogTests(TestCase):
         self.assertEqual(Tag.objects.filter(slug='cybersecurity').count(), 1)
         self.assertEqual(output.getvalue().count('Assigned curated tags to 1 frameworks.'), 2)
 
+    def test_versioned_catalog_targets_exact_edition(self):
+        first = Framework.objects.create(name='Cybersecurity Framework', version='1.1')
+        second = Framework.objects.create(name=first.name, version='2.0')
+        unknown = Framework.objects.create(name=first.name, version='2099')
+
+        call_command('tagframeworks', verbosity=0)
+
+        self.assertEqual(set(first.tags.names()), {'NIST', 'Cybersecurity'})
+        self.assertEqual(set(second.tags.names()), {'NIST', 'Cybersecurity'})
+        self.assertFalse(unknown.tags.exists())
+
     def test_invalid_fixtures_are_rejected_without_writes(self):
         cases = (
             ('[', 'Cannot load tag fixture'),

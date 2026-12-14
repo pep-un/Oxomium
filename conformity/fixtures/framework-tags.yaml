@@ -1,4 +1,4 @@
-# Curated flat tags for reference frameworks. Loaded automatically by loadframeworks; use tagframeworks to update existing frameworks only.
+# Curated tags by framework name and version. Loaded by loadframeworks.
 tags:
   cybersecurity: "Cybersecurity"
   privacy: "Privacy"
@@ -11,41 +11,74 @@ tags:
   compliance: "Compliance"
   operational-resilience: "Operational Resilience"
 frameworks:
-  "Cbw (NIS2) Control Framework (v1.2)": [cybersecurity, operational-resilience, compliance]
-  "SOC2-2017 Trust Services Criteria (revision 2022)": [cybersecurity, privacy, compliance]
-  "SOC2-2017 Trust Services Criteria": [cybersecurity, privacy, compliance]
-  "Guideline for a healthy IS": [cybersecurity]
-  "RECYF : RÉFÉRENTIEL CYBER France - Version 2.5 du 17/03/2026": [cybersecurity, compliance]
-  "ITIL 4 Management Practices": [operational-resilience]
-  "BSI-Gesetz (BSIG) zur NIS2 Umsetzung 2025": [cybersecurity, operational-resilience, compliance]
-  "ENISA SME Cyber Resilience Maturity Assessment (CRA)": [cybersecurity, european-union, operational-resilience]
-  "EU Artificial Intelligence Act (AI Act)": [artificial-intelligence, european-union, compliance]
-  "CER directive (Critical Entities Resilience)": [european-union, operational-resilience, compliance]
-  "Cyber Resilience Act - Annexes (CRA)": [cybersecurity, european-union, compliance]
-  "General Data Protection Regulation": [privacy, european-union, compliance]
-  "GDPR checklist for data controllers": [privacy, european-union, compliance]
-  "NIS 2 directive requirements": [cybersecurity, european-union, operational-resilience, compliance]
-  "NIS2 - Annex to the Commission Implementing Regulation 2024/2690 with Technical Implementation Guidance by ENISA": [cybersecurity, european-union, compliance]
-  "ISO 22301:2019 — Business continuity management systems — Requirements outline": [iso, operational-resilience]
-  "ISO 27001": [iso, cybersecurity]
-  "ISO 27090-2026 — Cybersecurity — Artificial intelligence — Addressing security threats and compromises to AI systems outline": [iso, cybersecurity, artificial-intelligence]
-  "ISO 27701-2025 — Privacy information management systems — Requirements and Controls outline": [iso, privacy]
-  "ISO 42001-2023 — Artificial intelligence  — Requirements and Controls outline": [iso, artificial-intelligence]
-  "ISO 9001:2015 — Quality management systems — Requirements outline": [iso, compliance]
-  "International standard ISO/IEC 26585:2026": [iso]
-  "International standard ISO/IEC 27001:2013": [iso, cybersecurity]
-  "International standard ISO/IEC 27001:2022": [iso, cybersecurity]
-  "Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams": [cybersecurity, european-union, compliance]
-  "NIST SP 800-171 Rev. 2": [nist, cybersecurity]
-  "NIST SP 800-171 Rev. 3": [nist, cybersecurity]
-  "NIST AI RMF 1.0": [nist, artificial-intelligence]
-  "NIST CSF v1.1": [nist, cybersecurity]
-  "NIST CSF 2.0 — Journey Threat and Control Library": [nist, cybersecurity]
-  "NIST CSF version 2.0": [nist, cybersecurity]
-  "NIST Cybersecurity Framework": [nist, cybersecurity]
-  "NIST PRIVACY FRAMEWORK 1.0": [nist, privacy]
-  "NIST SP 800-53 revision 5": [nist, cybersecurity, privacy]
-  "NIST SP-800-66 rev2 (HIPAA)": [nist, healthcare, privacy, cybersecurity]
-  "NIST SP 800-82 Annex F": [nist, cybersecurity, operational-resilience]
-  "Secure Software Development Framework (SSDF)": [nist, cybersecurity]
-  "Payment Card Industry Data Security Standard (PCI-DSS) 4.0.1": [cybersecurity, financial-services, compliance]
+  "NIS2 - Cbw Control Framework":
+    "1.2": ["cybersecurity","operational-resilience","compliance"]
+  "SOC 2 - Trust Services Criteria":
+    "2022": ["cybersecurity","privacy","compliance"]
+    "2017": ["cybersecurity","privacy","compliance"]
+  "Guideline for a healthy IS":
+    "0": ["cybersecurity"]
+  "ReCyF - Référentiel Cyber France":
+    "2.5": ["cybersecurity","compliance"]
+  "ITIL - Management Practices":
+    "4": ["operational-resilience"]
+  "NIS2 - BSI-Gesetz (BSIG)":
+    "2025": ["cybersecurity","operational-resilience","compliance"]
+  "SME Cyber Resilience Maturity Assessment":
+    "0": ["cybersecurity","european-union","operational-resilience"]
+  "Artificial Intelligence Act":
+    "2024": ["artificial-intelligence","european-union","compliance"]
+  "Critical Entities Resilience Directive":
+    "2022": ["european-union","operational-resilience","compliance"]
+  "Cyber Resilience Act - Annexes":
+    "2024": ["cybersecurity","european-union","compliance"]
+  "GDPR - General Data Protection Regulation":
+    "2016": ["privacy","european-union","compliance"]
+  "GDPR - Checklist for data controllers":
+    "0": ["privacy","european-union","compliance"]
+  "NIS2 - Directive":
+    "2022": ["cybersecurity","european-union","operational-resilience","compliance"]
+  "NIS2 - Implementing Regulation":
+    "2024": ["cybersecurity","european-union","compliance"]
+  "ISO 22301:2019 - Business continuity management systems":
+    "2019": ["iso","operational-resilience"]
+  "ISO 27001:2022 - Information security management systems":
+    "2022": ["iso","cybersecurity"]
+  "ISO 27001:2022 - Annex A - Information security controls":
+    "2022": ["iso","cybersecurity"]
+  "ISO 27090:2026 - Artificial intelligence security":
+    "2026": ["iso","cybersecurity","artificial-intelligence"]
+  "ISO 27701:2025 - Privacy information management systems":
+    "2025": ["iso","privacy"]
+  "ISO 42001:2023 - Artificial intelligence management systems":
+    "2023": ["iso","artificial-intelligence"]
+  "ISO 9001:2015 - Quality management systems":
+    "2015": ["iso","compliance"]
+  "ISO 26585:2026 - Secure software development framework":
+    "2026": ["iso"]
+  "ISO 27001:2013 - Information security management systems":
+    "2013": ["iso","cybersecurity"]
+  "NIS2 - Lietuvos Respublikos kibernetinio saugumo įstatymo reikalavimai subjektams":
+    "2": ["cybersecurity","european-union","compliance"]
+  "SP 800-171 - Protecting Controlled Unclassified Information":
+    "2": ["nist","cybersecurity"]
+    "3": ["nist","cybersecurity"]
+  "AI Risk Management Framework":
+    "1.0": ["nist","artificial-intelligence"]
+  "Cybersecurity Framework":
+    "1.1": ["nist","cybersecurity"]
+    "2.0": ["nist","cybersecurity"]
+  "Cybersecurity Framework - Legacy":
+    "1": ["nist","cybersecurity"]
+  "Privacy Framework":
+    "1.0": ["nist","privacy"]
+  "SP 800-53 - Security and Privacy Controls":
+    "5": ["nist","cybersecurity","privacy"]
+  "SP 800-66 - HIPAA Security Rule":
+    "2": ["nist","healthcare","privacy","cybersecurity"]
+  "SP 800-82 - Operational Technology Security - Annex F":
+    "0": ["nist","cybersecurity","operational-resilience"]
+  "Secure Software Development Framework (SSDF)":
+    "1.1": ["nist","cybersecurity"]
+  "Payment Card Industry Data Security Standard (PCI DSS)":
+    "4.0.1": ["cybersecurity","financial-services","compliance"]
