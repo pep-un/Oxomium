@@ -3,7 +3,7 @@ run-name: ${{ github.ref_name }} — ${{ github.event.head_commit.message || git
 
 on:
   push:
-    branches-ignore: [main, develop]
+    branches-ignore: [main, develop, feature/260-native-oci-verification]
 
 permissions:
   contents: read

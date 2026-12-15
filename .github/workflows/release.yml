@@ -1,16 +1,15 @@
-name: Release
-run-name: ${{ github.event_name == 'workflow_dispatch' && 'main — Manual release run' || github.event.head_commit.message || github.sha }}
+name: Verify OCI Candidate
+run-name: Isolated OCI verification
 
 on:
   push:
-    branches: [main]
-  workflow_dispatch:
+    branches: [feature/260-native-oci-verification]
 
 permissions:
   contents: read
 
 concurrency:
-  group: release-publication
+  group: isolated-oci-verification
   cancel-in-progress: false
   queue: max
 
@@ -18,93 +17,8 @@ env:
   SECRET_KEY: ci-only-not-for-production
 
 jobs:
-  python_versions:
-    name: Python Versions
-    if: github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    outputs:
-      current: ${{ steps.versions.outputs.current }}
-      supported: ${{ steps.versions.outputs.supported }}
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        with: {persist-credentials: false}
-      - id: versions
-        uses: ./.github/actions/python-versions
-
-  django:
-    name: Django (Python ${{ matrix.python-version }})
-    needs: python_versions
-    runs-on: ubuntu-latest
-    timeout-minutes: 20
-    strategy:
-      fail-fast: false
-      max-parallel: 4
-      matrix:
-        python-version: ${{ fromJSON(needs.python_versions.outputs.supported) }}
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        with: {persist-credentials: false}
-      - uses: ./.github/actions/django-tests
-        with:
-          version: ${{ matrix.python-version }}
-
-  pylint:
-    name: Pylint
-    needs: python_versions
-    runs-on: ubuntu-latest
-    timeout-minutes: 20
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        with: {persist-credentials: false}
-      - uses: ./.github/actions/pylint
-        with:
-          version: ${{ needs.python_versions.outputs.current }}
-
-  sonar:
-    name: SonarCloud
-    needs: python_versions
-    runs-on: ubuntu-latest
-    timeout-minutes: 20
-    env:
-      SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        with: {persist-credentials: false, fetch-depth: 0}
-      - name: Require SonarCloud token
-        if: ${{ env.SONAR_TOKEN == '' }}
-        run: |
-          echo "::error::SONAR_TOKEN is required."
-          exit 1
-      - name: Scan with SonarCloud
-        if: ${{ env.SONAR_TOKEN != '' }}
-        uses: ./.github/actions/sonar
-        with:
-          version: ${{ needs.python_versions.outputs.current }}
-
-  docker_lint:
-    name: Docker Lint
-    if: github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        with: {persist-credentials: false}
-      - uses: ./.github/actions/docker-lint
-
-  deployment_tests:
-    name: Test Deployment Scripts
-    if: github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        with: {persist-credentials: false}
-      - uses: ./.github/actions/deployment-tests
-
   check_version:
     name: Check Release Version
-    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     outputs:
@@ -126,25 +40,6 @@ jobs:
           [[ "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+ ]]
           bash scripts/validate_release_tag.sh "$tag"
           printf 'Revision: `%s`\n\nVersion: %s\n' "$(git rev-parse HEAD)" "$tag" >> "$GITHUB_STEP_SUMMARY"
-          releases="$(gh api --paginate "repos/$GH_REPO/releases" | jq -s --arg tag "$tag" 'add | map(select(.tag_name == $tag))')"
-          # A draft belongs to its original run. Do not start a new candidate for it.
-          if jq -e 'any(.[]; .draft)' <<< "$releases" >/dev/null; then
-            jq -e --arg sha "$GITHUB_SHA" 'all(.[]; .draft and .target_commitish == $sha)' <<< "$releases"
-            echo "::error::Existing draft: retry failed jobs of the original run or request manual recovery."
-            exit 1
-          fi
-          if git show-ref --verify --quiet "refs/tags/$tag"; then
-            echo "publish=false" >> "$GITHUB_OUTPUT"
-            echo 'Version already tagged: validation continues, publication skipped.' >> "$GITHUB_STEP_SUMMARY"
-            exit 0
-          fi
-          jq -e 'length == 0' <<< "$releases"
-          # A new run must not rebuild a partially published candidate.
-          if docker manifest inspect "docker.io/pepun/oxomium:${tag#v}" > /dev/null 2>"$RUNNER_TEMP/registry-error"; then
-            echo "::error::Version already exists in the registry: retry the original run."
-            exit 1
-          fi
-          grep -Eqi 'manifest unknown|no such manifest' "$RUNNER_TEMP/registry-error" || { cat "$RUNNER_TEMP/registry-error" >&2; exit 1; }
           printf 'publish=true\ntag=%s\nversion=%s\nprefix=oxomium-%s\n' "$tag" "${tag#v}" "${tag#v}" >> "$GITHUB_OUTPUT"
 
   docker_build:
@@ -328,82 +223,3 @@ jobs:
           retention-days: 14
           if-no-files-found: error
 
-  publish_image:
-    name: Publish Image
-    needs: [python_versions, django, pylint, sonar, docker_lint, deployment_tests, check_version, docker_build, docker_test, docker_scan, checksums]
-    if: ${{ needs.check_version.outputs.publish == 'true' }}
-    runs-on: ubuntu-latest
-    timeout-minutes: 30
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        with: {persist-credentials: false}
-      - uses: ./.github/actions/load-oci
-        with:
-          artifact: ${{ needs.docker_build.outputs.artifact }}
-          digest: ${{ needs.docker_build.outputs.digest }}
-      - name: Extract release tags
-        id: meta
-        uses: docker/metadata-action@dc802804100637a589fabce1cb79ff13a1411302 # v6.2.0
-        with:
-          images: docker.io/pepun/oxomium
-          tags: |
-            type=semver,pattern={{version}},value=${{ needs.check_version.outputs.tag }}
-            type=semver,pattern={{major}}.{{minor}},value=${{ needs.check_version.outputs.tag }}
-            type=semver,pattern={{major}},value=${{ needs.check_version.outputs.tag }}
-          flavor: |
-            latest=auto
-      - name: Log in to Docker Hub
-        uses: docker/login-action@81c6f93d4bc991e510b342a00b419b3bb4efc5c6 # v4.7.0
-        with:
-          username: ${{ secrets.DOCKERHUB_USERNAME }}
-          password: ${{ secrets.DOCKERHUB_TOKEN }}
-      - name: Publish and verify immutable candidate
-        shell: bash
-        env:
-          GH_TOKEN: ${{ github.token }}
-          GH_REPO: ${{ github.repository }}
-          OCI_DIGEST: ${{ needs.docker_build.outputs.digest }}
-          BUILD_ATTEMPT: ${{ needs.docker_build.outputs.attempt }}
-          VERSION: ${{ needs.check_version.outputs.version }}
-          DOCKER_TAGS: ${{ steps.meta.outputs.tags }}
-        run: bash scripts/publish-oci.sh
-
-  publish_release:
-    name: Publish Release
-    needs: [publish_image, checksums, check_version, docker_build]
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
-    permissions:
-      contents: write
-    outputs:
-      published_at: ${{ steps.publish.outputs.published_at }}
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        with: {persist-credentials: false}
-      - uses: actions/download-artifact@70fc10c6e5e1ce46ad2ea6f2b72d43f7d47b13c3 # v8.0.0
-        with:
-          artifact-ids: ${{ needs.checksums.outputs.artifact }}
-          path: assets
-          digest-mismatch: error
-      - name: Publish verified release
-        id: publish
-        shell: bash
-        env:
-          GH_TOKEN: ${{ github.token }}
-          GH_REPO: ${{ github.repository }}
-          RELEASE_TAG: ${{ needs.check_version.outputs.tag }}
-          PREFIX: ${{ needs.check_version.outputs.prefix }}
-          OCI_DIGEST: ${{ needs.docker_build.outputs.digest }}
-        run: bash scripts/publish-release.sh
-
-  deploy_demo:
-    name: Deploy Demo
-    needs: [publish_release, docker_build]
-    permissions:
-      contents: read
-    uses: ./.github/workflows/deploy-demo.yml
-    secrets: inherit
-    with:
-      image_digest: ${{ needs.docker_build.outputs.digest }}
-      release_sha: ${{ github.sha }}
-      published_at: ${{ needs.publish_release.outputs.published_at }}
