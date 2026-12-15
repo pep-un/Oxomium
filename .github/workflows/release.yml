@@ -109,6 +109,7 @@ jobs:
     timeout-minutes: 5
     outputs:
       publish: ${{ steps.version.outputs.publish }}
+      publication_allowed: ${{ steps.version.outputs.publication_allowed }}
       tag: ${{ steps.version.outputs.tag }}
       version: ${{ steps.version.outputs.version }}
       prefix: ${{ steps.version.outputs.prefix }}
@@ -122,6 +123,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: |
+          # Maintainer decision: no automatic official publication until draft preflight is approved.
+          echo "publication_allowed=false" >> "$GITHUB_OUTPUT"
           tag="v$(cat VERSION)"
           [[ "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+ ]]
           bash scripts/validate_release_tag.sh "$tag"
@@ -146,6 +149,7 @@ jobs:
           fi
           grep -Eqi 'manifest unknown|no such manifest' "$RUNNER_TEMP/registry-error" || { cat "$RUNNER_TEMP/registry-error" >&2; exit 1; }
           printf 'publish=true\ntag=%s\nversion=%s\nprefix=oxomium-%s\n' "$tag" "${tag#v}" "${tag#v}" >> "$GITHUB_OUTPUT"
+          echo 'Automatic publication is disabled pending approval of a read-only draft-check solution. Validation and packaging continue.' >> "$GITHUB_STEP_SUMMARY"
 
   docker_build:
     name: Build Image
@@ -331,7 +335,7 @@ jobs:
   publish_image:
     name: Publish Image
     needs: [python_versions, django, pylint, sonar, docker_lint, deployment_tests, check_version, docker_build, docker_test, docker_scan, checksums]
-    if: ${{ needs.check_version.outputs.publish == 'true' }}
+    if: ${{ needs.check_version.outputs.publish == 'true' && needs.check_version.outputs.publication_allowed == 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
