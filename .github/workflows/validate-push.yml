@@ -54,9 +54,7 @@ jobs:
           python-version: ${{ needs.python_versions.outputs.current }}
           cache: pip
       - name: Install dependencies
-        run: |
-          python -m pip install --upgrade --only-binary=:all: pip
-          pip install --only-binary=:all: -r requirements.txt
+        run: bash scripts/ci/install_dependencies.sh none
       - name: Run tests
         run: python manage.py test
       - name: Check model migrations
@@ -78,9 +76,7 @@ jobs:
           python-version: ${{ needs.python_versions.outputs.current }}
           cache: pip
       - name: Install dependencies
-        run: |
-          python -m pip install --upgrade --only-binary=:all: pip
-          pip install --only-binary=:all: -r requirements.txt pylint-django
+        run: bash scripts/ci/install_dependencies.sh pylint
       - name: Analyse Python code
         run: >-
           pylint -E --load-plugins pylint_django

@@ -15,6 +15,10 @@ Each workflow starts with a small `Python version configuration` job that reads 
 
 To adopt or retire a Python version, update this file first. Pull-request job names are generated from the supported matrix, so changing that list may require a coordinated update of the `main` ruleset required status checks.
 
+## CI dependency reproducibility
+
+CI installs exact Linux Python 3.11–3.14 package versions from `.github/requirements-ci*.txt` (including transitive dependencies), using `--no-deps` and binary wheels only. The optional Pylint and coverage groups remain separate. The installer verifies `requirements.txt` offline and runs `pip check`; update the locks with application dependency changes. The initial versions were observed in successful matrix runs. Production requirements and the Dockerfile are unchanged. Version locking is not a package-hash verification scheme.
+
 ## Workflow map
 
 | Workflow | Trigger | Purpose | Python policy | Docker policy |
