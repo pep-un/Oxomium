@@ -16,5 +16,6 @@ runs:
         current="$(jq -er '.current' .github/ci-python-versions.json)"
         jq -e --arg current "$current" '.supported | index($current) != null' .github/ci-python-versions.json >/dev/null
         echo "current=$current" >> "$GITHUB_OUTPUT"
-        echo "supported=$(jq -c '.supported' .github/ci-python-versions.json)" >> "$GITHUB_OUTPUT"
-        printf 'Revision: `%s`\n\nCurrent Python: %s\n\nSupported: %s\n' "$(git rev-parse HEAD)" "$current" "$(jq -c '.supported' .github/ci-python-versions.json)" >> "$GITHUB_STEP_SUMMARY"
+        supported="$(jq -c '.supported' .github/ci-python-versions.json)"
+        echo "supported=$supported" >> "$GITHUB_OUTPUT"
+        printf 'Revision: `%s`\n\nCurrent Python: %s\n\nSupported: %s\n' "$(git rev-parse HEAD)" "$current" "$supported" >> "$GITHUB_STEP_SUMMARY"

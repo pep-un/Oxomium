@@ -1,40 +1,44 @@
 name: Scan OCI image
-description: Block vulnerabilities and secrets; retain only sanitized JSON
+description: Block vulnerabilities and secrets with native Trivy exit codes
 outputs:
   report:
-    description: Sanitized report artifact ID
+    description: Vulnerability report artifact ID
     value: ${{ steps.report.outputs.artifact-id }}
 runs:
   using: composite
   steps:
-    - name: Scan image
+    - name: Scan vulnerabilities
       uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
       with:
         input: ${{ runner.temp }}/candidate/oci
-        scanners: vuln,secret
+        scanners: vuln
         format: json
-        output: ${{ runner.temp }}/trivy-raw.json
-        severity: UNKNOWN,LOW,MEDIUM,HIGH,CRITICAL
-        exit-code: 0
-    - name: Sanitize and validate scan report
-      shell: bash
-      run: |
-        jq -e '(.SchemaVersion | type == "number") and (.Results | type == "array" and length > 0)
-          and all(.Results[]; (.Vulnerabilities // [] | type == "array") and (.Secrets // [] | type == "array")
-            and all((.Vulnerabilities // [])[]; (.Severity | type == "string") and (.VulnerabilityID | type == "string")))' "$RUNNER_TEMP/trivy-raw.json" >/dev/null
-        jq '{SchemaVersion, Results: [.Results[] | {Target, Class, Type,
-          Vulnerabilities: [(.Vulnerabilities // [])[] | select(.Severity == "HIGH" or .Severity == "CRITICAL") | {VulnerabilityID, PkgName, InstalledVersion, FixedVersion, Severity}],
-          Secrets: [(.Secrets // [])[] | {RuleID, Severity}]}]}' "$RUNNER_TEMP/trivy-raw.json" > "$RUNNER_TEMP/trivy.json"
-        rm "$RUNNER_TEMP/trivy-raw.json"
-    - name: Upload sanitized report
+        output: ${{ runner.temp }}/trivy.json
+        severity: HIGH,CRITICAL
+        exit-code: 1
+    - name: Upload vulnerability report
       id: report
+      if: ${{ !cancelled() }}
       uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
       with:
         name: trivy-${{ github.run_attempt }}
         path: ${{ runner.temp }}/trivy.json
         retention-days: 30
         if-no-files-found: error
-    - name: Enforce scan gate
+    - name: Scan secrets
+      if: ${{ !cancelled() }}
+      uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
+      with:
+        skip-setup-trivy: true
+        cache: false
+        input: ${{ runner.temp }}/candidate/oci
+        scanners: secret
+        format: json
+        output: ${{ runner.temp }}/trivy-secrets.json
+        severity: UNKNOWN,LOW,MEDIUM,HIGH,CRITICAL
+        exit-code: 1
+    - name: Check report formats
       shell: bash
       run: |
-        jq -e 'all(.Results[]; (.Secrets | length == 0) and all(.Vulnerabilities[]; .Severity != "HIGH" and .Severity != "CRITICAL"))' "$RUNNER_TEMP/trivy.json"
+        jq -e '(.SchemaVersion | type == "number") and (.Results | type == "array" and length > 0)' "$RUNNER_TEMP/trivy.json"
+        jq -e '(.SchemaVersion | type == "number") and ((.Results // []) | type == "array")' "$RUNNER_TEMP/trivy-secrets.json"

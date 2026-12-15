@@ -89,7 +89,6 @@ jobs:
     outputs:
       digest: ${{ steps.build.outputs.digest }}
       artifact: ${{ steps.upload.outputs.artifact-id }}
-      attempt: ${{ github.run_attempt }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with: {persist-credentials: false}
@@ -124,8 +123,6 @@ jobs:
     needs: docker_build
     runs-on: ubuntu-latest
     timeout-minutes: 20
-    outputs:
-      report: ${{ steps.scan.outputs.report }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with: {persist-credentials: false}
@@ -133,5 +130,4 @@ jobs:
         with:
           artifact: ${{ needs.docker_build.outputs.artifact }}
           digest: ${{ needs.docker_build.outputs.digest }}
-      - id: scan
-        uses: ./.github/actions/scan-oci
+      - uses: ./.github/actions/scan-oci

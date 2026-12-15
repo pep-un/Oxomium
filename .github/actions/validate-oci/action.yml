@@ -1,5 +1,5 @@
 name: Validate OCI candidate
-description: Check revision, version, raw manifest and every referenced blob
+description: Check the source revision, version and OCI image integrity
 inputs:
   digest:
     description: Expected OCI manifest digest
@@ -11,16 +11,27 @@ outputs:
 runs:
   using: composite
   steps:
-    - name: Install Skopeo
+    - name: Verify source revision and version
       shell: bash
       run: |
-        if ! command -v skopeo >/dev/null; then
-          sudo apt-get update
-          sudo apt-get install -y --no-install-recommends skopeo
-        fi
-    - name: Verify candidate
+        git rev-parse HEAD | cmp - "$RUNNER_TEMP/candidate/revision"
+        cmp VERSION "$RUNNER_TEMP/candidate/version"
+    - name: Verify OCI manifest
+      shell: bash
+      run: |
+        skopeo inspect --raw "oci:$RUNNER_TEMP/candidate/oci" | jq -e '.mediaType == "application/vnd.oci.image.manifest.v1+json"
+          and .config.mediaType == "application/vnd.oci.image.config.v1+json"
+          and (.layers | length > 0)
+          and all(.layers[]; .mediaType | startswith("application/vnd.oci.image.layer."))'
+    - name: Verify OCI blobs and digest
       id: verify
       shell: bash
-      env:
-        EXPECTED_DIGEST: ${{ inputs.digest }}
-      run: bash scripts/validate-oci.sh "$RUNNER_TEMP/candidate" "$EXPECTED_DIGEST"
+      run: |
+        skopeo copy --preserve-digests --digestfile "$RUNNER_TEMP/oci-digest" "oci:$RUNNER_TEMP/candidate/oci" "oci:$RUNNER_TEMP/verified-oci:ci"
+        test -s "$RUNNER_TEMP/oci-digest"
+        echo "digest=$(cat "$RUNNER_TEMP/oci-digest")" >> "$GITHUB_OUTPUT"
+        printf 'Source: `%s`\n\nOCI digest: `%s`\n' "$(git rev-parse HEAD)" "$(cat "$RUNNER_TEMP/oci-digest")" >> "$GITHUB_STEP_SUMMARY"
+    - name: Require expected digest
+      if: ${{ inputs.digest != '' && steps.verify.outputs.digest != inputs.digest }}
+      shell: bash
+      run: exit 1

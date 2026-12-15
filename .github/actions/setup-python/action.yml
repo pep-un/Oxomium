@@ -17,10 +17,19 @@ runs:
     - name: Install dependencies
       shell: bash
       env:
-        EXTRAS: ${{ inputs.extras }}
         PYTHON_VERSION: ${{ inputs.version }}
       run: |
         printf 'Revision: `%s`\n\nPython: %s\n' "$(git rev-parse HEAD)" "$PYTHON_VERSION" >> "$GITHUB_STEP_SUMMARY"
         python -m pip install --only-binary=:all: pip==26.3.1
-        read -r -a extras <<< "$EXTRAS"
-        pip install --only-binary=:all: -r requirements.txt "${extras[@]}"
+    - name: Install project dependencies
+      if: ${{ inputs.extras == '' }}
+      shell: bash
+      run: >-
+        pip install --only-binary=:all: -r requirements.txt
+    - name: Install project and check dependencies
+      if: ${{ inputs.extras != '' }}
+      shell: bash
+      env:
+        EXTRAS: ${{ inputs.extras }}
+      run: >-
+        pip install --only-binary=:all: -r requirements.txt "$EXTRAS"

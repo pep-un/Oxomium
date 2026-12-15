@@ -1,6 +1,6 @@
 # GitHub Actions strategy
 
-Oxomium validates integration on `develop` and manufactures the official product on `main`. Start in the repository [Actions tab](https://github.com/pep-un/Oxomium/actions), select the workflow and the run named after its branch, PR or release commit. The graph identifies the failed job; expand the named step for diagnostics. Job summaries record the revision, Python matrix, filter decisions, or image digest. The run's Artifacts section contains available diagnostic reports.
+Oxomium validates integration on `develop` and prepares release candidates on `main`. Start in the repository [Actions tab](https://github.com/pep-un/Oxomium/actions), select the workflow and the run named after its branch, PR or release commit. The graph identifies the failed job; expand the named step for diagnostics. Job summaries and filter logs identify the revision, Python matrix, filter decisions, or image digest. The run's Artifacts section contains available diagnostic reports.
 
 ## Workflow map
 
@@ -9,11 +9,11 @@ Oxomium validates integration on `develop` and manufactures the official product
 | validate-push.yml / Validate Push | Working-branch push, excluding main/develop and tags | Python Versions → Django Tests and Pylint (current) |
 | validate-pr.yml / Validate Pull Request | PR to main/develop | Python Versions → Django and Pylint matrices, SonarCloud; independent DependencyCheck and Detect Changes → conditional Docker Lint, Build Image, Test Deployment Scripts, Check OCI |
 | validate-develop.yml / Validate Develop | develop push or dispatch on develop | Python Versions → Django matrix, Pylint current; Docker Lint, Test Deployment Scripts, Build Image → Test Image and Scan Image. No publication or SonarCloud |
-| release.yml / Release | main push or dispatch on main | Full validation, Check Release Version, Build Image → Test Image, Scan Image and Generate Image SBOM; Build Tarball → Generate Source SBOM; Generate Checksums → Publish Image → Publish Release → Deploy Demo |
-| deploy-demo.yml / Deploy Demo | Called by Release after successful publication | Restricted SSH reconstruction and external HTTPS/digest verification in the demo environment |
+| release.yml / Release | main push or dispatch on main | Full validation, Check Release Version, Build Image → Test Image, Scan Image and Generate Image SBOM; Build Tarball → Generate Source SBOM; Generate Checksums (temporary assets only; no publication) |
+| deploy-demo.yml / Deploy Demo | Callable only; no caller while official publication is blocked | Restricted SSH reconstruction and external HTTPS/digest verification in the demo environment |
 | publish-dev-image.yml / Publish Development Image | Manual dispatch on a branch | Buildx builds/pushes once; `dev-` and `dev-sha-` tags only, never latest |
 
-Wrong-ref dispatches skip before any publishing credentials are used. Working-branch and PR runs cancel stale runs. Permanent-branch and publication workflows serialize with the native concurrency queue; up to 100 pending runs are supported. The called demo workflow uses its separate deployment group. External verification stays in the same deployment job to preserve a single protected environment operation and avoid another environment approval.
+Wrong-ref dispatches skip before any publishing credentials are used. Working-branch and PR runs cancel stale runs. Permanent-branch and development publication workflows serialize with the native concurrency queue; up to 100 pending runs are supported. The called demo workflow uses its separate deployment group. External verification stays in the same deployment job to preserve a single protected environment operation and avoid another environment approval.
 
 ## Python policy and required checks
 
@@ -25,40 +25,45 @@ Local composite actions share setup, pip cache/dependency installation, Django/P
 
 ## Conditional checks
 
-Detect Changes compares exact PR base/head SHAs, treating renames as deletion plus addition. It reports independent Docker and OCI decisions. Docker paths include Dockerfile, .dockerignore, Compose, .env.example, docker/, deploy/, demo commands, fixtures, settings/URLs and relevant workflows. OCI paths include Dockerfile, .dockerignore, requirements.txt, docker/ and relevant workflows. Changes to shared actions and validation/publication scripts trigger the relevant checks. See `scripts/detect-validation-changes.sh` for the precise filters. An ordinary docs-only PR skips both.
+Detect Changes compares exact PR base/head SHAs, treating renames as deletion plus addition. It reports independent Docker and OCI decisions. Docker paths include Dockerfile, .dockerignore, Compose, .env.example, docker/, deploy/, demo commands, fixtures, settings/URLs and relevant workflows. OCI paths include Dockerfile, .dockerignore, requirements.txt, docker/ and relevant workflows. The SHA-pinned [paths-filter action](https://github.com/dorny/paths-filter/tree/ceb8a2b8f2d89434be7ff52d3de7ec3738c5cc9d) compares checked-out PR head to the event base SHA using Git (`token: ''`), with no rename detection and no extra token scope. Shared actions trigger both checks. The action logs the matched paths (or none) for each filter. An ordinary docs-only PR skips both. The glob policy is in `validate-pr.yml`.
 
 Build Image on PRs tests Django system checks and bundled reference fixtures/tags; Check OCI independently validates the OCI manifest, digest-preserving copy, Trivy and Syft output compatibility (not the blocking release scan). Docker Lint checks all four Compose configurations. Test Deployment Scripts keeps the existing syntax, unit and disposable Docker guard tests. No PR contacts the demo server.
 
 ## Image transfer and validation
 
-Buildx builds the OCI layout once on each permanent-branch run. The Build Image job records its exact revision, VERSION and manifest digest, and checks all referenced blob hashes. It uploads the layout as an immutable, uncompressed Actions artifact (14 days); native Buildx records also expire after 14 days. Consumers download the specific artifact ID from their direct dependency using download-artifact v8, which fails on archive digest mismatch. They check the revision, VERSION, manifest and config/layer SHA-256 digests again before using it. Missing or expired artifacts fail; never use another run's artifact. The native Actions upload/download logs report sizes and transfer times.
+Buildx builds the OCI layout once on each permanent-branch run. The Build Image job records its exact revision, VERSION and manifest digest, and uses Skopeo's digest-preserving copy into a new local layout to check every referenced blob. It uploads the layout as an immutable, uncompressed Actions artifact (14 days); native Buildx records also expire after 14 days. Consumers download the specific artifact ID from their direct dependency using download-artifact v8, which fails on archive digest mismatch. Consumers repeat the source comparison and Skopeo verification before using it; the fresh destination prevents skipping previously present blobs. Missing or expired artifacts fail; never use another run's artifact. The native Actions upload/download logs report sizes and transfer times.
 
-Test Image imports via Skopeo into the daemon, verifies root filesystem layer IDs and image configuration (using a temporary Docker export if the engine ID is not the config digest), runs Django system checks and starts Compose with `--no-build --pull never`. It verifies the actual running image ID, exact root redirect to login, and HTTP 200 on login/static assets. The runtime export is never published. Compose logs are retained on failure (30 days); temporary volumes are always removed. Scan Image scans the same OCI layout, rejects invalid reports and HIGH/CRITICAL vulnerabilities or secrets; only sanitized JSON is retained (30 days). The OCI manifest digest is not the Docker config digest.
+Test Image imports via Skopeo into the daemon, verifies root filesystem layer IDs and image configuration (using a temporary Docker export; the engine ID is not necessarily the config digest), runs Django system checks and starts Compose with `--no-build --pull never`. It verifies the actual running image ID, exact root redirect to login, and HTTP 200 on login/static assets. The runtime export is never published. Compose logs are retained on failure (30 days); temporary volumes are always removed. Scan Image uses Trivy's native failure status for HIGH/CRITICAL vulnerabilities and a separate all-severity secret scan. Only the vulnerability-only JSON report is retained (30 days); the secret report stays on the ephemeral runner, never in an artifact or summary. JSON format checks remain blocking. The OCI manifest digest is not the Docker config digest.
 
 ## Release and recovery
 
-**Maintainer decision: automatic official publication is disabled pending an approved read-only draft-check solution.** Check Release Version retains read-only permissions. GitHub only guarantees draft visibility with push access; its read response is not proof of no draft. The explicit `publication_allowed=false` output prevents Publish Image, Publish Release and Deploy Demo from running. All validation and eligible release packaging still run. Do not remove this gate without explicit maintainer approval. Manual development image publication is unaffected.
+**Maintainer decision: automatic official publication is disabled pending an approved read-only draft-check solution.** Release has only read permissions and no registry credentials, publication jobs, or demo call. GitHub only guarantees draft visibility with push access; a read-only response cannot prove absence of a draft. Do not restore automatic publication without explicit approval. The manual development workflow is unaffected.
 
-Check Release Version validates VERSION/tag and exact SHA. A previously tagged version still runs all validation but skips release-only packaging/publication. A conflicting draft, registry lookup error or already partially published version fails closed; the original failed run must be retried. The main Build Image job waits for this eligibility check to avoid manufacturing a new candidate after partial publication.
+Check Release Version validates VERSION/tag and exact SHA. A previously tagged version still runs all validation but skips release-only packaging. New versions produce temporary validation assets, not official or resumable release candidates. Draft/registry conflict detection and partial-publication recovery must be solved and independently verified before restoring official publication.
 
-For new versions the source tarball is generated by git archive from the selected commit. Syft generates separate CycloneDX SBOMs from that tarball and the final OCI layout. Generate Checksums verifies the report formats and creates SHA256SUMS for all four assets:
+For new versions Git archives the source commit, Syft generates both CycloneDX SBOMs, and SHA256SUMS covers the source tarball, source and image SBOMs, and versioned vulnerability report. These temporary assets expire after 14 days. The source and image SBOMs and report are checked before hashing. Never publish these temporary artifacts as official releases.
 
-- oxomium-VERSION.tar.gz
-- oxomium-VERSION.sbom.cdx.json
-- oxomium-VERSION-docker.sbom.cdx.json
-- oxomium-VERSION-trivy.json
+Retry failed jobs in the original validation run. Missing/expired artifacts fail rather than falling back to another run. Before any future publication cutover, verify no prior publishing run is active and obtain approval of the read-only preflight and immutable recovery design.
 
-Once explicitly authorized, Publish Image requires every applicable quality, container, scan and asset gate to succeed. Docker Hub is the only official registry. Docker metadata-action computes the immutable version tag and moving stable aliases; prereleases never update stable aliases. Skopeo copies the exact OCI candidate with preserve-digests and verifies the remote manifest digest for every tag. No release image is rebuilt or exported from the daemon.
+## Why commands remain
 
-Publish Release is the only job with GitHub contents write permission. It downloads the validated assets by ID, checks SHA256SUMS, creates a draft with the exact source SHA and OCI digest, verifies any existing assets byte-for-byte, uploads only missing assets and verifies the exact asset set and remote bytes before publishing. It checks the resulting tag and publication timestamp. Deploy Demo receives the exact digest, SHA and timestamp, runs the existing constrained SSH operation and verifies HTTPS 200 with the expected digest; see [demo deployment](../demo-deployment.md).
+No new repository scripts in Bash, Python, or another language. Use existing tools and native action settings instead of maintaining orchestration code. The following command groups remain within YAML; most are existing checks extracted from the original workflows.
 
-- Retry **failed jobs** in the original run first; previously successful artifact-producing jobs retain their outputs. An existing immutable version tag must match the original candidate digest, not a new build.
-- Do not use **rerun all jobs** or a new dispatch to recover a partially published release. If a candidate or report has expired, metadata conflicts, or main advanced, stop and request maintainer-authorized manual recovery. Never overwrite an immutable version or regress aliases.
-- If the GitHub release was published but the job lost its response, retry only the failed publication job with its original artifacts; it verifies the release identity and remote bytes. If demo failed, retry the failed demo job only while the release SHA remains current on main. The server independently guards stale deployment and provides the authorized recovery procedure.
-- Before a workflow cutover, ensure no prior publishing run is active. Roll back workflow changes by reverting the reviewed PR on develop and coordinating required-check policy with the maintainer; never deploy or merge as a test.
+| Command group | Reason |
+| --- | --- |
+| Python version policy (`jq`, output/summary) | Keep the existing single version file, validate current membership, populate native matrices. |
+| pip, Django, Pylint, coverage, Sonar | Existing dependency, application, migration, lint and quality-gate checks; no new application code. |
+| Docker Compose config, shell syntax and existing unittest | Validate the actual Compose files and existing deployment guard tests. |
+| Git, cmp, Skopeo, jq | Bind the one candidate to its exact source/version, validate OCI manifest media types and native digest-preserving copy. No home-grown blob hashing code. |
+| Docker save/inspect, jq, tar, cmp | Verify the imported config and rootfs, including Docker manifest-ID/config-ID distinction, and actual running image. |
+| Docker Compose, curl, grep | Preserve no-rebuild runtime, exact HTTP/redirect/static checks and named native failure/cleanup steps. |
+| Trivy, jq | Native scanner thresholds and failure status; check report structure without exposing secret matches. |
+| Git tag check, existing tag validator, git archive, jq, sha256sum | Existing tag eligibility and exact source archive; validate release asset formats and calculate their SHA-256 manifest. |
+| Missing token notices, artifact/digest guard, summaries | Explicit fail-closed conditions or diagnostic messages; never grant a write token. |
+| Existing constrained deploy commands | Preserve existing input validation, pinned SSH host key, restricted trigger and HTTPS/digest guard. Callable only, no automatic deployment. |
 
 ## Local checks and security
 
-Use the commands in [CONTRIBUTING.md](../../CONTRIBUTING.md). Publication uses read-only tokens except Publish Release; Docker Hub credentials are restricted to official image publication and the existing manual development workflow. Actions are SHA-pinned, job timeouts bounded, and shared checkouts do not persist credentials. No `pull_request_target`, tag-push triggers, production credentials in artifacts or standalone SSH probe.
+Use the commands in [CONTRIBUTING.md](../../CONTRIBUTING.md). All automatic validation uses read-only tokens; Docker Hub credentials are restricted to the existing manual development workflow. Actions are SHA-pinned, job timeouts bounded, and shared checkouts do not persist credentials. No `pull_request_target`, tag-push triggers, production credentials in artifacts or standalone SSH probe.
 
 References: [workflow syntax](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax), [composite actions](https://docs.github.com/en/actions/tutorials/creating-a-composite-action), [artifacts](https://docs.github.com/en/actions/concepts/workflows-and-actions/workflow-artifacts), [concurrency](https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/control-workflow-concurrency), [secure use](https://docs.github.com/en/actions/reference/security/secure-use).
