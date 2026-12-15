@@ -185,7 +185,7 @@ jobs:
       - name: Set up Skopeo
         uses: ./.github/actions/install-skopeo
       - name: Test Image
-        run: bash scripts/ci/test_image.sh "$RUNNER_TEMP/validated-oci"
+        run: bash scripts/ci/test_image.sh
       - name: Upload failure diagnostics
         if: failure()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9

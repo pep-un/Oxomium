@@ -14,7 +14,7 @@ runs:
         exit-code: 0
     - name: Validate scan and block findings
       shell: bash
-      run: python3 scripts/ci/reports.py trivy "$RUNNER_TEMP/trivy-raw.json" "$RUNNER_TEMP/trivy-report.json"
+      run: python3 -m scripts.ci.reports trivy
     - name: Remove raw report
       if: always()
       shell: bash

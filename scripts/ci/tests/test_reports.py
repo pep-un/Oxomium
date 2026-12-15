@@ -1,6 +1,9 @@
 """Regression tests for publication report gates."""
 import unittest
-from scripts.ci.reports import sanitize_trivy, validate_sbom
+from unittest.mock import patch
+from pathlib import Path
+import tempfile
+from scripts.ci.reports import load, main, sanitize_trivy, validate_sbom
 
 
 class ReportTests(unittest.TestCase):
@@ -28,3 +31,17 @@ class ReportTests(unittest.TestCase):
     def test_invalid_sbom(self):
         with self.assertRaises(ValueError):
             validate_sbom({"bomFormat": "CycloneDX", "components": []})
+
+    def test_cli_rejects_external_report_path(self):
+        with patch("sys.argv", ["reports", "trivy", "/tmp/input", "/tmp/output"]):
+            with self.assertRaises(SystemExit) as result:
+                main()
+            self.assertEqual(result.exception.code, 2)
+
+    def test_report_symlink_rejected(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            (root / "real.json").write_text("{}", encoding="utf-8")
+            (root / "link.json").symlink_to(root / "real.json")
+            with self.assertRaises(ValueError):
+                load(root / "link.json")

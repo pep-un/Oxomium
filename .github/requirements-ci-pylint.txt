@@ -1,0 +1,11 @@
+# CI lint tool lock; install alongside requirements-ci.txt.
+astroid==4.4.1
+dill==0.4.1
+isort==9.0.2
+mccabe==0.7.0
+mypy-extensions==1.2.0
+platformdirs==4.15.1
+pylint==4.2.0
+pylint-django==2.8.0
+pylint-plugin-utils==0.9.0
+tomlkit==0.15.3

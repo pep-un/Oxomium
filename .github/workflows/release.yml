@@ -258,7 +258,7 @@ jobs:
       - name: Set up Skopeo
         uses: ./.github/actions/install-skopeo
       - name: Test Image
-        run: bash scripts/ci/test_image.sh "$RUNNER_TEMP/validated-oci"
+        run: bash scripts/ci/test_image.sh
       - name: Upload failure diagnostics
         if: failure()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
@@ -407,9 +407,7 @@ jobs:
           upload-artifact: false
           upload-release-assets: false
       - name: Verify SBOM
-        env:
-          FILE: ${{ runner.temp }}/generated/oxomium-${{ needs.check_version.outputs.version }}-docker.sbom.cdx.json
-        run: python3 scripts/ci/reports.py sbom "$FILE"
+        run: python3 -m scripts.ci.reports image-sbom
       - name: Record asset checksum
         id: checksum
         env:
@@ -465,9 +463,7 @@ jobs:
           upload-artifact: false
           upload-release-assets: false
       - name: Verify SBOM
-        env:
-          FILE: ${{ runner.temp }}/generated/oxomium-${{ needs.check_version.outputs.version }}.sbom.cdx.json
-        run: python3 scripts/ci/reports.py sbom "$FILE"
+        run: python3 -m scripts.ci.reports source-sbom
       - name: Record asset checksum
         id: checksum
         env:
@@ -541,7 +537,7 @@ jobs:
         run: |
           set -euo pipefail
           mv "$RUNNER_TEMP/release-assets/trivy-report.json" "$RUNNER_TEMP/release-assets/oxomium-$VERSION-trivy.json"
-          checksum="$(python3 -m scripts.ci.release_assets generate "$RUNNER_TEMP/release-assets" "$VERSION")"
+          checksum="$(python3 -m scripts.ci.release_assets generate)"
           echo "checksum=$checksum" >> "$GITHUB_OUTPUT"
           cat "$RUNNER_TEMP/release-assets/SHA256SUMS" >> "$GITHUB_STEP_SUMMARY"
       - name: Upload verified release assets
@@ -594,7 +590,7 @@ jobs:
         run: |
           set -euo pipefail
           [[ "$EXPECTED" =~ ^[a-f0-9]{64}$ ]]
-          actual="$(python3 -m scripts.ci.release_assets verify "$RUNNER_TEMP/release-assets" "$VERSION")"
+          actual="$(python3 -m scripts.ci.release_assets verify)"
           [[ "$actual" == "$EXPECTED" ]]
       - name: Extract release Docker metadata
         id: meta
@@ -671,7 +667,7 @@ jobs:
         run: |
           set -euo pipefail
           [[ "$EXPECTED" =~ ^[a-f0-9]{64}$ ]]
-          actual="$(python3 -m scripts.ci.release_assets verify "$RUNNER_TEMP/release-assets" "$VERSION")"
+          actual="$(python3 -m scripts.ci.release_assets verify)"
           [[ "$actual" == "$EXPECTED" ]]
       - name: Publish verified GitHub release
         id: release

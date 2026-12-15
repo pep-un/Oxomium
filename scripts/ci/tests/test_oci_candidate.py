@@ -4,10 +4,12 @@ import json
 import os
 from pathlib import Path
 import tempfile
+import io
+import tarfile
 import unittest
 from unittest.mock import patch
 
-from scripts.ci.oci_candidate import MANIFEST, CONFIG, pack, unpack, verify_layout
+from scripts.ci.oci_candidate import MANIFEST, CONFIG, main, pack, unpack, verify_layout, verify_runtime
 
 
 def descriptor(layout, content, media_type):
@@ -70,3 +72,38 @@ class CandidateTests(unittest.TestCase):
         (self.layout / "blobs" / "sha256" / self.digest.split(":")[1]).unlink()
         with self.assertRaisesRegex(ValueError, "blob"):
             verify_layout(self.layout)
+
+    def test_layout_directory_symlink(self):
+        real_blobs = self.root / "external-blobs"
+        (self.layout / "blobs").rename(real_blobs)
+        (self.layout / "blobs").symlink_to(real_blobs, target_is_directory=True)
+        with self.assertRaisesRegex(ValueError, "directory"):
+            verify_layout(self.layout)
+
+    def test_unexpected_archive_path(self):
+        archive = self.candidate / "oci.tar"
+        with tarfile.open(archive, "a") as tar:
+            member = tarfile.TarInfo("../outside")
+            member.size = 1
+            tar.addfile(member, io.BytesIO(b"x"))
+        checksum = hashlib.sha256(archive.read_bytes()).hexdigest()
+        self.meta["archive_sha256"] = checksum
+        (self.candidate / "candidate.json").write_text(json.dumps(self.meta), encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "archive member"):
+            self.verify()
+        self.assertFalse((self.root / "outside").exists())
+
+    def test_cli_rejects_path_and_image_arguments(self):
+        for command in (["pack", "/tmp/input", "/tmp/output"],
+                        ["runtime", "--help-image"], ["verify", "/tmp/input"]):
+            with self.subTest(command=command), patch("sys.argv", ["oci_candidate", *command]):
+                with self.assertRaises(SystemExit) as result:
+                    main()
+                self.assertEqual(result.exception.code, 2)
+
+    @patch("scripts.ci.oci_candidate.subprocess.check_output")
+    def test_fixed_runtime_image(self, inspect):
+        _, config_digest, layers = verify_layout(self.layout)
+        inspect.return_value = json.dumps([{"Id": config_digest, "RootFS": {"Layers": layers}}])
+        self.assertEqual(verify_runtime(self.layout), config_digest)
+        inspect.assert_called_once_with(["docker", "image", "inspect", "oxomium:validated"])

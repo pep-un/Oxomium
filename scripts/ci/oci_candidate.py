@@ -10,6 +10,8 @@ import subprocess
 import tarfile
 import tempfile
 
+from scripts.ci.ci_paths import checkout_version, ordinary_directory, ordinary_file, runner_temp
+
 MANIFEST = "application/vnd.oci.image.manifest.v1+json"
 CONFIG = "application/vnd.oci.image.config.v1+json"
 DIGEST = re.compile(r"sha256:[0-9a-f]{64}")
@@ -24,15 +26,13 @@ def require(condition, message):
 
 def sha256(path):
     """Return a streaming SHA-256 checksum, without a prefix."""
-    with Path(path).open("rb") as stream:
+    with ordinary_file(path).open("rb") as stream:
         return hashlib.file_digest(stream, "sha256").hexdigest()
 
 
 def read_json(path):
     """Read JSON from an ordinary file."""
-    path = Path(path)
-    require(path.is_file() and not path.is_symlink(), f"Missing or invalid file: {path.name}")
-    return json.loads(path.read_text(encoding="utf-8"))
+    return json.loads(ordinary_file(path).read_text(encoding="utf-8"))
 
 
 def blob(layout, descriptor):
@@ -49,7 +49,9 @@ def blob(layout, descriptor):
 
 def verify_layout(layout):
     """Verify index, manifest, config and every referenced layer."""
-    layout = Path(layout)
+    layout = ordinary_directory(layout)
+    ordinary_directory(layout / "blobs")
+    ordinary_directory(layout / "blobs" / "sha256")
     require(read_json(layout / "oci-layout") == {"imageLayoutVersion": "1.0.0"},
             "Invalid OCI layout")
     index = read_json(layout / "index.json")
@@ -87,9 +89,9 @@ def identity(version, attempt):
 
 def pack(layout, destination, version):
     """Verify and archive only the expected regular OCI files."""
-    layout, destination = Path(layout), Path(destination)
+    layout, destination = ordinary_directory(layout), Path(destination)
     digest, _, _ = verify_layout(layout)
-    destination.mkdir(parents=True, exist_ok=False)
+    destination.mkdir(exist_ok=False)
     archive = destination / "oci.tar"
     with tarfile.open(archive, "w") as tar:
         paths = [layout / "index.json", layout / "oci-layout",
@@ -109,7 +111,9 @@ def pack(layout, destination, version):
 
 def unpack(candidate, destination, version, attempt, digest, checksum):
     """Verify the producer outputs, transfer checksum and all OCI blobs."""
-    candidate, destination = Path(candidate), Path(destination)
+    candidate, destination = ordinary_directory(candidate), Path(destination)
+    require({path.name for path in candidate.iterdir()} == {"candidate.json", "oci.tar"},
+            "Unexpected or missing OCI candidate files")
     require(DIGEST.fullmatch(digest) and re.fullmatch(r"[a-f0-9]{64}", checksum),
             "Invalid expected digest or checksum")
     require(re.fullmatch(r"[1-9][0-9]*", attempt), "Invalid producer attempt")
@@ -119,7 +123,7 @@ def unpack(candidate, destination, version, attempt, digest, checksum):
     archive = candidate / "oci.tar"
     require(archive.is_file() and not archive.is_symlink() and sha256(archive) == checksum,
             "OCI transfer checksum mismatch")
-    destination.mkdir(parents=True, exist_ok=False)
+    destination.mkdir(exist_ok=False)
     seen = set()
     with tarfile.open(archive, "r:") as tar:
         for member in tar:
@@ -150,12 +154,12 @@ def verify_saved_config(archive, expected_config):
         raise ValueError(f"Imported image config differs in fields: {', '.join(differing)}")
 
 
-def verify_runtime(layout, image):
+def verify_runtime(layout):
     """Prove config content and layer identities, without equating Docker ID and OCI digest."""
     layout = Path(layout)
     _, config_digest, diff_ids = verify_layout(layout)
     expected_config = read_json(layout / "blobs" / "sha256" / config_digest.split(":")[1])
-    images = json.loads(subprocess.check_output(["docker", "image", "inspect", image]))
+    images = json.loads(subprocess.check_output(["docker", "image", "inspect", "oxomium:validated"]))
     require(len(images) == 1, "Unexpected Docker image")
     image_id = images[0]["Id"]
     require(isinstance(image_id, str) and DIGEST.fullmatch(image_id), "Invalid Docker image ID")
@@ -165,43 +169,40 @@ def verify_runtime(layout, image):
     if image_id != config_digest:
         with tempfile.TemporaryDirectory() as temporary:
             archive = Path(temporary) / "runtime.tar"
-            subprocess.run(["docker", "image", "save", "--output", str(archive), image], check=True)
+            subprocess.run(["docker", "image", "save", "--output", str(archive), "oxomium:validated"], check=True)
             verify_saved_config(archive, expected_config)
     return image_id
 
 
 def main():
-    """Command line interface for local Actions."""
+    """Use only the workflow's fixed locations and runtime image."""
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
-    pack_args = commands.add_parser("pack")
-    pack_args.add_argument("layout")
-    pack_args.add_argument("destination")
-    pack_args.add_argument("version")
+    commands.add_parser("pack")
     unpack_args = commands.add_parser("unpack")
-    for field in ("candidate", "destination", "version", "attempt", "digest", "checksum"):
+    for field in ("attempt", "digest", "checksum"):
         unpack_args.add_argument(field)
-    runtime_args = commands.add_parser("runtime")
-    runtime_args.add_argument("layout")
-    runtime_args.add_argument("image")
-    verify_args = commands.add_parser("verify")
-    verify_args.add_argument("layout")
+    commands.add_parser("runtime")
+    commands.add_parser("verify")
     args = parser.parse_args()
+    root = runner_temp()
     if args.command == "pack":
-        data = pack(args.layout, args.destination, args.version)
+        destination = root / "oci-candidate"
+        data = pack(root / "oxomium-oci", destination, checkout_version())
         with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
             for field in ("manifest_digest", "archive_sha256", "run_attempt", "version"):
                 output.write(f"{field}={data[field]}\n")
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
-            size = (Path(args.destination) / "oci.tar").stat().st_size
+            size = (destination / "oci.tar").stat().st_size
             summary.write(f"### OCI candidate\nSHA: {data['git_sha']}\n\n"
                           f"Digest: {data['manifest_digest']}\n\nArchive: {size} bytes\n")
     elif args.command == "unpack":
-        unpack(args.candidate, args.destination, args.version, args.attempt, args.digest, args.checksum)
+        unpack(root / "downloaded-oci", root / "validated-oci", checkout_version(),
+               args.attempt, args.digest, args.checksum)
     elif args.command == "runtime":
-        print(verify_runtime(args.layout, args.image))
+        print(verify_runtime(root / "validated-oci"))
     else:
-        print(verify_layout(args.layout)[0])
+        print(verify_layout(root / "validated-oci")[0])
 
 
 if __name__ == "__main__":

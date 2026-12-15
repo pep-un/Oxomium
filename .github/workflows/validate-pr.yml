@@ -302,7 +302,7 @@ jobs:
           skopeo copy --preserve-digests "oci:$RUNNER_TEMP/validated-oci" "oci:$RUNNER_TEMP/oxomium-copy:ci"
           skopeo inspect --raw "oci:$RUNNER_TEMP/oxomium-copy:ci" | cmp - "$manifest"
       - name: Test OCI runtime import and Compose
-        run: bash scripts/ci/test_image.sh "$RUNNER_TEMP/validated-oci"
+        run: bash scripts/ci/test_image.sh
       - name: Upload failure diagnostics
         if: failure()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
@@ -320,7 +320,7 @@ jobs:
           severity: CRITICAL,HIGH
           exit-code: 0
       - name: Verify scan output format
-        run: python3 scripts/ci/reports.py trivy-format "$RUNNER_TEMP/trivy-raw.json"
+        run: python3 -m scripts.ci.reports trivy-format
       - name: Remove raw scan report
         if: always()
         run: rm -f "$RUNNER_TEMP/trivy-raw.json"
@@ -329,11 +329,11 @@ jobs:
         with:
           image: oci-dir:${{ runner.temp }}/validated-oci
           format: cyclonedx-json
-          output-file: oxomium-ci.sbom.cdx.json
+          output-file: ${{ runner.temp }}/pr-image.sbom.cdx.json
           upload-artifact: false
           upload-release-assets: false
       - name: Check SBOM output
-        run: python3 scripts/ci/reports.py sbom oxomium-ci.sbom.cdx.json
+        run: python3 -m scripts.ci.reports pr-image-sbom
       - name: Summarize Job
         if: always()
         uses: ./.github/actions/job-summary

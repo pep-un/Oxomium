@@ -15,17 +15,11 @@ runs:
       with:
         python-version: ${{ inputs.python-version }}
         cache: pip
+        cache-dependency-path: |
+          requirements.txt
+          .github/requirements-ci*.txt
     - name: Install dependencies
       shell: bash
       env:
         EXTRA: ${{ inputs.extra }}
-      run: |
-        set -euo pipefail
-        python -m pip install --upgrade --only-binary=:all: pip
-        case "$EXTRA" in
-          none) extra=() ;;
-          pylint) extra=(pylint-django) ;;
-          coverage) extra=(coverage) ;;
-          *) echo "::error::Invalid dependency group"; exit 1 ;;
-        esac
-        python -m pip install --only-binary=:all: -r requirements.txt "${extra[@]}"
+      run: bash scripts/ci/install_dependencies.sh "$EXTRA"
