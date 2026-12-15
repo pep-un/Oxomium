@@ -1,4 +1,4 @@
-name: Deploy · Demo
+name: Deploy Demo
 
 on:
   workflow_call:
@@ -22,7 +22,7 @@ concurrency:
 
 jobs:
   deploy:
-    name: Rebuild demo
+    name: Deploy Demo
     runs-on: ubuntu-latest
     timeout-minutes: 35
     environment: demo

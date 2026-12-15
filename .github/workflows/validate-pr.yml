@@ -1,4 +1,5 @@
-name: CI · Pull Request
+name: Validate Pull Request
+run-name: "#${{ github.event.pull_request.number }} — ${{ github.event.pull_request.title || github.sha }}"
 
 on:
   pull_request:
@@ -10,7 +11,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: ci-pr-${{ github.event.pull_request.number }}
+  group: validate-pr-${{ github.event.pull_request.number }}
   cancel-in-progress: true
 
 env:
@@ -18,7 +19,7 @@ env:
 
 jobs:
   python_versions:
-    name: Python version configuration
+    name: Python Versions
     runs-on: ubuntu-latest
     timeout-minutes: 5
     outputs:
@@ -27,6 +28,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
       - name: Read Python versions
         id: versions
         shell: bash
@@ -51,6 +54,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
       - name: Set up Python ${{ matrix.python-version }}
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
@@ -78,6 +83,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
       - name: Set up Python ${{ matrix.python-version }}
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
@@ -102,11 +109,13 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
       - name: Dependency Review
         uses: actions/dependency-review-action@a1d282b36b6f3519aa1f3fc636f609c47dddb294 # v5
 
-  sonarqube:
-    name: SonarQube
+  sonar:
+    name: SonarCloud
     needs: python_versions
     runs-on: ubuntu-latest
     timeout-minutes: 20
@@ -117,6 +126,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           fetch-depth: 0
+          persist-credentials: false
       - name: Require SonarCloud token for repository pull requests
         if: ${{ env.SONAR_TOKEN == '' && github.event.pull_request.head.repo.full_name == github.repository }}
         run: |
@@ -153,8 +163,8 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
 
-  changes:
-    name: Detect Docker-file changes
+  detect_changes:
+    name: Detect Changes
     runs-on: ubuntu-latest
     timeout-minutes: 5
     outputs:
@@ -165,6 +175,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           fetch-depth: 0
+          persist-credentials: false
       - name: Detect Docker files
         id: filter
         env:
@@ -176,13 +187,13 @@ jobs:
           changed_files="$(git diff --name-only "$BASE_SHA" "$HEAD_SHA")"
           printf '%s\n' "$changed_files"
 
-          if printf '%s\n' "$changed_files" | grep -Eq             '^(Dockerfile$|\.dockerignore$|compose\.ya?ml$|\.env\.example$|docker/|deploy/|conformity/demo\.py$|conformity/management/commands/(initialize_demo|smoke_demo|loadframeworks|tagframeworks|describeframeworks)\.py$|conformity/fixtures/|oxomium/(settings|urls)\.py$|\.github/workflows/(ci-main|ci-pull-request|deploy-demo|release)\.yml$)'; then
+          if printf '%s\n' "$changed_files" | grep -Eq             '^(Dockerfile$|\.dockerignore$|compose\.ya?ml$|\.env\.example$|docker/|deploy/|conformity/demo\.py$|conformity/management/commands/(initialize_demo|smoke_demo|loadframeworks|tagframeworks|describeframeworks)\.py$|conformity/fixtures/|oxomium/(settings|urls)\.py$|\.github/workflows/(ci-main|ci-pull-request|validate-pr|validate-develop|deploy-demo|release)\.yml$)'; then
             echo "docker=true" >> "$GITHUB_OUTPUT"
           else
             echo "docker=false" >> "$GITHUB_OUTPUT"
           fi
 
-          if printf '%s\n' "$changed_files" | grep -Eq '^(Dockerfile|\.dockerignore|requirements\.txt|docker/|\.github/workflows/(release|docker-publish|ci-pull-request)\.yml$)'; then
+          if printf '%s\n' "$changed_files" | grep -Eq '^(Dockerfile|\.dockerignore|requirements\.txt|docker/|\.github/workflows/(release|docker-publish|publish-dev-image|ci-pull-request|validate-pr)\.yml$)'; then
             echo "oci=true" >> "$GITHUB_OUTPUT"
           else
             echo "oci=false" >> "$GITHUB_OUTPUT"
@@ -190,13 +201,15 @@ jobs:
 
   docker_lint:
     name: Docker Lint
-    needs: changes
-    if: ${{ needs.changes.outputs.docker == 'true' }}
+    needs: detect_changes
+    if: ${{ needs.detect_changes.outputs.docker == 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
       - name: Lint Dockerfile
         uses: hadolint/hadolint-action@06be81baf89a55ffd0e24b8f04a4185738dd3387 # v3.5.0
         with:
@@ -213,15 +226,17 @@ jobs:
           docker compose --env-file deploy/demo/.env -f deploy/demo/compose.yaml config --quiet
           rm deploy/demo/.env
 
-  demo_unit_tests:
-    name: Demo Unit Tests
-    needs: changes
-    if: ${{ needs.changes.outputs.docker == 'true' }}
+  deployment_tests:
+    name: Test Deployment Scripts
+    needs: detect_changes
+    if: ${{ needs.detect_changes.outputs.docker == 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
       - name: Check deployment script syntax
         run: |
           bash -n deploy/demo/rebuild-demo.sh
@@ -232,14 +247,16 @@ jobs:
         run: RUN_REAL_DOCKER_TESTS=1 python3 -m unittest discover -s deploy/demo/tests
 
   docker_build:
-    name: Docker Build
-    needs: changes
-    if: ${{ needs.changes.outputs.docker == 'true' }}
+    name: Build Image
+    needs: detect_changes
+    if: ${{ needs.detect_changes.outputs.docker == 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
       - name: Build candidate image
         run: docker build --tag oxomium:ci-demo .
       - name: Run Django system checks
@@ -249,15 +266,17 @@ jobs:
           docker run --rm -e SECRET_KEY --entrypoint python oxomium:ci-demo
           manage.py test conformity.tests.test_frameworks_bundle
 
-  oci_validation:
-    name: OCI Publication Validation
-    needs: changes
-    if: ${{ needs.changes.outputs.oci == 'true' }}
+  oci_check:
+    name: Check OCI
+    needs: detect_changes
+    if: ${{ needs.detect_changes.outputs.oci == 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
       - name: Build OCI image locally

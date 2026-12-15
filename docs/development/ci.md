@@ -19,10 +19,10 @@ To adopt or retire a Python version, update this file first. Pull-request job na
 
 | Workflow | Trigger | Purpose | Python policy | Docker policy |
 | --- | --- | --- | --- | --- |
-| `.github/workflows/ci-branch.yml` | Push to any branch except main and develop | Fast developer feedback | Current only | None |
-| `.github/workflows/ci-pull-request.yml` | Pull request targeting main or develop | Compatibility and merge gate | All supported versions | Lint/config, demo guard tests and candidate build when Docker files change |
+| `.github/workflows/validate-push.yml` | Push to any branch except main and develop | Fast developer feedback | Current only | None |
+| `.github/workflows/validate-pr.yml` | Pull request targeting main or develop | Compatibility and merge gate | All supported versions | Lint/config, demo guard tests and candidate build when Docker files change |
 | `.github/workflows/ci-main.yml` | Push to main or develop; manual retry | Canonical post-merge integration validation | Django/migrations on all supported versions; Pylint/Sonar on current | Full build, security scan and smoke test |
-| `.github/workflows/docker-publish.yml` | Manual `workflow_dispatch` | Explicit Docker Hub publication outside the release flow | N/A | Build and publish |
+| `.github/workflows/publish-dev-image.yml` | Manual `workflow_dispatch` | Explicit Docker Hub publication outside the release flow | N/A | Build and publish |
 | `.github/workflows/release.yml` | Called by successful main integration CI | Build, scan, push image, attach artifacts to draft, publish immutable release, then call demo CD | N/A | Release build and publication |
 | `.github/workflows/deploy-demo.yml` | `workflow_call` after successful release publication | Rebuild isolated demo with the published registry digest | N/A | Pull only; no build |
 
@@ -30,7 +30,7 @@ CI workflows are intentionally separated by event. A contributor should be able 
 
 ## Branch push CI
 
-`ci-branch.yml` runs on every push to a branch other than `main` or `develop`. Its purpose is fast feedback before or outside a pull request.
+`validate-push.yml` runs on every push to a branch other than `main` or `develop`. Its purpose is fast feedback before or outside a pull request.
 
 It runs Django tests, the migration consistency check and Pylint using the `current` Python version from `.github/ci-python-versions.json`.
 
@@ -38,7 +38,7 @@ Older runs for the same branch are cancelled when a newer commit is pushed, avoi
 
 ## Pull-request CI
 
-`ci-pull-request.yml` runs for pull requests targeting `main` or `develop` and is the merge gate.
+`validate-pr.yml` runs for pull requests targeting `main` or `develop` and is the merge gate.
 
 It runs:
 
@@ -52,14 +52,12 @@ The compatibility matrices use `fail-fast: false` so one incompatible version do
 
 ### Required status checks
 
-The current `main` ruleset requires:
+The target permanent-branch ruleset requires the following checks after the approved removal of the two Python 3.10 contexts. Do not merge this change before that administrative migration is verified:
 
-- Django (Python 3.10)
 - Django (Python 3.11)
 - Django (Python 3.12)
 - Django (Python 3.13)
 - Django (Python 3.14)
-- Pylint (Python 3.10)
 - Pylint (Python 3.11)
 - Pylint (Python 3.12)
 - Pylint (Python 3.13)
@@ -149,10 +147,10 @@ For this refactor, preserving merge-gate compatibility is more important than el
 
 When adding a check, classify it first:
 
-- every branch commit: `ci-branch.yml`, only for cheap immediate feedback;
-- before merge: `ci-pull-request.yml`;
+- every branch commit: `validate-push.yml`, only for cheap immediate feedback;
+- before merge: `validate-pr.yml`;
 - canonical integration verification: `ci-main.yml`;
-- release/publication: `release.yml` or `docker-publish.yml`.
+- release/publication: `release.yml` or `publish-dev-image.yml`.
 
 When changing Python support:
 
@@ -192,7 +190,7 @@ docker compose --project-directory . -f deploy/docker/integrated-nginx.yaml conf
 hadolint Dockerfile
 ~~~
 
-The full Docker build, vulnerability scan and runtime smoke test are performed on `main`. The actual demo deployment is checked after release publication using HTTPS health and the expected image digest. The restricted SSH connectivity probe is manual only.
+The full Docker build, vulnerability scan and runtime smoke test are performed on `main`. The actual demo deployment is checked after release publication using HTTPS health and the expected image digest. The standalone SSH connectivity probe has been removed; deployment restrictions and guard tests remain.
 
 ## Publication and recovery
 

@@ -1,4 +1,5 @@
-name: CI · Branch Push
+name: Validate Push
+run-name: "${{ github.ref_name }} — ${{ github.event.head_commit.message || github.sha }}"
 
 on:
   push:
@@ -10,7 +11,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: ci-branch-${{ github.ref }}
+  group: validate-push-${{ github.ref }}
   cancel-in-progress: true
 
 env:
@@ -18,7 +19,7 @@ env:
 
 jobs:
   python_versions:
-    name: Python version configuration
+    name: Python Versions
     runs-on: ubuntu-latest
     timeout-minutes: 5
     outputs:
@@ -26,6 +27,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
       - name: Read Python versions
         id: versions
         shell: bash
@@ -36,13 +39,15 @@ jobs:
           echo "current=$current" >> "$GITHUB_OUTPUT"
 
   django:
-    name: Branch Django (Python ${{ needs.python_versions.outputs.current }})
+    name: Django Tests
     needs: python_versions
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
       - name: Set up Python ${{ needs.python_versions.outputs.current }}
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
@@ -58,13 +63,15 @@ jobs:
         run: python manage.py makemigrations --check --dry-run
 
   pylint:
-    name: Branch Pylint (Python ${{ needs.python_versions.outputs.current }})
+    name: Pylint
     needs: python_versions
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
       - name: Set up Python ${{ needs.python_versions.outputs.current }}
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:

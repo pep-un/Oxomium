@@ -1,4 +1,5 @@
-name: Docker Publish
+name: Publish Development Image
+run-name: "${{ github.ref_name }} — Manual publication"
 
 # Manual development images use a separate tag namespace from releases.
 on:
@@ -9,11 +10,15 @@ permissions:
 
 jobs:
   docker_publish:
-    name: Docker Publish
+    name: Build and Publish Image
+    if: github.ref_type == 'branch'
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
       - name: Log in to Docker Hub
         uses: docker/login-action@81c6f93d4bc991e510b342a00b419b3bb4efc5c6 # v4.7.0
