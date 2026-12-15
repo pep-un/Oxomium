@@ -28,14 +28,7 @@ container="$("${compose[@]}" ps -q web)"
 headers="$(mktemp "$RUNNER_TEMP/root-headers-XXXXXX")"
 status="$(curl -q --silent --show-error --max-time 10 --output /dev/null --dump-header "$headers" --write-out '%{http_code}' http://127.0.0.1:3000/)"
 [[ "$status" == 302 ]] || { echo "::error::Root returned HTTP $status, expected 302"; exit 1; }
-tr -d '\r' < "$headers" | grep -Eiq '^Location: /accounts/login/\?next=/
-rm -f "$headers"
-for path in /accounts/login/ /static/admin/css/base.css; do
-  status="$(curl -q --silent --show-error --max-time 10 --output /dev/null --write-out '%{http_code}' "http://127.0.0.1:3000$path")"
-  [[ "$status" == 200 ]] || { echo "::error::$path returned HTTP $status, expected 200"; exit 1; }
-done
-printf '### Test Image\nVerified Docker runtime image ID %s; Compose used --no-build; root/login/static HTTP checks passed.\n' "$image_id" >> "$GITHUB_STEP_SUMMARY"
- || { echo '::error::Unexpected root redirect'; exit 1; }
+tr -d '\r' < "$headers" | grep -Eiq '^Location: /accounts/login/\?next=/$' || { echo '::error::Unexpected root redirect'; exit 1; }
 rm -f "$headers"
 for path in /accounts/login/ /static/admin/css/base.css; do
   status="$(curl -q --silent --show-error --max-time 10 --output /dev/null --write-out '%{http_code}' "http://127.0.0.1:3000$path")"
