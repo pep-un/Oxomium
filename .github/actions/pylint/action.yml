@@ -1,0 +1,21 @@
+name: Lint Python
+description: Run the existing Pylint checks
+inputs:
+  version:
+    description: Python version
+    required: true
+runs:
+  using: composite
+  steps:
+    - uses: ./.github/actions/setup-python
+      with:
+        version: ${{ inputs.version }}
+        extras: pylint-django
+    - name: Analyse Python code
+      shell: bash
+      run: >-
+        pylint -E --load-plugins pylint_django
+        --django-settings-module=oxomium
+        --ignore-paths='.*/migrations/'
+        --ignore=__init__.py,manage.py
+        $(git ls-files '*.py')

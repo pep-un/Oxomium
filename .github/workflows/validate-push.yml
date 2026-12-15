@@ -1,0 +1,54 @@
+name: Validate Push
+run-name: ${{ github.ref_name }} — ${{ github.event.head_commit.message || github.sha }}
+
+on:
+  push:
+    branches-ignore: [main, develop]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-push-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  SECRET_KEY: ci-only-not-for-production
+
+jobs:
+  python_versions:
+    name: Python Versions
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      current: ${{ steps.versions.outputs.current }}
+      supported: ${{ steps.versions.outputs.supported }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: {persist-credentials: false}
+      - id: versions
+        uses: ./.github/actions/python-versions
+
+  django:
+    name: Django Tests
+    needs: python_versions
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: {persist-credentials: false}
+      - uses: ./.github/actions/django-tests
+        with:
+          version: ${{ needs.python_versions.outputs.current }}
+
+  pylint:
+    name: Pylint
+    needs: python_versions
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: {persist-credentials: false}
+      - uses: ./.github/actions/pylint
+        with:
+          version: ${{ needs.python_versions.outputs.current }}

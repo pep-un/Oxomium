@@ -1,4 +1,4 @@
-name: Deploy · Demo
+name: Deploy Demo
 
 on:
   workflow_call:
@@ -19,10 +19,11 @@ permissions:
 concurrency:
   group: demo-deployment
   cancel-in-progress: false
+  queue: max
 
 jobs:
   deploy:
-    name: Rebuild demo
+    name: Deploy Demo
     runs-on: ubuntu-latest
     timeout-minutes: 35
     environment: demo
@@ -49,6 +50,14 @@ jobs:
           [[ "$port" =~ ^[1-9][0-9]{0,4}$ ]] && (( port <= 65535 ))
           [[ "${DEMO_DEPLOY_PATH:-/opt/docker/rootless/oxomium-demo}" == /opt/docker/rootless/oxomium-demo ]]
           [[ "$DEMO_HEALTHCHECK_URL" =~ ^https://[A-Za-z0-9.-]+(:[0-9]+)?/demo-health/$ ]]
+      - name: Reject stale deployment
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          [[ "$GITHUB_REF" == refs/heads/main && "$GITHUB_SHA" == "$RELEASE_SHA" ]]
+          [[ "$(gh api "repos/$GH_REPO/git/ref/heads/main" --jq .object.sha)" == "$RELEASE_SHA" ]]
       - name: Configure pinned SSH identity
         shell: bash
         env:
@@ -72,7 +81,7 @@ jobs:
             -o GlobalKnownHostsFile=/dev/null -o ConnectTimeout=15 \
             "$DEMO_SSH_USER@$DEMO_HOST" \
             "trigger $IMAGE_REF $RELEASE_SHA $PUBLISHED_AT"
-      - name: Verify published HTTPS application
+      - name: Verify Deployment
         shell: bash
         run: |
           set -euo pipefail

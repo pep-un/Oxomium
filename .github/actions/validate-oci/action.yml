@@ -1,0 +1,26 @@
+name: Validate OCI candidate
+description: Check revision, version, raw manifest and every referenced blob
+inputs:
+  digest:
+    description: Expected OCI manifest digest
+    default: ''
+outputs:
+  digest:
+    description: Verified OCI manifest digest
+    value: ${{ steps.verify.outputs.digest }}
+runs:
+  using: composite
+  steps:
+    - name: Install Skopeo
+      shell: bash
+      run: |
+        if ! command -v skopeo >/dev/null; then
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends skopeo
+        fi
+    - name: Verify candidate
+      id: verify
+      shell: bash
+      env:
+        EXPECTED_DIGEST: ${{ inputs.digest }}
+      run: bash scripts/validate-oci.sh "$RUNNER_TEMP/candidate" "$EXPECTED_DIGEST"

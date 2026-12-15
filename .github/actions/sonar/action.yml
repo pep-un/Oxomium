@@ -1,0 +1,26 @@
+name: Scan with SonarCloud
+description: Run coverage and enforce the quality gate
+inputs:
+  version:
+    description: Python version
+    required: true
+runs:
+  using: composite
+  steps:
+    - uses: ./.github/actions/setup-python
+      with:
+        version: ${{ inputs.version }}
+        extras: coverage
+    - name: Run coverage tests
+      shell: bash
+      run: |
+        coverage run manage.py test
+        coverage run --append -m unittest discover -s deploy/demo/tests
+        coverage report --include='conformity/demo.py,conformity/management/commands/initialize_demo.py,conformity/management/commands/smoke_demo.py' --show-missing
+        coverage xml
+    - name: SonarCloud Scan
+      uses: SonarSource/sonarqube-scan-action@70bad232163b09d998ea0707ee80c0ec80798c16 # v8
+      with:
+        args: -Dsonar.qualitygate.wait=true -Dsonar.qualitygate.timeout=300
+      env:
+        GITHUB_TOKEN: ${{ github.token }}

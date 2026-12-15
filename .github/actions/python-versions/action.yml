@@ -1,0 +1,20 @@
+name: Read Python versions
+description: Read the shared version policy
+outputs:
+  current:
+    description: Current Python version
+    value: ${{ steps.versions.outputs.current }}
+  supported:
+    description: Supported Python versions
+    value: ${{ steps.versions.outputs.supported }}
+runs:
+  using: composite
+  steps:
+    - id: versions
+      shell: bash
+      run: |
+        current="$(jq -er '.current' .github/ci-python-versions.json)"
+        jq -e --arg current "$current" '.supported | index($current) != null' .github/ci-python-versions.json >/dev/null
+        echo "current=$current" >> "$GITHUB_OUTPUT"
+        echo "supported=$(jq -c '.supported' .github/ci-python-versions.json)" >> "$GITHUB_OUTPUT"
+        printf 'Revision: `%s`\n\nCurrent Python: %s\n\nSupported: %s\n' "$(git rev-parse HEAD)" "$current" "$(jq -c '.supported' .github/ci-python-versions.json)" >> "$GITHUB_STEP_SUMMARY"

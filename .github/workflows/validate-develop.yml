@@ -1,0 +1,137 @@
+name: Validate Develop
+run-name: ${{ github.event_name == 'workflow_dispatch' && 'develop — Manual validation' || format('develop — {0}', github.event.head_commit.message || github.sha) }}
+
+on:
+  push:
+    branches: [develop]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: integration-refs/heads/develop
+  cancel-in-progress: false
+  queue: max
+
+env:
+  SECRET_KEY: ci-only-not-for-production
+
+jobs:
+  python_versions:
+    name: Python Versions
+    if: github.ref == 'refs/heads/develop'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      current: ${{ steps.versions.outputs.current }}
+      supported: ${{ steps.versions.outputs.supported }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: {persist-credentials: false}
+      - id: versions
+        uses: ./.github/actions/python-versions
+
+  django:
+    name: Django (Python ${{ matrix.python-version }})
+    needs: python_versions
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        python-version: ${{ fromJSON(needs.python_versions.outputs.supported) }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: {persist-credentials: false}
+      - uses: ./.github/actions/django-tests
+        with:
+          version: ${{ matrix.python-version }}
+
+  pylint:
+    name: Pylint
+    needs: python_versions
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: {persist-credentials: false}
+      - uses: ./.github/actions/pylint
+        with:
+          version: ${{ needs.python_versions.outputs.current }}
+
+  docker_lint:
+    name: Docker Lint
+    if: github.ref == 'refs/heads/develop'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: {persist-credentials: false}
+      - uses: ./.github/actions/docker-lint
+
+  deployment_tests:
+    name: Test Deployment Scripts
+    if: github.ref == 'refs/heads/develop'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: {persist-credentials: false}
+      - uses: ./.github/actions/deployment-tests
+
+  docker_build:
+    name: Build Image
+    if: github.ref == 'refs/heads/develop'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      digest: ${{ steps.build.outputs.digest }}
+      artifact: ${{ steps.upload.outputs.artifact-id }}
+      attempt: ${{ github.run_attempt }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: {persist-credentials: false}
+      - id: build
+        uses: ./.github/actions/build-oci
+      - name: Upload immutable candidate
+        id: upload
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: oci-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/candidate
+          compression-level: 0
+          retention-days: 14
+          if-no-files-found: error
+
+  docker_test:
+    name: Test Image
+    needs: docker_build
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: {persist-credentials: false}
+      - uses: ./.github/actions/load-oci
+        with:
+          artifact: ${{ needs.docker_build.outputs.artifact }}
+          digest: ${{ needs.docker_build.outputs.digest }}
+      - uses: ./.github/actions/test-image
+
+  docker_scan:
+    name: Scan Image
+    needs: docker_build
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      report: ${{ steps.scan.outputs.report }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: {persist-credentials: false}
+      - uses: ./.github/actions/load-oci
+        with:
+          artifact: ${{ needs.docker_build.outputs.artifact }}
+          digest: ${{ needs.docker_build.outputs.digest }}
+      - id: scan
+        uses: ./.github/actions/scan-oci

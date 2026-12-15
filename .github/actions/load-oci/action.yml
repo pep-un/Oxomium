@@ -1,0 +1,29 @@
+name: Download OCI candidate
+description: Retrieve the immutable artifact by ID and validate it
+inputs:
+  artifact:
+    description: Artifact ID from Build Image
+    required: true
+  digest:
+    description: OCI digest from Build Image
+    required: true
+runs:
+  using: composite
+  steps:
+    - name: Require artifact identity
+      shell: bash
+      env:
+        ARTIFACT: ${{ inputs.artifact }}
+        DIGEST: ${{ inputs.digest }}
+      run: |
+        [[ "$ARTIFACT" =~ ^[0-9]+$ ]]
+        [[ "$DIGEST" =~ ^sha256:[0-9a-f]{64}$ ]]
+    - name: Download candidate by ID
+      uses: actions/download-artifact@70fc10c6e5e1ce46ad2ea6f2b72d43f7d47b13c3 # v8.0.0
+      with:
+        artifact-ids: ${{ inputs.artifact }}
+        path: ${{ runner.temp }}/candidate
+        digest-mismatch: error
+    - uses: ./.github/actions/validate-oci
+      with:
+        digest: ${{ inputs.digest }}

@@ -4,7 +4,7 @@ Refs #158 and #184. The demo is disposable: each successfully published release 
 
 ## Architecture and trust boundary
 
-The release job scans/publishes the exact image and passes its registry digest to the reusable CD workflow. SSH account `oxomium-demo` can only submit `trigger IMAGE_REF RELEASE_SHA PUBLISHED_AT` through a root-owned forced command. The command connects to `/run/oxomium-demo/deploy.sock`, a root-controlled systemd Unix socket. The activated service authenticates the peer UID, independently validates the fixed request grammar, executes the common reconstruction as `docker-rootless` and returns the actual exit status. It never evaluates request text as shell code. Logs go to the journal. Both release and nightly executions share the same lock.
+The Release workflow scans and publishes the exact OCI candidate and passes its verified registry digest to Deploy Demo. SSH account `oxomium-demo` can only submit `trigger IMAGE_REF RELEASE_SHA PUBLISHED_AT` through a root-owned forced command. The command connects to `/run/oxomium-demo/deploy.sock`, a root-controlled systemd Unix socket. The activated service authenticates the peer UID, independently validates the fixed request grammar, executes the common reconstruction as `docker-rootless` and returns the actual exit status. It never evaluates request text as shell code. Logs go to the journal. Both release and nightly executions share the same lock.
 
 The existing shared rootless Docker daemon is the only permitted engine. The SSH identity has no Docker socket, sudo, deployment configuration or writable home access. The runtime identity, by contrast, necessarily has authority over all workloads on its shared daemon. Rootless is not a VM; other workloads and the kernel are shared. Do not deploy until the residual shared-daemon risk, network isolation and disk budget have been reviewed.
 
@@ -135,9 +135,9 @@ Nightly uses state/deployed-release. A failed destructive rebuild leaves state/r
 
 ## CI evidence and acceptance
 
-The ordinary PR pipeline separates Docker Lint (Hadolint and Compose validation), Docker Build (candidate image and Django system checks), and Demo Unit Tests (shell syntax, simulated failures, real Compose and foreign bind-consumer guard tests). Main CI keeps the existing Docker Validation check for image build, vulnerability scanning and application smoke testing, with separate lint and demo tests. Existing SonarCloud thresholds remain unchanged.
+Validate Pull Request separates Docker Lint, Build Image, Test Deployment Scripts (including disposable Docker guard tests) and Check OCI. Validate Develop and Release run Docker Lint, Test Deployment Scripts, Build Image, Test Image and Scan Image. Existing SonarCloud thresholds remain unchanged.
 
-Full demo deployment is verified on the real demo server after successful release publication. The deployment workflow checks HTTPS health and the expected image digest. The restricted SSH connectivity probe remains available manually. Pull requests do not contact the demo server. The former isolated full reconstruction harness is no longer run or maintained.
+Full demo deployment is verified on the real demo server after successful release publication. The deployment workflow checks HTTPS health and the expected image digest. There is no standalone Actions SSH probe. Pull requests do not contact the demo server. The former isolated full reconstruction harness is no longer run or maintained.
 
 Before authorizing the first public deployment, perform a controlled acceptance test on the prepared demo installation using an approved compatible image pinned by digest. Confirm the target and disposable-data scope, the SSH restriction, Nginx/TLS, initial reconstruction, effective resource limits and isolation, account/fixture readiness, a nightly reset and data/media/session removal, and the survival of unrelated containers. Keep the nightly timer disabled until a successful initial deployment is recorded. Do not mark the acceptance criteria complete solely because lint, build and unit tests pass.
 
