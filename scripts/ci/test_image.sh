@@ -1,10 +1,11 @@
 #!/usr/bin/env bash
 # Run Compose against the verified OCI candidate without rebuilding.
 set -euo pipefail
-layout="$1"
+[[ $# == 0 ]] || { echo "::error::Unexpected image test arguments"; exit 1; }
+layout="$RUNNER_TEMP/validated-oci"
 image="oxomium:validated"
 skopeo copy "oci:$layout" "docker-daemon:$image"
-image_id="$(python3 scripts/ci/oci_candidate.py runtime "$layout" "$image")"
+image_id="$(python3 -m scripts.ci.oci_candidate runtime)"
 docker run --rm -e SECRET_KEY --entrypoint python "$image" manage.py check
 cp .env.example .env
 override="$(mktemp "$RUNNER_TEMP/compose-override-XXXXXX.yaml")"

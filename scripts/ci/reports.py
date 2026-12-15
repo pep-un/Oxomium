@@ -1,7 +1,7 @@
 """Validate and sanitize scan and SBOM reports before publication."""
 import argparse
 import json
-from pathlib import Path
+from scripts.ci.ci_paths import checkout_version, ordinary_directory, ordinary_file, runner_temp
 
 SEVERITIES = {"UNKNOWN", "LOW", "MEDIUM", "HIGH", "CRITICAL"}
 VULNERABILITY_FIELDS = {
@@ -19,7 +19,7 @@ def require(condition, message):
 
 def load(path):
     """Load a JSON report."""
-    return json.loads(Path(path).read_text(encoding="utf-8"))
+    return json.loads(ordinary_file(path).read_text(encoding="utf-8"))
 
 
 def sanitize_trivy(data):
@@ -68,19 +68,25 @@ def validate_sbom(data):
 
 
 def main():
-    """Check or sanitize a report; blocking scans exit nonzero."""
+    """Check only the fixed reports produced by the workflow."""
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("kind", choices=("trivy", "trivy-format", "sbom"))
-    parser.add_argument("input")
-    parser.add_argument("output", nargs="?")
+    parser.add_argument("kind", choices=("trivy", "trivy-format", "image-sbom",
+                                         "source-sbom", "pr-image-sbom"))
     args = parser.parse_args()
-    data = load(args.input)
-    if args.kind == "sbom":
-        validate_sbom(data)
+    root = runner_temp()
+    if args.kind == "image-sbom":
+        directory = ordinary_directory(root / "generated")
+        validate_sbom(load(directory / f"oxomium-{checkout_version()}-docker.sbom.cdx.json"))
+    elif args.kind == "source-sbom":
+        directory = ordinary_directory(root / "generated")
+        validate_sbom(load(directory / f"oxomium-{checkout_version()}.sbom.cdx.json"))
+    elif args.kind == "pr-image-sbom":
+        validate_sbom(load(root / "pr-image.sbom.cdx.json"))
     else:
-        sanitized, blocked = sanitize_trivy(data)
-        if args.output:
-            Path(args.output).write_text(json.dumps(sanitized, indent=2) + "\n", encoding="utf-8")
+        sanitized, blocked = sanitize_trivy(load(root / "trivy-raw.json"))
+        if args.kind == "trivy":
+            with (root / "trivy-report.json").open("x", encoding="utf-8") as output:
+                output.write(json.dumps(sanitized, indent=2) + "\n")
         print(f"Trivy blocking findings: {blocked}")
         if args.kind == "trivy":
             require(blocked == 0, "Blocking vulnerability or secret findings")

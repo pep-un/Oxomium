@@ -45,7 +45,7 @@ runs:
     - name: Verify and package candidate
       id: pack
       shell: bash
-      run: python3 scripts/ci/oci_candidate.py pack "$RUNNER_TEMP/oxomium-oci" "$RUNNER_TEMP/oci-candidate" "$(cat VERSION)"
+      run: python3 -m scripts.ci.oci_candidate pack
     - name: Upload OCI candidate
       id: upload
       uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9

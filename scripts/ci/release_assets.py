@@ -1,8 +1,8 @@
 """Create and verify the exact versioned release asset set."""
 import argparse
-from pathlib import Path
 import re
 
+from scripts.ci.ci_paths import checkout_version, ordinary_directory, runner_temp
 from scripts.ci.oci_candidate import sha256
 from scripts.ci.reports import load, sanitize_trivy, validate_sbom
 
@@ -18,7 +18,7 @@ def asset_names(version):
 
 def asset_checksums(directory, version, verify=False):
     """Require the exact asset set, valid reports and matching checksums."""
-    directory = Path(directory)
+    directory = ordinary_directory(directory)
     names = asset_names(version)
     expected = set(names) | ({"SHA256SUMS"} if verify else set())
     if {path.name for path in directory.iterdir()} != expected:
@@ -39,7 +39,8 @@ def asset_checksums(directory, version, verify=False):
         if checksum_path.read_text(encoding="utf-8") != checksums:
             raise ValueError("Release asset checksums do not match")
     else:
-        checksum_path.write_text(checksums, encoding="utf-8")
+        with checksum_path.open("x", encoding="utf-8") as output:
+            output.write(checksums)
     return sha256(checksum_path)
 
 
@@ -47,10 +48,9 @@ def main():
     """Generate or verify the release checksums."""
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("command", choices=("generate", "verify"))
-    parser.add_argument("directory")
-    parser.add_argument("version")
     args = parser.parse_args()
-    print(asset_checksums(args.directory, args.version, args.command == "verify"))
+    print(asset_checksums(runner_temp() / "release-assets", checkout_version(),
+                          args.command == "verify"))
 
 
 if __name__ == "__main__":
