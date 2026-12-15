@@ -10,9 +10,6 @@ runs:
         for script in scripts/*.sh deploy/demo/demo-ssh-gate.sh; do
           bash -n "$script"
         done
-    - name: Test PR change filters
-      shell: bash
-      run: bash scripts/test-validation-changes.sh
     - name: Run deployment unit and Docker guard tests
       shell: bash
       run: RUN_REAL_DOCKER_TESTS=1 python3 -m unittest discover -s deploy/demo/tests

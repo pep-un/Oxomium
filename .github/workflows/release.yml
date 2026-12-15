@@ -1,58 +1,220 @@
-name: Verify Publication Block
-run-name: Isolated publication gate verification
+name: Verify OCI Candidate
+run-name: Non-publishing candidate verification
+
 on:
   push:
     branches: [feature/260-native-oci-verification]
+
 permissions:
   contents: read
+
+concurrency:
+  group: isolated-oci-verification
+  cancel-in-progress: false
+  queue: max
+
+env:
+  SECRET_KEY: ci-only-not-for-production
+
 jobs:
   check_version:
     name: Check Release Version
+    if: github.ref == 'refs/heads/feature/260-native-oci-verification'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     outputs:
-      publish: ${{ steps.version.outputs.publish }}
-      publication_allowed: ${{ steps.version.outputs.publication_allowed }}
-      tag: ${{ steps.version.outputs.tag }}
-      version: ${{ steps.version.outputs.version }}
-      prefix: ${{ steps.version.outputs.prefix }}
+      package_assets: 'true'
+      prefix: oxomium-verification
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with: {persist-credentials: false, fetch-depth: 0}
       - name: Determine release eligibility
         id: version
         shell: bash
-        env:
-          GH_TOKEN: ${{ github.token }}
-          GH_REPO: ${{ github.repository }}
         run: |
-          # Maintainer decision: no automatic official publication until draft preflight is approved.
-          echo "publication_allowed=false" >> "$GITHUB_OUTPUT"
+          echo 'Automatic official publication is disabled pending maintainer approval. This run validates and prepares temporary assets only.' >> "$GITHUB_STEP_SUMMARY"
           tag="v$(cat VERSION)"
           [[ "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+ ]]
           bash scripts/validate_release_tag.sh "$tag"
           printf 'Revision: `%s`\n\nVersion: %s\n' "$(git rev-parse HEAD)" "$tag" >> "$GITHUB_STEP_SUMMARY"
-          printf 'publish=true\ntag=%s\nversion=%s\nprefix=oxomium-%s\n' "$tag" "${tag#v}" "${tag#v}" >> "$GITHUB_OUTPUT"
-          echo 'Automatic publication is disabled pending approval of a read-only draft-check solution. Validation and packaging continue.' >> "$GITHUB_STEP_SUMMARY"
+          if git show-ref --verify --quiet "refs/tags/$tag"; then
+            echo "package_assets=false" >> "$GITHUB_OUTPUT"
+            echo 'Version already tagged: validation continues, packaging skipped.' >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          printf 'package_assets=true\nprefix=oxomium-%s\n' "${tag#v}" >> "$GITHUB_OUTPUT"
 
-  publish_image:
-    name: Would Publish Image
+  docker_build:
+    name: Build Image
+    if: github.ref == 'refs/heads/feature/260-native-oci-verification'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      digest: ${{ steps.build.outputs.digest }}
+      artifact: ${{ steps.upload.outputs.artifact-id }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: {persist-credentials: false}
+      - id: build
+        uses: ./.github/actions/build-oci
+      - name: Upload immutable candidate
+        id: upload
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: oci-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/candidate
+          compression-level: 0
+          retention-days: 14
+          if-no-files-found: error
+
+  docker_test:
+    name: Test Image
+    needs: docker_build
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: {persist-credentials: false}
+      - uses: ./.github/actions/load-oci
+        with:
+          artifact: ${{ needs.docker_build.outputs.artifact }}
+          digest: ${{ needs.docker_build.outputs.digest }}
+      - uses: ./.github/actions/test-image
+
+  docker_scan:
+    name: Scan Image
+    needs: docker_build
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      report: ${{ steps.scan.outputs.report }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: {persist-credentials: false}
+      - uses: ./.github/actions/load-oci
+        with:
+          artifact: ${{ needs.docker_build.outputs.artifact }}
+          digest: ${{ needs.docker_build.outputs.digest }}
+      - id: scan
+        uses: ./.github/actions/scan-oci
+
+  build_tarball:
+    name: Build Tarball
     needs: check_version
-    if: ${{ needs.check_version.outputs.publish == 'true' && needs.check_version.outputs.publication_allowed == 'true' }}
+    if: ${{ needs.check_version.outputs.package_assets == 'true' }}
     runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      artifact: ${{ steps.upload.outputs.artifact-id }}
     steps:
-      - run: |
-          echo "::error::Publication blocker did not work"
-          exit 1
-  publish_release:
-    name: Would Publish Release
-    needs: publish_image
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: {persist-credentials: false}
+      - name: Archive source
+        env:
+          PREFIX: ${{ needs.check_version.outputs.prefix }}
+        run: git archive --format=tar.gz --prefix="$PREFIX/" --output="$PREFIX.tar.gz" HEAD
+      - name: Upload source-tarball
+        id: upload
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: source-tarball-${{ github.run_attempt }}
+          path: ${{ needs.check_version.outputs.prefix }}.tar.gz
+          retention-days: 14
+          if-no-files-found: error
+
+  image_sbom:
+    name: Generate Image SBOM
+    needs: [check_version, docker_build]
+    if: ${{ needs.check_version.outputs.package_assets == 'true' }}
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      artifact: ${{ steps.upload.outputs.artifact-id }}
     steps:
-      - run: exit 1
-  deploy_demo:
-    name: Would Deploy Demo
-    needs: publish_release
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: {persist-credentials: false}
+      - uses: ./.github/actions/load-oci
+        with:
+          artifact: ${{ needs.docker_build.outputs.artifact }}
+          digest: ${{ needs.docker_build.outputs.digest }}
+      - name: Generate CycloneDX SBOM
+        uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56 # v0.24.4
+        with:
+          image: oci-dir:${{ runner.temp }}/candidate/oci
+          format: cyclonedx-json
+          output-file: ${{ needs.check_version.outputs.prefix }}-docker.sbom.cdx.json
+          upload-artifact: false
+          upload-release-assets: false
+      - name: Upload image-sbom
+        id: upload
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: image-sbom-${{ github.run_attempt }}
+          path: ${{ needs.check_version.outputs.prefix }}-docker.sbom.cdx.json
+          retention-days: 14
+          if-no-files-found: error
+
+  source_sbom:
+    name: Generate Source SBOM
+    needs: [check_version, build_tarball]
+    if: ${{ needs.check_version.outputs.package_assets == 'true' }}
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      artifact: ${{ steps.upload.outputs.artifact-id }}
     steps:
-      - run: exit 1
+      - uses: actions/download-artifact@70fc10c6e5e1ce46ad2ea6f2b72d43f7d47b13c3 # v8.0.0
+        with:
+          artifact-ids: ${{ needs.build_tarball.outputs.artifact }}
+          path: .
+          digest-mismatch: error
+      - name: Generate CycloneDX SBOM
+        uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56 # v0.24.4
+        with:
+          file: ${{ needs.check_version.outputs.prefix }}.tar.gz
+          format: cyclonedx-json
+          output-file: ${{ needs.check_version.outputs.prefix }}.sbom.cdx.json
+          upload-artifact: false
+          upload-release-assets: false
+      - name: Upload source-sbom
+        id: upload
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: source-sbom-${{ github.run_attempt }}
+          path: ${{ needs.check_version.outputs.prefix }}.sbom.cdx.json
+          retention-days: 14
+          if-no-files-found: error
+
+  checksums:
+    name: Generate Checksums
+    needs: [check_version, build_tarball, image_sbom, source_sbom, docker_scan]
+    if: ${{ needs.check_version.outputs.package_assets == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Download verified assets
+        uses: actions/download-artifact@70fc10c6e5e1ce46ad2ea6f2b72d43f7d47b13c3 # v8.0.0
+        with:
+          artifact-ids: ${{ needs.build_tarball.outputs.artifact }},${{ needs.image_sbom.outputs.artifact }},${{ needs.source_sbom.outputs.artifact }},${{ needs.docker_scan.outputs.report }}
+          path: assets
+          merge-multiple: true
+          digest-mismatch: error
+      - name: Validate reports and calculate SHA-256 checksums
+        shell: bash
+        working-directory: assets
+        env:
+          PREFIX: ${{ needs.check_version.outputs.prefix }}
+        run: |
+          tar -tzf "$PREFIX.tar.gz" >/dev/null
+          jq -se 'length == 2 and all(.[]; .bomFormat == "CycloneDX" and (.components | type == "array" and length > 0))' "$PREFIX.sbom.cdx.json" "$PREFIX-docker.sbom.cdx.json" >/dev/null
+          mv trivy.json "$PREFIX-trivy.json"
+          jq -e '(.Results | type == "array" and length > 0)
+            and all(.Results[]; (.Secrets | length == 0) and all((.Vulnerabilities // [])[]; .Severity != "HIGH" and .Severity != "CRITICAL"))' "$PREFIX-trivy.json" >/dev/null
+          sha256sum -- "$PREFIX.tar.gz" "$PREFIX.sbom.cdx.json" "$PREFIX-docker.sbom.cdx.json" "$PREFIX-trivy.json" > SHA256SUMS
+      - name: Upload release-assets
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: release-assets-${{ github.run_attempt }}
+          path: assets/
+          retention-days: 14
+          if-no-files-found: error
