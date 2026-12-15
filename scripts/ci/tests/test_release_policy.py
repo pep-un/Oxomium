@@ -1,9 +1,11 @@
 """Pure publication policy tests; no network or publication."""
 import os
+import tempfile
+from pathlib import Path
 import unittest
 from unittest.mock import patch
 
-from scripts.ci.release_policy import (IMAGE, before_push, candidate_lines, ordered_tags,
+from scripts.ci.release_policy import (IMAGE, before_push, candidate_lines, check_version, ordered_tags,
                                        require_candidate, select_release)
 
 
@@ -47,3 +49,27 @@ class ReleasePolicyTests(unittest.TestCase):
         remote.return_value = "sha256:" + "c" * 64
         with self.assertRaises(ValueError):
             before_push("3.9.0", digest, checksum)
+
+    @patch("scripts.ci.release_policy.remote_digest")
+    @patch("scripts.ci.release_policy.require_fresh_main")
+    @patch("scripts.ci.release_policy.release_for", return_value=None)
+    @patch("scripts.ci.release_policy.tag_object")
+    @patch("scripts.ci.release_policy.selected_version", return_value="3.9.0")
+    def test_existing_version_and_partial_publication(self, _version, tag, _release, _fresh, remote):
+        with tempfile.TemporaryDirectory() as temporary:
+            output = Path(temporary) / "output"
+            summary = Path(temporary) / "summary"
+            env = {"GITHUB_OUTPUT": str(output), "GITHUB_STEP_SUMMARY": str(summary),
+                   "GITHUB_SHA": "a" * 40}
+            with patch.dict(os.environ, env):
+                tag.return_value = {"type": "commit", "sha": "a" * 40}
+                check_version()
+                self.assertIn("publish=false", output.read_text(encoding="utf-8"))
+                remote.assert_not_called()
+                tag.return_value = None
+                remote.return_value = "sha256:" + "b" * 64
+                with self.assertRaisesRegex(ValueError, "Registry version already exists"):
+                    check_version()
+                remote.return_value = None
+                check_version()
+                self.assertIn("publish=true", output.read_text(encoding="utf-8"))

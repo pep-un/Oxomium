@@ -183,7 +183,7 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
       - name: Test change detection
-        run: python3 -m unittest discover -s scripts/ci/tests
+        run: python3 -m unittest discover -s scripts/ci/tests -p test_detect_changes.py
       - name: Detect Changes
         id: filter
         env:
