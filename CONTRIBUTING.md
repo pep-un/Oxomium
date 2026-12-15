@@ -40,6 +40,8 @@ Run the test suite:
 python manage.py test
 ```
 
+For workflow helper changes, run `python -m unittest discover -s scripts/ci/tests` as well. These tests do not publish or deploy.
+
 Verify that model changes do not leave uncommitted migrations:
 
 ```bash
@@ -68,7 +70,7 @@ See [docs/development/ci.md](docs/development/ci.md) for the complete CI/CD trig
 
 - Target `develop` for normal changes; use squash merging for temporary branches.
 - Release PRs target `main` from `develop` and use a merge commit. Keep both permanent branches; merge `main` back into `develop` after publication.
-- Set `VERSION` to a new version before a release PR. Both stable and prerelease versions are published from `main` after successful integration CI. An unchanged version does not publish again.
+- Set `VERSION` to a new version before a release PR. Both stable and prerelease versions are published from `main` after successful Release validation. An unchanged version does not publish again.
 - Use a clear title and explain the purpose and scope of the change.
 - Link the relevant issue when one exists.
 - Describe how the change was tested.

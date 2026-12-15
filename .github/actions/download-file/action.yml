@@ -1,0 +1,43 @@
+name: Download Verified File
+description: Fetch a single artifact by ID and validate its producer checksum
+inputs:
+  artifact-id:
+    description: Immutable artifact ID
+    required: true
+  filename:
+    description: Exact file name
+    required: true
+  checksum:
+    description: Expected file SHA-256
+    required: true
+  directory:
+    description: Destination directory
+    required: true
+runs:
+  using: composite
+  steps:
+    - name: Validate expected artifact identity
+      shell: bash
+      env:
+        ID: ${{ inputs.artifact-id }}
+        FILE: ${{ inputs.filename }}
+        CHECKSUM: ${{ inputs.checksum }}
+      run: |
+        [[ "$ID" =~ ^[1-9][0-9]*$ && "$FILE" =~ ^[A-Za-z0-9][A-Za-z0-9._-]*$ && "$CHECKSUM" =~ ^[0-9a-f]{64}$ ]]
+    - name: Download file
+      uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131
+      with:
+        artifact-ids: ${{ inputs.artifact-id }}
+        path: ${{ inputs.directory }}
+        merge-multiple: true
+    - name: Verify checksum
+      shell: bash
+      env:
+        FILE: ${{ inputs.filename }}
+        DIRECTORY: ${{ inputs.directory }}
+        CHECKSUM: ${{ inputs.checksum }}
+      run: |
+        set -euo pipefail
+        cd "$DIRECTORY"
+        [[ -f "$FILE" && ! -L "$FILE" ]]
+        printf '%s  %s\n' "$CHECKSUM" "$FILE" | sha256sum --check --strict

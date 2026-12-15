@@ -8,12 +8,13 @@ on:
 concurrency:
   group: development-image-${{ github.ref }}
   cancel-in-progress: false
+  queue: max
 
 permissions:
   contents: read
 
 jobs:
-  build_and_publish_image:
+  docker_build:
     name: Build and Publish Image
     if: github.ref_type == 'branch'
     runs-on: ubuntu-latest

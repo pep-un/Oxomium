@@ -264,61 +264,68 @@ jobs:
     needs: detect_changes
     if: ${{ needs.detect_changes.outputs.oci == 'true' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 35
     steps:
-      - name: Checkout
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - name: Checkout selected commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
+          ref: ${{ github.sha }}
           persist-credentials: false
-      - name: Set up Docker Buildx
-        uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
       - name: Build OCI image locally
-        uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
+        id: build
+        uses: ./.github/actions/build-oci
         with:
-          context: .
-          file: Dockerfile
-          outputs: type=oci,dest=${{ runner.temp }}/oxomium-oci,tar=false,oci-mediatypes=true
-          provenance: false
-          sbom: false
-          tags: oxomium:ci
+          tag: oxomium:ci
+      - name: Test immutable OCI artifact transfer
+        uses: ./.github/actions/load-oci
+        with:
+          artifact-id: ${{ steps.build.outputs.artifact-id }}
+          digest: ${{ steps.build.outputs.digest }}
+          checksum: ${{ steps.build.outputs.checksum }}
+          attempt: ${{ steps.build.outputs.attempt }}
+          version: ${{ steps.build.outputs.version }}
+      - name: Set up Skopeo
+        uses: ./.github/actions/install-skopeo
       - name: Validate manifest and digest-preserving copy
         shell: bash
+        env:
+          DIGEST: ${{ steps.build.outputs.digest }}
         run: |
           set -euo pipefail
-          if ! command -v skopeo >/dev/null; then
-            sudo apt-get update
-            sudo apt-get install -y --no-install-recommends skopeo
-          fi
           manifest="$RUNNER_TEMP/oxomium-manifest.json"
-          skopeo inspect --raw "oci:$RUNNER_TEMP/oxomium-oci" > "$manifest"
+          skopeo inspect --raw "oci:$RUNNER_TEMP/validated-oci" > "$manifest"
+          [[ "sha256:$(sha256sum "$manifest" | cut -d ' ' -f1)" == "$DIGEST" ]]
           jq -e '.mediaType == "application/vnd.oci.image.manifest.v1+json"
             and .config.mediaType == "application/vnd.oci.image.config.v1+json"
             and (.layers | length > 0)
             and all(.layers[]; .mediaType | startswith("application/vnd.oci.image.layer."))' "$manifest"
-          skopeo copy --preserve-digests "oci:$RUNNER_TEMP/oxomium-oci" "oci:$RUNNER_TEMP/oxomium-copy:ci"
+          skopeo copy --preserve-digests "oci:$RUNNER_TEMP/validated-oci" "oci:$RUNNER_TEMP/oxomium-copy:ci"
           skopeo inspect --raw "oci:$RUNNER_TEMP/oxomium-copy:ci" | cmp - "$manifest"
+      - name: Test OCI runtime import and Compose
+        run: bash scripts/ci/test_image.sh "$RUNNER_TEMP/validated-oci"
       - name: Verify Trivy can scan the OCI layout
-        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25
         with:
-          input: ${{ runner.temp }}/oxomium-oci
+          input: ${{ runner.temp }}/validated-oci
           format: json
-          output: trivy-oci-report.json
+          output: ${{ runner.temp }}/trivy-raw.json
           severity: CRITICAL,HIGH
           exit-code: 0
+      - name: Verify scan output format
+        run: python3 scripts/ci/reports.py trivy-format "$RUNNER_TEMP/trivy-raw.json"
+      - name: Remove raw scan report
+        if: always()
+        run: rm -f "$RUNNER_TEMP/trivy-raw.json"
       - name: Verify Syft can generate an OCI image SBOM
-        uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56 # v0.24.4
+        uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56
         with:
-          image: oci-dir:${{ runner.temp }}/oxomium-oci
+          image: oci-dir:${{ runner.temp }}/validated-oci
           format: cyclonedx-json
           output-file: oxomium-ci.sbom.cdx.json
           upload-artifact: false
           upload-release-assets: false
-      - name: Check scan and SBOM output
-        shell: bash
-        run: |
-          set -euo pipefail
-          jq -e '.Results | type == "array" and length > 0' trivy-oci-report.json
-          jq -e '.bomFormat == "CycloneDX" and (.components | length > 0)' oxomium-ci.sbom.cdx.json
+      - name: Check SBOM output
+        run: python3 scripts/ci/reports.py sbom oxomium-ci.sbom.cdx.json
       - name: Summarize Job
         if: always()
         uses: ./.github/actions/job-summary

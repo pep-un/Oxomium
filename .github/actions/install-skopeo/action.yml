@@ -1,0 +1,14 @@
+name: Set up Skopeo
+description: Ensure the OCI copy tool is available
+runs:
+  using: composite
+  steps:
+    - name: Install Skopeo
+      shell: bash
+      run: |
+        set -euo pipefail
+        if ! command -v skopeo >/dev/null; then
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends skopeo
+        fi
+        skopeo --version

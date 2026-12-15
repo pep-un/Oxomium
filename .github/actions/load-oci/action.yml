@@ -1,0 +1,47 @@
+name: Load OCI Candidate
+description: Download the producer's exact artifact and verify it before consumption
+inputs:
+  artifact-id:
+    description: Immutable image artifact ID
+    required: true
+  digest:
+    description: Expected raw OCI manifest digest
+    required: true
+  checksum:
+    description: Expected archive SHA-256
+    required: true
+  attempt:
+    description: Producer attempt
+    required: true
+  version:
+    description: Producer version
+    required: true
+runs:
+  using: composite
+  steps:
+    - name: Check expected identity
+      shell: bash
+      env:
+        ARTIFACT_ID: ${{ inputs.artifact-id }}
+        VERSION: ${{ inputs.version }}
+      run: |
+        set -euo pipefail
+        [[ "$ARTIFACT_ID" =~ ^[1-9][0-9]*$ ]]
+        [[ "$(git rev-parse HEAD)" == "$GITHUB_SHA" && "$(cat VERSION)" == "$VERSION" ]]
+    - name: Download OCI candidate
+      uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131
+      with:
+        artifact-ids: ${{ inputs.artifact-id }}
+        path: ${{ runner.temp }}/downloaded-oci
+        merge-multiple: true
+    - name: Verify OCI candidate
+      shell: bash
+      env:
+        VERSION: ${{ inputs.version }}
+        ATTEMPT: ${{ inputs.attempt }}
+        DIGEST: ${{ inputs.digest }}
+        CHECKSUM: ${{ inputs.checksum }}
+      run: |
+        set -euo pipefail
+        python3 scripts/ci/oci_candidate.py unpack "$RUNNER_TEMP/downloaded-oci" "$RUNNER_TEMP/validated-oci" "$VERSION" "$ATTEMPT" "$DIGEST" "$CHECKSUM"
+        printf '### Verified OCI candidate\nDigest: %s\n\nProducer attempt: %s\n' "$DIGEST" "$ATTEMPT" >> "$GITHUB_STEP_SUMMARY"

@@ -2,6 +2,11 @@ name: Deploy Demo
 
 on:
   workflow_call:
+    secrets:
+      DEMO_SSH_PRIVATE_KEY:
+        required: false
+      DEMO_SSH_KNOWN_HOSTS:
+        required: false
     inputs:
       image_digest:
         required: true
@@ -16,13 +21,12 @@ on:
 permissions:
   contents: read
 
-concurrency:
-  group: demo-deployment
-  cancel-in-progress: false
-
 jobs:
   deploy:
     name: Deploy Demo
+    if: github.ref == 'refs/heads/main' && inputs.release_sha == github.sha
+    outputs:
+      healthcheck_url: ${{ steps.inputs.outputs.healthcheck_url }}
     runs-on: ubuntu-latest
     timeout-minutes: 35
     environment: demo
@@ -37,7 +41,10 @@ jobs:
       DEMO_HEALTHCHECK_URL: ${{ vars.DEMO_HEALTHCHECK_URL }}
     steps:
       - name: Validate deployment inputs
+        id: inputs
         shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           [[ "$IMAGE_REF" =~ ^docker\.io/pepun/oxomium@sha256:[0-9a-f]{64}$ ]]
@@ -49,6 +56,8 @@ jobs:
           [[ "$port" =~ ^[1-9][0-9]{0,4}$ ]] && (( port <= 65535 ))
           [[ "${DEMO_DEPLOY_PATH:-/opt/docker/rootless/oxomium-demo}" == /opt/docker/rootless/oxomium-demo ]]
           [[ "$DEMO_HEALTHCHECK_URL" =~ ^https://[A-Za-z0-9.-]+(:[0-9]+)?/demo-health/$ ]]
+          [[ "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)" == "$RELEASE_SHA" ]] || { echo "::error::Stale deployment; manual recovery required"; exit 1; }
+          echo "healthcheck_url=$DEMO_HEALTHCHECK_URL" >> "$GITHUB_OUTPUT"
       - name: Configure pinned SSH identity
         shell: bash
         env:
@@ -72,6 +81,19 @@ jobs:
             -o GlobalKnownHostsFile=/dev/null -o ConnectTimeout=15 \
             "$DEMO_SSH_USER@$DEMO_HOST" \
             "trigger $IMAGE_REF $RELEASE_SHA $PUBLISHED_AT"
+      - name: Remove temporary SSH identity
+        if: always()
+        run: rm -f ~/.ssh/demo_deploy ~/.ssh/demo_known_hosts
+
+  verify_deployment:
+    name: Verify Deployment
+    needs: deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      IMAGE_REF: docker.io/pepun/oxomium@${{ inputs.image_digest }}
+      DEMO_HEALTHCHECK_URL: ${{ needs.deploy.outputs.healthcheck_url }}
+    steps:
       - name: Verify published HTTPS application
         shell: bash
         run: |

@@ -1,4 +1,4 @@
-[![Main CI](https://github.com/pep-un/Oxomium/actions/workflows/ci-main.yml/badge.svg?branch=main)](https://github.com/pep-un/Oxomium/actions/workflows/ci-main.yml)
+[![Release](https://github.com/pep-un/Oxomium/actions/workflows/release.yml/badge.svg?branch=main)](https://github.com/pep-un/Oxomium/actions/workflows/release.yml)
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=pep-un_Oxomium&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=pep-un_Oxomium)
 [![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=pep-un_Oxomium&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=pep-un_Oxomium)
 [![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=pep-un_Oxomium&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=pep-un_Oxomium)
@@ -96,16 +96,17 @@ Utility scripts that are not deployment configuration live under `scripts/`.
 
 ## Docker images and releases
 
-Publishing a GitHub Release for a `v<semver>` tag builds the exact released tag and publishes `docker.io/pepun/oxomium` with semantic-version tags and `latest`.
+A push to `main` validates the exact selected commit. For a new `VERSION`, Release builds one OCI image, tests and scans that candidate, then publishes it to `docker.io/pepun/oxomium` before publishing the GitHub Release. Stable releases update semantic-version aliases and `latest`; prereleases publish only their version tag. GitHub Actions artifacts are temporary handoffs, not a distribution channel.
 
 The release workflow also attaches:
 
 - `oxomium-<version>.tar.gz`, built directly from the released Git commit;
 - `oxomium-<version>.sbom.cdx.json`, a CycloneDX SBOM generated from the delivered tarball;
 - `oxomium-<version>-docker.sbom.cdx.json`, a CycloneDX SBOM generated from the final Docker image;
-- `SHA256SUMS`, containing SHA-256 checksums for the release artifacts.
+- `oxomium-<version>-trivy.json`, a sanitized JSON vulnerability report for the validated OCI image;
+- `SHA256SUMS`, containing SHA-256 checksums for all four release assets.
 
-Before publication, the final Docker image is scanned with Trivy for HIGH and CRITICAL vulnerabilities. A build, SBOM, vulnerability scan, checksum, Docker publication, or release-upload failure fails the release workflow.
+Before publication, the same OCI image is tested and scanned with Trivy; HIGH and CRITICAL vulnerabilities or reported secret findings block publication. A build, SBOM, vulnerability scan, checksum, Docker publication, or release-upload failure fails the release workflow.
 
 ## Security
 

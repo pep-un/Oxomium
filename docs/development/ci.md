@@ -1,210 +1,91 @@
-# Continuous Integration and Delivery Strategy
+# GitHub Actions validation and release strategy
 
-This document defines how Oxomium uses GitHub Actions and the responsibility of each workflow.
-
-The design goal is to make the trigger and purpose of every workflow obvious from its filename while keeping pull-request checks compatible with the main branch ruleset.
-
-## Python version source of truth
-
-Python versions are defined once in `.github/ci-python-versions.json`:
-
-- `current` is the Python version used for normal branch CI, Pylint/Sonar on `main`, and Sonar coverage;
-- `supported` is the Django compatibility matrix enforced on pull requests and revalidated on `main`.
-
-Each workflow starts with a small `Python version configuration` job that reads and validates this file. The current version must also be present in the supported list.
-
-To adopt or retire a Python version, update this file first. Pull-request job names are generated from the supported matrix, so changing that list may require a coordinated update of the `main` ruleset required status checks.
+Refs #260. Develop validates the product; main builds and publishes the official product. The exact selected commit is validated even if its VERSION has already been published.
 
 ## Workflow map
 
-| Workflow | Trigger | Purpose | Python policy | Docker policy |
-| --- | --- | --- | --- | --- |
-| `.github/workflows/validate-push.yml` | Push to any branch except main and develop | Fast developer feedback | Current only | None |
-| `.github/workflows/validate-pr.yml` | Pull request targeting main or develop | Compatibility and merge gate | All supported versions | Lint/config, demo guard tests and candidate build when Docker files change |
-| `.github/workflows/ci-main.yml` | Push to main or develop; manual retry | Canonical post-merge integration validation | Django/migrations on all supported versions; Pylint/Sonar on current | Full build, security scan and smoke test |
-| `.github/workflows/publish-dev-image.yml` | Manual `workflow_dispatch` | Explicit Docker Hub publication outside the release flow | N/A | Build and publish |
-| `.github/workflows/release.yml` | Called by successful main integration CI | Build, scan, push image, attach artifacts to draft, publish immutable release, then call demo CD | N/A | Release build and publication |
-| `.github/workflows/deploy-demo.yml` | `workflow_call` after successful release publication | Rebuild isolated demo with the published registry digest | N/A | Pull only; no build |
+| File / displayed name | Trigger | Responsibility |
+| --- | --- | --- |
+| validate-push.yml / Validate Push | Working branch push, excluding main/develop/tags | Current Python, Django tests/migrations and Pylint |
+| validate-pr.yml / Validate Pull Request | PR targeting main or develop | Compatibility matrices, DependencyCheck, SonarCloud, conditional Docker and OCI checks |
+| validate-develop.yml / Validate Develop | develop push or manual dispatch on develop | Compatibility tests, current Pylint, Docker/Compose and deployment guard tests, one temporary OCI build, runtime test and blocking scan |
+| release.yml / Release | main push or manual dispatch on main | All main gates; one OCI build, optional source archive/SBOMs/report/checksums; Docker Hub, GitHub Release and demo |
+| deploy-demo.yml / Deploy Demo | workflow_call only | Restricted remote rebuild and external HTTPS/digest verification in the Release run |
+| publish-dev-image.yml / Publish Development Image | Manual branch dispatch | Single Buildx build/push to dev-* and dev-sha-*; no stable aliases |
 
-CI workflows are intentionally separated by event. A contributor should be able to infer when a workflow runs without first reading its YAML.
+Run names identify the branch/commit, PR number/title, or release commit. The deploy workflow inherits the caller's run. Working push and PR runs cancel stale executions. Permanent-branch and manual development publication runs are serialized with queue: max and do not cancel running work. Wrong-ref dispatches skip before any publication or secret use. The standalone SSH connectivity probe was removed; deployment restrictions and guard tests remain.
 
-## Branch push CI
+## Python and required checks
 
-`validate-push.yml` runs on every push to a branch other than `main` or `develop`. Its purpose is fast feedback before or outside a pull request.
+The single policy file is .github/ci-python-versions.json: current 3.14, supported 3.11–3.14. Django/migrations run across all supported versions on PR/develop/main; Pylint does so on PRs and uses current Python elsewhere. Matrix fail-fast is false and max-parallel remains 4. Branch push uses current only.
 
-It runs Django tests, the migration consistency check and Pylint using the `current` Python version from `.github/ci-python-versions.json`.
+Exact required Actions contexts after the approved ruleset migration:
 
-Older runs for the same branch are cancelled when a newer commit is pushed, avoiding runner time on stale revisions.
-
-## Pull-request CI
-
-`validate-pr.yml` runs for pull requests targeting `main` or `develop` and is the merge gate.
-
-It runs:
-
-- Django tests and migration checks on every Python version in `supported`;
-- Pylint on every Python version in `supported`;
-- GitHub dependency review;
-- SonarQube/SonarCloud analysis using the current Python version;
-- Docker lint/config validation, demo guard tests and candidate build when Docker-related files changed.
-
-The compatibility matrices use `fail-fast: false` so one incompatible version does not hide results from other supported versions.
-
-### Required status checks
-
-The target permanent-branch ruleset requires the following checks after the approved removal of the two Python 3.10 contexts. Do not merge this change before that administrative migration is verified:
-
-- Django (Python 3.11)
-- Django (Python 3.12)
-- Django (Python 3.13)
-- Django (Python 3.14)
-- Pylint (Python 3.11)
-- Pylint (Python 3.12)
-- Pylint (Python 3.13)
-- Pylint (Python 3.14)
+- Django (Python 3.11), Django (Python 3.12), Django (Python 3.13), Django (Python 3.14)
+- Pylint (Python 3.11), Pylint (Python 3.12), Pylint (Python 3.13), Pylint (Python 3.14)
 - DependencyCheck
 
-The ruleset also requires the SonarCloud code-analysis check produced by the SonarCloud integration.
+Do not merge the Python retirement until ruleset 24039669 removes ONLY the two 3.10 contexts. Preserve integration_id 15368, strict checks and the separate SonarCloud code-scanning/code-quality rules. Never bypass required checks. Keep tag rulesets 1653501/1653502 unchanged. Local composite actions in .github/actions share implementation, not check contexts. SonarCloud retains its blocking Quality Gate and existing coverage scope; missing token fails internal PRs, fork PRs explicitly explain the unavailable analysis. Develop does not run SonarCloud.
 
-These names must not be changed casually. When `supported` changes, update the ruleset together with the workflow matrix.
+## PR validation and path decisions
 
-### Docker checks on pull requests
+Detect Changes compares exact base/head SHA with NUL-delimited paths, including deletions and both sides of renames. Docker and OCI scopes are independent. See scripts/ci/detect_changes.py and its tests for authoritative patterns. Docker covers Dockerfile, Compose, docker/, deploy/, fixtures, selected demo/settings/URL files and relevant workflows/shared infrastructure. OCI covers Dockerfile, .dockerignore, requirements, docker/, publication/PR workflows and shared infrastructure. Documentation-only and unrelated application changes do not run these jobs. Shared-action/helper changes conservatively enable both checks.
 
-Pull requests with Docker-related changes build one candidate image for Django system checks. No image is published to an external registry, and no deployment environment or deployment credential is used.
+- Docker Lint: Hadolint and all four Compose configurations.
+- Test Deployment Scripts: shell syntax, unit tests and real disposable Docker guard tests.
+- Build Image: candidate system checks and bundled reference framework/tag tests.
+- Check OCI: local OCI build, immutable artifact roundtrip, manifest/digest-preserving copy, runtime import and Compose checks, Trivy and Syft output compatibility. This PR job does not block on HIGH/CRITICAL scan findings and never publishes. Its additional isolated handoff/runtime check is the non-publishing prototype for #260; measure its overhead and review the scope before final acceptance.
 
-A lightweight `Detect Docker-file changes` job enables `Docker Lint` only when the pull request changes:
+## Permanent-branch job graph
 
-- `Dockerfile`
-- `.dockerignore`
-- `compose.yaml`
-- `docker/**`
-- `deploy/**`
-- `.env.example`
-- demo initialization, readiness, fixture, settings and related CI/release workflow changes
+Validate Develop: Python Versions → Django matrix and Pylint; Docker Lint and Test Deployment Scripts are independent; Build Image → Test Image and Scan Image. The OCI is temporary only. No release assets, registry publication or deployment.
 
-The pull-request Docker job runs:
+Release adds SonarCloud and Check Release Version. Check Release Version → Build Image (so a known incomplete remote publication cannot trigger a fresh candidate); Build Image → Test Image, Scan Image and Generate Image SBOM. Check Release Version → Build Tarball → Generate Source SBOM. Generate Checksums requires the tarball, both SBOMs and successful scan. Publish Image needs every mandatory validation, eligibility and checksums; Publish Release needs successful image publication and verified assets; Deploy Demo follows a successful new publication. Deploy Demo → Verify Deployment. Existing Git tag means no new release: application, configuration, OCI build, runtime and blocking scan still execute; release-only steps skip with the eligibility reason.
 
-1. Hadolint on `Dockerfile`;
-2. copy `.env.example` to the temporary CI `.env`;
-3. validate the root `compose.yaml`;
-4. validate both deployment Compose files under `deploy/docker/`;
-5. validate the demo Compose definition, shell syntax and isolated demo regression tests (including real disposable volumes);
-6. build one candidate image and run Django system checks.
+No mandatory gate uses always() to permit publication. Diagnostics/cleanup may use always() or failure(). All actions are pinned to full commit SHAs.
 
-OCI publication validation runs for relevant image and workflow changes. Full demo deployment is verified on the real server after publication; PRs do not contact that server.
+## OCI integrity and distribution
 
-Application-only changes and dependency-only changes do not run Docker checks in the pull request unless the change detector explicitly identifies a demo runtime dependency. The existing required check names are preserved.
+Buildx exports a single-platform OCI layout with OCI media types, provenance and automatic SBOM disabled (existing contract). scripts/ci/oci_candidate.py verifies the index, manifest/config media types, sizes and SHA-256 of every referenced blob. The uncompressed OCI tar and metadata are uploaded with compression-level 0 and retention of 14 days. The artifact name contains run ID, attempt and job; consumers use the immutable artifact ID and producer checksum, digest, version, SHA and attempt, not the latest similarly named artifact. A producer from an earlier attempt of the same run is allowed only with its original expected outputs. No cross-run or fork-to-release artifact reuse. Safe archive extraction rejects path traversal, duplicate entries and links. Missing, stale, malformed or tampered artifacts fail closed.
 
-## Main push CI
+Test Image imports the verified OCI layout to Docker, checks config ID and uncompressed layer identities (not equality of Docker ID and OCI manifest digest), runs Django system checks, starts Compose with --no-build and no implicit pull of the web image, verifies expected root redirect/login/static HTTP status, logs failures and removes temporary volumes. The nginx base image is pulled as in the previous Compose path. Scan Image uses Trivy on the exact OCI layout and rejects malformed/empty reports and HIGH/CRITICAL vulnerabilities or reported secrets. Only a sanitized vulnerability report is uploaded; raw secret matches/configuration are not included. Generate Image SBOM uses Syft on the same OCI layout. Source SBOM derives from git archive of the exact selected SHA.
 
-`ci-main.yml` runs on every push to `main` or `develop`, and can be dispatched manually. Sonar post-merge analysis remains on `main`; PR analysis covers both targets.
+The OCI layout is the authoritative publication artifact. Only Docker Hub distributes images; GitHub artifacts are public-repository temporary exchanges, not release downloads. Additional registries can be implemented as independent jobs consuming and verifying the same OCI artifact; no rebuild is required. Publish Development Image retains the native one-job Buildx build/push path to avoid a pointless transfer.
 
-Django tests and migration checks run again on every Python version in `supported`, validating the exact integrated state of `main`. Pylint and Sonar use only the configured `current` Python version to avoid repeating low-value static-analysis work across the whole matrix.
+Stable release tags: full semantic version, major.minor, major, latest. Prerelease: full prerelease version only. The existing metadata action generates tags; the publication helper validates the exact set, writes immutable version first and verifies each remote raw manifest digest with Skopeo --preserve-digests. Never overwrite a conflicting immutable version tag.
 
-Docker validation always runs on both permanent branches, regardless of which files changed. This validates the exact canonical commit after integration.
+GitHub Release assets (VERSION without v):
+- oxomium-VERSION.tar.gz
+- oxomium-VERSION.sbom.cdx.json
+- oxomium-VERSION-docker.sbom.cdx.json
+- oxomium-VERSION-trivy.json
+- SHA256SUMS (all four files)
 
-## Docker validation on main
+The release notes bind source SHA, OCI digest, run ID and checksum file digest. The GitHub draft must match this identity. Existing uploaded assets are verified by API SHA-256; only missing assets are uploaded. An unexpected, incomplete or different asset blocks publication. No OCI image is a GitHub Release asset. Official reports/SBOMs remain with the release; temporary OCI/asset metadata expire after 14 days, diagnostic reports/logs after 30 days.
 
-The full Docker job proves that the repository can produce and run a deployable container without known HIGH or CRITICAL vulnerabilities.
+## Recovery and operational limitations
 
-Its stages are:
+Use native failed-job retries on the original run. No custom state database. A fresh candidate is permitted before remote mutation. If the immutable version exists remotely without a matching Git tag, a fresh full run blocks before building; retry the original failed jobs with their original artifact IDs. The publish job checks a same-digest partial image and can resume the missing tag/aliases without rebuilding. A conflicting digest, missing artifact, unknown API state, conflicting draft or assets stops for maintainer-authorized recovery; no automated delete, clobber or overwrite. A full rerun after publication skips the release phases. A failed GitHub publish can be resumed from the matching original candidate; if the API mutation succeeded but the job lost its response, the same-run published release may be verified and its timestamp recovered without republishing. Draft listing visibility with a read-only token must be verified in the non-publishing harness; the write-scoped Publish Release job always rechecks the draft before any GitHub mutation. Docker and GitHub are not atomic.
 
-1. lint `Dockerfile` with Hadolint;
-2. create the temporary CI `.env` from `.env.example`;
-3. validate `compose.yaml` and the deployment Compose files, including demo, and check reconstruction script syntax;
-4. build the Compose web image once;
-4. run `python manage.py check` inside that image;
-5. scan the validated image with Trivy;
-6. fail on HIGH or CRITICAL findings;
-7. start the already-built Compose stack with `--no-build`;
-8. smoke-test the application root and an admin static asset;
-9. tear the Compose stack down.
+As a conservative freshness rule, new publication and demo deployment require the selected SHA still be the main head. A newer main commit during a partial release blocks further mutations, even if VERSION is unchanged. Review the registry, draft, release, artifacts and run evidence before authorized manual recovery; do not retry an obsolete run. Demo verification may be retried alone; server-side restricted SSH, timestamp ordering, digest check, initialization and recovery remain unchanged. No deployment triggers on tags or release events. No automatic rollback or unrestricted deploy action.
 
-The Compose image is built once and reused for Django checks, Trivy and the regular smoke test.
+A rollback of the workflow code requires reverting the applicable PR on develop and a separately authorized main rollout. Coordinate any Python/ruleset rollback, never bypass checks. Do not remove published releases or immutable version tags as part of workflow rollback.
 
-## Security and reliability rules
+## Permissions and diagnostics
 
-All CI workflows follow these rules:
+Default contents: read; checkout credentials are not persisted. Only Publish Release has contents: write. Docker Hub credentials are used only for official image publication or the existing manual development publication. The deploy environment remains protected; external verification has no SSH key. PRs never publish or deploy. Job summaries contain trigger, ref, SHA, job result and Python version, matched paths/skip reason, OCI digest/size, report links and official release links where safe. Use Actions → workflow → named run → failed job → failed step/logs; artifacts are on the run summary.
 
-- `GITHUB_TOKEN` defaults to `contents: read`;
-- third-party actions remain pinned to full commit SHAs;
-- repository secrets are not exposed to fork pull requests;
-- Sonar explicitly handles the absence of `SONAR_TOKEN` on forks; both scanner jobs wait for the Quality Gate and fail on a rejected or timed-out result. Django and host test directories are correctly classified as tests; coverage thresholds and existing production-source scope are unchanged;
-- jobs have explicit timeouts;
-- Python dependency caching uses `actions/setup-python` with `cache: pip`;
-- stale branch and pull-request runs are cancelled with `concurrency`;
-- no CI workflow uses `pull_request_target` to execute pull-request code.
+## Local verification and acceptance
 
-## Why common jobs are not reusable workflows yet
+Run the existing Django, migration, Pylint, Hadolint and Compose checks described in CONTRIBUTING.md. CI helper tests: python -m unittest discover -s scripts/ci/tests. Validate YAML/action contracts with actionlint or equivalent (queue: max requires a current tool). Shell scripts: bash -n and ShellCheck. Use the PR Check OCI path for an isolated non-publishing OCI roundtrip; test mocked publication failures and registry conflicts. Do not trigger an actual release or demo solely to test #260.
 
-GitHub recommends reusable workflows when workflows share the same implementation.
-
-Oxomium currently protects `main` using exact status-check names. Moving Django or Pylint matrices behind reusable workflow calls can change the displayed check context and would require a coordinated ruleset migration.
-
-For this refactor, preserving merge-gate compatibility is more important than eliminating YAML duplication. Shared Python policy is centralized in `.github/ci-python-versions.json`. Local composite actions share setup, Django, Docker/Compose and deployment test steps without changing required job contexts. PR change detection is implemented in `scripts/ci/detect_changes.py` and reports independently matched Docker/OCI paths.
-
-## Maintaining the workflows
-
-When adding a check, classify it first:
-
-- every branch commit: `validate-push.yml`, only for cheap immediate feedback;
-- before merge: `validate-pr.yml`;
-- canonical integration verification: `ci-main.yml`;
-- release/publication: `release.yml` or `publish-dev-image.yml`.
-
-When changing Python support:
-
-1. update `.github/ci-python-versions.json`;
-2. validate the generated PR job names;
-3. update the `main` ruleset required checks if the supported matrix changed;
-4. merge only after the ruleset and matrix agree.
-
-When adding a new required status check:
-
-1. add and validate the job;
-2. verify its exact check name in a pull request;
-3. update the `main` ruleset;
-4. only then remove or rename an old required check.
-
-## Local equivalents
-
-Before opening a pull request, use the current Python version from `.github/ci-python-versions.json`:
-
-~~~bash
-python manage.py test
-python manage.py makemigrations --check --dry-run
-pylint -E --load-plugins pylint_django \
-  --django-settings-module=oxomium \
-  --ignore-paths='.*/migrations/' \
-  --ignore=__init__.py,manage.py \
-  $(git ls-files '*.py')
-~~~
-
-For Docker-file changes:
-
-~~~bash
-cp .env.example .env
-docker compose config --quiet
-docker compose --project-directory . -f deploy/docker/system-nginx.yaml config --quiet
-docker compose --project-directory . -f deploy/docker/integrated-nginx.yaml config --quiet
-hadolint Dockerfile
-~~~
-
-The full Docker build, vulnerability scan and runtime smoke test are performed on `main`. The actual demo deployment is checked after release publication using HTTPS health and the expected image digest. The standalone SSH connectivity probe has been removed; deployment restrictions and guard tests remain.
-
-## Publication and recovery
-
-`VERSION` contains the intended version without the `v` prefix. A new version on `main` invokes the reusable release workflow only after all integration jobs pass. Existing Git tags are skipped, including the historical beta.2 migration baseline. Prereleases never update stable Docker aliases. Manual Docker builds use `dev-` tags.
-
-Retry failed jobs from the original integration run. A draft for the same commit may be reused and its assets replaced before publication; published releases are never edited. A failed demo job can be retried separately. Docker and GitHub publication are not atomic; inspect registry and draft state before retrying a partially completed publication. Do not retry an obsolete version after a newer publication.
+Acceptance remains pending until actual PR required contexts, ruleset migration, isolated OCI/runtime/scan/SBOM and publication mock scenarios, measurements and independent QA/DevOps/architecture/AppSec reviews are recorded. See issue #260 for AC-01–AC-11 and baseline run links. Measure wall time, summed runner time and transfer size/time; no performance gain is claimed before measurement.
 
 ## References
 
-- Workflow syntax and filtering: https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax
-- Workflow trigger events: https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows
-- Job conditions and skipped jobs: https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/control-jobs-with-conditions
-- Required status check troubleshooting: https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/troubleshooting-required-status-checks
-- Reusable workflows: https://docs.github.com/en/actions/how-tos/reuse-automations/reuse-workflows
-- Secure use of Actions: https://docs.github.com/en/actions/reference/security/secure-use
-- Python caching: https://docs.github.com/en/actions/tutorials/build-and-test-code/python
-- Dependency review: https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/reviewing-dependency-changes-in-a-pull-request
+- https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax
+- https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/control-workflow-concurrency
+- https://docs.github.com/en/actions/concepts/workflows-and-actions/workflow-artifacts
+- https://docs.github.com/en/actions/tutorials/creating-a-composite-action
+- https://docs.github.com/en/actions/reference/security/secure-use
+- https://github.com/pep-un/Oxomium/rules/24039669

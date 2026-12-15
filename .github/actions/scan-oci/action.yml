@@ -1,0 +1,21 @@
+name: Scan OCI Image
+description: Scan the exact OCI layout and sanitize the publication report
+runs:
+  using: composite
+  steps:
+    - name: Scan image for vulnerabilities and secrets
+      uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
+      with:
+        input: ${{ runner.temp }}/validated-oci
+        format: json
+        output: ${{ runner.temp }}/trivy-raw.json
+        severity: UNKNOWN,LOW,MEDIUM,HIGH,CRITICAL
+        scanners: vuln,secret
+        exit-code: 0
+    - name: Validate scan and block findings
+      shell: bash
+      run: python3 scripts/ci/reports.py trivy "$RUNNER_TEMP/trivy-raw.json" "$RUNNER_TEMP/trivy-report.json"
+    - name: Remove raw report
+      if: always()
+      shell: bash
+      run: rm -f "$RUNNER_TEMP/trivy-raw.json"
