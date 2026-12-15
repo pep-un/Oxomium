@@ -11,12 +11,12 @@ DOCKER = re.compile(
     r"(initialize_demo|smoke_demo|loadframeworks|tagframeworks|describeframeworks)\.py$|"
     r"conformity/fixtures/|oxomium/(settings|urls)\.py$|"
     r"\.github/workflows/(ci-main|ci-pull-request|validate-pr|validate-develop|deploy-demo|release)\.yml$|"
-    r"\.github/actions/|scripts/ci/|tests/ci/|scripts/validate_release_tag\.sh$)"
+    r"\.github/requirements-ci[^/]*\.txt$|\.github/actions/|scripts/ci/|tests/ci/|scripts/validate_release_tag\.sh$)"
 )
 OCI = re.compile(
     r"^(Dockerfile|\.dockerignore|requirements\.txt|docker/|"
     r"\.github/workflows/(release|docker-publish|publish-dev-image|ci-pull-request|validate-pr|validate-develop)\.yml$|"
-    r"\.github/actions/|scripts/ci/|tests/ci/|scripts/validate_release_tag\.sh$)"
+    r"\.github/requirements-ci[^/]*\.txt$|\.github/actions/|scripts/ci/|tests/ci/|scripts/validate_release_tag\.sh$)"
 )
 
 

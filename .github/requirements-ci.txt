@@ -1,0 +1,28 @@
+# CI application dependency lock (Linux, Python 3.11–3.14).
+# Resolved versions observed in successful run 49542648169.
+# Update alongside requirements.txt; validate all supported Python versions.
+asgiref==3.14.0
+cvss==3.6
+diff-match-patch==20241021
+Django==5.2.20
+django-auditlog==3.4.3
+django-bootstrap5==26.4
+django-constance==4.5.0
+django-filter==26.2
+django-import-export==4.4.7
+django-js-asset==5.0.0
+django-mptt==0.22.0
+django-tables2==3.0.1
+django-taggit==7.0.0
+django-tinymce==5.0.0
+et-xmlfile==2.0.0
+gunicorn==27.0.1
+openpyxl==3.1.5
+pycountry==26.2.16
+python-dateutil==4.0.0
+python-decouple==3.8
+python-magic==0.4.27
+PyYAML==6.0.5
+sqlparse==0.6.1
+tablib[xlsx]==3.10.0
+tzdata==2026.6
