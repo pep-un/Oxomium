@@ -118,28 +118,29 @@ jobs:
         with:
           token: ''
           base: ${{ github.event.pull_request.base.sha }}
+          # Picomatch's globstar does not match line breaks. These extglobs do.
           filters: |
             docker:
               - 'Dockerfile'
               - '.dockerignore'
               - 'compose.{yml,yaml}'
               - '.env.example'
-              - 'docker/**'
-              - 'deploy/**'
+              - 'docker/+([\s\S])'
+              - 'deploy/+([\s\S])'
               - 'conformity/demo.py'
               - 'conformity/management/commands/{initialize_demo,smoke_demo,loadframeworks,tagframeworks,describeframeworks}.py'
-              - 'conformity/fixtures/**'
+              - 'conformity/fixtures/+([\s\S])'
               - 'oxomium/{settings,urls}.py'
               - '.github/workflows/{ci-main,ci-pull-request,validate-pr,validate-develop,deploy-demo,release}.yml'
-              - '.github/actions/**'
+              - '.github/actions/+([\s\S])'
               - 'scripts/validate_release_tag.sh'
             oci:
-              - 'Dockerfile*'
-              - '.dockerignore*'
-              - 'requirements.txt*'
-              - 'docker/**'
+              - 'Dockerfile*([\s\S])'
+              - '.dockerignore*([\s\S])'
+              - 'requirements.txt*([\s\S])'
+              - 'docker/+([\s\S])'
               - '.github/workflows/{release,docker-publish,validate-pr,publish-dev-image,ci-pull-request,validate-develop}.yml'
-              - '.github/actions/**'
+              - '.github/actions/+([\s\S])'
 
   docker_lint:
     name: Docker Lint
