@@ -303,6 +303,14 @@ jobs:
           skopeo inspect --raw "oci:$RUNNER_TEMP/oxomium-copy:ci" | cmp - "$manifest"
       - name: Test OCI runtime import and Compose
         run: bash scripts/ci/test_image.sh "$RUNNER_TEMP/validated-oci"
+      - name: Upload failure diagnostics
+        if: failure()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: oci-test-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/test-image.log
+          retention-days: 30
+          if-no-files-found: ignore
       - name: Verify Trivy can scan the OCI layout
         uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25
         with:

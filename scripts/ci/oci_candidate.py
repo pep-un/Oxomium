@@ -8,6 +8,7 @@ import re
 import shutil
 import subprocess
 import tarfile
+import tempfile
 
 MANIFEST = "application/vnd.oci.image.manifest.v1+json"
 CONFIG = "application/vnd.oci.image.config.v1+json"
@@ -133,14 +134,40 @@ def unpack(candidate, destination, version, attempt, digest, checksum):
     require(actual == digest, "OCI manifest digest mismatch")
 
 
+def verify_saved_config(archive, expected_config):
+    """Check the config actually exported by Docker, regardless of image ID type."""
+    with tarfile.open(archive, "r:*") as tar:
+        manifest = json.load(tar.extractfile("manifest.json"))
+        require(isinstance(manifest, list) and len(manifest) == 1, "Unexpected Docker archive manifest")
+        config_name = manifest[0]["Config"]
+        require(isinstance(config_name, str) and re.fullmatch(
+            r"(?:blobs/sha256/)?[a-f0-9]{64}(?:\.json)?", config_name),
+            "Unexpected Docker config path")
+        actual_config = json.load(tar.extractfile(config_name))
+    if actual_config != expected_config:
+        differing = sorted(key for key in set(actual_config) | set(expected_config)
+                           if actual_config.get(key) != expected_config.get(key))
+        raise ValueError(f"Imported image config differs in fields: {', '.join(differing)}")
+
+
 def verify_runtime(layout, image):
-    """Verify Docker's config ID and uncompressed layer identities, not its manifest."""
+    """Prove config content and layer identities, without equating Docker ID and OCI digest."""
+    layout = Path(layout)
     _, config_digest, diff_ids = verify_layout(layout)
+    expected_config = read_json(layout / "blobs" / "sha256" / config_digest.split(":")[1])
     images = json.loads(subprocess.check_output(["docker", "image", "inspect", image]))
     require(len(images) == 1, "Unexpected Docker image")
-    require(images[0]["Id"] == config_digest, "Imported Docker config digest mismatch")
+    image_id = images[0]["Id"]
+    require(isinstance(image_id, str) and DIGEST.fullmatch(image_id), "Invalid Docker image ID")
     require(images[0]["RootFS"]["Layers"] == diff_ids, "Imported Docker layer mismatch")
-    return config_digest
+    # Docker Engine may use a manifest ID rather than the config digest.
+    # A local runtime export is used for verification only, never for publication.
+    if image_id != config_digest:
+        with tempfile.TemporaryDirectory() as temporary:
+            archive = Path(temporary) / "runtime.tar"
+            subprocess.run(["docker", "image", "save", "--output", str(archive), image], check=True)
+            verify_saved_config(archive, expected_config)
+    return image_id
 
 
 def main():
