@@ -21,6 +21,6 @@ runs:
         PYTHON_VERSION: ${{ inputs.version }}
       run: |
         printf 'Revision: `%s`\n\nPython: %s\n' "$(git rev-parse HEAD)" "$PYTHON_VERSION" >> "$GITHUB_STEP_SUMMARY"
-        python -m pip install --upgrade --only-binary=:all: pip
+        python -m pip install --only-binary=:all: pip==26.3.1
         read -r -a extras <<< "$EXTRAS"
         pip install --only-binary=:all: -r requirements.txt "${extras[@]}"

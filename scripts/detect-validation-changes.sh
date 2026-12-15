@@ -7,7 +7,8 @@ docker='^(Dockerfile$|\.dockerignore$|compose\.ya?ml$|\.env\.example$|docker/|de
 oci='^(Dockerfile|\.dockerignore|requirements\.txt|docker/|\.github/workflows/(release|docker-publish|validate-pr|publish-dev-image|ci-pull-request|validate-develop)\.yml$|\.github/actions/|scripts/(detect-validation-changes|test-validation-changes|validate-oci|publish-oci|publish-release)\.sh$)'
 for check in docker oci; do
   enabled=false
-  if grep -zaEq "${!check}" "$files"; then enabled=true; fi
+  reason=unchanged
+  if grep -zaEq "${!check}" "$files"; then enabled=true; reason=changed; fi
   echo "$check=$enabled" >> "$GITHUB_OUTPUT"
-  printf '%s checks: %s (relevant paths %s)\n\n' "$check" "$enabled" "$([ "$enabled" = true ] && echo changed || echo unchanged)" >> "$GITHUB_STEP_SUMMARY"
+  printf '%s checks: %s (relevant paths %s)\n\n' "$check" "$enabled" "$reason" >> "$GITHUB_STEP_SUMMARY"
 done

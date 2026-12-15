@@ -8,12 +8,14 @@ current_main() {
   [[ "$(gh api "repos/$GH_REPO/git/ref/heads/main" --jq .object.sha)" == "$GITHUB_SHA" ]]
 }
 inspect() {
-  skopeo inspect --raw --authfile "$authfile" "docker://$1"
+  local tag=$1
+  skopeo inspect --raw --authfile "$authfile" "docker://$tag"
 }
 push() {
+  local tag=$1
   current_main || { echo "::error::Main advanced; manual recovery required."; exit 1; }
-  skopeo copy --preserve-digests --retry-times 3 --authfile "$authfile" "oci:$RUNNER_TEMP/candidate/oci" "docker://$1"
-  [[ "sha256:$(inspect "$1" | sha256sum | cut -d ' ' -f1)" == "$OCI_DIGEST" ]]
+  skopeo copy --preserve-digests --retry-times 3 --authfile "$authfile" "oci:$RUNNER_TEMP/candidate/oci" "docker://$tag"
+  [[ "sha256:$(inspect "$tag" | sha256sum | cut -d ' ' -f1)" == "$OCI_DIGEST" ]]
 }
 expected=("$immutable")
 if [[ "$VERSION" != *-* ]]; then
