@@ -1,0 +1,11 @@
+name: Django Tests
+description: Run Django tests and check migrations
+runs:
+  using: composite
+  steps:
+    - name: Test Django
+      shell: bash
+      run: python manage.py test
+    - name: Check Model Migrations
+      shell: bash
+      run: python manage.py makemigrations --check --dry-run

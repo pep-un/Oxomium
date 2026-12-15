@@ -33,15 +33,12 @@ jobs:
           persist-credentials: false
       - name: Read Python versions
         id: versions
-        shell: bash
-        run: |
-          set -euo pipefail
-          current="$(jq -r '.current' .github/ci-python-versions.json)"
-          supported="$(jq -c '.supported' .github/ci-python-versions.json)"
-          jq -e --arg current "$current" '.supported | index($current) != null' \
-            .github/ci-python-versions.json > /dev/null
-          echo "current=$current" >> "$GITHUB_OUTPUT"
-          echo "supported=$supported" >> "$GITHUB_OUTPUT"
+        uses: ./.github/actions/python-versions
+      - name: Summarize Job
+        if: always()
+        uses: ./.github/actions/job-summary
+        with:
+          result: ${{ job.status }}
 
   django:
     name: Django (Python ${{ matrix.python-version }})
@@ -59,18 +56,18 @@ jobs:
         with:
           persist-credentials: false
       - name: Set up Python ${{ matrix.python-version }}
-        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        uses: ./.github/actions/setup-python
         with:
           python-version: ${{ matrix.python-version }}
-          cache: pip
-      - name: Install dependencies
-        run: |
-          python -m pip install --upgrade --only-binary=:all: pip
-          pip install --only-binary=:all: -r requirements.txt
-      - name: Run tests
-        run: python manage.py test
-      - name: Check model migrations
-        run: python manage.py makemigrations --check --dry-run
+          extra: none
+      - name: Test Django
+        uses: ./.github/actions/django-tests
+      - name: Summarize Job
+        if: always()
+        uses: ./.github/actions/job-summary
+        with:
+          result: ${{ job.status }}
+          python-version: ${{ matrix.python-version }}
 
   pylint:
     name: Pylint (Python ${{ needs.python_versions.outputs.current }})
@@ -83,14 +80,10 @@ jobs:
         with:
           persist-credentials: false
       - name: Set up Python ${{ needs.python_versions.outputs.current }}
-        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        uses: ./.github/actions/setup-python
         with:
           python-version: ${{ needs.python_versions.outputs.current }}
-          cache: pip
-      - name: Install dependencies
-        run: |
-          python -m pip install --upgrade --only-binary=:all: pip
-          pip install --only-binary=:all: -r requirements.txt pylint-django
+          extra: pylint
       - name: Analyse Python code
         run: >-
           pylint -E --load-plugins pylint_django
@@ -98,6 +91,12 @@ jobs:
           --ignore-paths='.*/migrations/'
           --ignore=__init__.py,manage.py
           $(git ls-files '*.py')
+      - name: Summarize Job
+        if: always()
+        uses: ./.github/actions/job-summary
+        with:
+          result: ${{ job.status }}
+          python-version: ${{ needs.python_versions.outputs.current }}
 
   sonarqube:
     if: github.ref == 'refs/heads/main'
@@ -120,15 +119,10 @@ jobs:
           exit 1
       - name: Set up Python ${{ needs.python_versions.outputs.current }}
         if: ${{ env.SONAR_TOKEN != '' }}
-        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        uses: ./.github/actions/setup-python
         with:
           python-version: ${{ needs.python_versions.outputs.current }}
-          cache: pip
-      - name: Install dependencies
-        if: ${{ env.SONAR_TOKEN != '' }}
-        run: |
-          python -m pip install --upgrade --only-binary=:all: pip
-          pip install --only-binary=:all: -r requirements.txt coverage
+          extra: coverage
       - name: Run coverage tests
         if: ${{ env.SONAR_TOKEN != '' }}
         run: |
@@ -144,6 +138,12 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+      - name: Summarize Job
+        if: always()
+        uses: ./.github/actions/job-summary
+        with:
+          result: ${{ job.status }}
+          python-version: ${{ needs.python_versions.outputs.current }}
 
   docker_lint:
     name: Docker Lint
@@ -154,21 +154,13 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false
-      - name: Lint Dockerfile
-        uses: hadolint/hadolint-action@06be81baf89a55ffd0e24b8f04a4185738dd3387 # v3.5.0
+      - name: Lint Docker and Compose
+        uses: ./.github/actions/docker-lint
+      - name: Summarize Job
+        if: always()
+        uses: ./.github/actions/job-summary
         with:
-          dockerfile: Dockerfile
-          failure-threshold: error
-      - name: Prepare Compose environment
-        run: cp .env.example .env
-      - name: Validate Compose files
-        run: |
-          docker compose config --quiet
-          docker compose --project-directory . -f deploy/docker/system-nginx.yaml config --quiet
-          docker compose --project-directory . -f deploy/docker/integrated-nginx.yaml config --quiet
-          cp deploy/demo/env.example deploy/demo/.env
-          docker compose --env-file deploy/demo/.env -f deploy/demo/compose.yaml config --quiet
-          rm deploy/demo/.env
+          result: ${{ job.status }}
 
   demo_unit_tests:
     name: Demo Unit Tests
@@ -179,14 +171,13 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false
-      - name: Check deployment script syntax
-        run: |
-          bash -n deploy/demo/rebuild-demo.sh
-          for script in scripts/validate_release_tag.sh deploy/demo/demo-ssh-gate.sh; do
-            bash -n "$script"
-          done
-      - name: Run deployment unit and Docker guard tests
-        run: RUN_REAL_DOCKER_TESTS=1 python3 -m unittest discover -s deploy/demo/tests
+      - name: Test Deployment Scripts
+        uses: ./.github/actions/deployment-tests
+      - name: Summarize Job
+        if: always()
+        uses: ./.github/actions/job-summary
+        with:
+          result: ${{ job.status }}
 
   docker_validation:
     name: Docker Validation
@@ -243,6 +234,11 @@ jobs:
           fi
           curl --fail --silent --show-error http://127.0.0.1:3000/
           curl --fail --silent --show-error             http://127.0.0.1:3000/static/admin/css/base.css             > /dev/null
+      - name: Summarize Job
+        if: always()
+        uses: ./.github/actions/job-summary
+        with:
+          result: ${{ job.status }}
 
   release:
     name: Publish new version

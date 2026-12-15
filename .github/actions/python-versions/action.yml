@@ -1,0 +1,24 @@
+name: Python Versions
+description: Read the authoritative Python policy
+outputs:
+  current:
+    description: Current Python version
+    value: ${{ steps.policy.outputs.current }}
+  supported:
+    description: Supported versions as JSON
+    value: ${{ steps.policy.outputs.supported }}
+runs:
+  using: composite
+  steps:
+    - name: Read Python versions
+      id: policy
+      shell: bash
+      run: |
+        set -euo pipefail
+        jq -e '(.current | type == "string" and test("^[0-9]+\\.[0-9]+$")) and
+          (.supported | type == "array" and length > 0 and length == (unique | length) and all(.[]; type == "string" and test("^[0-9]+\\.[0-9]+$"))) and
+          (.current as $current | .supported | index($current) != null)' .github/ci-python-versions.json >/dev/null
+        current="$(jq -r '.current' .github/ci-python-versions.json)"
+        supported="$(jq -c '.supported' .github/ci-python-versions.json)"
+        printf 'current=%s\nsupported=%s\n' "$current" "$supported" >> "$GITHUB_OUTPUT"
+        printf '### Python Versions\nCurrent: %s\n\nSupported: %s\n' "$current" "$supported" >> "$GITHUB_STEP_SUMMARY"

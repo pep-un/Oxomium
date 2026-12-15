@@ -5,11 +5,15 @@ run-name: "${{ github.ref_name }} — Manual publication"
 on:
   workflow_dispatch:
 
+concurrency:
+  group: development-image-${{ github.ref }}
+  cancel-in-progress: false
+
 permissions:
   contents: read
 
 jobs:
-  docker_publish:
+  build_and_publish_image:
     name: Build and Publish Image
     if: github.ref_type == 'branch'
     runs-on: ubuntu-latest

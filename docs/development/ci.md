@@ -141,7 +141,7 @@ GitHub recommends reusable workflows when workflows share the same implementatio
 
 Oxomium currently protects `main` using exact status-check names. Moving Django or Pylint matrices behind reusable workflow calls can change the displayed check context and would require a coordinated ruleset migration.
 
-For this refactor, preserving merge-gate compatibility is more important than eliminating YAML duplication. Shared Python policy is therefore centralized as data in `.github/ci-python-versions.json`, while the event entrypoints remain self-contained.
+For this refactor, preserving merge-gate compatibility is more important than eliminating YAML duplication. Shared Python policy is centralized in `.github/ci-python-versions.json`. Local composite actions share setup, Django, Docker/Compose and deployment test steps without changing required job contexts. PR change detection is implemented in `scripts/ci/detect_changes.py` and reports independently matched Docker/OCI paths.
 
 ## Maintaining the workflows
 

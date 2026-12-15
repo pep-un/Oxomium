@@ -1,0 +1,31 @@
+name: Setup Python
+description: Set up Python with cached dependencies
+inputs:
+  python-version:
+    description: Python version
+    required: true
+  extra:
+    description: Optional dependency group (none, pylint, coverage)
+    default: none
+runs:
+  using: composite
+  steps:
+    - name: Set up Python
+      uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+      with:
+        python-version: ${{ inputs.python-version }}
+        cache: pip
+    - name: Install dependencies
+      shell: bash
+      env:
+        EXTRA: ${{ inputs.extra }}
+      run: |
+        set -euo pipefail
+        python -m pip install --upgrade --only-binary=:all: pip
+        case "$EXTRA" in
+          none) extra=() ;;
+          pylint) extra=(pylint-django) ;;
+          coverage) extra=(coverage) ;;
+          *) echo "::error::Invalid dependency group"; exit 1 ;;
+        esac
+        python -m pip install --only-binary=:all: -r requirements.txt "${extra[@]}"

@@ -1,0 +1,27 @@
+name: Summarize Job
+description: Record the trigger, exact commit and job result safely
+inputs:
+  result:
+    description: Job status
+    required: true
+  python-version:
+    description: Python version for the job
+    default: ""
+runs:
+  using: composite
+  steps:
+    - name: Summarize Job
+      shell: bash
+      env:
+        RESULT: ${{ inputs.result }}
+        PYTHON_VERSION: ${{ inputs.python-version }}
+      run: |
+        python3 - <<'PY'
+        import html
+        import os
+        import json
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
+            data = {key: os.environ.get(key, "") for key in
+                    ("GITHUB_EVENT_NAME", "GITHUB_REF", "GITHUB_SHA", "GITHUB_JOB", "RESULT", "PYTHON_VERSION")}
+            summary.write("### Job context\n<pre>" + html.escape(json.dumps(data, indent=2, ensure_ascii=True)) + "</pre>\n")
+        PY

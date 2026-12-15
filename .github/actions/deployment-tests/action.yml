@@ -1,0 +1,15 @@
+name: Test Deployment Scripts
+description: Check deployment script syntax and run unit and real Docker guard tests
+runs:
+  using: composite
+  steps:
+    - name: Check deployment script syntax
+      shell: bash
+      run: |
+        bash -n deploy/demo/rebuild-demo.sh
+        for script in scripts/validate_release_tag.sh deploy/demo/demo-ssh-gate.sh; do
+          bash -n "$script"
+        done
+    - name: Run deployment unit and Docker guard tests
+      shell: bash
+      run: RUN_REAL_DOCKER_TESTS=1 python3 -m unittest discover -s deploy/demo/tests
