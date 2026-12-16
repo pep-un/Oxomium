@@ -1,0 +1,31 @@
+name: Validate Push
+run-name: ${{ github.ref_name }} — ${{ github.event.head_commit.message || github.sha }}
+
+on:
+  push: {branches-ignore: [main, develop]}
+
+permissions: {contents: read}
+
+concurrency:
+  group: validate-push-${{ github.ref }}
+  cancel-in-progress: true
+
+env: {SECRET_KEY: ci-only-not-for-production}
+
+jobs:
+  check:
+    name: ${{ matrix.check }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix: {check: [Django, Pylint]}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with: {persist-credentials: false}
+      - id: python
+        run: echo "version=$(jq -er .current .github/ci-python-versions.json)" >> "$GITHUB_OUTPUT"
+      - uses: ./.github/actions/python-check
+        with:
+          check: ${{ matrix.check }}
+          version: ${{ steps.python.outputs.version }}

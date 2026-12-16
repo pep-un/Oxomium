@@ -1,5 +1,7 @@
 # Contributing to Oxomium
 
+Supported Python versions are 3.11–3.14. CI uses 3.14 as the current version.
+
 Contributions are welcome. Please keep changes focused, tested, and easy to review.
 
 ## Before starting
@@ -17,7 +19,7 @@ Create a virtual environment and install the project dependencies:
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
-pip install -r requirements.txt
+pip install --require-hashes --only-binary=:all: -r requirements.lock -r requirements-ci.lock
 ```
 
 Set a local `SECRET_KEY` before running Django (for example, in an untracked `.env` file). Generate a unique value with `python scripts/generate_django_secret_key.py`. The application has no default secret key.

@@ -1,5 +1,7 @@
 # Manual Linux installation
 
+Supported Python versions are 3.11–3.14. CI uses 3.14 as the current version.
+
 This setup runs Oxomium from a Python virtual environment, with Gunicorn managed by systemd and Nginx as the public reverse proxy.
 
 The canonical deployment templates are:
@@ -29,7 +31,7 @@ sudo git checkout <release-tag>
 
 sudo python3 -m venv .venv
 sudo .venv/bin/pip install --upgrade pip
-sudo .venv/bin/pip install -r requirements.txt
+sudo .venv/bin/pip install --require-hashes --only-binary=:all: -r requirements.lock
 ```
 
 Use an exact release tag for reproducible upgrades.

@@ -1,0 +1,44 @@
+name: Scan OCI image
+description: Block vulnerabilities and secrets with native Trivy exit codes
+outputs:
+  report:
+    description: Vulnerability report artifact ID
+    value: ${{ steps.report.outputs.artifact-id }}
+runs:
+  using: composite
+  steps:
+    - name: Scan vulnerabilities
+      uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
+      with:
+        input: ${{ runner.temp }}/candidate/oci
+        scanners: vuln
+        format: json
+        output: ${{ runner.temp }}/trivy.json
+        severity: HIGH,CRITICAL
+        exit-code: 1
+    - name: Upload vulnerability report
+      id: report
+      if: ${{ !cancelled() }}
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+      with:
+        name: trivy-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/trivy.json
+        retention-days: 30
+        if-no-files-found: error
+    - name: Scan secrets
+      if: ${{ !cancelled() }}
+      uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
+      with:
+        skip-setup-trivy: true
+        cache: false
+        input: ${{ runner.temp }}/candidate/oci
+        scanners: secret
+        format: json
+        output: ${{ runner.temp }}/trivy-secrets.json
+        severity: UNKNOWN,LOW,MEDIUM,HIGH,CRITICAL
+        exit-code: 1
+    - name: Check report formats
+      shell: bash
+      run: |
+        jq -e '(.SchemaVersion | type == "number") and (.Results | type == "array" and length > 0)' "$RUNNER_TEMP/trivy.json"
+        jq -e '(.SchemaVersion | type == "number") and ((.Results // []) | type == "array")' "$RUNNER_TEMP/trivy-secrets.json"

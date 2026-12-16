@@ -1,4 +1,4 @@
-[![Main CI](https://github.com/pep-un/Oxomium/actions/workflows/ci-main.yml/badge.svg?branch=main)](https://github.com/pep-un/Oxomium/actions/workflows/ci-main.yml)
+[![Release](https://github.com/pep-un/Oxomium/actions/workflows/release.yml/badge.svg?branch=main)](https://github.com/pep-un/Oxomium/actions/workflows/release.yml)
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=pep-un_Oxomium&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=pep-un_Oxomium)
 [![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=pep-un_Oxomium&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=pep-un_Oxomium)
 [![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=pep-un_Oxomium&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=pep-un_Oxomium)

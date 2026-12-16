@@ -1,0 +1,27 @@
+name: Download OCI candidate
+description: Retrieve the immutable artifact by ID and validate it
+inputs:
+  artifact: {description: Candidate ID, required: true}
+  digest: {description: Expected manifest digest, required: true}
+runs:
+  using: composite
+  steps:
+    - uses: ./.github/actions/check-artifact
+      with:
+        artifact: ${{ inputs.artifact }}
+        kind: oci
+        path: ${{ runner.temp }}/candidate
+    - name: Verify source, manifest, layers and expected digest
+      shell: bash
+      env:
+        EXPECTED: ${{ inputs.digest }}
+      run: |
+        [[ "$EXPECTED" =~ ^sha256:[0-9a-f]{64}$ ]]
+        git rev-parse HEAD | cmp - "$RUNNER_TEMP/candidate/revision"
+        cmp VERSION "$RUNNER_TEMP/candidate/version"
+        image="oci:$RUNNER_TEMP/candidate/oci"
+        skopeo inspect --raw "$image" | jq -e '.mediaType == "application/vnd.oci.image.manifest.v1+json"
+          and .config.mediaType == "application/vnd.oci.image.config.v1+json"
+          and (.layers | length > 0) and all(.layers[]; .mediaType | startswith("application/vnd.oci.image.layer."))'
+        skopeo copy --preserve-digests --digestfile "$RUNNER_TEMP/digest" "$image" "oci:$RUNNER_TEMP/verified:ci"
+        test "$(cat "$RUNNER_TEMP/digest")" = "$EXPECTED"

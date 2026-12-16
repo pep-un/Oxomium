@@ -1,0 +1,226 @@
+name: Validate Pull Request
+run-name: '#${{ github.event.pull_request.number }} — ${{ github.event.pull_request.title }}'
+
+on:
+  pull_request: {branches: [main, develop]}
+  # Permanent branches call the same read-only checks with the caller's event.
+  workflow_call:
+    secrets:
+      SONAR_TOKEN: {required: false}
+    outputs:
+      artifact: {value: "${{ jobs.docker_build.outputs.artifact }}"}
+      digest: {value: "${{ jobs.docker_build.outputs.digest }}"}
+      report: {value: "${{ jobs.docker_scan.outputs.report }}"}
+
+permissions: {contents: read}
+
+concurrency:
+  group: validation-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+env: {SECRET_KEY: ci-only-not-for-production}
+
+jobs:
+  python_versions:
+    name: Python Versions
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      current: ${{ steps.versions.outputs.current }}
+      matrix: ${{ steps.versions.outputs.matrix }}
+    steps:
+      - &checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with: {persist-credentials: false}
+      - id: versions
+        run: |
+          jq -er --arg event "$GITHUB_EVENT_NAME" '
+            select(.current as $v | .supported | index($v)) |
+            (if $event == "pull_request" then .supported else [.current] end) as $lint |
+            .current as $current |
+            [.supported[] | {check:"Django", version:.}] + [$lint[] | {check:"Pylint", version:.}] |
+            "current=\($current)\nmatrix=\(. | tojson)"' .github/ci-python-versions.json >> "$GITHUB_OUTPUT"
+
+  python:
+    name: ${{ matrix.check }} (Python ${{ matrix.version }})
+    needs: python_versions
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include: ${{ fromJSON(needs.python_versions.outputs.matrix) }}
+    steps:
+      - *checkout
+      - uses: ./.github/actions/python-check
+        with:
+          check: ${{ matrix.check }}
+          version: ${{ matrix.version }}
+          coverage: ${{ github.ref != 'refs/heads/develop' && matrix.version == needs.python_versions.outputs.current }}
+
+  dependency_check:
+    name: DependencyCheck
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - *checkout
+      - uses: actions/dependency-review-action@a1d282b36b6f3519aa1f3fc636f609c47dddb294 # v5
+
+  sonar:
+    name: SonarCloud
+    if: github.ref == 'refs/heads/main' || github.event.pull_request.head.repo.full_name == github.repository
+    needs: python
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with: {persist-credentials: false, fetch-depth: 0}
+      - uses: actions/download-artifact@70fc10c6e5e1ce46ad2ea6f2b72d43f7d47b13c3
+        with: {name: django-coverage, digest-mismatch: error}
+      - uses: SonarSource/sonarqube-scan-action@70bad232163b09d998ea0707ee80c0ec80798c16
+        with: {args: "-Dsonar.qualitygate.wait=true -Dsonar.qualitygate.timeout=300"}
+        env:
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+
+  detect_changes:
+    name: Detect Changes
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      docker: ${{ github.event_name != 'pull_request' || steps.filter.outputs.docker == 'true' }}
+      oci: ${{ steps.filter.outputs.oci }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        if: github.event_name == 'pull_request'
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Detect Docker and OCI changes
+        if: github.event_name == 'pull_request'
+        id: filter
+        uses: dorny/paths-filter@ceb8a2b8f2d89434be7ff52d3de7ec3738c5cc9d # v4.0.3
+        with:
+          token: ''
+          base: ${{ github.event.pull_request.base.sha }}
+          # Picomatch's globstar does not match line breaks. These extglobs do.
+          filters: |
+            docker:
+              - '{Dockerfile,.dockerignore,.env.example,requirements.lock,compose.yml,compose.yaml}'
+              - '{docker,deploy}/+([\s\S])'
+              - 'conformity/demo.py'
+              - 'conformity/management/commands/{initialize_demo,smoke_demo,loadframeworks,tagframeworks,describeframeworks}.py'
+              - 'conformity/fixtures/+([\s\S])'
+              - 'oxomium/{settings,urls}.py'
+              - '.github/workflows/{ci-main,ci-pull-request,validate-pr,validate-develop,deploy-demo,release}.yml'
+              - '.github/actions/+([\s\S])'
+              - 'scripts/validate_release_tag.sh'
+            oci:
+              - '{Dockerfile,.dockerignore,requirements.txt}*([\s\S])'
+              - 'requirements.lock'
+              - 'docker/+([\s\S])'
+              - '.github/workflows/{release,docker-publish,validate-pr,publish-dev-image,ci-pull-request,validate-develop}.yml'
+              - '.github/actions/+([\s\S])'
+
+  docker_checks:
+    name: Docker Lint and Deployment Tests
+    needs: detect_changes
+    if: needs.detect_changes.outputs.docker == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - *checkout
+      - uses: ./.github/actions/docker-checks
+
+  docker_build:
+    name: Build Image
+    needs: detect_changes
+    if: needs.detect_changes.outputs.docker == 'true' || needs.detect_changes.outputs.oci == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      artifact: ${{ steps.build.outputs.artifact }}
+      digest: ${{ steps.build.outputs.digest }}
+    steps:
+      - *checkout
+      - id: build
+        uses: ./.github/actions/build-oci
+
+  docker_test:
+    permissions: {contents: read, actions: read}
+    name: Test Image
+    needs: [detect_changes, docker_build]
+    if: needs.detect_changes.outputs.docker == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - *checkout
+      - &load
+        uses: ./.github/actions/load-oci
+        with:
+          artifact: ${{ needs.docker_build.outputs.artifact }}
+          digest: ${{ needs.docker_build.outputs.digest }}
+      - uses: ./.github/actions/test-image
+
+  oci_check:
+    permissions: {contents: read, actions: read}
+    name: Check OCI
+    needs: [detect_changes, docker_build]
+    if: needs.detect_changes.outputs.oci == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - *checkout
+      - *load
+      - name: Verify that Skopeo rejects a corrupted layer in a disposable copy
+        shell: bash
+        run: |
+          cp -R "$RUNNER_TEMP/candidate/oci" "$RUNNER_TEMP/damaged"
+          layer=$(skopeo inspect --raw "oci:$RUNNER_TEMP/damaged" | jq -er '.layers[0].digest | select(test("^sha256:[0-9a-f]{64}$"))')
+          blob="$RUNNER_TEMP/damaged/blobs/sha256/${layer#sha256:}"
+          test -s "$blob"
+          printf 'corruption' >> "$blob"
+          if skopeo copy --preserve-digests "oci:$RUNNER_TEMP/damaged" "oci:$RUNNER_TEMP/rejected:ci" 2>"$RUNNER_TEMP/rejection.log"; then
+            echo "::error::Corrupted OCI layer was accepted"
+            exit 1
+          fi
+          grep -Ei 'digest|size mismatch|unexpected size' "$RUNNER_TEMP/rejection.log"
+      - uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
+        with:
+          input: ${{ runner.temp }}/candidate/oci
+          format: json
+          output: trivy-oci-report.json
+          scanners: vuln
+          severity: HIGH,CRITICAL
+          exit-code: 0
+      - uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56 # v0.24.4
+        with:
+          image: oci-dir:${{ runner.temp }}/candidate/oci
+          format: cyclonedx-json
+          output-file: oxomium-ci.sbom.cdx.json
+          upload-artifact: false
+          upload-release-assets: false
+      - name: Check scan and SBOM output
+        shell: bash
+        run: |
+          jq -e '.Results | type == "array" and length > 0' trivy-oci-report.json
+          jq -e '.bomFormat == "CycloneDX" and (.components | length > 0)' oxomium-ci.sbom.cdx.json
+          jq -r '.Results[].Vulnerabilities[]? | [.Severity, .VulnerabilityID, .PkgName] | @tsv' trivy-oci-report.json
+          jq -e 'all(.Results[].Vulnerabilities[]?; .Severity != "CRITICAL")' trivy-oci-report.json
+
+  docker_scan:
+    permissions: {contents: read, actions: read}
+    name: Scan Image
+    if: github.event_name != 'pull_request'
+    needs: docker_build
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      report: ${{ steps.scan.outputs.report }}
+    steps:
+      - *checkout
+      - *load
+      - id: scan
+        uses: ./.github/actions/scan-oci

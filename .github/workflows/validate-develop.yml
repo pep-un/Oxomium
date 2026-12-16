@@ -1,0 +1,16 @@
+name: Validate Develop
+run-name: ${{ github.event_name == 'workflow_dispatch' && 'develop — Manual validation' || format('develop — {0}', github.event.head_commit.message || github.sha) }}
+
+on:
+  push: {branches: [develop]}
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: integration-develop
+  queue: max
+
+jobs:
+  validate:
+    permissions: {contents: read, actions: read}
+    if: github.ref == 'refs/heads/develop'
+    uses: ./.github/workflows/validate-pr.yml
