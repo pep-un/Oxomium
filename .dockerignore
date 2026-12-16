@@ -8,3 +8,7 @@ db.sqlite3
 data/
 media/
 staticfiles/
+
+.venv/
+.coverage*
+coverage.xml
