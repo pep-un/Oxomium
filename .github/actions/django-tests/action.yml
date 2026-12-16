@@ -17,7 +17,8 @@ runs:
     - name: Run tests
       if: inputs.coverage != 'true'
       shell: bash
-      run: python manage.py test --parallel 2
+      # Django 5.2 cannot clone SQLite databases with Python 3.14's forkserver.
+      run: python manage.py test --parallel ${{ inputs.version == '3.14' && '1' || '2' }}
     - name: Check model migrations
       shell: bash
       run: python manage.py makemigrations --check --dry-run

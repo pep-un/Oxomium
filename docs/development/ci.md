@@ -23,7 +23,7 @@ The exact required PR contexts are Django (Python 3.11), Django (Python 3.12), D
 
 Local composite actions share setup, pip cache/dependency installation, Django/Pylint, Sonar coverage, Docker/Compose lint and deployment tests without changing required job names. PRs never receive publication credentials. Internal PRs without SONAR_TOKEN fail; forks without secrets get an explicit notice.
 
-Ordinary Django jobs use two workers. On PRs and main the current Python job runs the suite once under coverage in a single process, appends the deployment tests and uploads coverage.xml. Sonar waits for the Django matrix and consumes the report from the same run. This saves one suite execution but can increase elapsed time. Compare runner minutes and wall time separately.
+Django jobs use two workers on Python 3.11–3.13. Python 3.14 runs serially because Django 5.2 cannot clone SQLite databases with forkserver. On PRs and main the current Python job runs the suite once under coverage in a single process, appends the deployment tests and uploads coverage.xml. Sonar waits for the Django matrix and consumes the report from the same run. This saves one suite execution but can increase elapsed time. Compare runner minutes and wall time separately.
 
 Working-branch pushes check for queued, running or successful Validate Pull Request runs on the same SHA and branch. API failure, a race before the PR run appears or no match keeps push checks enabled. The four Pylint checks on PRs remain required.
 
