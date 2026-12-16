@@ -2,18 +2,23 @@ name: Validate Pull Request
 run-name: '#${{ github.event.pull_request.number }} — ${{ github.event.pull_request.title }}'
 
 on:
-  pull_request:
-    branches: [main, develop]
+  pull_request: {branches: [main, develop]}
+  # Permanent branches call the same read-only checks with the caller's event.
+  workflow_call:
+    secrets:
+      SONAR_TOKEN: {required: false}
+    outputs:
+      artifact: {value: "${{ jobs.docker_build.outputs.artifact }}"}
+      digest: {value: "${{ jobs.docker_build.outputs.digest }}"}
+      report: {value: "${{ jobs.docker_scan.outputs.report }}"}
 
-permissions:
-  contents: read
+permissions: {contents: read, actions: read}
 
 concurrency:
-  group: validate-pr-${{ github.event.pull_request.number }}
-  cancel-in-progress: true
+  group: validation-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
-env:
-  SECRET_KEY: ci-only-not-for-production
+env: {SECRET_KEY: ci-only-not-for-production}
 
 jobs:
   python_versions:
@@ -22,96 +27,79 @@ jobs:
     timeout-minutes: 5
     outputs:
       current: ${{ steps.versions.outputs.current }}
-      supported: ${{ steps.versions.outputs.supported }}
+      matrix: ${{ steps.versions.outputs.matrix }}
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - &checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with: {persist-credentials: false}
       - id: versions
-        uses: ./.github/actions/python-versions
+        run: |
+          jq -er --arg event "$GITHUB_EVENT_NAME" '
+            select(.current as $v | .supported | index($v)) |
+            (if $event == "pull_request" then .supported else [.current] end) as $lint |
+            .current as $current |
+            [.supported[] | {check:"Django", version:.}] + [$lint[] | {check:"Pylint", version:.}] |
+            "current=\($current)\nmatrix=\(. | tojson)"' .github/ci-python-versions.json >> "$GITHUB_OUTPUT"
 
-  django:
-    name: Django (Python ${{ matrix.python-version }})
+  python:
+    name: ${{ matrix.check }} (Python ${{ matrix.version }})
     needs: python_versions
     runs-on: ubuntu-latest
     timeout-minutes: 20
     strategy:
       fail-fast: false
-      max-parallel: 4
       matrix:
-        python-version: ${{ fromJSON(needs.python_versions.outputs.supported) }}
+        include: ${{ fromJSON(needs.python_versions.outputs.matrix) }}
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        with: {persist-credentials: false}
-      - uses: ./.github/actions/django-tests
+      - *checkout
+      - uses: ./.github/actions/python-check
         with:
-          version: ${{ matrix.python-version }}
-          coverage: ${{ matrix.python-version == needs.python_versions.outputs.current }}
-
-  pylint:
-    name: Pylint (Python ${{ matrix.python-version }})
-    needs: python_versions
-    runs-on: ubuntu-latest
-    timeout-minutes: 20
-    strategy:
-      fail-fast: false
-      max-parallel: 4
-      matrix:
-        python-version: ${{ fromJSON(needs.python_versions.outputs.supported) }}
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        with: {persist-credentials: false}
-      - uses: ./.github/actions/pylint
-        with:
-          version: ${{ matrix.python-version }}
+          check: ${{ matrix.check }}
+          version: ${{ matrix.version }}
+          coverage: ${{ github.ref != 'refs/heads/develop' && matrix.version == needs.python_versions.outputs.current }}
 
   dependency_check:
     name: DependencyCheck
+    if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        with: {persist-credentials: false}
-      - name: Dependency Review
-        uses: actions/dependency-review-action@a1d282b36b6f3519aa1f3fc636f609c47dddb294 # v5
+      - *checkout
+      - uses: actions/dependency-review-action@a1d282b36b6f3519aa1f3fc636f609c47dddb294 # v5
 
   sonar:
     name: SonarCloud
-    needs: django
+    if: github.ref == 'refs/heads/main' || github.event.pull_request.head.repo.full_name == github.repository
+    needs: python
     runs-on: ubuntu-latest
     timeout-minutes: 20
-    env:
-      SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with: {persist-credentials: false, fetch-depth: 0}
-      - name: Require SonarCloud token
-        if: ${{ env.SONAR_TOKEN == '' && github.event.pull_request.head.repo.full_name == github.repository }}
-        run: |
-          echo "::error::SONAR_TOKEN is required."
-          exit 1
-      - name: Explain SonarCloud limitation for fork pull requests
-        if: ${{ env.SONAR_TOKEN == '' && github.event.pull_request.head.repo.full_name != github.repository }}
-        run: |
-          echo "::notice::SonarCloud cannot use repository secrets on fork pull requests."
-          echo 'SonarCloud skipped: fork pull request without repository secrets.' >> "$GITHUB_STEP_SUMMARY"
-      - name: Scan with SonarCloud
-        if: ${{ env.SONAR_TOKEN != '' }}
-        uses: ./.github/actions/sonar
+      - uses: actions/download-artifact@70fc10c6e5e1ce46ad2ea6f2b72d43f7d47b13c3
+        with: {name: django-coverage, digest-mismatch: error}
+      - uses: SonarSource/sonarqube-scan-action@70bad232163b09d998ea0707ee80c0ec80798c16
+        with: {args: "-Dsonar.qualitygate.wait=true -Dsonar.qualitygate.timeout=300"}
+        env:
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
 
   detect_changes:
     name: Detect Changes
     runs-on: ubuntu-latest
     timeout-minutes: 5
     outputs:
-      docker: ${{ steps.filter.outputs.docker }}
+      docker: ${{ github.event_name != 'pull_request' || steps.filter.outputs.docker == 'true' }}
       oci: ${{ steps.filter.outputs.oci }}
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        if: github.event_name == 'pull_request'
         with:
           ref: ${{ github.event.pull_request.head.sha }}
           persist-credentials: false
           fetch-depth: 0
       - name: Detect Docker and OCI changes
+        if: github.event_name == 'pull_request'
         id: filter
         uses: dorny/paths-filter@ceb8a2b8f2d89434be7ff52d3de7ec3738c5cc9d # v4.0.3
         with:
@@ -120,13 +108,8 @@ jobs:
           # Picomatch's globstar does not match line breaks. These extglobs do.
           filters: |
             docker:
-              - 'requirements.lock'
-              - 'Dockerfile'
-              - '.dockerignore'
-              - 'compose.{yml,yaml}'
-              - '.env.example'
-              - 'docker/+([\s\S])'
-              - 'deploy/+([\s\S])'
+              - '{Dockerfile,.dockerignore,.env.example,requirements.lock,compose.yml,compose.yaml}'
+              - '{docker,deploy}/+([\s\S])'
               - 'conformity/demo.py'
               - 'conformity/management/commands/{initialize_demo,smoke_demo,loadframeworks,tagframeworks,describeframeworks}.py'
               - 'conformity/fixtures/+([\s\S])'
@@ -135,35 +118,21 @@ jobs:
               - '.github/actions/+([\s\S])'
               - 'scripts/validate_release_tag.sh'
             oci:
-              - 'Dockerfile*([\s\S])'
-              - '.dockerignore*([\s\S])'
-              - 'requirements.txt*([\s\S])'
+              - '{Dockerfile,.dockerignore,requirements.txt}*([\s\S])'
               - 'requirements.lock'
               - 'docker/+([\s\S])'
               - '.github/workflows/{release,docker-publish,validate-pr,publish-dev-image,ci-pull-request,validate-develop}.yml'
               - '.github/actions/+([\s\S])'
 
-  docker_lint:
-    name: Docker Lint
+  docker_checks:
+    name: Docker Lint and Deployment Tests
     needs: detect_changes
-    if: ${{ needs.detect_changes.outputs.docker == 'true' }}
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        with: {persist-credentials: false}
-      - uses: ./.github/actions/docker-lint
-
-  deployment_tests:
-    name: Test Deployment Scripts
-    needs: detect_changes
-    if: ${{ needs.detect_changes.outputs.docker == 'true' }}
+    if: needs.detect_changes.outputs.docker == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        with: {persist-credentials: false}
-      - uses: ./.github/actions/deployment-tests
+      - *checkout
+      - uses: ./.github/actions/docker-checks
 
   docker_build:
     name: Build Image
@@ -172,62 +141,37 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     outputs:
+      artifact: ${{ steps.build.outputs.artifact }}
       digest: ${{ steps.build.outputs.digest }}
-      artifact: ${{ steps.upload.outputs.artifact-id }}
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        with: {persist-credentials: false}
+      - *checkout
       - id: build
         uses: ./.github/actions/build-oci
-      - name: Upload immutable candidate
-        id: upload
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        with:
-          name: oci-${{ github.run_attempt }}
-          path: ${{ runner.temp }}/candidate
-          compression-level: 0
-          retention-days: 1
-          if-no-files-found: error
 
   docker_test:
     name: Test Image
     needs: [detect_changes, docker_build]
-    if: ${{ needs.detect_changes.outputs.docker == 'true' }}
+    if: needs.detect_changes.outputs.docker == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        with: {persist-credentials: false}
-      - uses: ./.github/actions/load-oci
+      - *checkout
+      - &load
+        uses: ./.github/actions/load-oci
         with:
           artifact: ${{ needs.docker_build.outputs.artifact }}
           digest: ${{ needs.docker_build.outputs.digest }}
-      - uses: ./.github/actions/import-oci
-      - name: Run Django system checks
-        run: docker run --rm -e SECRET_KEY --entrypoint python oxomium-ci-web:latest manage.py check
-      - name: Verify bundled reference frameworks and tags in candidate image
-        run: >-
-          docker run --rm -e SECRET_KEY --entrypoint python oxomium-ci-web:latest
-          manage.py test conformity.tests.test_frameworks_bundle
+      - uses: ./.github/actions/test-image
 
   oci_check:
     name: Check OCI
-    permissions: {contents: read, actions: read}
     needs: [detect_changes, docker_build]
-    if: ${{ needs.detect_changes.outputs.oci == 'true' }}
+    if: needs.detect_changes.outputs.oci == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        with: {persist-credentials: false}
-      - uses: ./.github/actions/check-artifact
-        with:
-          artifact: ${{ needs.docker_build.outputs.artifact }}
-          kind: oci
-      - uses: ./.github/actions/load-oci
-        with:
-          artifact: ${{ needs.docker_build.outputs.artifact }}
-          digest: ${{ needs.docker_build.outputs.digest }}
+      - *checkout
+      - *load
       - name: Verify that Skopeo rejects a corrupted layer in a disposable copy
         shell: bash
         run: |
@@ -261,11 +205,21 @@ jobs:
       - name: Check scan and SBOM output
         shell: bash
         run: |
-          set -euo pipefail
           jq -e '.Results | type == "array" and length > 0' trivy-oci-report.json
           jq -e '.bomFormat == "CycloneDX" and (.components | length > 0)' oxomium-ci.sbom.cdx.json
-      - name: Reject critical findings and list affected packages
-        shell: bash
-        run: |
           jq -r '.Results[].Vulnerabilities[]? | [.Severity, .VulnerabilityID, .PkgName] | @tsv' trivy-oci-report.json
           jq -e 'all(.Results[].Vulnerabilities[]?; .Severity != "CRITICAL")' trivy-oci-report.json
+
+  docker_scan:
+    name: Scan Image
+    if: github.event_name != 'pull_request'
+    needs: docker_build
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      report: ${{ steps.scan.outputs.report }}
+    steps:
+      - *checkout
+      - *load
+      - id: scan
+        uses: ./.github/actions/scan-oci

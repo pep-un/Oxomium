@@ -2,104 +2,23 @@ name: Release
 run-name: ${{ github.event_name == 'workflow_dispatch' && 'main — Manual release run' || github.event.head_commit.message || github.sha }}
 
 on:
-  push:
-    branches: [main]
+  push: {branches: [main]}
   workflow_dispatch:
 
-permissions:
-  contents: read
+permissions: {contents: read, actions: read}
 
 concurrency:
   group: release-publication
-  cancel-in-progress: false
   queue: max
 
-env:
-  SECRET_KEY: ci-only-not-for-production
+defaults: {run: {shell: bash}}
 
 jobs:
-  python_versions:
-    name: Python Versions
+  validate:
     if: github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    outputs:
-      current: ${{ steps.versions.outputs.current }}
-      supported: ${{ steps.versions.outputs.supported }}
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        with: {persist-credentials: false}
-      - id: versions
-        uses: ./.github/actions/python-versions
-
-  django:
-    name: Django (Python ${{ matrix.python-version }})
-    needs: python_versions
-    runs-on: ubuntu-latest
-    timeout-minutes: 20
-    strategy:
-      fail-fast: false
-      max-parallel: 4
-      matrix:
-        python-version: ${{ fromJSON(needs.python_versions.outputs.supported) }}
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        with: {persist-credentials: false}
-      - uses: ./.github/actions/django-tests
-        with:
-          version: ${{ matrix.python-version }}
-          coverage: ${{ matrix.python-version == needs.python_versions.outputs.current }}
-
-  pylint:
-    name: Pylint
-    needs: python_versions
-    runs-on: ubuntu-latest
-    timeout-minutes: 20
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        with: {persist-credentials: false}
-      - uses: ./.github/actions/pylint
-        with:
-          version: ${{ needs.python_versions.outputs.current }}
-
-  sonar:
-    name: SonarCloud
-    needs: django
-    runs-on: ubuntu-latest
-    timeout-minutes: 20
-    env:
+    uses: ./.github/workflows/validate-pr.yml
+    secrets:
       SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        with: {persist-credentials: false, fetch-depth: 0}
-      - name: Require SonarCloud token
-        if: ${{ env.SONAR_TOKEN == '' }}
-        run: |
-          echo "::error::SONAR_TOKEN is required."
-          exit 1
-      - name: Scan with SonarCloud
-        if: ${{ env.SONAR_TOKEN != '' }}
-        uses: ./.github/actions/sonar
-
-  docker_lint:
-    name: Docker Lint
-    if: github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        with: {persist-credentials: false}
-      - uses: ./.github/actions/docker-lint
-
-  deployment_tests:
-    name: Test Deployment Scripts
-    if: github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        with: {persist-credentials: false}
-      - uses: ./.github/actions/deployment-tests
 
   check_version:
     name: Check Release Version
@@ -107,189 +26,65 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     outputs:
-      package_assets: ${{ steps.version.outputs.package_assets }}
-      prefix: ${{ steps.version.outputs.prefix }}
+      version: ${{ steps.version.outputs.version }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with: {persist-credentials: false, fetch-depth: 0}
-      - name: Determine release eligibility
-        id: version
-        shell: bash
+      - id: version
         run: |
-          echo 'New versions publish automatically on main pushes. Dispatch only validates.' >> "$GITHUB_STEP_SUMMARY"
           tag="v$(cat VERSION)"
           [[ "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+ ]]
           bash scripts/validate_release_tag.sh "$tag"
           printf 'Revision: `%s`\n\nVersion: %s\n' "$(git rev-parse HEAD)" "$tag" >> "$GITHUB_STEP_SUMMARY"
           if git show-ref --verify --quiet "refs/tags/$tag"; then
-            echo "package_assets=false" >> "$GITHUB_OUTPUT"
-            echo 'Version already tagged: validation continues, packaging skipped.' >> "$GITHUB_STEP_SUMMARY"
-            exit 0
+            echo 'Already tagged. Skipping publication.' >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "version=${tag#v}" >> "$GITHUB_OUTPUT"
           fi
-          printf 'package_assets=true\nprefix=oxomium-%s\n' "${tag#v}" >> "$GITHUB_OUTPUT"
 
-  docker_build:
-    name: Build Image
-    if: github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
-    timeout-minutes: 30
-    outputs:
-      digest: ${{ steps.build.outputs.digest }}
-      artifact: ${{ steps.upload.outputs.artifact-id }}
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        with: {persist-credentials: false}
-      - id: build
-        uses: ./.github/actions/build-oci
-      - name: Upload immutable candidate
-        id: upload
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        with:
-          name: oci-${{ github.run_attempt }}
-          path: ${{ runner.temp }}/candidate
-          compression-level: 0
-          retention-days: 14
-          if-no-files-found: error
-
-  docker_test:
-    name: Test Image
-    needs: docker_build
-    runs-on: ubuntu-latest
-    timeout-minutes: 20
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        with: {persist-credentials: false}
-      - uses: ./.github/actions/load-oci
-        with:
-          artifact: ${{ needs.docker_build.outputs.artifact }}
-          digest: ${{ needs.docker_build.outputs.digest }}
-      - uses: ./.github/actions/test-image
-
-  docker_scan:
-    name: Scan Image
-    needs: docker_build
+  package:
+    name: Package source, SBOMs and checksums
+    needs: [validate, check_version]
+    if: needs.check_version.outputs.version != ''
     runs-on: ubuntu-latest
     timeout-minutes: 20
     outputs:
-      report: ${{ steps.scan.outputs.report }}
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        with: {persist-credentials: false}
-      - uses: ./.github/actions/load-oci
-        with:
-          artifact: ${{ needs.docker_build.outputs.artifact }}
-          digest: ${{ needs.docker_build.outputs.digest }}
-      - id: scan
-        uses: ./.github/actions/scan-oci
-
-  build_tarball:
-    name: Build Tarball
-    needs: check_version
-    if: ${{ needs.check_version.outputs.package_assets == 'true' }}
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    outputs:
       artifact: ${{ steps.upload.outputs.artifact-id }}
+    env:
+      PREFIX: oxomium-${{ needs.check_version.outputs.version }}
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - &checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with: {persist-credentials: false}
-      - name: Archive source
-        env:
-          PREFIX: ${{ needs.check_version.outputs.prefix }}
-        run: git archive --format=tar.gz --prefix="$PREFIX/" --output="$PREFIX.tar.gz" HEAD
-      - name: Upload source-tarball
-        id: upload
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+      - &load
+        uses: ./.github/actions/load-oci
         with:
-          name: source-tarball-${{ github.run_attempt }}
-          path: ${{ needs.check_version.outputs.prefix }}.tar.gz
-          retention-days: 14
-          if-no-files-found: error
-
-  image_sbom:
-    name: Generate Image SBOM
-    needs: [check_version, docker_build]
-    if: ${{ needs.check_version.outputs.package_assets == 'true' }}
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
-    outputs:
-      artifact: ${{ steps.upload.outputs.artifact-id }}
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        with: {persist-credentials: false}
-      - uses: ./.github/actions/load-oci
+          artifact: ${{ needs.validate.outputs.artifact }}
+          digest: ${{ needs.validate.outputs.digest }}
+      - uses: ./.github/actions/check-artifact
         with:
-          artifact: ${{ needs.docker_build.outputs.artifact }}
-          digest: ${{ needs.docker_build.outputs.digest }}
-      - name: Generate CycloneDX SBOM
-        uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56 # v0.24.4
+          artifact: ${{ needs.validate.outputs.report }}
+          kind: trivy
+          path: assets
+      - run: git archive --format=tar.gz --prefix="$PREFIX/" --output="assets/$PREFIX.tar.gz" HEAD
+      - name: Generate source SBOM
+        uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56
+        with:
+          file: assets/${{ env.PREFIX }}.tar.gz
+          format: cyclonedx-json
+          output-file: assets/${{ env.PREFIX }}.sbom.cdx.json
+          upload-artifact: false
+          upload-release-assets: false
+      - name: Generate image SBOM
+        uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56
         with:
           image: oci-dir:${{ runner.temp }}/candidate/oci
           format: cyclonedx-json
-          output-file: ${{ needs.check_version.outputs.prefix }}-docker.sbom.cdx.json
+          output-file: assets/${{ env.PREFIX }}-docker.sbom.cdx.json
           upload-artifact: false
           upload-release-assets: false
-      - name: Upload image-sbom
-        id: upload
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        with:
-          name: image-sbom-${{ github.run_attempt }}
-          path: ${{ needs.check_version.outputs.prefix }}-docker.sbom.cdx.json
-          retention-days: 14
-          if-no-files-found: error
-
-  source_sbom:
-    name: Generate Source SBOM
-    needs: [check_version, build_tarball]
-    if: ${{ needs.check_version.outputs.package_assets == 'true' }}
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
-    outputs:
-      artifact: ${{ steps.upload.outputs.artifact-id }}
-    steps:
-      - uses: actions/download-artifact@70fc10c6e5e1ce46ad2ea6f2b72d43f7d47b13c3 # v8.0.0
-        with:
-          artifact-ids: ${{ needs.build_tarball.outputs.artifact }}
-          path: .
-          digest-mismatch: error
-      - name: Generate CycloneDX SBOM
-        uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56 # v0.24.4
-        with:
-          file: ${{ needs.check_version.outputs.prefix }}.tar.gz
-          format: cyclonedx-json
-          output-file: ${{ needs.check_version.outputs.prefix }}.sbom.cdx.json
-          upload-artifact: false
-          upload-release-assets: false
-      - name: Upload source-sbom
-        id: upload
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        with:
-          name: source-sbom-${{ github.run_attempt }}
-          path: ${{ needs.check_version.outputs.prefix }}.sbom.cdx.json
-          retention-days: 14
-          if-no-files-found: error
-
-  checksums:
-    outputs:
-      artifact: ${{ steps.upload.outputs.artifact-id }}
-    name: Generate Checksums
-    needs: [check_version, build_tarball, image_sbom, source_sbom, docker_scan]
-    if: ${{ needs.check_version.outputs.package_assets == 'true' }}
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    steps:
-      - name: Download verified assets
-        uses: actions/download-artifact@70fc10c6e5e1ce46ad2ea6f2b72d43f7d47b13c3 # v8.0.0
-        with:
-          artifact-ids: ${{ needs.build_tarball.outputs.artifact }},${{ needs.image_sbom.outputs.artifact }},${{ needs.source_sbom.outputs.artifact }},${{ needs.docker_scan.outputs.report }}
-          path: assets
-          merge-multiple: true
-          digest-mismatch: error
       - name: Validate reports and calculate SHA-256 checksums
-        shell: bash
         working-directory: assets
-        env:
-          PREFIX: ${{ needs.check_version.outputs.prefix }}
         run: |
           tar -tzf "$PREFIX.tar.gz" >/dev/null
           jq -se 'length == 2 and all(.[]; .bomFormat == "CycloneDX" and (.components | type == "array" and length > 0))' "$PREFIX.sbom.cdx.json" "$PREFIX-docker.sbom.cdx.json" >/dev/null
@@ -297,8 +92,7 @@ jobs:
           jq -e '(.Results | type == "array" and length > 0)
             and all(.Results[]; (.Secrets | length == 0) and all((.Vulnerabilities // [])[]; .Severity != "HIGH" and .Severity != "CRITICAL"))' "$PREFIX-trivy.json" >/dev/null
           sha256sum -- "$PREFIX.tar.gz" "$PREFIX.sbom.cdx.json" "$PREFIX-docker.sbom.cdx.json" "$PREFIX-trivy.json" > SHA256SUMS
-      - name: Upload release-assets
-        id: upload
+      - id: upload
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: release-assets-${{ github.run_attempt }}
@@ -308,113 +102,70 @@ jobs:
 
   publish_release:
     name: Verify and Publish Release
-    needs: [django, pylint, sonar, docker_lint, deployment_tests, check_version, docker_build, docker_test, docker_scan, checksums]
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && needs.check_version.outputs.package_assets == 'true'
+    needs: [validate, check_version, package]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     permissions: {contents: write, actions: read}
     outputs:
       published_at: ${{ steps.publish.outputs.published_at }}
     env:
       IMAGE: docker.io/pepun/oxomium
-      PREFIX: ${{ needs.check_version.outputs.prefix }}
-      DIGEST: ${{ needs.docker_build.outputs.digest }}
+      PREFIX: oxomium-${{ needs.check_version.outputs.version }}
+      DIGEST: ${{ needs.validate.outputs.digest }}
+      GH_REPO: ${{ github.repository }}
+      ID: ''
+      VERSION: ${{ needs.check_version.outputs.version }}
+      TAG: v${{ needs.check_version.outputs.version }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        with: {persist-credentials: false}
+      - *checkout
+      - *load
       - uses: ./.github/actions/check-artifact
         with:
-          artifact: ${{ needs.docker_build.outputs.artifact }}
-          kind: oci
-      - uses: ./.github/actions/check-artifact
-        with:
-          artifact: ${{ needs.checksums.outputs.artifact }}
+          artifact: ${{ needs.package.outputs.artifact }}
           kind: release-assets
-      - uses: ./.github/actions/load-oci
-        with:
-          artifact: ${{ needs.docker_build.outputs.artifact }}
-          digest: ${{ needs.docker_build.outputs.digest }}
-      - uses: actions/download-artifact@70fc10c6e5e1ce46ad2ea6f2b72d43f7d47b13c3 # v8.0.0
-        with:
-          artifact-ids: ${{ needs.checksums.outputs.artifact }}
           path: ${{ runner.temp }}/assets
-          digest-mismatch: error
-      - name: Verify exact assets and source commit
-        shell: bash
+      - name: Verify the exact assets and archived revision
         working-directory: ${{ runner.temp }}/assets
-        env:
-          PREFIX: ${{ needs.check_version.outputs.prefix }}
         run: |
           test "$(find . -mindepth 1 | wc -l)" -eq 5
           sha256sum -- "$PREFIX.tar.gz" "$PREFIX.sbom.cdx.json" "$PREFIX-docker.sbom.cdx.json" "$PREFIX-trivy.json" | cmp - SHA256SUMS
           gzip -dc "$PREFIX.tar.gz" > "$RUNNER_TEMP/source.tar"
           git get-tar-commit-id < "$RUNNER_TEMP/source.tar" | grep -Fx "$GITHUB_SHA"
-      - name: Reject stale retries and record the verified identities
-        shell: bash
-        env:
-          GH_TOKEN: ${{ github.token }}
-          OCI_ID: ${{ needs.docker_build.outputs.artifact }}
-          ASSET_ID: ${{ needs.checksums.outputs.artifact }}
-          DIGEST: ${{ needs.docker_build.outputs.digest }}
-        run: |
-          gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha | grep -Fx "$GITHUB_SHA"
-          printf 'Verified run %s, source %s, OCI artifact %s (%s), assets %s.\n' \
-            "$GITHUB_RUN_ID" "$GITHUB_SHA" "$OCI_ID" "$DIGEST" "$ASSET_ID" >> "$GITHUB_STEP_SUMMARY"
-
       - name: Identify the release and reject conflicting drafts
-        id: state
-        shell: bash
-        env:
-          GH_TOKEN: ${{ github.token }}
+        env: &github {GH_TOKEN: "${{ github.token }}"}
         run: |
-          [[ "$GITHUB_REF" == refs/heads/main && "$GITHUB_EVENT_NAME" == push ]]
-          [[ "$DIGEST" =~ ^sha256:[0-9a-f]{64}$ ]]
-          version="${PREFIX#oxomium-}"
-          tag="v$version"
-          bash scripts/validate_release_tag.sh "$tag"
-          test "$version" = "$(cat VERSION)"
-          echo "TAG=$tag" >> "$GITHUB_ENV"
-          echo "VERSION=$version" >> "$GITHUB_ENV"
-          gh api --paginate "repos/$GITHUB_REPOSITORY/releases?per_page=100" |
-            jq -se --arg tag "$tag" 'add | map(select(.tag_name == $tag)) |
-              if length > 1 then error("Ambiguous releases") else .[0] // {} end' > "$RUNNER_TEMP/state.json"
-          state="$RUNNER_TEMP/state.json"
-          marker="<!-- oxomium:$GITHUB_REPOSITORY:$GITHUB_SHA:$tag -->"
+          test "v$(cat VERSION)" = "$TAG"
+          marker="<!-- oxomium:$GH_REPO:$GITHUB_SHA:$TAG -->"
           echo "MARKER=$marker" >> "$GITHUB_ENV"
-          if jq -e 'has("id")' "$state" >/dev/null; then
-            jq -e --arg sha "$GITHUB_SHA" --arg marker "$marker" '
-              .target_commitish == $sha and .author.login == "github-actions[bot]"
-              and (.body | startswith($marker + "\n"))' "$state"
-            id=$(jq -er '.id | numbers' "$state")
-            echo "id=$id" >> "$GITHUB_OUTPUT"
-            if jq -e '.draft == false' "$state" >/dev/null; then
-              echo "published=true" >> "$GITHUB_OUTPUT"
-              exit 0
-            fi
-          fi
-          gh api "repos/$GITHUB_REPOSITORY/git/matching-refs/tags/$tag" |
-            jq -e --arg ref "refs/tags/$tag" 'all(.[]; .ref != $ref)'
-          echo "published=false" >> "$GITHUB_OUTPUT"
-
-      - name: Authenticate to Docker Hub
-        uses: docker/login-action@81c6f93d4bc991e510b342a00b419b3bb4efc5c6 # v4.7.0
+          gh api --paginate "repos/$GH_REPO/releases?per_page=100" |
+            jq -ser --arg tag "$TAG" --arg sha "$GITHUB_SHA" --arg marker "$marker" '
+              add | map(select(.tag_name == $tag)) |
+              if length == 0 then "PUBLISHED=false"
+              elif length == 1 and (.[0] | .target_commitish == $sha and .author.login == "github-actions[bot]"
+                and (.body | startswith($marker + "\n")) and (.id | type == "number"))
+              then "ID=\(.[0].id)\nPUBLISHED=\(.[0].draft | not)"
+              else error("Conflicting release or draft") end' >> "$GITHUB_ENV"
+      - uses: docker/login-action@81c6f93d4bc991e510b342a00b419b3bb4efc5c6 # v4.7.0
         with:
           username: ${{ secrets.DOCKERHUB_USERNAME }}
           password: ${{ secrets.DOCKERHUB_TOKEN }}
 
-      - name: Check registry ownership and stable version order
-        if: steps.state.outputs.published == 'false'
-        shell: bash
-        env:
-          DRAFT_ID: ${{ steps.state.outputs.id }}
+      - name: Replace incomplete release files
+        if: env.PUBLISHED == 'false'
+        working-directory: ${{ runner.temp }}/assets
+        env: *github
         run: |
-          skopeo list-tags --authfile "$HOME/.docker/config.json" "docker://$IMAGE" > "$RUNNER_TEMP/tags.json"
-          jq -e '.Tags | type == "array"' "$RUNNER_TEMP/tags.json"
-          if jq -e --arg v "$VERSION" '.Tags | index($v) != null' "$RUNNER_TEMP/tags.json"; then
-            test -n "$DRAFT_ID" || { echo "::error::Existing image without a matching draft"; exit 1; }
+          gh api "repos/$GH_REPO/git/ref/heads/main" --jq .object.sha | grep -Fx "$GITHUB_SHA"
+          gh api "repos/$GH_REPO/git/matching-refs/tags/$TAG" |
+            jq -e --arg ref "refs/tags/$TAG" 'all(.[]; .ref != $ref)'
+          skopeo list-tags --authfile "$HOME/.docker/config.json" "docker://$IMAGE" |
+            jq -r '.Tags[]' > "$RUNNER_TEMP/tags"
+          if grep -Fxq "$VERSION" "$RUNNER_TEMP/tags"; then
+            test -n "$ID" || { echo "::error::Existing image without a matching draft"; exit 1; }
           fi
           core="${VERSION%%-*}"
-          jq -r '.Tags[] | select(test("^[0-9]+\\.[0-9]+\\.[0-9]+$"))' "$RUNNER_TEMP/tags.json" > "$RUNNER_TEMP/stable"
+          awk '/^[0-9]+[.][0-9]+[.][0-9]+$/' "$RUNNER_TEMP/tags" > "$RUNNER_TEMP/stable"
           if [[ "$VERSION" == *-* ]] && grep -Fxq "$core" "$RUNNER_TEMP/stable"; then
             echo "::error::This series already has a stable release"
             exit 1
@@ -422,17 +173,6 @@ jobs:
           echo "$core" >> "$RUNNER_TEMP/stable"
           test "$(sort -V "$RUNNER_TEMP/stable" | tail -1)" = "$core"
 
-      - name: Replace the contents of the owned draft
-        id: draft
-        if: steps.state.outputs.published == 'false'
-        shell: bash
-        working-directory: ${{ runner.temp }}/assets
-        env:
-          GH_TOKEN: ${{ github.token }}
-          GH_REPO: ${{ github.repository }}
-          ID: ${{ steps.state.outputs.id }}
-        run: |
-          gh api "repos/$GH_REPO/git/ref/heads/main" --jq .object.sha | grep -Fx "$GITHUB_SHA"
           pre=false
           if [[ "$VERSION" == *-* ]]; then pre=true; fi
           printf '%s\nSource: %s\nOCI: %s\n\n' "$MARKER" "$GITHUB_SHA" "$DIGEST" > "$RUNNER_TEMP/notes"
@@ -440,27 +180,20 @@ jobs:
           if [[ -z "$ID" ]]; then
             ID=$(gh api "repos/$GH_REPO/releases" -f tag_name="$TAG" -f target_commitish="$GITHUB_SHA" \
               -f name="$TAG" -F draft=true -F prerelease="$pre" -F body=@"$RUNNER_TEMP/notes" --jq .id)
+            [[ "$ID" =~ ^[0-9]+$ ]]
+            echo "ID=$ID" >> "$GITHUB_ENV"
           else
-            gh api "repos/$GH_REPO/releases/$ID" | jq -e --arg marker "$MARKER" \
-              '.draft and (.body | startswith($marker + "\n"))'
-            gh api -X PATCH "repos/$GH_REPO/releases/$ID" -f name="$TAG" -F prerelease="$pre" \
-              -F body=@"$RUNNER_TEMP/notes" --silent
+            gh api "repos/$GH_REPO/releases/$ID" | jq -e --arg marker "$MARKER" '.draft and (.body | startswith($marker + "\n"))'
+            gh api -X PATCH "repos/$GH_REPO/releases/$ID" -f name="$TAG" -F prerelease="$pre" -F body=@"$RUNNER_TEMP/notes" --silent
             gh api --paginate "repos/$GH_REPO/releases/$ID/assets" --jq '.[].id' > "$RUNNER_TEMP/old-assets"
             while read -r asset; do
               gh api -X DELETE "repos/$GH_REPO/releases/assets/$asset" --silent
             done < "$RUNNER_TEMP/old-assets"
           fi
-          [[ "$ID" =~ ^[0-9]+$ ]]
-          echo "id=$ID" >> "$GITHUB_OUTPUT"
           gh release upload "$TAG" "$PREFIX.tar.gz" "$PREFIX.sbom.cdx.json" "$PREFIX-docker.sbom.cdx.json" "$PREFIX-trivy.json" SHA256SUMS
-
       - name: Verify the five uploaded files by name and digest
-        shell: bash
         working-directory: ${{ runner.temp }}/assets
-        env:
-          GH_TOKEN: ${{ github.token }}
-          ID: ${{ steps.draft.outputs.id || steps.state.outputs.id }}
-          PUBLISHED: ${{ steps.state.outputs.published }}
+        env: *github
         run: |
           gh api "repos/$GITHUB_REPOSITORY/releases/$ID" > "$RUNNER_TEMP/remote.json"
           jq -e --arg sha "$GITHUB_SHA" --arg digest "$DIGEST" --arg tag "$TAG" --arg status "$PUBLISHED" '
@@ -471,10 +204,7 @@ jobs:
           sha256sum -- * | sed 's/^/sha256:/' | sort | cmp - "$RUNNER_TEMP/remote-hashes"
 
       - name: Publish and verify the exact OCI image and stable aliases
-        shell: bash
-        env:
-          GH_TOKEN: ${{ github.token }}
-          PUBLISHED: ${{ steps.state.outputs.published }}
+        env: *github
         run: |
           tags=("$VERSION")
           if [[ "$VERSION" != *-* ]]; then
@@ -491,13 +221,8 @@ jobs:
             echo "${DIGEST#sha256:}  $RUNNER_TEMP/manifest" | sha256sum -c -
           done
 
-      - name: Publish the verified GitHub release
-        id: publish
-        shell: bash
-        env:
-          GH_TOKEN: ${{ github.token }}
-          ID: ${{ steps.draft.outputs.id || steps.state.outputs.id }}
-          PUBLISHED: ${{ steps.state.outputs.published }}
+      - id: publish
+        env: *github
         run: |
           repo="repos/$GITHUB_REPOSITORY"
           gh api "$repo/git/ref/heads/main" --jq .object.sha | grep -Fx "$GITHUB_SHA"
@@ -513,14 +238,13 @@ jobs:
 
   deploy_demo:
     name: Deploy Demo
-    needs: [publish_release, docker_build]
-    permissions:
-      contents: read
+    needs: [publish_release, validate]
+    permissions: {contents: read}
     uses: ./.github/workflows/deploy-demo.yml
     secrets:
       DEMO_SSH_PRIVATE_KEY: ${{ secrets.DEMO_SSH_PRIVATE_KEY }}
       DEMO_SSH_KNOWN_HOSTS: ${{ secrets.DEMO_SSH_KNOWN_HOSTS }}
     with:
-      image_digest: ${{ needs.docker_build.outputs.digest }}
+      image_digest: ${{ needs.validate.outputs.digest }}
       release_sha: ${{ github.sha }}
       published_at: ${{ needs.publish_release.outputs.published_at }}

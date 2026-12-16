@@ -2,71 +2,30 @@ name: Validate Push
 run-name: ${{ github.ref_name }} — ${{ github.event.head_commit.message || github.sha }}
 
 on:
-  push:
-    branches-ignore: [main, develop]
+  push: {branches-ignore: [main, develop]}
 
-permissions:
-  contents: read
+permissions: {contents: read}
 
 concurrency:
   group: validate-push-${{ github.ref }}
   cancel-in-progress: true
 
-env:
-  SECRET_KEY: ci-only-not-for-production
+env: {SECRET_KEY: ci-only-not-for-production}
 
 jobs:
-  python_versions:
-    name: Python Versions
-    permissions:
-      contents: read
-      actions: read
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    outputs:
-      covered: ${{ steps.pr.outputs.covered }}
-      current: ${{ steps.versions.outputs.current }}
-      supported: ${{ steps.versions.outputs.supported }}
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        with: {persist-credentials: false}
-      - name: Check for PR validation of this exact push
-        id: pr
-        shell: bash
-        continue-on-error: true
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          gh api --method GET "repos/$GITHUB_REPOSITORY/actions/runs" \
-            -f event=pull_request -f head_sha="$GITHUB_SHA" -f branch="$GITHUB_REF_NAME" \
-            | jq -r 'any(.workflow_runs[]; .path == ".github/workflows/validate-pr.yml"
-              and (.status == "in_progress" or .status == "queued" or .conclusion == "success"))
-              | "covered=\(.)"' >> "$GITHUB_OUTPUT"
-      - id: versions
-        uses: ./.github/actions/python-versions
-
-  django:
-    name: Django Tests
-    needs: python_versions
-    if: needs.python_versions.outputs.covered != 'true'
+  check:
+    name: ${{ matrix.check }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix: {check: [Django, Pylint]}
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with: {persist-credentials: false}
-      - uses: ./.github/actions/django-tests
+      - id: python
+        run: echo "version=$(jq -er .current .github/ci-python-versions.json)" >> "$GITHUB_OUTPUT"
+      - uses: ./.github/actions/python-check
         with:
-          version: ${{ needs.python_versions.outputs.current }}
-
-  pylint:
-    name: Pylint
-    needs: python_versions
-    if: needs.python_versions.outputs.covered != 'true'
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        with: {persist-credentials: false}
-      - uses: ./.github/actions/pylint
-        with:
-          version: ${{ needs.python_versions.outputs.current }}
+          check: ${{ matrix.check }}
+          version: ${{ steps.python.outputs.version }}

@@ -135,7 +135,7 @@ Nightly uses state/deployed-release. A failed destructive rebuild leaves state/r
 
 ## CI evidence and acceptance
 
-Validate Pull Request separates Docker Lint, Build Image, Test Deployment Scripts (including disposable Docker guard tests) and Check OCI. Validate Develop and Release run Docker Lint, Test Deployment Scripts, Build Image, Test Image and Scan Image. Existing SonarCloud thresholds remain unchanged.
+The shared validation workflow groups Docker lint, Compose checks and deployment guard tests. PRs select image and OCI tests by path. Both permanent branches verify the runtime and scan the same candidate. See [CI and retry procedures](development/ci.md).
 
 Full demo deployment is verified on the real demo server after successful release publication. The deployment workflow checks HTTPS health and the expected image digest. There is no standalone Actions SSH probe. Pull requests do not contact the demo server. The former isolated full reconstruction harness is no longer run or maintained.
 

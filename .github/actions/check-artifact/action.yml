@@ -1,12 +1,9 @@
-name: Check immutable artifact
+name: Download verified artifact
 description: Require live metadata for the exact artifact and workflow run
 inputs:
-  artifact:
-    description: Numeric ID returned by upload-artifact
-    required: true
-  kind:
-    description: Expected artifact name before the attempt suffix
-    required: true
+  artifact: {description: Immutable artifact ID, required: true}
+  kind: {description: Name before the attempt suffix, required: true}
+  path: {description: Destination directory, required: true}
 runs:
   using: composite
   steps:
@@ -25,3 +22,8 @@ runs:
             and (.name | startswith($kind + "-"))
             and (.name | ltrimstr($kind + "-") | test("^[1-9][0-9]*$"))
             and (.digest | test("^sha256:[a-f0-9]{64}$"))'
+    - uses: actions/download-artifact@70fc10c6e5e1ce46ad2ea6f2b72d43f7d47b13c3
+      with:
+        artifact-ids: ${{ inputs.artifact }}
+        path: ${{ inputs.path }}
+        digest-mismatch: error
