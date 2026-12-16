@@ -4,12 +4,13 @@ run-name: ${{ github.event_name == 'workflow_dispatch' && 'develop — Manual va
 on:
   push: {branches: [develop]}
   workflow_dispatch:
-permissions: {contents: read, actions: read}
+permissions: {}
 concurrency:
   group: integration-develop
   queue: max
 
 jobs:
   validate:
+    permissions: {contents: read, actions: read}
     if: github.ref == 'refs/heads/develop'
     uses: ./.github/workflows/validate-pr.yml

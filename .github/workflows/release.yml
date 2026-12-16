@@ -5,7 +5,7 @@ on:
   push: {branches: [main]}
   workflow_dispatch:
 
-permissions: {contents: read, actions: read}
+permissions: {contents: read}
 
 concurrency:
   group: release-publication
@@ -15,6 +15,7 @@ defaults: {run: {shell: bash}}
 
 jobs:
   validate:
+    permissions: {contents: read, actions: read}
     if: github.ref == 'refs/heads/main'
     uses: ./.github/workflows/validate-pr.yml
     secrets:
@@ -43,6 +44,7 @@ jobs:
           fi
 
   package:
+    permissions: {contents: read, actions: read}
     name: Package source, SBOMs and checksums
     needs: [validate, check_version]
     if: needs.check_version.outputs.version != ''
@@ -50,8 +52,7 @@ jobs:
     timeout-minutes: 20
     outputs:
       artifact: ${{ steps.upload.outputs.artifact-id }}
-    env:
-      PREFIX: oxomium-${{ needs.check_version.outputs.version }}
+    env: {PREFIX: "oxomium-${{ needs.check_version.outputs.version }}"}
     steps:
       - &checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
@@ -67,16 +68,14 @@ jobs:
           kind: trivy
           path: assets
       - run: git archive --format=tar.gz --prefix="$PREFIX/" --output="assets/$PREFIX.tar.gz" HEAD
-      - name: Generate source SBOM
-        uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56
+      - uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56
         with:
           file: assets/${{ env.PREFIX }}.tar.gz
           format: cyclonedx-json
           output-file: assets/${{ env.PREFIX }}.sbom.cdx.json
           upload-artifact: false
           upload-release-assets: false
-      - name: Generate image SBOM
-        uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56
+      - uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56
         with:
           image: oci-dir:${{ runner.temp }}/candidate/oci
           format: cyclonedx-json

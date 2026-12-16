@@ -12,7 +12,7 @@ on:
       digest: {value: "${{ jobs.docker_build.outputs.digest }}"}
       report: {value: "${{ jobs.docker_scan.outputs.report }}"}
 
-permissions: {contents: read, actions: read}
+permissions: {contents: read}
 
 concurrency:
   group: validation-${{ github.event.pull_request.number || github.run_id }}
@@ -149,6 +149,7 @@ jobs:
         uses: ./.github/actions/build-oci
 
   docker_test:
+    permissions: {contents: read, actions: read}
     name: Test Image
     needs: [detect_changes, docker_build]
     if: needs.detect_changes.outputs.docker == 'true'
@@ -164,6 +165,7 @@ jobs:
       - uses: ./.github/actions/test-image
 
   oci_check:
+    permissions: {contents: read, actions: read}
     name: Check OCI
     needs: [detect_changes, docker_build]
     if: needs.detect_changes.outputs.oci == 'true'
@@ -185,8 +187,7 @@ jobs:
             exit 1
           fi
           grep -Ei 'digest|size mismatch|unexpected size' "$RUNNER_TEMP/rejection.log"
-      - name: Scan high and critical vulnerabilities in the OCI candidate
-        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
+      - uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
         with:
           input: ${{ runner.temp }}/candidate/oci
           format: json
@@ -194,8 +195,7 @@ jobs:
           scanners: vuln
           severity: HIGH,CRITICAL
           exit-code: 0
-      - name: Verify Syft can generate an OCI image SBOM
-        uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56 # v0.24.4
+      - uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56 # v0.24.4
         with:
           image: oci-dir:${{ runner.temp }}/candidate/oci
           format: cyclonedx-json
@@ -211,6 +211,7 @@ jobs:
           jq -e 'all(.Results[].Vulnerabilities[]?; .Severity != "CRITICAL")' trivy-oci-report.json
 
   docker_scan:
+    permissions: {contents: read, actions: read}
     name: Scan Image
     if: github.event_name != 'pull_request'
     needs: docker_build
