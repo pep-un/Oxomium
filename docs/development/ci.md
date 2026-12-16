@@ -7,7 +7,7 @@ Oxomium validates integration on `develop` and prepares release candidates on `m
 | File / displayed name | Trigger | Jobs and purpose |
 | --- | --- | --- |
 | validate-push.yml / Validate Push | Working-branch push, excluding main/develop and tags | Python Versions → Django Tests and Pylint (current) unless already covered by PR validation |
-| validate-pr.yml / Validate Pull Request | PR to main/develop | Python Versions → Django and Pylint matrices, SonarCloud; independent DependencyCheck and Detect Changes → conditional Docker Lint, Build Image, Test Deployment Scripts, Check OCI |
+| validate-pr.yml / Validate Pull Request | PR to main/develop | Python Versions → Django and Pylint matrices, SonarCloud; independent DependencyCheck and Detect Changes → conditional Docker Lint, Test Deployment Scripts and Build Image → Test Image / Check OCI |
 | validate-develop.yml / Validate Develop | develop push or dispatch on develop | Python Versions → Django matrix, Pylint current; Docker Lint, Test Deployment Scripts, Build Image → Test Image and Scan Image. No publication or SonarCloud |
 | release.yml / Release | main push or dispatch on main | Full validation, Check Release Version, Build Image → Test Image, Scan Image and Generate Image SBOM; Build Tarball → Generate Source SBOM; Generate Checksums (temporary assets only; no publication) |
 | deploy-demo.yml / Deploy Demo | Callable only; no caller while official publication is blocked | Restricted SSH reconstruction and external HTTPS/digest verification in the demo environment |

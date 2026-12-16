@@ -223,15 +223,15 @@ jobs:
         with:
           artifact: ${{ needs.docker_build.outputs.artifact }}
           digest: ${{ needs.docker_build.outputs.digest }}
-      - name: Block critical vulnerabilities in the OCI candidate
+      - name: Scan high and critical vulnerabilities in the OCI candidate
         uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
         with:
           input: ${{ runner.temp }}/candidate/oci
           format: json
           output: trivy-oci-report.json
           scanners: vuln
-          severity: CRITICAL
-          exit-code: 1
+          severity: HIGH,CRITICAL
+          exit-code: 0
       - name: Verify Syft can generate an OCI image SBOM
         uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56 # v0.24.4
         with:
@@ -246,3 +246,8 @@ jobs:
           set -euo pipefail
           jq -e '.Results | type == "array" and length > 0' trivy-oci-report.json
           jq -e '.bomFormat == "CycloneDX" and (.components | length > 0)' oxomium-ci.sbom.cdx.json
+      - name: Reject critical findings and list affected packages
+        shell: bash
+        run: |
+          jq -r '.Results[].Vulnerabilities[]? | [.Severity, .VulnerabilityID, .PkgName] | @tsv' trivy-oci-report.json
+          jq -e 'all(.Results[].Vulnerabilities[]?; .Severity != "CRITICAL")' trivy-oci-report.json
