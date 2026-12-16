@@ -45,6 +45,7 @@ jobs:
       - uses: ./.github/actions/django-tests
         with:
           version: ${{ matrix.python-version }}
+          coverage: ${{ matrix.python-version == needs.python_versions.outputs.current }}
 
   pylint:
     name: Pylint (Python ${{ matrix.python-version }})
@@ -75,7 +76,7 @@ jobs:
 
   sonar:
     name: SonarCloud
-    needs: python_versions
+    needs: django
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
@@ -96,8 +97,6 @@ jobs:
       - name: Scan with SonarCloud
         if: ${{ env.SONAR_TOKEN != '' }}
         uses: ./.github/actions/sonar
-        with:
-          version: ${{ needs.python_versions.outputs.current }}
 
   detect_changes:
     name: Detect Changes

@@ -1,23 +1,12 @@
 name: Scan with SonarCloud
-description: Run coverage and enforce the quality gate
-inputs:
-  version:
-    description: Python version
-    required: true
+description: Consume the Django report and enforce the quality gate
 runs:
   using: composite
   steps:
-    - uses: ./.github/actions/setup-python
+    - uses: actions/download-artifact@70fc10c6e5e1ce46ad2ea6f2b72d43f7d47b13c3 # v8.0.0
       with:
-        version: ${{ inputs.version }}
-        extras: coverage
-    - name: Run coverage tests
-      shell: bash
-      run: |
-        coverage run manage.py test
-        coverage run --append -m unittest discover -s deploy/demo/tests
-        coverage report --include='conformity/demo.py,conformity/management/commands/initialize_demo.py,conformity/management/commands/smoke_demo.py' --show-missing
-        coverage xml
+        name: django-coverage
+        digest-mismatch: error
     - name: SonarCloud Scan
       uses: SonarSource/sonarqube-scan-action@70bad232163b09d998ea0707ee80c0ec80798c16 # v8
       with:
