@@ -6,7 +6,7 @@ Oxomium validates integration on `develop` and prepares release candidates on `m
 
 | File / displayed name | Trigger | Jobs and purpose |
 | --- | --- | --- |
-| validate-push.yml / Validate Push | Working-branch push, excluding main/develop and tags | Python Versions → Django Tests and Pylint (current) |
+| validate-push.yml / Validate Push | Working-branch push, excluding main/develop and tags | Python Versions → Django Tests and Pylint (current) unless already covered by PR validation |
 | validate-pr.yml / Validate Pull Request | PR to main/develop | Python Versions → Django and Pylint matrices, SonarCloud; independent DependencyCheck and Detect Changes → conditional Docker Lint, Build Image, Test Deployment Scripts, Check OCI |
 | validate-develop.yml / Validate Develop | develop push or dispatch on develop | Python Versions → Django matrix, Pylint current; Docker Lint, Test Deployment Scripts, Build Image → Test Image and Scan Image. No publication or SonarCloud |
 | release.yml / Release | main push or dispatch on main | Full validation, Check Release Version, Build Image → Test Image, Scan Image and Generate Image SBOM; Build Tarball → Generate Source SBOM; Generate Checksums (temporary assets only; no publication) |
@@ -23,11 +23,15 @@ The exact required PR contexts are Django (Python 3.11), Django (Python 3.12), D
 
 Local composite actions share setup, pip cache/dependency installation, Django/Pylint, Sonar coverage, Docker/Compose lint and deployment tests without changing required job names. PRs never receive publication credentials. Internal PRs without SONAR_TOKEN fail; forks without secrets get an explicit notice.
 
+Ordinary Django jobs use two workers. On PRs and main the current Python job runs the suite once under coverage in a single process, appends the deployment tests and uploads coverage.xml. Sonar waits for the Django matrix and consumes the report from the same run. This saves one suite execution but can increase elapsed time. Compare runner minutes and wall time separately.
+
+Working-branch pushes check for queued, running or successful Validate Pull Request runs on the same SHA and branch. API failure, a race before the PR run appears or no match keeps push checks enabled. The four Pylint checks on PRs remain required.
+
 ## Conditional checks
 
-Detect Changes compares exact PR base/head SHAs, treating renames as deletion plus addition. It reports independent Docker and OCI decisions. Docker paths include Dockerfile, .dockerignore, Compose, .env.example, docker/, deploy/, demo commands, fixtures, settings/URLs and relevant workflows. OCI paths include Dockerfile, .dockerignore, requirements.txt, docker/ and relevant workflows. The SHA-pinned [paths-filter action](https://github.com/dorny/paths-filter/tree/ceb8a2b8f2d89434be7ff52d3de7ec3738c5cc9d) compares checked-out PR head to the event base SHA using Git (`token: ''`), with no rename detection and no extra token scope. Shared actions trigger both checks. The action logs the matched paths (or none) for each filter. An ordinary docs-only PR skips both. The glob policy is in `validate-pr.yml`; recursive extglobs also match Git filenames containing line breaks.
+Detect Changes compares exact PR base/head SHAs, treating renames as deletion plus addition. It reports independent Docker and OCI decisions. Docker paths include requirements.lock, Dockerfile, .dockerignore, Compose, .env.example, docker/, deploy/, demo commands, fixtures, settings/URLs and relevant workflows. OCI paths include requirements.lock, Dockerfile, .dockerignore, requirements.txt, docker/ and relevant workflows. The SHA-pinned [paths-filter action](https://github.com/dorny/paths-filter/tree/ceb8a2b8f2d89434be7ff52d3de7ec3738c5cc9d) compares checked-out PR head to the event base SHA using Git (`token: ''`), with no rename detection and no extra token scope. Shared actions trigger both checks. The action logs the matched paths (or none) for each filter. An ordinary docs-only PR skips both. The glob policy is in `validate-pr.yml`; recursive extglobs also match Git filenames containing line breaks.
 
-Build Image on PRs tests Django system checks and bundled reference fixtures/tags; Check OCI independently validates the OCI manifest, digest-preserving copy, Trivy and Syft output compatibility (not the blocking release scan). Docker Lint checks all four Compose configurations. Test Deployment Scripts keeps the existing syntax, unit and disposable Docker guard tests. No PR contacts the demo server.
+On PRs either filter triggers one Build Image job. Its immutable OCI candidate expires after one day. Test Image checks the imported layers, configuration, Django and bundled fixtures when the Docker filter matches. Check OCI runs Trivy and Syft when the OCI filter matches. Any critical vulnerability fails this check, including existing findings. Permanent branches also block high findings and scan secrets. BuildKit uses separate GitHub cache scopes for PRs, integration and release. A cache export failure is non-blocking. Docker Lint checks all four Compose configurations. Test Deployment Scripts keeps the existing syntax, unit and disposable Docker guard tests. No PR contacts the demo server.
 
 ## Image transfer and validation
 
