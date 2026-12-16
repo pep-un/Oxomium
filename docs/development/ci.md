@@ -1,6 +1,6 @@
 # GitHub Actions strategy
 
-Oxomium validates integration on `develop` and prepares release candidates on `main`. Start in the repository [Actions tab](https://github.com/pep-un/Oxomium/actions), select the workflow and the run named after its branch, PR or release commit. The graph identifies the failed job; expand the named step for diagnostics. Job summaries and filter logs identify the revision, Python matrix, filter decisions, or image digest. The run's Artifacts section contains available diagnostic reports.
+Oxomium validates integration on `develop` and automatically publishes new versions on `main`. Start in the repository [Actions tab](https://github.com/pep-un/Oxomium/actions), select the workflow and the run named after its branch, PR or release commit. The graph identifies the failed job; expand the named step for diagnostics. Job summaries and filter logs identify the revision, Python matrix, filter decisions, or image digest. The run's Artifacts section contains available diagnostic reports.
 
 ## Workflow map
 
@@ -9,8 +9,8 @@ Oxomium validates integration on `develop` and prepares release candidates on `m
 | validate-push.yml / Validate Push | Working-branch push, excluding main/develop and tags | Python Versions → Django Tests and Pylint (current) unless already covered by PR validation |
 | validate-pr.yml / Validate Pull Request | PR to main/develop | Python Versions → Django and Pylint matrices, SonarCloud; independent DependencyCheck and Detect Changes → conditional Docker Lint, Test Deployment Scripts and Build Image → Test Image / Check OCI |
 | validate-develop.yml / Validate Develop | develop push or dispatch on develop | Python Versions → Django matrix, Pylint current; Docker Lint, Test Deployment Scripts, Build Image → Test Image and Scan Image. No publication or SonarCloud |
-| release.yml / Release | main push or dispatch on main | Full validation, Check Release Version, Build Image → Test Image, Scan Image and Generate Image SBOM; Build Tarball → Generate Source SBOM; Generate Checksums → Verify Release Candidate (temporary assets only; no publication) |
-| deploy-demo.yml / Deploy Demo | Callable only; no caller while official publication is blocked | Restricted SSH reconstruction and external HTTPS/digest verification in the demo environment |
+| release.yml / Release | main push or dispatch on main | Full validation, Check Release Version, Build Image → Test Image, Scan Image and Generate Image SBOM; Build Tarball → Generate Source SBOM; Generate Checksums → Verify and Publish Release → Deploy Demo (new version on push only) |
+| deploy-demo.yml / Deploy Demo | Called by Release after successful publication | Restricted SSH reconstruction and external HTTPS/digest verification in the demo environment |
 | publish-dev-image.yml / Publish Development Image | Manual dispatch on a branch | Buildx builds/pushes once; `dev-` and `dev-sha-` tags only, never latest |
 
 Wrong-ref dispatches skip before any publishing credentials are used. Working-branch and PR runs cancel stale runs. Permanent-branch and development publication workflows serialize with the native concurrency queue; up to 100 pending runs are supported. The called demo workflow uses its separate deployment group. External verification stays in the same deployment job to preserve a single protected environment operation and avoid another environment approval.
@@ -53,22 +53,28 @@ The last sample used 29% fewer runner seconds than #262 and finished 7 seconds l
 
 ## Release and recovery
 
-**Maintainer decision: automatic official publication is disabled pending an approved read-only draft-check solution.** Release has only read permissions and no registry credentials, publication jobs, or demo call. GitHub only guarantees draft visibility with push access; a read-only response cannot prove absence of a draft. Do not restore automatic publication without explicit approval. The manual development workflow is unaffected.
+A push to the tip of `main` with a new `VERSION` publishes automatically after every mandatory job passes. No approval step is added. An existing Git tag skips packaging, publication and deployment. Manual dispatch validates and can package an untagged version without publishing it. Branches and PRs never publish official releases.
 
-Check Release Version validates VERSION/tag and exact SHA. A previously tagged version still runs all validation but skips release-only packaging. New versions produce temporary validation assets, not official or resumable release candidates. Draft/registry conflict detection and partial-publication recovery must be solved and independently verified before restoring official publication.
+**Verify and Publish Release** groups the remote writes into one retryable job. It alone gets `contents: write` to see drafts and publish releases. It retrieves both artifacts by their immutable IDs, checks run, expiry, SHA, OCI digest, exact filenames and checksums, and verifies the main tip. GitHub retains the candidate and packaged assets for 14 days.
 
-For new versions Git archives the source commit, Syft generates both CycloneDX SBOMs, and SHA256SUMS covers the source tarball, source and image SBOMs, and versioned vulnerability report. These temporary assets expire after 14 days. The source and image SBOMs and report are checked before hashing. Never publish these temporary artifacts as official releases.
+1. Reserve a draft for the exact tag, commit and repository. Only a workflow-created draft with the matching marker and bot author may be replaced. Refuse ambiguous drafts and existing version images without a matching draft.
+2. On retry remove all files from that draft, regenerate release notes and upload the source tarball, two CycloneDX SBOMs, versioned Trivy report and SHA256SUMS. Check all five uploaded digests.
+3. Copy the verified OCI layout to Docker Hub with digest preservation and verify each remote manifest. A prerelease gets only its version tag. A stable version also updates major.minor, major and latest. Refuse a lower stable series. Recheck main before each copy.
+4. Publish the draft, check the tag SHA and pass the published timestamp, source SHA and digest to Deploy Demo. The protected demo job checks main again, rebuilds disposable data and verifies HTTPS and the running digest.
 
-Verify Release Candidate waits for the full validation graph. It checks the artifact IDs against the current run, expiry and expected names, downloads by ID with digest enforcement, verifies the OCI image again, checks the four exact files against SHA256SUMS and compares the embedded tar commit with the checkout. The main tip must still match. Record the IDs and digest from the job summary. The PR Check OCI job also checks metadata and requires Skopeo to reject a damaged layer in a separate copy.
+## Retry and recovery
 
-| Situation | Operator response |
+Open the failed Release run in Actions and select **Re-run failed jobs**. The first publication is automatic. Skopeo retries transient transfers. There is no unbounded retry of remote writes.
+
+| Failure | Expected behavior |
 | --- | --- |
-| Failed verification before any publication | Retry failed jobs in the same run with the original artifacts. A full rerun creates new identities. |
-| Missing artifact, expired ID, checksum failure or advanced main | Stop. Investigate the original run. Never substitute assets from another run. |
-| Existing tag, incompatible draft or partial registry publication | Keep publication disabled. Reconcile the tag, draft target, original SHA, registry digest and asset hashes with the maintainer. Never overwrite the version. |
-| Publication succeeded but demo failed | Retain the published release. Use the protected demo recovery procedure only after confirming the latest release and digest. Never rebuild to retry deployment. |
+| Interrupted draft upload or Docker push | The publication job repeats from the original artifacts. It replaces the draft files and rewrites all intended Docker tags. No second image build. |
+| GitHub publication failed | The draft stays private. Docker tags may already be visible. Retry the failed job to converge the two services. There is no atomic commit across registries. |
+| GitHub accepted publication but its response was lost | The failed job verifies the existing release, uploaded files, tags and digest before continuing. It does not delete a public release. |
+| Demo or HTTPS check failed | Retry failed jobs to run the protected deployment again with the same published identity. No release changes are needed. See [demo recovery](../demo-deployment.md). |
+| Expired or damaged artifact, advanced main, foreign draft, mismatched SHA or conflicting tag | Stop for maintainer reconciliation. Check the original job summary and registry digests. Never substitute another run's files or force-move a public Git tag. |
 
-Retry failed jobs in the original validation run. Missing/expired artifacts fail rather than falling back to another run. Before any future publication cutover, verify no prior publishing run is active and obtain approval of the read-only preflight and immutable recovery design.
+Avoid **Re-run all jobs** for recovery. It can rebuild a candidate for an unpublished version. A fresh run skips an already tagged version. To correct a completed release, increment VERSION and ship the corrected code. Do not write to the registry or edit drafts manually while a release is running.
 
 ## Why commands remain
 
@@ -84,12 +90,12 @@ No new repository scripts in Bash, Python, or another language. Use existing too
 | Docker Compose, curl, grep | Preserve no-rebuild runtime, exact HTTP/redirect/static checks and named native failure/cleanup steps. |
 | Trivy, jq | Native scanner thresholds and failure status; check report structure without exposing secret matches. |
 | Git tag check, existing tag validator, git archive, jq, sha256sum | Existing tag eligibility and exact source archive; validate release asset formats and calculate their SHA-256 manifest. |
-| Missing token notices, artifact/digest guard, summaries | Explicit fail-closed conditions or diagnostic messages; never grant a write token. |
-| Existing constrained deploy commands | Preserve existing input validation, pinned SSH host key, restricted trigger and HTTPS/digest guard. Callable only, no automatic deployment. |
+| Missing token notices, artifact/digest guard, summaries | Explicit fail-closed conditions or diagnostic messages; validation jobs stay read-only. |
+| Existing constrained deploy commands | Preserve existing input validation, pinned SSH host key, restricted trigger and HTTPS/digest guard. Called only after publication. |
 
 ## Local checks and security
 
-Use the commands in [CONTRIBUTING.md](../../CONTRIBUTING.md). All automatic validation uses read-only tokens; Docker Hub credentials are restricted to the existing manual development workflow. Actions are SHA-pinned, job timeouts bounded, and shared checkouts do not persist credentials. No `pull_request_target`, tag-push triggers, production credentials in artifacts or standalone SSH probe.
+Use the commands in [CONTRIBUTING.md](../../CONTRIBUTING.md). All automatic validation uses read-only tokens; Docker Hub credentials are restricted to official publication and the manual development workflow. Actions are SHA-pinned, job timeouts bounded, and shared checkouts do not persist credentials. No `pull_request_target`, tag-push triggers, production credentials in artifacts or standalone SSH probe.
 
 References: [workflow syntax](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax), [composite actions](https://docs.github.com/en/actions/tutorials/creating-a-composite-action), [artifacts](https://docs.github.com/en/actions/concepts/workflows-and-actions/workflow-artifacts), [concurrency](https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/control-workflow-concurrency), [secure use](https://docs.github.com/en/actions/reference/security/secure-use).
 

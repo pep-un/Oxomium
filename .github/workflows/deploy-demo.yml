@@ -2,6 +2,11 @@ name: Deploy Demo
 
 on:
   workflow_call:
+    secrets:
+      DEMO_SSH_PRIVATE_KEY:
+        required: false
+      DEMO_SSH_KNOWN_HOSTS:
+        required: false
     inputs:
       image_digest:
         required: true

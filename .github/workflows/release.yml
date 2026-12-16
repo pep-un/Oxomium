@@ -116,7 +116,7 @@ jobs:
         id: version
         shell: bash
         run: |
-          echo 'Automatic official publication is disabled pending maintainer approval. This run validates and prepares temporary assets only.' >> "$GITHUB_STEP_SUMMARY"
+          echo 'New versions publish automatically on main pushes. Dispatch only validates.' >> "$GITHUB_STEP_SUMMARY"
           tag="v$(cat VERSION)"
           [[ "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+ ]]
           bash scripts/validate_release_tag.sh "$tag"
@@ -306,13 +306,19 @@ jobs:
           retention-days: 14
           if-no-files-found: error
 
-  verify_candidate:
-    name: Verify Release Candidate
+  publish_release:
+    name: Verify and Publish Release
     needs: [django, pylint, sonar, docker_lint, deployment_tests, check_version, docker_build, docker_test, docker_scan, checksums]
-    if: needs.check_version.outputs.package_assets == 'true'
-    permissions: {contents: read, actions: read}
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && needs.check_version.outputs.package_assets == 'true'
+    permissions: {contents: write, actions: read}
+    outputs:
+      published_at: ${{ steps.publish.outputs.published_at }}
+    env:
+      IMAGE: docker.io/pepun/oxomium
+      PREFIX: ${{ needs.check_version.outputs.prefix }}
+      DIGEST: ${{ needs.docker_build.outputs.digest }}
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with: {persist-credentials: false}
@@ -352,5 +358,169 @@ jobs:
           DIGEST: ${{ needs.docker_build.outputs.digest }}
         run: |
           gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha | grep -Fx "$GITHUB_SHA"
-          printf 'Verified run %s, source %s, OCI artifact %s (%s), assets %s. No publication.\n' \
+          printf 'Verified run %s, source %s, OCI artifact %s (%s), assets %s.\n' \
             "$GITHUB_RUN_ID" "$GITHUB_SHA" "$OCI_ID" "$DIGEST" "$ASSET_ID" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Identify the release and reject conflicting drafts
+        id: state
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [[ "$GITHUB_REF" == refs/heads/main && "$GITHUB_EVENT_NAME" == push ]]
+          [[ "$DIGEST" =~ ^sha256:[0-9a-f]{64}$ ]]
+          version="${PREFIX#oxomium-}"
+          tag="v$version"
+          bash scripts/validate_release_tag.sh "$tag"
+          test "$version" = "$(cat VERSION)"
+          echo "TAG=$tag" >> "$GITHUB_ENV"
+          echo "VERSION=$version" >> "$GITHUB_ENV"
+          gh api --paginate "repos/$GITHUB_REPOSITORY/releases?per_page=100" |
+            jq -se --arg tag "$tag" 'add | map(select(.tag_name == $tag)) |
+              if length > 1 then error("Ambiguous releases") else .[0] // {} end' > "$RUNNER_TEMP/state.json"
+          state="$RUNNER_TEMP/state.json"
+          marker="<!-- oxomium:$GITHUB_REPOSITORY:$GITHUB_SHA:$tag -->"
+          echo "MARKER=$marker" >> "$GITHUB_ENV"
+          if jq -e 'has("id")' "$state" >/dev/null; then
+            jq -e --arg sha "$GITHUB_SHA" --arg marker "$marker" '
+              .target_commitish == $sha and .author.login == "github-actions[bot]"
+              and (.body | startswith($marker + "\n"))' "$state"
+            id=$(jq -er '.id | numbers' "$state")
+            echo "id=$id" >> "$GITHUB_OUTPUT"
+            if jq -e '.draft == false' "$state" >/dev/null; then
+              echo "published=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          fi
+          gh api "repos/$GITHUB_REPOSITORY/git/matching-refs/tags/$tag" |
+            jq -e --arg ref "refs/tags/$tag" 'all(.[]; .ref != $ref)'
+          echo "published=false" >> "$GITHUB_OUTPUT"
+
+      - name: Authenticate to Docker Hub
+        uses: docker/login-action@81c6f93d4bc991e510b342a00b419b3bb4efc5c6 # v4.7.0
+        with:
+          username: ${{ secrets.DOCKERHUB_USERNAME }}
+          password: ${{ secrets.DOCKERHUB_TOKEN }}
+
+      - name: Check registry ownership and stable version order
+        if: steps.state.outputs.published == 'false'
+        shell: bash
+        env:
+          DRAFT_ID: ${{ steps.state.outputs.id }}
+        run: |
+          skopeo list-tags --authfile "$HOME/.docker/config.json" "docker://$IMAGE" > "$RUNNER_TEMP/tags.json"
+          jq -e '.Tags | type == "array"' "$RUNNER_TEMP/tags.json"
+          if jq -e --arg v "$VERSION" '.Tags | index($v) != null' "$RUNNER_TEMP/tags.json"; then
+            test -n "$DRAFT_ID" || { echo "::error::Existing image without a matching draft"; exit 1; }
+          fi
+          core="${VERSION%%-*}"
+          jq -r '.Tags[] | select(test("^[0-9]+\\.[0-9]+\\.[0-9]+$"))' "$RUNNER_TEMP/tags.json" > "$RUNNER_TEMP/stable"
+          if [[ "$VERSION" == *-* ]] && grep -Fxq "$core" "$RUNNER_TEMP/stable"; then
+            echo "::error::This series already has a stable release"
+            exit 1
+          fi
+          echo "$core" >> "$RUNNER_TEMP/stable"
+          test "$(sort -V "$RUNNER_TEMP/stable" | tail -1)" = "$core"
+
+      - name: Replace the contents of the owned draft
+        id: draft
+        if: steps.state.outputs.published == 'false'
+        shell: bash
+        working-directory: ${{ runner.temp }}/assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          ID: ${{ steps.state.outputs.id }}
+        run: |
+          gh api "repos/$GH_REPO/git/ref/heads/main" --jq .object.sha | grep -Fx "$GITHUB_SHA"
+          pre=false
+          if [[ "$VERSION" == *-* ]]; then pre=true; fi
+          printf '%s\nSource: %s\nOCI: %s\n\n' "$MARKER" "$GITHUB_SHA" "$DIGEST" > "$RUNNER_TEMP/notes"
+          gh api "repos/$GH_REPO/releases/generate-notes" -f tag_name="$TAG" -f target_commitish="$GITHUB_SHA" --jq .body >> "$RUNNER_TEMP/notes"
+          if [[ -z "$ID" ]]; then
+            ID=$(gh api "repos/$GH_REPO/releases" -f tag_name="$TAG" -f target_commitish="$GITHUB_SHA" \
+              -f name="$TAG" -F draft=true -F prerelease="$pre" -F body=@"$RUNNER_TEMP/notes" --jq .id)
+          else
+            gh api "repos/$GH_REPO/releases/$ID" | jq -e --arg marker "$MARKER" \
+              '.draft and (.body | startswith($marker + "\n"))'
+            gh api -X PATCH "repos/$GH_REPO/releases/$ID" -f name="$TAG" -F prerelease="$pre" \
+              -F body=@"$RUNNER_TEMP/notes" --silent
+            gh api --paginate "repos/$GH_REPO/releases/$ID/assets" --jq '.[].id' > "$RUNNER_TEMP/old-assets"
+            while read -r asset; do
+              gh api -X DELETE "repos/$GH_REPO/releases/assets/$asset" --silent
+            done < "$RUNNER_TEMP/old-assets"
+          fi
+          [[ "$ID" =~ ^[0-9]+$ ]]
+          echo "id=$ID" >> "$GITHUB_OUTPUT"
+          gh release upload "$TAG" "$PREFIX.tar.gz" "$PREFIX.sbom.cdx.json" "$PREFIX-docker.sbom.cdx.json" "$PREFIX-trivy.json" SHA256SUMS
+
+      - name: Verify the five uploaded files by name and digest
+        shell: bash
+        working-directory: ${{ runner.temp }}/assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ID: ${{ steps.draft.outputs.id || steps.state.outputs.id }}
+          PUBLISHED: ${{ steps.state.outputs.published }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/releases/$ID" > "$RUNNER_TEMP/remote.json"
+          jq -e --arg sha "$GITHUB_SHA" --arg digest "$DIGEST" --arg tag "$TAG" --arg status "$PUBLISHED" '
+            .tag_name == $tag and .target_commitish == $sha and ((.draft | not | tostring) == $status)
+            and (.body | contains("OCI: " + $digest + "\n"))
+            and (.assets | length == 5 and all(.[]; .state == "uploaded"))' "$RUNNER_TEMP/remote.json"
+          jq -r '.assets[] | "\(.digest)  \(.name)"' "$RUNNER_TEMP/remote.json" | sort > "$RUNNER_TEMP/remote-hashes"
+          sha256sum -- * | sed 's/^/sha256:/' | sort | cmp - "$RUNNER_TEMP/remote-hashes"
+
+      - name: Publish and verify the exact OCI image and stable aliases
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PUBLISHED: ${{ steps.state.outputs.published }}
+        run: |
+          tags=("$VERSION")
+          if [[ "$VERSION" != *-* ]]; then
+            tags+=("${VERSION%.*}" "${VERSION%%.*}" latest)
+          fi
+          auth="$HOME/.docker/config.json"
+          for tag in "${tags[@]}"; do
+            gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha | grep -Fx "$GITHUB_SHA"
+            if [[ "$PUBLISHED" == false ]]; then
+              skopeo copy --retry-times 3 --preserve-digests --authfile "$auth" \
+                "oci:$RUNNER_TEMP/candidate/oci" "docker://$IMAGE:$tag"
+            fi
+            skopeo inspect --raw --authfile "$auth" "docker://$IMAGE:$tag" > "$RUNNER_TEMP/manifest"
+            echo "${DIGEST#sha256:}  $RUNNER_TEMP/manifest" | sha256sum -c -
+          done
+
+      - name: Publish the verified GitHub release
+        id: publish
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ID: ${{ steps.draft.outputs.id || steps.state.outputs.id }}
+          PUBLISHED: ${{ steps.state.outputs.published }}
+        run: |
+          repo="repos/$GITHUB_REPOSITORY"
+          gh api "$repo/git/ref/heads/main" --jq .object.sha | grep -Fx "$GITHUB_SHA"
+          if [[ "$PUBLISHED" == false ]]; then
+            gh api "$repo/git/matching-refs/tags/$TAG" |
+              jq -e --arg ref "refs/tags/$TAG" 'all(.[]; .ref != $ref)'
+            gh api -X PATCH "$repo/releases/$ID" -F draft=false --silent
+          fi
+          gh api "$repo/git/ref/tags/$TAG" --jq .object.sha | grep -Fx "$GITHUB_SHA"
+          stamp=$(gh api "$repo/releases/$ID" | jq -er 'select(.draft == false) | .published_at')
+          [[ "$stamp" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$ ]]
+          echo "published_at=$stamp" >> "$GITHUB_OUTPUT"
+
+  deploy_demo:
+    name: Deploy Demo
+    needs: [publish_release, docker_build]
+    permissions:
+      contents: read
+    uses: ./.github/workflows/deploy-demo.yml
+    secrets:
+      DEMO_SSH_PRIVATE_KEY: ${{ secrets.DEMO_SSH_PRIVATE_KEY }}
+      DEMO_SSH_KNOWN_HOSTS: ${{ secrets.DEMO_SSH_KNOWN_HOSTS }}
+    with:
+      image_digest: ${{ needs.docker_build.outputs.digest }}
+      release_sha: ${{ github.sha }}
+      published_at: ${{ needs.publish_release.outputs.published_at }}
