@@ -1,0 +1,27 @@
+name: Check immutable artifact
+description: Require live metadata for the exact artifact and workflow run
+inputs:
+  artifact:
+    description: Numeric ID returned by upload-artifact
+    required: true
+  kind:
+    description: Expected artifact name before the attempt suffix
+    required: true
+runs:
+  using: composite
+  steps:
+    - name: Reject expired, missing or unrelated artifacts
+      shell: bash
+      env:
+        GH_TOKEN: ${{ github.token }}
+        ARTIFACT: ${{ inputs.artifact }}
+        KIND: ${{ inputs.kind }}
+      run: |
+        [[ "$ARTIFACT" =~ ^[1-9][0-9]*$ ]]
+        gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$ARTIFACT" |
+          jq -e --arg kind "$KIND" --arg id "$ARTIFACT" --arg run "$GITHUB_RUN_ID" '
+            (.id | tostring) == $id and (.workflow_run.id | tostring) == $run
+            and .expired == false and (.expires_at | fromdate) > now
+            and (.name | startswith($kind + "-"))
+            and (.name | ltrimstr($kind + "-") | test("^[1-9][0-9]*$"))
+            and (.digest | test("^sha256:[a-f0-9]{64}$"))'

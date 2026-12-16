@@ -270,6 +270,8 @@ jobs:
           if-no-files-found: error
 
   checksums:
+    outputs:
+      artifact: ${{ steps.upload.outputs.artifact-id }}
     name: Generate Checksums
     needs: [check_version, build_tarball, image_sbom, source_sbom, docker_scan]
     if: ${{ needs.check_version.outputs.package_assets == 'true' }}
@@ -296,9 +298,59 @@ jobs:
             and all(.Results[]; (.Secrets | length == 0) and all((.Vulnerabilities // [])[]; .Severity != "HIGH" and .Severity != "CRITICAL"))' "$PREFIX-trivy.json" >/dev/null
           sha256sum -- "$PREFIX.tar.gz" "$PREFIX.sbom.cdx.json" "$PREFIX-docker.sbom.cdx.json" "$PREFIX-trivy.json" > SHA256SUMS
       - name: Upload release-assets
+        id: upload
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: release-assets-${{ github.run_attempt }}
           path: assets/
           retention-days: 14
           if-no-files-found: error
+
+  verify_candidate:
+    name: Verify Release Candidate
+    needs: [django, pylint, sonar, docker_lint, deployment_tests, check_version, docker_build, docker_test, docker_scan, checksums]
+    if: needs.check_version.outputs.package_assets == 'true'
+    permissions: {contents: read, actions: read}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: {persist-credentials: false}
+      - uses: ./.github/actions/check-artifact
+        with:
+          artifact: ${{ needs.docker_build.outputs.artifact }}
+          kind: oci
+      - uses: ./.github/actions/check-artifact
+        with:
+          artifact: ${{ needs.checksums.outputs.artifact }}
+          kind: release-assets
+      - uses: ./.github/actions/load-oci
+        with:
+          artifact: ${{ needs.docker_build.outputs.artifact }}
+          digest: ${{ needs.docker_build.outputs.digest }}
+      - uses: actions/download-artifact@70fc10c6e5e1ce46ad2ea6f2b72d43f7d47b13c3 # v8.0.0
+        with:
+          artifact-ids: ${{ needs.checksums.outputs.artifact }}
+          path: ${{ runner.temp }}/assets
+          digest-mismatch: error
+      - name: Verify exact assets and source commit
+        shell: bash
+        working-directory: ${{ runner.temp }}/assets
+        env:
+          PREFIX: ${{ needs.check_version.outputs.prefix }}
+        run: |
+          test "$(find . -mindepth 1 | wc -l)" -eq 5
+          sha256sum -- "$PREFIX.tar.gz" "$PREFIX.sbom.cdx.json" "$PREFIX-docker.sbom.cdx.json" "$PREFIX-trivy.json" | cmp - SHA256SUMS
+          gzip -dc "$PREFIX.tar.gz" > "$RUNNER_TEMP/source.tar"
+          git get-tar-commit-id < "$RUNNER_TEMP/source.tar" | grep -Fx "$GITHUB_SHA"
+      - name: Reject stale retries and record the verified identities
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OCI_ID: ${{ needs.docker_build.outputs.artifact }}
+          ASSET_ID: ${{ needs.checksums.outputs.artifact }}
+          DIGEST: ${{ needs.docker_build.outputs.digest }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha | grep -Fx "$GITHUB_SHA"
+          printf 'Verified run %s, source %s, OCI artifact %s (%s), assets %s. No publication.\n' \
+            "$GITHUB_RUN_ID" "$GITHUB_SHA" "$OCI_ID" "$DIGEST" "$ASSET_ID" >> "$GITHUB_STEP_SUMMARY"

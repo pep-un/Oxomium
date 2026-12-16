@@ -9,7 +9,7 @@ Oxomium validates integration on `develop` and prepares release candidates on `m
 | validate-push.yml / Validate Push | Working-branch push, excluding main/develop and tags | Python Versions → Django Tests and Pylint (current) unless already covered by PR validation |
 | validate-pr.yml / Validate Pull Request | PR to main/develop | Python Versions → Django and Pylint matrices, SonarCloud; independent DependencyCheck and Detect Changes → conditional Docker Lint, Test Deployment Scripts and Build Image → Test Image / Check OCI |
 | validate-develop.yml / Validate Develop | develop push or dispatch on develop | Python Versions → Django matrix, Pylint current; Docker Lint, Test Deployment Scripts, Build Image → Test Image and Scan Image. No publication or SonarCloud |
-| release.yml / Release | main push or dispatch on main | Full validation, Check Release Version, Build Image → Test Image, Scan Image and Generate Image SBOM; Build Tarball → Generate Source SBOM; Generate Checksums (temporary assets only; no publication) |
+| release.yml / Release | main push or dispatch on main | Full validation, Check Release Version, Build Image → Test Image, Scan Image and Generate Image SBOM; Build Tarball → Generate Source SBOM; Generate Checksums → Verify Release Candidate (temporary assets only; no publication) |
 | deploy-demo.yml / Deploy Demo | Callable only; no caller while official publication is blocked | Restricted SSH reconstruction and external HTTPS/digest verification in the demo environment |
 | publish-dev-image.yml / Publish Development Image | Manual dispatch on a branch | Buildx builds/pushes once; `dev-` and `dev-sha-` tags only, never latest |
 
@@ -39,6 +39,18 @@ Buildx builds the OCI layout once on each permanent-branch run. The Build Image 
 
 Test Image imports via Skopeo into the daemon, verifies root filesystem layer IDs and image configuration (using a temporary Docker export; the engine ID is not necessarily the config digest), runs Django system checks and starts Compose with `--no-build --pull never`. It verifies the actual running image ID, exact root redirect to login, and HTTP 200 on login/static assets. The runtime export is never published. Compose logs are retained on failure (30 days); temporary volumes are always removed. Scan Image uses Trivy's native failure status for HIGH/CRITICAL vulnerabilities and a separate all-severity secret scan. Only the vulnerability-only JSON report is retained (30 days); the secret report stays on the ephemeral runner, never in an artifact or summary. JSON format checks remain blocking. The OCI manifest digest is not the Docker config digest.
 
+## Measured PR costs (#260)
+
+GitHub jobs API, one run per revision. Runner seconds sum non-skipped job durations. Elapsed time spans the first job start through the last completion. These samples differ in scope and runner load.
+
+| Run | Jobs run | Runner seconds | Elapsed seconds |
+| --- | ---: | ---: | ---: |
+| [#262 baseline](https://github.com/pep-un/Oxomium/actions/runs/49372753056) | 17 | 1039 | 195 |
+| [#268 before optimization](https://github.com/pep-un/Oxomium/actions/runs/49648285661) | 16 | 920 | 205 |
+| [#268 c74bb8e](https://github.com/pep-un/Oxomium/actions/runs/49900581759) | 17 | 737 | 202 |
+
+The last sample used 29% fewer runner seconds than #262 and finished 7 seconds later. Sonar waits for Django. The 42,890,915-byte OCI artifact took 8 and 5 seconds to download and validate in the two consumers. In the [failed run](https://github.com/pep-un/Oxomium/actions/runs/49899150071), open Build Image to see the Docker Hub 429 annotation. A failed build blocks both consumers. For path-based skips, inspect Detect Changes instead.
+
 ## Release and recovery
 
 **Maintainer decision: automatic official publication is disabled pending an approved read-only draft-check solution.** Release has only read permissions and no registry credentials, publication jobs, or demo call. GitHub only guarantees draft visibility with push access; a read-only response cannot prove absence of a draft. Do not restore automatic publication without explicit approval. The manual development workflow is unaffected.
@@ -46,6 +58,15 @@ Test Image imports via Skopeo into the daemon, verifies root filesystem layer ID
 Check Release Version validates VERSION/tag and exact SHA. A previously tagged version still runs all validation but skips release-only packaging. New versions produce temporary validation assets, not official or resumable release candidates. Draft/registry conflict detection and partial-publication recovery must be solved and independently verified before restoring official publication.
 
 For new versions Git archives the source commit, Syft generates both CycloneDX SBOMs, and SHA256SUMS covers the source tarball, source and image SBOMs, and versioned vulnerability report. These temporary assets expire after 14 days. The source and image SBOMs and report are checked before hashing. Never publish these temporary artifacts as official releases.
+
+Verify Release Candidate waits for the full validation graph. It checks the artifact IDs against the current run, expiry and expected names, downloads by ID with digest enforcement, verifies the OCI image again, checks the four exact files against SHA256SUMS and compares the embedded tar commit with the checkout. The main tip must still match. Record the IDs and digest from the job summary. The PR Check OCI job also checks metadata and requires Skopeo to reject a damaged layer in a separate copy.
+
+| Situation | Operator response |
+| --- | --- |
+| Failed verification before any publication | Retry failed jobs in the same run with the original artifacts. A full rerun creates new identities. |
+| Missing artifact, expired ID, checksum failure or advanced main | Stop. Investigate the original run. Never substitute assets from another run. |
+| Existing tag, incompatible draft or partial registry publication | Keep publication disabled. Reconcile the tag, draft target, original SHA, registry digest and asset hashes with the maintainer. Never overwrite the version. |
+| Publication succeeded but demo failed | Retain the published release. Use the protected demo recovery procedure only after confirming the latest release and digest. Never rebuild to retry deployment. |
 
 Retry failed jobs in the original validation run. Missing/expired artifacts fail rather than falling back to another run. Before any future publication cutover, verify no prior publishing run is active and obtain approval of the read-only preflight and immutable recovery design.
 

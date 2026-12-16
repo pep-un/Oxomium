@@ -212,6 +212,7 @@ jobs:
 
   oci_check:
     name: Check OCI
+    permissions: {contents: read, actions: read}
     needs: [detect_changes, docker_build]
     if: ${{ needs.detect_changes.outputs.oci == 'true' }}
     runs-on: ubuntu-latest
@@ -219,10 +220,27 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with: {persist-credentials: false}
+      - uses: ./.github/actions/check-artifact
+        with:
+          artifact: ${{ needs.docker_build.outputs.artifact }}
+          kind: oci
       - uses: ./.github/actions/load-oci
         with:
           artifact: ${{ needs.docker_build.outputs.artifact }}
           digest: ${{ needs.docker_build.outputs.digest }}
+      - name: Verify that Skopeo rejects a corrupted layer in a disposable copy
+        shell: bash
+        run: |
+          cp -R "$RUNNER_TEMP/candidate/oci" "$RUNNER_TEMP/damaged"
+          layer=$(skopeo inspect --raw "oci:$RUNNER_TEMP/damaged" | jq -er '.layers[0].digest | select(test("^sha256:[0-9a-f]{64}$"))')
+          blob="$RUNNER_TEMP/damaged/blobs/sha256/${layer#sha256:}"
+          test -s "$blob"
+          printf 'corruption' >> "$blob"
+          if skopeo copy --preserve-digests "oci:$RUNNER_TEMP/damaged" "oci:$RUNNER_TEMP/rejected:ci" 2>"$RUNNER_TEMP/rejection.log"; then
+            echo "::error::Corrupted OCI layer was accepted"
+            exit 1
+          fi
+          grep -Ei 'digest|size mismatch|unexpected size' "$RUNNER_TEMP/rejection.log"
       - name: Scan high and critical vulnerabilities in the OCI candidate
         uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
         with:
