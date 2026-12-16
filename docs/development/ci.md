@@ -67,3 +67,12 @@ No new repository scripts in Bash, Python, or another language. Use existing too
 Use the commands in [CONTRIBUTING.md](../../CONTRIBUTING.md). All automatic validation uses read-only tokens; Docker Hub credentials are restricted to the existing manual development workflow. Actions are SHA-pinned, job timeouts bounded, and shared checkouts do not persist credentials. No `pull_request_target`, tag-push triggers, production credentials in artifacts or standalone SSH probe.
 
 References: [workflow syntax](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax), [composite actions](https://docs.github.com/en/actions/tutorials/creating-a-composite-action), [artifacts](https://docs.github.com/en/actions/concepts/workflows-and-actions/workflow-artifacts), [concurrency](https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/control-workflow-concurrency), [secure use](https://docs.github.com/en/actions/reference/security/secure-use).
+
+## Python locks (#269)
+
+Use CPython 3.11–3.14. Docker installs the runtime lock only. Lint and coverage add the CI lock. Both require wheels and verified hashes. The universal locks include platform markers and transitive dependencies (27,808 bytes combined initially). Use uv 0.13.9 and repeat the compile commands in their headers after editing requirements.txt or requirements-ci.in. For security updates append --upgrade-package NAME to the relevant command. Review version and hash changes, run the four Python jobs and rebuild Alpine before accepting updates. Install locally with:
+
+```sh
+python -m pip install --only-binary=:all: --require-hashes -r requirements.lock -r requirements-ci.lock
+python -m pip check
+```

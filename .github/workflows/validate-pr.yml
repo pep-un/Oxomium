@@ -121,6 +121,7 @@ jobs:
           # Picomatch's globstar does not match line breaks. These extglobs do.
           filters: |
             docker:
+              - 'requirements.lock'
               - 'Dockerfile'
               - '.dockerignore'
               - 'compose.{yml,yaml}'
@@ -138,6 +139,7 @@ jobs:
               - 'Dockerfile*([\s\S])'
               - '.dockerignore*([\s\S])'
               - 'requirements.txt*([\s\S])'
+              - 'requirements.lock'
               - 'docker/+([\s\S])'
               - '.github/workflows/{release,docker-publish,validate-pr,publish-dev-image,ci-pull-request,validate-develop}.yml'
               - '.github/actions/+([\s\S])'

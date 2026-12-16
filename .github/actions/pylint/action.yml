@@ -10,7 +10,7 @@ runs:
     - uses: ./.github/actions/setup-python
       with:
         version: ${{ inputs.version }}
-        extras: pylint-django
+        extras: ci
     - name: Analyse Python code
       shell: bash
       run: >-
