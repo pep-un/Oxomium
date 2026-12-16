@@ -3,19 +3,7 @@ description: Import the verified image, test Django and the Compose runtime
 runs:
   using: composite
   steps:
-    - name: Import verified image
-      shell: bash
-      run: skopeo copy "oci:$RUNNER_TEMP/candidate/oci" docker-daemon:oxomium-ci-web:latest
-    - name: Verify imported image configuration and layers
-      shell: bash
-      run: |
-        skopeo inspect --config "oci:$RUNNER_TEMP/candidate/oci" | jq -S . > "$RUNNER_TEMP/config.json"
-        docker image inspect oxomium-ci-web:latest --format '{{json .RootFS.Layers}}' | jq -c . > "$RUNNER_TEMP/layers.json"
-        jq -c '.rootfs.diff_ids' "$RUNNER_TEMP/config.json" | cmp - "$RUNNER_TEMP/layers.json"
-        docker image save --output "$RUNNER_TEMP/runtime.tar" oxomium-ci-web:latest
-        tar -xOf "$RUNNER_TEMP/runtime.tar" manifest.json | jq -er 'select(length == 1) | .[0].Config | select(test("^(blobs/sha256/)?[0-9a-f]{64}(\\.json)?$"))' > "$RUNNER_TEMP/config-path"
-        tar -xOf "$RUNNER_TEMP/runtime.tar" "$(cat "$RUNNER_TEMP/config-path")" | jq -S . | cmp - "$RUNNER_TEMP/config.json"
-        rm "$RUNNER_TEMP/runtime.tar"
+    - uses: ./.github/actions/import-oci
     - name: Run Django system checks
       shell: bash
       run: docker run --rm -e SECRET_KEY --entrypoint python oxomium-ci-web:latest manage.py check
