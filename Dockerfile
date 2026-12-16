@@ -10,8 +10,8 @@ RUN apk upgrade --no-cache \
     && addgroup -S app \
     && adduser -S -G app app
 
-COPY requirements.txt .
-RUN python -m pip install --only-binary=:all: --no-cache-dir -r requirements.txt \
+COPY requirements.lock .
+RUN python -m pip install --only-binary=:all: --no-cache-dir --require-hashes -r requirements.lock \
 && rm -rf /usr/local/lib/python3.14/site-packages/pip \
     /usr/local/lib/python3.14/site-packages/pip-*.dist-info \
     /usr/local/lib/python3.14/site-packages/setuptools \
