@@ -10,6 +10,13 @@ runs:
         for script in scripts/*.sh deploy/demo/demo-ssh-gate.sh; do
           bash -n "$script"
         done
+    - name: Prepare the disposable Docker guard image
+      shell: bash
+      env:
+        IMAGE: library/alpine@sha256:469c9ea410b9215eaee7976ba6c0639039b444be8e5d638f7abbada189971eb2
+      run: |
+        docker pull "$IMAGE" || { IMAGE="mirror.gcr.io/$IMAGE"; docker pull "$IMAGE"; }
+        docker tag "$IMAGE" alpine:3.23
     - name: Run deployment unit and Docker guard tests
       shell: bash
       run: RUN_REAL_DOCKER_TESTS=1 python3 -m unittest discover -s deploy/demo/tests
